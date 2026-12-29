@@ -45,6 +45,8 @@ const noise = (x: number, z: number) => {
     (hash(i, j + 1) * (1 - u) + hash(i + 1, j + 1) * u) * v
   );
 };
+/** Break up repeated rows of stones with a gentle warp shared by all the maps. */
+const warp = (u: number, v: number) => 0.016 * (noise(u * 7, v * 7) - 0.5);
 
 /** How a bed clouds the water when something lands on it. */
 export interface Stirred {
@@ -75,6 +77,23 @@ function stirredOf(asset: string): Stirred {
 /** Less than this is bare glass with a few grains on it, m. */
 const BARE = 0.006;
 const COLUMNS = NX + 1;
+
+/** Each pebble samples a different small patch of the bed material. Keep the relief and colour together. */
+const GRAIN = /* glsl */ `
+  vec2 patchUV = vec2(aqHash(vec2(float(gl_InstanceID), 3.)), aqHash(vec2(float(gl_InstanceID), 7.)));
+  #ifdef USE_MAP
+    vMapUv += patchUV;
+  #endif
+  #ifdef USE_NORMALMAP
+    vNormalMapUv += patchUV;
+  #endif
+  #ifdef USE_ROUGHNESSMAP
+    vRoughnessMapUv += patchUV;
+  #endif
+  #ifdef USE_AOMAP
+    vAoMapUv += patchUV;
+  #endif
+`;
 
 /** The bed: sloped, hand sculpted, with a visible cross-section against the glass. */
 export class Substrate {
@@ -126,43 +145,54 @@ export class Substrate {
     mat.metalnessMap = null;
     mat.clearcoat = 0;
     mat.specularIntensity = 0.3;
-    mat.normalScale.multiplyScalar(1.5);
     if (/soil/.test(spec.asset)) mat.color.setScalar(0.62);
     const o: AquaOptions = {
       key: "bed",
-      fragmentPars: "",
-      surface: `float aqMul = aqNoise(vTank * vec3(9., 0., 9.)); float aqFine = aqNoise(vTank * 38.); diffuseColor.rgb *= .78 + .3 * aqMul + .14 * aqFine; roughnessFactor = max(roughnessFactor, .6);`,
+      surface: /* glsl */ `
+        float aqMul = aqNoise(vTank * 9.);
+        float aqFine = aqNoise(vTank * 38.);
+        diffuseColor.rgb *= .78 + .3 * aqMul + .14 * aqFine;
+        roughnessFactor = max(roughnessFactor, .48);
+      `,
     };
     aquaMaterial(mat, shared, o);
-    const section = aquaMaterial(mat.clone(), shared, { ...o, key: "bed-section", buried: true });
+    const section = aquaMaterial(mat.clone(), shared, {
+      ...o,
+      key: "bed-section",
+      buried: true,
+      surface: o.surface + "diffuseColor.rgb *= .72 + .28 * smoothstep(0., .028, vTank.y);",
+    });
     const s = new Substrate(dims, spec, mat, section);
     const granular = /soil|gravel|aragonite/.test(spec.asset),
       { grain } = s.ground;
     {
       const g = new IcosahedronGeometry(1, 0);
-      const p = g.getAttribute("position");
+      const p = g.getAttribute("position"),
+        normal = g.getAttribute("normal"),
+        uv = g.getAttribute("uv");
       for (let i = 0; i < p.count; i++) {
         const k =
           0.86 +
           0.3 * hash(Math.round(p.getX(i) * 50), Math.round(p.getY(i) * 50 + p.getZ(i) * 90));
+        // Smooth the facets so the lamp doesn't break up into flecks.
+        normal.setXYZ(i, p.getX(i), p.getY(i) / 0.9, p.getZ(i));
         p.setXYZ(i, p.getX(i) * k, p.getY(i) * k * 0.9, p.getZ(i) * k);
+        // UVs are in metres, as on the bed. A pebble is a single grain, not a tile full of grains.
+        uv.setXY(i, uv.getX(i) * grain * 1.5, uv.getY(i) * grain);
       }
-      g.computeVertexNormals();
+      g.normalizeNormals();
       const gm = mat.clone();
-      gm.map = mat.map?.clone() ?? null;
-      gm.map?.repeat.set(0.3, 0.3);
-      gm.normalScale.multiplyScalar(0.6);
+      gm.normalScale.multiplyScalar(0.25);
       const go: AquaOptions = {
         key: "grain",
-        vertexPars: "varying float vG;",
-        deform: "vG = aqHash(vec2(float(gl_InstanceID), 3.));",
-        fragmentPars: "varying float vG;",
-        surface: "diffuseColor.rgb *= .6 + .75 * vG; roughnessFactor = .8;",
+        deform: GRAIN,
+        surface: "roughnessFactor = max(roughnessFactor, .5);",
         shadowTaps: 6,
       };
       aquaMaterial(gm, shared, go);
       if (granular && grains > 0) {
-        s.grains = new InstancedMesh(g, gm, grains);
+        const fit = Math.floor((dims.L * dims.W * 0.5) / (Math.PI * grain ** 2));
+        s.grains = new InstancedMesh(g, gm, Math.min(grains, fit));
         s.grains.frustumCulled = false;
         s.parts.push({ mesh: s.grains, main: gm, shadow: null });
       }
@@ -216,30 +246,33 @@ export class Substrate {
   }
 
   /** Height of the bed in metres above the tank floor, as it was shaped. Everything is placed on this. */
-  height = (x: number, z: number): number => this.top(this.still(x, z), x, z);
+  height = (x: number, z: number): number => this.sample(x, z, false);
 
   /** Height with the hollows and rims around what stands in it, as it is drawn. */
-  seen = (x: number, z: number): number => this.height(x, z) + this.dent(x, z);
+  seen = (x: number, z: number): number => this.sample(x, z, true);
 
   /** Finest shape the bed can show, m. */
   get cell(): number {
     return Math.max(this.dims.L / NX, this.dims.W / NZ);
   }
 
-  private dent(x: number, z: number): number {
+  /** Sample the same triangle as the renderer, even across a sharp ridge made with the brush. */
+  private sample(x: number, z: number, pressed: boolean): number {
     const { L, W } = this.dims,
-      gx = Math.max(0, Math.min(NX - 1e-3, (x / L + 0.5) * NX)),
-      gz = Math.max(0, Math.min(NZ - 1e-3, (z / W + 0.5) * NZ)),
-      i = Math.floor(gx),
-      j = Math.floor(gz),
+      gx = Math.max(0, Math.min(NX, (x / L + 0.5) * NX)),
+      gz = Math.max(0, Math.min(NZ, (z / W + 0.5) * NZ)),
+      i = Math.min(NX - 1, Math.floor(gx)),
+      j = Math.min(NZ - 1, Math.floor(gz)),
       fx = gx - i,
       fz = gz - j,
-      o = j * COLUMNS + i,
-      a = this.dents;
-    return (
-      (a[o] * (1 - fx) + a[o + 1] * fx) * (1 - fz) +
-      (a[o + COLUMNS] * (1 - fx) + a[o + COLUMNS + 1] * fx) * fz
-    );
+      data = pressed ? this.geo.getAttribute("position").array : this.base,
+      stride = pressed ? 3 : 1,
+      o = (j * COLUMNS + i) * stride + (pressed ? 1 : 0),
+      near = fx + fz <= 1,
+      a = data[near ? o : o + (COLUMNS + 1) * stride],
+      b = data[o + stride],
+      c = data[o + COLUMNS * stride];
+    return a + (b - a) * (near ? fx : 1 - fz) + (c - a) * (near ? fz : 1 - fx);
   }
 
   /** The part of the grid that a print reaches: first and last column, first and last row. */
@@ -280,11 +313,7 @@ export class Substrate {
     for (let j = area[2]; j <= area[3]; j++)
       for (let o = j * COLUMNS + area[0]; o <= j * COLUMNS + area[1]; o++) {
         const v = weight[o];
-        // Next to the bare glass there is nothing to give way.
-        asked[o] =
-          Math.abs(v) < 1e-5
-            ? 0
-            : Math.max(-0.012, Math.min(0.008, v)) * smooth(BARE * 0.7, 0.024, this.base[o]);
+        asked[o] = Math.abs(v) < 1e-5 ? 0 : Math.max(-0.012, Math.min(0.008, v));
       }
     this.moving = area;
     this.gives = true;
@@ -350,9 +379,8 @@ export class Substrate {
     this.rebuild();
   }
 
-  /** The part of every height that stays the same while sculpting: surface vertices, then grains. */
+  /** The part of every vertex height that stays the same while sculpting. */
   private calm = new Float32Array(0);
-  private calmGrains = new Float32Array(0);
 
   private begin() {
     const { L, W } = this.dims,
@@ -367,8 +395,8 @@ export class Substrate {
           z = (j / NZ - 0.5) * W;
         pos[o * 3] = x;
         pos[o * 3 + 2] = z;
-        uv[o * 2] = x;
-        uv[o * 2 + 1] = -z;
+        uv[o * 2] = x + warp(x, z);
+        uv[o * 2 + 1] = -z + warp(x + 2, z);
         this.calm[o] = this.still(x, z);
       }
     for (let j = 0, k = 0; j < NZ; j++)
@@ -401,7 +429,9 @@ export class Substrate {
       for (let i = i0; i <= i1; i++) {
         const o = j * row + i;
         if (shaped) this.base[o] = this.top(this.calm[o], pos[o * 3], pos[o * 3 + 2]);
-        pos[o * 3 + 1] = this.base[o] + this.dents[o];
+        // A brush can uncover the glass under an existing weight. Only the remaining bed can give way.
+        const h = this.base[o];
+        pos[o * 3 + 1] = h + this.dents[o] * smooth(BARE * 0.7, 0.024, h);
       }
     const [a0, a1, b0, b1] = [
       Math.max(0, i0 - 1),
@@ -454,28 +484,32 @@ export class Substrate {
     return this.levels;
   }
 
-  /** The cross-section against the glass. */
+  /** Share every edge position with the bed so a steep slope cannot open a slit above the cut face. */
   private walls() {
-    const { L, W } = this.dims;
+    const bed = this.geo.getAttribute("position");
     const p: number[] = [],
       t: number[] = [],
       nn: number[] = [],
       ix: number[] = [];
     const wall = (
       count: number,
-      at: (k: number) => [number, number],
+      first: number,
+      step: number,
       nx: number,
       nz: number,
       flip: boolean,
     ) => {
       const start = p.length / 3;
       for (let k = 0; k <= count; k++) {
-        const [x, z] = at(k / count),
-          h = this.seen(x, z),
+        const i = first + k * step,
+          x = bed.getX(i),
+          z = bed.getZ(i),
+          h = bed.getY(i),
           s = nx ? z : x;
         for (let v = 0; v <= 4; v++) {
-          p.push(x, (h * v) / 4, z);
-          t.push(s, (h * v) / 4);
+          const y = (h * v) / 4;
+          p.push(x, y, z);
+          t.push(s + warp(s, y), y + warp(s + 2, y));
           nn.push(nx, 0.25, nz);
         }
         if (k < count)
@@ -487,11 +521,10 @@ export class Substrate {
           }
       }
     };
-    const e = 0.0004;
-    wall(120, (k) => [(k - 0.5) * L, W / 2 - e], 0, 1, false);
-    wall(120, (k) => [(k - 0.5) * L, -W / 2 + e], 0, -1, true);
-    wall(60, (k) => [L / 2 - e, (k - 0.5) * W], 1, 0, true);
-    wall(60, (k) => [-L / 2 + e, (k - 0.5) * W], -1, 0, false);
+    wall(NX, NZ * COLUMNS, 1, 0, 1, false);
+    wall(NX, 0, 1, 0, -1, true);
+    wall(NZ, NX, COLUMNS, 1, 0, true);
+    wall(NZ, 0, COLUMNS, -1, 0, false);
     if (this.skirt.index) {
       for (const [name, values] of [
         ["position", p],
@@ -513,13 +546,13 @@ export class Substrate {
     const g = this.grains;
     if (!g) return;
     const a = g.instanceMatrix.array as Float32Array;
-    if (!this.calmGrains.length) this.sow(g);
+    if (!this.sunk.length) this.sow(g);
     for (let i = 0; i < g.count; i++) {
       const o = i * 16,
         x = a[o + 12],
         z = a[o + 14];
       if (x < x0 || x > x1 || z < z0 || z > z1) continue;
-      a[o + 13] = this.top(this.calmGrains[i], x, z) + this.dent(x, z) + this.sunk[i];
+      a[o + 13] = this.seen(x, z) + this.sunk[i];
     }
     g.instanceMatrix.needsUpdate = true;
   }
@@ -533,15 +566,15 @@ export class Substrate {
       s = new Vector3(),
       v = new Vector3(),
       ax = new Vector3();
-    this.calmGrains = new Float32Array(g.count);
     this.sunk = new Float32Array(g.count);
     const size = this.ground.grain;
     for (let i = 0; i < g.count; i++) {
-      // Most grains near the front glass, where single granules can be made out.
-      const x = (hash(i, 1) - 0.5) * (L - 0.004),
+      // A denser scatter towards the front, leaving room for even the largest rotated grain.
+      const r = size * (0.6 + 0.8 * hash(i, 3)),
+        pad = r * 1.28,
+        x = (hash(i, 1) - 0.5) * (L - 2 * pad),
         f = hash(i, 2),
-        z = W / 2 - 0.002 - f * f * (W - 0.004) * 0.9;
-      const r = size * (0.6 + 0.8 * hash(i, 3));
+        z = W / 2 - pad - f * (0.55 + 0.45 * f) * (W - 2 * pad);
       ax.set(hash(i, 4) - 0.5, hash(i, 5) - 0.5, hash(i, 6) - 0.5).normalize();
       m.compose(
         v.set(x, 0, z),
@@ -549,8 +582,7 @@ export class Substrate {
         s.set(r, r * (0.75 + 0.3 * hash(i, 8)), r * (0.8 + 0.3 * hash(i, 9))),
       );
       g.setMatrixAt(i, m);
-      this.calmGrains[i] = this.still(x, z);
-      this.sunk[i] = r * 0.25;
+      this.sunk[i] = r * (hash(i, 10) * 0.48 - 0.15);
     }
   }
 

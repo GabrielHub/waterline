@@ -415,7 +415,7 @@ export async function buildLamp(
   dims: Dims,
   lib: Library,
   emitter: Material,
-): Promise<{ group: Group; y: number; halfL: number; halfW: number }> {
+): Promise<{ group: Group; y: number; halfL: number; halfW: number; bulbs: number }> {
   const g = new Group();
   const metal = await lib.surface(
     spec.style === "pendant-brass"
@@ -430,6 +430,8 @@ export async function buildLamp(
     y = dims.H + (pendant ? 0.2 : 0.085);
   if (pendant) {
     const n = Math.max(1, Math.round(dims.L / 0.42)),
+      span = dims.L * 0.92,
+      bulbRadius = 0.045,
       r = 0.085;
     const shade = new LatheGeometry(
       [
@@ -447,11 +449,11 @@ export async function buildLamp(
       56,
     );
     for (let i = 0; i < n; i++) {
-      const x = ((i + 0.5) / n - 0.5) * dims.L * 0.92;
+      const x = ((i + 0.5) / n - 0.5) * span;
       const m = new Mesh(boxUv(shade.clone()), metal);
       m.position.set(x, y, 0);
       (m.material as MeshStandardMaterial).side = 2;
-      const bulb = new Mesh(new CylinderGeometry(0.045, 0.045, 0.004, 32), emitter);
+      const bulb = new Mesh(new CylinderGeometry(bulbRadius, bulbRadius, 0.004, 32), emitter);
       bulb.position.set(x, y + 0.03, 0);
       const cord = new Mesh(
         new CylinderGeometry(0.0022, 0.0022, 1.6, 8),
@@ -460,7 +462,7 @@ export async function buildLamp(
       cord.position.set(x, y + 0.95, 0);
       g.add(m, bulb, cord);
     }
-    return { group: g, y: y + 0.028, halfL: dims.L * 0.45, halfW: 0.07 };
+    return { group: g, y: y + 0.028, halfL: span / 2, halfW: bulbRadius, bulbs: n };
   }
   const L = Math.min(dims.L * 0.92, 1.5),
     W = Math.min(0.13, dims.W * 0.4),
@@ -485,5 +487,5 @@ export async function buildLamp(
     leg.position.set(x + s * (dims.glass / 2 + 0.002), (y + dims.H - 0.028) / 2 + 0.006, 0);
     g.add(rail, rail2, leg);
   }
-  return { group: g, y, halfL: L / 2, halfW: W / 2 };
+  return { group: g, y, halfL: (L - 0.02) / 2, halfW: (W - 0.02) / 2, bulbs: 0 };
 }

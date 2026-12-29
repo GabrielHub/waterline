@@ -1,6 +1,22 @@
-import { BoxGeometry } from "three";
+import { BoxGeometry, Group, Mesh, MeshStandardMaterial, Texture } from "three";
 import { describe, expect, it } from "vite-plus/test";
-import { feetOf, sinkOf } from "./items";
+import { createShared } from "../gl/shared";
+import { feetOf, Items, sinkOf } from "./items";
+import { Library } from "./library";
+
+it("keeps the open spaces in a net in both the tank and its shadow", async () => {
+  const lib = new Library();
+  const map = new Texture();
+  const net = new MeshStandardMaterial({ map, transparent: true, depthWrite: false });
+  lib.model = async () => new Group().add(new Mesh(new BoxGeometry(), net));
+  lib.index = async () => new Map();
+  const items = new Items(lib, createShared());
+  await items.prepare("equipment/net");
+  const [{ main, shadow }] = items.parts;
+  expect(main).toMatchObject({ map, transparent: true, depthWrite: false });
+  expect(shadow?.defines.CUT).toBeTruthy();
+  expect(shadow?.uniforms.tMap.value).toBe(map);
+});
 
 /** A block 20 cm wide, 10 cm high and 12 cm deep whose underside is at y = -below. */
 const block = (below = 0) => {

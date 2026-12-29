@@ -78,7 +78,7 @@ export function perceive(sc: Scene, i: number, t: Traits): Percept {
       const end = grid.start[row + x1 + 1];
       for (let q = grid.start[row + x0]; q < end; q++) {
         const j = grid.items[q];
-        if (j === i) continue;
+        if (j === i || h.wait[j] > 0) continue;
         const dx = h.position[j * 3] - px;
         const dy = h.position[j * 3 + 1] - py;
         const dz = h.position[j * 3 + 2] - pz;

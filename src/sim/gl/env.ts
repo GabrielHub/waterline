@@ -19,13 +19,27 @@ export const AQ_ENV = /* glsl */ `
 uniform sampler2D uEnv;
 uniform vec4 uLampRect; // y above the tank floor, half length, half width, brightness
 uniform vec3 uLampTint;
+#ifndef AQ_LIGHT
+uniform float uBulbs;
+#endif
 vec3 aqEnv(vec3 d, float lod){ vec2 uv = vec2(atan(d.z, d.x) * .15915494 + .5, asin(clamp(d.y, -1., 1.)) * .31830989 + .5); return textureLod(uEnv, uv, lod).rgb; }
 /** Room plus the lamp panel above the tank, for a ray leaving p. */
 vec3 aqSky(vec3 p, vec3 d, float lod, float soft){
   vec3 c = aqEnv(d, lod);
   if (d.y > .02) {
-    float t = (uLampRect.x - p.y) / d.y; vec2 q = abs((p + d * t).xz) / uLampRect.yz;
-    float a = (1. - smoothstep(1. - soft, 1. + soft, q.x)) * (1. - smoothstep(1. - soft * 2., 1. + soft * 2., q.y));
+    float t = (uLampRect.x - p.y) / d.y;
+    vec2 hit = (p + d * t).xz;
+    float a;
+    if (uBulbs > 0.) {
+      // Reflect each pendant at its actual centre. No light comes from between bulbs.
+      float spacing = 2. * uLampRect.y / uBulbs;
+      float i = clamp(floor((hit.x + uLampRect.y) / spacing), 0., uBulbs - 1.);
+      hit.x -= (i + .5) * spacing - uLampRect.y;
+      a = 1. - smoothstep(1. - soft, 1. + soft, length(hit) / uLampRect.z);
+    } else {
+      vec2 q = abs(hit) / uLampRect.yz;
+      a = (1. - smoothstep(1. - soft, 1. + soft, q.x)) * (1. - smoothstep(1. - soft * 2., 1. + soft * 2., q.y));
+    }
     c += uLampTint * uLampRect.w * a * step(0., t);
   }
   return c;

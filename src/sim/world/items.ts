@@ -42,8 +42,10 @@ const SWAY = /* glsl */ `
   #endif
   aqP += ld * w; aqP.y -= dot(ld.xz, ld.xz) * w * 2.;
   vec3 q = aqP;
+  vec3 leafNormal = aqN;
   #ifdef USE_INSTANCING
   q = (instanceMatrix * vec4(q, 1.)).xyz;
+  leafNormal = im * (aqN / even);
   #endif
   vec3 to = q;
   // Leaves that reach the surface lie down along it instead of standing in the air.
@@ -51,41 +53,55 @@ const SWAY = /* glsl */ `
   if (uFloat < .5 && over > 0.) {
     vec2 dir = normalize(f.xz + vec2(cos(ph * 2.1), sin(ph * 1.7)) * .03 + 1e-5);
     to += vec3(dir.x * over * .92, -over + .002 * sin(uTime * 1.3 + ph * 4.), dir.y * over * .92);
+    // Turn the normal with the tip. An upright normal leaves a dark stripe on a flattened blade.
+    float along = dot(leafNormal.xz, dir);
+    vec3 flatTip = vec3(leafNormal.xz + dir * (leafNormal.y - along), -along).xzy;
+    leafNormal = mix(leafNormal, flatTip, smoothstep(0., .015, over));
   }
   // Leaves that reach the glass bend along its inside, so none is drawn in front of the cut face of the bed.
   vec2 past = max(abs(to.xz) - (uTank.xz - .008), 0.);
   to.xz -= sign(to.xz) * past * past / (past + .006);
   // What floats rides on the waves, and tips with them.
   if (uFloat > .5 && aPick.y < .5) {
-    vec4 wave = textureLod(uWaves, aqBase.xz / (2. * uTank.xz) + .5, 0.); to.y += wave.x;
+    vec4 wave = textureLod(uWaves, aqBase.xz / (2. * uTank.xz) + .5, 0.);
+    to.y += wave.x;
+    leafNormal.xz -= leafNormal.y * wave.yz;
   }
   #ifdef USE_INSTANCING
   aqP += transpose(im) * (to - q) / even;
+  aqN = transpose(im) * leafNormal;
   #else
   aqP += to - q;
+  aqN = leafNormal;
   #endif
 }
 `;
+const VARYINGS = "varying float vPick; varying float vAo; varying float vNear; varying vec3 vRest;";
 const SWAY_PARS =
-  "uniform float uSway; uniform float uBend; uniform float uFloat; uniform sampler2D uWaves; attribute vec3 aPick; varying float vPick; varying float vAo; varying float vNear;";
+  "uniform float uSway; uniform float uBend; uniform float uFloat; uniform sampler2D uWaves; attribute vec3 aPick; " +
+  VARYINGS;
 const DOWN = new Vector3(0, -1, 0);
 /** Seconds in which what has landed belongs to the eye: dust runs out, grains roll and the thing comes to rest. */
 const SETTLE = 0.6;
 /** Selected, and held by a hand in the air, where leaves do not lie down on the water. */
-const PICK = "vPick = aPick.x; vNear = aPick.z; vAo = aData.b;";
+const PICK = "vPick = aPick.x; vNear = aPick.z; vAo = aData.b; vRest = position;";
 /** What stands right before the lens while an animal is followed thins out. Film algae grows on what faces the light; the selected item gets a soft rim. */
 const LIVED_IN = /* glsl */ `
 // Leaves at the edge of the picture stay as a frame. Only the middle, where the animal is, has to be free.
 if (uVeil > 0. && aqIgn(gl_FragCoord.xy) > max(smoothstep(.72, 1., length(vToEye) / uVeil), smoothstep(.16, .5, length(vToEye.xy) / max(abs(vToEye.z), .001)))) discard;
 if (vNear > 0. && aqIgn(gl_FragCoord.xy) > smoothstep(.35, 1., length(vToEye) / vNear)) discard;
-float aqUp = clamp((mat3(uW2T) * (vec4(normal, 0.) * viewMatrix).xyz).y * .5 + .5, 0., 1.);
-float aqG = smoothstep(.95 - uAlgae * .8, 1.25 - uAlgae * .5, aqUp * .8 + aqNoise(vTank * 55.) * .5);
-diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(.5, .72, .3) + vec3(.012, .03, .004), aqG * step(.01, uAlgae));
-roughnessFactor = mix(roughnessFactor, .95, aqG * step(.01, uAlgae));
+// Keep the growth attached to each rock or leaf as it moves. Fade it out near the waterline.
+if (uAlgae > 0.) {
+  float aqUp = clamp((mat3(uW2T) * (vec4(nonPerturbedNormal, 0.) * viewMatrix).xyz).y * .5 + .5, 0., 1.);
+  float cover = aqUp * .8 + aqNoise(vRest * 42.) * .37 + aqNoise(vRest * 170.) * .13;
+  float film = smoothstep(.95 - uAlgae * .8, 1.25 - uAlgae * .5, cover)
+             * smoothstep(0., .18, uAlgae) * smoothstep(0., .012, uTank.y - vTank.y);
+  diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vec3(.5, .72, .3) + vec3(.012, .03, .004), film);
+  roughnessFactor = mix(roughnessFactor, .95, film);
+}
 totalEmissiveRadiance += vPick * (diffuseColor.rgb * .1 + (diffuseColor.rgb * 1.2 + vec3(.06, .15, .16)) * .6 * pow(1. - abs(dot(normalize(vToEye), nonPerturbedNormal)), 4.));
 `;
-const FRAG_PARS =
-  "uniform float uAlgae; varying float vPick; varying float vAo; varying float vNear;";
+const FRAG_PARS = "uniform float uAlgae; " + VARYINGS;
 
 /** Cables and hoses are modelled for one tank height. The part up to the rim stretches to the real one. */
 const CABLE_PARS = "uniform vec3 uCable; attribute vec2 aLift;";
@@ -312,11 +328,17 @@ export class Items {
         metalnessMap: base.metalnessMap,
         aoMap: base.aoMap ?? null,
         color: base.color,
+        emissive: base.emissive,
+        emissiveIntensity: base.emissiveIntensity,
         roughness: base.roughness,
         metalness: base.metalness,
         normalScale: base.normalScale,
         side: plant ? DoubleSide : base.side,
-        alphaTest: plant || base.alphaTest > 0 ? 0.42 : 0,
+        // The heater markings and the net are transparent between the printed lines and threads.
+        transparent: base.transparent,
+        depthWrite: base.depthWrite,
+        opacity: base.opacity,
+        alphaTest: plant ? 0.42 : base.alphaTest,
         specularIntensity: plant ? 0.35 : 0.45,
         name: base.name,
       });

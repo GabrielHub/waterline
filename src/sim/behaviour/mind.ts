@@ -523,7 +523,7 @@ function guard(sc: Scene, i: number, t: Traits): boolean {
   const { herd: h, rng } = sc;
   const k = i * 3;
   for (let j = 0; j < h.count; j++) {
-    if (j === i || h.mode[j] === Mode.cling) continue;
+    if (j === i || h.wait[j] > 0 || h.mode[j] === Mode.cling) continue;
     const other = sc.traits[h.stockIndex[j]];
     if (h.stockIndex[j] !== h.stockIndex[i] && (!other.territory || other.style !== t.style))
       continue;

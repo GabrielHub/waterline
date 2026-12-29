@@ -1,5 +1,4 @@
 import {
-  AdditiveBlending,
   BoxGeometry,
   BufferGeometry,
   Color,
@@ -17,6 +16,7 @@ import {
   Vector2,
   Vector3,
   type Material,
+  type Matrix4,
   type Texture,
 } from "three";
 import type { TankSpec } from "../../domain/types";
@@ -72,6 +72,7 @@ export class TankShell {
     env: Uniforms,
     scene: {
       tColor: { value: Texture | null };
+      tDepth: { value: Texture | null };
       tMirror: { value: Texture | null };
       uRes: { value: Vector2 };
     },
@@ -110,15 +111,18 @@ export class TankShell {
     face("right", W, water, [L / 2, water / 2, 0], [1, 0, 0], 0, Math.PI / 2);
     face("top", L, W, [0, water, 0], [0, 1, 0], -Math.PI / 2, 0);
 
-    // Reflections on the outside of the panes: two air-glass surfaces, so about twice the single Fresnel term.
+    // The inner face has a much weaker reflection where water meets glass.
     const reflect = this.own(
       new ShaderMaterial({
         uniforms: { ...shared, ...env, uTint: { value: spec.glass === "standard" ? 1.1 : 0.9 } },
-        vertexShader: `varying vec3 vP; varying vec3 vN; varying vec2 vQ; void main(){ vec4 w = modelMatrix * vec4(position, 1.); vP = w.xyz; vN = normalize(mat3(modelMatrix) * normal); vQ = uv; gl_Position = projectionMatrix * viewMatrix * w; }`,
-        fragmentShader: `${AQ_ENV} uniform float uTint; uniform float uTime; varying vec3 vP; varying vec3 vN; varying vec2 vQ;
-        void main(){ vec3 v = normalize(vP - cameraPosition); vec3 n = normalize(vN); float c = clamp(-dot(v, n), 0., 1.); float f = .04 + .96 * pow(1. - c, 5.); f = 2. * f / (1. + f);
-          vec3 r = aqEnv(reflect(v, n), 0.) ; gl_FragColor = vec4(min(r, vec3(6.)) * f * uTint * .8, 1.); }`,
-        blending: AdditiveBlending,
+        vertexShader: `varying vec3 vP; varying vec3 vN; void main(){ vec4 w = modelMatrix * vec4(position, 1.); vP = w.xyz; vN = normalize(mat3(modelMatrix) * normal); gl_Position = projectionMatrix * viewMatrix * w; }`,
+        fragmentShader: `${AQ_ENV} uniform float uTint; uniform vec4 uTank; varying vec3 vP; varying vec3 vN;
+        void main(){ vec3 v = normalize(vP - cameraPosition); vec3 n = normalize(vN); float c = clamp(-dot(v, n), 0., 1.);
+          float f = .04 * uTint + (1. - .04 * uTint) * pow(1. - c, 5.);
+          float inner = mix(.004, f, smoothstep(uTank.y - .001, uTank.y + .001, vP.y));
+          float total = f + (1. - f) * (1. - f) * inner / max(1. - f * inner, .0001);
+          vec3 r = aqEnv(reflect(v, n), .55);
+          gl_FragColor = vec4(min(r, vec3(6.)), total); }`,
         transparent: true,
         depthWrite: false,
       }),
@@ -254,34 +258,46 @@ export class TankShell {
         vec2 m = (.5 - abs(q - .5)) * 2. * uTank.xz; float climb = .0022 * (exp(-m.x / .0022) + exp(-m.y / .0022));
         vec4 p = modelMatrix * vec4(position + vec3(0., w.x + climb, 0.), 1.); vP = p.xyz;
         vec3 a = aqApparent(p.xyz, cameraPosition, vC, vPath); gl_Position = projectionMatrix * viewMatrix * vec4(a, 1.); vClip = gl_Position; }`;
+    const projection = { value: null as Matrix4 | null };
     this.surfaceTop = new Mesh(
       plane,
       this.own(
         new ShaderMaterial({
-          uniforms: { ...shared, ...env, tColor: scene.tColor, uRes: scene.uRes },
+          uniforms: {
+            ...shared,
+            ...env,
+            tColor: scene.tColor,
+            tDepth: scene.tDepth,
+            uRes: scene.uRes,
+            uProj: projection,
+          },
           vertexShader: waveVertex,
           fragmentShader: /* glsl */ `
-        ${AQ_COMMON} ${AQ_ENV} uniform sampler2D uWaves; uniform sampler2D tColor; uniform vec2 uRes; uniform vec3 uLamp; varying vec3 vP; varying vec2 vS;
-        vec2 proj(vec3 p){ vec4 c = projectionMatrixF * viewMatrix * vec4(p, 1.); return c.xy / c.w * .5 + .5; }
+        ${AQ_COMMON} ${AQ_ENV} uniform sampler2D uWaves; uniform sampler2D tColor; uniform sampler2D tDepth; uniform mat4 uProj; uniform vec2 uRes; varying vec3 vP; varying vec2 vS;
+        vec2 proj(vec3 p){ vec4 c = uProj * viewMatrix * vec4(p, 1.); return c.xy / c.w * .5 + .5; }
+        float eyeZ(vec2 uv){ return uProj[3][2] / (texture2D(tDepth, uv).r * 2. - 1. + uProj[2][2]); }
         void main(){ vec2 s = texture2D(uWaves, vS).yz; vec3 n = normalize(vec3(-s.x, 1., -s.y)); vec3 v = normalize(vP - cameraPosition);
           float c = clamp(-dot(v, n), 0., 1.); float f = .02 + .98 * pow(1. - c, 5.);
-          vec2 uv = gl_FragCoord.xy / uRes; float dep = min(uTank.y * .5, .14);
-          vec2 off = proj(vP + refract(v, n, 1. / AQ_IOR) * dep) - proj(vP + refract(v, vec3(0., 1., 0.), 1. / AQ_IOR) * dep);
-          vec3 below = texture2D(tColor, clamp(uv + off, .001, .999)).rgb;
+          // aqApparent places the submerged hit one water path beyond the interface.
+          // Recover that distance so floating leaves barely bend and the bed bends more.
+          vec2 uv = gl_FragCoord.xy / uRes;
+          float facing = max(-(mat3(viewMatrix) * v).z, .01);
+          float dep = clamp(eyeZ(uv) / facing - distance(vP, cameraPosition), 0., uTank.y * 1.5);
+          vec3 flatRay = refract(v, vec3(0., 1., 0.), 1. / AQ_IOR);
+          vec2 off = proj(vP + refract(v, n, 1. / AQ_IOR) * dep) - proj(vP + flatRay * dep);
+          vec2 margin = (.5 - abs(vS - .5)) * 2. * uTank.xz;
+          off *= smoothstep(0., .012, min(margin.x, margin.y));
+          vec2 sampleUv = clamp(uv + off, .001, .999);
+          // Reject foreground hits on the frame or lamp.
+          float behind = eyeZ(sampleUv) - facing * distance(vP, cameraPosition);
+          vec3 below = texture2D(tColor, mix(uv, sampleUv, smoothstep(0., .012, behind))).rgb;
           vec3 r = reflect(v, n); r.y = abs(r.y);
-          gl_FragColor = vec4(mix(below, aqSky(vP, r, 0., .12), f), 1.); }`.replace(
-            "projectionMatrixF",
-            "uProj",
-          ),
+          gl_FragColor = vec4(mix(below, aqSky(vP, r, .65, .16), f), 1.); }`,
         }),
       ),
     );
-    (this.surfaceTop.material as ShaderMaterial).uniforms.uProj = { value: null };
-    (this.surfaceTop.material as ShaderMaterial).fragmentShader =
-      `uniform mat4 uProj;\n${(this.surfaceTop.material as ShaderMaterial).fragmentShader}`;
     this.surfaceTop.onBeforeRender = (_r, _s, cam) => {
-      ((this.surfaceTop.material as ShaderMaterial).uniforms.uProj.value as unknown) =
-        cam.projectionMatrix;
+      projection.value = cam.projectionMatrix;
     };
     this.surfaceTop.position.y = water;
     this.surfaceTop.renderOrder = 5;
@@ -306,7 +322,11 @@ export class TankShell {
         void main(){ vec2 s = texture2D(uWaves, vS).yz; vec3 v = normalize(vP - vC); if (v.y < -.02) discard; vec3 n = normalize(vec3(s.x, -1., s.y));
           float ci = clamp(-dot(v, n), 0., 1.); float k = 1. - AQ_IOR * AQ_IOR * (1. - ci * ci); float f = 1.; vec3 sky = vec3(0.);
           if (k > 0.) { float ct = sqrt(k); float rs = (AQ_IOR * ci - ct) / (AQ_IOR * ci + ct), rp = (AQ_IOR * ct - ci) / (AQ_IOR * ct + ci); f = clamp(.5 * (rs*rs + rp*rp), 0., 1.); vec3 t = AQ_IOR * v + (AQ_IOR * ci - ct) * n; t.y = abs(t.y); sky = aqSky(vP, normalize(t), 1., .1); }
-          vec2 uv = gl_FragCoord.xy / uRes; vec2 off = vec2(s.x, s.y + abs(s.x) * .2) * vec2(.16, .3);
+          // Resolve the reflection in camera axes, including when looking through an end pane.
+          vec2 uv = gl_FragCoord.xy / uRes;
+          vec3 bend = reflect(v, n) - reflect(v, vec3(0., -1., 0.));
+          bend.y *= -1.;
+          vec2 off = (mat3(viewMatrix) * bend).xy * vec2(uRes.y / uRes.x, 1.) * .16;
           vec3 mir = uMirrorOn > .5 ? texture2D(tMirror, clamp(uv + off, .002, .998)).rgb : uAmbTop * .6;
           // The mirrored picture already holds the water of its whole path; only light from the air still has to cross it.
           sky = sky * exp(-(uAbsorb + uScatterDensity * .35) * vPath) + uScatter * (1. - exp(-uScatterDensity * vPath));
@@ -324,7 +344,7 @@ export class TankShell {
       new ShaderMaterial({
         uniforms: { ...env, uLamp: shared.uLamp },
         vertexShader: `varying vec2 vQ; void main(){ vQ = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`,
-        fragmentShader: `uniform vec3 uLamp; varying vec2 vQ; void main(){ float y = vQ.y; float b = exp(-pow((y - .62) / .14, 2.)); float d = exp(-pow((y - .28) / .16, 2.)); gl_FragColor = vec4(uLamp * .09 * b, d * .55 + b * .25); }`,
+        fragmentShader: `uniform vec3 uLamp; varying vec2 vQ; void main(){ vec2 t = (vQ.y - vec2(.62,.28)) / vec2(.14,.16); vec2 bands = exp(-t*t); gl_FragColor = vec4(uLamp * .09 * bands.x, dot(bands, vec2(.25,.55))); }`,
         transparent: true,
         blending: CustomBlending,
         blendSrc: OneFactor,

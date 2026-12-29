@@ -93,7 +93,7 @@ export class Post {
          c *= uExp * (1. - dot(q, q) * .42);
          c = mix(vec3(dot(c, vec3(.2126, .7152, .0722))), c, 1.06);
          vec3 t = tone(max(c, 0.)); vec3 lum = vec3(max(max(c.r, c.g), c.b)); t = mix(t, c / max(lum, 1e-4) * tone(lum), .35);
-         t = srgb(t); t += (hash(gl_FragCoord.xy + fract(uTime) * 91.7) - .5) * (1.6 / 255.);
+         t = srgb(t); t += (hash(gl_FragCoord.xy) - .5) * (1.6 / 255.);
          gl_FragColor = vec4(t, 1.); }`,
       {
         tI: { value: null },

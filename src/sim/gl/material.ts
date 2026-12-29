@@ -89,7 +89,16 @@ export function aquaMaterial<T extends MeshStandardMaterial | MeshPhysicalMateri
       )
       .replace(
         "#include <clearcoat_normal_fragment_begin>",
-        `${opts.surface ?? ""}\n#include <clearcoat_normal_fragment_begin>`,
+        `${opts.surface ?? ""}
+        // Broaden specular highlights where the normal map changes within a pixel.
+        // Three already accounts for changes of the underlying geometric normal.
+        #ifdef USE_NORMALMAP
+          vec3 aqDetail = normal - nonPerturbedNormal;
+          vec3 aqDx = dFdx(aqDetail), aqDy = dFdy(aqDetail);
+          float aqVariance = min(.08, .12 * (dot(aqDx, aqDx) + dot(aqDy, aqDy)));
+          roughnessFactor = sqrt(roughnessFactor * roughnessFactor + aqVariance);
+        #endif
+        #include <clearcoat_normal_fragment_begin>`,
       )
       .replace("#include <lights_fragment_begin>", "#AQ_LIGHTS");
     shader.fragmentShader = shader.fragmentShader.replace("#AQ_LIGHTS", () => aquaLights(opts));
@@ -140,8 +149,12 @@ directLight.visible = true;
 RE_Direct(directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight);
 ${
   o.translucency
-    ? `float aqBack = saturate(dot(-geometryNormal, directLight.direction)) + .35 * saturate(1. - abs(dot(geometryNormal, directLight.direction)));
-reflectedLight.directDiffuse += aqLampCol * aqBack * ${o.translucency.toFixed(3)} * diffuseColor.rgb * vec3(${tint}) * RECIPROCAL_PI;`
+    ? `// Thin tissue scatters light through to the shaded face, strongest towards the lamp.
+float aqCos = dot(normalize(AQF(nonPerturbedNormal)), directLight.direction);
+float aqForward = saturate(dot(-geometryViewDir, directLight.direction));
+float aqBack = saturate(-aqCos) + .28 * (1. - abs(aqCos));
+float aqWrap = .85 + .65 * aqForward * aqForward;
+reflectedLight.directDiffuse += aqLampCol * aqBack * aqWrap * ${o.translucency.toFixed(3)} * diffuseColor.rgb * vec3(${tint}) * RECIPROCAL_PI;`
     : ""
 }
 vec3 aqNt = normalize((vec4(geometryNormal, 0.) * viewMatrix).xyz);

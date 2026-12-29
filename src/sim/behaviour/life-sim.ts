@@ -38,7 +38,7 @@ function placesFor(stock: readonly StockEntry[]): number[] {
  * - `position` is the body axis midpoint for fish and the contact point under the body for everything
  *   with feet, matching the model origins. `forward` and `up` are unit vectors and always at right angles.
  * - `bend` is positive when the head swings to the animal's right (+z in the model frame). At 1 the
- *   body follows an arc of about 110 degrees.
+ *   head and tail point about 80 degrees apart.
  * - `phase` is the tail beat for fish and the step cycle for walkers. `amplitude` fades to almost 0 in a glide.
  * - `pectoral` is fin sculling for fish, busy claws or feeding arms for shrimp, crabs and crayfish.
  * - `velocity` is the true displacement over the last update, current included.
@@ -145,8 +145,6 @@ export class LifeSim {
     this.stock.forEach((e, n) => {
       const now = stock.findIndex((s) => s.species.id === e.species.id);
       for (let c = now < 0 ? 0 : places[now]; c < this.places[n]; c++) {
-        // Not let in yet, so there is nothing to lift out.
-        if (h.wait[at + c] > 0) h.lift[at + c] = Infinity;
         h.going[at + c] = 1;
         gone++;
       }
@@ -407,10 +405,12 @@ export class LifeSim {
     if (sc.food.length > 0) {
       sc.claims.fill(0);
       for (let i = 0; i < h.count; i++)
-        if (h.mood[i] === Mood.feeding && h.meal[i] >= 0 && h.meal[i] < MAX_FOOD)
+        if (h.wait[i] === 0 && h.mood[i] === Mood.feeding && h.meal[i] >= 0 && h.meal[i] < MAX_FOOD)
           sc.claims[h.meal[i]]++;
     }
     for (let i = 0; i < h.count; i++) {
+      // A fish still in the bag (or already lifted out) cannot swim, feed or splash.
+      if (h.wait[i] > 0) continue;
       const t = traits[h.stockIndex[i]];
       if ((sc.tick + i) % 4 === 0) this.feelCurrent(i, t, dt * 4);
       const p = perceive(sc, i, t);
@@ -421,7 +421,8 @@ export class LifeSim {
       else if (mode === Mode.ground) walk(h, i, t, f, rng, urgent, dt);
       else swim(h, i, t, f, rng, urgent, dt);
       contain(h, i, t, f, dt);
-      this.disturbSurface(i, t, dt);
+      // The hand already makes a single splash when the animal passes through.
+      if (h.lift[i] === 0) this.disturbSurface(i, t, dt);
     }
   }
 
@@ -536,8 +537,9 @@ export class LifeSim {
     const room = Math.min(max, Math.floor(out.length / 7), CAPACITY);
     let n = 0;
     for (let i = 0; i < h.count; i++) {
-      if (h.mode[i] === Mode.cling) continue;
+      if (h.mode[i] === Mode.cling || h.wait[i] > 0) continue;
       const k = i * 3;
+      if (h.position[k + 1] + h.lift[i] > this.scene.field.waterY) continue;
       const v = length3(h.velocity[k], h.velocity[k + 1], h.velocity[k + 2]);
       if (v < 0.01) continue;
       const f = v * h.size[i] * h.size[i];
@@ -553,7 +555,7 @@ export class LifeSim {
     for (let s = 0; s < n; s++) {
       const i = order[s];
       for (let a = 0; a < 3; a++) {
-        out[s * 7 + a] = h.position[i * 3 + a];
+        out[s * 7 + a] = h.position[i * 3 + a] + (a === 1 ? h.lift[i] : 0);
         out[s * 7 + 3 + a] = h.velocity[i * 3 + a];
       }
       out[s * 7 + 6] = h.size[i];

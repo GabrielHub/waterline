@@ -59,7 +59,8 @@ export function volumeMaterial(
         vec3 lo = vec3(-uTank.x, 0., -uTank.z), hi = vec3(uTank.x, uTank.y, uTank.z);
         vec3 inv = 1. / (d + vec3(1e-6)); vec3 t1 = max((lo - a) * inv, (hi - a) * inv);
         len = min(len, max(min(min(t1.x, t1.y), t1.z), 0.));
-        float dt = len / float(STEPS), rnd = aqIgn(gl_FragCoord.xy + fract(uTime * 7.) * 61.);
+        // No history buffer: keep the jitter fixed so still shafts and silt don't sparkle.
+        float dt = len / float(STEPS), rnd = aqIgn(gl_FragCoord.xy);
         float cosT = dot(d, normalize(vec3(uSlope.x, 1., uSlope.y)));
         float ph = .55 + .45 * cosT * cosT + .5 * pow(max(cosT, 0.), 6.);
         vec3 sum = vec3(0.), tr = vec3(1.);

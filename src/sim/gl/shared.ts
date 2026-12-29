@@ -51,6 +51,8 @@ export function createShared() {
     uLamp: { value: new Color(1, 1, 1) },
     /** Lamp footprint: half length, half width (m), softness, front bias. */
     uLampShape: { value: new Vector4(0.42, 0.14, 0.12, 0) },
+    /** Zero for a continuous strip, otherwise the number of pendant lights. */
+    uBulbs: { value: 0 },
     uCaustic: { value: black as Texture },
     uCausticDepths: { value: new Vector4(0.08, 0.18, 0.3, 0.42) },
     uCausticGain: { value: 1 },
@@ -149,6 +151,7 @@ export const AQ_LIGHT_FRAGMENT = /* glsl */ `
 #define AQ_LIGHT
 uniform vec3 uLamp;
 uniform vec4 uLampShape;
+uniform float uBulbs;
 uniform sampler2D uCaustic;
 uniform vec4 uCausticDepths;
 uniform float uCausticGain;
@@ -184,7 +187,10 @@ vec3 aqCaustics(vec2 uv, float depth){
   else if (depth < d.y) v = mix(aqCausticSlice(uv, 0), aqCausticSlice(uv, 1), (depth - d.x) / (d.y - d.x));
   else if (depth < d.z) v = mix(aqCausticSlice(uv, 1), aqCausticSlice(uv, 2), (depth - d.y) / (d.z - d.y));
   else v = mix(aqCausticSlice(uv, 2), aqCausticSlice(uv, 3), clamp((depth - d.z) / (d.w - d.z), 0., 1.));
-  return max(mix(vec3(1.), v, uCausticGain), 0.);
+  // A finite light source fills the dark troughs and limits even overlapping folds.
+  // Keep unit irradiance unchanged for flat water.
+  vec3 delta = v - 1.;
+  return 1. + uCausticGain * delta / (1. + 1.5 * abs(delta));
 }
 /** Lamp footprint on the surface; spreads out with depth. */
 float aqLampProfile(vec2 e, float depth){
@@ -192,6 +198,12 @@ float aqLampProfile(vec2 e, float depth){
   vec2 q = abs(e - vec2(0., uLampShape.w)) / s;
   float soft = uLampShape.z + depth * .8;
   vec2 f = 1. - smoothstep(1. - soft, 1. + soft + .35, q);
+  if (uBulbs > 0.) {
+    // Overlapping pools merge with depth. Keep the same mean power as the strip.
+    float spacing = 2. * uLampShape.x / uBulbs;
+    float spread = (uLampShape.y + .65 * depth) / spacing;
+    f.x *= 1. - .7 * exp(-5. * spread * spread) * cos(6.2831853 * (e.x + uLampShape.x) / spacing);
+  }
   return mix(.16, 1., f.x * f.y);
 }
 // Ordered so that the first 4, 6 or 10 points are balanced around the centre as well.
@@ -199,12 +211,15 @@ const vec2 AQ_POISSON[12] = vec2[12](vec2(-.84,-.074),vec2(-.203,.621),vec2(.185
 /** Soft shadow: penumbra widens with the distance to the caster because the lamp is a wide panel. */
 float aqShadow(vec2 uv, float y, float rnd){
   if (uShadowOn < .5) return 1.;
-  float a = rnd * 6.2831853; mat2 r = mat2(cos(a), sin(a), -sin(a), cos(a));
+  float a = rnd * .65; mat2 r = mat2(cos(a), sin(a), -sin(a), cos(a));
   vec2 perM = 1. / aqShadowSpan(); int taps = min(AQ_SHADOW_TAPS, uShadowTaps);
-  float bias = .004, blk = 0., n = 0.;
+  // Always search the centre. The ring alone can miss a narrow leaf or a fin entirely.
+  float bias = .0025, centre = textureLod(uShadowMap, uv, 0.).r;
+  float n = step(y + bias, centre), blk = centre * n;
   for (int i = 0; i < AQ_SHADOW_TAPS; i++) {
     if (i >= taps) break;
-    float h = textureLod(uShadowMap, uv + r * AQ_POISSON[i] * .022 * perM, 0.).r;
+    float reach = i < 4 ? .007 : .022;
+    float h = textureLod(uShadowMap, uv + r * AQ_POISSON[i] * reach * perM, 0.).r;
     if (h > y + bias) { blk += h; n += 1.; }
   }
   if (n < .5) return 1.;
@@ -222,8 +237,10 @@ float aqShadow(vec2 uv, float y, float rnd){
 /** How open the sky is above a point, from the blurred shadow map. */
 float aqOpenness(vec2 uv, float y){
   if (uShadowOn < .5) return 1.;
-  float a = textureLod(uShadowMap, uv, 5.).r, b = textureLod(uShadowMap, uv, 6.5).r;
-  return clamp(1. - smoothstep(0., .16, max(a - y, 0.)) * .45 - smoothstep(0., .25, max(b - y, 0.)) * .35, .15, 1.);
+  // Keep the contact and canopy footprints in metres across quality tiers and tank sizes.
+  float lod = max(0., log2(.012 / (uShadowTexel.x * aqShadowSpan().x)));
+  float a = textureLod(uShadowMap, uv, lod).r, b = textureLod(uShadowMap, uv, lod + 2.).r;
+  return 1. - smoothstep(.002, .065, a - y) * .4 - smoothstep(.006, .19, b - y) * .38;
 }
 vec3 aqLampAt(vec3 p, float rnd){
   float depth = max(uTank.y - p.y, 0.);
@@ -248,11 +265,15 @@ vec3 aqLampEven(vec3 p){
 }
 vec3 aqAmbientAt(vec3 p, vec3 n){
   float depth = max(uTank.y - p.y, 0.);
-  float open = aqOpenness(p.xz / aqShadowSpan() + .5, p.y);
+  float open = aqOpenness(aqShadowUv(p), p.y);
   vec3 up = uAmbTop * open * exp(-uAbsorb * depth);
-  float h = p.y / uTank.y;
-  vec3 bounce = uBounce * uLamp * .11 * open * mix(1., .25, h) * (.5 - .5 * n.y);
-  return mix(uAmbBottom, up, n.y * .5 + .5) + uAmbFront * (.35 + .65 * max(n.z, 0.)) + bounce;
+  // One diffuse bounce from the bed. The light has travelled down through the
+  // water and back up, and the substrate subtends less of the sky with height.
+  float h = clamp(p.y / uTank.y, 0., 1.);
+  vec3 bounce = uBounce * uLamp * exp(-uAbsorb * (uTank.y + p.y));
+  bounce *= .24 * open * mix(1., .18, h) * (.5 - .5 * n.y);
+  vec3 fill = uAmbFront * (.35 + .65 * max(n.z, 0.)) * mix(.55, 1., open);
+  return mix(uAmbBottom, up, n.y * .5 + .5) + fill + bounce;
 }
 /** Water between the eye and the point: absorption plus ambient haze. */
 vec3 aqThroughWater(vec3 c, float len){

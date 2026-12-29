@@ -110,6 +110,22 @@ const tapping = (seed: number) => {
 };
 
 describe("containment", () => {
+  it("clears the snout and tail when a rock approaches along the body axis", () => {
+    const world = openWorld();
+    for (const end of [-1, 1]) {
+      const life = start(world, [entry("cardinal", 1)]);
+      const radius = 0.02;
+      const centre = at(life.position, 0).map(
+        (p, a) => p + end * life.forward[a] * (radius + 0.45 * life.size[0]),
+      );
+      life.setWorld({ ...world, colliders: new Float32Array([...centre, radius]) });
+      const gap = at(life.position, 0).map(
+        (p, a) => p + end * life.forward[a] * 0.5 * life.size[0] - centre[a],
+      );
+      expect(Math.hypot(...gap)).toBeGreaterThan(radius - 1e-6);
+    }
+  });
+
   it("keeps every kind of animal inside the glass, the water and out of the rocks for ten minutes", () => {
     const world = plantedWorld();
     const stock = everyone.map(([id, n]) => entry(id, n));
@@ -683,6 +699,26 @@ describe("bookkeeping", () => {
       for (let s = 1; s < n; s++) expect(force(s - 1)).toBeGreaterThanOrEqual(force(s) - 1e-9);
     });
     expect(written).toBe(4);
+  });
+
+  it("makes wakes only at the visible positions of fish already in the water", () => {
+    const world = openWorld();
+    const life = start(world, []);
+    life.setStock([entry("danio", 12)], false);
+    const out = new Float32Array(7 * life.count);
+    let wakes = 0;
+    run(life, 1, daylight(), () => {
+      const n = life.wake(out, life.count);
+      for (let j = 0; j < n; j++) {
+        const i = life.size.indexOf(out[7 * j + 6]);
+        const y = out[7 * j + 1];
+        expect(life.wait[i]).toBe(0);
+        expect(y).toBeLessThanOrEqual(world.waterY);
+        expect(y).toBeCloseTo(life.position[3 * i + 1] + life.lift[i], 6);
+        wakes++;
+      }
+    });
+    expect(wakes).toBeGreaterThan(0);
   });
 });
 

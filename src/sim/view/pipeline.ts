@@ -76,6 +76,7 @@ type Wall = (typeof WALLS)[number];
 export class Pipeline {
   readonly post = new Post();
   readonly color = { value: null as Texture | null };
+  readonly depth = { value: null as Texture | null };
   readonly mirror = { value: null as Texture | null };
   readonly res = { value: new Vector2(1, 1) };
   readonly dye = { value: null as Texture | null };
@@ -141,6 +142,7 @@ export class Pipeline {
       magFilter: LinearFilter,
     });
     this.color.value = this.main.texture;
+    this.depth.value = depth;
     this.mirror.value = this.under.texture;
     shared.uShadowMap.value = this.shadow.texture;
     shared.uShadowTexel.value.set(1 / tier.shadow[0], 1 / tier.shadow[1]);

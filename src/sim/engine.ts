@@ -303,6 +303,7 @@ class Engine {
     this.envUniforms = {
       uEnv: { value: this.env.map.texture },
       uLampRect: { value: this.lampRect },
+      uBulbs: this.shared.uBulbs,
       uLampTint: this.lampTint,
     };
     this.items = new Items(this.lib, this.shared);
@@ -581,7 +582,12 @@ class Engine {
         d.tank,
         this.shared,
         this.envUniforms,
-        { tColor: this.pipe.color, tMirror: this.pipe.mirror, uRes: this.pipe.res },
+        {
+          tColor: this.pipe.color,
+          tDepth: this.pipe.depth,
+          tMirror: this.pipe.mirror,
+          uRes: this.pipe.res,
+        },
         frame,
         grid,
       );
@@ -645,6 +651,7 @@ class Engine {
       this.lamp = next.group;
       this.roomScene.add(next.group);
       this.lampRect.set(next.y, next.halfL, next.halfW, 1);
+      this.shared.uBulbs.value = next.bulbs;
       this.shared.uLampShape.value.set(next.halfL, Math.max(0.1, next.halfW + 0.06), 0.35, 0.01);
     }
     const sub = [
@@ -671,6 +678,7 @@ class Engine {
           this.tier.grains,
           this.tier.grit,
         );
+        const substrate = (await this.lib.materials()).get(sc.substrate.asset);
         await this.replace(
           next.parts.map(({ mesh }) => mesh),
           [],
@@ -685,6 +693,7 @@ class Engine {
           this.bed.dispose();
         }
         this.bed = next;
+        this.shared.uBounce.value.set(substrate?.swatch ?? "#756658");
         for (const p of next.parts) this.root.add(p.mesh);
         this.bedKey = JSON.stringify([...sub.slice(0, 3), ...sub.slice(4)]);
         this.items.floor = next.height;
@@ -914,7 +923,8 @@ class Engine {
       shadowTaps: 6,
       pane: true,
     });
-    const g = new PlaneGeometry(this.dims.L, this.dims.water),
+    // The apparent position through a pane and the water path are both solved per vertex.
+    const g = new PlaneGeometry(this.dims.L, this.dims.water, 32, 16),
       uv = g.getAttribute("uv");
     for (let i = 0; i < uv.count; i++)
       uv.setXY(i, uv.getX(i) * this.dims.L, uv.getY(i) * this.dims.water);
@@ -1963,8 +1973,9 @@ class Engine {
       });
     }
 
-    // Filter, bubbles, surface. Random pushes add up with the square root of their number, so the water is as lively at any frame rate.
-    const even = Math.sqrt(dt * 60);
+    // The jet makes a small, wandering upwelling near the outlet and drives slower currents
+    // across the tank. Continuous forces are integrated over time, unlike a tap or a popping bubble.
+    let current = 0;
     for (const j of this.jets) {
       flow.push({
         x: j.p.x + j.v.x * 0.05,
@@ -1977,26 +1988,18 @@ class Engine {
         grip: 0.9,
       });
       const depth = water - j.p.y,
-        k = Math.exp(-depth * 14) * this.motion,
-        sp = j.v.length();
-      for (let i = 0; i < 3; i++) {
-        const a = Math.random() * 0.13;
-        waves.splat(
-          j.p.x + (j.v.x / sp) * a + (Math.random() - 0.5) * 0.05,
-          j.p.z + (j.v.z / sp) * a + (Math.random() - 0.5) * 0.05,
-          0.007 + Math.random() * 0.013,
-          (Math.random() - 0.5) * 2.1 * k * sp * even,
-        );
-      }
-    }
-    // The whole surface keeps moving a little: circulating water, air and passing fish.
-    for (let n = dt * 34 + Math.random(); n >= 1; n--)
+        strength = Math.exp(-depth * 14) * j.v.length() * this.motion,
+        phase = this.time * 3.1 + j.p.x * 12,
+        travel = 0.22 + 0.065 * Math.sin(phase),
+        drift = 0.033 * Math.sin(phase * 1.73);
+      current = Math.hypot(current, strength);
       waves.splat(
-        (Math.random() - 0.5) * L,
-        (Math.random() - 0.5) * W,
-        0.018 + Math.random() * 0.03,
-        (Math.random() - 0.5) * 0.3 * this.motion,
+        j.p.x + j.v.x * travel + j.v.z * drift,
+        j.p.z + j.v.z * travel - j.v.x * drift,
+        j.r,
+        strength * (3.1 + 1.6 * Math.sin(phase * 2.3)) * dt,
       );
+    }
     this.bubbles.update(dt, water, flow, waves);
     this.dust.update(dt, L, water, W, flow);
     for (let i = this.inks.length - 1; i >= 0; i--) {
@@ -2041,7 +2044,7 @@ class Engine {
     } else flow.skip();
     this.words.step(dt, waves, this.motion < 1, (x, z) => this.hands.pass(x, z, 0.03, true));
     this.shell!.rim.value = 1 - this.words.presence;
-    waves.step(r, dt);
+    waves.step(r, dt, Math.min(1.35, current * 5));
     s.uFlow.value = flow.velocity.read.texture;
     s.uFlowOn.value = 1;
     if (bed) silt.step(r, dt, bed.stirred, bed.chart);
@@ -2164,7 +2167,6 @@ class Engine {
       .multiplyScalar(0.16)
       .add(this.tmp.copy(this.lampBase).multiplyScalar(power * 0.02));
     s.uAmbFront.value.copy(this.roomLight).multiplyScalar(0.4);
-    s.uBounce.value.setRGB(0.16, 0.13, 0.1);
     const hue = this.tmp.setRGB(
       0.55 + 0.25 * t,
       0.85 - 0.15 * t + 0.1 * g,
@@ -2175,7 +2177,7 @@ class Engine {
       .multiplyScalar(0.42 + 0.35 * n.cloud);
     s.uAlgae.value = n.algae;
     s.uSway.value = this.motion;
-    s.uCausticGain.value = 1 - 0.6 * n.cloud;
+    s.uCausticGain.value = this.motion * Math.exp(-s.uScatterDensity.value * this.dims.water);
     this.pipe.shafts = 1;
     this.pipe.post.exposure = e * this.rig.fade * this.rig.fade;
     this.roomScene.environmentIntensity = 0.75 * n.room;

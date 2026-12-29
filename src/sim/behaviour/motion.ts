@@ -142,7 +142,7 @@ function avoid(h: Herd, i: number, t: Traits, f: Field, flat: boolean): void {
     const q = (1 - off / clearance) * (1 - clamp((along - r) / reach, 0, 1));
     if (off < clearance * 0.12) {
       // Dead ahead: pass on the side the body already leans to.
-      const s2 = h.turn[i] < 0 || h.boldness[i] < 0.5 ? -1 : 1;
+      const s2 = Math.abs(h.turn[i]) > 0.05 ? Math.sign(h.turn[i]) : h.boldness[i] < 0.5 ? -1 : 1;
       ax = fz * s2;
       ay = 0;
       az = -fx * s2;
@@ -594,8 +594,12 @@ export function contain(h: Herd, i: number, t: Traits, f: Field, dt: number): vo
         const along = (dx * ux + dy * uy + dz * uz) / d;
         // Resting on a rock the belly faces it; passing under one, the back does.
         const tall = along > 0 ? belly : top;
-        const thick =
-          Math.sqrt(across * across * c * c + along * along * tall * tall) * (part ? 0.6 : 1);
+        // The outer probes sit 40% of a length from the centre. Include the
+        // last 10% when meeting a rock head-on, where both other projections vanish.
+        const end = Math.min(0, (dx * fx + dy * fy + dz * fz) * part) * ((0.1 * L) / d);
+        const thick = Math.sqrt(
+          (across * across * c * c + along * along * tall * tall) * (part ? 0.36 : 1) + end * end,
+        );
         const deep = r + thick - d;
         if (deep > worst) {
           worst = deep;
@@ -610,8 +614,9 @@ export function contain(h: Herd, i: number, t: Traits, f: Field, dt: number): vo
     }
     const pushed = Math.sqrt(mx * mx + my * my + mz * mz);
     if (pushed > 0) {
-      if (h.mode[i] === Mode.ground) {
-        // On the substrate the only way out of a rock is sideways.
+      if (h.mode[i] === Mode.ground && my < 0) {
+        // The floor blocks a downward correction. Slide sideways under an
+        // overhang, but let bottom dwellers rise to pass over a low rock.
         const level = length2(mx, mz);
         mx = level > 1e-6 ? (mx / level) * pushed : rx * pushed;
         mz = level > 1e-6 ? (mz / level) * pushed : rz * pushed;
