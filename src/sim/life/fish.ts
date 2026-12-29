@@ -2,6 +2,7 @@ import {
   BufferAttribute,
   BufferGeometry,
   Color,
+  CustomBlending,
   DoubleSide,
   Group,
   InstancedBufferAttribute,
@@ -10,7 +11,10 @@ import {
   InterleavedBufferAttribute,
   Matrix4,
   MeshPhysicalMaterial,
+  OneFactor,
+  ReverseSubtractEquation,
   Vector3,
+  ZeroFactor,
   type Material,
   type Mesh,
   type MeshStandardMaterial,
@@ -209,7 +213,14 @@ export class Animals {
           envMapIntensity: 1.6,
           specularIntensity: 0.9,
         });
-        if (!fins && !shoal.crawls) {
+        if (fins) {
+          // The HDR target has signed alpha. Reserve negative coverage for the
+          // lens so that cutout leaves and other translucent objects stay distinct.
+          mat.blending = CustomBlending;
+          mat.blendEquationAlpha = ReverseSubtractEquation;
+          mat.blendSrcAlpha = OneFactor;
+          mat.blendDstAlpha = ZeroFactor;
+        } else if (!shoal.crawls) {
           mat.iridescence = 0.3;
           mat.iridescenceIOR = 1.7;
           mat.iridescenceThicknessMinimum = 180;
