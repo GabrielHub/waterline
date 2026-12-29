@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
+import { spine } from "../life/spine.ts";
 import type { FixtureId } from "./fixtures.ts";
 import { SPECIES, daylight, entry, openWorld, plantedWorld } from "./fixtures.ts";
 import type { Environment, Food, StockEntry, World } from "./index.ts";
@@ -110,6 +111,43 @@ const tapping = (seed: number) => {
 };
 
 describe("containment", () => {
+  it("keeps bent snouts and sweeping tails clear of a rock pile and sloped gravel", () => {
+    const world = plantedWorld();
+    const life = start(world, [entry("corydoras", 6), entry("danio", 8)]);
+    const links = new Float32Array(12);
+    const env = daylight();
+    const rocks = world.colliders;
+    let gap = Infinity;
+    for (let frame = 0; frame < 30 * 20; frame++) {
+      life.update(1 / 30, env);
+      for (let i = 0; i < life.count; i++) {
+        const [x, y, z] = at(life.position, i);
+        const [fx, fy, fz] = at(life.forward, i);
+        const [ux, uy, uz] = at(life.up, i);
+        spine(links, 0, life.phase[i], life.amplitude[i], life.bend[i]);
+        for (let j = 0; j < links.length; j += 2) {
+          const along = links[j] * life.size[i],
+            across = links[j + 1] * life.size[i];
+          const px = x + along * fx + across * (fy * uz - fz * uy);
+          const py = y + along * fy + across * (fz * ux - fx * uz);
+          const pz = z + along * fz + across * (fx * uy - fy * ux);
+          gap = Math.min(
+            gap,
+            world.halfLength - Math.abs(px),
+            world.halfWidth - Math.abs(pz),
+            py - world.floor(px, pz),
+            world.waterY - py,
+          );
+          for (let r = 0; r < rocks.length; r += 4) {
+            const d = Math.hypot(px - rocks[r], py - rocks[r + 1], pz - rocks[r + 2]);
+            gap = Math.min(gap, d - rocks[r + 3]);
+          }
+        }
+      }
+    }
+    expect(gap).toBeGreaterThanOrEqual(0);
+  });
+
   it("clears the snout and tail when a rock approaches along the body axis", () => {
     const world = openWorld();
     for (const end of [-1, 1]) {
@@ -370,7 +408,7 @@ describe("company", () => {
         pairs++;
       }
     });
-    expect(close / pairs).toBeLessThan(0.01);
+    expect(close / pairs).toBeLessThan(0.001);
   });
 
   it("lets cichlids square up and chase without hanging on", () => {

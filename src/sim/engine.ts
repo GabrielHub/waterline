@@ -2,7 +2,6 @@ import {
   Color,
   Group,
   Mesh,
-  MeshBasicMaterial,
   MeshPhysicalMaterial,
   NoToneMapping,
   PerspectiveCamera,
@@ -30,6 +29,7 @@ import { Environment } from "./gl/env";
 import { aquaMaterial } from "./gl/material";
 import { target } from "./gl/quad";
 import { createShared, type Uniforms } from "./gl/shared";
+import { diffuser, placeLamp, prepareLamp } from "./gl/lamp";
 import { Animals, type Shoal } from "./life/fish";
 import { Rig, type Subject } from "./view/camera";
 import { Sight, type Ray } from "./view/interact";
@@ -143,7 +143,8 @@ class Engine {
   private room: Room;
   private stand: Group | null = null;
   private lamp: Group | null = null;
-  private emitter = new MeshBasicMaterial({ color: 0xffffff });
+  private emission = new Color();
+  private emitter = diffuser(this.lampRect, this.emission, this.shared);
   private shell: TankShell | null = null;
   private backdrop: Mesh | null = null;
   private life: LifeSim | null = null;
@@ -152,6 +153,7 @@ class Engine {
   private sight = new Sight();
   private roomScene = new Scene();
   private water = new Scene();
+  private panels = new Group();
   private root = new Group();
   private hands: Handling;
   /** The tank that is built now. Only changes to that one are shown as they happen. */
@@ -312,7 +314,8 @@ class Engine {
     this.animals = new Animals(this.lib, this.shared);
     this.room = new Room(this.lib, this.shared);
     this.root.matrixAutoUpdate = false;
-    this.water.add(this.root);
+    this.panels.visible = false;
+    this.water.add(this.root, this.panels);
     this.water.matrixWorldAutoUpdate = false;
     this.water.environmentIntensity = 0.5;
     this.roomScene.add(this.room.group);
@@ -550,6 +553,10 @@ class Engine {
 
   private async build(d: TankDesign) {
     this.fetch(d);
+    const area = this.tier.id === "high" || this.tier.id === "ultra";
+    if (area) await prepareLamp();
+    if (this.disposed) return;
+    this.panels.visible = area;
     const other = this.tankId !== d.id;
     this.tankId = d.id;
     if (other) this.holds = true;
@@ -643,7 +650,15 @@ class Engine {
         Math.min(0.12, 0.54 - this.dims.W / 2 - this.dims.glass),
       );
     }
-    if (this.changed("lamp", [sc.lamp.style, d.tank.lengthCm, d.tank.widthCm, d.tank.heightCm])) {
+    if (
+      this.changed("lamp", [
+        sc.lamp.style,
+        d.tank.lengthCm,
+        d.tank.widthCm,
+        d.tank.heightCm,
+        this.dims.water,
+      ])
+    ) {
       const next = await buildLamp(sc.lamp, this.dims, this.lib, this.emitter);
       await this.replace([next.group], [], this.roomScene);
       if (this.disposed) return;
@@ -651,6 +666,7 @@ class Engine {
       this.lamp = next.group;
       this.roomScene.add(next.group);
       this.lampRect.set(next.y, next.halfL, next.halfW, 1);
+      placeLamp(this.panels, this.shared.uLampPath.value, this.dims.water, next);
       this.shared.uBulbs.value = next.bulbs;
       this.shared.uLampShape.value.set(next.halfL, Math.max(0.1, next.halfW + 0.06), 0.35, 0.01);
     }
@@ -809,7 +825,8 @@ class Engine {
     }
     const alive = shown && this.motion === 1 && !this.paused && !document.hidden;
     if (alive && this.life?.takeOut(entries)) await this.wait(780);
-    await this.animals.set(shoals);
+    const profiles = await this.animals.set(shoals);
+    for (let i = 0; i < entries.length; i++) entries[i].profile = profiles[i];
     if (this.disposed) return;
     // Whoever the camera follows keeps its place in its group, so it can be found again in the new list.
     const l = this.life,
@@ -2143,7 +2160,7 @@ class Engine {
     else kelvinColour(sc.lamp.kelvin, this.lampBase);
     const power = (6 * n.lamp + 0.02) / e;
     s.uLamp.value.copy(this.lampBase).multiplyScalar(power);
-    this.emitter.color.copy(this.lampBase).multiplyScalar((3.4 * n.lamp * n.face) / e);
+    this.emission.copy(this.lampBase).multiplyScalar((3.4 * n.lamp * n.face) / e);
     this.lampRect.w = Math.min(60, 9 * n.lamp) / e;
     this.lampTint.value.copy(this.lampBase);
     this.room.day.value.copy(this.dayWhite).multiplyScalar(n.day * n.room);
@@ -2261,6 +2278,7 @@ class Engine {
     this.caustics.dispose();
     this.flow.dispose(this.r);
     this.env.dispose();
+    this.emitter.dispose();
     this.animals.clear();
     this.bed?.dispose();
     this.shell?.dispose();

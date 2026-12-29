@@ -16,6 +16,8 @@ export interface Tier {
   dispersion: boolean;
   shadow: [number, number];
   volumeSteps: number;
+  /** Neighbouring surfaces sampled for short-range occlusion and bounced colour. */
+  contactSamples: number;
   /** Volume resolution as a fraction of the frame. */
   volumeScale: number;
   /** Which panes show the reflection of the interior on their inside. "ends" leaves out the front pane. */
@@ -47,6 +49,7 @@ export const TIERS: Record<Tier["id"], Tier> = {
     dispersion: false,
     shadow: [512, 256],
     volumeSteps: 8,
+    contactSamples: 0,
     volumeScale: 0.33,
     mirrors: "ends",
     surfaceMirror: 0.33,
@@ -72,6 +75,7 @@ export const TIERS: Record<Tier["id"], Tier> = {
     dispersion: false,
     shadow: [1024, 512],
     volumeSteps: 14,
+    contactSamples: 0,
     volumeScale: 0.5,
     mirrors: "front",
     surfaceMirror: 0.5,
@@ -97,6 +101,7 @@ export const TIERS: Record<Tier["id"], Tier> = {
     dispersion: true,
     shadow: [2048, 1024],
     volumeSteps: 22,
+    contactSamples: 10,
     volumeScale: 0.5,
     mirrors: "front",
     surfaceMirror: 0.5,
@@ -122,6 +127,7 @@ export const TIERS: Record<Tier["id"], Tier> = {
     dispersion: true,
     shadow: [2048, 1024],
     volumeSteps: 32,
+    contactSamples: 16,
     volumeScale: 0.5,
     mirrors: "all",
     surfaceMirror: 0.75,

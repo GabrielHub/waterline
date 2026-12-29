@@ -1,5 +1,22 @@
 import { expect, it } from "vite-plus/test";
-import { spine } from "./spine";
+import { BufferGeometry, Float32BufferAttribute } from "three";
+import { measureFish, spine } from "./spine";
+
+it("includes the loaded model's tall fins, moving tail and protruding feelers", () => {
+  const fins = new BufferGeometry();
+  fins.setAttribute(
+    "position",
+    new Float32BufferAttribute([0, 0.46, 0, -0.5, -0.3, 0.02, 0.53, -0.05, 0], 3),
+  );
+  fins.setAttribute(
+    "aData",
+    new Float32BufferAttribute([0.5, 0, 0.2, 1, 1, 1, 0.4, 1, 0, 1, 1, 1], 4),
+  );
+  const profile = measureFish([fins], true);
+  expect(profile.height).toBeCloseTo(0.76);
+  expect(profile.side[5]).toBeGreaterThan(0.02);
+  expect(profile.ends[0]).toBeCloseTo(0.03);
+});
 
 it("keeps the lengths of individual links while the fish kicks through a tight turn", () => {
   const joints = new Float32Array(12);

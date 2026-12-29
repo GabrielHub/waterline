@@ -19,7 +19,7 @@ import { MeshoptSimplifier } from "three/examples/jsm/libs/meshopt_simplifier.mo
 import { aquaMaterial, shadowMaterial, type AquaMesh, type AquaOptions } from "../gl/material";
 import type { Shared } from "../gl/shared";
 import { meshes, type Folder, type Library } from "../world/library";
-import { spine } from "./spine";
+import { measureFish, spine, type FishProfile } from "./spine";
 
 const PARS = /* glsl */ `
 attribute vec4 iSwim; attribute vec4 iTint; varying vec4 vTint; varying float vPart;
@@ -160,12 +160,12 @@ export class Animals {
     this.shared = shared;
   }
 
-  async set(shoals: Shoal[]): Promise<void> {
+  async set(shoals: Shoal[]): Promise<(FishProfile | undefined)[]> {
     const models = await Promise.all(shoals.map((s) => this.lib.model(s.folder, s.asset)));
     await MeshoptSimplifier.ready;
     this.clear();
     let start = 0;
-    shoals.forEach((shoal, si) => {
+    const profiles = shoals.map((shoal, si) => {
       const model = models[si];
       const swim = new InstancedBufferAttribute(new Float32Array(shoal.count * 4), 4);
       const tint = new InstancedBufferAttribute(new Float32Array(shoal.count * 4), 4);
@@ -266,8 +266,14 @@ export class Animals {
         drop: shoal.drop,
       });
       start += shoal.count;
+      if (!joints || !all.length) return undefined;
+      return measureFish(
+        all.map((m) => m.geometry as BufferGeometry),
+        shoal.longFins,
+      );
     });
     this.setFar(false);
+    return profiles;
   }
 
   /** Swaps to the simple bodies for reflections and slower machines. */

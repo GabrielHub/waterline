@@ -51,6 +51,8 @@ export function createShared() {
     uLamp: { value: new Color(1, 1, 1) },
     /** Lamp footprint: half length, half width (m), softness, front bias. */
     uLampShape: { value: new Vector4(0.42, 0.14, 0.12, 0) },
+    /** Apparent height above water and distance to the reference swimming depth. */
+    uLampPath: { value: new Vector2(0.14, 0.44) },
     /** Zero for a continuous strip, otherwise the number of pendant lights. */
     uBulbs: { value: 0 },
     uCaustic: { value: black as Texture },
@@ -151,6 +153,7 @@ export const AQ_LIGHT_FRAGMENT = /* glsl */ `
 #define AQ_LIGHT
 uniform vec3 uLamp;
 uniform vec4 uLampShape;
+uniform vec2 uLampPath;
 uniform float uBulbs;
 uniform sampler2D uCaustic;
 uniform vec4 uCausticDepths;
@@ -251,21 +254,23 @@ vec3 aqLampAt(vec3 p, float rnd){
  * On an upright pane the light glances off from the whole width of the lamp, which blurs the bright lines. The samples
  * stay where they are: turned from pixel to pixel they would leave a woven pattern on a plain light background.
  */
-vec3 aqLampOnPane(vec3 p, float rnd){
+vec3 aqLampOnPane(vec3 p){
   float depth = max(uTank.y - p.y, 0.);
   vec2 uv = aqEntryUv(p), spread = (.006 + depth * .03) / uTank.xz;
   vec3 c = vec3(0.);
   for (int i = 0; i < 12; i++) c += aqCaustics(uv + AQ_POISSON[i] * spread, depth);
-  return uLamp * mix(vec3(1.), c / 12., .75) * aqShadow(aqShadowUv(p), p.y, rnd) * aqLampProfile(aqEntry(p), depth) * exp(-uAbsorb * depth);
+  // Resolve the wide penumbra on a smooth background without rotating the
+  // blocker search from pixel to pixel or imprinting the sampling pattern.
+  float shade = mix(aqOpenness(aqShadowUv(p), p.y), aqShadow(aqShadowUv(p), p.y, .5), .4);
+  return uLamp * mix(vec3(1.), c / 12., .75) * shade * aqLampProfile(aqEntry(p), depth) * exp(-uAbsorb * depth);
 }
 /** The lamp without ripples or shadows. */
 vec3 aqLampEven(vec3 p){
   float depth = max(uTank.y - p.y, 0.);
   return uLamp * aqLampProfile(aqEntry(p), depth) * exp(-uAbsorb * depth);
 }
-vec3 aqAmbientAt(vec3 p, vec3 n){
+vec3 aqAmbientAt(vec3 p, vec3 n, float open){
   float depth = max(uTank.y - p.y, 0.);
-  float open = aqOpenness(aqShadowUv(p), p.y);
   vec3 up = uAmbTop * open * exp(-uAbsorb * depth);
   // One diffuse bounce from the bed. The light has travelled down through the
   // water and back up, and the substrate subtends less of the sky with height.
@@ -274,6 +279,9 @@ vec3 aqAmbientAt(vec3 p, vec3 n){
   bounce *= .24 * open * mix(1., .18, h) * (.5 - .5 * n.y);
   vec3 fill = uAmbFront * (.35 + .65 * max(n.z, 0.)) * mix(.55, 1., open);
   return mix(uAmbBottom, up, n.y * .5 + .5) + fill + bounce;
+}
+vec3 aqAmbientAt(vec3 p, vec3 n){
+  return aqAmbientAt(p, n, aqOpenness(aqShadowUv(p), p.y));
 }
 /** Water between the eye and the point: absorption plus ambient haze. */
 vec3 aqThroughWater(vec3 c, float len){

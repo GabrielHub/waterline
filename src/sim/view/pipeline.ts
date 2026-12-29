@@ -201,6 +201,7 @@ export class Pipeline {
       silt,
       tier.volumeSteps,
       tier.siltSteps,
+      tier.contactSamples,
     );
     this.blend = new ShaderMaterial({
       uniforms: {
@@ -526,6 +527,8 @@ export class Pipeline {
     r.clear();
     (march.uRes.value as Vector2).set(this.volume.width, this.volume.height);
     march.tDepth.value = main.depthTexture;
+    march.tScene.value = main.texture;
+    march.uFocal.value = cam.projectionMatrix.elements[5] * 0.5;
     march.uDyeOn.value = this.dyeOn ? 1 : 0;
     march.uShaft.value = this.shafts;
     s.uClip.value = 1;

@@ -7,6 +7,7 @@ import {
   IcosahedronGeometry,
   InstancedMesh,
   LinearFilter,
+  LinearMipmapLinearFilter,
   Matrix4,
   Mesh,
   Quaternion,
@@ -14,6 +15,7 @@ import {
   Vector3,
   type Material,
 } from "three";
+import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import type { SceneSpec } from "../../domain/types";
 import { aquaMaterial, type AquaMesh, type AquaOptions } from "../gl/material";
 import type { Shared } from "../gl/shared";
@@ -78,6 +80,40 @@ function stirredOf(asset: string): Stirred {
 const BARE = 0.006;
 const COLUMNS = NX + 1;
 
+/** Grains move up and down with the bed, so their small contact shadows only need drawing once. */
+function contacts({ L, W }: Dims, radius: number) {
+  const scale = Math.min(3 / radius, 1024 / Math.max(L, W)),
+    width = Math.ceil(L * scale),
+    height = Math.ceil(W * scale),
+    cells = new Uint8Array(width * height),
+    texture = new DataTexture(cells, width, height, RedFormat);
+  texture.generateMipmaps = true;
+  texture.minFilter = LinearMipmapLinearFilter;
+  texture.magFilter = LinearFilter;
+  texture.needsUpdate = true;
+  return {
+    texture,
+    occupied(x: number, z: number) {
+      return (
+        cells[Math.floor((z / W + 0.5) * height) * width + Math.floor((x / L + 0.5) * width)] > 0
+      );
+    },
+    stamp(x: number, z: number, r: number) {
+      const u = (x / L + 0.5) * width - 0.5,
+        v = (z / W + 0.5) * height - 0.5,
+        reach = 1.55 * r * scale,
+        m = Math.min(width - 1, Math.floor(u + reach)),
+        n = Math.min(height - 1, Math.floor(v + reach));
+      for (let j = Math.max(0, Math.ceil(v - reach)); j <= n; j++)
+        for (let i = Math.max(0, Math.ceil(u - reach)); i <= m; i++) {
+          const d2 = ((u - i) ** 2 + (v - j) ** 2) / (reach * reach),
+            k = j * width + i;
+          if (d2 < 1) cells[k] = Math.max(cells[k], 255 * (1 - smooth(0.16, 1, d2)));
+        }
+    },
+  };
+}
+
 /** Each pebble samples a different small patch of the bed material. Keep the relief and colour together. */
 const GRAIN = /* glsl */ `
   vec2 patchUV = vec2(aqHash(vec2(float(gl_InstanceID), 3.)), aqHash(vec2(float(gl_InstanceID), 7.)));
@@ -103,6 +139,7 @@ export class Substrate {
   private skirt = new BufferGeometry();
   private sculpt = new Float32Array(SCULPT.x * SCULPT.z);
   grains: InstancedMesh | null = null;
+  private contacts?: ReturnType<typeof contacts>;
   /** Grains that hop and roll. */
   grit!: Grit;
   readonly stirred: Stirred;
@@ -140,7 +177,10 @@ export class Substrate {
     grains: number,
     loose = 0,
   ): Promise<Substrate> {
-    const mat = await lib.surface(spec.asset, [1, 1], true);
+    const mat = await lib.surface(spec.asset, [1, 1], true),
+      granular = /soil|gravel|aragonite/.test(spec.asset),
+      { grain } = groundOf(spec.asset),
+      contact = granular && grains > 0 ? contacts(dims, grain) : null;
     mat.metalness = 0;
     mat.metalnessMap = null;
     mat.clearcoat = 0;
@@ -155,7 +195,20 @@ export class Substrate {
         roughnessFactor = max(roughnessFactor, .48);
       `,
     };
-    aquaMaterial(mat, shared, o);
+    aquaMaterial(
+      mat,
+      shared,
+      contact
+        ? {
+            key: "bed-contact",
+            uniforms: { uGrainContact: { value: contact.texture } },
+            fragmentPars: "uniform sampler2D uGrainContact;",
+            surface:
+              o.surface +
+              "diffuseColor.rgb *= 1. - .33 * texture2D(uGrainContact, aqTankUv(vTank).xz).r;",
+          }
+        : o,
+    );
     const section = aquaMaterial(mat.clone(), shared, {
       ...o,
       key: "bed-section",
@@ -163,13 +216,11 @@ export class Substrate {
       surface: o.surface + "diffuseColor.rgb *= .72 + .28 * smoothstep(0., .028, vTank.y);",
     });
     const s = new Substrate(dims, spec, mat, section);
-    const granular = /soil|gravel|aragonite/.test(spec.asset),
-      { grain } = s.ground;
     {
-      const g = new IcosahedronGeometry(1, 0);
-      const p = g.getAttribute("position"),
-        normal = g.getAttribute("normal"),
-        uv = g.getAttribute("uv");
+      const shape = new IcosahedronGeometry(1, 0);
+      const p = shape.getAttribute("position"),
+        normal = shape.getAttribute("normal"),
+        uv = shape.getAttribute("uv");
       for (let i = 0; i < p.count; i++) {
         const k =
           0.86 +
@@ -177,12 +228,15 @@ export class Substrate {
         // Smooth the facets so the lamp doesn't break up into flecks.
         normal.setXYZ(i, p.getX(i), p.getY(i) / 0.9, p.getZ(i));
         p.setXYZ(i, p.getX(i) * k, p.getY(i) * k * 0.9, p.getZ(i) * k);
-        // UVs are in metres, as on the bed. A pebble is a single grain, not a tile full of grains.
-        uv.setXY(i, uv.getX(i) * grain * 1.5, uv.getY(i) * grain);
+        // A small continuous patch. The sphere's longitude seam would cut across each pebble.
+        uv.setXY(i, (p.getX(i) + p.getY(i) * 0.4) * grain * 0.24, p.getZ(i) * grain * 0.24);
       }
-      g.normalizeNormals();
+      shape.normalizeNormals();
+      const g = mergeVertices(shape);
+      shape.dispose();
       const gm = mat.clone();
-      gm.normalScale.multiplyScalar(0.25);
+      gm.normalScale.multiplyScalar(0.14);
+      gm.aoMapIntensity = 0.35;
       const go: AquaOptions = {
         key: "grain",
         deform: GRAIN,
@@ -190,7 +244,8 @@ export class Substrate {
         shadowTaps: 6,
       };
       aquaMaterial(gm, shared, go);
-      if (granular && grains > 0) {
+      if (contact) {
+        s.contacts = contact;
         const fit = Math.floor((dims.L * dims.W * 0.5) / (Math.PI * grain ** 2));
         s.grains = new InstancedMesh(g, gm, Math.min(grains, fit));
         s.grains.frustumCulled = false;
@@ -504,12 +559,14 @@ export class Substrate {
         const i = first + k * step,
           x = bed.getX(i),
           z = bed.getZ(i),
-          h = bed.getY(i),
-          s = nx ? z : x;
+          h = bed.getY(i);
         for (let v = 0; v <= 4; v++) {
-          const y = (h * v) / 4;
+          // Unfold the upper surface over the edge. A stone cut by the glass continues onto the side.
+          const y = (h * v) / 4,
+            a = x + nx * (h - y),
+            b = z + nz * (h - y);
           p.push(x, y, z);
-          t.push(s + warp(s, y), y + warp(s + 2, y));
+          t.push(a + warp(a, b), -b + warp(a + 2, b));
           nn.push(nx, 0.25, nz);
         }
         if (k < count)
@@ -571,10 +628,17 @@ export class Substrate {
     for (let i = 0; i < g.count; i++) {
       // A denser scatter towards the front, leaving room for even the largest rotated grain.
       const r = size * (0.6 + 0.8 * hash(i, 3)),
-        pad = r * 1.28,
-        x = (hash(i, 1) - 0.5) * (L - 2 * pad),
-        f = hash(i, 2),
+        pad = r * 1.28;
+      // Try a few empty spaces before accepting an overlap, even on very crowded beds.
+      let x = 0,
+        z = 0;
+      for (let attempt = 0; attempt < 4; attempt++) {
+        const f = hash(i, 2 + attempt * 10);
+        x = (hash(i, 1 + attempt * 10) - 0.5) * (L - 2 * pad);
         z = W / 2 - pad - f * (0.55 + 0.45 * f) * (W - 2 * pad);
+        if (!this.contacts!.occupied(x, z)) break;
+      }
+      this.contacts!.stamp(x, z, r);
       ax.set(hash(i, 4) - 0.5, hash(i, 5) - 0.5, hash(i, 6) - 0.5).normalize();
       m.compose(
         v.set(x, 0, z),
@@ -590,6 +654,7 @@ export class Substrate {
     this.geo.dispose();
     this.skirt.dispose();
     this.levels.dispose();
+    this.contacts?.texture.dispose();
     this.grit.mesh?.geometry.dispose();
     this.grit.mesh?.dispose();
     this.grains?.dispose();

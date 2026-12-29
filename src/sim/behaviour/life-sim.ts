@@ -252,7 +252,8 @@ export class LifeSim {
     sc.longest = 0;
     for (let i = 0; i < h.count; i++) {
       const t = sc.traits[h.stockIndex[i]];
-      h.size[i] = Math.min(t.length * h.build[i], longest, (0.85 * deepest) / (t.top + t.belly));
+      const height = Math.max(t.top + t.belly, t.profile?.height ?? 0);
+      h.size[i] = Math.min(t.length * h.build[i], longest, (0.85 * deepest) / height);
       sc.longest = Math.max(sc.longest, h.size[i]);
     }
   }
@@ -420,6 +421,14 @@ export class LifeSim {
       if (mode === Mode.cling) cling(h, i, t, f, rng, urgent, dt);
       else if (mode === Mode.ground) walk(h, i, t, f, rng, urgent, dt);
       else swim(h, i, t, f, rng, urgent, dt);
+      const contact = length3(p.contactX, p.contactY, p.contactZ);
+      if (contact > 0) {
+        // A crowded arrival must not launch a fish across the tank.
+        const amount = Math.min(1, (Math.max(0.02, t.burst * 0.8 - h.speed[i]) * dt) / contact);
+        h.position[i * 3] += p.contactX * amount;
+        h.position[i * 3 + 1] += p.contactY * amount;
+        h.position[i * 3 + 2] += p.contactZ * amount;
+      }
       contain(h, i, t, f, dt);
       // The hand already makes a single splash when the animal passes through.
       if (h.lift[i] === 0) this.disturbSurface(i, t, dt);

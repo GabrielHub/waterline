@@ -12,6 +12,10 @@ export interface Percept {
   sx: number;
   sy: number;
   sz: number;
+  /** Contact correction between actual bodies, in metres. */
+  contactX: number;
+  contactY: number;
+  contactZ: number;
   /** Mean heading of schoolmates. */
   ax: number;
   ay: number;
@@ -33,6 +37,9 @@ export const percept: Percept = {
   sx: 0,
   sy: 0,
   sz: 0,
+  contactX: 0,
+  contactY: 0,
+  contactZ: 0,
   ax: 0,
   ay: 0,
   az: 0,
@@ -61,6 +68,7 @@ export function perceive(sc: Scene, i: number, t: Traits): Percept {
   const reach = Math.min(0.4, Math.max(social, 0.5 * (L + sc.longest) + 0.02));
   const p = percept;
   p.sx = p.sy = p.sz = p.ax = p.ay = p.az = p.cx = p.cy = p.cz = 0;
+  p.contactX = p.contactY = p.contactZ = 0;
   p.mates = p.eaters = 0;
   p.nearest = p.alarmed = -1;
   let nearest = Infinity;
@@ -88,6 +96,8 @@ export function perceive(sc: Scene, i: number, t: Traits): Percept {
         const other = h.size[j];
         const same = h.stockIndex[j] === kind;
         const mood = h.mood[j];
+        if (!t.footed && h.lift[i] === 0 && h.lift[j] === 0 && d < 0.6 * (L + other))
+          separate(sc, i, j, dx, dy, dz);
 
         let room = 0.5 * (L + other) * (same ? t.spacing * 0.95 : 1);
         if (!same) {
@@ -133,6 +143,67 @@ export function perceive(sc: Scene, i: number, t: Traits): Percept {
     p.cz *= m;
   }
   return p;
+}
+
+/** Closest approach of the two body axes. Use a wider berth vertically for
+ * deep-bodied fish. The smaller swimmer yields more, and neither changes heading abruptly. */
+function separate(sc: Scene, i: number, j: number, x: number, y: number, z: number) {
+  const h = sc.herd;
+  const left = sc.traits[h.stockIndex[i]],
+    right = sc.traits[h.stockIndex[j]];
+  const attached = h.mode[i] === Mode.cling;
+  if (right.footed || (attached && h.mode[j] !== Mode.cling)) return;
+  const f = h.forward,
+    a = 3 * i,
+    b = 3 * j;
+  const L = h.size[i],
+    M = h.size[j];
+  const parallel = f[a] * f[b] + f[a + 1] * f[b + 1] + f[a + 2] * f[b + 2];
+  const da = f[a] * x + f[a + 1] * y + f[a + 2] * z;
+  const db = f[b] * x + f[b + 1] * y + f[b + 2] * z;
+  // Solve the closest pair on the infinite lines, then clamp to the trunks.
+  const s = Math.max(
+    -0.37 * L,
+    Math.min(0.37 * L, (da - parallel * db) / Math.max(1e-6, 1 - parallel * parallel)),
+  );
+  const t = Math.max(-0.37 * M, Math.min(0.37 * M, s * parallel - db));
+  const u = Math.max(-0.37 * L, Math.min(0.37 * L, t * parallel + da));
+  let nx = u * f[a] - t * f[b] - x,
+    ny = u * f[a + 1] - t * f[b + 1] - y,
+    nz = u * f[a + 2] - t * f[b + 2] - z;
+  if (h.mode[i] === Mode.ground && h.mode[j] === Mode.ground) ny = 0;
+  const up = h.up;
+  // Two attached grazers slide apart along the rock or pane, keeping their grip.
+  if (attached) {
+    const normal = nx * up[a] + ny * up[a + 1] + nz * up[a + 2];
+    nx -= normal * up[a];
+    ny -= normal * up[a + 1];
+    nz -= normal * up[a + 2];
+  }
+  const gap = length3(nx, ny, nz);
+  if (gap < 1e-6) {
+    // Use a common frame even when the swimmers face opposite ways.
+    const base = Math.min(a, b),
+      sign = i < j ? 1 : -1;
+    nx = sign * (f[base + 1] * up[base + 2] - f[base + 2] * up[base + 1]);
+    ny = sign * (f[base + 2] * up[base] - f[base] * up[base + 2]);
+    nz = sign * (f[base] * up[base + 1] - f[base + 1] * up[base]);
+  } else {
+    nx /= gap;
+    ny /= gap;
+    nz /= gap;
+  }
+  const va = Math.abs(up[a] * nx + up[a + 1] * ny + up[a + 2] * nz);
+  const vb = Math.abs(up[b] * nx + up[b + 1] * ny + up[b + 2] * nz);
+  const overlap =
+    L * Math.max(0.11, left.side, left.top * va) +
+    M * Math.max(0.11, right.side, right.top * vb) -
+    gap;
+  if (overlap <= 0) return;
+  const push = overlap * (!attached && h.mode[j] === Mode.cling ? 1 : M / (L + M));
+  percept.contactX += nx * push;
+  percept.contactY += ny * push;
+  percept.contactZ += nz * push;
 }
 
 /** Can this animal get at a piece of food where it is now? */

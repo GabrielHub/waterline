@@ -100,6 +100,20 @@ export function aquaMaterial<T extends MeshStandardMaterial | MeshPhysicalMateri
         #endif
         #include <clearcoat_normal_fragment_begin>`,
       )
+      .replace(
+        "#include <lights_fragment_maps>",
+        /* glsl */ `#include <lights_fragment_maps>
+        // The room is outside the glass. Its diffuse light cannot reach a pocket
+        // beneath the wood as easily as it reaches an exposed leaf or fish.
+        float aqOpen = aqOpenness(aqShadowUv(vTank), vTank.y);
+        vec3 aqTr = exp(-uAbsorb * max(uTank.y - vTank.y, 0.));
+        irradiance *= aqTr * mix(.18, .92, aqOpen);
+        irradiance += aqAmbientAt(vTank, aqNt, aqOpen);
+        #ifdef AQ_AO
+          irradiance *= AQ_AO;
+        #endif
+        radiance *= aqTr * mix(.42, 1., aqOpen);`,
+      )
       .replace("#include <lights_fragment_begin>", "#AQ_LIGHTS");
     shader.fragmentShader = shader.fragmentShader.replace("#AQ_LIGHTS", () => aquaLights(opts));
     shader.fragmentShader = shader.fragmentShader.replace(
@@ -138,15 +152,38 @@ if (material.iridescence > 0.) {
 #endif
 float dotNVms = saturate(dot(geometryNormal, geometryViewDir));
 material.dfg = textureLod(dfgLUT, vec2(material.roughness, dotNVms), 0.).rg;
-material.multiScatteringCompensation = vec3(1.);
+material.multiScatteringCompensation = 1. + material.specularColorBlended * (1. / max(dot(material.dfg, vec2(1.)), .01) - 1.);
 float aqRnd = aqIgn(gl_FragCoord.xy);
-vec3 aqLampCol = ${o.buried ? "aqLampEven(vTank)" : o.pane ? "aqLampOnPane(vTank, aqRnd)" : "aqLampAt(vTank, aqRnd)"};
+vec3 aqLampCol = ${o.buried ? "aqLampEven(vTank)" : o.pane ? "aqLampOnPane(vTank)" : "aqLampAt(vTank, aqRnd)"};
 vec3 aqL = normalize(vec3(uSlope.x, 1., uSlope.y));
 IncidentLight directLight;
 directLight.direction = normalize((viewMatrix * vec4(aqL, 0.)).xyz);
 directLight.color = aqLampCol;
 directLight.visible = true;
+#if NUM_RECT_AREA_LIGHTS > 0
+// Integrate the actual strip or pendants in tank space. The reflected view
+// shares the original lamp, even when the tank itself has been mirrored.
+vec3 aqPosition = (viewMatrix * vec4(vTank, 1.)).xyz;
+#ifdef USE_IRIDESCENCE
+  material.specularColorBlended = mix(material.specularColorBlended,
+    mix(material.iridescenceF0Dielectric, material.iridescenceF0Metallic, material.metalness), material.iridescence);
+#endif
+for (int i = 0; i < NUM_RECT_AREA_LIGHTS; i++) {
+  RectAreaLight panel = rectAreaLights[i];
+  panel.color *= aqLampCol;
+  RE_Direct_RectArea(panel, aqPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight);
+}
+#else
+// Approximate the finite source on smaller GPUs. Use the same reference
+// exposure as the panels, including the falloff towards the front glass.
+float aqDistance = uLampPath.x + max(0., uTank.y - vTank.y);
+float aqSpread = .12 * uLampShape.x;
+vec2 aqTilt = -vTank.xz * vec2(.24, 1.) / (aqDistance + uLampShape.xy);
+float aqFalloff = pow2((uLampPath.y + aqSpread) / (aqDistance + aqSpread));
+directLight.color *= clamp(aqFalloff / (1. + dot(aqTilt, aqTilt)), .45, 1.85);
+directLight.direction = mat3(viewMatrix) * normalize(vec3(aqTilt.x, 1., aqTilt.y));
 RE_Direct(directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight);
+#endif
 ${
   o.translucency
     ? `// Thin tissue scatters light through to the shaded face, strongest towards the lamp.
@@ -158,10 +195,7 @@ reflectedLight.directDiffuse += aqLampCol * aqBack * aqWrap * ${o.translucency.t
     : ""
 }
 vec3 aqNt = normalize((vec4(geometryNormal, 0.) * viewMatrix).xyz);
-vec3 irradiance = aqAmbientAt(vTank, aqNt);
-#ifdef AQ_AO
-irradiance *= AQ_AO;
-#endif
+vec3 irradiance = vec3(0.);
 vec3 radiance = vec3(0.);
 vec3 clearcoatRadiance = vec3(0.);
 `;

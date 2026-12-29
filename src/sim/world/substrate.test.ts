@@ -54,14 +54,25 @@ it("closes the bed against the glass and leaves every pebble inside it", async (
   bed.brush(0.12, dims.W / 2, "raise", 5, 2);
   const top = bed.surface.geometry.getAttribute("position"),
     side = bed.parts[1].mesh.geometry.getAttribute("position"),
+    topUV = bed.surface.geometry.getAttribute("uv"),
+    sideUV = bed.parts[1].mesh.geometry.getAttribute("uv"),
     v = new Vector3(),
-    wall = new Set<string>();
-  for (let i = 0; i < side.count; i++) wall.add(v.fromBufferAttribute(side, i).toArray().join());
+    wall = new Map<string, number>();
+  for (let i = 0; i < side.count; i++) wall.set(v.fromBufferAttribute(side, i).toArray().join(), i);
+  let seam = 0;
   for (let i = 0; i < top.count; i++) {
     v.fromBufferAttribute(top, i);
-    if (Math.abs(v.x) === dims.L / 2 || Math.abs(v.z) === dims.W / 2)
-      expect(wall.has(v.toArray().join())).toBe(true);
+    if (Math.abs(v.x) === dims.L / 2 || Math.abs(v.z) === dims.W / 2) {
+      const j = wall.get(v.toArray().join());
+      if (j === undefined) throw new Error("Gap along the glass");
+      seam = Math.max(
+        seam,
+        Math.abs(topUV.getX(i) - sideUV.getX(j)),
+        Math.abs(topUV.getY(i) - sideUV.getY(j)),
+      );
+    }
   }
+  expect(seam).toBeLessThan(1e-6);
   const grains = bed.grains!,
     p = grains.geometry.getAttribute("position"),
     m = new Matrix4();

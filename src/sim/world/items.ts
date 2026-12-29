@@ -18,6 +18,7 @@ import {
 import type { PlacedItem } from "../../domain/types";
 import type { Fixed } from "../api";
 import { cast, type Hit } from "./cast";
+import { collisionSpheres } from "./collision";
 import { isAway, shift, type Journey } from "./falling";
 import { aquaMaterial, shadowMaterial, type AquaMesh, type AquaOptions } from "../gl/material";
 import type { Shared } from "../gl/shared";
@@ -40,6 +41,10 @@ const SWAY = /* glsl */ `
   #else
   vec3 ld = d;
   #endif
+  // The authored flex increases along each blade. Lean the normal with that displacement.
+  float arc = max(.025, length(position));
+  vec2 lean = ld.xz * (2. * w / arc);
+  aqN.y -= dot(aqN.xz, lean) * min(1., .55 / max(length(lean), .001));
   aqP += ld * w; aqP.y -= dot(ld.xz, ld.xz) * w * 2.;
   vec3 q = aqP;
   vec3 leafNormal = aqN;
@@ -49,14 +54,20 @@ const SWAY = /* glsl */ `
   #endif
   vec3 to = q;
   // Leaves that reach the surface lie down along it instead of standing in the air.
-  float over = (q.y - (uTank.y - .003 - .012 * aData.g)) * (1. - aPick.y);
-  if (uFloat < .5 && over > 0.) {
+  // Ease the last part of an upright blade round a quarter circle rather than folding at a sharp corner.
+  float radius = .018;
+  float over = q.y - (uTank.y - .003 - .012 * aData.g - radius);
+  if (uFloat < .5 && over > 0. && aPick.y < 1.) {
     vec2 dir = normalize(f.xz + vec2(cos(ph * 2.1), sin(ph * 1.7)) * .03 + 1e-5);
-    to += vec3(dir.x * over * .92, -over + .002 * sin(uTime * 1.3 + ph * 4.), dir.y * over * .92);
-    // Turn the normal with the tip. An upright normal leaves a dark stripe on a flattened blade.
+    float angle = min(over / radius, 1.5707963);
+    float c = cos(angle), s = sin(angle);
+    float outwards = radius * (1. - c) + max(0., over - radius * 1.5707963);
+    float lift = radius * s - over + .002 * (1. - c) * sin(uTime * 1.3 + ph * 4.);
+    to += vec3(dir.x * outwards, lift, dir.y * outwards) * (1. - aPick.y);
     float along = dot(leafNormal.xz, dir);
-    vec3 flatTip = vec3(leafNormal.xz + dir * (leafNormal.y - along), -along).xzy;
-    leafNormal = mix(leafNormal, flatTip, smoothstep(0., .015, over));
+    vec2 across = leafNormal.xz + dir * (s * leafNormal.y + (c - 1.) * along);
+    vec3 bent = vec3(across.x, c * leafNormal.y - s * along, across.y);
+    leafNormal = mix(bent, leafNormal, aPick.y);
   }
   // Leaves that reach the glass bend along its inside, so none is drawn in front of the cut face of the bed.
   vec2 past = max(abs(to.xz) - (uTank.xz - .008), 0.);
@@ -103,6 +114,29 @@ totalEmissiveRadiance += vPick * (diffuseColor.rgb * .1 + (diffuseColor.rgb * 1.
 `;
 const FRAG_PARS = "uniform float uAlgae; " + VARYINGS;
 
+/** The green animation channel is constant on each leaf. Use it for slight pigment variation too. */
+const LEAF = /* glsl */ `
+  float maturity = vLeaf.x - .5;
+  vec3 pigment = vec3(1.) + vec3(.38, .17, -.08) * maturity;
+  diffuseColor.rgb *= pigment * (.74 + .26 * vAo) * (.92 + .18 * vLeaf.y);
+  roughnessFactor = clamp(roughnessFactor + .04 - maturity * .08, .38, 1.);
+`;
+
+/** Preserve the baked grain along the branches. Mineral flecks fade once smaller than a pixel. */
+const NATURAL = /* glsl */ `
+  #ifdef USE_MAP
+    vec3 localMean = texture2D(map, vMapUv, 1.6).rgb * diffuse;
+    vec3 grain = clamp((diffuseColor.rgb - localMean) / max(localMean, vec3(.025)), -.42, .42);
+    diffuseColor.rgb *= vec3(1.) + grain * mix(.24, .56, uTimber);
+  #endif
+  float footprint = max(length(dFdx(vRest)), length(dFdy(vRest)));
+  float resolved = 1. - smoothstep(.00065, .0024, footprint);
+  float flecks = (aqNoise(vRest * 530.) - .5) * resolved;
+  float patina = aqNoise(vRest * 84.) - .5;
+  diffuseColor.rgb *= 1. + .14 * patina + flecks * mix(.42, .13, uTimber);
+  roughnessFactor = clamp(roughnessFactor - .13 * flecks + .09 * patina, .12, 1.);
+`;
+
 /** Cables and hoses are modelled for one tank height. The part up to the rim stretches to the real one. */
 const CABLE_PARS = "uniform vec3 uCable; attribute vec2 aLift;";
 const CABLE = /* glsl */ `
@@ -120,10 +154,12 @@ function rootOf(g: BufferGeometry, wall: number): number {
 
 /** Where a model touches level ground at scale 1, m: its outermost points all round, and how far it already reaches below. */
 export interface Feet {
-  points: readonly (readonly [x: number, z: number])[];
+  points: readonly (readonly [x: number, z: number, depth?: number])[];
   below: number;
 }
 const DIRECTIONS = 12;
+const sector = (x: number, z: number) =>
+  Math.floor((Math.atan2(z, x) / (2 * Math.PI) + 0.5) * DIRECTIONS) % DIRECTIONS;
 /** A piece on a steep or sculpted bed goes in no deeper than this share of its height. */
 const MOST_SUNK = 0.3;
 
@@ -138,7 +174,7 @@ export function feetOf(shapes: readonly BufferGeometry[]): Feet {
   }
   const line = Math.max(0, low) + (high - low) * 0.05,
     far = new Array<number>(DIRECTIONS).fill(-1),
-    points = new Array<[number, number] | null>(DIRECTIONS).fill(null);
+    points = new Array<[number, number, number] | null>(DIRECTIONS).fill(null);
   for (const g of shapes) {
     const p = g.getAttribute("position");
     for (let i = 0; i < p.count; i++) {
@@ -146,10 +182,24 @@ export function feetOf(shapes: readonly BufferGeometry[]): Feet {
       const x = p.getX(i),
         z = p.getZ(i),
         d = Math.hypot(x, z),
-        side = Math.floor((Math.atan2(z, x) / (2 * Math.PI) + 0.5) * DIRECTIONS) % DIRECTIONS;
+        side = sector(x, z);
       if (d <= far[side]) continue;
       far[side] = d;
-      points[side] = [x, z];
+      points[side] = [x, z, 0];
+    }
+  }
+  // In a group of stones the deepest part is often in the middle. Measure how far
+  // each outer foot reaches into the bed so a small stone downhill cannot hover.
+  for (const g of shapes) {
+    const p = g.getAttribute("position");
+    for (let i = 0; i < p.count; i++) {
+      if (p.getY(i) >= 0) continue;
+      const x = p.getX(i),
+        z = p.getZ(i),
+        side = sector(x, z);
+      if (Math.hypot(x, z) < far[side] * 0.5) continue;
+      const foot = points[side]!;
+      foot[2] = Math.max(foot[2], -p.getY(i));
     }
   }
   return { points: points.filter((p) => p !== null), below: Math.max(0, -low) };
@@ -165,9 +215,12 @@ export function sinkOf(
     sin = Math.sin(at.rotY) * at.scale,
     bed = floor(at.x, at.z);
   let lowest = bed;
-  for (const [x, z] of points)
-    lowest = Math.min(lowest, floor(at.x + x * cos + z * sin, at.z - x * sin + z * cos));
-  return Math.max(0, Math.min(bed - lowest - below * at.scale, at.height * MOST_SUNK));
+  for (const [x, z, depth = below] of points)
+    lowest = Math.min(
+      lowest,
+      floor(at.x + x * cos + z * sin, at.z - x * sin + z * cos) + depth * at.scale,
+    );
+  return Math.min(bed - lowest, at.height * MOST_SUNK);
 }
 
 type Detail = "near" | "far" | "both";
@@ -319,19 +372,21 @@ export class Items {
       const base = (
         Array.isArray(src.material) ? src.material[0] : src.material
       ) as MeshStandardMaterial;
-      const plant = kind === "plant";
+      const plant = kind === "plant",
+        category = this.entries.get(`${kind}/${asset}`)?.category,
+        natural = kind === "hardscape" && (category === "rock" || category === "wood");
       const glass = !plant && base instanceof MeshPhysicalMaterial && base.transmission > 0;
       const mat = new MeshPhysicalMaterial({
         map: base.map,
         normalMap: base.normalMap,
         roughnessMap: base.roughnessMap,
-        metalnessMap: base.metalnessMap,
+        metalnessMap: plant || natural ? null : base.metalnessMap,
         aoMap: base.aoMap ?? null,
         color: base.color,
         emissive: base.emissive,
         emissiveIntensity: base.emissiveIntensity,
         roughness: base.roughness,
-        metalness: base.metalness,
+        metalness: plant || natural ? 0 : base.metalness,
         normalScale: base.normalScale,
         side: plant ? DoubleSide : base.side,
         // The heater markings and the net are transparent between the printed lines and threads.
@@ -339,10 +394,17 @@ export class Items {
         depthWrite: base.depthWrite,
         opacity: base.opacity,
         alphaTest: plant ? 0.42 : base.alphaTest,
-        specularIntensity: plant ? 0.35 : 0.45,
+        specularIntensity: plant ? 0.17 : natural ? 0.22 : 0.45,
         name: base.name,
       });
-      if (plant) mat.alphaToCoverage = true;
+      if (plant || natural) {
+        // Preserve veins and fibres viewed at a grazing angle. The ORM maps share one texture.
+        const samples = Math.max(1, Math.min(4, this.lib.anisotropy));
+        for (const t of [mat.map, mat.normalMap, mat.roughnessMap, mat.aoMap])
+          if (t) t.anisotropy = samples;
+        if (plant) mat.alphaToCoverage = true;
+        if (plant || category === "wood") mat.normalScale.multiplyScalar(1.16);
+      }
       if (glass) {
         mat.transparent = true;
         mat.opacity = 0.22;
@@ -367,15 +429,22 @@ export class Items {
       const lift = cable ? new InstancedBufferAttribute(new Float32Array(capacity * 2), 2) : null;
       if (lift) geo.setAttribute("aLift", lift);
       const opts: AquaOptions = {
-        key: plant ? "plant" : cable ? "cable" : "object",
-        vertexPars: cable ? `${SWAY_PARS} ${CABLE_PARS}` : SWAY_PARS,
-        deform: plant ? `${SWAY}${PICK}` : cable ? `${CABLE}${PICK}` : PICK,
-        fragmentPars: `${FRAG_PARS}\n${plant ? "#define AQ_AO (.35 + .65 * vAo)" : ""}`,
-        surface: plant ? `${LIVED_IN} diffuseColor.rgb *= .75 + .25 * vAo;` : LIVED_IN,
+        key: plant ? "plant" : natural ? "hardscape" : cable ? "cable" : "object",
+        vertexPars: SWAY_PARS + (plant ? "varying vec2 vLeaf;" : cable ? CABLE_PARS : ""),
+        deform: (plant ? SWAY + "vLeaf = aData.gr;" : cable ? CABLE : "") + PICK,
+        fragmentPars:
+          FRAG_PARS +
+          (plant
+            ? "varying vec2 vLeaf;\n#define AQ_AO (.35 + .65 * vAo)"
+            : natural
+              ? "uniform float uTimber;"
+              : ""),
+        surface: (plant ? LEAF : natural ? NATURAL : "") + LIVED_IN,
         translucency: plant ? 0.85 : 0,
         uniforms: {
           uCable: { value: new Vector3(cable ? rootOf(geo, wall) : 0, mount?.rimY ?? 1, wall) },
           uBend: { value: stiff },
+          uTimber: { value: category === "wood" ? 1 : 0 },
           uFloat: { value: this.entries.get(`${kind}/${asset}`)?.kind === "floating" ? 1 : 0 },
         },
       };
@@ -751,11 +820,18 @@ export class Items {
           v.set(0, y / i.scale, 0).applyMatrix4(m);
           plants.push(v.x, v.y, v.z, r);
         }
-      } else
-        for (const c of e?.colliders ?? []) {
+      } else if (e) {
+        // The lamp and lid rest above the water. Their broad bounds can extend below it.
+        if (e.mount?.type === "rim-rest" || e.mount?.type === "suspended") continue;
+        const batch = this.seats.get(i.id)?.batch;
+        const spheres = batch ? collisionSpheres(e, batch.sources) : (e.colliders ?? []);
+        // Mounted equipment shrinks to fit a shallow tank.
+        const scale = m.getMaxScaleOnAxis();
+        for (const c of spheres) {
           v.set(c[0], c[1], c[2]).applyMatrix4(m);
-          solid.push(v.x, v.y, v.z, c[3] * i.scale);
+          solid.push(v.x, v.y, v.z, c[3] * scale);
         }
+      }
     }
     return { solid: new Float32Array(solid), plants: new Float32Array(plants) };
   }

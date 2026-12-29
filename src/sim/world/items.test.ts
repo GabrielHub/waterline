@@ -59,6 +59,14 @@ describe("a stone on the bed", () => {
     expect(sinkOf(block(0.03), at, slope)).toBe(0);
   });
 
+  it("does not leave the downhill stone hovering when another has a deeper base", () => {
+    const uphill = new BoxGeometry(0.06, 0.06, 0.06).translate(0, 0.02, -0.04),
+      downhill = new BoxGeometry(0.03, 0.03, 0.03).translate(0, 0.014, 0.07);
+    const sunk = sinkOf(feetOf([uphill, downhill]), at, slope);
+    const front = slope(0, 0) - sunk - 0.001;
+    expect(front).toBeCloseTo(slope(0, 0.085), 5);
+  });
+
   it("never disappears in a steep bed", () => {
     expect(sinkOf(block(), at, (_x, z) => 0.3 - z * 4)).toBeCloseTo(0.03, 5);
   });
