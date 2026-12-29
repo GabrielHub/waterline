@@ -1,0 +1,70 @@
+{
+ "file": "articles-water",
+ "ids": [
+  "cloudy-water",
+  "topping-up-and-evaporation"
+ ],
+ "hashes": {
+  "cloudy-water": "06bbe42b0a46",
+  "topping-up-and-evaporation": "75eda624a3f4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "cloudy-water",
+  "topping-up-and-evaporation"
+ ],
+ "corrections": [
+  {
+   "id": "cloudy-water",
+   "path": "keyFacts.2.value",
+   "current": "\"15 to 30 minutes\"",
+   "proposed": "\"15 to 30 minutes for Seachem Equilibrium, longer for some other products\"",
+   "reason": "The stated clearing time is specific to Equilibrium. Other mineral and buffer products can produce longer-lasting precipitates.",
+   "sourceUrl": "https://www.seachem.com/equilibrium.php",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cloudy-water",
+   "path": "sections.2.body",
+   "current": "\"New sand and gravel carry fine dust. Rinse inert substrates in a bucket until the water runs nearly clear. Do not rinse planted-tank soils, because they fall apart.\\n\\nTo fill without stirring it up, pour onto a plate, a plastic bag or bubble wrap laid on the substrate. If the tank is already cloudy, pack fine filter floss into the filter and change it daily. Most dust is gone in one to three days. A clarifier product clumps the particles so the filter can catch them. Follow the label, use it once, and add air while it works.\\n\\nHaze after a water change can also be tiny air bubbles from cold, pressurised tap water. They cling to glass and plants and vanish in a few hours. If fish are covered in bubbles or their eyes bulge, aerate strongly at once, because gas-loaded water can injure them.\"",
+   "proposed": "\"New sand and gravel carry fine dust. Rinse inert substrates in a bucket until the water runs nearly clear. Follow the instructions for planted-tank soils. Some crumble when rinsed, while others need a gentle rinse.\\n\\nTo fill without stirring it up, pour onto a plate, a plastic bag or bubble wrap laid on the substrate. If the tank is already cloudy, pack fine filter floss into the filter and change it daily. Most dust is gone in one to three days. A clarifier product clumps the particles so the filter can catch them. Follow the label, use it once, and add air while it works.\\n\\nHaze after a water change can also be tiny air bubbles from cold, pressurised tap water. They cling to glass and plants and vanish in a few hours. If fish are covered in bubbles or their eyes bulge, aerate strongly at once, because gas-loaded water can injure them.\"",
+   "reason": "ADA advises against rinsing Aqua Soil, but Fluval explicitly recommends gently rinsing Bio-Stratum to remove dust. The blanket instruction is incorrect.",
+   "sourceUrl": "https://fluvalaquatics.com/ca/faqs/bio-stratum",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cloudy-water",
+   "path": "sections.3.body",
+   "current": "\"Green water is millions of single algae cells. It is not toxic, and fry and Daphnia do well in it, but it blocks the view and shades plants. Oxygen can run low at night in a dense bloom.\\n\\nWater changes alone rarely clear it, because the remaining cells multiply within days. Go after the light and the food:\\n\\n- Keep direct sun off the tank.\\n- Cut lighting to six to eight hours a day.\\n- Feed less and remove waste.\\n- Add fast or floating plants to compete.\\n\\nFor a quick result, a UV steriliser of the right size clears most cases in a few days. A blackout is the other choice: lights off and the tank covered for three to four days, with an air stone running. Change half the water afterwards to remove the dead cells, and test ammonia, because the die-off releases it.\"",
+   "proposed": "\"Green water is usually millions of single algae cells. Most green aquarium blooms are harmless, but some can be toxic. Cultured green water feeds fry and Daphnia. Dense blooms block the view, shade plants and can lower oxygen at night.\\n\\nWater changes alone rarely clear it, because the remaining cells multiply within days. Go after the light and the food:\\n\\n- Keep direct sun off the tank.\\n- Cut lighting to six to eight hours a day.\\n- Feed less and remove waste.\\n- Add fast or floating plants to compete.\\n\\nFor a quick result, a UV steriliser of the right size clears most cases in a few days. A blackout is the other choice: lights off and the tank covered for three to four days, with an air stone running. Change half the water afterwards to remove the dead cells, and test ammonia, because the die-off releases it.\"",
+   "reason": "Green colour alone cannot establish that a bloom is safe. Some freshwater Euglena and cyanobacteria produce toxins that can kill fish.",
+   "sourceUrl": "https://aquaplant.tamu.edu/wp-content/uploads/sites/7/2026/11/freshwater-euglena-bloom-identification-and-management_Reduce.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cloudy-water",
+   "path": "sections.4.body",
+   "current": "\"Repeated cloudiness means there is more organic matter than the tank can handle. Check these:\\n\\n- Food. Everything should be eaten within two or three minutes.\\n- Filter size and flow. A clogged sponge can halve the flow.\\n- Mechanical media. Fine floss catches what coarse sponge misses. Change it weekly.\\n- Deep dirt in the gravel, stirred up by digging fish.\\n- Too much cleaning at once. Washing all the media in one go knocks back the useful microbes and lets the others take over.\\n- Rotting wood or bulbs. Pull them out and smell them.\\n\\nVery clear water is not proof of good water, and slightly hazy water is not proof of bad. Let your tests decide. If ammonia and nitrite are zero, fish behave normally and the haze is fading, waiting is the right treatment.\"",
+   "proposed": "\"Repeated cloudiness can mean there is more organic matter than the tank can handle. Other causes include disturbed substrate, excess light and minerals coming out of solution. Check these:\\n\\n- Food. Everything should be eaten within two or three minutes.\\n- Filter size and flow. A clogged sponge can halve the flow.\\n- Mechanical media. Fine floss catches what coarse sponge misses. Change it weekly.\\n- Deep dirt in the gravel, stirred up by digging fish.\\n- Too much cleaning at once. Washing all the media in one go knocks back the useful microbes and lets the others take over.\\n- Rotting wood or bulbs. Pull them out and smell them.\\n\\nVery clear water is not proof of good water, and slightly hazy water is not proof of bad. Let your tests decide. If ammonia and nitrite are zero, fish behave normally and the haze is fading, waiting is the right treatment.\"",
+   "reason": "Recurring cloudiness has several possible causes, including mineral precipitation and suspended substrate particles, even without excess organic waste.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360038208953-Guide-Cloudy-Aquarium-Water",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "topping-up-and-evaporation",
+   "path": "sections.0.body",
+   "current": "\"When water evaporates it leaves as pure vapour. Calcium, magnesium, bicarbonate, nitrate, fertiliser and any salt you added all stay. The tank level drops, and everything left in it becomes a little stronger.\\n\\nReplace the loss with pure water and you are back where you started. Replace it with tap water and you add another helping of minerals each time. Nothing you see changes, but GH, KH and TDS climb week by week.\\n\\nThis is why topping up is not a water change. Topping up removes nothing. A tank that is only ever topped up collects nitrate and minerals without limit, while KH may still fall as the filter uses it. You need both: top-ups for the level, and water changes to take waste out.\"",
+   "proposed": "\"When water evaporates it leaves as pure vapour. Calcium, magnesium, bicarbonate, nitrate, fertiliser and any salt you added all stay. The tank level drops, and everything left in it becomes a little stronger.\\n\\nReplace the loss with pure water and you are back where you started. Replace it with tap water and you add another helping of minerals each time. Nothing you see changes, but GH, KH and TDS can climb week by week.\\n\\nThis is why topping up is not a water change. Topping up removes nothing. A tank that is only ever topped up can accumulate nitrate and minerals, while KH may still fall as the filter uses it. You need both: top-ups for the level, and water changes to take waste out.\"",
+   "reason": "Unlimited accumulation is not inevitable. Plants consume nitrate and minerals, filtration consumes alkalinity, and pure-water top-ups introduce no additional minerals.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/nitrate",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,139 @@
+{
+ "file": "materials",
+ "ids": [
+  "basalt",
+  "elephant-skin-stone",
+  "pagoda-stone",
+  "manten-stone",
+  "gypsum-alabaster",
+  "metal-bearing-rock",
+  "malaysian-driftwood",
+  "mopani",
+  "spider-wood",
+  "manzanita",
+  "cholla-wood",
+  "bogwood",
+  "mangrove-root",
+  "talawa-wood"
+ ],
+ "hashes": {
+  "basalt": "f3c4bde47fd4",
+  "elephant-skin-stone": "9d6fb4d20a98",
+  "pagoda-stone": "c85b1c7c3f09",
+  "manten-stone": "84b55b82d3bb",
+  "gypsum-alabaster": "dac6ebc1f8a5",
+  "metal-bearing-rock": "b49b5d729cbd",
+  "malaysian-driftwood": "4bcc0a36b699",
+  "mopani": "047698bf4c42",
+  "spider-wood": "3a8fd343947f",
+  "manzanita": "c195c5c46351",
+  "cholla-wood": "5250cea20f8d",
+  "bogwood": "a850633cd5b5",
+  "mangrove-root": "0265b0b5b7aa",
+  "talawa-wood": "501ff7b903ea"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "basalt",
+  "elephant-skin-stone",
+  "pagoda-stone",
+  "manten-stone",
+  "gypsum-alabaster",
+  "metal-bearing-rock",
+  "malaysian-driftwood",
+  "mopani",
+  "spider-wood",
+  "manzanita",
+  "cholla-wood",
+  "bogwood",
+  "mangrove-root",
+  "talawa-wood"
+ ],
+ "corrections": [
+  {
+   "id": "pagoda-stone",
+   "path": "aliases.2",
+   "current": "\"Frodo stone\"",
+   "proposed": "\"light pagoda\"",
+   "reason": "Frodo and Pagoda are distinct trade stones. Light Pagoda is a documented variety of Pagoda stone.",
+   "sourceUrl": "https://www.aquascape.de/en/blogs/einrichtung-und-gestaltung/verschiedene-aquarium-steine-im-aquascaping-der-xxl-blog",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "manten-stone",
+   "path": "aliases",
+   "current": "[\"Manten-seki\",\"Unzan-seki\",\"Koke stone\",\"Sansui stone\"]",
+   "proposed": "[\"Manten-seki\",\"Unzan-seki\",\"Manten stone\",\"Unzan stone\"]",
+   "reason": "ADA identifies Koke and Sansui as separate stone types with different physical characteristics.",
+   "sourceUrl": "https://www.adana.co.jp/en/contents/support/pdf/Lets_Start_with_A/Lets_Start_with_A.pdf#page=8",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gypsum-alabaster",
+   "path": "aliases.3",
+   "current": "\"plaster\"",
+   "proposed": "\"calcium sulfate dihydrate\"",
+   "reason": "Plaster is a manufactured material that can contain calcium sulfate hemihydrate and other ingredients. It is unsuitable as a generic synonym for gypsum when recommending mineral supplementation.",
+   "sourceUrl": "https://mineralseducationcoalition.org/mining-minerals-information/guide-gypsum/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cholla-wood",
+   "path": "safeForBottomDwellers",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Fish can become trapped in the hollow wood. The manufacturer warns of this risk, and Corydoras keepers have reported fatal entrapment.",
+   "sourceUrl": "https://lifegardaquatics.com/collections/rocks-wood/products/wild-manzanita-wood-copy",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cholla-wood",
+   "path": "avoidWhen",
+   "current": "\"You want lasting hardscape. It softens and falls apart, with reports ranging from about 7 months to 2 years, and the debris adds waste.\"",
+   "proposed": "\"Fish could get stuck in the openings, or you want lasting hardscape. It softens and falls apart in about 7 months to 2 years, sometimes longer.\"",
+   "reason": "The existing warning omits a documented entrapment hazard for bottom-dwelling fish.",
+   "sourceUrl": "https://www.reddit.com/r/corydoras/comments/1dhlabp/cholla_wood_kills/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "manten-stone",
+   "note": "A single density of 2.6 kg/L could not be verified for both Manten and porous volcanic Unzan stone."
+  },
+  {
+   "id": "metal-bearing-rock",
+   "note": "No single pH or hardness category fits all these materials. Pyrite can acidify water, while some steel slags release calcium and strongly raise pH."
+  },
+  {
+   "id": "malaysian-driftwood",
+   "note": "Its high density and usual immediate sinking are supported, but the exact 1.1 kg/L figure remains unverified."
+  },
+  {
+   "id": "spider-wood",
+   "note": "The USDA lists Rhododendron wood at about 0.5 kg/L, but I could not establish a representative density for commercial dried roots."
+  },
+  {
+   "id": "cholla-wood",
+   "note": "The porous skeleton is documented, but I could not verify a representative bulk density of 0.35 kg/L."
+  },
+  {
+   "id": "bogwood",
+   "note": "Density varies substantially by tree species and moisture content. A general value of 1 kg/L could not be confirmed."
+  },
+  {
+   "id": "mangrove-root",
+   "note": "Aquasabi and Garnelio report strong initial staining, while INJAF reports little staining from Sumatran driftwood. The combined trade names make the tannin rating uncertain."
+  },
+  {
+   "id": "talawa-wood",
+   "note": "Several specialist guides report strong initial staining, while others describe light amber water. The exact density of 0.6 kg/L also remains unverified."
+  }
+ ]
+}

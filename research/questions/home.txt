@@ -1,0 +1,6068 @@
+# Questions as people type them, one a line. "node scripts/train-ear.ts" learns from this folder.
+# == id starts a meaning of src/advisor/meanings.ts. What it is, and is not, stands below it.
+# Write real names and numbers, or {animal} {fish} {shrimp} {snail} {plant} {material} {illness} {number}.
+# Marks go first: [planned] [cycling] [running] [toxic] for the tank, [after id] for a follow-up, [toxic; after id] for both.
+
+== cost-start
+# What a tank costs to buy and set up.
+how much should i spend on my first tank
+how much does it cost to start
+how much is it all going to cost
+whats a fish tank going to cost me
+how much money do i need for a tank
+how much does a fish tank cost
+how much is a fish tank
+how much is a tank
+how much does it cost to set up a tank
+how much does everything cost together
+how much do i need to spend
+how much will this set me back
+how much will this tank cost me
+how much would all of this be
+what does it cost to get started
+what does it cost to keep fish
+what does a full setup cost
+what would the whole thing cost
+what will i end up paying
+whats the total
+whats the total cost
+whats the damage for a setup like this
+whats the price of a 60 litre tank with everything
+cost of a fish tank
+cost of setting up an aquarium
+cost to set up a 100 litre tank
+startup cost
+start up costs aquarium
+set up cost planted tank
+total price
+price of an aquarium
+price for a starter set
+price of this tank
+aquarium price
+aquarium budget
+budget for a first tank
+what budget should i plan
+what budget do i need
+is 100 euros enough for a tank
+is 200 enough to get started
+is £150 enough for everything
+i have 300 dollars what can i get
+can i set up a tank for 50 quid
+can you start for under 100
+is it expensive to start
+is it expensive to get into fish keeping
+is fish keeping an expensive hobby
+is an aquarium expensive
+are fish tanks expensive
+are aquariums expensive to buy
+are planted tanks expensive
+is a bigger tank much more expensive
+how much more does a 100 litre tank cost than a 60
+how much is a starter kit
+how much is the equipment
+how much does the equipment cost
+how much is a filter and a heater
+how much are plants for a whole tank
+how much money do the plants cost
+how much would the stones and wood cost
+how much do i need to save up before i can get a tank
+im a student with not much money how much is a tank going to be
+how much pocket money do i need for a fish tank
+my daughter wants an aquarium for her birthday, what does something like that cost
+i am retired and on a small pension, what should i expect to pay for a modest aquarium
+could you give me an idea of the price for an aquarium with all accessories
+roughly what do people pay for their first tank
+ballpark figure for a small tank
+rough estimate please
+give me a price estimate for my plan
+how much does my plan cost
+add up what all of this costs
+what is the most expensive part
+whats the biggest cost when starting
+[planned] what will it cost
+[planned] how much is it
+[planned] what does all this cost
+[planned] how much money do i need for this
+[planned] is this going to be expensive
+[planned] total cost of this tank
+[planned] and the price
+[planned] whats this going to cost me all in
+[after shopping-list] how much is all that
+[after shopping-list] what does that cost
+[after shopping-list] how much does it cost together
+[after shopping-list] is that expensive
+[after tank-to-buy] how much is that
+[after tank-to-buy] what does it cost
+[after set-up] how much will it cost
+[after set-up] what does that cost me
+[after cost-run] and to buy
+[after cost-run] and to set it up
+[after filter-size] how much is that
+whats the damage
+what am i looking at price wise
+how expensive is a tank to buy
+how expensive is all the equipment
+how expensive will it get
+how much would you say i need for a first tank with everything
+is a big tank a lot more expensive to buy
+what do people spend on their first tank
+what does a planted tank cost to set up
+whats a realistic budget
+fish tank expensive?
+is a fish tank expensive to buy
+is buying an aquarium expensive
+is a tank with everything expensive
+cost for a small tank ballpark
+roughly how much for a small tank
+estimate of the cost please
+how much for the lot
+one off cost
+how much money do i need to start
+is that a pricey hobby
+what will it all cost me
+150 euros enough?
+total for a 100 litre tank with everything
+what do i have to spend
+starting budget
+expensive to begin?
+whats a decent setup cost
+cost of a proper goldfish tank
+everything together how much
+is 200 enough for a full setup
+[after shopping-list] and all that costs
+[after tank-to-buy] what will that set me back
+what do i have to spend to begin
+is it an expensive hobby to get into
+roughly how much for tank and all
+start for under 100 euros
+total price for everything new
+how much money do i need for a first aquarium
+is 200 enough for a full set up
+how much is a {number} litre tank
+what does a {number} litre tank cost
+price of a small aquarium
+what will this tank cost
+
+== cost-run
+# Electricity and costs per month or year.
+how much electricity does it use
+what does it cost me a month
+is a fish tank expensive to run
+running costs
+running cost aquarium
+running costs per month
+monthly cost
+monthly cost of a fish tank
+yearly cost of an aquarium
+what does it cost per month
+what does it cost a year
+what does it cost to run
+what are the running costs
+whats the monthly cost
+how much per month
+how much a month
+how much is it a month to keep fish
+how much does it cost to run a fish tank
+how much does it cost to run this
+how much does a tank cost per year
+how much does it add to the electricity bill
+how much will my bill go up
+how much power does it use
+how much power does an aquarium use
+how much electricity does a fish tank use
+how much electricity does the heater use
+how much energy does the heater need
+how much does the heater cost to run
+how much does a 50w heater cost to run all day
+how much does it cost to have the filter on 24/7
+how much does the light cost to run
+how many watts does the whole tank use
+how many kwh per year
+kwh per month
+electricity cost
+electric bill fish tank
+power consumption
+energy use of an aquarium
+does a fish tank use a lot of electricity
+does a fish tank use much power
+does it use a lot of power
+does the filter use a lot of electricity
+does the heater use a lot of electricity
+is the heater expensive to run
+is a heated tank expensive to run
+is it expensive to keep the heater on
+are fish tanks expensive to run
+are aquariums bad for the electricity bill
+are they costly to keep going
+is it expensive to maintain a tank
+is it expensive to keep a fish tank running
+what uses the most electricity
+what uses the most power in my tank
+which device costs the most to run
+my electricity bill went up is it the tank
+my landlord pays the electricity, how much does the tank use
+electricity is so expensive now, what does my tank cost me
+mum says it uses too much electricity, is that true
+my wife is worried about the electricity bill, how much would the aquarium add
+how much do i spend on food and electricity every month
+how much is food and stuff per month
+how much water does it use a year
+what do i pay for water changes per year
+ongoing costs
+what are the ongoing costs
+upkeep cost
+cost of upkeep
+maintenance cost per year
+what does the upkeep cost
+i would like to know what an aquarium costs annually in electricity
+energy prices are up, what does the heater eat
+is it cheaper to run a small tank or a big one
+does co2 cost a lot per month
+how much does co2 cost per year
+[after cost-start] and per month
+[after cost-start] and to run it
+[after cost-start] and the electricity
+[after cost-start] and after that
+[after cost-start] what about running costs
+[after cost-start] how much does it cost every month then
+[after cost-start] and every year
+[after heater-size] how much does that cost to run
+[after heater-size] how much electricity does that use
+[after heater-on] does that cost a lot
+[after filter-night] doesnt that use a lot of electricity
+[after light-hours] how much electricity is that
+[after cost-run] and per year
+[after cost-run] and the heater
+is it expensive to maintain
+is it expensive to keep going
+is maintaining an aquarium expensive
+how expensive is the upkeep
+how expensive is it per month
+what do i spend every month on a tank
+what will it cost me each month once its running
+does it cost a lot to keep it running
+does it make the electric bill higher
+is the electricity for a fish tank a lot
+what costs do i have later on
+yearly cost
+cost per year of an aquarium
+cost per month of an aquarium
+how much does an aquarium cost a year
+how much does an aquarium cost a month
+aquarium monthly cost
+aquarium cost per year
+upkeep of an aquarium what does it cost
+upkeep costs
+is the upkeep expensive
+what does maintaining an aquarium cost
+what do food and electricity cost me a year
+the electricity bill is higher since i have the tank
+does a tank push up the electricity bill
+power bill with an aquarium
+does it eat a lot of electricity
+what does the heater cost me
+monthly costs
+per year in electricity
+kwh of my tank
+will my electricity bill explode
+how expensive is it to keep it going
+heating a big tank must cost a fortune
+is 25 euro a month realistic
+[after cost-start] and afterwards every month
+[after cost-run] thats a lot, why
+what does it eat in electricity
+power bill because of the tank
+how much power does the heater take
+what do i pay for food and stuff each month
+how much does it cost to feed a {fish}
+what does it cost to feed them
+what do i spend on food for {number} {fish}
+
+== price-of
+# The price of a named animal.
+how much is a {fish}
+what do {shrimp} cost
+are {fish} expensive
+how much are {fish}
+how much does a {fish} cost
+how much do {shrimp} cost
+how much for a {fish}
+how much for 6 {fish}
+how much do 10 {shrimp} cost
+how much does one {fish} cost
+how much would {number} {fish} be
+how much are {snail} each
+how much is one {snail}
+how much money is a {fish}
+how much do i pay for a {fish}
+how much should i pay for a {fish}
+how much should a {fish} be
+price of a {fish}
+price of {shrimp}
+{fish} price
+{fish} cost
+{shrimp} price each
+what does a {fish} cost
+what does a {fish} cost in the shop
+what do {fish} go for
+what are {fish} selling for
+whats the going rate for {fish}
+whats a fair price for a {fish}
+whats a normal price for {shrimp}
+whats the price for {number} {fish}
+what do they charge for a {fish}
+are {shrimp} cheap
+are {fish} cheap
+are {fish} cheap to buy
+are {fish} expensive to buy
+is a {fish} expensive
+is a {fish} cheap
+is 5 euros a lot for a {fish}
+is 20 dollars too much for a {fish}
+is £15 too much for a {fish}
+is 30 quid for a {fish} a rip off
+they want 40 for a {fish} is that normal
+the shop wants 8 pounds for one {fish}, is that a fair price
+paid 12 for my {fish} did i pay too much
+i paid 25 for him was that too much
+why are {fish} so expensive
+why is a {fish} that expensive
+why does a {fish} cost so much
+why are {shrimp} so cheap
+where are {fish} cheapest
+where can i get cheap {fish}
+where do i get {shrimp} for a good price
+can i get a {fish} for under 10
+can i afford a {fish}
+could you tell me the price of a {fish}
+what would i have to pay for a pair of {fish}
+i would like to buy my grandson a {fish}, what is the price of one
+i saved up 20 euros is that enough for a {fish}
+do {fish} cost a lot
+do {snail} cost much
+do {fish} get cheaper when you buy more
+does a pair of {fish} cost more
+does a group of {fish} cost much
+do male {fish} cost more
+do rare {fish} cost a fortune
+halfmoon betta price
+fancy goldfish how much
+cost of a school of {fish}
+cost of {number} {fish}
+are breeders cheaper than the shop for {fish}
+{fish} how much
+{shrimp} how much
+any idea what {fish} cost nowadays
+how much is he worth
+how much is my {fish} worth
+how much can i sell my {fish} for
+what can i get for baby {fish}
+[after add-these] how much are they
+[after add-these] how much do they cost
+[after add-these] are they expensive
+[after what-next] how much are they
+[after what-next] what do they cost
+[after easy-fish] how much is one
+[after easy-fish] are they cheap
+[after about] how much does one cost
+[after about] what do they cost
+[after about] are they expensive
+[after mates] how much are those
+[after price-of] and {shrimp}
+[after price-of] and for {number}
+price of one {fish} please
+price list for {shrimp}
+price tag on a {fish}
+how expensive is a {fish}
+how expensive are {shrimp}
+how expensive is a good {fish}
+how much would i pay for {number} {shrimp}
+how much would you pay for a {fish}
+how much money do i need for {number} {fish}
+how much is a nice {fish} these days
+how much is a baby {fish}
+how much is a pair of {fish}
+how much is a bag of {shrimp}
+how much would it cost to buy {number} {fish}
+i want {number} {fish}, how much will that be
+i want {shrimp} but how much are they
+i only have 10 euros can i get a {fish}
+what is a {fish} worth
+what is the cheapest {fish} i can get
+what will {number} {fish} cost me
+what would {shrimp} cost me
+is 3 dollars each ok for {shrimp}
+the store has {fish} for 7 each, good deal or not
+do they cost a lot, {fish}
+cheap {fish} where
+what do i pay for {number} {fish}
+{animal} price
+{fish} cheap or dear
+going rate for {fish}
+how much do shops charge for {shrimp}
+what does a {fish} go for
+whats my {fish} worth
+could i afford {fish}
+10 {shrimp} how much
+[after add-these] how much would that be
+[after compare] which one is cheaper
+what do i pay for a {fish}
+how much for {number} {fish}
+what does one {shrimp} cost
+is 15 euros too much for a {fish}
+how much are {snail}
+what is a grown {fish} worth
+could i sell my {fish} and for how much
+how much money is my {fish} worth
+is my {fish} valuable
+what would {number} {fish} cost me
+what is my {fish} worth now that its big
+what would somebody pay for my {fish}
+what is he worth
+how much could i sell my {fish} for
+what are grown {fish} worth
+
+== save-money
+# How to save money, is a used tank fine.
+can i do it cheaper
+how can i save money
+how do i do this on a budget
+cheap way to set up a tank
+what can i save money on
+thats a lot can i do it cheaper
+fish tank on a budget
+can i buy a second hand tank
+is a used tank ok
+how do i do it cheap
+how do i do it cheaply
+how do i keep the cost down
+how do i spend less
+how can i spend less on the tank
+how can i make it cheaper
+how can i set it up for less
+how can i start without spending much
+how can i keep fish without spending a fortune
+how to save money on an aquarium
+how to save electricity with a fish tank
+how do i lower the electricity bill of the tank
+cheapest way to start
+cheapest way to keep fish
+cheap fish tank ideas
+cheap setup
+low budget tank
+low cost aquarium
+budget aquarium
+save money
+saving tips
+money saving tips fish tank
+too expensive
+its too expensive for me
+thats too expensive
+thats too much money
+thats more than i wanted to spend
+i cant afford that
+i cant afford all this
+i dont have that much money
+im broke but want fish
+im on a tight budget
+im skint what can i do without
+what can i leave out
+what can i do without at first
+what can i buy later
+what do i really have to buy new
+what should i not save on
+where should i not cheap out
+where can i save
+where can i cut corners
+is there a cheaper option
+is there a cheaper way
+are there cheaper alternatives
+can i get it for less
+can i build it myself to save money
+diy to save money
+can i buy used
+can i buy a used filter
+can i use a second hand heater
+should i buy used or new
+is it ok to buy a used aquarium
+is it safe to buy a used tank
+are second hand tanks ok
+second hand tank any risks
+used tank on facebook marketplace worth it
+used tank what do i check
+what should i check when buying a used tank
+someone is giving away a tank for free should i take it
+got offered a free tank is it worth it
+found a tank on ebay for 20 euros good idea
+old tank from my uncles attic can i still use it
+the tank has been in the garage for ten years, can one still use it
+charity shop tank 5 pounds
+is cheap equipment ok
+is a cheap set from the supermarket any good
+is the cheap heater from amazon ok
+are cheap filters ok
+are the cheap brands good enough or do i have to buy the expensive stuff
+do i need the expensive stuff
+is expensive gear worth it
+is it cheaper to buy a set or everything separately
+is a complete set cheaper
+are starter kits good value
+is black friday good for aquarium stuff
+i live on a small pension and would like to keep the expenses low, what do you advise
+could you tell me where one can economise without harming the fish
+my parents only give me 50 euros, how do i make it work
+[after cost-start] thats too much
+[after cost-start] can i do it cheaper
+[after cost-start] any way to make it cheaper
+[after cost-start] what can i leave out
+[after cost-start] what if i buy it used
+[after cost-start] i only have half of that
+[after cost-run] how can i save on that
+[after cost-run] how do i use less electricity
+[after cost-run] thats a lot how do i get it down
+[after shopping-list] what can i skip
+[after shopping-list] can i get any of it used
+[after shopping-list] whats not really necessary
+[after tank-to-buy] can i get one used
+used heater ok or not
+is a used filter ok
+is a used heater safe
+can i get a second hand filter
+buying a second hand setup what do i look for
+is buying used a bad idea
+cheap brand or expensive brand
+is an expensive brand worth it
+no name filter from china ok?
+on a budget
+small budget
+tight budget aquarium what can i do
+budget tips for an aquarium
+i am broke and want an aquarium
+no money but want fish
+what can i leave out to save money
+what is not necessary to buy
+which things are not necessary
+is there anything cheaper
+cheaper option for the tank
+old tank from the garage still ok to use
+an old tank that stood empty for years can i use it
+used tank off the internet good idea?
+do it on the cheap
+where can i cut costs
+second hand filter ok?
+got an old tank from my uncle
+how do i keep it cheap
+buying used what do i look for
+low budget aquarium
+is a tank from the flea market alright
+cheap alternatives
+is a set cheaper than single parts
+is a used aquarium safe
+how do i clean a tank i bought second hand
+old tank from the cellar, can i still use it
+my neighbour gives me his old aquarium, what do i check
+second hand tank smells, how do i clean it
+do i need to test an old tank for leaks
+used tank with white crusts on the glass
+how old may a used tank be
+the tank stood in the garage for years
+tank from ebay, what do i check
+do used filters carry disease
+bleach an old tank?
+where can i spend less
+is second hand ok
+cheap brand or expensive one
+which things do i not need to buy
+get a used tank from the classifieds?
+diy instead of buying
+how do i lower the running costs
+im broke but want a tank
+
+== shopping-list
+# Which equipment a tank needs, what to buy.
+what do i need besides the tank
+what equipment do i need
+what do i need for a fish tank
+what do i need to keep fish
+list of things i need
+what stuff do i need for a betta
+what gear do i need
+shopping list
+shopping list for a fish tank
+fish tank shopping list
+equipment list
+equipment needed for an aquarium
+beginner equipment
+aquarium essentials
+starter essentials
+checklist of things to buy
+what do i need
+what do i need to buy
+what do i have to buy
+what do i need to get
+what do i need to start
+what do i need to get before i buy a fish
+what do i need for my first tank
+what do i need for a {fish}
+what do i need for {shrimp}
+what do i need for a shrimp tank
+what do i need for a goldfish
+what do i need for a planted tank
+what all do i need
+what else do i need
+what else do i need apart from the tank and the filter
+what else should i buy
+what am i missing
+what am i still missing
+what is missing in my setup
+what equipment is missing
+what equipment is essential
+what equipment is a must
+what do you need to have fish
+what things do i need for an aquarium
+what things does a fish need in its tank
+what stuff should i get
+what supplies do i need
+what accessories do i need
+what tools do i need
+which tools for aquarium maintenance
+what does a tank need
+what does the tank need to run
+what does a fish tank need apart from water
+what comes with a tank
+what should be in a starter kit
+i have a tank and a filter, what else
+i have an empty tank what do i need to buy
+i only have the glass box, what do i need now
+i got a tank with nothing in it, what should i get for it
+ive got a filter and a light anything else
+do i have everything i need
+do i have everything
+have i got everything i need
+have i forgotten anything i need to buy
+did i forget anything
+anything else i need
+is there anything else i need to buy
+is that all i need
+is that everything
+going to the pet shop tomorrow what should i get
+going to the shop, make me a list
+im at the store what do i need
+make me a list
+make me a shopping list
+write me a list of everything
+give me a list of gear
+can you list what i have to buy
+must haves for a fish tank
+necessary equipment
+things to buy for new fish
+im getting a fish for my birthday what should i have ready at home
+we promised our son an aquarium for christmas, what does one have to buy for it
+could you tell me which articles i need to purchase for an aquarium
+what is needed to keep one fish properly
+minimum equipment
+bare minimum i need
+what do i need for cleaning
+what do i need to look after it
+[planned] what do i need to buy for this
+[planned] what do i buy first
+[planned] what equipment does this tank need
+[planned] what do i need for it
+[after set-up] what do i need
+[after set-up] what do i need for that
+[after set-up] what do i have to buy
+[after tank-to-buy] what else do i need
+[after tank-to-buy] and what else
+[after cost-start] what do i need for that
+[after cost-start] what does that include
+[after easy-fish] what do i need for them
+[after shopping-list] anything else
+[after shopping-list] is that all
+[after shopping-list] and for {shrimp}
+what belongs in a starter kit
+what belongs in a first tank set
+what should i have at home before the fish comes
+what do i have to have before i get fish
+which equipment do i need for this tank
+which things do i have to buy
+which things do i need first
+heater filter light what else
+is there anything missing on my list
+equipment for beginners
+beginner gear
+starter equipment list
+have i got everything
+have i forgotten to buy something
+is anything missing before i start
+am i missing any equipment
+is some equipment missing
+what else does the tank need
+what things do i need to keep one fish
+what stuff do i need
+what else do i have to buy besides the tank
+list for the shop
+i have the tank, what else
+which gadgets are necessary
+things i need before i start
+do i need all that technology
+complete list please
+what belongs in an aquarium apart from fish
+write me a shopping list
+basic kit
+[planned] what am i still missing
+list of things for a new aquarium
+what comes with a complete set and what doesnt
+going to the shop, what goes in the trolley
+do i need a net and a bucket
+which equipment is a must and which is extra
+have a tank, whats missing
+
+== tank-volume
+# How many litres this tank holds, how big it is, its measurements.
+how many litres is my tank
+how big is my tank
+what are the measurements
+how big is this tank
+how big is it
+how big is the tank
+how large is my tank
+how many litres
+how many litres is it
+how many litres does it hold
+how many litres does this tank hold
+how many liters are in my tank
+how many gallons is my tank
+how many gallons is this
+how many gallons is it
+how much water does it hold
+how much water is in my tank
+how much water fits in there
+how much water is really in there
+how much water do i need to fill it
+how many buckets does it take to fill it
+what size is my tank
+what size is this tank
+what size tank do i have
+what size tank have i got
+what volume does my tank have
+what is the volume
+what is the volume of my aquarium
+whats the capacity
+what are the dimensions
+what are the dimensions of my tank
+whats the footprint
+what is the length of the tank
+how long is my tank
+how tall is my tank
+how deep is my tank
+how wide is it
+how high is the water in my tank
+tank size
+tank volume
+tank dimensions
+my tank size
+volume in litres
+size in gallons
+litres?
+is my tank 60 or 54 litres
+is my tank a 20 gallon
+is it a nano tank
+does my tank count as small
+does my tank count as big
+is mine a small tank
+is 80x35x40 how many litres
+how do i work out the litres
+how do i calculate the volume of my tank
+how do i calculate litres
+how do i work out how many gallons my tank is
+how do i measure my tank
+calculate tank volume
+convert litres to gallons
+how many gallons is 100 litres
+whats 54 litres in gallons
+i dont know how big my tank is
+i dont know how many litres it has
+i have no idea what size my tank is
+no idea how many litres that thing holds
+i would like to know how many litres my aquarium contains
+could you tell me the exact measurements of my aquarium
+the heater box asks how many litres, what do i have
+medicine says dose per litre how many litres do i have
+how much water is there really with the gravel and stones in
+litres without the sand and rocks
+net volume
+actual water volume
+real volume after gravel
+volume minus substrate
+does the gravel count for the litres
+[planned] how big will it be
+[planned] how many litres will it have
+[planned] what size is the one i planned
+[after conditioner-dose] how many litres do i have
+[after conditioner-dose] i dont know how many litres it is
+[after tank-weight] and how many litres
+[after tank-big-enough] how big is it then
+[after tank-big-enough] how many litres is it
+[after tank-size-for] and how big is mine
+[after tank-size-for] what size is mine
+[after water-change] how many litres is my tank then
+[after which-medicine] how many litres is it
+[after tank-volume] in gallons
+[after tank-volume] and with the gravel in
+how much is in my tank in litres
+how many litres are left after sand and stones
+how many litres without the gravel and stones
+how high is my tank
+how high is the glass
+what is the height of my tank
+size of my tank
+the size of my aquarium in litres please
+how large is it in gallons
+is my tank 100 litres
+tell me the litres of my tank
+is my tank small or big
+is my tank considered small
+is mine a big tank
+how many litres roughly
+what is the size in litres of my aquarium
+how many litres is that
+what volume did i end up with
+capacity of my tank
+how big is mine again
+real water volume with the sand in
+how many gallons is mine
+size of my tank please
+measurements of the tank
+litres for dosing, how many do i have
+calculate the volume
+how much water is in there
+how many litres is mine
+how do i work out the volume
+60 by 30 by 30, how many litres
+real water amount with sand and stones
+gallons of my tank
+what are the measurements of my tank
+
+== tank-weight
+# How heavy the full tank is, will the floor hold it. Furniture under it is stand.
+how heavy is it
+will my floor hold it
+how much does it weigh full
+how heavy is my tank
+how heavy is the tank
+how heavy is the tank with water
+how heavy is a full tank
+how heavy will it be
+how heavy will it be when its full
+how heavy is this thing going to be
+how heavy is a 100 litre tank
+how much does it weigh
+how much does my tank weigh
+how much does a 200 litre tank weigh
+how much does it weigh with water and sand
+how much weight is that
+how much will it weigh
+how much weight is that on the floor
+how many kilos is it
+how many kg
+how many kilos when full
+how many pounds does my tank weigh
+what does it weigh
+what does the tank weigh
+what does it weigh empty
+what does it weigh with everything in it
+whats the weight
+whats the total weight
+weight
+weight of the tank
+weight of a full aquarium
+tank weight
+aquarium weight full
+weight in kg
+total weight with stones
+is it heavy
+is it very heavy
+is it too heavy
+is it too heavy for the floor
+is it too heavy for an old house
+is it too heavy for upstairs
+is the tank too heavy for a wooden floor
+is my floor strong enough
+can the floor take it
+can my floor take the weight
+can my floor hold 300 kilos
+can a wooden floor hold a 200 litre tank
+can i have a tank on the second floor
+can i put a tank upstairs
+can i have a 240 litre tank in a flat
+will it go through the floor
+will it fall through the ceiling
+will it crash into the flat below
+will the floor hold
+will the floorboards hold it
+will the floor be ok with that weight
+do i need to worry about the floor
+do i have to ask my landlord because of the weight
+does a big tank damage the floor
+does it matter which way the beams run
+floor load
+floor load aquarium
+floor strength for a big tank
+old building with creaky floors, is a 180 litre tank safe
+we live on the third floor of an old building and are worried about the load, is it safe
+my husband fears that the floor will not bear the aquarium, how heavy will it get
+i live upstairs and want a big tank is that ok weight wise
+im scared the tank will fall through the floor
+how much can a floor hold
+how much does water weigh
+how much does the sand weigh
+what do the stones add to the weight
+could you tell me the weight of the aquarium when it is filled
+kilos when filled
+[planned] is it going to be heavy
+[planned] how heavy is that gonna be
+[planned] can the floor carry that
+[planned] what will it weigh
+[after tank-volume] how heavy is that
+[after tank-volume] and the weight
+[after stand] how heavy is it
+[after stand] and the floor
+[after stand] how much does it weigh
+[after stand] how much weight does it need to hold
+[after moving] how heavy is it
+[after tank-weight] and empty
+[after tank-weight] and without water
+[after tank-weight] will the floor hold that
+how heavy does the floor load get
+how heavy is a tank with stones and water
+what is the weight per square metre
+kilos per square metre
+is that too heavy for the floor
+is that ok for the floor
+can the floor in an old house carry that
+does the floor need reinforcing
+which floor of the house is ok for a big tank
+what is the weight of the aquarium when it is full
+tell me the weight of my tank
+weight of my aquarium with water
+is the floor strong enough
+is the floor strong enough for the tank
+is my floor ok for a big tank
+wooden floor strong enough?
+how many kilos is a full aquarium
+will my floor cave in
+too heavy for an old house?
+can wooden floors take it
+second floor flat, ok?
+weight with water and stones
+tons?
+is it going to come through the ceiling
+200 litres how heavy
+load per square metre
+will my floor carry it
+how many kilos when its full
+old wooden floor and an aquarium
+how heavy is {number} litres
+third floor flat, too heavy?
+is it lighter than a person lol
+what does the whole thing weigh
+will an upstairs floor take this tank
+im on the second floor is it too heavy
+we live in an old house with wooden floors
+is it safe on the first floor
+my floor is old timber will it hold
+can a rented flat carry it
+[after tank-weight] its on the first floor
+[after tank-weight] we live in an old building
+[after tank-weight] its a wooden floor
+[after tank-weight] is that ok upstairs
+[after tank-weight] will the floorboards hold it
+[after tank-weight] the floor is a bit bouncy
+[after tank-weight] the room is upstairs with wooden beams
+[after tank-weight] we live on the second floor
+[after tank-weight] the house is very old
+[after tank-weight] is that ok on a wooden floor
+[after place] and upstairs
+[after stand] will the floor take it
+
+== stand
+# Can the tank stand on a desk, shelf, cupboard or other furniture.
+can i put the tank on a chest of drawers
+can i put the tank on a desk
+can i put it on a shelf
+can i put the tank on a table
+can i put it on the kitchen counter
+can i put it on an ikea unit
+will my sideboard hold the tank
+do i need a special stand
+do i need a proper stand
+can the tank go on a normal cabinet
+can it go on a desk
+can it stand on my desk
+can i put it on my desk
+can i put it on a normal table
+can i have it on the kitchen worktop
+can i put it on top of a bookcase
+can i put a fish tank on a bookshelf
+can i put the tank on a wall shelf
+can i put it on a tv unit
+can i put it on a sideboard
+can i put it on a bedside table
+can it go on my nightstand
+can it go on the dresser
+can it go on a kallax
+is an ikea kallax strong enough
+is a kallax ok for a 60 litre tank
+is my desk strong enough
+is my shelf strong enough
+is my cupboard strong enough
+is a chest of drawers ok
+is a wooden table ok
+is an old wooden cabinet ok for an aquarium
+is a glass table safe for a tank
+is a shelf ok for a 20 litre tank
+will my desk hold it
+will a desk hold a 60 litre tank
+will the shelf break
+will the table collapse
+will the cabinet hold the weight
+will this furniture hold an aquarium
+do i need a stand
+do i need an aquarium stand
+do i need a special cabinet
+do i need a tank stand or will a table do
+do i have to buy the matching cabinet
+do i need a mat under the tank
+do i need foam under the tank
+do i put something under the tank
+does the tank need a mat
+what do i put under the tank
+what do i put the tank on
+what can i put the tank on
+what can it stand on
+what furniture is strong enough
+what kind of furniture can hold a tank
+what kind of stand do i need
+what should the tank stand on
+what stand for a 100 litre tank
+how strong does the furniture have to be
+how sturdy does the stand need to be
+how do i know if my furniture can take it
+how do i make a stand
+can i build my own stand
+can i build a stand from wood
+diy aquarium stand
+can i stack a tank on top of another
+can i put two tanks on one shelf
+the table wobbles is that bad
+my cabinet is bending in the middle
+tank on a slope
+the tank hangs over the edge of the furniture a bit
+tank is longer than the cabinet is that ok
+can the tank stick out over the edge
+can the tank stand on the floor
+can i put the tank on the floor
+can i put the tank directly on carpet
+i have an old oak sideboard from my mother, would this bear an aquarium of 60 litres
+would it be safe to place the aquarium upon a chest of drawers
+got a small tank for my room and only have a desk to put it on
+only have a cheap flatpack table for it
+proper stand or not
+tank on furniture
+tank on a dresser safe?
+[planned] what will it stand on
+[planned] can it go on a table
+[after tank-weight] will my desk hold that
+[after tank-weight] can i put that on a table
+[after tank-weight] and what about a cupboard
+[after tank-weight] what can i put it on then
+[after place] can it go on a shelf
+[after place] on my desk
+[after place] on a cupboard
+[after tank-to-buy] can that go on a desk
+[after stand] and a mat
+[after stand] what about a glass table
+will the cabinet hold
+will the cabinet hold the tank
+will my cabinet hold it
+will the stand hold it
+will my sideboard take the weight of the tank
+will my dresser hold an aquarium
+will an ikea shelf hold a tank
+can my cabinet take the weight
+can the shelf carry it
+can the table carry the tank
+can a desk carry 80 kilos of fish tank
+is the cabinet strong enough for the tank
+is my sideboard strong enough for an aquarium
+is my table stable enough
+is an oak table strong enough
+is a chipboard cupboard strong enough
+old sideboard for an aquarium
+an old wooden table for the tank
+what weight can a sideboard hold
+what goes under the tank
+something soft under the tank
+does something have to go under the tank
+under the tank a mat or nothing
+is a chest of drawers strong enough
+is a chest of drawers stable enough for a tank
+coffee table as a tank stand
+is a bench ok for a tank
+will my sideboard take it
+ikea shelf
+can i put it on the tv cabinet
+kitchen worktop
+is a normal table ok
+does it need something soft underneath
+bookcase with an aquarium in it
+my desk wobbles a bit
+is the unit going to collapse
+office desk ok for the tank
+[after tank-weight] would my table hold it
+[after tank-weight] does a cupboard take that
+ikea shelf under the tank ok?
+on the kitchen counter?
+can it stand on the chest of drawers
+do i need a proper cabinet
+on my desk next to the computer
+foam mat under the tank
+will this table hold it
+bedside table for a nano
+can my desk hold a {number} litre tank
+will a shelf hold {number} litres
+
+== place
+# Where in the room or the home the tank goes. The sun is sunlight.
+where should i put the tank
+can it go in my bedroom
+is next to the radiator ok
+where do i put the tank
+where do i put it
+where does the tank go
+where should it go
+where should it stand
+where should the aquarium stand
+where can i put it
+where can i put a tank in my flat
+where in the house should i put it
+where in the room is best
+where is the best place for a fish tank
+where is a good spot
+best spot for a tank
+best room for an aquarium
+best place for a fish tank
+good place for the tank
+bad places for a tank
+where should i not put the tank
+which room is best
+which wall
+position of the aquarium
+placement
+tank placement
+living room or bedroom
+can i put it in the kitchen
+can the tank go in the kitchen
+is the kitchen a bad place
+can i put it in the bathroom
+can i keep a tank in the hallway
+can it stand in the hall
+can i have a fish tank in my bedroom
+is it ok to sleep next to a fish tank
+is a tank in the bedroom healthy
+is it too noisy for the bedroom
+can i put a fish tank in the nursery
+can the tank be next to my bed
+can i put it next to the tv
+is next to the tv ok
+is beside the speakers bad
+can it be near a radiator
+can i put the tank next to the heater in the room
+can i put the tank above a radiator
+is over the radiator a bad idea
+can i put it next to the fireplace
+can i put it next to the front door
+is by the door ok
+is it bad in a draught
+can i put it in a corner
+can it go in a dark corner
+does it need to be near a socket
+how close to the wall
+how much space behind the tank
+how far from the wall should it be
+do i leave a gap between the tank and the wall
+can the tank be against the wall
+can it stand in the middle of the room
+can i use it as a room divider
+can i keep a tank in the garage
+can i keep it in the basement
+is the cellar too cold for a tank
+can i have one in the conservatory
+can i keep a tank in the attic
+can i have a tank at the office
+can i have a fish tank in my dorm room
+can i put a tank in a classroom
+in which room should an aquarium be placed so that the fish feel at ease
+we cannot decide between the hallway and the living room, which do you recommend
+i am moving my furniture about and wonder where the aquarium would be best
+my flat is tiny and the only free place is beside the fridge
+fridge next to the tank ok?
+washing machine next to the tank bad?
+quiet spot or busy spot
+does the tank need a quiet place
+should it be at eye level
+how high should the tank be
+[planned] where shall i put it
+[planned] where will it go best
+[planned] whats a good place for it
+[after stand] and where in the room
+[after stand] where should it go
+[after sunlight] where should it go then
+[after sunlight] where else
+[after sunlight] so which room
+[after noise-scares] where should i put the tank then
+[after set-up] where do i put it
+[after set-up] where should the tank go
+[after place] is the bedroom ok
+[after place] and in the kitchen
+[after place] next to the sofa
+is it too loud in the bedroom
+is a tank in the bedroom too loud to sleep
+will the hum of the filter keep me awake in the bedroom
+gap to the wall
+how much gap behind the tank
+does it need a gap to the wall
+tight against the wall ok?
+can i put the tank in my room
+can i put it in the lounge
+which corner of the room is best
+warm room or cool room for the tank
+is the bathroom too steamy for a tank
+where does an aquarium go
+where does an aquarium go in a living room
+where is a good spot for the tank
+where is a good place in the house
+good spot in the living room
+how much space do i need behind the tank
+how much room behind the tank for the cables and the filter
+does the tank have to be near a plug
+socket near the tank needed
+at what height should the tank stand
+in what room is a tank best
+which place in the room is good
+wrong place for a tank
+best spot in the flat
+near the radiator?
+bedroom or living room
+next to the front door
+is the hallway ok
+kitchen because of the steam and grease?
+beside the tv
+where should it not go
+how far from the wall
+in the corner of the room
+does it matter where it stands
+childs bedroom a good spot?
+under the stairs
+above the heating
+is the hallway a good spot
+kitchen a bad place?
+where do i put it at home
+near the radiator ok?
+next to the door or in a quiet corner
+is the bathroom too humid
+kitchen or living room
+is the hall a good spot
+can it stand in the kitchen with all the steam
+how close to the wall can it be
+leave space behind the tank?
+does it need a socket near it
+im rearranging the room, where should the tank go
+next to the door ok?
+opposite the window or beside it
+is a fish tank noisy at night
+can i sleep next to a fish tank
+will i hear the filter in my bedroom
+is a tank too loud for a bedroom
+i want it in my bedroom is it noisy
+how much noise does a tank make
+will it keep me awake
+are fish tanks quiet
+putting it beside my bed, noise?
+i want to sleep in the same room, does it hum
+can i sleep next to it or is it too noisy
+will the noise keep me awake
+does a tank make noise at night
+is a fish tank ok in a bedroom
+would i hear the filter in bed
+do aquariums hum
+can it go in the kids bedroom or is it too loud
+
+== time-needed
+# How much time or work a tank takes.
+is it hard to look after a fish tank
+how much work is a fish tank
+is fish keeping hard
+are fish easy to look after
+are fish tanks a lot of work
+how much maintenance is a fish tank
+is it a lot of work
+how much time does it take
+how much time does a fish tank take
+how much time do i need for a fish tank
+how much time do i need per week
+how much time does it take every day
+how much time does it take to look after fish
+how many hours a week
+how many hours does an aquarium take
+how many minutes a day
+how long does it take to clean a tank
+how long does a water change take
+how long does the weekly cleaning take
+how much effort is it
+how much effort is a small tank
+how much effort are shrimp
+how much work is it really
+how much work is a betta
+how much work is it to keep a planted tank
+how much care do fish need
+how much attention do fish need
+is a fish tank a lot of effort
+is it a lot of maintenance
+is it time consuming
+is an aquarium time consuming
+is it difficult to keep fish
+is it difficult to have an aquarium
+is it hard to keep an aquarium
+is it hard to keep a tank clean
+is it easy to have a fish tank
+is keeping fish easy
+is keeping fish complicated
+is fishkeeping difficult for a beginner
+is a small tank less work
+is a bigger tank more work
+is a big tank easier than a small one
+is a nano tank harder
+is a shrimp tank easy to look after
+is it doable with a full time job
+can i keep fish if i work all day
+can i have fish if im never home
+can i have fish if i travel a lot
+can i manage a tank with two small kids and a job
+do fish need a lot of care
+do fish need a lot of attention
+do fish take a lot of time
+are fish high maintenance
+are fish low maintenance pets
+are fish good pets for busy people
+are fish easier than a cat
+are goldfish a lot of work
+low maintenance tank
+low maintenance aquarium possible
+easiest tank to look after
+whats the least amount of work
+whats the least maintenance setup
+i am lazy is a fish tank for me
+im really lazy should i get fish
+i have ten minutes a day is that enough
+i only have time at weekends is that enough
+i want one but i dont have much time
+i dont have much time can i still have fish
+does it get easier after the start
+does it get less work after a while
+do you have to do something every day
+do i have to look after it every day
+do you have to clean it all the time
+do i have to be home every day
+i am eighty one years old, would the care of an aquarium be too much for me
+would an aquarium be a great deal of work for an elderly person
+before i buy one i would like to know how much work it makes
+thinking about getting a fish, is it a hassle
+am i biting off more than i can chew with a fish tank
+is it worth the effort
+effort per week
+time per week
+maintenance time
+workload
+[planned] how much work will this be
+[planned] will that be a lot of work
+[planned] is this one hard to look after
+[after set-up] is that a lot of work
+[after set-up] sounds like a lot of work
+[after jobs] how long does that take
+[after jobs] how much time is that
+[after jobs] thats a lot of work
+[after water-change] how long does that take
+[after change-how] how long does it take
+[after cost-start] and how much time
+[after cost-run] and how much work is it
+[after tank-to-buy] is that a lot of work
+[after about] is that a lot of work
+is fishkeeping hard
+is fishkeeping hard for beginners
+is an aquarium difficult for a beginner
+is keeping an aquarium difficult
+is a fish tank hard for someone who never had one
+how difficult is an aquarium
+how difficult is it to keep a tank
+how hard is it to keep fish alive
+how hard is it to have an aquarium
+how much of my time will the tank take
+how long do i spend on it each week
+how long does it take to look after it each week
+is fish keeping easy or hard
+is it a lot of trouble to have fish
+is it a hassle to have fish
+is it a lot of hassle
+are fish a hassle
+are fish hard work
+is it hard work
+is a planted tank a lot of work
+is a goldfish tank a lot of work
+is a large tank more work than a small one
+does a bigger tank mean more work
+small tank less work?
+do i have to do something for the tank every day
+do i need to do something every day or just once a week
+i am too lazy for a lot of cleaning, are fish for me
+i dont have much time, is a tank for me
+not much time but i want an aquarium
+too busy for a fish tank?
+tank with the least work
+the least work possible
+is that a lot of faff
+how much of my weekend goes into it
+minutes a day
+do i have time for a tank with a full time job
+is it a low maintenance pet
+how much looking after does it want
+lots of work?
+im lazy, is it for me
+hours per week
+compared to a dog how much work
+does it take over your life
+hours per week for this hobby
+how much of my free time does it eat
+does it take a lot of time every week
+how many minutes a week
+i work long hours, can i have a tank
+how much time do i need for it every day
+is an aquarium more work than a cat
+low effort tank possible?
+do i have time for that with two kids
+is a fish tank high maintenance
+how long does it take a week
+how much time each week
+how many hours a week does it take
+does it take long every week
+is it a lot of work each week
+minutes per week for looking after it
+how long will i need for it every week
+how many hours a week does it eat up
+do i have time for this
+im always at work, is a tank a good idea
+im {number} years old, is it too much work for me
+is an aquarium a lot of work
+how long does looking after it take
+
+== jobs
+[toxic] what do i do right now
+# What to do today or this week, which jobs are due, what now, how to look after the tank.
+what do i need to do today
+what now
+what should i do every week
+anything due
+what do i do today
+what do i do now
+what do i do next
+what should i do today
+what should i be doing
+what should i do next
+what should i do with my tank this week
+what needs doing
+what needs doing this week
+what needs to be done
+what is there to do
+whats next
+whats on for today
+whats due
+what is due this week
+what jobs are due
+which jobs do i have to do
+whats left to do
+what have i forgotten to do
+what do i have to do every day
+what do i have to do every week
+what do i have to do every month
+what do i do weekly
+what are my tasks
+what are my chores
+what are my weekly jobs
+what is the weekly routine
+what should my routine be
+todo
+to do list
+to do list for my tank
+todays tasks
+tasks for this week
+jobs for the weekend
+this weeks jobs
+is anything due
+is anything overdue
+is something overdue
+am i behind on anything
+is there anything i should do today
+is there anything to do
+do i need to do anything
+do i need to do anything today
+do i need to do anything with the tank this weekend
+do i have to do something now
+nothing to do today?
+anything i need to do
+anything to do
+anything needs doing
+anything on the list for today
+tank maintenance
+tank maintenance schedule
+maintenance schedule
+maintenance routine
+maintenance checklist
+weekly maintenance
+monthly maintenance what is it
+daily checks
+daily care
+how do i maintain my tank
+how do i maintain a fish tank
+how do i look after my tank
+how do i look after this tank
+how do i take care of my aquarium
+how do i take care of a fish tank
+how do i care for the tank
+how do i keep the tank in good shape
+how do i keep my tank healthy
+how often do i clean my tank
+how often should i clean the tank
+how often do you clean a fish tank
+when do i clean the tank
+do i need to clean the tank today
+is it time to clean the tank
+what should i clean and when
+what do i check every day
+remind me what to do
+plan my week
+give me a plan for this week
+make me a cleaning schedule
+set up a maintenance plan for me
+ive got an hour today what should i do on the tank
+got half an hour free anything the tank needs
+i have some time on saturday, what does my aquarium need
+would you tell me what tasks await me this week
+i should like a list of the duties an aquarium brings with it
+its sunday what do i have to do again
+been a week whats next
+just got home from work anything the tank needs
+[running] what now then
+[planned] what do i do next
+[planned] whats the next step
+[planned] what should i do now
+[cycling] what do i do today
+[cycling] whats next
+[cycling] anything to do right now
+[after all-well] what should i do then
+[after all-well] so what do i do
+[after water-change] and what else do i do every week
+[after water-change] what else is there to do
+[after change-how] what else do i need to do
+[after time-needed] what do you have to do
+[after time-needed] what work is that
+[after jobs] and tomorrow
+[after jobs] and next week
+[after jobs] what else
+[after jobs] and every month
+[after jobs] what first
+how do i look after an aquarium
+how do i look after the aquarium properly
+how do i look after my fish tank
+how do i look after a fish tank
+how does one look after an aquarium
+looking after a fish tank
+how to look after a tank
+how do you maintain an aquarium
+what do i have to look at every day
+what should i check daily
+what do i need to check every week
+what should i check once a week
+what should i be doing every day
+what should i be doing each month
+tank care routine
+anything this weekend
+anything for me to do
+what does the tank need from me today
+what does the tank need this week
+to do
+cleaning the tank how
+what is the next step for my tank
+what is the next job
+what tasks do i have
+what duties do i have with my aquarium
+half an hour free what can i do on the tank
+what needs to be done on my tank
+what has to be done this week
+anything i need to do with the tank today
+its sunday, what should i do for the tank
+what did i forget
+next task
+weekly routine please
+what are my jobs
+is there maintenance to do
+remind me what needs doing
+tank is running, what do i do each week
+daily routine
+[cycling] whats the job for this week
+[planned] whats my next step
+[after water-change] what else do i have to do
+what do i have to do today
+whats on the list this week
+what have i forgotten
+do i need to do something for the tank now
+weekly routine
+whats the next chore
+what do i do every month
+to do list please
+tasks for the weekend
+[toxic] what do i do now
+[toxic] ok what should i do this minute
+[toxic] whats the first thing to do
+[toxic] tell me what to do today
+what do i need to do this week
+
+== all-well
+# Is everything fine with my tank, check it, any problems. Only the water is water-ok.
+are my fish ok
+are my fish alright
+is my tank ok
+is everything ok with my tank
+is my tank healthy
+check my tank
+are the fish doing ok
+is everything ok
+is everything alright
+is everything fine
+is everything good in there
+is everything as it should be
+is it all ok
+is it all good
+all good?
+all ok in there
+everything ok
+is my tank alright
+is my tank fine
+is my tank doing well
+is my tank in good shape
+is my aquarium healthy
+is the tank ok
+is the tank running fine
+is this tank good
+is my setup ok
+is my setup good
+is anything wrong with my tank
+is anything wrong
+is something wrong with my tank
+is there anything wrong
+is there a problem
+is there a problem with my tank
+is there anything i should worry about
+is there anything i should change
+is there anything i am doing wrong
+is there anything i can do better
+do i have any problems
+do you see any problems
+any problems
+any problems with my tank
+any issues
+any warnings
+anything wrong
+anything i should know
+anything to worry about
+anything i should fix
+should i be worried about anything
+should i be worried about my tank
+how is my tank
+how is my tank doing
+how is my tank looking
+how is it going in there
+hows my tank
+hows everything
+hows it looking
+how are my fish
+how are my fish doing
+how are the fish
+how are they doing
+how are my shrimp doing
+how am i doing
+am i doing it right
+am i doing everything right
+am i doing anything wrong
+am i doing ok
+did i do everything right
+did i set it up right
+did i make any mistakes
+have i done something wrong with this tank
+can you check my tank
+can you look at my tank
+please check my aquarium for problems
+could you have a look whether everything is in order with my aquarium
+would you kindly tell me if there is something amiss with my tank
+i am new to this and just want to know if my tank is alright
+i only want to be sure that my animals are well
+tank check
+tank health check
+health check
+status
+status report
+tank status
+give me an overview
+check everything
+rate my tank
+review my tank
+what do you think of my tank
+what do you think of my setup
+what is wrong with my tank
+whats wrong with my tank
+what could i improve
+what would you change
+what should i improve
+whats the state of my tank
+do my fish have everything they need
+do my fish have a good life in there
+is this a good home for them
+are they ok in there
+are they alright in there
+are the shrimp ok
+are my animals ok
+is he ok in there
+does my tank look healthy to you
+fish seem fine but im never sure, is it all ok
+[planned] is my plan ok
+[planned] is my plan any good
+[planned] does this plan work
+[planned] would this work
+[planned] any mistakes in my plan
+[planned] will this tank work
+[after water-ok] and everything else
+[after water-ok] is the rest ok too
+[after jobs] is everything else ok
+[after overstocked] anything else wrong
+[after all-well] anything else
+is it all good in there
+all good with my tank
+all good in my tank?
+all well?
+hows the tank
+hows the tank doing
+hows my aquarium
+hows my tank doing
+how does my tank look
+how does it look
+how does my tank look to you
+is my tank in order
+is my tank in good condition
+is my tank happy
+is this right the way i have it
+am i doing it all right with my tank
+am i looking after it right
+am i looking after my fish properly
+am i keeping them right
+is what im doing ok
+have i got it right
+everything alright with the fish
+everything all right in the tank
+fish ok?
+anything i did wrong
+how are things in the tank
+how is my aquarium doing
+how is the tank today
+hows it going in the tank
+what is the state of my tank
+what state is my tank in
+are my fish alright in there
+are they all right in this tank
+rate my setup
+give my tank a score
+what would you do differently
+would you change anything about my tank
+do you see anything wrong
+everything ok?
+all good with my tank?
+any trouble in there
+quick check please
+tell me if somethings wrong
+is my setup alright
+give my tank a once over
+is there anything to worry about
+[toxic] do i have to panic
+[toxic] how serious is it in there
+should i be panicking
+is it time to panic
+do i need to worry right now
+[after all-well] nothing else
+[after water-ok] so everything is fine
+all good in there?
+do you see any problem
+give me a health check of my tank
+anything i should worry about
+what would you improve
+is my aquarium in good shape
+does it all fit together
+[toxic] is it as bad as it looks
+[toxic] should i be scared
+[toxic] should i be worried
+is it bad news
+tell me if i need to worry
+
+== holiday
+# Going away for days or weeks: food, a sitter, a feeder, food blocks.
+going away for two weeks what about the fish
+who feeds them when im on holiday
+are holiday food blocks ok
+going on holiday
+going on holiday what do i do with the fish
+going on vacation
+im going on vacation for 10 days
+im going away
+im away for the weekend
+im away for a week
+were away for a fortnight
+we are going away for three weeks in summer
+away for a month
+gone for 5 days
+gone all weekend is that ok
+off to spain for two weeks what about the tank
+i have to travel for work for 4 days
+im on a business trip next week
+i have to go into hospital for a week, what about my fish
+i will be visiting my daughter for ten days, who takes care of the aquarium
+we shall be away over christmas, how do we leave the fish
+what about the fish when im on holiday
+what do i do with my fish when i go away
+what do i do when i go away
+what do i do before i go on holiday
+what should i do before i leave
+how do i prepare the tank for a holiday
+how do i leave my tank for two weeks
+how do i leave the fish alone
+how do people with fish go on holiday
+how do i feed them while im away
+how long can i leave my fish alone
+how long can i leave the tank alone
+how long can i go away for
+how long can i leave them without anyone looking after them
+can i leave my fish for a week
+can i leave my fish alone for a weekend
+can i leave the tank for 3 weeks
+can i leave him alone for 5 days
+can the shrimp be alone for two weeks
+can they manage without me for a week
+will they be ok while im away
+will he be ok alone for a week
+will my fish survive two weeks alone
+will they starve while im on holiday
+is it ok to go away for 10 days
+do i need someone to feed them while im away
+do i need a fish sitter
+do i need a pet sitter for fish
+do i have to ask my neighbour to feed them
+can my neighbour feed them
+can my mum feed them while im gone
+what do i tell the person who feeds them
+what instructions do i leave for the sitter
+note for the fish sitter
+my friend is looking after my fish and hes never had fish
+im worried the neighbour will overfeed them
+how much should the sitter feed
+who looks after the fish
+do i need an automatic feeder
+is an automatic feeder any good
+are automatic feeders safe
+which automatic feeder for holidays
+auto feeder for vacation
+feeding blocks
+do holiday blocks work
+do those white food blocks work
+are weekend feeders any good
+is a vacation block safe for the water
+should i do a water change before i go away
+do i do a big water change before the holiday
+should i turn the heater down when im away
+do i leave the light on while im away
+do i turn everything off when i go on holiday
+what about the lights when nobody is home
+can i feed them extra before i leave
+do i feed more before i go
+do i take my betta with me on holiday
+can i take the fish with me
+came back from holiday what do i do first
+back from holiday what should i check
+fish food for vacation
+holiday mode
+[after days-without-food] and for two weeks holiday
+[after days-without-food] im away for 3 weeks though
+[after days-without-food] what if im on holiday
+[after feed-how-often] what about when im away
+[after feed-how-often] and on holiday
+[after holiday] and for 3 weeks
+[after holiday] what about a month
+[after holiday] what if nobody can come
+[after holiday] is an automatic one better
+[after holiday] do i do a water change first
+[after holiday] what do i tell her
+[after jobs] who does that when im away
+[after time-needed] and when i go on holiday
+[after water-change] im away that week
+water change before holiday
+should i change water before i go on holiday
+do i change the water before we leave
+do i clean the tank before i go away
+heater down while im away
+do i leave the heater on while im on holiday
+do i turn the temperature down when i go away
+do i feed them before i leave
+do i switch the filter off while im away
+im not home next week
+nobody is home for a week
+nobody home for 10 days what about the fish
+nobody can feed them for a week
+no one to feed them while were away
+im leaving tomorrow for a week
+leaving the fish alone for a week
+leaving the tank for two weeks
+who takes care of them when im gone
+two weeks in italy and the fish
+can they be without me for a week
+can they cope without me for a week
+who feeds the fish when we are away
+who looks after the fish when we are away
+who looks after my tank when im on holiday
+we go away for christmas what about the fish
+we are away over christmas
+we are away for easter
+away from home for 6 days
+trip for two weeks fish at home
+going away for ten days
+who feeds them when im gone
+off to spain for two weeks
+weekend trip, fish alone
+is an automatic feeder good
+home for christmas, tank stays here
+neighbour is feeding them, what do i tell her
+semester break and nobody is here
+holiday blocks yes or no
+can i leave them alone for five days
+im in hospital next week
+business trip
+who looks after the fish over easter
+three weeks in australia
+do they manage a week on their own
+off to spain for ten days
+we leave on friday, what do i prepare
+do the holiday food blocks work
+weekend trip, do they need anything
+neighbour looks after the fish, what do i tell him
+three weeks away, possible?
+at my parents over christmas, fish alone
+[after holiday] and for two weeks
+[after holiday] what about the light
+[after holiday] my neighbour has no clue about fish
+i study away from home, what about the holidays
+going home for the break, what about him
+who looks after him over the break
+nobody home for two weeks
+should i feed them extra before we leave
+do i turn the temperature down while im away
+uni break and the flat is empty
+do i change the water before i go away
+[after water-change] im not here next week
+business trip for ten days
+leaving on friday, what do i have to do for the fish
+light on or off while were away
+who looks after the co2 when im away
+
+== moving
+# Move the tank to another room or house.
+can i move the tank with water in it
+can i lift the tank with water in
+can i move my tank across the room
+can i slide the tank with water in it
+do i have to empty the tank to move it
+how do i move my tank
+how do i move a fish tank
+how do i move an aquarium
+how do i move the tank with fish in it
+how do i move house with a fish tank
+how do i move house with fish
+how do i transport my fish to the new flat
+how do i transport the tank
+how to transport a betta
+how do i carry a tank
+moving a fish tank
+moving house
+moving house with an aquarium
+moving to a new apartment and i have a tank
+moving fish long distance
+im moving next month what do i do with the tank
+im moving house what about the fish
+im moving to a new flat how do i get the fish there
+were moving 300 km away and have a 200 litre tank
+we are moving to a smaller apartment and wish to take the aquarium along, how is this done
+i would like to stand the aquarium in another room, what do i have to pay attention to
+i want to move the tank to the other side of the room
+i need to move my tank
+i need to move the tank a few centimetres
+i just want to shift it 10 cm to the left
+i want to rearrange the room, can the tank move
+need to paint the wall behind the tank how do i move it
+new floor being laid the tank has to move
+tank needs to go to another room
+taking the tank to my new house
+can i move the tank
+can i move a tank with fish in it
+can i move the tank with fish in it
+can i move it while its full
+can i move it half full
+can i push the tank along the table
+can i carry a 20 litre tank with water in it
+can i lift a full tank
+can two people carry a full tank
+can i pick up the tank
+can i leave the sand in when i move it
+can i leave the plants in while moving
+can the gravel stay in when moving the tank
+is it ok to move a full tank
+is it safe to move a tank with water
+is it dangerous to lift a tank with water in
+will the tank crack if i move it
+will moving the tank hurt the fish
+will moving stress my fish
+does moving the tank restart the cycle
+do i lose the bacteria when i move
+do i have to take everything out to move it
+do i have to take the water out before moving
+do i have to drain it first
+do i keep the old water when moving
+should i save the water when i move
+how much water do i leave in when i move it
+how do i keep the filter alive during a move
+how long can fish stay in a bag during a move
+how long can fish stay in a bucket in the car
+what do i put the fish in for the car ride
+4 hour drive with fish how
+driving with fish in the car
+taking my fish to uni
+taking fish on a train
+can i take fish on a plane
+do moving companies take aquariums
+where do the fish go on moving day
+what order do i do things in when moving
+what do i do first when moving a tank
+upgrading and moving the tank at the same time
+[after place] how do i move it there
+[after place] can i still move it
+[after place] ok i need to move it then
+[after sunlight] how do i move it
+[after sunlight] can i move it now its full
+[after tank-weight] can i lift it
+[after tank-weight] how do i move it then
+[after stand] how do i get it off there
+[after moving] with the fish in
+[after moving] and the filter
+[after moving] and the sand
+[after moving] how long can they stay in the bucket
+[after leak] how do i move it
+how do i transport my betta when i move
+how do i transport fish in a car
+how do i pack the tank for a move
+how do i pack the fish for the move
+what order for moving house with a tank
+in what order do i take the tank apart for the move
+how do i take the tank apart to move it
+how do i shift a tank a little
+shift the tank a bit
+slide the tank along
+can the tank be moved
+can the tank be moved with water
+tank in a removal van
+we move in two weeks and i dont know what to do with the tank
+i am moving out and taking the tank
+how do i get my fish to the new house
+how do i get my fish to the new flat
+how do i bring my fish to the new house
+fish in the car for three hours
+fish in the car to the new house
+taking the fish with me when i move to uni
+flying with fish
+can fish fly on a plane when i move abroad
+old water when moving keep it or not
+do i take the old water with me when i move
+where do i put the fish on moving day
+fish on moving day
+stand the tank somewhere else
+want to put the tank somewhere else how
+i want the tank in another room
+the tank has to go to another room
+move the tank a little to the left
+move the tank 20 cm
+nudge the tank a bit
+im moving house
+move the tank to the other wall
+new flat, how do i take the aquarium with me
+can we lift it with water in
+shift it a metre to the right
+how do i transport a 200 litre tank
+moving van and aquarium
+do i empty it to move it
+tank to another room
+moving in with my girlfriend and the fish are coming too
+slide the cabinet with the full tank on it
+we get a new flat, how does the tank come with us
+how do i carry a full tank
+shift it a metre to the left
+transport fish for two hours by car
+can i move it with water in
+put the tank in another room, how
+how long can they stay in a bag for the move
+how do i carry a {fish} to the new flat
+moving the tank to another room
+[after moving] how long can they be in a bucket
+do i empty the tank to move it
+moving house in two weeks with fish
+can i push the full tank a bit
+how do i transport a {fish}
+
+== cats
+# Cats, dogs and other pets near the tank.
+will my cat get the fish
+my cat keeps trying to get in the tank
+how do i keep the cat out of the tank
+is my cat a danger to the fish
+cat drinks from the fish tank
+cat stares at the tank all day
+my cat
+i have a cat
+i have a cat is that a problem
+i have two cats can i still get fish
+i have a dog is a fish tank ok
+cat and fish tank
+cats and aquariums
+can cats and fish live together
+can i have fish if i have a cat
+can i have a fish tank with a cat in the house
+can my cat hurt the fish
+can the cat catch the fish
+can the cat eat my fish
+can a cat knock over a fish tank
+can the cat fall in
+could the cat push the tank off
+will the cat eat the fish
+will my cat leave them alone
+will the dog bother the fish
+will the dog knock it over
+cat wants to eat my fish
+cat tries to catch the fish
+cat hunts the fish through the glass
+cat sits on top of the tank
+cat sleeps on the lid
+cat lies on the tank because its warm
+cat jumps on the aquarium
+cat puts her paw in the water
+cat paws at the glass
+cat scratches at the glass
+cat knocked something into the tank
+cat got a fish out of the tank
+the cat fished out my guppy
+kitten is obsessed with the tank
+the kitten watches them for hours
+my cat watches the tank all day does it stress the fish
+does it scare the fish when the cat watches them
+do fish get stressed by cats
+are fish afraid of cats
+are my fish afraid of the dog
+cat hair in the tank
+dog hair in the water
+is cat hair bad for fish
+is it bad if the cat drinks the tank water
+is tank water safe for cats to drink
+is fish tank water poisonous for my dog
+my dog drank from the aquarium
+my dog drinks the fish water is that ok
+how do i keep my cat away from the tank
+how do i stop the cat drinking from it
+how do i stop my cat jumping on the tank
+how do i cat proof my tank
+cat proof tank
+cat proof lid
+keep cat out of aquarium
+keep cat off the lid
+do i need a lid because of the cat
+what kind of tank with cats in the house
+i am afraid that our cat will put its paw into the aquarium, what helps against it
+we keep a very curious tomcat, would an aquarium be wise at all
+my cat goes crazy when she sees the fish lol
+the neighbours cat comes in and stares at my fish
+can the parrot be in the same room as the tank
+bird in the same room as an aquarium ok?
+hamster cage next to the aquarium
+ferrets and fish tank
+puppy keeps barking at the fish
+our dog barks at the tank does it scare them
+i worry about the cat
+pets near the tank
+is it safe with a cat around
+[after lid] because of the cat
+[after lid] i have a cat
+[after lid] does that keep the cat out
+[after place] i have a cat
+[after place] can the cat get on it
+[after place] and the cat
+[after tank-to-buy] i have a cat though
+[after set-up] we have cats is that ok
+[after cats] and the dog
+[after cats] what if she drinks from it
+[after cats] does it stress them
+[after missing-fish] could it be the cat
+[after jumped-out] could the cat have got him
+[after children] and with a dog
+cat keeps watching the fish
+cat keeps going to the tank
+cat drinks out of the aquarium
+cat drinks the water of the tank
+cat got into the tank
+cat ate my fish
+the cat and the fish
+the dog and the tank
+does the cat stress my fish
+does the cat scare the fish
+is the tank safe with a dog in the house
+is a tank safe with cats in the house
+curious cat and a tank
+curious cat will she leave the tank alone
+hamster and fish tank in one room
+parrot and fish tank in one room
+other pets next to the tank
+other pets in the house and a tank
+are other pets a problem for the tank
+is a dog a problem for the tank
+does my dog scare the fish
+rat cage next to the tank
+my cat fishes in the tank
+kitten is obsessed with the fish
+dog drinks out of it
+paws in the water
+cat sits on the lid
+will the cat eat my fish
+we are getting a cat, what about the aquarium
+how do i keep the cat out
+cat knocks things over
+cat vs fish
+my cat sits in front of it all day
+the cat drinks from the tank
+dog knocks against the stand
+paw in the water
+is the cat a danger for the fish
+how do i keep the kitten away from the tank
+do the fish get scared of the cat
+parrot and fish in the same room
+two cats at home, bad idea?
+my cats jump on everything, is a tank asking for disaster
+cat proof the tank
+
+== children
+# Is a tank right for a child, is it safe with small children. Which fish suits one is easy-fish.
+can my 6 year old look after it
+is a fish tank good for kids
+can my kid look after the fish
+can a child look after a fish
+is this ok for a child
+fish tank for kids
+fish tank for a child
+fish tank for my 5 year old
+aquarium for kids room
+aquarium for my sons birthday
+are fish good pets for kids
+are fish a good first pet
+are fish a good pet for a 7 year old
+is an aquarium a good present for a child
+is a betta a good pet for a child
+is my daughter old enough for a fish tank
+is my son too young for fish
+is 4 too young for a fish
+is it a good idea to get a child a fish
+is it safe to have a tank with a toddler
+is a fish tank safe with a baby in the house
+is a fish tank safe in a kids room
+is it dangerous for small children
+is it dangerous if my kid puts his hand in
+is the tank a danger to my toddler
+at what age can a child have a fish
+at what age can kids look after fish on their own
+what age is right for an aquarium
+what age for a first fish
+from what age
+how old should a child be to have a fish tank
+how old do you have to be to take care of fish
+how do i get my kids involved
+how do i make the tank safe for kids
+how do i keep my toddler away from the tank
+how do i childproof the tank
+childproof aquarium
+child safe tank
+can kids help with the tank
+can kids feed the fish
+can my daughter feed them
+can my 3 year old feed the fish
+can my child do the water change
+can children clean the tank
+can a 10 year old look after an aquarium alone
+can my little brother have fish
+can a toddler pull the tank over
+could my kid tip the tank over
+could a child drown in it
+my toddler bangs on the glass
+my toddler keeps hitting the glass
+my son keeps throwing things into the tank
+kids keep putting toys in the tank
+kids tap on the glass all the time
+my daughter wants a fish
+my daughter wants a fish tank for christmas is that a good idea
+my son is begging for a goldfish
+my kids want fish
+my grandchildren would like an aquarium, are they able to look after it by themselves
+my grandson is six and very careful, may he feed the fish
+im 11 can i have a fish tank
+im 12 and want fish can i do it on my own
+i am 9 years old can i look after a fish
+my mum says im too young for fish
+will my kid get bored of it
+what can a child do on the tank
+what can a 5 year old do to help
+what jobs can kids do
+what do i need to watch out for with small kids
+do kids learn something from an aquarium
+do i have to do all the work if i buy my son a tank
+do children lose interest in fish quickly
+fish tank in a nursery school
+class pet fish for school good idea
+kindergarten wants an aquarium
+teaching kids with a fish tank
+tank for a childs bedroom
+kids and aquariums
+toddler and fish tank
+baby proofing
+[after time-needed] can a child do that
+[after time-needed] can my son do it
+[after time-needed] and for a kid
+[after easy-fish] can a child look after it
+[after easy-fish] can my 7 year old do it on his own
+[after set-up] its for my son
+[after set-up] its for a child is that ok
+[after place] in the kids room
+[after place] in my daughters room
+[after electric-safety] and for kids
+[after feed-how-much] can my kid do that
+[after children] and with a toddler
+[after children] what age
+[after children] can she feed them
+is a tank safe with a baby
+is an aquarium safe with a baby around
+is an aquarium safe for toddlers
+is a glass tank dangerous with a toddler
+we have a baby is a tank safe
+what do i watch out for with children
+what should i be careful about with kids
+kids and a fish tank
+good for kids?
+good present for a child?
+right for a 5 year old?
+fish as a pet for my daughter
+is a tank dangerous for a child
+is an aquarium dangerous for kids
+is a fish tank dangerous with small kids
+is a 4 year old too young for a fish
+is she too young for a fish tank
+is he old enough for his own tank
+too young for fish?
+old enough for a fish tank?
+how old must a child be for an aquarium
+how do i make it child safe
+child safety and the aquarium
+aquarium for a kindergarten
+aquarium in a school
+can my brother who is 8 have a fish tank
+my little sister wants a fish
+is a fish a good pet for my son
+my son is 4, is a tank a good idea
+fish for the kids room
+pet for my daughter
+toddler and glass tank
+is it a good first pet for a child
+what can go wrong with little kids around
+can a ten year old look after it
+baby in the house and an aquarium
+will the kids learn something
+grandkids visit, is it safe
+is a tank ok for a five year old
+can my daughter feed them alone
+fish as first pet for a kid
+at what age can a child look after fish
+kid put his hand in the water
+baby on the way, tank a problem?
+how do i explain it to the kids
+is that a good pet for a child
+is my tank safe around a toddler
+my child wants a {fish}
+my daughter wants a {fish}, good idea?
+my son wants a pet for his room
+my daughter would like a tank
+what age is right for a first fish
+aquarium in a kindergarten
+fish for a six year old, good idea?
+what are the risks with a toddler around
+my daughter wants a pet, are fish right for her
+which jobs can a child do on the tank
+what should i look out for when small kids are near the tank
+is a fish a good first pet
+can my son look after them alone
+grandchildren visit often, is the tank safe
+the kids want to help, what can they do
+
+== compare
+# The difference between two named animals, or which of them is better. Sand or gravel is substrate-which.
+{fish} or {fish}
+whats the difference between a {fish} and a {fish}
+which is better {fish} or {fish}
+{shrimp} vs {shrimp}
+{snail} or {shrimp}
+{fish} or a {fish}
+{fish} compared to {fish}
+{fish} versus {fish} for a small tank
+{fish} and {fish} difference
+difference {fish} {fish}
+difference between {shrimp} and {shrimp}
+whats the difference between {snail} and {snail}
+what is the difference {fish} {fish}
+what makes a {fish} different from a {fish}
+how are {fish} different from {fish}
+how do {fish} differ from {fish}
+how do i tell a {fish} from a {fish}
+how can i tell {fish} and {fish} apart
+i cant tell a {fish} from a {fish}
+are {fish} and {fish} the same
+are {fish} and {fish} the same thing
+are {fish} and {fish} related
+are {fish} the same as {fish}
+is a {fish} the same as a {fish}
+is a {fish} just another name for {fish}
+is a {fish} better than a {fish}
+are {fish} better than {fish}
+are {fish} easier than {fish}
+are {fish} easier to keep than {fish}
+are {fish} hardier than {fish}
+are {fish} bigger than {fish}
+are {fish} calmer than {fish}
+are {fish} more colourful than {fish}
+is a {fish} more work than a {fish}
+is a {snail} better than a {shrimp}
+do {fish} get bigger than {fish}
+do {fish} live longer than {fish}
+do {shrimp} eat more algae than {snail}
+does a {fish} need more room than a {fish}
+which is easier a {fish} or a {fish}
+which is easier to keep {fish} or {fish}
+which is prettier {fish} or {fish}
+which is bigger a {fish} or a {fish}
+which is smaller
+which is hardier {fish} or {fish}
+which is more peaceful {fish} or {fish}
+which are better algae eaters {shrimp} or {snail}
+which is better for beginners {fish} or {fish}
+which is better for a beginner a {fish} or {shrimp}
+which one is better a {fish} or a {fish}
+which one is easier the {fish} or the {fish}
+which one should i get {fish} or {fish}
+which one would you take, {fish} or {fish}
+which would be better in my tank {fish} or {fish}
+which suits my tank better {fish} or {fish}
+should i get {fish} or {fish}
+should i get a {fish} or a {fish}
+should i choose {shrimp} or {snail}
+should i go for {fish} or rather {fish}
+do i take {fish} or {fish}
+{fish} or {fish} what do you think
+{fish} or {fish} for a first tank
+{fish} or {fish} whats better
+{fish} or {shrimp} which is less work
+better {fish} or {fish}
+better pet {fish} or {fish}
+cant decide between {fish} and {fish}
+i cant decide between a {fish} and a {fish}
+im torn between {fish} and {fish}
+im thinking about either {fish} or {fish}
+my husband wants {fish} and i want {fish}, who is right
+i hesitate between {fish} and {fish}, which would you advise
+compare {fish} and {fish}
+compare {shrimp} with {snail}
+can you compare a {fish} with a {fish} for me
+pros and cons {fish} {fish}
+would you explain to me what distinguishes a {fish} from a {fish}
+the shop has both {fish} and {fish}, i only want one kind, which
+in the shop {fish} and {fish} looked exactly the same to me
+the {fish} looks just like the {fish} whats the difference
+why is a {fish} better than a {fish}
+[after about] or a {fish}
+[after about] is a {fish} better
+[after about] how is that different from a {fish}
+[after about] is that easier than {fish}
+[after easy-fish] or {fish}
+[after easy-fish] {fish} or {fish} then
+[after what-next] {fish} or {fish}
+[after what-next] which of the two is better
+[after compare] which is easier
+[after compare] which one gets bigger
+[after compare] which would you take
+[after compare] and {fish}
+[after compare] so which one
+how can i tell a {fish} from a {fish} in the shop
+how do you tell {fish} and {fish} apart
+telling {fish} and {fish} apart
+{fish} or {fish} which is hardier
+{shrimp} or {shrimp} for algae
+what is better {shrimp} or {snail}
+whats better a {fish} or a {fish}
+whats nicer {fish} or {fish}
+whats the difference {shrimp} {shrimp}
+i want either a {fish} or a {fish}
+whats the difference, {fish} and {fish}
+which is nicer {fish} or {fish}
+{fish} vs {fish} for my tank
+who grows bigger {fish} or {fish}
+{shrimp} or {snail} for a beginner
+which of the two is better {fish} or {fish}
+do {fish} poop more than {fish}
+which eats more {fish} or {fish}
+[after about] is that better than a {fish}
+[after what-next] which of those is easier
+[after what-next] which one of them is prettier
+prettier: {fish} or {fish}
+which looks better {fish} or {fish}
+which colour form is nicer
+which kind of {fish} looks best, the red or the blue one
+whats the nicest strain of {fish}
+{fish} versus {fish}, which is easier
+whats the difference between {fish} and {fish}
+cant decide between {fish} and {shrimp}
+which is better, {plant} or {plant}
+who is hardier, {fish} or {fish}
+{snail} or {shrimp} for a small tank
+which of the two would you take
+who eats more, {fish} or {fish}
+which is prettier, {fish} or {fish}
+which variety of {fish} is nicer
+who grows bigger, {fish} or {fish}
+which one makes less mess, {fish} or {fish}
+is a {fish} harder to keep than a {fish}
+[after about] how is it different from {fish}
+{fish} vs {fish}
+{plant} vs {plant}
+{fish} or {fish}, who eats more
+who is bigger, {fish} or {fish}
+
+== word
+# What a word means: cycling, GH, bioload.
+what is gh
+what does cycling mean
+what does bioload mean
+what is cycling
+what is kh
+what is a bioload
+what is the nitrogen cycle
+what is nitrate
+what is nitrite exactly
+what is ammonia
+what is ph
+what is water hardness
+what is a siphon
+what is mulm
+what is detritus
+what is biofilm
+what is a hob filter
+what is a canister filter
+what is a sponge filter
+what is a drop checker
+what is a dechlorinator
+what is a livebearer
+what is a labyrinth fish
+what is a nano tank
+what is a community tank
+what is a species tank
+what is a quarantine tank
+what is a root tab
+what is aquasoil
+what is an epiphyte
+what is a rhizome
+what is old tank syndrome
+what is new tank syndrome
+whats a cycled tank
+whats a schooling fish
+whats an air stone
+whats fry
+whats a stem plant
+whats a carpet plant
+whats gh and kh
+whats ppm
+whats a bacterial bloom
+whats a substrate
+whats the meaning of kh
+whats the nitrogen thing everyone talks about
+whats that word berried
+what are tannins
+what are livebearers
+what are infusoria
+what are root tabs
+what are bottom dwellers
+what are beneficial bacteria
+what are macros and micros
+what are parameters
+what does gh stand for
+what does kh stand for
+what does ppm mean
+what does hob mean
+what does bba mean
+what does low tech mean
+what does fishless cycling mean
+what does brackish mean
+what does moulting mean
+what does nocturnal mean
+what does hardscape mean
+what does the word substrate mean
+what does it mean when a tank is cycled
+what does it mean when people say cycle
+what does it mean if a shrimp is berried
+what do they mean by bioload
+what do people mean by turnover
+what do you mean by overstocked
+what do you mean by cycling
+what do you mean by hardness
+what do you mean by conditioner
+what do you call baby fish
+what exactly is carbonate hardness
+what on earth is cycling
+wtf is kh
+meaning of dechlorinator
+meaning of blackwater
+define bioload
+define photoperiod
+definition of biotope
+explain cycling
+explain gh to me like im five
+explain the nitrogen cycle simply
+can you explain what kh is
+can you explain the word quarantine
+could you explain the term general hardness to me
+please explain what is meant by surface agitation
+i do not know the expression water conditioner, what is it
+the shop said my tank isnt cycled, whats that
+the guy at the store said bioload and i just nodded
+everyone writes about cycling what is it
+i keep reading the word tannins, what are they
+i read i need to cycle, what does that mean
+you said substrate, what is that
+you wrote gh, whats that
+never heard of kh
+no idea what gh is
+gh meaning
+kh meaning
+ppm?
+whats the difference between gh and kh
+whats the difference between nitrite and nitrate
+difference between shoaling and schooling
+[after cycle-how] what does that mean
+[after cycle-how] what does cycling even mean
+[after cycle-how] whats cycling
+[after right-water] what is gh
+[after right-water] whats kh
+[after right-water] what does gh mean
+[after raise-value] whats kh
+[after tap-water] what is a dechlorinator
+[after change-how] whats a siphon
+[after overstocked] what does bioload mean
+[after word] and kh
+[after word] and what is gh
+no idea what kh means
+no idea what that word means
+i have no idea what cycling means
+i dont know what gh means
+i dont know what kh is
+i dont know what bioload is
+i dont understand the word substrate
+i do not know what a siphon is
+i do not know this word, dechlorinator
+i dont get what cycling is
+what does conditioner mean
+what is meant by water conditioner
+what is a water conditioner
+what is a hybrid
+what is a gravel vac
+what is general hardness
+what is a protein film
+difference between kh and gh
+difference between gh and ph
+difference between shoal and school
+difference between nitrite and nitrate
+difference between ammonia and ammonium
+the word bioload means what
+what is ph exactly
+what does ph stand for
+what does ph mean
+what does kh mean
+what is meant by ph
+ph what is that
+kh what is that
+gh what is that
+explain ph
+explain ph to me
+explain kh
+explain kh and gh
+what do people mean by kh
+what does the word tannins mean
+what does the word nitrite mean
+what does nitrite mean
+what does nitrate mean
+what does ammonia mean
+what does berried mean
+what does cycled mean
+what does cycled tank mean
+what is a cycled tank
+what is a root tab exactly
+what is a drop checker for
+what is protein film
+what is that nitrogen cycle
+the nitrogen cycle what is it
+nitrogen cycle explained
+what do people mean by hardness
+kh whats that
+what is bioload
+explain the nitrogen cycle
+define gh
+what on earth is a drop checker
+i keep reading par, what does it mean
+nitrate nitrite same thing?
+whats brackish
+what does dechlorinate mean
+is aquasoil just soil
+term i dont know, substrate
+what are ppm
+explain ph like im five
+[after word] in simple words
+[after word] and why does it matter
+explain gh to me
+bioload, whats that
+meaning of ppm
+define epiphyte
+what do people mean by hardscape
+in simple words, what is nitrate
+whats a labyrinth organ
+whats gh and why do people talk about it so much
+what is ph and why should i care
+everyone keeps saying cycling, what is that
+why is everybody obsessed with kh, what is it
+nitrate, whats that then
+people talk about bioload all the time, meaning?
+what does {number} dgh even mean
+kh?? never heard of it
+whats gh and why does it matter
+what is kh and do i need to care
+whats ph and why is everybody talking about it
+what does cycling mean and why do people go on about it
+
+== legal
+# Is it legal to keep, buy or sell an animal or plant.
+are {fish} legal
+is it legal to keep {snail}
+am i allowed to sell my fish
+is it legal to keep a {fish}
+is it legal to own {fish}
+is it legal to have a {fish}
+is it legal to have {fish} in my state
+is it legal to buy {snail}
+is it legal to sell {shrimp}
+is it legal to breed and sell {fish}
+is it legal to import {fish}
+is it legal to take {plant} from a river
+is it illegal to keep {fish}
+is it illegal to own a {snail}
+is it illegal to have {fish}
+is it against the law to keep {fish}
+is it allowed to keep {fish}
+is it forbidden to keep {snail}
+is it even allowed to have a {fish} here
+is a {fish} legal here
+is a {fish} a protected animal
+is the {snail} banned
+is the {snail} illegal
+is {plant} illegal
+is {plant} banned here
+is {plant} an invasive species
+are {snail} legal in the uk
+are {snail} illegal in the eu
+are {snail} banned in europe
+are {fish} illegal in california
+are {fish} allowed in germany
+are {fish} allowed
+are {fish} banned anywhere
+are {fish} protected
+are there laws about keeping {fish}
+are there any rules about keeping {animal}
+are glofish legal
+are apple snails illegal
+are piranhas legal
+can i legally keep {fish}
+can i legally own a {fish}
+can i legally sell my {shrimp}
+can i legally ship {shrimp}
+can i get in trouble for keeping {snail}
+can i get fined for keeping {fish}
+can i keep {fish} without a licence
+can i bring {fish} home from holiday
+can i bring {snail} through customs
+can i take a {plant} across the border
+can i send {shrimp} by post legally
+am i allowed to keep {fish}
+am i allowed to sell baby {fish}
+am i allowed to breed {fish}
+am i allowed to catch fish in the river and keep them
+am i allowed to take {snail} out of a pond
+do i need a permit for {fish}
+do i need a licence to keep {fish}
+do i need a license for a {fish}
+do i need to register my {fish}
+do i need papers for a {fish}
+do i need papers to sell {fish}
+does the law say anything about {fish}
+which fish are illegal
+which fish are banned
+which snails are not allowed
+which plants are forbidden
+what are the laws on keeping {fish}
+what fish am i not allowed to keep
+{fish} legal
+{snail} legal or not
+{snail} banned why
+{plant} legal in uk
+{fish} permit
+the shop would not sell me {snail}, are they forbidden
+someone told me {plant} is not allowed any more, is that so
+i read that {snail} are prohibited in some countries, may i keep them
+would i be breaking the law with a {fish}
+why are {snail} illegal
+why is {plant} banned
+since when are {snail} banned
+[after about] are they legal
+[after about] am i allowed to keep them
+[after about] is that legal here
+[after about] do i need a licence for that
+[after what-next] are they even legal
+[after rehome] am i allowed to sell them
+[after rehome] is it legal to sell them
+[after snail-plague] is it legal to sell them
+[after legal] and in germany
+[after legal] and to sell them
+[after pond] is that allowed
+permit for {fish}
+licence for {fish}
+license to own {fish}
+need a permit to keep {fish}?
+is {fish} prohibited
+are {snail} prohibited
+{snail} prohibited in europe
+may i keep {snail} or are they prohibited
+may i sell my {fish}
+may one keep {fish} at all
+not allowed to keep {snail}?
+is keeping {fish} against the law
+are there fish i am not allowed to keep
+are there plants that are forbidden
+are any aquarium plants banned
+forbidden plants
+forbidden fish
+forbidden snails
+banned plants list
+plants that are not allowed in the uk
+which aquarium plants are illegal
+allowed to keep {fish} here?
+do i need a permit
+are {fish} banned
+can i sell fish legally
+forbidden species
+protected species?
+am i allowed to have {snail}
+am i allowed to have a {fish}
+is {plant} forbidden here
+can i sell fish without a licence
+are {snail} banned
+is it against the law to catch fish for the tank
+landlord says no pets, does a fish count
+is {plant} banned
+is {plant} legal
+is {plant} illegal here
+is {fish} banned
+are {fish} illegal
+can i legally keep {plant}
+is it allowed to sell {plant}
+can i keep {plant} in texas
+is {plant} allowed in germany
+are {fish} allowed in australia
+can i own {fish} in florida
+can i have {animal} in california
+may i keep {plant} in australia
+do they let you keep {fish} in new york
+can i grow {plant} in germany
+
+== release
+# Let fish, snails or plants go in a river or a lake.
+can i let my fish go in the river
+is it ok to put him in a lake
+can i throw the plants in the stream
+release
+can i release my fish
+can i release fish into the wild
+can i release them into the river
+can i release him
+can i release my goldfish into a lake
+can i set my fish free
+can i let them go
+can i let him free in the pond in the park
+can i let my shrimp go in the stream
+can i put my fish in the river
+can i put them in a lake if i dont want them any more
+can i put the snails in the garden pond next door
+can i put the snails outside in the stream
+can i dump my fish in the canal
+can i dump the plants in the pond
+can i throw snails into the river
+can i throw the duckweed in the lake
+can i tip the tank water in the river
+can i empty the tank into the stream
+can i flush the snails down the toilet
+can i flush a live fish
+could i let my guppies out in the creek
+could he live in the river
+could my goldfish live in the lake
+would my fish survive in the river
+would my fish survive in the wild
+would he survive if i let him go
+would they be happier free
+would it be kinder to set him free
+wouldnt he be happier in the sea
+is it ok to release fish
+is it ok to release aquarium snails outside
+is it bad to release fish
+is it cruel to let a fish go in the river
+is it illegal to release fish into a pond
+is it illegal to dump aquarium plants
+is it harmful to let aquarium fish go
+is releasing fish a crime
+are you allowed to release pet fish
+what happens if i release my fish in a lake
+what happens if i let my fish go
+what if i just let them go in the river
+what harm does it do if i put a few guppies in the lake
+why cant i release my fish
+why cant i just let them go
+why is it bad to release goldfish
+why shouldnt i put them in the river
+my goldfish is too big can i put him in the river
+i dont want my fish any more, can i put them in the lake
+nobody wants my fish so ill let them go in the river ok?
+i want to set him free, he looks so sad
+i want to give my fish back to nature
+i would like to give the fish their freedom, may i put them in the brook
+we are moving and want to let the fish go in the village pond
+my son wants to free our fish in the park like in the film
+someone let goldfish go in our pond in the woods, is it a problem
+set free
+free the fish
+let fish go in river
+let them go in the wild
+letting fish go
+letting go of a betta in a creek
+releasing guppies
+releasing pet snails
+release goldfish into pond park
+dump fish river
+put fish back in the wild
+return them to nature
+the river is right behind my house can they go in there
+the lake is warm in summer could they live there
+where can i release my fish
+where can i let him go
+[after rehome] or can i put them in the river
+[after rehome] can i let them go in a lake
+[after rehome] what about the river
+[after rehome] cant i just let them go
+[after overstocked] can i let some go in the river
+[after outgrown] can i put him in the lake
+[after snail-plague] can i put them in the river
+[after snail-plague] can i throw them in the pond in the park
+[after floating-too-many] can i throw it in the river
+[after floating-too-many] can i put it in the lake
+[after stop-breeding] can i let the babies go in the river
+[after release] and the snails
+[after release] and the plants
+[after release] why not
+is it ok to dump my aquarium plants in the pond
+dumping aquarium plants in a lake
+dumping snails in a river
+dump my fish in the lake
+can fish from my tank go into nature
+can i give my fish back to nature
+put my fish in the river
+put him in the lake
+throw them in the river
+let him swim away in the river
+let my goldfish free
+take the fish to the lake and let it go
+could i let them swim off in the stream behind the house
+flush live snails
+flush snails down the loo
+can i flush them alive
+can i pour snails down the drain
+is it harmful for nature if i let them go
+is it harmful to put aquarium plants in the river
+can my fish go into the wild
+would they make it in the wild
+let them out into nature
+can i put him in the lake
+set him free
+let them go in the canal
+would he survive in the river
+pour the {snail} in the pond in the park
+back to nature with him
+flush the live ones?
+is it wrong to release {fish}
+dump my plants in a ditch
+[after rehome] or just the river
+set them free in the lake
+put him in the river, hell be happier
+can i throw old plants in the ditch
+tip the tank water in the garden pond
+is it ok to let {fish} go outside
+can i flush live snails
+can i dump my {fish} in the river
+can i release my fish in a pond
+put my {fish} in the pond in the park
+can i let him go in the river
+i want to give him his freedom
+into the lake with him?
+can i put the plants in the stream
+old tank water into the pond
+is it ok to flush live snails
+set them free in the park pond
+
+== pond
+# Keep fish in a pond or outdoors.
+can i put my goldfish in the pond
+can {fish} live outside
+would they be ok in a garden pond
+can i keep fish outside
+can i keep fish in the garden
+can i keep {fish} outside
+can i keep {fish} in a pond
+can i keep {shrimp} in a pond
+can i keep my tank outside
+can i put my fish outside in summer
+can i put {fish} in the pond
+can i put the fish in our garden pond
+can i put the goldfish outside for the summer
+can i move my goldfish to the pond
+can goldfish live in a pond
+can goldfish live outside in winter
+can goldfish survive winter in a pond
+can {fish} survive outside
+can they live outside
+can they live in a pond
+can he go in the pond
+can they stay out in winter
+can tropical fish live in a pond
+can tropical fish go outside in summer
+could i keep them in a tub on the balcony
+could they go in a tub in the garden
+will {fish} survive in a garden pond
+will they survive the winter outside
+will they freeze in the pond
+would {fish} be ok in our pond
+would he be better off in the pond
+would a pond be better for my goldfish
+which fish can live outside
+which fish can i keep in a pond
+which fish for a small garden pond
+which fish are good for a pond
+what fish can live in a pond all year
+what can live in a mini pond
+what can i keep in a barrel outside
+mini pond on the balcony
+balcony tub fish
+patio pond fish
+half barrel pond
+bathtub in the garden with fish
+summer tubbing
+fish outside
+pond fish
+garden pond
+garden pond stocking
+outdoor pond with shrimp
+outdoor tank
+is it warm enough outside for {fish}
+is my pond big enough for goldfish
+is a 500 litre pond enough for goldfish
+is it ok to have fish on the balcony
+how cold can it get outside for {fish}
+how deep does a pond have to be for goldfish
+how deep must a pond be so it doesnt freeze
+how do i move fish from the tank to the pond
+how do i get the goldfish used to the pond
+how do i keep a pond from freezing
+when can i put them outside
+when do i bring them back in from the pond
+when is it warm enough to put them in the pond
+from what month can they go in the pond
+do {fish} do well in ponds
+do goldfish hibernate
+do goldfish need a heater in a pond
+do i have to feed pond fish in winter
+do i bring the goldfish in for the winter
+do they need to come inside in winter
+herons eat my pond fish
+there is a small pond in our garden, may the goldfish from the aquarium move in there
+we have an old stone trough in the yard, could one keep fish in it
+my grandpa has a pond, can my goldfish go there
+my goldfish are getting big and we have a pond in the garden
+can i mix pond goldfish with my tank ones
+can i bring a pond fish into my tank
+goldfish from the pond into the aquarium
+koi in a pond
+[after outgrown] can he go in our garden pond
+[after outgrown] we have a pond in the garden
+[after outgrown] would a pond be better
+[after tank-size-for] what about a pond
+[after about] can they live outside
+[after about] can they go in a pond
+[after rehome] can i put them in my friends garden pond
+[after right-temperature] can they live outside then
+[after pond] and in winter
+[after pond] how deep
+[after pond] and in summer
+[after heater-needed] can they live in the garden then
+fish in the garden pond
+fish in the garden
+keeping fish in the garden
+keep my fish in the garden
+keep fish in a tub in the garden
+a tub in the garden with {fish}
+old bathtub as a pond
+old bathtub outside for goldfish
+can i have fish in the garden
+can i have my fish outdoors
+can i have an outdoor tank
+when can the fish go outside
+when can the goldfish go out in the pond
+when can they go outside in spring
+putting my fish outside for the summer
+putting fish in the pond
+do they like it outside
+tank on the terrace
+tank on the balcony
+aquarium outside in the garden
+{fish} in the garden pond
+{shrimp} in a mini pond
+fish on the balcony
+fish outdoors
+fish outdoors in summer
+can my fish live outdoors
+can i keep my fish outdoors
+is the balcony ok for a tank in summer
+goldfish into the pond how do i get them used to it
+moving the goldfish into the pond
+how do i put my goldfish into the pond safely
+from the tank into the pond how
+garden pond for my goldfish
+{fish} outside in summer
+can they move to the pond
+tub on the balcony with {fish}
+outdoor barrel
+from may to september outside
+do {fish} survive the winter in a pond
+mini pond on the terrace
+is my pond ok for {fish}
+can {fish} go outside in summer
+garden pond for my {fish}
+balcony tub with fish
+do {fish} survive the winter outdoors
+move him to the pond?
+would they be happier in a pond
+is a pond the better place for them
+could they move to a garden pond
+can my goldfish live outside
+would you put them in a pond
+should they go in a pond instead
+i could dig a pond for them, better?
+[after tank-size-for] or a pond
+[after tank-size-for] would a pond do
+[after filter-size] or is a pond easier
+[after filter-size] what about a pond instead
+[after filter-size] would they be better off outside
+[after rehome] what about a pond
+[after outgrown] should they go to a pond
+
+== healthy-shop
+# How to choose a healthy fish or a good shop.
+how do i know a fish is healthy in the shop
+what do i look for when buying a {fish}
+is it a good fish shop if there are dead ones
+how do i choose a healthy fish
+how do i pick a healthy betta
+how do i pick a fish in the shop
+how do i pick good shrimp
+how do i know if the shop is good
+how do i know if a pet shop is any good
+how do i find a good fish shop
+how do i spot a sick fish in the store
+how do i see if a fish is ill before i buy it
+how can i tell if a fish is healthy before buying
+how can i tell if the shop looks after its fish
+how to choose fish at the store
+how to spot a bad fish shop
+what does a healthy fish look like
+what should i look out for in the shop
+what should i look for when i buy a fish
+what should i check before i buy a fish
+what should i ask the shop
+what questions do i ask at the pet store
+what makes a good fish shop
+what are signs of a bad shop
+what are signs a fish in the shop is sick
+where should i buy my fish
+where do i buy fish
+where can i buy {fish}
+where can i buy healthy fish
+where can i buy {shrimp}
+where is the best place to buy fish
+where to get good quality fish
+which shop is best for fish
+who sells good {fish}
+should i buy from a breeder or a shop
+breeder or pet shop
+local fish store or chain store
+is it ok to buy fish online
+is buying fish online safe
+is it safe to order {shrimp} online
+is ordering fish by post cruel
+can i trust the pet shop
+can i trust what the shop tells me
+can i buy fish from a big chain store
+can i buy a fish from a tank with dead fish in it
+should i buy a fish from a tank with sick ones
+should i buy the sick betta to save it
+i feel sorry for the bettas in cups should i buy one
+bettas in little cups in the shop is that normal
+the shop had dead fish in the tank
+there were two dead fish in the tank at the store, would you still buy there
+all the fish in the shop looked a bit pale
+the fish at the shop had white spots should i buy from there
+the seller said they are healthy, how can i be sure
+the salesman could not answer my questions, should i go elsewhere
+the shop let me have six fish for a brand new tank, are they any good
+shop fish looks thin
+should i get the smallest one or the biggest one
+do i take young or old fish
+how old are fish in the shop
+healthy fish checklist
+healthy fish signs shop
+buying fish tips
+buying fish tomorrow what do i look at
+buying a betta what to look for
+tips for buying shrimp
+picking a fish
+choosing fish at the shop
+picking the healthiest one
+good fish store near me
+are supermarket fish ok
+are fish from a private seller ok
+are fish from ebay ok
+is petsmart good for fish
+are dyed fish ok
+should i buy fish that are dyed
+are the bright pink fish painted
+are glofish dyed
+are those neon coloured fish injected
+i am going to purchase my first fishes on saturday and do not want to bring home ill ones, how do i recognise them
+i would be glad of some advice on choosing sound animals at the dealer
+my last fish from that shop was ill, how do i avoid that
+how do i avoid buying a sick fish
+how do i avoid bringing home sick fish
+[after new-fish-die] how do i choose better ones
+[after new-fish-die] is it the shop
+[after new-fish-die] is the shop bad
+[after new-fish-die] how do i find a better shop
+[after about] what do i look for in the shop
+[after about] where can i buy one
+[after what-next] where do i get them
+[after price-of] where do i get one
+[after price-of] where do i get healthy ones
+[after quarantine] how do i know hes healthy in the shop
+[after healthy-shop] and online
+[after healthy-shop] what about from a breeder
+[after healthy-shop] what should i ask them
+the fish in the shop look thin
+the fish in the shop look ill
+the fish in the shop looked sad
+fish at the store look skinny should i buy one
+is supermarket fish ok to buy
+are supermarket goldfish any good
+are pet shop fish healthy
+are fish from the internet healthy
+do i buy young fish or grown ones
+do i pick a young fish or an older one
+how do i avoid getting a sick one
+how do i avoid ill fish from the shop
+how do i make sure the fish i buy is healthy
+how do i know the fish im buying is healthy
+how do i recognise a healthy fish
+how do i recognise a good shop
+is this shop any good
+which one do i pick in the shop
+which fish in the tank do i pick at the store
+does the shop look after its fish well
+is the shop looking after the fish
+who sells healthy fish
+who sells good shrimp
+where do people buy their fish
+where to buy {fish}
+where to buy {shrimp}
+which shop sells good fish
+what do i look at when i buy a {fish}
+what do i look for when i buy {shrimp}
+glofish are they dyed
+are the colours of the fish in the shop real
+are those fish painted
+are dyed fish bad
+can i dye a fish
+is that shop any good
+what do i look for when buying a fish
+how do i spot a sick fish in the shop
+good shop bad shop
+dead fish in the shops tank, buy there?
+chain store or small shop
+healthy {fish}, how do i recognise one
+those painted fish
+tips for buying fish
+glofish ok?
+where do i find good {fish}
+can i order {fish} on the internet
+buying {fish} online safe?
+do fish survive being posted
+fish by post
+live fish delivery
+is it cruel to have fish shipped
+which online shop is good for {fish}
+{shrimp} by mail, how does that work
+do {snail} survive the post
+is it ok to buy fish on ebay
+from a breeder on the internet or from the shop
+how do they ship live fish
+fish arrived dead from the online shop
+what do i look out for when i order fish online
+shipping fish in winter
+private seller on the internet, good idea?
+[after price-of] and online
+[after what-next] can i order those online
+how do i spot a sick fish at the shop
+what do i look for before i buy
+is the big garden centre ok for fish
+dead fish in the shop tank, buy or leave
+private breeder or shop
+order fish by post, ok?
+what do i ask the seller
+are supermarket fish healthy
+
+== saltwater
+# Clownfish, corals and other animals from the sea.
+can i keep a clownfish
+i want nemo
+can i have corals in here
+clownfish
+i want a clownfish
+i want a nemo fish
+i want nemo and dory
+can i have nemo in my tank
+can i keep nemo
+can i keep dory
+can clownfish live in freshwater
+can a clownfish live with my guppies
+can i put a clownfish in with my {fish}
+can i put sea fish in this tank
+can i put saltwater fish in a freshwater tank
+can i keep saltwater fish
+can i have a saltwater tank
+can i have a coral reef
+can i keep a sea anemone
+can i keep a starfish
+can i keep a seahorse
+can i keep seahorses in fresh water
+can i keep a jellyfish at home
+can i keep a crab from the beach
+can i put a crab from the sea in my tank
+can i keep a small octopus
+can i keep a small shark
+can i put real corals in my freshwater tank
+can corals grow in freshwater
+can i turn my tank into a saltwater tank
+can i convert my tank to marine
+can i switch to saltwater
+can i use this tank for salt water fish
+can my filter be used for saltwater
+could i add sea salt and keep clownfish
+do corals need salt water
+do clownfish need salt
+does this work for marine tanks
+do you know about marine tanks
+is a saltwater tank harder than freshwater
+is saltwater harder
+is a marine tank more expensive
+is a clownfish a freshwater fish
+is nemo a saltwater fish
+is it hard to keep corals
+are seahorses easy to keep
+are there freshwater clownfish
+are there freshwater fish that look like nemo
+are there freshwater corals
+what do i need for a saltwater tank
+what do i need to keep a clownfish
+what tank for clownfish
+what salt do i need for a marine tank
+what fish are easy in saltwater
+what about marine fish
+whats the difference between freshwater and saltwater tanks
+how do i set up a saltwater tank
+how do i start a reef tank
+how do i make salt water for a tank
+how much salt for a marine aquarium
+how much is a saltwater setup
+how do i keep a sea urchin
+marine tank
+marine aquarium beginner
+marine fish
+reef tank
+reef tank setup
+saltwater aquarium
+saltwater fish for beginners
+saltwater tank
+salt water fish
+live rock
+sea fish
+coral reef at home
+coral reef fish
+clownfish and anemone
+blue tang tank size
+cleaner shrimp saltwater
+mandarin fish
+lionfish as a pet
+puffer fish from the sea
+my son is mad about nemo, can we get one
+my daughter saw the film and wants a fish like dory
+we found a starfish on the beach can it live in our tank
+i collected sea water on holiday, can i keep little sea fish in it
+i would like to keep corals and little fishes from the sea, is it possible in this aquarium
+is it possible to keep animals of the ocean in my present aquarium
+[after what-next] what about a clownfish
+[after what-next] can i have nemo
+[after what-next] and something from the sea
+[after what-next] maybe a seahorse
+[after easy-fish] what about clownfish
+[after easy-fish] and saltwater
+[after saltwater] is it hard
+[after saltwater] what about seahorses
+[after saltwater] are there any that look similar in freshwater
+[after saltwater] how much salt
+[after salt] so can i keep sea fish
+[after salt] then could i have a clownfish
+[after compare] and a clownfish
+is a marine tank expensive
+is a saltwater tank expensive
+is a marine tank hard
+is a reef tank a lot of work
+is saltwater more expensive than freshwater
+are seahorses hard to keep
+are clownfish easy
+are corals hard to keep
+are clownfish good for beginners
+can you help with marine tanks
+do you know anything about saltwater
+do you do saltwater too
+do marine fish cost more
+marine or freshwater
+salt or fresh water tank for a beginner
+are saltwater tanks expensive
+are saltwater tanks hard
+are marine tanks difficult
+is dory a saltwater fish
+could i keep a dory fish
+can i use my filter for a saltwater tank
+can i use my freshwater filter for marine
+can i keep a lionfish
+keeping seahorses
+seahorse
+corals
+anemone
+starfish
+nemo
+i want a reef
+can i turn my tank into a marine tank
+sea fish for beginners
+is a seahorse possible
+salt water tank harder than fresh?
+dory
+starfish in my aquarium
+marine vs freshwater
+jellyfish at home
+corals look so good, is that much more work
+how much harder is saltwater
+is a marine tank a lot harder than this
+reef or freshwater for a beginner
+corals in my tank possible?
+turn it into sea water
+seahorse for beginners
+is a marine tank harder
+blue tang like dory
+can i turn this into a saltwater tank
+can i keep clownfish
+
+== app-how
+# How this app works: change the size of my tank, add my fish, enter a water test, plan another tank.
+how do i change the size of my tank in here
+how do i add my fish to the app
+where do i enter my water test
+how does this app work
+how do i use this app
+how do i use this website
+how do i use this thing
+how does this page work
+how do i get started with the app
+explain this app
+where is everything in this app
+where do i click
+where do i start in the app
+i dont understand this app
+im lost in this app
+the app confuses me
+app help
+how do i change my tank in the app
+how do i change the tank size in here
+how do i edit my tank
+how do i edit my tank details
+how do i correct the litres in the app
+i entered the wrong tank size how do i fix it
+i typed in the wrong number of fish
+i put in the wrong size at the beginning, where can i correct this
+how do i tell you my tank size
+how do i tell the app my tank is running already
+how do i change it from planned to running
+how do i set my tank to cycling in here
+how do i add a second tank in the app
+how do i plan another tank in here
+how do i make a new tank in the app
+can i have more than one tank in this app
+how do i switch between my tanks
+how do i rename my tank
+how do i delete a tank from the app
+how do i delete my tank in here
+how do i start over in the app
+how do i reset everything in the app
+how do i enter my fish
+how do i add fish in the app
+how do i put my fish into the app
+how do i tell the app which fish i have
+how do i remove a fish from the list
+my fish died how do i take it off the list in the app
+one fish is gone how do i change the number in here
+you think i have 6 neons but i have 8
+the app says 5 guppies but there are 7 now
+thats not my tank
+those arent my fish
+this isnt my tank, how do i enter mine
+how do i get rid of the example tank
+why does it show fish i dont have
+how do i log a water test
+how do i enter my test results
+how do i save my water test
+how do i add a test to the app
+where can i type in my readings
+where do i put the ammonia number in
+how do i enter a water change
+where do i tick off the water change
+how do i mark a job as done
+i did the water change how do i tell the app
+where do i see my old tests
+where can i see my last test
+where can i find my plan
+where is the shopping list in the app
+where is the library
+where do i find the calculator
+is there a calculator in here
+how do i add plants in the app
+how do i put a plant into the 3d tank
+how do i move the wood in the 3d view
+how do i add a rock in the picture
+how do i turn the view around
+how do i zoom in on the tank
+can i follow a fish in the 3d thing
+how do i change the background colour in the simulator
+how do i change the lamp in the app
+how do i change from litres to gallons
+can the app show gallons
+how do i switch to fahrenheit
+where are the settings
+how do i change the language
+is there a dark mode
+is there an app for my phone
+can i use this on my phone
+can i get this on android
+does this work offline
+do i need an account
+do i have to register
+how do i log in
+where is my data saved
+is my data safe
+do you store what i type
+will i lose my tank if i close the browser
+does it save automatically
+how do i save my tank
+how do i back up my tank
+how do i share my tank with a friend
+how do i send my plan to somebody
+can i print my plan
+can i export this
+can i open my tank on another computer
+how do i load a code my friend sent me
+is this app free
+does this app cost anything
+can the app remind me of water changes
+can i get notifications
+can i upload a photo of my fish here
+can i take a picture and you tell me what fish it is
+the button doesnt work
+the page is not loading
+the 3d view is black
+the app is so slow
+this thing keeps crashing
+i am not very good with computers, how do i put my aquarium in here
+could you tell me where i write down the results of the water test
+where must i press to change the number of fishes
+[after water-ok] how do i enter a test
+[after water-ok] where do i put the numbers in
+[after water-ok] how do i add a test here
+[after tank-volume] thats wrong how do i change it
+[after tank-volume] thats not right
+[after overstocked] the number of fish is wrong how do i change it
+[after jobs] how do i tick it off
+[after jobs] where do i mark that as done
+[after app-how] and for the plants
+[after app-how] where is that
+[after app-how] i cant find it
+[after all-well] thats not my tank
+how do i change the background in the app
+how do i change the background in the 3d view
+how do i change the background in the simulator
+how do i change the colours in the 3d tank
+how do i change the room in the simulator
+how do i change the light in the simulator
+how do i change the stand in the 3d view
+how do i change the name of my tank
+how do i change the number of fish in the app
+how do i change the units
+how do i change the sand in the 3d picture
+how do i put the fish in the simulator
+i put in the wrong size how do i change it
+i entered the wrong size
+i entered the wrong fish
+i entered a wrong number in the water test
+i made a mistake when i typed in my tank
+i typed the wrong ammonia value how do i delete the test
+does it work without internet
+does this work without internet
+does the app work on an ipad
+does the app send reminders
+can i turn on reminders
+can i get an alert on my phone
+can i get a reminder for the water change
+can i send you a picture
+can i send a photo of my fish
+is my data private
+is what i type private
+who can see my tank in the app
+who sees my data
+where does the app save my things
+where do i find my water tests in the app
+where do i change that in the app
+where do i change the number of fish
+how do i edit the tank
+how do i edit my fish
+how do i edit my water test
+how do i zoom in
+how do i zoom in the 3d picture
+how do i place fish in the 3d tank
+how do i show my own tank in the simulator
+how do i remove the example tank
+how do i delete the example
+i dont want the example tank
+the app has the wrong number of fish
+you have the wrong number of fish for my tank
+you have the wrong tank size
+switch to fahrenheit
+switch to gallons
+switch units
+show me gallons
+language settings
+settings
+login
+sign up
+delete my account
+the button does nothing
+the button is broken
+the page wont load
+the page is blank
+the website is broken
+app is not working
+the app crashed
+will i lose everything if i close the page
+does the app keep my tank when i close it
+does the app save my tank
+remind me about the water change by phone
+send me a reminder
+can i get reminders on my phone
+does it remind me to change the water
+where do i type in my measurements
+i got the wrong size in here, how do i change it
+enter test results where
+where do i add plants
+can i have more than one tank in here
+how do i delete a fish from the list
+my tank is different now, how do i tell you
+how do i save this
+change from cm to inches
+can i share my tank with a friend
+i pressed the wrong thing
+where do i tell it that my filter is different
+where do i enter my test
+how do i add a fish to the list here
+delete an animal in this app
+can i have two tanks here
+does this save by itself
+how do i change to gallons
+where do i see my reminders
+can i export my data
+i entered the wrong litres
+
+== help
+# Hello, who are you, are you a robot, what can you do.
+hello
+who are you
+what can i ask you
+are you a real person
+hi
+hey
+hiya
+hey there
+hello there
+good morning
+good evening
+morning
+yo
+sup
+hallo
+hello can you help me
+hi i need help
+hi i have a question
+hi im new here
+i have a question
+can i ask you something
+can i ask something
+can you help me
+can you help
+help
+help me
+help please
+i need help
+i need some help
+i need advice
+i need your advice
+i dont know what to ask
+what should i ask
+what do i ask you
+what can you do
+what can you do for me
+what can you tell me
+what can you help with
+what can i use you for
+what do you know
+what do you know about
+what are you
+what are you for
+what is this
+what is this thing
+what kind of questions can i ask
+what sort of things can you answer
+which questions do you understand
+give me examples of questions
+give me some example questions
+show me what you can do
+who am i talking to
+who is this
+who made you
+who built this
+who writes these answers
+who is answering
+where do your answers come from
+where do you get your information
+where do you know that from
+how do you know all this
+how do you work
+how do you know my tank
+do you know my tank
+do you know everything about fish
+do you know a lot about aquariums
+can you see my tank
+can you see my fish
+can you look at a photo
+are you a robot
+are you a bot
+are you human
+are you a person or a computer
+are you an ai
+are you chatgpt
+are you a vet
+are you an expert
+are you real
+are you there
+anybody there
+is anyone there
+is this a chat
+is this ai
+is there a real person i can talk to
+can i talk to a human
+can i speak to someone
+do you have a name
+whats your name
+how are you
+how are you today
+how old are you
+can i trust you
+can i trust your answers
+are your answers right
+are you sure about that
+how reliable is this
+do you speak german
+do you speak spanish
+do you understand me
+you dont understand me
+thats not what i asked
+thats not what i meant
+you didnt answer my question
+wrong answer
+that makes no sense
+try again
+excuse me
+good day, would you be able to assist me with my aquarium
+good afternoon, i have a few questions about my fish
+i am an old lady and have never talked to a computer before, what can i say to you
+my grandson set this up for me, what is it for
+[after thanks] one more question
+[after thanks] one more thing
+[after thanks] can i ask something else
+[after help] like what
+[after help] for example
+[after off-topic] so what can you do
+[after off-topic] what can i ask then
+can you help me with my tank
+can you help me with my fish
+could you help me please
+i want to ask something about my fish
+i want to know something about my fish
+hello i have a problem
+hi there i need some advice
+are you a fish doctor
+are you a fish expert
+are you a real vet or a computer
+so what are you exactly
+you got that wrong
+thats wrong
+that was not my question
+that doesnt answer my question
+you didnt understand me
+read my question again
+say that again
+can you repeat that
+can you explain that again
+can you say that in simple words
+i dont understand your answer
+i dont get it
+what do you mean
+hello i need help with my tank
+hi can you help with my fish
+i have a problem with my tank can you help
+i have a problem can you help me
+is somebody there
+is there anyone here
+who answers me here
+who am i speaking to
+who is behind this
+where do the answers come from
+where does your knowledge come from
+how do you know the answer
+are you sure
+are you sure thats right
+are you certain
+that is wrong
+that is not right
+you are wrong
+your answer is wrong
+your answer doesnt help
+that didnt help
+thats no help
+that does not help me
+what else can you do
+what else do you know
+how does this chat work
+are you a human
+i have a question about my fish
+anyone there
+are you ai
+test
+can we chat about my tank
+what topics do you cover
+huh
+i dont understand
+no thats not it
+i already did that
+i did that already and it didnt help
+how do you know that
+is that really true
+where do you get that from
+who told you that
+prove it
+can you explain that more simply
+come again
+sorry what
+explain please
+in plain english please
+too complicated
+i have another question
+different question
+new question
+that is not helpful
+thats not my problem
+no
+nope
+asdf
+blah
+qwertz
+xyz
+???
+i meant something else
+[after library] thats not what i meant
+[after water-change] i did that already
+[after lower-value] i already did all that
+[after water-change] who says that
+[after about-illness] how do you know
+[after filter-clean] are you sure
+[after add-these] why should i believe you
+[after what-next] i dont understand
+who are you exactly
+what kind of things do you know
+what can you tell me about
+what sort of questions can i ask
+which things do you know about
+that wasnt what i asked
+say that in other words
+hello again
+which topics do you know
+how much do you know about fish
+what are you able to tell me
+what are you on about
+already did that
+i tried that already
+thats not what i mean
+no thats wrong
+[after gasping] did that already, what else
+eh?
+pardon
+i dont understand that
+that makes no sense to me
+say that again in easy words
+eh
+hm
+hello can you help
+is there a person here
+am i talking to a robot
+what subjects can i ask about
+can you say that in easy words
+thats too hard for me
+[after add-these] how do you know that
+[after about-illness] are you sure
+what can i type here
+
+== thanks
+# Thanks, okay, bye, praise.
+thank you
+ok cool thanks
+great that helped
+bye
+thanks
+thanks a lot
+thanks so much
+thanks for the help
+thanks that was helpful
+thank you so much
+thank you very much
+thank you kindly
+thank you, that is most helpful
+many thanks for your kind explanation
+many thanks
+ty
+tysm
+thx
+thx mate
+tnx
+cheers
+cheers mate
+ta
+much appreciated
+appreciate it
+i appreciate the help
+ok
+okay
+ok thanks
+ok thank you
+ok got it
+ok will do
+ok ill do that
+ok ill try that
+ok good
+ok great
+ok perfect
+okey dokey
+alright thanks
+all right then
+got it
+got it thanks
+gotcha
+i see
+ah i see
+ah ok
+oh ok
+oh thats good to know
+good to know
+makes sense
+that makes sense thanks
+understood
+cool
+cool thanks
+nice
+nice one
+great
+great answer
+great thanks
+great stuff
+perfect
+perfect thank you
+awesome
+awesome thanks
+brilliant thank you
+excellent
+wonderful
+lovely
+amazing
+wow
+wow thanks
+sounds good
+that sounds good
+thats great
+thats good
+thats all
+thats all i needed
+thats all i wanted to know
+thats all for now
+that helps
+that helps a lot
+that helped me a lot
+that worked thanks
+it worked
+it worked thank you
+very helpful
+so helpful
+youre great
+youre the best
+youre awesome
+youre a lifesaver
+you saved my fish
+you are very kind
+you are clever
+good job
+good bot
+well done
+i love this app
+this is a great app
+best app ever
+love it
+bye bye
+bye now
+goodbye
+good night
+see you
+see you later
+see ya
+have a nice day
+until next time
+no thats all
+no thanks
+no thank you
+nope im good
+nothing else
+no more questions
+never mind
+nevermind
+forget it
+dont worry about it
+fair enough
+ok bye
+i will do that right away, thank you
+phew ok thank you i was so worried
+my fish says thank you
+[after one-died] ok thank you anyway
+[after help] ok thanks
+[after thanks] bye
+best app
+best fish app ever
+this app is great
+this app is brilliant
+what a great app
+love this app
+good app
+youve been great
+youve been very helpful
+night night
+good night and thanks
+thanks and good night
+ok i will
+ok ill do it
+will do
+will do thanks
+no other questions
+i have no more questions thanks
+i dont have any more questions
+that was all i wanted to ask
+that answers my question
+question answered thanks
+that really helps
+that really helped
+you helped me a lot
+you have been very helpful
+thats very helpful
+i am grateful for your help
+thank you for your help
+thanks for your answer
+thanks for explaining
+thanks for the info
+thanks for the tip
+great tip
+good tip
+good answer
+nice answer
+excellent answer
+excellent thank you
+amazing thank you
+thats amazing thanks
+lovely thank you
+cool thank you
+cool ok
+see ya later
+bye for now
+bye thanks
+that was helpful
+alright then
+that helped a lot
+okay thank you
+im good now
+thanks thats enough
+you too
+haha
+lol
+sweet
+super
+yep
+sure
+ok will try that
+i will try that thanks
+fine
+great, thank you
+brilliant
+that helped
+have a good night
+you are a star
+
+== off-topic
+# Nothing to do with aquariums: football, homework, the weather, other pets.
+whats the weather tomorrow
+who won the football
+can you do my homework
+how do i train my dog
+what is the weather like today
+will it rain tomorrow
+is it going to snow this weekend
+how hot will it get in berlin today
+who won the match last night
+who won the world cup in 2014
+when is the next champions league game
+what are the football scores
+who is the best tennis player
+whats the capital of australia
+how high is mount everest
+how far is the moon
+how old is the universe
+who is the president of france
+who should i vote for
+whats in the news today
+what day is it today
+what time is it
+what time is it in new york
+what is 17 times 23
+whats the square root of 144
+solve this equation for me
+help me with my maths homework
+write an essay about the roman empire
+write me a poem
+write a cover letter for a job
+write an email to my boss
+translate this into spanish
+how do you say good morning in japanese
+what does bonjour mean
+how do you spell necessary
+tell me a joke
+tell me a story
+sing me a song
+play some music
+whats a good movie to watch
+whats on netflix
+recommend me a book
+who sings that song
+what is the meaning of life
+is there a god
+do you love me
+i love you
+will you marry me
+im bored
+im lonely
+im sad today
+my girlfriend broke up with me
+how do i get a girlfriend
+how do i lose weight
+how do i sleep better
+my back hurts what can i do
+i have a headache which tablet should i take
+i have a fever should i see a doctor
+how much paracetamol can i take
+is coffee bad for you
+how do i bake bread
+recipe for pancakes
+how long do i boil an egg
+how do i cook salmon
+how do i fry cod
+whats a good fish recipe
+best sushi in town
+fish and chips near me
+wheres the nearest pizza place
+what should i cook tonight
+what wine goes with fish
+how do i train my puppy
+my dog has fleas
+my dog wont eat his food
+what do i feed a hamster
+how long do hamsters live
+how often do i walk a dog
+my cat is being sick
+why does my cat purr
+how do i look after a guinea pig
+my parrot wont stop screaming
+how much does a horse cost
+what do hedgehogs eat
+are spiders insects
+how do i get rid of ants in the kitchen
+theres a mouse in my house
+how do i fix a flat tyre
+my car wont start
+how much is a new car
+how do i change a light bulb
+how do i unblock a sink
+my washing machine is leaking
+the toilet wont flush properly
+how do i paint a wall
+how do i mow the lawn
+why are my tomatoes going yellow
+when do i plant potatoes
+how often do i water an orchid
+my wifi isnt working
+my phone wont charge
+how do i reset my iphone
+my laptop is slow
+how do i delete my instagram
+write me some python code
+what is javascript
+how do i use excel
+which laptop should i buy
+which phone is better iphone or samsung
+what is bitcoin
+should i buy shares
+how do i save for a house
+how do i do my taxes
+how much is the minimum wage
+how do i get a passport
+cheap flights to spain
+whats a good hotel in rome
+where should i go on holiday this year
+how do i get to the train station
+when does the next bus come
+when does the supermarket close
+how do i catch a carp
+best bait for trout
+where can i go fishing
+do i need a fishing licence for the lake
+what fishing rod should i buy
+how old is taylor swift
+who invented the telephone
+when did world war 2 end
+who painted the mona lisa
+how do planes fly
+why is the sky blue
+why is the sea salty
+how many people live in china
+what is the biggest animal in the world
+are dinosaurs real
+is the earth flat
+how do i play chess
+minecraft tips
+how do i beat this level
+whats a good name for a baby
+whats a good present for my mum
+happy birthday song
+what star sign am i
+what are the lottery numbers
+flip a coin
+pick a number
+im pregnant what should i eat
+my kid has a rash
+how do i get my toddler to sleep
+which school is best for my son
+asdfghjkl
+blah blah blah
+qwerty
+lalala
+xxx
+12345
+you are stupid
+this is rubbish
+shut up
+could you kindly help me with a letter to my insurance company
+i should like to know at what time the pharmacy opens
+my neighbour is too loud at night, what can i do
+i lost my keys
+what should i wear today
+order me a pizza
+call my mum
+set an alarm for 7
+turn off the lights in the living room
+turn up the heating in the house
+[after help] can you do my homework
+[after help] whats the weather
+[after help] tell me a joke
+[after thanks] whats the weather like
+[after thanks] do you know any jokes
+[after off-topic] why not
+[after off-topic] and the football
+who is the king of england
+who is the president of the united states
+who is the richest man in the world
+who is my mp
+who is batman
+who was napoleon
+who won the race
+who won the election
+what are todays football results
+what are the best shoes for running
+what are the symptoms of flu
+what are good exercises for my back
+what is the best phone
+what is the best car
+what is the best team in the world
+what is the time
+what is the date today
+what is the fastest animal
+what is a black hole
+what does a doctor earn
+how much does a cow weigh
+how much is a train ticket to london
+how much does a dog cost
+how much does an iphone cost
+how much should i weigh
+how much sleep do i need
+how much water should i drink a day
+how long do cats live
+how long do dogs live
+how long is the flight to new york
+how big do great danes get
+how big is russia
+how old are you in dog years
+how often should i wash my hair
+how often should i feed my dog
+how often do i feed a kitten
+how do i stop my dog barking
+how do i stop smoking
+how do i get rid of mice
+how do i get rid of spots on my face
+how do i get rid of a cold
+how do i make a cake
+how do i make money
+how do i clean my oven
+how do i clean my shoes
+how do i clean the windows of my house
+how do i look after my hair
+how do i change my password
+how do i change a tyre
+how do i change a nappy
+how do i learn english
+how do i play guitar
+can dogs eat chocolate
+can dogs eat cheese
+can cats eat tuna
+can hamsters eat apples
+can i eat raw eggs
+can you count to ten
+can you drive a car
+can you call a taxi
+can you book a table for two
+can you write a song
+can you do maths
+do dogs dream
+do birds sleep
+do aliens exist
+do you like pizza
+do you have children
+do you have a girlfriend
+do ghosts exist
+does god exist
+does santa exist
+is my dog overweight
+is my cat pregnant
+is chocolate good for you
+is tea bad for you
+is sugar bad for you
+is milk healthy
+is it a bank holiday today
+is it going to rain
+is the shop open on sunday
+is the train late
+my dog is sick
+my dog is limping
+my dog vomited
+my cat has worms
+my cat keeps scratching the sofa
+my hamster escaped
+my horse is lame
+my chickens stopped laying eggs
+my canary doesnt sing
+my tortoise is hiding
+our cat had kittens
+why is my dog scratching
+why do dogs bark
+why do cats purr
+why do leaves fall in autumn
+why am i so tired
+why is my internet slow
+why is my car making a noise
+where is my phone
+where is the toilet
+where can i buy a bike
+when is easter
+when is mothers day
+when is the next full moon
+when does the film start
+which bus goes to the station
+which film should i watch
+which dog is best for a family
+what should i feed my dog
+what do i feed a baby bird
+what breed is my dog
+best dog food
+cat litter smells
+dog training
+cat names
+football scores
+football tonight
+weather
+weather this weekend
+news
+maths homework
+pizza recipe
+flight to rome
+fly fishing for beginners
+fishing in norway
+fishing spots near me
+how do i fillet a fish
+how do i gut a fish
+is salmon good for you
+can i eat tuna when im pregnant
+is raw fish safe to eat
+which fish is best for dinner
+fish fingers in the air fryer
+heads or tails
+rock paper scissors
+roll a dice
+i hate mondays
+i lost my wallet
+i lost my job
+i feel lonely
+i feel ill
+im tired
+im so bored
+hahaha
+fdsjkl
+this is boring
+you are rubbish
+idiot
+can guinea pigs eat carrots
+how do i look after a kitten
+how long do horses live
+how do i brush a dogs teeth
+is my dog too fat
+my dog ate chocolate
+my cat has not eaten since yesterday
+what do elephants eat
+how much is a ticket to the zoo
+how much is a flight
+how much is a haircut
+how much does a house cost
+how much does a phone cost
+how much does a trainer earn
+how old is the queen
+how old is the president
+how old is my car
+what is the capital of spain
+what is the capital of france
+what is the news
+what is the highest mountain
+what is the longest river
+what is the best film ever
+who is the best footballer
+who is the best singer
+who was einstein
+who was shakespeare
+who invented the car
+who wrote harry potter
+who won yesterday
+who won the game
+are vampires real
+are unicorns real
+are spiders dangerous
+are bees dying out
+is my computer broken
+is my car broken
+my computer is slow
+my computer crashed
+my tv is broken
+my fridge is too warm
+my freezer is broken
+my radiator is cold
+my bathroom smells
+my shoes smell
+my hair is falling out
+my tooth hurts
+my knee hurts
+my girlfriend is angry with me
+my boss is horrible
+my neighbour is noisy
+my son hates school
+my daughter has a cold
+write me a story
+write me a letter
+write a poem about love
+write a speech for a wedding
+say something funny
+say something in french
+speak spanish
+translate hello into french
+recipe for fish soup
+recipe for chicken
+how do i cook rice
+how do i cook a trout
+how do i grill a sea bass
+how do i peel a prawn
+how do i eat a lobster
+where can i eat good fish
+which fish has the most omega 3
+is tuna healthy
+is sushi healthy
+fishing rod
+fishing trip
+fishing licence
+fishing boat for sale
+where do i catch pike
+what bait for perch
+cheap hotel in london
+cheap phone
+cheap clothes
+cheap petrol near me
+how do i get a job
+how do i get a mortgage
+how do i get rid of a headache
+how do i get rid of weeds in the garden
+how do i get rid of moths
+how do i write a cv
+how do i tie a tie
+how do i draw a horse
+how do i swim faster
+how do i learn to swim
+can you swim
+can you dance
+can you sing
+do you eat
+do you sleep
+do you have feelings
+do you like fish
+do you like football
+my house plant is dying
+why are the leaves of my monstera turning yellow
+how often do i water my cactus
+how do i repot a houseplant
+my roses have greenfly
+which grass seed for a shady lawn
+best fertiliser for roses
+how do i grow strawberries on the balcony
+when do i cut my hedge
+how do i prune an apple tree
+can i plant tulips in spring
+my basil keeps dying on the windowsill
+which flowers are good for bees
+how do i make compost for the garden
+what vegetables can i grow in a small garden
+theres moss on my roof
+how do i get moss out of the lawn
+mould on the bathroom wall
+how do i clean the shower glass
+how do i descale my kettle
+how do i clean the oven
+how do i get stains out of a carpet
+how do i clean my windows without streaks
+algae on my swimming pool
+the hot tub water is green
+how much should i feed my dog
+how often do i feed my cat
+can dogs eat bread
+can i give my cat milk
+what do i feed a wild bird
+what do ducks eat
+can i feed the ducks bread
+my dog is always hungry
+my dog ate too much
+my cat is fat what can i do
+how long can a cat go without food
+how long can a person go without food
+is it healthy to fast for a day
+does bread go off in the fridge
+how long do eggs keep
+is this yoghurt still good its past the date
+is frozen spinach as healthy as fresh
+what should i have for lunch
+how many calories are in a banana
+what do vegans eat
+how do i cook peas
+how do i make a cucumber salad
+should i get a second dog so mine isnt lonely
+does my hamster need a friend
+can a cat and a dog live together
+can rabbits and guinea pigs live together
+how many rabbits fit in one cage
+how big should a hamster cage be
+how big should a rabbit hutch be
+whats the easiest pet for a child that isnt a fish
+whats a good first dog
+is my flat too small for a dog
+how big is a double bed
+is my bedroom big enough for a desk
+how many people fit in this room
+is a bigger house worth it
+where can i sell my old bike
+who takes old furniture
+how do i find a new home for my dog
+where can i give my kitten away
+what should i buy next for my wardrobe
+what colour should i paint my bedroom
+my kid spilled milk on the sofa
+my son never finishes his food
+my baby wont sleep
+i dropped my phone in the toilet
+im hungry
+im thirsty
+what can i eat
+i have no friends
+how do i make new friends
+i want to go to the jungle
+how many trees are in the amazon rainforest
+where do tigers live
+jungle book who is the bear
+who is the president
+how do i bake a cake
+best phone to buy
+translate this into french
+who won last night
+whats the capital of peru
+write me an email to my boss
+how do i fix my car
+my budgie wont sing
+how much is a flight to rome
+my girlfriend left me
+does my hamster need company
+how old is the earth
+my houseplants are dying
+2 plus 2
+good movies
+does my rabbit need a friend
+which laptop
+is my son allowed to play this game
+who is the best football player
+i am hungry
+what do i wear to a wedding
+how do i learn guitar
+my cat threw up
+how tall is the eiffel tower
+which car should i buy
+i have a headache
+whats the weather in london
+what does my horoscope say
+how many calories in an apple
+recipe for fish and chips
+which rod do i need for carp fishing
+best seafood restaurant
+how do i get rid of ants
+how do i clean my windows
+my washing machine leaks
+which tv is the best
+how do i turn my old tank into a hamster cage
+do snakes eat mice
+how do i look after a parrot
+what do i feed my gerbil
+how much is a puppy
+who won the match
+can you do my maths homework
+my hamster is sick
+best film this year
+is it going to rain tomorrow
+bitcoin price
+my boyfriend left me
+what do snakes eat
+should i quit my job
+my printer is broken
+does my cat love me
+what is love
+why are we here
+whats the meaning of it all
+what is the purpose of life
+my phone is broken
+how do i boil an egg
+what is 12 times 12
+book me a table
+my cat is ill
+do my homework
+whats a good film
+my shoes are wet
+my brother is annoying
+
+== library
+# About aquariums, but none of the meanings in these files: TDS, UV lamps, aquascaping styles, how animals hear or think. The library is searched.
+what is an iwagumi
+can i keep a water snake
+do i need to measure conductivity
+how much phosphate should there be
+phosphate too high
+how do i lower phosphate
+do silicates matter
+are silicates in tap water a problem
+how much iron should be in the water
+how much potassium do i need
+is there copper in my tap water pipes and is it bad for shrimp
+do old lead pipes matter for a fish tank
+how much oxygen should be in the water
+how do i measure oxygen
+what is redox
+do i need a protein skimmer
+do i need a sump
+how does a sump work
+how do i build a sump
+are undergravel filters any good
+how do i build my own filter
+what is a mattenfilter and how do i build one
+does an algae scraper magnet scratch
+how do i make an iwagumi
+what is a dutch style tank
+nature aquarium style how do i do it
+which aquascaping style is easiest
+which aquascaping styles are there
+can i make a waterfall in the tank
+how do i build a sand waterfall
+how do i make a biotope
+amazon biotope which things belong in it
+how do i make an asian river tank
+how do i start a paludarium
+what is a paludarium and is it hard
+can i let plants grow out of the tank
+can i put a pothos in the tank
+can i grow herbs on top of the aquarium
+can i use tank water for my house plants
+can i water my plants with the old tank water
+is old tank water good for the garden
+what do i do with the old water
+can i drain the old water into the garden
+does a fish tank make the room damp
+does an aquarium cause mould in the room
+is an aquarium good for the air in the room
+does the tank humidify the room
+does my insurance cover a broken tank
+do i need insurance for an aquarium
+do i have to ask my landlord for a fish tank
+my landlord says no pets does that include fish
+am i allowed a tank in a rented flat
+how thick should the glass be
+glass or acrylic tank
+is acrylic better than glass
+rimless tank or with a frame
+is low iron glass worth it
+how is a fish tank made
+can i build my own tank
+how do i glue a tank
+which silicone do i use
+how long does a tank last
+how old can a tank get before it breaks
+my tank is 20 years old is it still safe
+can a tank explode
+braced or unbraced tank
+corner tank or normal one
+are round tanks bad for fish eyes
+how do i get rid of an old tank
+where can i throw away an aquarium
+how do i take good photos of my fish
+what camera settings for a fish tank
+how do i film my tank without reflections
+what should i call my betta
+what should i name my fish
+funny names for a goldfish
+do fish have feelings
+do fish feel pain
+do fish have a memory
+how long is a goldfishs memory
+does my fish recognise me
+can fish recognise their owner
+can i train my fish to do tricks
+can fish hear
+can fish hear me talking
+can fish see in colour
+can fish see outside the tank
+do fish drink water
+do fish pee
+do fish have teeth
+do fish have ears
+do fish blink
+do shrimp have brains
+do snails feel pain
+are fish intelligent
+are fish mammals
+how many hearts does a fish have
+whats the smartest fish
+what is the smallest fish in the world
+what is the most expensive aquarium fish
+what is the rarest fish
+what is the fastest fish
+do fish fart
+can fish get drunk
+do fish yawn
+do fish get dizzy
+are aquarium fish wild caught
+is keeping fish cruel
+is it wrong to keep fish in a tank
+is it ethical to buy wild caught fish
+where does the name betta come from
+what is the latin name of the {fish}
+how do you pronounce cichlid
+what are glofish made of
+when was the first aquarium invented
+who invented the aquarium
+history of the goldfish
+how do i join an aquarium club
+are there aquarium shows near me
+how do i become a breeder
+can i make money breeding shrimp
+can i mix two kinds of betta and get new colours
+what are hybrids and are they bad
+how do i cross two colours of shrimp
+do i need a breeding box
+how do i build a hatchery for brine shrimp
+how do i grow my own microworms
+how do i culture daphnia
+how do i make infusoria
+what is brackish water good for
+how do i make a brackish tank
+what fish live in brackish water
+can i use a refractometer in freshwater
+do i need a dosing pump
+do i need a surge protector
+which timer is good
+do smart plugs work for a tank
+can i control my tank with my phone
+is a wifi thermometer any good
+which brand of tank is the best
+is fluval better than juwel
+is juwel any good
+is eheim worth the money
+which led has the best colours
+what colour temperature should the light have
+is a 6500k lamp right
+what does cri tell me
+how do i hide the cables
+how do i hide the filter
+how do i hide the heater
+what tools do i need for aquascaping
+can i have two tanks
+i want a second tank now
+why do i keep wanting more tanks
+tank of the month ideas
+could you tell me something interesting about aquariums
+i would like to know in which way an aquarium benefits ones health
+is watching fish good for stress
+does an aquarium help you sleep
+can blind people enjoy an aquarium
+aquarium in a wall is that possible
+how do i build a tank into a wall
+aquarium as a coffee table
+how do i make a planted wall
+how do i stop condensation under the lid
+the lid is dripping
+salt creep on the lid
+theres rust on my lamp
+[after right-water] what about phosphate
+[after library] how do i do that
+[after library] and for shrimp
+[after library] is it worth it
+is phosphate bad
+what phosphate level is ok
+does phosphate cause algae
+how do i get phosphate down
+should i test for phosphate
+do i need to test for iron
+do i test for copper
+where does silicate come from
+what conductivity do i need
+is eheim good
+is eheim better than fluval
+are oase filters good
+are cheap leds from amazon as good as chihiros
+which brand is best
+is ada soil better than tropica
+is a juwel tank good
+do i need an auto doser
+is an automatic doser worth it
+do i need a ph controller
+do i need a leak detector
+do i need a temperature controller
+water drops on the lid drip on the floor
+condensation under the lid
+condensation on the outside of the glass
+the glass is wet on the outside
+wet wall behind the tank
+aquarium makes the windows steam up
+do fish get bored of the same decoration
+do fish have a sense of time
+do fish know their name
+do fish like being stroked
+can fish smell
+can fish taste
+can fish feel love
+do fish cry
+do fish get old and grey
+do fish have tongues
+do fish have blood
+do fish have bones
+do fish have a heart
+do fish sneeze
+do snails have eyes
+do snails have teeth
+do shrimp feel pain
+do shrimp have hearts
+how do fish swim
+how do fish stay still in the water
+how do fish see
+how fast can fish swim
+how many species of fish are there
+how many eyes does a shrimp have
+how smart are fish
+smartest aquarium fish
+strongest fish
+ugliest aquarium fish
+biggest aquarium in the world
+most expensive goldfish in the world
+where can i see big aquariums
+aquarium fair
+fish shows
+betta show competition
+aquascaping contest how do i enter
+teach a fish tricks
+teach my betta to jump through a hoop
+train a goldfish
+name for my fish
+names for two goldfish
+cute name for a snail
+i need a name for my betta
+is a hybrid fish bad
+crossing two types of guppies
+do round bowls hurt their eyes
+is curved glass bad for them
+bubble tank or square
+which shape of tank looks best
+does it help you relax
+are aquariums relaxing
+why do people keep fish
+why is fishkeeping popular
+what is the oldest aquarium
+aquarium in the living room wall
+aquarium as a room feature ideas
+how do i photograph shrimp
+video of my tank flickers
+is it cruel to keep a betta in a tank
+are fish happier in the wild than in a tank
+are vegans against aquariums
+can i keep a snake in an old aquarium
+can i use the old tank for a hamster
+can i use an aquarium as a terrarium
+can i keep tadpoles
+found tadpoles can i keep them in the tank
+can i keep fish from the river in my tank
+i caught a small fish in the stream can i keep it
+can i keep sticklebacks
+how do i keep triops
+sea monkeys how do they work
+are stingrays possible at home
+is it true goldfish only remember for 3 seconds
+how many hearts does a shrimp have
+do fish have a tongue
+can fish see colours
+how well can a betta see
+do fish get thirsty
+can i teach my betta tricks
+how do i train my fish to swim through a hoop
+what should i name my betta
+good names for a pair of goldfish
+why do shrimp swim backwards
+how do i enter a betta show
+whats the difference between a halfmoon and a plakat
+what do the grades of crystal shrimp mean
+are glofish genetically modified
+how do i ship live fish by post
+how do i photograph my fish without glare
+is a surface skimmer worth it
+do i need a wave maker
+what is a refugium
+do i need an ozone generator
+how do i drill a hole in an aquarium
+how thick should the glass be for a tank i build myself
+how do i build my own aquarium
+what is euro bracing
+do i need a protein skimmer in fresh water
+how do i set up an auto top off
+do i need an aquarium chiller
+what is a par meter
+how do i clean black silicone lines
+can i connect my tank to an app with a wifi controller
+are smart plugs good for aquariums
+how do i put a fish tank in a wall
+can i use my tank as a room divider
+how do i make a waterfall in my aquarium
+how do i set up a paludarium
+how do i make a sand waterfall
+how do i build hydroponics on my aquarium
+can i grow basil out of the filter
+where do i buy spare parts for my filter
+how do i claim the warranty on my heater
+can i join an aquarium club
+which aquarium magazine is good
+how do public aquariums clean their tanks
+how do i breed daphnia for food
+how do i make a time lapse of my tank
+do i need a test for phosphate
+whats the difference between fresh water and brackish
+can i keep a puffer in brackish water
+how do i become a fish breeder
+which siphon should i buy
+do i need a separate bucket for the tank
+what is an aquarium controller
+where can i recycle an old heater
+is camera flash bad for fish
+can i take photos of them with flash
+why are they called siamese fighting fish
+who discovered the neon tetra
+can guppies and mollies crossbreed
+do red and blue shrimp make brown babies
+spare parts for my filter
+warranty on a tank
+warranty on the filter
+my heater is under warranty
+how do i oil the impeller
+how do i fix a leaking tank with silicone
+how do i reseal a tank
+how do i drill a hole in a tank
+how do i cut glass for a tank
+what glue is safe
+is a second tank a good idea
+two small tanks or one big one
+how do i cover the cables
+how do i make a lid
+how do i decorate the outside of the tank
+paint the back black or blue
+is a dutch aquarium hard
+is an iwagumi hard to keep
+which biotope suits {fish}
+how do i copy a river from nature
+ozone in an aquarium
+conductivity
+phosphate
+silicate
+is phosphate in tap water bad
+is there phosphate in my water
+phosphate test
+oxygen level
+oxygen meter
+redox
+do fish sweat
+do fish have feelings for each other
+do fish miss each other
+do fish know me
+does my fish love me
+does my fish like me
+does my fish know who i am
+can fish remember things
+can fish feel sad
+can fish taste food
+can fish swim backwards
+why do fish have scales
+why are fish slimy
+why do fish swim in schools
+why are goldfish orange
+why are neon tetras so shiny
+can my aquarium plants flower
+my anubias has a flower is that rare
+my {plant} is making a flower stem
+do aquarium plants bloom under water
+can i grow my aquarium plants out of the water
+can aquarium plants live in a pot on the windowsill
+how do i grow {plant} emersed
+what is emersed growing
+how do i do a dry start
+what is a dry start for a carpet
+how do i keep plants alive in the bag until the weekend
+how long can plants survive in the post
+how do i send plants by mail
+how do i pack plant cuttings to sell them
+can i make money selling plants
+how much can i ask for my plant cuttings
+what is the latin name of {plant}
+where does {plant} grow in the wild
+how old can {plant} get
+are aquarium plants edible
+can i eat duckweed
+is {plant} poisonous for my cat
+are my plants poisonous to people
+can i dry duckweed and use it
+can i use algae as fertiliser for my garden
+can i feed my duckweed to chickens
+can i put a venus flytrap in my tank
+can i grow lettuce over my aquarium
+how do i do aquaponics with a fish tank
+can i put bamboo in the aquarium
+can bonsai trees grow in the tank
+how do i make a bonsai tree out of driftwood
+how do i keep marimo balls round
+what is a marimo ball
+are marimo balls alive
+how do i start growing algae on purpose
+how do i grow algae on stones for my shrimp
+how do i get biofilm to grow
+can i grow green water for daphnia
+how do i hatch brine shrimp eggs
+how do i raise mealworms for fish
+how do i breed mosquito larvae
+where can i collect daphnia
+how do i make gel food
+recipe for home made fish food
+how is fish food made
+what is krill meal
+what does crude protein on the food label mean
+is there vegan fish food
+does fish food taste like fish
+can people eat fish food
+my toddler ate fish food
+my dog ate the fish food
+the fish food smells horrible in my room
+fish flakes stick to my fingers
+do fish chew
+do fish have a stomach
+do goldfish have a stomach
+do fish have taste buds
+do fish have favourite food colours
+can i feed my fish by hand
+how do i teach my fish to eat from my hand
+can i train my fish to eat at one spot
+what is a feeding ring for
+do i need a feeding dish for shrimp
+how does an automatic feeder work inside
+how many species of tetra are there
+which fish live in the amazon
+which fish are from asia
+what fish are native to germany
+which country do most aquarium fish come from
+what is the longest living aquarium fish
+which aquarium fish is the most dangerous
+which fish is the most popular in the world
+what fish is in finding nemo
+which fish looks like a dragon
+is there a fish that can walk
+is there a fish that glows by itself
+can fish be friends with people
+can fish fall in love
+do fish have a boss
+who is the leader of a school
+how do fish know which way the school turns
+do fish talk to each other
+do fish count each other
+can i divide my tank in two
+how do i build a tank divider
+where can i buy a tank divider
+how do i join two tanks together
+can i stack two aquariums on top of each other
+how do i build a rack for several tanks
+how many tanks can one person have
+what is multiple tank syndrome
+how do i count my fish when they move all the time
+do i have to register my fish
+can i take my fish to a show
+how much does a litre of water weigh
+how do people keep sharks at home
+can i turn my bathtub into an aquarium
+can i keep fish in a fountain
+what is a wabi kusa
+what does low tech mean in aquascaping
+how do i make a cave out of stones that doesnt fall over
+how do i make hills with the sand
+how do i keep soil and sand apart in the front
+how do i make a path of sand through the plants
+[after plant-ideas] can they grow out of the water
+[after grow-this] does it flower
+[after what-next] where can i buy them near me
+[after easy-fish] what should i call him
+[after mates] can i use a tank divider
+[after feed-what] can i make that myself
+[after jungle-look] how do i make fog over it
+who discovered the nitrogen cycle
+do fish have an immune system
+can fish get vaccinated
+do fish get colds
+can fish sneeze
+do fish get headaches
+do fish cough
+can a fish break a bone
+do fish have blood groups
+how do scientists tell the age of a fish
+do snails sleep upside down
+does ozone kill germs in an aquarium
+does hydrogen peroxide belong in an aquarium
+can i use a pond product in my aquarium
+which bacteria are in the filter by name
+do bacteria live on the glass too
+what do filter bacteria look like
+how many bacteria live in a filter sponge
+is there a course on fishkeeping
+which youtube channel is good for beginners
+which book should i read about aquariums
+is there a fish club near me
+how do i write down what i see in a tank diary
+how do i store a tank i am not using
+how do i get old silicone off a used tank
+how do i put a new pane into an old aquarium
+how do i get stickers off the glass of a new tank
+how long is the guarantee on a new tank
+which brand of tank is best
+can i drill a hole in my new tank
+can i build an aquarium myself
+how does an overflow work
+how do i do a skin scrape
+which microscope do i need to look at gill samples
+can i send a dead fish to a lab
+can i insure my koi
+does the household insurance pay for a burst tank
+who pays if my tank floods the flat below
+does my {fish} recognise me
+can a {fish} remember things
+how good is the memory of a goldfish
+how smart are {fish}
+can i train my {fish}
+teach a {fish} tricks
+do fish know their owner
+does he see colours
+do fish see in the dark
+do {fish} have ears
+why are {fish} called that
+how many teeth does a {fish} have
+do {fish} have a heart
+does a {shrimp} have blood
+do {snail} have eyes
+do snails have a brain
+how fast can a {fish} swim
+are {fish} related to sharks
+which {fish} is the rarest
+what is the most expensive fish in the world
+what is the oldest goldfish ever
+do {fish} talk to each other
+do {fish} make sounds
+is a {fish} smarter than a {fish}
+is it ethical to keep fish
+are fish happy in the wild
+do fish know they are in a tank
+where was the first aquarium
+what is the biggest aquarium in the world
+aquascaping contests
+what is a dutch aquascape
+what does nature style mean
+camera settings for aquarium photos
+how do i film my tank
+led strip is half dead
+my lamp flickers
+light keeps going on and off by itself
+the lamp is broken how do i fix it
+one led is dead
+lamp fell in the water
+timer is broken
+how do i connect two tanks
+one filter for two tanks
+can i link tanks with a pipe
+how do i prime a canister filter
+how do i fill the canister with water before i start it
+how do i connect the hoses to my external filter
+which way round do the hoses go
+how thick does the glass have to be
+what is low iron glass
+how do i silicone a tank
+does aquarium glass block uv
+silicates in the tap water
+what does redox mean
+do i need an oxygen test
+can i water my house plants with the old tank water
+is aquarium water good for tomatoes
+dirty tank water for the garden
+how do i grow herbs out of the tank
+pothos roots in the aquarium
+can i grow basil on top of the tank
+aquaponics at home
+paludarium how do i start
+terrarium with a pond
+turn my aquarium into a terrarium
+what are the grades of {shrimp}
+what does sss grade mean
+how do they breed new colours of {shrimp}
+which {shrimp} colours can i cross
+are {fish} man made
+does selective breeding hurt fish
+how do i count my {shrimp}
+how do i work out how many {shrimp} there are
+automatic water change system
+can i control the tank with my phone
+smart plug for the aquarium
+ph controller worth it
+does the moon affect fish
+do fish notice thunderstorms
+does the weather affect my fish
+is an aquarium good for my health
+does an aquarium make the room humid
+mould on the wall behind the tank
+does the tank make my room damp
+can i take my {fish} on a train
+how do i carry a fish on the bus
+how do i take a fish on a plane
+how do i transport a fish for two hours
+car trip with a fish
+he swallowed a stone
+theres a stone stuck in his mouth
+my {fish} has gravel in his mouth and cant spit it out
+can he choke on food
+do {fish} like being touched
+why does my {snail} float
+why does my {snail} let go of the glass
+do the fish mind the tv
+which way do fish face when they sleep
+why do {fish} swim in a shoal
+why are {fish} blue
+do glofish glow in the dark
+my tank app does not know my fish
+how do i give up fishkeeping
+i am so tired of this tank
+i want to give up on aquariums
+im thinking of quitting the hobby
+i regret getting a tank
+is keeping an aquarium still worth it
+is a fish a boring pet
+are fish boring
+can turtles live with fish
+do i need a licence to breed fish for sale
+how do shops get their fish
+where do shops get {fish} from
+are {fish} caught in the wild or bred
+is catching wild fish bad for nature
+is the hobby bad for the environment
+[after library] tell me more
+[after about] and do they sleep standing up
+is he just yawning
+do fish yawn when they are tired
+he opens his mouth really wide now and then, a yawn?
+are {fish} a kind of carp
+is a {fish} really a carp
+are {fish} and {fish} the same family
+which part of the light is broken
+half of my lamp stays dark
+some of the leds are out
+one side of the light bar doesnt work any more
+what is my {fish} worth
+could i sell my grown up {fish} for money
+how much would someone pay for my big {fish}
+the grades s and sss what are they
+glass tank or acrylic tank
+acrylic vs glass
+plastic or glass aquarium
+can i run two tanks from one filter
+two aquariums one pump
+gravel stuck in his throat
+he has a pebble in his mouth
+sucked up a stone and cant get it out
+can ammonia in the tank make people ill
+is aquarium ammonia dangerous to breathe for me
+should i lower the temperature when ammonia is high
+colder water against ammonia
+does ammonia get worse when its warm
+i want to stop, this tank is too much for me
+im fed up with this aquarium
+ive had enough of the tank
+this hobby is getting too much
+can fish feel pain
+how many kinds of fish are there
+do fish have feelings for people
+do fish recognise faces
+what is the biggest fish in the world
+do {fish} have teeth
+do {shrimp} feel pain
+can i teach {fish} tricks
+do fish hear music
+do fish get cold
+what is the oldest fish ever
+how do breeders get new colours
+can i take photos without reflections
+which camera settings for fish
+why do {fish} have stripes
+does fish poo float
+do {fish} have a tongue
+are fish smarter than hamsters
+can fish live with a turtle
+do i need a chiller for a competition tank
+can a fish learn tricks
+can i teach a {fish} to swim through a ring
+will he learn to follow my finger
+train a {fish} with treats
+why does he yawn
+is a fish a fun pet or dull
+are {fish} related to carp
+is a goldfish really a carp
+which {fish} colour is rarest
+whats the prettiest kind of {fish}
+one filter for two tanks, possible?
+connect two aquariums with a pipe
+half my lamp is broken
+some leds in my lamp are dead
+repair the lamp, how
+insurance against water damage
+does home insurance pay if the tank breaks
+can i take a fish on a plane
+fish on the bus in a bag
+how do i count {shrimp}
+how do i take a good photo of my {fish}
+what are the letters behind {shrimp} names
+do grades of {shrimp} matter
+put a medicine with copper in by mistake
+do fish get jealous
+do {fish} like being stroked
+can i pet a fish
+how smart is a {fish}
+do {shrimp} have a heart
+does he remember things
+how long is a fishs memory
+do {snail} have a brain
+do fish yawn or is he gasping
+my light has a dead section
+one half of the lamp is dark
+part of my light strip went out
+can one pump filter two tanks
+sharing a filter between two aquariums
+is an acrylic tank better than glass
+acrylic tank or glass tank
+which light fitting do i need
+some of the leds are broken
+one row of leds is out
+half the lamp stays off
+how do i repair the lamp
+the light bar flickers
+can one filter run two tanks
+one canister for two aquariums
+can i hook up two tanks together
+can i take a fish on a train
+how do i travel with a fish
+does he recognise my face
+my fish swallowed a stone
+how do i get a stone out of his mouth
+one row of my led light is dead
+part of the lamp stopped working
+half the lights in my lamp are off
+he comes to my finger
+he follows me around the room
+are fish ok with being petted
+is acrylic better than glass for a tank
+acrylic or glass tank
+can fish taste their food
+what colours can fish see
+do fish have a good memory
+is it true fish forget everything after three seconds
+do fish know each other
+can fish count
+why do fish yawn
+why does he open his mouth so wide
+he stretches his mouth like a yawn
+can fish see in the dark
+do fish see their own reflection as another fish
+teach a {fish} to follow my finger
+can a {fish} learn tricks
+how do i get him to eat out of my hand
+does he like it when i talk to him
+can i take him out for a minute to look at him
+do fish like being touched
+does my {fish} like music
+what do i call my {fish}
+names for a {fish}
+can i paint my tank frame
+can i drill a hole in my tank
+how do i reseal the silicone
+is acrylic lighter than glass
+glass scratches less than acrylic right
+curved front tank or straight
+rimless or with a frame
+build your own filter
+how do i wire a wifi controller
+automatic water changer
+camera to watch the tank from work
+one row of lights on my lamp went out
+how do i change the bulb in my hood
+lamp broke can i repair it
+pump makes no water where is the impeller
+how do i replace the impeller
+airline tubing went hard
+suction cups dont stick any more
+the lid hinge broke
+can i take a goldfish on a plane
+taking my fish on holiday with me
+can i take fish on the bus
+fish in the car for five hours
+is my fish covered by insurance
+who owns the fish when we split up
+do i need to tell my landlord
+can i win a {fish} at a fair
+my {fish} is worth how much
+can i sell my babies to the shop
+what is a show {fish}
+how do fish shows work
+can i enter a contest with my tank
+how long have people kept fish
+what is the most expensive fish
+how do i hatch brine shrimp
+how do i breed daphnia
+how do i grow microworms
+can i make my own fish food
+recipe for gel food
+can i grow herbs on top of my tank
+can i grow a houseplant in the tank water
+fish water for my tomatoes
+does old tank water help my garden
+photos come out blurry
+can i use a flash
+do fish get stressed by a storm
+do fish feel an earthquake
+does the tv bother my fish
+does perfume in the room hurt fish
+is cigarette smoke bad for the tank
+can a turtle live in there
+can i keep a frog with fish
+can i keep a jellyfish
+can i keep a shark
+can i put my hermit crab in
+is it a good hobby for me
+is fishkeeping relaxing
+im thinking of stopping with fish
+im fed up with my tank
+i feel guilty about my fish
+i feel like a bad owner
+my {fish} swallowed a pebble
+there is a stone stuck in my {fish}s mouth
+he choked on a pellet
+my {fish} has gravel in his throat
+what is a blackwater tank for
+who was takashi amano
+what is a paludarium
+how do i make a paludarium
+which strain is the nicest
+which colour of {fish} is the prettiest
+red or blue {shrimp} which look better
+what is the difference between a strain and a species
+what does the latin name mean
+how do i read a scientific name
+is there a good book about fish
+which youtube channel is good
+is there a club near me
+
+== level
+the stand is not level
+does the tank have to be level
+tank isnt level
+how do i level the tank
+my tank is not level
+water is higher on the left than on the right
+tank is crooked
+the stand is not straight
+the floor is uneven under the tank
+one corner is lower
+{number} mm difference from left to right, bad?
+is a slightly tilted tank dangerous
+water line is slanted
+the aquarium leans to one side
+can i put something under one corner
+cardboard under the stand to make it straight
+how straight does it have to be
+spirit level on the tank says its off
+can a tank burst if its not level
+the cabinet wobbles a bit
+old house with sloping floors
+shims under the tank or under the stand
+do i have to empty it to level it
+tank tilts forward
+how much slope is ok
+my floor is not flat
+front is lower than the back
+its leaning, is that a risk
+fix a tilted tank that is already full
+water level is not parallel to the rim
+how do i check if the tank is straight
+wedge under the cabinet
+uneven water line
+the tank stands skewed
+lopsided aquarium
+is half a centimetre off level ok
+the carpet makes it lean
+stand rocks when i push it
+[after stand] and if it is not level
+[after place] the floor there is uneven
+[after leak] could that be because the tank is crooked
+[after set-up] how do i get it straight
+[after tank-weight] the floor is not even there
+how do i make sure the tank stands even
+the water is higher on the left
+tank leans a bit
+is a crooked tank dangerous
+shim under one corner
+one side is 5 mm lower
+the floor isnt straight, what about the tank
+is it straight, the water looks higher on one side
+
+== my-tank
+do you know what fish i have
+how long has my tank been running
+how old is my tank
+which fish do i have in here
+how many fish do i have
+which plants do i have in my tank
+what did i add last
+when did i add the {fish}
+how old is this aquarium
+how long have i had this tank
+when did i set up the tank
+how many shrimp do i have
+how many animals are in my tank
+what lives in my tank
+what do i have in my tank
+what fish have i got
+list my fish
+what is in my tank right now
+which filter do i have
+which light do i have
+what heater have i got
+what substrate do i have in here
+what do i have in here
+what animals do i have
+what animals live in my tank
+which animals live in my tank
+which animals are in my tank
+which fish are in my tank
+which fish live in here
+which plants are in my tank
+which plants have i got
+which filter is in my tank
+which filter am i using
+which soil do i have
+what filter have i got
+what is my filter called
+what is my tank called
+what have i got in my tank
+what is living in there
+whats in my tank
+whats in there
+show me my fish
+show me my tank
+tell me what is in my tank
+how many shrimp are in my tank
+how many fish are in there
+how many snails have i got
+how many plants do i have
+how long have my fish been in there
+how long is my tank running now
+how long have i had my {fish}
+since when is my tank running
+when did i buy my {fish}
+when did i start the tank
+when did i get the {fish}
+what fish do i have
+list my animals
+whats in my tank at the moment
+which animals are in there
+how many {fish} do i have
+do i have {fish}
+who lives here
+what filter is in my tank
+do i have a heater
+how long has the tank been running
+which plants do i have
+what plants are in there
+what do you know about my tank
+tell me about my tank
+what have i got in here so far
+which animals have i entered
+how many animals are there in total
+count my fish
+how many {shrimp} are there now
+remind me what i have in there
+overview of my tank
+what did i put in the tank
+how many weeks has it been running
+how many kinds do i have
+am i keeping {fish}
+summary of my tank
+what is my heater set to
+what temperature did i enter
+how many hours is my light on at the moment
+what substrate do i have
+[planned] what is on my list so far
+[planned] which fish did i pick
+[planned] what have i planned
+[planned] what is in my plan
+[planned] how many fish are in my plan
+[after room-for-more] what do i have now
+[after what-next] what have i got already
+[after app-how] which animals are listed now
+are there {snail} in my tank
+how many species live in there
+what lives in my tank again
+how many fish do i own
+what plants do i have
+which filter have i got
+tell me what you know about my tank
+whats in there right now
+when did i start this tank
+how many days has it been running
+what did i put in my tank
+how many litres did i enter
+what plants have i got
+
+== background
+what background should i use
+should i paint the back of the tank
+how do i stick a background on
+black background or blue
+white background good or bad
+is a black background better for the colours
+frosted background how
+3d background is it worth it
+how do i make a rock background
+can i change the background with water in the tank
+do fish like a background
+[after place] what about the background
+[after stand] what background
+[after set-up] what background do i use
+how do i black out the back of the tank
+black background or blue background
+where do i get a 3d background
+how do i cover the sides of the tank
+black film on the back
+mirror behind the tank
+picture behind the tank
+what do i put behind the tank
+black or blue background
+you can see all the cables behind the tank
+the wall behind the tank is ugly
+picture for the back of the aquarium
+do i need a background
+how do i stick the background on
+background film with bubbles in it
+can i paint the back
+which colour for the back wall
+3d background worth it
+background inside or outside
+foil on the back glass
+is a black background better for the fish
+photo wallpaper with a reef on it
+moss wall as a background
+rock wall in the back
+styrofoam background diy
+can i put wallpaper behind it
+hide the hoses at the back
+mirror as a background ok
+back glass is see through and it bothers me
+poster behind the aquarium
+frosted glass look at the back
+the background peels off
+how do i get the old background off
+slate at the back wall
+background for a {fish} tank
+white background or dark
+can i glue a background in when the tank is full
+is a background good for shy fish
+what looks best behind plants
+the light shines through from behind
+back side of the tank looks bare
+does the background film stick with soap water
+light behind the tank
+[after layout] and the back
+[after place] and what goes behind it
+[after set-up] when do i put the background on
+fish see themselves in the back glass
+black foil behind the tank or not
+poster at the back
+what do i do about the ugly wall behind
+do fish see the background
+paint the back pane
+how do i stick on a back wall
+
+== layout
+what is the rule of thirds
+how do i arrange the stones
+how do i place wood so it looks good
+how do i make the tank look deeper
+how do i get depth in a small tank
+my tank looks boring how do i make it prettier
+how do i lay out my tank
+hardscape ideas
+aquascape ideas for 60 litres
+where do i put the biggest stone
+how do i make a slope with the soil
+how do i make it look bigger
+how do i decorate the tank nicely
+decoration ideas
+which stones look good together
+how do i put the stones so it looks good
+where should the wood go so it looks right
+golden ratio in a tank
+symmetrical or asymmetrical layout
+what is the golden ratio in aquascaping
+where does the main stone go
+stone layout
+wood layout
+layout ideas
+scape ideas
+how do i make my tank look nice
+where do i put the big stone
+how do i lay out an aquarium
+decorating tips
+my tank looks messy, how do i arrange it
+where does the wood go
+in the middle or to the side
+how do i get depth into the tank
+how do i build a hill
+rule of thirds
+what goes at the front and what at the back
+how many stones look good
+three stones or five
+is it better to put everything on one side
+symmetrical or not
+how do i get that aquascape look
+layout ideas for a {number} litre tank
+aquascaping for beginners
+how do i design the inside
+tank looks boring, how do i arrange it better
+where do i place the driftwood
+how do i create a slope
+how do i stack rocks so it looks good
+i have wood and stones but no idea how to arrange them
+how do i plan the look of my tank
+what makes a layout look good
+island in the middle or valley
+iwagumi how do i set the stones
+sketch first or straight in
+it looks like a pile of stones, help
+how much open space do i leave
+how do i make a nice scape
+what do the pros do to make it look so good
+where should the focus be
+colours do not match, how do i design it
+[planned] how do i want to arrange it all
+[planned] help me with the design of the tank
+[after set-up] how do i arrange the decoration
+[after material-safe] and where do i put it
+[after found-outside] how do i arrange them so it looks good
+[after layout] and the plants
+which decoration goes with sand
+how do i decorate my tank
+where does the big wood go
+my decoration looks boring
+make it look deeper
+how do i place things so it looks nice
+tips for decorating
+rocks left or in the middle
+does my scape look right with everything on one side
+how much rock do i need
+how many kg of stone for this tank
+how much dragon stone should i buy
+how many rocks for an iwagumi
+amount of hardscape for a 60cm tank
+kilos of seiryu for this size
+how much stone and wood do i need for this
+how many stones should i use
+how much stone should i order for this layout
+how many kilos of stone do i need for my tank
+how much hardscape do i need
+how many kg of dragon stone for {number}0 litres
+how many pounds of rock should i buy
+how much rock goes in a tank of this size
+how much seiryu do i order
+how many stones do i need for an iwagumi
+how much wood and stone do i need
+how much rock is too much
+how many rocks look good
+what weight of stone do i buy
+
+== eat-them
+can i eat my fish
+can i eat my aquarium fish
+can you eat {fish}
+can you eat aquarium fish
+is it safe to eat a {fish}
+could i eat {shrimp} from my tank
+are {shrimp} edible
+can people eat {fish}
+what do {fish} taste like
+can i cook my {fish}
+how do i cook them
+can we eat him when hes big
+are aquarium fish edible
+is my fish edible
+could i fry them
+i want to eat my {fish}
+do people eat {fish}
+is it ok to eat fish from my tank
+can i eat the {snail}
+can i have them for dinner
+my grandad wants to eat the fish
+would it be bad to eat one
+can you eat the {shrimp} you breed
+raise {fish} to eat
+can i grow fish for food in here
+is {fish} good to eat
+eating fish out of the tank ok
+can i put him in the pan
+are {fish} good on the bbq
+can humans eat these
+
+== clean-tank
+# How to clean the whole tank or a bowl, step by step. One part has its own meaning: clean-glass, substrate-clean, filter-clean.
+how do i clean my fish tank
+how do i clean the tank
+how do i clean my aquarium properly
+how do i clean the bowl
+whats the best way to clean a fish tank
+how to clean a goldfish bowl
+how do you clean a tank with fish in it
+cleaning the tank, step by step
+the tank is filthy how do i clean it
+do i take everything out to clean it
+do i empty the tank to clean it
+how do i clean the whole thing
+what do i clean and what not
+my tank is dirty what do i do
+whats the right way to clean out a tank
+mum says i have to clean the tank, how
+can i wash the whole tank out
+do i scrub everything
+should i clean everything at once
+how do i keep the tank clean
+how do i give the tank a proper clean
+how do i clean his home
+its really dirty in there how do i clean it up
+cleaning a small tank
+how do i clean a tank without killing the fish
+[after water-change] and how do i clean it
+[after filter-needed] how do i clean it then
+[after filter-needed] so how do i keep it clean
+[after tiny-tank] how do you clean it
+[after days-without-food] how do i clean his tank
+how do i clean my tank
+how do i clean a fish tank
+how do i clean the fish tank properly
+how do i clean an aquarium
+how to clean a fish tank
+how to clean the tank with fish in it
+do i need to empty the tank to clean it
+whats the proper way of cleaning his bowl
+how do i clean out the tank
+how do you clean a fish tank
+whats the right way to clean the tank
+do i empty it completely to clean it
+can i wash the tank with hot water
+do i scrub the tank
+how do i wash his bowl
+what order do i clean things in
+how do i do a big clean
+is it ok to take him out and wash the bowl
+do i wash the stones as well when i clean
+cleaning day, how do i go about it
+[after cloudy] how do i clean it properly
+[after tank-size-for] and how do i clean the bowl

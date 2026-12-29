@@ -1,0 +1,225 @@
+{
+ "file": "species-rasboras-danios",
+ "ids": [
+  "orange-spot-torpedo-rasbora",
+  "fire-rasbora",
+  "eurasian-minnow",
+  "rainbow-shiner",
+  "yellowfin-shiner",
+  "red-shiner",
+  "rosy-red-minnow",
+  "taiwan-bitterling",
+  "rosy-bitterling",
+  "european-bitterling",
+  "medaka",
+  "chinese-medaka"
+ ],
+ "hashes": {
+  "orange-spot-torpedo-rasbora": "12c3bc568721",
+  "fire-rasbora": "67ef25a23297",
+  "eurasian-minnow": "d4d00672a09d",
+  "rainbow-shiner": "800043399f85",
+  "yellowfin-shiner": "c9f4c93548e5",
+  "red-shiner": "15e0e4a425ae",
+  "rosy-red-minnow": "35c5e867fff2",
+  "taiwan-bitterling": "416ccf7b4f7a",
+  "rosy-bitterling": "dd6b0a9809fb",
+  "european-bitterling": "471a61f6f2c0",
+  "medaka": "e546b0501456",
+  "chinese-medaka": "44bcdb3c2007"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "orange-spot-torpedo-rasbora",
+  "fire-rasbora",
+  "eurasian-minnow",
+  "rainbow-shiner",
+  "yellowfin-shiner",
+  "red-shiner",
+  "rosy-red-minnow",
+  "taiwan-bitterling",
+  "rosy-bitterling",
+  "european-bitterling",
+  "medaka",
+  "chinese-medaka"
+ ],
+ "corrections": [
+  {
+   "id": "eurasian-minnow",
+   "path": "origin",
+   "current": "\"Cold, clean streams and lakes across Europe and northern Asia\"",
+   "proposed": "\"Cold, clean streams and lakes of western Europe\"",
+   "reason": "Recent taxonomic revisions separate the northern Asian and other European populations into distinct species.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/jfb.15894",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rainbow-shiner",
+   "path": "scientific",
+   "current": "\"Notropis chrosomus\"",
+   "proposed": "\"Hydrophlox chrosomus\"",
+   "reason": "The revised classification recognises Hydrophlox as a valid genus, and FishBase uses this combination.",
+   "sourceUrl": "https://www.fishbase.se/summary/Notropis-chrosomus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rainbow-shiner",
+   "path": "aliases.0",
+   "current": "\"Hydrophlox chrosomus\"",
+   "proposed": "\"Notropis chrosomus\"",
+   "reason": "Retain the former scientific combination as the alias after updating the accepted name.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/rainbow-shiner",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "rainbow-shiner",
+   "path": "groupNote",
+   "current": "\"Eight or more of both sexes; males only turn violet in front of rivals and females.\"",
+   "proposed": "\"Eight or more of both sexes. Males show their strongest colours when breeding.\"",
+   "reason": "Male coloration develops with maturity and breeding condition. The claim that violet coloration requires both rivals and females is too absolute.",
+   "sourceUrl": "https://www.nanfa.org/ac/keeping-spawning-rainbow-shiner.pdf#page=3",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "yellowfin-shiner",
+   "path": "scientific",
+   "current": "\"Notropis lutipinnis\"",
+   "proposed": "\"Hydrophlox lutipinnis\"",
+   "reason": "FishBase and the revised phylogenetic classification recognise this species in Hydrophlox.",
+   "sourceUrl": "https://www.fishbase.se/summary/2875",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "yellowfin-shiner",
+   "path": "aliases.0",
+   "current": "\"Hydrophlox lutipinnis\"",
+   "proposed": "\"Notropis lutipinnis\"",
+   "reason": "Retain the former scientific combination as the alias after updating the accepted name.",
+   "sourceUrl": "https://peerj.com/articles/14072.pdf#page=12",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "yellowfin-shiner",
+   "path": "sexing",
+   "current": "\"Breeding males flush scarlet with yellow fins; females stay silvery with pale fins.\"",
+   "proposed": "\"Breeding males flush scarlet with yellow to red fins. Females stay silvery with pale fins.\"",
+   "reason": "Breeding males have geographically variable fin colours ranging from yellow to red.",
+   "sourceUrl": "https://ncfishes.com/freshwater-fishes-of-north-carolina/notropis-lutipinnis/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-shiner",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"invasive-regulated\",\"hybridises\",\"jumper\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"invasive-regulated\",\"hybridises\",\"jumper\",\"shrimp-eater\",\"fin-nipper\"]",
+   "reason": "Practical Fishkeeping specifically identifies fin-nipping risk with vulnerable tankmates.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/red-shiner-cyprinella-lutrensis/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "taiwan-bitterling",
+   "path": "origin",
+   "current": "\"Taiwan and mainland China, in slow streams and ponds with mussels\"",
+   "proposed": "\"Taiwan, in slow streams and ponds with mussels\"",
+   "reason": "The Taiwan Fish Database and FishBase restrict this species to Taiwan. FishBase assigns mainland Chinese records to Paratanakia chii.",
+   "sourceUrl": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=156&genusname=Paratanakia&speciesname=himantegus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "taiwan-bitterling",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"conspecific-aggression\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"conspecific-aggression\",\"fin-nipper\"]",
+   "reason": "The documented risk of nipping trailing fins is already described in the compatibility text and should also be flagged.",
+   "sourceUrl": "https://www.qualitymarine.com/news/put-what-where-now/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "taiwan-bitterling",
+   "path": "compatibility",
+   "current": "\"Use with danios, white clouds, small barbs, Stiphodon and Rhinogobius gobies. Long-finned fish get nipped, and any live freshwater mussels in the tank will be used as egg hosts.\"",
+   "proposed": "\"Use with danios, white clouds, small barbs, Stiphodon and Rhinogobius gobies. Long-finned fish may get nipped, and suitable live unionid mussels may be used as egg hosts.\"",
+   "reason": "The species requires suitable mussel hosts for spawning. There is no basis for saying every freshwater mussel will be used.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/taiwan-bitterling-",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "taiwan-bitterling",
+   "path": "sexing",
+   "current": "\"Males are brighter, with a red eye and a blue stripe towards the tail; females grow a thin egg tube when ripe.\"",
+   "proposed": "\"Breeding males have red eyes and a red stripe on the dorsal fin. Females grow a thin egg tube when ripe.\"",
+   "reason": "The Taiwan Fish Database describes a dark tail stripe in both sexes. Red eyes and a red dorsal stripe distinguish breeding males.",
+   "sourceUrl": "https://fishdb.sinica.edu.tw/taxon/381019-fishdb",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "rosy-bitterling",
+   "path": "flags",
+   "current": "[\"cool-water\",\"needs-cover\"]",
+   "proposed": "[\"cool-water\",\"needs-cover\",\"invasive-regulated\",\"hybridises\"]",
+   "reason": "Japan's invasive species database documents competition, hybridisation with native bitterlings and prefectural restrictions on keeping and release.",
+   "sourceUrl": "https://www.nies.go.jp/biodiversity/invasive/DB/detail/50080e.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "medaka",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Japanese ricefish can eat newly hatched dwarf shrimp even when adults coexist peacefully.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/medaka-rice-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "medaka",
+   "path": "compatibility",
+   "current": "\"Peaceful with white clouds, cherry shrimp, nerite snails and hillstream loaches. Never mix with other ricefish, since they hybridise, and leave out goldfish.\"",
+   "proposed": "\"Peaceful with white clouds, adult cherry shrimp, nerite snails and hillstream loaches. May eat baby shrimp. Avoid other ricefish because of hybridisation risk, and leave out goldfish.\"",
+   "reason": "Aquarium Co-Op explicitly distinguishes adult cherry shrimp from vulnerable young. Hybridisation is a risk when mixing ricefish species.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/medaka-rice-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "orange-spot-torpedo-rasbora",
+   "note": "Species-specific lifespan, shrimp safety and the need for several daily algae-powder feeds remain poorly documented."
+  },
+  {
+   "id": "fire-rasbora",
+   "note": "The published care parameters agree, but I could not establish species-specific shrimp safety or captive lifespan."
+  },
+  {
+   "id": "yellowfin-shiner",
+   "note": "Reliable captive lifespan, hardness limits and shrimp compatibility data are sparse."
+  },
+  {
+   "id": "rosy-red-minnow",
+   "note": "The indoor-only rule is supported by UK aquarium sources, but I could not confirm identical current restrictions throughout Britain."
+  },
+  {
+   "id": "taiwan-bitterling",
+   "note": "The precise two-females-per-male recommendation and captive lifespan lack strong species-specific evidence."
+  },
+  {
+   "id": "chinese-medaka",
+   "note": "I could not verify shrimp safety or the exact hardness range independently of Japanese medaka care guidance."
+  }
+ ]
+}

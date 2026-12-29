@@ -1,0 +1,22 @@
+{
+ "file": "parameters",
+ "ids": [
+  "refractive-index-water",
+  "refractive-index-glass",
+  "refractive-index-acrylic"
+ ],
+ "hashes": {
+  "refractive-index-water": "9f8636fe2013",
+  "refractive-index-glass": "0bf5b8dcd8d8",
+  "refractive-index-acrylic": "4cbbecd14445"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "refractive-index-water",
+  "refractive-index-glass",
+  "refractive-index-acrylic"
+ ],
+ "corrections": [],
+ "unsure": []
+}

@@ -1,0 +1,127 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "mozambique-mouthbrooder",
+  "multifasciatus-shelldweller",
+  "buescheri-cichlid",
+  "nichols-mouthbrooder",
+  "red-empress-senga-bay",
+  "regans-julie",
+  "starry-night-cichlid",
+  "tanganyikan-sand-cichlid",
+  "southern-mouthbrooder",
+  "ocellatus-shelldweller",
+  "similis-shelldweller",
+  "meleagris-shelldweller"
+ ],
+ "hashes": {
+  "mozambique-mouthbrooder": "6f9c318239e1",
+  "multifasciatus-shelldweller": "307f5aa22529",
+  "buescheri-cichlid": "53dcfc603b70",
+  "nichols-mouthbrooder": "d726c2fde102",
+  "red-empress-senga-bay": "3efcd4e1d9d3",
+  "regans-julie": "62870db50f46",
+  "starry-night-cichlid": "62d4dd9e4142",
+  "tanganyikan-sand-cichlid": "7a52fb6d68f5",
+  "southern-mouthbrooder": "945b2c8ecc6f",
+  "ocellatus-shelldweller": "a2368256a9ba",
+  "similis-shelldweller": "1e2ae8158150",
+  "meleagris-shelldweller": "3822e7011807"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "mozambique-mouthbrooder",
+  "multifasciatus-shelldweller",
+  "buescheri-cichlid",
+  "nichols-mouthbrooder",
+  "red-empress-senga-bay",
+  "regans-julie",
+  "starry-night-cichlid",
+  "tanganyikan-sand-cichlid",
+  "southern-mouthbrooder",
+  "ocellatus-shelldweller",
+  "similis-shelldweller",
+  "meleagris-shelldweller"
+ ],
+ "corrections": [
+  {
+   "id": "multifasciatus-shelldweller",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Their extensive digging regularly uproots rooted plants. Plants attached to rocks are safer.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/multifasciatus-shelldweller",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "buescheri-cichlid",
+   "path": "compatibility",
+   "current": "\"For its size it is one of the hardest-hitting rock cichlids in the lake. Cyprichromis high in the water are the safest match. Avoid shell dwellers and other cave species in anything under 150 cm.\"",
+   "proposed": "\"For its size it is one of the hardest-hitting rock cichlids in the lake. Cyprichromis high in the water are the safest match. Avoid shell dwellers. Other cave species need a large tank with separate territories.\"",
+   "reason": "Seriously Fish and Maidenhead Aquatics specifically advise against shell dwellers. A 150 cm tank does not establish that they are safe companions.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/neolamprologus-buescheri",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nichols-mouthbrooder",
+   "path": "care",
+   "current": "\"Floating plants and a dark, soft floor bring out the blue, gold and red. Set several bolt holes for females, because a courting male does not give up. Keep it at 22 to 25 C, as long spells above that shorten an already brief life.\"",
+   "proposed": "\"Floating plants and a dark, soft floor bring out the blue, gold and red. Set several bolt holes for females, because a courting male does not give up. Keep it at 22 to 25 C.\"",
+   "reason": "The recommended range is reasonable, but the claimed lifespan threshold is unsupported. Experienced breeders recommend maintenance temperatures up to approximately 26 C.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/west-african-cichlids/166-pseudocrenilabrus-nicholsi.html",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "tanganyikan-sand-cichlid",
+   "path": "groupNote",
+   "current": "\"Keep 6 to 10. Pairs break away to spawn and rejoin the group later.\"",
+   "proposed": "\"Start with 6 to 10. Breeding pairs may keep defending their territory after spawning. Separate fish that are persistently chased away.\"",
+   "reason": "Captive pairs can maintain territories between spawns. Fish excluded from the sand may suffer severe stress.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/xenotilapia-flavipinnis",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ocellatus-shelldweller",
+   "path": "compatibility",
+   "current": "\"It charges at fish many times its size but stays close to home. Small Cyprichromis and rock-bound julies are fine in 90 cm or more. Do not crowd it with a multifasciatus colony, which spreads across its sand.\"",
+   "proposed": "\"It charges at fish many times its size but stays close to home. Small Cyprichromis and rock-bound julies are suitable in tanks of 120 cm or more. Do not crowd it with a multifasciatus colony, which spreads across its sand.\"",
+   "reason": "Practical Fishkeeping recommends at least 120 cm for this combination. Seriously Fish also specifies 120 cm for Cyprichromis leptosoma.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/are-shelldwellers-community-safe/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "similis-shelldweller",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Their digging can uproot aquarium plants. Maidenhead Aquatics explicitly reports this problem, and Aquarium Co-Op recommends plants that grow without substrate.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/similis-shelldweller",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "red-empress-senga-bay",
+   "note": "The Senga Bay locality is plausible, but the exact collecting history of commercial Sanga Bay strains is unclear."
+  },
+  {
+   "id": "tanganyikan-sand-cichlid",
+   "note": "Strong sensitivity to poor water quality is documented. I could not establish unusual medication sensitivity or a specific nitrate threshold."
+  },
+  {
+   "id": "southern-mouthbrooder",
+   "note": "Seriously Fish and AquaInfo recommend 120 cm, while some population-specific sources accept 80 to 100 cm for a small harem."
+  },
+  {
+   "id": "meleagris-shelldweller",
+   "note": "FishBase and Ronco et al. recognise L. meleagris and L. stappersi separately. Other specialists treat them as one species. The correct identification of the aquarium stock remains disputed."
+  }
+ ]
+}

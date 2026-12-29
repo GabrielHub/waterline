@@ -1,0 +1,83 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "floor-load-and-stand-levelling",
+  "what-a-tank-really-costs",
+  "weekly-and-monthly-maintenance"
+ ],
+ "hashes": {
+  "floor-load-and-stand-levelling": "1e217d23154c",
+  "what-a-tank-really-costs": "9ab5960d3e58",
+  "weekly-and-monthly-maintenance": "372326e52825"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "floor-load-and-stand-levelling",
+  "what-a-tank-really-costs",
+  "weekly-and-monthly-maintenance"
+ ],
+ "corrections": [
+  {
+   "id": "floor-load-and-stand-levelling",
+   "path": "sections.0.body",
+   "current": "\"Water weighs 1 kg per litre. Glass, substrate and rock bring the total higher. Aqueon's published figures for its tanks filled with water:\\n\\n- 75 litres (20 gallon long): 102 kg\\n- 150 litres (40 breeder): 208 kg\\n- 208 litres (55 gallon): 283 kg\\n- 284 litres (75 gallon): 356 kg\\n- 473 litres (125 gallon): 635 kg\\n\\nThat is roughly 1.25 to 1.4 kg per litre before sand, rock and stand. For planning, use 1.5 kg per litre and add the stand, which is usually 25 to 80 kg. A 200 litre tank comes to about 300 kg plus the stand, as much as four adults standing close together who never leave.\\n\\nRock adds less than its dry weight, because it pushes water out. Every litre of rock weighs about 2.6 kg and displaces 1 kg of water, so it adds 1.6 kg.\"",
+   "proposed": "\"Water weighs 1 kg per litre. Glass, substrate and rock bring the total higher. Aqueon's published estimates for full tanks:\\n\\n- 75 litres (20 gallon long): 102 kg\\n- 150 litres (40 breeder): 208 kg\\n- 208 litres (55 gallon): 283 kg\\n- 284 litres (75 gallon): 356 kg\\n- 473 litres (125 gallon): 635 kg\\n\\nThat is roughly 1.25 to 1.4 kg per litre before the stand. The figures vary with substrate and decor. For planning, use 1.5 kg per litre and add the stand, which is usually 25 to 80 kg. A 200 litre tank comes to about 300 kg plus the stand, as much as four adults standing close together who never leave.\\n\\nRock adds less than its dry weight, because it pushes water out. A litre of dense rock weighing 2.6 kg displaces 1 kg of water, so it adds 1.6 kg.\"",
+   "reason": "Aqueon explicitly says filled weights vary with substrate and decor. Its empty 125 gallon tank weighs about 80 kg, so water alone would bring it to about 553 kg, well below 635 kg. Rock density also varies.",
+   "sourceUrl": "https://www.aqueon.com/products/aquariums/-/media/f132b4285fb04bc485b095fceccf50f0.ashx",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "floor-load-and-stand-levelling",
+   "path": "sections.1.body",
+   "current": "\"A concrete slab on the ground will carry any normal home aquarium. Timber floors need thought.\\n\\nUS residential code uses a design load of 40 pounds per square foot (about 195 kg per square metre) for living rooms and 30 (about 146) for bedrooms. This is an average spread over the whole floor, not a limit for the patch under your tank. Every full aquarium goes over that number on its own footprint, and most are fine, because the rest of the room is lightly loaded.\\n\\nAn engineer's article written for fishkeepers gives these rough bands for sound timber floors:\\n- Up to about 210 litres: usually fine almost anywhere\\n- 210 to 470 litres: often fine if placed well\\n- Above 470 litres: expect to need extra support\\n\\nRot, notched beams, long spans, old houses and upstairs rooms all lower the limit. These are general guides and no substitute for someone looking at your floor.\"",
+   "proposed": "\"A concrete slab on the ground will carry any normal home aquarium. Timber floors need thought.\\n\\nUS residential code uses a design load of 40 pounds per square foot (about 195 kg per square metre) for living rooms and 30 (about 146) for bedrooms. This is a uniformly distributed load, not a limit for the patch under your tank. Most full aquariums exceed it on their own footprint. Whether the floor can carry one depends on the joists, their supports, the tank position and other loads.\\n\\nAn engineer's article written for fishkeepers gives these rough bands for sound timber floors:\\n- Up to about 210 litres: usually fine almost anywhere\\n- 210 to 470 litres: often fine if placed well\\n- Above 470 litres: expect to need extra support\\n\\nRot, notched beams and long spans can lower the limit. Older and upstairs floors are not necessarily weaker. These are general guides and no substitute for someone looking at your floor.\"",
+   "reason": "The engineer specifically explains that older floors can be stronger. Storey and building age alone do not determine capacity. A lightly loaded room also cannot guarantee that individual joists can safely carry a concentrated aquarium load.",
+   "sourceUrl": "https://african-cichlid.com/structure/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "what-a-tank-really-costs",
+   "path": "sections.4.body",
+   "current": "\"Save on:\\n- The tank. Used tanks are plentiful. Fill one outdoors on a level surface and leave it for two days before trusting it.\\n- Hardscape. Collected, tested rock and hardwood cost nothing.\\n- Plants. Club members give away trimmings every month.\\n- Fertiliser. Dry salts cost a few dollars a year.\\n- Decor. One good branch beats ten ornaments.\\n\\nDo not save on:\\n- The heater and ground-fault protection\\n- The CO2 regulator\\n- The stand\\n- A liquid test kit\\n- Quarantine for new fish\\n\\nThe most expensive mistake is buying twice: a tank that is too small, a light that is too weak or too strong, or fish that outgrow the space. The second is losing fish by stocking before the tank has cycled, and that costs nothing to avoid except four to six weeks of patience. Decide on the fish first, buy the tank that suits them, and add equipment in the order the animals need it.\"",
+   "proposed": "\"Save on:\\n- The tank. Used tanks are plentiful. Fill one outdoors on a level surface and leave it for two days before trusting it.\\n- Hardscape. Collected, tested rock and hardwood cost nothing.\\n- Plants. Club members give away trimmings every month.\\n- Fertiliser. Dry salts cost a few dollars a year.\\n- Decor. One good branch beats ten ornaments.\\n\\nDo not save on:\\n- The heater and ground-fault protection\\n- The CO2 regulator\\n- The stand\\n- A liquid test kit\\n- Quarantine for new fish\\n\\nThe most expensive mistake is buying twice: a tank that is too small, a light that is too weak or too strong, or fish that outgrow the space. The second is losing fish by stocking before the tank has cycled. Fishless cycling needs an ammonia source and often takes four to six weeks. Test that the filter clears ammonia and nitrite before adding fish. Decide on the fish first, buy the tank that suits them, and add equipment in the order the animals need it.\"",
+   "reason": "Waiting alone does not reliably establish a working biofilter. Fishless cycling requires an ammonia source and testing to confirm that the filter processes the waste.",
+   "sourceUrl": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-set-up-and-look-after-a-freshwater-tank-aquarium/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "weekly-and-monthly-maintenance",
+   "path": "sections.1.body",
+   "current": "\"- Switch off and unplug the heater, filter and CO2.\\n- Wipe the inside glass. Keep grit out of the pad, since it scratches.\\n- Trim plants and remove dead leaves.\\n- Siphon 25% of the water. Push the tube into open gravel to lift waste, a third of the bed each week. Over sand or soil, hover just above the surface.\\n- Prepare new water at the same temperature, within 1 to 2 C, and add conditioner for its full volume. If you fill from a hose, dose for the whole tank first.\\n- Refill slowly over a plate or your hand.\\n- Dose fertiliser.\\n- Restart everything and check that it runs.\\n\\nChlorine and chloramine harm fish at very low levels, 0.02 mg/L according to Merck, so never skip the conditioner on treated tap water. Fish stay in the tank throughout. Taking them out causes more stress than the work itself.\"",
+   "proposed": "\"- Switch off and unplug the heater, filter and CO2. If draining will expose the heater to air, let it cool for at least 30 minutes first.\\n- Wipe the inside glass. Keep grit out of the pad, since it scratches.\\n- Trim plants and remove dead leaves.\\n- Siphon 25% of the water. Push the tube into open gravel to lift waste, a third of the bed each week. Over sand or soil, hover just above the surface.\\n- Prepare new water at the same temperature, within 1 to 2 C, and add conditioner for its full volume. If you fill from a hose, dose for the whole tank first.\\n- Refill slowly over a plate or your hand.\\n- Dose fertiliser.\\n- Restart everything and check that it runs. Follow the heater's instructions for when to plug it back in.\\n\\nChlorine and chloramine harm fish at very low levels, 0.02 mg/L according to Merck, so never skip the conditioner on treated tap water. Fish stay in the tank throughout. Taking them out causes more stress than the work itself.\"",
+   "reason": "Tetra instructs users to switch off the heater at least 30 minutes before a water change that exposes it to air. Aqueon and Fluval also specify cooling and reimmersion precautions to prevent heater damage.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/media/downloads/image/Tetra-Caring-For-Your-Tropical-Aquarium.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "weekly-and-monthly-maintenance",
+   "path": "sections.2.body",
+   "current": "\"Water changes remove nitrate and other dissolved waste that no filter takes out, and they replace minerals. The amount follows from simple arithmetic. If nitrate rises by 10 mg/L each week, then in time it peaks at:\\n\\n- 40 mg/L with 25% weekly changes\\n- 20 mg/L with 50% weekly changes\\n- 100 mg/L with 10% weekly changes\\n\\nThis ignores nitrate already in the tap water. So measure how much yours rises in a week and choose the change that keeps it below about 20 to 30.\\n\\nSteady habits matter more than the exact figure. Topping up evaporation is not a water change, because only pure water leaves and the minerals stay.\\n\\nIf a tank has been neglected for months, do not change half at once. Its pH and hardness may be far from the tap. Do 10 to 15% every day or two for two weeks.\"",
+   "proposed": "\"Water changes remove nitrate and other dissolved waste that most standard filters leave behind, and they replace minerals. The amount follows from simple arithmetic. If nitrate rises by 10 mg/L each week, then in time it peaks at:\\n\\n- 40 mg/L with 25% weekly changes\\n- 20 mg/L with 50% weekly changes\\n- 100 mg/L with 10% weekly changes\\n\\nThis ignores nitrate already in the tap water. So measure how much yours rises in a week and choose the change that keeps it below about 20 to 30.\\n\\nSteady habits matter more than the exact figure. Topping up evaporation is not a water change, because only pure water leaves and the minerals stay.\\n\\nIf a tank has been neglected for months, do not change half at once. Its pH and hardness may be far from the tap. Do 10 to 15% every day or two for two weeks.\"",
+   "reason": "Specialised filter media can remove nitrate through denitrification and can remove dissolved organic waste. The nitrate calculations themselves are correct.",
+   "sourceUrl": "https://www.seachem.com/denitrate.php",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "weekly-and-monthly-maintenance",
+   "path": "sections.3.body",
+   "current": "\"- Test ammonia, nitrite, nitrate, pH, KH and GH, and write the results down. In a new tank test at least weekly for the first three months.\\n- Rinse the filter sponges in a bucket of old tank water when the flow has dropped, usually every 4 to 8 weeks. Do not clean the filter on the same day as a deep gravel clean.\\n- Clear the inlet strainer and check the impeller.\\n- Clean limescale and dirt off the lid and the light.\\n- Press the test button on the GFCI or RCD.\\n- Look over cords, drip loops and hose clamps.\\n- Thin floating plants and fast stems.\\n- Compare the fish with their expected adult size, and plan ahead if any will outgrow the tank.\\n\\nReplace carbon if you use it, since it is spent after about a month. Biological media do not need replacing unless they fall apart.\"",
+   "proposed": "\"- Test ammonia, nitrite, nitrate, pH, KH and GH, and write the results down. In a new tank test at least weekly for the first three months. If fish are present while the filter cycles, test ammonia and nitrite daily.\\n- Rinse the filter sponges in a bucket of old tank water when the flow has dropped, usually every 4 to 8 weeks. Do not clean the filter on the same day as a deep gravel clean.\\n- Clear the inlet strainer and check the impeller.\\n- Clean limescale and dirt off the lid and the light.\\n- Press the test button on the GFCI or RCD. Check that power cuts out, reset it and check that the equipment restarts.\\n- Look over cords, drip loops and hose clamps.\\n- Thin floating plants and fast stems.\\n- Compare the fish with their expected adult size, and plan ahead if any will outgrow the tank.\\n\\nReplace carbon if you use it, since it is spent after about a month. Biological media do not need replacing unless they fall apart.\"",
+   "reason": "The CPSC test procedure requires checking that power disconnects and restoring it afterward. Leaving the circuit tripped stops filtration and heating. The [Merck Veterinary Manual](https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/equipment-needed-for-aquatic-systems-and-water-analysis) also recommends daily ammonia and nitrite monitoring during biofilter startup.",
+   "sourceUrl": "https://www.cpsc.gov/s3fs-public/099_0.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

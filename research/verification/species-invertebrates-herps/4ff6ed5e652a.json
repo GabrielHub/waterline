@@ -1,0 +1,207 @@
+{
+ "file": "species-invertebrates-herps",
+ "ids": [
+  "cherry-shrimp",
+  "snowball-shrimp",
+  "red-crystal-shrimp",
+  "red-galaxy-shrimp",
+  "tiger-shrimp",
+  "tangerine-tiger-shrimp",
+  "bumblebee-shrimp",
+  "green-babaulti-shrimp",
+  "sunkist-shrimp",
+  "amano-shrimp",
+  "red-nose-shrimp",
+  "ghost-shrimp"
+ ],
+ "hashes": {
+  "cherry-shrimp": "265980706945",
+  "snowball-shrimp": "e4402a7c5e99",
+  "red-crystal-shrimp": "334b50f53c3b",
+  "red-galaxy-shrimp": "aabdeab262ff",
+  "tiger-shrimp": "5afb9c7b3d30",
+  "tangerine-tiger-shrimp": "d2a24d06e048",
+  "bumblebee-shrimp": "99f0b09ee37b",
+  "green-babaulti-shrimp": "7783191ca362",
+  "sunkist-shrimp": "802d2e0ca9a3",
+  "amano-shrimp": "d9fd26af9dc1",
+  "red-nose-shrimp": "84101751e2e6",
+  "ghost-shrimp": "9022081c5abe"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "cherry-shrimp",
+  "snowball-shrimp",
+  "red-crystal-shrimp",
+  "red-galaxy-shrimp",
+  "tiger-shrimp",
+  "tangerine-tiger-shrimp",
+  "bumblebee-shrimp",
+  "green-babaulti-shrimp",
+  "sunkist-shrimp",
+  "amano-shrimp",
+  "red-nose-shrimp",
+  "ghost-shrimp"
+ ],
+ "corrections": [
+  {
+   "id": "cherry-shrimp",
+   "path": "origin",
+   "current": "\"Streams and ponds in Taiwan, eastern China, Korea and Vietnam; feral in warm outflows in Europe, Japan and the US\"",
+   "proposed": "\"Streams and ponds in Taiwan, eastern China, Korea and Vietnam. Feral in warm outflows in Europe and in natural waterways in Japan and Hawaii.\"",
+   "reason": "Established populations occur in unheated Japanese waterways and in Hawaiian streams, springs and reservoirs.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/2025-06/ecological-risk-screening-summary-cherry-shrimp-june-2025.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cherry-shrimp",
+   "path": "flags",
+   "current": "[\"medication-sensitive\",\"hybridises\",\"needs-cover\"]",
+   "proposed": "[\"medication-sensitive\",\"hybridises\",\"needs-cover\",\"invasive-regulated\"]",
+   "reason": "The US Fish and Wildlife Service classifies this species as high risk for invasiveness. Restrictions on keeping and selling it apply in some jurisdictions, including Réunion.",
+   "sourceUrl": "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00083990/BioInvasions_Records_2025_14_403.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cherry-shrimp",
+   "path": "care",
+   "current": "\"Copper medicine and tanks under about 6 weeks old kill more of these than anything else. Keep GH at 6 or higher so they can moult cleanly, and match the bag water slowly over an hour or more. All colours are one species, so mixed strains drift back to brown within a few generations.\"",
+   "proposed": "\"Avoid copper medicines and use a mature, fully cycled tank with zero ammonia and nitrite. Keep GH at 6 or higher so they can moult cleanly, and match the bag water slowly over an hour or more. Mixed colour strains can produce brown young within a few generations.\"",
+   "reason": "Tank age alone does not establish safe water conditions. The claim that these are the two leading causes of death is unsupported.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/frequently-asked-questions-on-neocaridina-shrimps",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "snowball-shrimp",
+   "path": "scientific",
+   "current": "\"Neocaridina cf. zhangjiajiensis\"",
+   "proposed": "\"Neocaridina palmata\"",
+   "reason": "Specialist references identify the White Pearl strain as N. palmata following reassessment of the original identification.",
+   "sourceUrl": "https://www.garnelenhaus.de/wiki/neocaridina-palmata-var-white-pearl",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "snowball-shrimp",
+   "path": "aliases",
+   "current": "[\"White Pearl Shrimp\",\"Snow White Shrimp\",\"Neocaridina palmata\"]",
+   "proposed": "[\"White Pearl Shrimp\",\"Snow White Shrimp\",\"Neocaridina cf. zhangjiajiensis\"]",
+   "reason": "Retain the older trade identification as an alias when updating the scientific name.",
+   "sourceUrl": "https://www.theshrimpfarm.com/blog/index.php/dwarf-shrimp-scientific-names",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "snowball-shrimp",
+   "path": "origin",
+   "current": "\"Line-bred from Chinese and Taiwanese Neocaridina; the species name is still debated\"",
+   "proposed": "\"Bred in Germany by Ulf Gottschalk from wild-coloured Neocaridina palmata of southern Chinese origin.\"",
+   "reason": "The documented White Pearl strain originated in Germany from Chinese stock. The claimed Taiwanese ancestry is unsupported.",
+   "sourceUrl": "https://www.garnelen-guemmer.de/blog/wirbellose/white-pearl-garnele-neocaridina-palmata-var.-white-pearl",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "snowball-shrimp",
+   "path": "care",
+   "current": "\"Care matches cherry shrimp: a cycled tank, no copper, and a sponge over the filter intake for the 30 to 50 young each brood brings. A dark substrate shows off the white and keeps the shrimp calmer.\"",
+   "proposed": "\"Care matches cherry shrimp: a cycled tank, no copper medicines, and a sponge over the filter intake for the 30 to 50 young each brood brings. A dark substrate shows off the white and keeps the shrimp calmer.\"",
+   "reason": "Shrimp need trace copper. Normal trace amounts in suitable foods and fertilisers are generally safe, whereas copper medications can be lethal.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/frequently-asked-questions-on-neocaridina-shrimps",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-crystal-shrimp",
+   "path": "origin",
+   "current": "\"Soft hill streams of Hong Kong and Guangdong, China; coloured forms were bred in Japan and Taiwan\"",
+   "proposed": "\"Soft hill streams in the New Territories of Hong Kong. Coloured forms were bred in Japan and Taiwan.\"",
+   "reason": "The species description restricts known wild C. logemanni populations to three Hong Kong streams. Guangdong records include related species such as C. cantonensis and C. mariae.",
+   "sourceUrl": "https://zenodo.org/records/5693640",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tangerine-tiger-shrimp",
+   "path": "scientific",
+   "current": "\"Caridina serrata\"",
+   "proposed": "\"Caridina cantonensis\"",
+   "reason": "Werner Klotz and Zhaoliang Guo independently identified the aquarium Tangerine Tiger as C. cantonensis. Klotz reports morphological and genetic examination.",
+   "sourceUrl": "https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "green-babaulti-shrimp",
+   "path": "care",
+   "current": "\"Likes it warmer than most dwarf shrimp, around 24 to 26 C. Colour shifts from green to brown or red within minutes when it is startled or on a pale floor, which is normal. The Malaya form has a larval stage and rarely breeds at home.\"",
+   "proposed": "\"Likes it warmer than most dwarf shrimp, around 24 to 26 C. Colour shifts from green to brown or red within minutes when it is startled or on a pale floor, which is normal. The Malaya form has a short larval stage and can breed regularly in fresh water.\"",
+   "reason": "Flowgrow reports reproduction every three to four weeks under good conditions. Larvae develop into young shrimp within days.",
+   "sourceUrl": "https://www.flowgrow.de/db/shrimp/caridina-cf-babaulti-var-malaya",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sunkist-shrimp",
+   "path": "flags",
+   "current": "[\"medication-sensitive\",\"needs-cover\"]",
+   "proposed": "[\"medication-sensitive\",\"wild-caught\",\"needs-cover\"]",
+   "reason": "This species is regularly collected from the wild for the aquarium trade, consistent with its demanding larval requirements.",
+   "sourceUrl": "https://www.theshrimpfarm.com/posts/sunkist-shrimp/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-nose-shrimp",
+   "path": "care",
+   "current": "\"Many arrive starved, so choose ones with a full gut and offer algae from day one. It lives in fresh water but comes from brackish edges and needs about 15 g/L of salt for its larvae. Fit a lid because it jumps.\"",
+   "proposed": "\"Choose shrimp with a full gut and offer algae from day one. Check the supplier's salinity before buying. Some adults need brackish conditions and may fare poorly in fresh water. Larvae need about 15 g/L of marine salt. Fit a lid because it jumps.\"",
+   "reason": "Adult freshwater tolerance varies with collection and acclimation history. Assuming all imported adults will thrive in fresh water risks losses.",
+   "sourceUrl": "https://aquariumbreeder.com/red-nose-shrimp-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-nose-shrimp",
+   "path": "compatibility",
+   "current": "\"Peaceful with cherry, Amano and bamboo shrimp, nerites, otocinclus and pygmy corydoras. It swims in open water, where barbs, danios and gouramis will chase it.\"",
+   "proposed": "\"Freshwater-acclimated adults can live with peaceful freshwater shrimp, nerites, otocinclus and pygmy corydoras. Keep brackish stock with tankmates that tolerate the same salinity. Avoid fish that chase them in open water.\"",
+   "reason": "The original recommendation overlooks salinity requirements. Brackish stock cannot safely share its recommended conditions with the listed freshwater animals.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-do-i-keep-rednose-shrimp/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ghost-shrimp",
+   "path": "compatibility",
+   "current": "\"Fine with neon tetras, corydoras, Amano and cherry shrimp. Goldfish, bettas, angelfish and cichlids treat it as food, which is why shops sell it as a feeder.\"",
+   "proposed": "\"Generally fine with neon tetras, corydoras, Amano and adult cherry shrimp, but may eat newborn shrimp. Goldfish, bettas, angelfish and cichlids may eat it, which is why shops sell it as a feeder.\"",
+   "reason": "American ghost shrimp are opportunistic feeders and can take shrimplets. Adult compatibility does not guarantee safe breeding conditions.",
+   "sourceUrl": "https://aquariumbreeder.com/ghost-shrimp-detailed-guide-care-diet-and-breeding/",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "red-crystal-shrimp",
+   "note": "The ancestry of individual captive bee lines is mixed. A group of 10 to 15 from one source cannot guarantee genetic diversity."
+  },
+  {
+   "id": "red-galaxy-shrimp",
+   "note": "Taiwan bee and tiger ancestry is supported, but the precise species ancestry of every Galaxy line cannot be established."
+  },
+  {
+   "id": "red-nose-shrimp",
+   "note": "Sources disagree on adult brackish requirements and minimum tank size, ranging from 40 to 100 L. Flowgrow also reports plant nibbling when hungry. The alternative plantSafe vocabulary was not supplied."
+  },
+  {
+   "id": "ghost-shrimp",
+   "note": "Sources disagree on safety around newborn dwarf shrimp. I retained shrimpSafe pending clarification of whether it includes shrimplets and which alternative category is available."
+  }
+ ]
+}

@@ -1,0 +1,6822 @@
+[
+ {
+  "id": "zebra-danio",
+  "popular": true,
+  "name": "Zebra Danio",
+  "scientific": "Danio rerio",
+  "aliases": [
+   "Zebrafish",
+   "Brachydanio rerio",
+   "Brachydanio frankei",
+   "Danio frankei",
+   "Zebra fish"
+  ],
+  "varieties": [
+   "Longfin zebra danio",
+   "Leopard danio",
+   "Longfin leopard danio",
+   "Golden zebra danio",
+   "Albino zebra danio",
+   "GloFish danio (transgenic fluorescent strain)"
+  ],
+  "covers": [
+   "zebra-danio",
+   "longfin-zebra-danio",
+   "leopard-danio",
+   "longfin-leopard-danio",
+   "glofish-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "India, Bangladesh and possibly Bhutan, in still or slow pools, flooded margins and rice paddies",
+  "sizeCm": 5,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 80,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "Keep 8 to 10 or more. Small groups chase each other hard and are the usual source of fin damage to tank mates.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "brine shrimp",
+   "bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "fin-nipper",
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   3,
+   6
+  ],
+  "compatibility": "Good with other quick fish such as pearl danios, cherry barbs, corydoras and small loaches at 20 to 25 C. Poor with bettas, fancy guppies and other long-finned or slow feeders, which get nipped or outpaced. Adult cherry shrimp usually cope, but shrimplets are eaten.",
+  "care": "Give swimming length rather than height; 80 cm is a sensible floor for a group. No heater is needed in a room that stays above 18 C, and constant tropical heat is not an advantage. Fluorescent GloFish lines take the same care but may not be sold or kept in the EU, so check local law.",
+  "sexing": "Females are rounder and slightly larger with a silvery cast; males are slim with more gold between the stripes.",
+  "look": {
+   "primary": "#d9cfa3",
+   "secondary": "#22315f",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio rerio",
+    "url": "https://seriouslyfish.com/species/danio-rerio"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Zebra Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/zebra-danio-"
+   },
+   {
+    "title": "Gerhard et al. 2002: Life spans in two strains of zebrafish",
+    "url": "https://pure.psu.edu/en/publications/life-spans-and-senescent-phenotypes-in-two-strains-of-zebrafish-d/"
+   },
+   {
+    "title": "Wikipedia: GloFish",
+    "url": "https://en.wikipedia.org/wiki/GloFish"
+   },
+   {
+    "title": "Aquatics Unlimited: danio price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/danios/"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "celestial-pearl-danio",
+  "popular": true,
+  "name": "Celestial Pearl Danio",
+  "scientific": "Danio margaritatus",
+  "aliases": [
+   "Galaxy rasbora",
+   "CPD",
+   "Celestichthys margaritatus",
+   "Galaxy danio"
+  ],
+  "varieties": [],
+  "covers": [
+   "celestial-pearl-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Shan State in eastern Myanmar and northern Thailand, in shallow, plant-choked grassland pools",
+  "sizeCm": 2.5,
+  "bodyShape": "standard",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 10,
+  "groupNote": "Start with 10 and aim for 20, with two or three females per male, so sparring is shared out.",
+  "levels": [
+   "mid",
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "daphnia",
+   "crushed flake",
+   "micro granules"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "conspecific-aggression",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   6,
+   13
+  ],
+  "compatibility": "Best alone or with equally small, quiet fish such as glowlight danios, green neon rasboras and pygmy corydoras. Zebra danios and barbs take the food before it dares to come out. Do not house with emerald dwarf danios, because the two can hybridise.",
+  "care": "Dense planting down to the substrate matters most; in a sparse tank they hide and males nip each other. Feed small live or frozen food daily and keep the tank under 25 C.",
+  "sexing": "Males are steel blue with bright red and black bands in the fins; females are duller blue-green, rounder and have mostly clear pelvic fins.",
+  "look": {
+   "primary": "#2c4459",
+   "secondary": "#f2d9a0",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio margaritatus",
+    "url": "https://seriouslyfish.com/species/danio-margaritatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Celestial Pearl Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/celestial-pearl-danio"
+   },
+   {
+    "title": "Aquatics Unlimited: danio price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/danios/"
+   },
+   {
+    "title": "Top 10 Stunning Nano Fish, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/nano-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "emerald-dwarf-danio",
+  "name": "Emerald Dwarf Rasbora",
+  "scientific": "Danio erythromicron",
+  "aliases": [
+   "Emerald dwarf danio",
+   "Cross-banded dwarf rasbora",
+   "Microrasbora erythromicron",
+   "Celestichthys erythromicron",
+   "Thick band purple zebra danio"
+  ],
+  "varieties": [],
+  "covers": [
+   "emerald-dwarf-rasbora"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Inle Lake and its watershed, Shan State, Myanmar: clear, shallow, alkaline water thick with plants",
+  "sizeCm": 2.5,
+  "bodyShape": "standard",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 12,
+  "groupNote": "Very shy below a dozen. Twenty or more gives the best chance of seeing them in the open.",
+  "levels": [
+   "mid",
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "daphnia",
+   "cyclops",
+   "micro granules"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "hard-water",
+   "conspecific-aggression",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "Suits sawbwa rasboras and red dwarf rasboras from the same lake, which want the same hard, cool water. Avoid celestial pearl danios because of hybrids, and avoid any fast feeder such as zebra danios.",
+  "care": "Unlike most tiny rasboras it needs neutral to alkaline, fairly hard water and does badly in acidic blackwater tanks. Keep it below 25 C, plant heavily, and wean new imports from live food to dry.",
+  "sexing": "Males have stronger blue-green bars and orange-red fins; females are larger, paler and rounder.",
+  "look": {
+   "primary": "#b97b4c",
+   "secondary": "#3a7f8a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio erythromicron",
+    "url": "https://seriouslyfish.com/species/danio-erythromicron"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Emerald Dwarf Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/emerald-dwarf-rasbora-"
+   },
+   {
+    "title": "Aquatics Unlimited: danio price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/danios/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "glowlight-danio",
+  "name": "Glowlight Danio",
+  "scientific": "Danio choprae",
+  "aliases": [
+   "Danio choprai",
+   "Celestichthys choprae",
+   "Brachydanio choprae",
+   "Northern glowlight danio",
+   "Putao danio"
+  ],
+  "varieties": [],
+  "covers": [
+   "glowlight-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Small gravelly hill streams of Kachin State, northern Myanmar",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 70,
+  "minTankLengthCm": 75,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight at the very least; ten or more dilutes the nipping between rival males.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp",
+   "cyclops"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "conspecific-aggression"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "Lively but tiny, so pair with small fish of similar pace: panther danios, gold ring danios, green neon rasboras or hillstream loaches. Large barbs make them hide, and slow long-finned fish are best left out.",
+  "care": "Fit a tight lid, since it jumps through small gaps. A planted tank with clean, moving water and open space up front brings out the orange line; keep it nearer 22 C than 26 C.",
+  "sexing": "Females are deeper in the belly and paler; males are slim with a more intense orange stripe.",
+  "look": {
+   "primary": "#8d7c60",
+   "secondary": "#f4691c",
+   "pattern": "neon-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio choprae",
+    "url": "https://seriouslyfish.com/species/danio-choprae"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Glowlight Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/glowlight-danio-"
+   },
+   {
+    "title": "Aquatics Unlimited: danio price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/danios/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "gold-ring-danio",
+  "name": "Gold Ring Danio",
+  "scientific": "Danio tinwini",
+  "aliases": [
+   "Burma danio",
+   "Blue ring danio",
+   "Gold-ring danio",
+   "Brachydanio tinwini",
+   "Danio sp. TW02",
+   "Danio sp. fire ring",
+   "Gold ring Burmese danio"
+  ],
+  "varieties": [],
+  "covers": [
+   "burma-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Mogaung stream system, Kachin State, northern Myanmar",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 8,
+  "groupNote": "A schooling fish for groups of 8 to 10 or more.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro granules",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Shares its home streams with glowlight and orange-finned danios, and both make good partners. Rowdy giant danios push it into hiding, and long-finned guppies or bettas may have their fins sampled.",
+  "care": "One of the few danios that suits a 45 cm tank. Prefers soft, well-oxygenated water with calm corners behind plants, under a close-fitting lid.",
+  "sexing": "Ripe females are plumper; males turn a richer gold around the dark blotches when spawning.",
+  "look": {
+   "primary": "#d9ab4c",
+   "secondary": "#202c47",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio tinwini",
+    "url": "https://seriouslyfish.com/species/danio-tinwini"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Burma Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/burma-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "dwarf-spotted-danio",
+  "notWith": ["betta", "guppy", "zebra-danio"],
+  "name": "Dwarf Spotted Danio",
+  "scientific": "Danio nigrofasciatus",
+  "aliases": [
+   "Dwarf danio",
+   "Spotted danio",
+   "Cheetah danio",
+   "Brachydanio nigrofasciatus",
+   "Danio analipunctatus"
+  ],
+  "varieties": [],
+  "covers": [
+   "dwarf-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Central Myanmar, in streams, ponds, ditches and rice paddies",
+  "sizeCm": 4,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more; it is noticeably shyer than the zebra danio when understocked.",
+  "levels": [
+   "mid",
+   "bottom"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   7
+  ],
+  "compatibility": "Works with glowlight danios, nana rasboras, small Pethia barbs and corydoras. Zebra danios and larger barbs outcompete it, and trailing fins on bettas or guppies are a temptation.",
+  "care": "Treat it as a gentler, smaller zebra danio: soft to medium water, thick planting along the back and a tight lid. Feed small items so it is not beaten to food by bigger fish.",
+  "sexing": "Females are rounder with a paler belly; males are slimmer with a warmer gold tone, clearest at spawning time.",
+  "look": {
+   "primary": "#c8a76d",
+   "secondary": "#26315a",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio nigrofasciatus",
+    "url": "https://seriouslyfish.com/species/danio-nigrofasciatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Dwarf Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/dwarf-danio-"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "orange-finned-danio",
+  "name": "Orange-finned Danio",
+  "scientific": "Danio kyathit",
+  "aliases": [
+   "Ocelot danio",
+   "Burma zebra danio",
+   "Danio sp. KP01",
+   "Brachydanio kyathit",
+   "Spotted orange-finned danio"
+  ],
+  "varieties": [
+   "Spotted form",
+   "Striped trade form (often Danio quagga)"
+  ],
+  "covers": [
+   "orange-finned-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Upper Irrawaddy drainage, northern Myanmar, in shaded, fast streams",
+  "sizeCm": 5,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more keeps the chasing inside the group.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "daphnia",
+   "brine shrimp",
+   "bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "fin-nipper",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "A good match for hillstream loaches, rosy danios and rosy barbs in a cool stream tank. Keep it away from angelfish, bettas and long-finned livebearers.",
+  "care": "Comes from quick, clear streams, so strong filtration and weekly 30 percent changes suit it better than extra heat. Softer water than the zebra danio needs and a covered top are the main points.",
+  "sexing": "Males are slimmer with deeper orange in the fins; females are fuller and paler.",
+  "look": {
+   "primary": "#c99b5e",
+   "secondary": "#2c2f47",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio kyathit",
+    "url": "https://seriouslyfish.com/species/danio-kyathit"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Spotted Orange-finned Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/orange-finned-danio"
+   },
+   {
+    "title": "Aquatics Unlimited: danio price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/danios/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "quagga-danio",
+  "name": "Striped Orange-finned Danio",
+  "scientific": "Danio quagga",
+  "aliases": [
+   "Quagga danio",
+   "Brachydanio quagga",
+   "Striped kyathit danio"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Yu River, Chindwin basin, western Myanmar",
+  "sizeCm": 5,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "minGroup": 8,
+  "groupNote": "Shoal of 8 or more of its own kind.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "daphnia",
+   "mosquito larvae",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "fin-nipper",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "Its restless cruising settles shy bottom fish such as hillstream loaches, so it makes a useful dither fish. Not for tanks with long-finned or slow fish.",
+  "care": "Set up as a stream: pump-driven current, dark base, plants at the ends and a clear run in the middle. Cool water of 20 to 23 C is ideal.",
+  "sexing": "Females are fuller; males show stronger orange-red fins when breeding.",
+  "look": {
+   "primary": "#d3aa6a",
+   "secondary": "#2a2f50",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Striped Orange-finned Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/danios-minnows/striped-orange-finned-danio"
+   },
+   {
+    "title": "Seriously Fish: Danio kyathit (compares D. quagga)",
+    "url": "https://seriouslyfish.com/species/danio-kyathit"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "pearl-danio",
+  "name": "Pearl Danio",
+  "scientific": "Danio albolineatus",
+  "aliases": [
+   "Rainbow danio",
+   "Neon danio",
+   "Blue dream danio",
+   "Kedah danio",
+   "Danio tweediei",
+   "Brachydanio albolineatus"
+  ],
+  "varieties": [
+   "Golden pearl danio",
+   "Longfin pearl danio"
+  ],
+  "covers": [
+   "pearl-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Myanmar, Thailand, Laos, Cambodia, Vietnam, Peninsular Malaysia and Sumatra",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6,
+   8
+  ],
+  "gh": [
+   2,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more. Mixed schools with rosy danios may interbreed.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "daphnia",
+   "bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "fin-nipper",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   3,
+   6
+  ],
+  "compatibility": "Easy company for barbs, rainbowfish, corydoras and loaches that enjoy the low twenties. Steer clear of long-finned fish and very timid species, which its speed unsettles.",
+  "care": "Give it a 90 cm run and a snug lid, because it is a strong jumper. The pearl and violet sheen shows best under soft light over a dark substrate.",
+  "sexing": "Females are deeper bodied and slightly larger; males are streamlined with a warmer orange stripe.",
+  "look": {
+   "primary": "#b8a8c8",
+   "secondary": "#f08c5e",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio albolineatus",
+    "url": "https://seriouslyfish.com/species/danio-albolineatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Pearl Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/pearl-danio"
+   },
+   {
+    "title": "Aquatics Unlimited: danio price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/danios/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "rosy-danio",
+  "name": "Rosy Danio",
+  "scientific": "Danio roseus",
+  "aliases": [
+   "Rose danio",
+   "Purple passion danio",
+   "Brachydanio roseus"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Mekong basin of northern Thailand and Laos, also northern Myanmar",
+  "sizeCm": 5.5,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 8,
+  "groupNote": "Groups of 8 to 10 or more.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "fin-nipper",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   7
+  ],
+  "compatibility": "Fits a cool community of danios, small barbs, loaches and corydoras. Do not mix with pearl danios if you want pure fish, as many in the trade are already crosses.",
+  "care": "Hardy and undemanding; good flow, a long tank and a secure lid cover its needs. It likes the low twenties better than a standard 26 C tropical setting.",
+  "sexing": "Females are larger and deeper; males are slimmer with a stronger pink-violet flush.",
+  "look": {
+   "primary": "#b792b9",
+   "secondary": "#d9506c",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio roseus",
+    "url": "https://seriouslyfish.com/species/danio-roseus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Rose Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/rose-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blue-danio",
+  "notWith": ["betta"],
+  "name": "Blue Danio",
+  "scientific": "Danio kerri",
+  "aliases": [
+   "Kerr's danio",
+   "Turquoise danio",
+   "Brachydanio kerri"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "South-western Thailand and the upper Malay Peninsula, in clear rocky forest streams",
+  "sizeCm": 5,
+  "bodyShape": "slender",
+  "minTankL": 72,
+  "minTankLengthCm": 80,
+  "tempC": [
+   20,
+   26
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more; competing males show much better colour.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Peaceful enough for blackline rasboras, scissortail rasboras, small gouramis and livebearers. Leave out bettas and other slow fish with trailing fins.",
+  "care": "Needs an extremely tight lid. Clear water with gentle flow, a dark substrate and stem or epiphyte plants bring out the powder blue that looks washed out in shop tanks.",
+  "sexing": "Males are slimmer and yellower; females are deeper bodied and bluer.",
+  "look": {
+   "primary": "#7f9dd0",
+   "secondary": "#e2b86c",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio kerri",
+    "url": "https://seriouslyfish.com/species/brachydanio-kerri"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Blue Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/blue-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "hikari-danio",
+  "name": "Hikari Danio",
+  "scientific": "Danio sp. 'Hikari'",
+  "aliases": [
+   "Danio sp. hikari yellow",
+   "Danio sp. hikari blue",
+   "Brachydanio sp. hikari"
+  ],
+  "varieties": [],
+  "covers": [
+   "hikari-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Tanintharyi River drainage, southern Myanmar",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 100,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more with both sexes, since males and females are different colours.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "daphnia",
+   "mosquito larvae",
+   "bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "fin-nipper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "Sociable with other active danios, barbs and loaches of 5 to 8 cm. Not for tanks with long-finned fish, and best not mixed with blue danios, which may be the same species.",
+  "care": "Slightly larger and faster than a zebra danio, so plan on a metre of swimming length. Keep the cover glass closed and the water soft to moderate.",
+  "sexing": "Easy for a danio: males are yellow-green, females are mainly blue.",
+  "look": {
+   "primary": "#cbbb4e",
+   "secondary": "#5a86b9",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio sp. hikari",
+    "url": "https://seriouslyfish.com/species/danio-sp-hikari"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Hikari Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/hikari-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "panther-danio",
+  "name": "Panther Danio",
+  "scientific": "Danio aesculapii",
+  "aliases": [
+   "Danio sp. pantheri",
+   "Danio sp. TW03",
+   "Danio sp. hieroglyph",
+   "Brachydanio aesculapii"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Seasonal streams of the Rakhine Yoma, western Myanmar",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Schools tightly; keep 8 to 10 or more.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp",
+   "fruit flies"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Useful dither for hillstream and sand loaches, and fine with other small danios. Avoid long-finned fish and large barbs.",
+  "care": "Copy a pebbly stream with leaf litter and moving water. It leaps well, so close every gap around pipes and cables.",
+  "sexing": "Females are rounder with thinner, taller body bars; males have bolder markings.",
+  "look": {
+   "primary": "#c3a97a",
+   "secondary": "#3b352f",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio aesculapii",
+    "url": "https://seriouslyfish.com/species/danio-aesculapii"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Panther Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/panther-danio"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "yoma-danio",
+  "name": "Yoma Danio",
+  "scientific": "Danio feegradei",
+  "aliases": [
+   "Rakhine danio",
+   "Rocket danio",
+   "Gold laser danio",
+   "Danio sp. Yoma",
+   "Brachydanio feegradei"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Western slopes of the Rakhine Yoma, Myanmar",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 200,
+  "minTankLengthCm": 120,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more; males spar constantly but rarely hurt each other in a crowd.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "fin-nipper",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "Match with sturdy fish of its own size such as moustached danios, rosy barbs and Schistura loaches. Tiny rasboras and long-finned fish do not cope with its pace.",
+  "care": "A 120 cm tank with current and a firm lid is the real requirement. Do large weekly water changes, since it comes from clean seasonal streams.",
+  "sexing": "Look at the pelvic and anal fins: orange-red edges on males, white edges on females.",
+  "look": {
+   "primary": "#8d907c",
+   "secondary": "#eacb5e",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio feegradei",
+    "url": "https://seriouslyfish.com/species/danio-feegradei"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Yoma Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/yoma-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "moustached-danio",
+  "name": "Moustached Danio",
+  "scientific": "Danio dangila",
+  "aliases": [
+   "Danio meghalayensis",
+   "Meghalaya danio",
+   "Shillong danio",
+   "Mustached danio"
+  ],
+  "varieties": [],
+  "covers": [
+   "moustached-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Ganges and Brahmaputra basins of Nepal, India and Bangladesh",
+  "sizeCm": 12,
+  "bodyShape": "slender",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   18,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more of its own kind.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "krill",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "fin-nipper",
+   "cool-water",
+   "high-oxygen",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "Suits robust stream fish: giant danios, Garra, larger barbs and Botia loaches. It outpaces small rasboras and shrimp, and will harass gouramis or angelfish with long fins.",
+  "care": "This is the largest true danio, so plan for 120 cm of open water, strong flow and a heavy lid. It prefers the low twenties and mature, well-oxygenated water.",
+  "sexing": "Females are heavier with a white edge to the anal fin; males have a red anal fin.",
+  "look": {
+   "primary": "#c9ba8c",
+   "secondary": "#4a5a7a",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Danio dangila",
+    "url": "https://seriouslyfish.com/species/danio-dangila"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Moustached Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/moustached-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "giant-danio",
+  "name": "Giant Danio",
+  "scientific": "Devario malabaricus",
+  "aliases": [
+   "Danio malabaricus",
+   "Malabar danio",
+   "Danio aequipinnatus (common trade misidentification)",
+   "Devario aequipinnatus",
+   "Perilampus malabaricus"
+  ],
+  "varieties": [
+   "Golden giant danio"
+  ],
+  "covers": [
+   "giant-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Western India and Sri Lanka, in clear, well-oxygenated hill streams",
+  "sizeCm": 10,
+  "bodyShape": "standard",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6,
+   8
+  ],
+  "gh": [
+   2,
+   18
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more. In threes and fours the dominant fish bullies the rest.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "krill",
+   "insects"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "high-oxygen",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   5,
+   7
+  ],
+  "priceUsd": [
+   4,
+   9
+  ],
+  "compatibility": "A strong dither fish for medium barbs, rainbowfish, Botia loaches and sturdy cichlids. Too fast and greedy for small tetras, slow gouramis and long-finned fish, and it eats dwarf shrimp.",
+  "care": "Buy for the adult size, not the 4 cm shop fish: a school needs 120 cm of open water, brisk flow and a weighted lid. Heavy feeding at the surface means heavy water changes too.",
+  "sexing": "Females are deeper and duller; males are slimmer with cleaner blue and gold lines.",
+  "look": {
+   "primary": "#6f94aa",
+   "secondary": "#f0c94e",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Devario malabaricus",
+    "url": "https://seriouslyfish.com/species/devario-malabaricus"
+   },
+   {
+    "title": "Seriously Fish: Devario aequipinnatus",
+    "url": "https://seriouslyfish.com/species/devario-aequipinnatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Giant Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/giant-danio"
+   },
+   {
+    "title": "Wikipedia: Giant danio",
+    "url": "https://en.wikipedia.org/wiki/Giant_danio"
+   },
+   {
+    "title": "Aquatics Unlimited: danio price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/danios/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bengal-danio",
+  "name": "Bengal Danio",
+  "scientific": "Devario devario",
+  "aliases": [
+   "Bengal turquoise danio",
+   "Sind danio",
+   "Turquoise danio",
+   "Danio devario"
+  ],
+  "varieties": [
+   "Albino Bengal danio",
+   "Short-bodied form ('mini Putao')"
+  ],
+  "covers": [
+   "bengal-turquoise-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Ganges and Brahmaputra systems of northern India, Nepal and Bangladesh",
+  "sizeCm": 9,
+  "bodyShape": "deep",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   2,
+   18
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more to keep it calm.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "algae wafers"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "high-oxygen",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   5,
+   10
+  ],
+  "compatibility": "Keep with giant danios, rosy barbs, Garra and Botia of similar size. Very small fish and slow, long-finned species are stressed by its feeding rushes.",
+  "care": "Tolerates a wide pH span but not old, dirty water; plan on 30 to 50 percent weekly changes. It is a powerful jumper, so leave no openings.",
+  "sexing": "Mature females are heavier and a little larger; males have brighter blue and yellow marks.",
+  "look": {
+   "primary": "#a9b9b6",
+   "secondary": "#4e7fc0",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Devario devario",
+    "url": "https://seriouslyfish.com/species/devario-devario"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Bengal Turquoise Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/bengal-turquoise-danio"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blue-moon-danio",
+  "name": "Blue Moon Danio",
+  "scientific": "Devario xyrops",
+  "aliases": [
+   "Broken line danio",
+   "Crescendo danio",
+   "Devario sp. broken line"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-moon-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Small streams on the western slope of the Rakhine Yoma, western Myanmar",
+  "sizeCm": 9,
+  "bodyShape": "standard",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more; males colour up in front of rivals.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "insects"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "high-oxygen",
+   "wild-caught",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   8,
+   15
+  ],
+  "compatibility": "House with solid stream fish near its own 9 cm, for example Yoma danios, Garra and Schistura. Small quiet rasboras lose out at feeding time.",
+  "care": "Rare in shops and usually wild stock, so settle it in a mature tank with steady flow and rock work. It handles seasonal 18 C dips but not organic waste.",
+  "sexing": "Females are fuller and plainer; males show more blue on the flank.",
+  "look": {
+   "primary": "#b5b9a8",
+   "secondary": "#30436b",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Devario xyrops",
+    "url": "https://seriouslyfish.com/species/devario-xyrops"
+   },
+   {
+    "title": "Wikipedia: Blue moon danio",
+    "url": "https://en.wikipedia.org/wiki/Blue_moon_danio"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "fireline-danio",
+  "name": "Fireline Danio",
+  "scientific": "Devario sondhii",
+  "aliases": [
+   "Fireline devario",
+   "Sondhi's danio",
+   "Danio sondhii",
+   "Brachydanio sondhii"
+  ],
+  "varieties": [],
+  "covers": [
+   "fireline-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Flooded highland grassland of southern Shan State, Myanmar",
+  "sizeCm": 5.5,
+  "bodyShape": "standard",
+  "minTankL": 70,
+  "minTankLengthCm": 75,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more; ten looks and behaves better.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "daphnia",
+   "brine shrimp",
+   "bloodworm"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "The small Devario for a mid-sized tank: combine with Rhinogobius gobies, small stream loaches and other danios. Leave out long-finned fish and very tiny rasboras.",
+  "care": "Wants spotless, soft water with 30 to 50 percent weekly changes and should not be used to start a new tank. Plant densely around an open centre and cover the top.",
+  "sexing": "Females are rounder and slightly larger; males carry the stronger orange-red line.",
+  "look": {
+   "primary": "#c8af75",
+   "secondary": "#da622f",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Devario sondhii",
+    "url": "https://seriouslyfish.com/species/devario-sondhii"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Fireline Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/fireline-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "giraffe-danio",
+  "name": "Giraffe Danio",
+  "scientific": "Devario sp. 'Giraffe'",
+  "aliases": [
+   "Devario sp. giraffe",
+   "Danio sp. giraffe"
+  ],
+  "varieties": [],
+  "covers": [
+   "giraffe-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Myanmar; an undescribed species first collected in 2007",
+  "sizeCm": 9,
+  "bodyShape": "standard",
+  "minTankL": 150,
+  "minTankLengthCm": 120,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight at least, ten or more if the tank allows.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "insects"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "high-oxygen",
+   "wild-caught",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   8,
+   15
+  ],
+  "compatibility": "Mix with other bold cool-water cyprinids and loaches. It crowds shy fish away from food, and long fins are at risk.",
+  "care": "Little is recorded about wild conditions, so rely on the Devario basics: stream layout, clean oxygen-rich water in the low twenties and a tight lid.",
+  "sexing": "Females grow larger and rounder; breeding males are brighter.",
+  "look": {
+   "primary": "#cab57d",
+   "secondary": "#4f7494",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Devario sp. giraffe",
+    "url": "https://seriouslyfish.com/species/devario-sp-giraffe"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Giraffe Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/giraffe-danio"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "barred-danio",
+  "name": "Pathirana's Danio",
+  "scientific": "Devario pathirana",
+  "aliases": [
+   "Barred danio",
+   "Tiger danio",
+   "Ceylon danio",
+   "Danio pathirana"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Nilwala River watershed, south-western Sri Lanka",
+  "sizeCm": 8,
+  "bodyShape": "standard",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   25
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more. This species squabbles more than other Devario, and small groups end with one battered fish.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "brine shrimp",
+   "insects"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "fin-nipper",
+   "conspecific-aggression",
+   "high-oxygen",
+   "shrimp-eater"
+  ],
+  "notWith": [
+    "gourami"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   12,
+   25
+  ],
+  "compatibility": "Only with quick, tough fish such as black ruby barbs, giant danios and loaches. It nips trailing fins, so no gouramis, angelfish or fancy livebearers.",
+  "care": "Endangered in the wild, so ask for farm-bred stock. Soft clean water, a 120 cm tank and a large even-aged group keep its temper manageable.",
+  "sexing": "Females are fuller and paler; males have crisper blue bars.",
+  "look": {
+   "primary": "#a1b5ba",
+   "secondary": "#2d4f7c",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Devario pathirana",
+    "url": "https://seriouslyfish.com/species/devario-pathirana"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Pathiran's Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/pathirans-danio-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "inle-danio",
+  "name": "Lake Inle Danio",
+  "scientific": "Devario auropurpureus",
+  "aliases": [
+   "Inlecypris auropurpurea",
+   "Barilius auropurpureus",
+   "Inle Lake danio"
+  ],
+  "varieties": [],
+  "covers": [
+   "lake-inle-danio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Inle Lake and its watershed, Shan State, Myanmar",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "minTankL": 120,
+  "minTankLengthCm": 100,
+  "tempC": [
+   18,
+   24
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more; it startles easily in small numbers.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "daphnia",
+   "bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "needs-cover",
+   "hard-water",
+   "cool-water",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   3,
+   6
+  ],
+  "priceUsd": [
+   8,
+   15
+  ],
+  "compatibility": "Peaceful but skittish, so choose calm fish that also take hard water, such as red dwarf rasboras and stone loaches. Bigger, pushy barbs win every feeding contest.",
+  "care": "Lake fish, not stream fish: clear, hard, alkaline water near 22 C with dense plants and gentle flow. Sudden movement sends it upward, so the lid must be tight.",
+  "sexing": "Females are plumper and duller; males show more gold and purple.",
+  "look": {
+   "primary": "#b8ae8c",
+   "secondary": "#7d5f97",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Inlecypris auropurpurea",
+    "url": "https://seriouslyfish.com/species/devario-auropurpureus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Lake Inle Danio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/danios-minnows/lake-inle-danio"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blue-spotted-hill-trout",
+  "name": "Blue Spotted Hill Trout",
+  "scientific": "Opsarius bakeri",
+  "aliases": [
+   "Barilius bakeri",
+   "Royal danio",
+   "Blue-dotted mirror fish"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-spotted-hill-trout"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Fast streams of the Western Ghats, south-western India",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.6
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. With two or three, the lowest ranked fish is bullied; lone fish turn on similar species.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "floating pellets",
+   "bloodworm",
+   "krill",
+   "earthworm",
+   "crickets"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "predator",
+   "conspecific-aggression",
+   "high-oxygen",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Belongs with large Devario, Dawkinsia barbs, Garra and Botia in a river tank. It eats neon-sized fish and shrimp and starves out timid species at feeding time.",
+  "care": "Needs about 500 litres with strong current, high oxygen and large weekly water changes. Weigh the lid down, because a 14 cm fish in full sprint will lift a loose one.",
+  "sexing": "Females are heavier and plainer; breeding males gain orange on the belly and rough spots on the head.",
+  "look": {
+   "primary": "#abb5b7",
+   "secondary": "#2f80aa",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Opsarius bakeri",
+    "url": "https://seriouslyfish.com/species/barilius-bakeri"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Blue Spotted Hill Trout",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/danios-minnows/blue-spotted-hill-trout"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "dadio",
+  "name": "Dadio",
+  "scientific": "Neochela dadiburjori",
+  "aliases": [
+   "Burjor's brilliance",
+   "Orange hatchetfish",
+   "Orange chela",
+   "Laubuka dadiburjori",
+   "Chela dadiburjori"
+  ],
+  "varieties": [],
+  "covers": [
+   "dadio"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Small streams and pools of Goa, Karnataka, Kerala and Tamil Nadu, southern India",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 80,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Schools closely at the surface; 8 to 10 or more.",
+  "levels": [
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "fruit flies",
+   "daphnia",
+   "baby brine shrimp",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "A gentle surface school above cherry barbs, small rasboras, corydoras or kuhli loaches. Big barbs and gouramis that feed at the top will crowd it out.",
+  "care": "Feeds from the surface, so offer floating food and leave some open water between floating plants. It jumps as readily as a true hatchetfish and needs a full lid.",
+  "sexing": "Females are deeper bodied and slightly longer; males brighten when breeding.",
+  "look": {
+   "primary": "#d99c40",
+   "secondary": "#2b4b7e",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Neochela dadiburjori",
+    "url": "https://seriouslyfish.com/species/laubuka-dadiburjori"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Dadio",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/dadio-burjors-brilliance-orange-hatchetfish-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "white-cloud-mountain-minnow",
+  "popular": true,
+  "name": "White Cloud Mountain Minnow",
+  "scientific": "Tanichthys albonubes",
+  "aliases": [
+   "White cloud",
+   "WCMM",
+   "Canton danio",
+   "China danio",
+   "Aphyocypris pooni"
+  ],
+  "varieties": [
+   "Golden white cloud",
+   "Longfin (meteor) white cloud",
+   "Albino white cloud",
+   "Super red white cloud"
+  ],
+  "covers": [
+   "white-cloud-mountain-minnow",
+   "golden-white-cloud-minnows",
+   "golden-white-cloud-mountain-minnow"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Guangdong and Hainan, southern China, in slow, clear, shallow streams",
+  "sizeCm": 4,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   15,
+   22
+  ],
+  "ph": [
+   6,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more, with both sexes so males display.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "cool-water",
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   7
+  ],
+  "priceUsd": [
+   2,
+   5
+  ],
+  "compatibility": "Ideal with medaka, Vietnamese white clouds, cherry shrimp, hillstream loaches and nerite snails in an unheated room. Goldfish grow large enough to eat it, and standard tropical fish want water that is too warm.",
+  "care": "Skip the heater in a normal room: 16 to 22 C suits it, and permanent warmth shortens its life. A lightly fed, planted tank often yields fry without effort.",
+  "sexing": "Males are slim with larger red and white fins; females are rounder and often a bit bigger.",
+  "look": {
+   "primary": "#8c7a5b",
+   "secondary": "#e2452f",
+   "pattern": "neon-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Tanichthys albonubes",
+    "url": "https://seriouslyfish.com/species/tanichthys-albonubes"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: White Cloud Mountain Minnow",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/white-cloud-mountain-minnow-"
+   },
+   {
+    "title": "OATA care sheet: danios and white cloud mountain minnows",
+    "url": "https://ornamentalfish.org/wp-content/uploads/Danios-and-white-cloud-mountain-minnows-Sept-2022.pdf"
+   },
+   {
+    "title": "WebMD Pets: White Cloud Minnows",
+    "url": "https://www.webmd.com/pets/what-to-know-about-white-cloud-minnows"
+   },
+   {
+    "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "vietnamese-white-cloud",
+  "name": "Vietnamese White Cloud",
+  "scientific": "Tanichthys micagemmae",
+  "aliases": [
+   "Vietnamese cardinal minnow",
+   "Vietnamese minnow",
+   "Royal white cloud",
+   "Dwarf cardinal minnow"
+  ],
+  "varieties": [],
+  "covers": [
+   "vietnamese-white-cloud"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Ben Hai River system, north central Vietnam",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   18,
+   23
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more; males stay dull without rivals.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "micro granules",
+   "crushed flake",
+   "baby brine shrimp",
+   "daphnia",
+   "cyclops"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "cool-water"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Lives well with cherry shrimp, pygmy corydoras and other tiny fish happy at 18 to 23 C. Anything larger or boisterous, including full-sized barbs, keeps it hidden.",
+  "care": "Think of it as a smaller, softer-water white cloud. Fine-leaved plants, gentle filtration and no strong heating are enough, and a well-planted colony replaces itself.",
+  "sexing": "Adult males have longer dorsal and anal fins and stronger colour; females are rounder.",
+  "look": {
+   "primary": "#7a6a55",
+   "secondary": "#d8412e",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Tanichthys micagemmae",
+    "url": "https://seriouslyfish.com/species/tanichthys-micagemmae"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Vietnamese Cardinal Minnow",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/vietnamese-cardinal-minnow"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "danionella-cerebrum",
+  "name": "Danionella Cerebrum",
+  "scientific": "Danionella cerebrum",
+  "aliases": [
+   "Micro glassfish",
+   "Danionella translucida (long-standing misidentification)",
+   "Translucent danionella"
+  ],
+  "varieties": [],
+  "covers": [
+   "danionella-cerebrum"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Shallow, turbid lowland streams near the Bago Yoma range, southern Myanmar",
+  "sizeCm": 1.3,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 12,
+  "groupNote": "Twelve at least; 20 or more is a better colony.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "infusoria",
+   "baby brine shrimp",
+   "microworms",
+   "powdered fry food",
+   "cyclops"
+  ],
+  "wasteFactor": 0.6,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "species-only",
+   "needs-cover",
+   "scaleless",
+   "medication-sensitive"
+  ],
+  "lifespanYears": [
+   1,
+   2
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "At 12 mm it is prey for ordinary community tetras, livebearers and danios. Keep it alone, or at most with chilli rasboras, snails and dwarf shrimp.",
+  "care": "Use a mature planted tank with an air-driven sponge filter and feed live micro foods several times a day. Lab colonies spawn inside short, narrow tubes, so a few bits of 4 mm silicone tubing serve as nest sites.",
+  "sexing": "Eggs show through the belly of ripe females; males have a visible drumming apparatus behind the head and make loud clicks.",
+  "look": {
+   "primary": "#dcd8c8",
+   "secondary": "#c8a45a",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Danionella cerebrum",
+    "url": "https://en.wikipedia.org/wiki/Danionella_cerebrum"
+   },
+   {
+    "title": "Seriously Fish: Danionella translucida (nearest relative)",
+    "url": "https://seriouslyfish.com/species/danionella-translucida"
+   },
+   {
+    "title": "Sciety: Optimization of breeding conditions in Danionella cerebrum (2026 preprint)",
+    "url": "https://sciety.org/articles/activity/10.64898/2026.10.10.758160"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "harlequin-rasbora",
+  "popular": true,
+  "name": "Harlequin Rasbora",
+  "scientific": "Trigonostigma heteromorpha",
+  "aliases": [
+   "Harlequin",
+   "Rasbora heteromorpha",
+   "Het rasbora"
+  ],
+  "varieties": [
+   "Purple harlequin",
+   "Black harlequin",
+   "Blue harlequin",
+   "Gold harlequin"
+  ],
+  "covers": [
+   "harlequin-rasbora",
+   "purple-harlequin-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Southern Thailand, Peninsular Malaysia, Singapore, Bintan and northern Sumatra",
+  "sizeCm": 4.5,
+  "bodyShape": "deep",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more; males show off to each other and leave other fish alone.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp",
+   "bloodworm"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   3,
+   8
+  ],
+  "compatibility": "One of the safest schooling fish for a planted community: tetras, corydoras, honey gouramis, dwarf cichlids and most calm bettas. Only fish big enough to swallow it, such as adult angelfish with small juveniles, are a problem.",
+  "care": "Settles in ordinary tap water but colours best in soft, slightly acidic water over a dark base. Broad leaves such as Cryptocoryne matter if you want spawning, because eggs are stuck to the underside.",
+  "sexing": "The black wedge has a sharp straight front edge in males and a rounded one in females, which are also deeper bodied.",
+  "look": {
+   "primary": "#d98a5b",
+   "secondary": "#1d1c2b",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Trigonostigma heteromorpha",
+    "url": "https://seriouslyfish.com/species/trigonostigma-heteromorpha"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Harlequin Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/harlequin-rasbora"
+   },
+   {
+    "title": "Wikipedia: Harlequin rasbora",
+    "url": "https://en.wikipedia.org/wiki/Harlequin_rasbora"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   },
+   {
+    "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "lambchop-rasbora",
+  "popular": true,
+  "name": "Lambchop Rasbora",
+  "scientific": "Trigonostigma espei",
+  "aliases": [
+   "Copper harlequin",
+   "False harlequin",
+   "Espe's rasbora",
+   "Narrow wedge harlequin",
+   "Rasbora espei"
+  ],
+  "varieties": [],
+  "covers": [
+   "lambchop-rasbora",
+   "copper-harlequin"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Southern Thailand, south-western Cambodia and Phu Quoc, Vietnam",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more forms a tight, moving shoal.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   4,
+   7
+  ],
+  "compatibility": "Small enough to be nervous near large active fish. Good partners are ember tetras, chilli rasboras, pygmy corydoras, sparkling gouramis and otocinclus.",
+  "care": "Dim light and dark plants deepen the copper colour that fades in bright bare tanks. Soft water below pH 7.5 is best for the long run, and small foods suit its small mouth.",
+  "sexing": "Males are slimmer, more orange and have a crisper lambchop mark; females are rounder.",
+  "look": {
+   "primary": "#d9763d",
+   "secondary": "#1b1a27",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Trigonostigma espei",
+    "url": "https://seriouslyfish.com/species/trigonostigma-espei"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Copper Harlequin",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/copper-harlequin-"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   },
+   {
+    "title": "10 Best Aquarium Fish for Beginners, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "glowlight-rasbora",
+  "name": "Glowlight Rasbora",
+  "scientific": "Trigonostigma hengeli",
+  "aliases": [
+   "Glowlight harlequin",
+   "Hengel's rasbora",
+   "Swift rasbora",
+   "Rasbora hengeli"
+  ],
+  "varieties": [],
+  "covers": [
+   "glowlight-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Jambi province, Sumatra; reported from western Borneo",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more; it schools closely.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Shares a tank well with ember tetras, small pencilfish, pygmy corydoras and shrimp. Big barbs and fast danios keep it pinned in the corners.",
+  "care": "Colour is subtle: shade, tannins and dark substrate make the orange flash stand out against the grey body. Keep water soft and stable and avoid a brand new tank.",
+  "sexing": "Males are slimmer and brighter; females are deeper bodied and slightly bigger.",
+  "look": {
+   "primary": "#c4b49f",
+   "secondary": "#ef7b2b",
+   "pattern": "neon-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Trigonostigma hengeli",
+    "url": "https://seriouslyfish.com/species/trigonostigma-hengeli"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Glowlight Harlequin",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/rasboras/glowlight-harlequin"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "somphongs-rasbora",
+  "name": "Somphong's Rasbora",
+  "scientific": "Trigonostigma somphongsi",
+  "aliases": [
+   "Siamese dwarf rasbora",
+   "Somphong's dwarf rasbora",
+   "Rasbora somphongsi"
+  ],
+  "varieties": [],
+  "covers": [
+   "siamese-dwarf-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Thailand only, from the lowlands around Bangkok; the exact wild range is poorly known",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more of its own kind, in a tank set aside for breeding.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "micro granules",
+   "baby brine shrimp",
+   "daphnia",
+   "cyclops"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "species-only",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Critically endangered, so a species tank is the responsible choice. Do not house it with harlequin, lambchop or glowlight rasboras, in case they cross; dwarf shrimp and otocinclus are harmless company.",
+  "care": "Buy only captive-bred fish and record their source, because the hobby population matters. Broad-leaved plants, soft water and a separate rearing tank make spawning realistic, though each spawn is small.",
+  "sexing": "Settled males turn copper orange; females stay yellowish and are deeper bodied.",
+  "look": {
+   "primary": "#d9a35c",
+   "secondary": "#2b2320",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Trigonostigma somphongsi",
+    "url": "https://seriouslyfish.com/species/trigonostigma-somphongsi"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Somphong's Dwarf Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/rasboras/somphong-s-dwarf-rasbora"
+   },
+   {
+    "title": "Practical Fishkeeping: Finding the endangered Somphong's rasbora",
+    "url": "https://www.practicalfishkeeping.co.uk/features/finding-the-endangered-somphongs-rasbora/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "chilli-rasbora",
+  "popular": true,
+  "name": "Chilli Rasbora",
+  "scientific": "Boraras brigittae",
+  "aliases": [
+   "Chili rasbora",
+   "Mosquito rasbora",
+   "Rasbora brigittae",
+   "Rasbora urophthalma brigittae"
+  ],
+  "varieties": [],
+  "covers": [
+   "chilli-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "South-western Borneo, in shaded blackwater peat swamps",
+  "sizeCm": 2,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   4.5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten is a starting point; 15 to 20 makes them bold enough to watch.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "micro granules",
+   "crushed flake",
+   "microworms"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   7
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Best with cherry shrimp, pygmy corydoras, otocinclus or sparkling gouramis. Anything with a mouth over a centimetre wide sees a snack, and fast danios take all the food.",
+  "care": "Add it to a mature tank of 40 litres or more, never to a new one, since it reacts badly to swings in water chemistry. Leaf litter, floating plants and tiny foods two or three times a day keep it red.",
+  "sexing": "Males are slimmer and deep red with a red flash above the dark stripe; females are rounder and paler.",
+  "look": {
+   "primary": "#d4362b",
+   "secondary": "#1c1518",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Boraras brigittae",
+    "url": "https://seriouslyfish.com/species/boraras-brigittae"
+   },
+   {
+    "title": "Practical Fishkeeping: Chilli rasbora care guide",
+    "url": "https://www.practicalfishkeeping.co.uk/features/chilli-rasbora-care-guide-boraras-brigittae/"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   },
+   {
+    "title": "Top 10 Stunning Nano Fish, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/nano-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dwarf-rasbora",
+  "name": "Dwarf Spotted Rasbora",
+  "scientific": "Boraras maculatus",
+  "aliases": [
+   "Dwarf rasbora",
+   "Spotted rasbora",
+   "Pygmy rasbora",
+   "Three spot rasbora",
+   "Rasbora maculata"
+  ],
+  "varieties": [],
+  "covers": [
+   "dwarf-rasbora",
+   "dwarf-spotted-rasbora",
+   "spotted-rasboras"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peninsular Malaysia, southern Thailand, eastern Sumatra, Singapore and Bintan",
+  "sizeCm": 2.5,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   4.5,
+   6.8
+  ],
+  "gh": [
+   1,
+   6
+  ],
+  "minGroup": 12,
+  "groupNote": "Twelve or more; shy and washed out in small groups.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "daphnia",
+   "micro granules"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   6
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "At home with chocolate gouramis, licorice gouramis, pygmy corydoras and dwarf shrimp in soft water. Avoid mixing with other Boraras, which it may cross with, and any boisterous community fish.",
+  "care": "Of the common Boraras this is one of the least forgiving of hard water: aim for under 6 dGH and pH below 7. Keep nitrate low and water changes small and regular.",
+  "sexing": "Males are redder and slimmer; females are larger with a rounder belly.",
+  "look": {
+   "primary": "#cf5a3c",
+   "secondary": "#1f2030",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Boraras maculatus",
+    "url": "https://seriouslyfish.com/species/boraras-maculatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Spotted Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/spotted-rasbora"
+   },
+   {
+    "title": "FishBase: Boraras maculatus",
+    "url": "https://www.fishbase.se/summary/Boraras-maculatus"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "least-rasbora",
+  "name": "Least Rasbora",
+  "scientific": "Boraras urophthalmoides",
+  "aliases": [
+   "Exclamation-point rasbora",
+   "Spice rasbora",
+   "Sparrow rasbora",
+   "Rasbora urophthalmoides"
+  ],
+  "varieties": [],
+  "covers": [
+   "least-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Southern and central Thailand, Cambodia and Vietnam, in clear weedy marshes",
+  "sizeCm": 1.8,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 12,
+  "groupNote": "Twelve or more gives it the confidence to leave the plants.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "microworms",
+   "micro granules"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   7
+  ],
+  "compatibility": "Choose nano company: kuhli loaches, pygmy corydoras, otocinclus and dwarf shrimp. Keep apart from other Boraras species, since they interbreed.",
+  "care": "Comes from clear plant-filled marsh rather than blackwater, so it accepts slightly harder water than chilli rasboras. Dense fine-leaved plants, a sponge filter and very small food decide success.",
+  "sexing": "Females are rounder; males have a stronger orange line above the dark stripe.",
+  "look": {
+   "primary": "#c98a5a",
+   "secondary": "#22263a",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Boraras urophthalmoides",
+    "url": "https://seriouslyfish.com/species/boraras-urophthalmoides"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Spice Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/spice-rasbora-"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "phoenix-rasbora",
+  "name": "Phoenix Rasbora",
+  "scientific": "Boraras merah",
+  "aliases": [
+   "Rasbora merah"
+  ],
+  "varieties": [],
+  "covers": [
+   "phoenix-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Blackwater streams of Central Kalimantan, southern Borneo",
+  "sizeCm": 2,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   4.5,
+   6.8
+  ],
+  "gh": [
+   1,
+   6
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more, ideally 15.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "daphnia",
+   "micro granules"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   6
+  ],
+  "priceUsd": [
+   5,
+   10
+  ],
+  "compatibility": "Combines with green neon rasboras, small bettas such as Betta hendra, pygmy corydoras and shrimp. Do not add chilli rasboras, which look alike and may be the same species.",
+  "care": "Soft, tannin-stained water and low light bring out the broken black marks on red. Wait until a tank has run for a few months before adding it.",
+  "sexing": "Females are fuller; males carry more red around the dark body blotches.",
+  "look": {
+   "primary": "#cc5038",
+   "secondary": "#1e1a1f",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Boraras merah",
+    "url": "https://seriouslyfish.com/species/boraras-merah"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "strawberry-rasbora",
+  "name": "Strawberry Rasbora",
+  "scientific": "Boraras naevus",
+  "aliases": [
+   "Boraras sp. South Thailand",
+   "Red micros rasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "strawberry-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Lower Tapi River drainage, peninsular Thailand",
+  "sizeCm": 2,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 12,
+  "groupNote": "Twelve or more to overcome its shyness.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "microworms",
+   "micro granules"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Nano tank fish for shrimp, otocinclus, pygmy corydoras and sparkling gouramis. Avoid all other Boraras and any fish over about 5 cm that chases its food.",
+  "care": "It resents nitrate and sudden changes, so do small frequent water changes and keep the plants dense. Live baby brine shrimp keeps the red strong.",
+  "sexing": "The front body spot is clearly larger in males; females are rounder and paler.",
+  "look": {
+   "primary": "#d2553d",
+   "secondary": "#1c1d28",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Boraras naevus",
+    "url": "https://seriouslyfish.com/species/boraras-naevus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Strawberry Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/strawberry-rasbora"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "three-spot-dwarf-rasbora",
+  "name": "Three Spot Dwarf Rasbora",
+  "scientific": "Boraras micros",
+  "aliases": [
+   "Three-spotted dwarf rasbora",
+   "Micro rasbora"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Mekong basin wetlands of north-eastern Thailand",
+  "sizeCm": 1.6,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   6,
+   7
+  ],
+  "gh": [
+   2,
+   8
+  ],
+  "minGroup": 12,
+  "groupNote": "Twelve minimum for a fish this small.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "infusoria",
+   "cyclops",
+   "powdered fry food"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover",
+   "wild-caught",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "Among the tiniest fish in the trade, so only shrimp, otocinclus and similar micro fish are safe company. Tetras, gouramis and danios will outcompete it or eat it.",
+  "care": "Needs live or powdered foods it can fit in its mouth, a mossy mature tank and near-still water. Do not trust labels: many fish sold as red micros are strawberry rasboras.",
+  "sexing": "Females are slightly larger and rounder; there is little colour difference.",
+  "look": {
+   "primary": "#cbb79a",
+   "secondary": "#26262e",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Boraras micros",
+    "url": "https://seriouslyfish.com/species/boraras-micros"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Three Spotted Dwarf Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/three-spotted-dwarf-rasbora"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "neon-blue-rasbora",
+  "name": "Neon Blue Rasbora",
+  "scientific": "Sundadanio axelrodi",
+  "aliases": [
+   "Axelrod's rasbora",
+   "Blue neon danio",
+   "Blue axelrodi rasbora",
+   "Sundadanio goblinus (sold under the same name)",
+   "Rasbora axelrodi"
+  ],
+  "varieties": [],
+  "covers": [
+   "neon-blue-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peat swamp forest of Bintan Island, Indonesia; trade fish also come from Sumatra as Sundadanio goblinus",
+  "sizeCm": 2,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 15,
+  "groupNote": "Fifteen at the least, 20 to 30 for natural behaviour. Do not mix colour forms, which are separate species.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "daphnia",
+   "grindal worms",
+   "microworms",
+   "micro granules"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "wild-caught",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "Mix only with other soft-water miniatures such as chilli rasboras, small Trigonostigma and dwarf shrimp. Hard-water fish and lively danios are wrong on both chemistry and temperament.",
+  "care": "Very sensitive to ammonia, nitrite and sudden change, so use a mature, plant-filled tank with soft acidic water and 10 percent water changes. New imports often need live food first.",
+  "sexing": "Males are brighter blue-green with a red patch at the front of the anal fin; females have a clear anal fin. Stressed males squeak.",
+  "look": {
+   "primary": "#3f8fb0",
+   "secondary": "#b0304a",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Sundadanio axelrodi",
+    "url": "https://seriouslyfish.com/species/sundadanio-axelrodi"
+   },
+   {
+    "title": "Conway, Kottelat and Tan 2011: Review of Sundadanio with seven new species (Ichthyological Exploration of Freshwaters 22)",
+    "url": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief22_3_08.pdf"
+   },
+   {
+    "title": "Practical Fishkeeping: Sundadanio axelrodi blue",
+    "url": "https://www.practicalfishkeeping.co.uk/features/sundadanio-axelrodi-blue"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "atom-rasbora",
+  "name": "Atom Neon Blue Rasbora",
+  "scientific": "Sundadanio atomus",
+  "aliases": [
+   "Atom rasbora",
+   "Sundadanio axelrodi (in part, before 2011)"
+  ],
+  "varieties": [],
+  "covers": [
+   "atom-neon-blue-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peat swamp forest of Singkep Island, off Sumatra, Indonesia",
+  "sizeCm": 1.8,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 15,
+  "groupNote": "Fifteen or more, as for its close relative the neon blue rasbora.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "microworms",
+   "powdered food"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "wild-caught",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "The smallest Sundadanio at under 16 mm body length, so limit company to dwarf shrimp and Boraras. Keep it apart from other neon rasboras to avoid crosses.",
+  "care": "No separate care record exists, so follow the neon blue rasbora: blackwater, under 5 dGH, dim light and live foods. Sellers rarely know the collecting island, and most fish under this name cannot be told from other blue forms.",
+  "sexing": "Males have the blue-green sheen and red at the front of the anal fin; females are clearer and plumper.",
+  "look": {
+   "primary": "#4a93ad",
+   "secondary": "#a83248",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Conway, Kottelat and Tan 2011: Review of Sundadanio with seven new species (Ichthyological Exploration of Freshwaters 22)",
+    "url": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief22_3_08.pdf"
+   },
+   {
+    "title": "Practical Fishkeeping: Seven new species of Sundadanio described",
+    "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-news/seven-new-species-of-sundadanio-described/"
+   },
+   {
+    "title": "Seriously Fish: Sundadanio axelrodi (nearest relative)",
+    "url": "https://seriouslyfish.com/species/sundadanio-axelrodi"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "neon-red-rasbora",
+  "name": "Neon Red Rasbora",
+  "scientific": "Sundadanio rubellus",
+  "aliases": [
+   "Axelrod red danio",
+   "Red axelrodi rasbora",
+   "Sundadanio axelrodi red",
+   "Neon red sundadanio",
+   "Sundadanio retiarius (sold under the same name)"
+  ],
+  "varieties": [],
+  "covers": [
+   "axelrod-red-danio"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peat swamps near Pontianak, West Kalimantan, Borneo; similar red fish from Central Kalimantan are Sundadanio retiarius",
+  "sizeCm": 2.2,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 15,
+  "groupNote": "Fifteen or more, single species only.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "daphnia",
+   "grindal worms",
+   "cyclops",
+   "micro granules"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "wild-caught",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   6,
+   10
+  ],
+  "compatibility": "Pairs with phoenix rasboras, licorice gouramis and dwarf shrimp in the same acidic water. Keep blue and green Sundadanio in other tanks.",
+  "care": "Copes poorly with air exposure and rough transport: move it in water, then drip acclimatise for an hour or more. Afterwards it needs steady pH below 6.5 and shade from floating plants.",
+  "sexing": "Males have a red-orange body stripe and reddish fins; in females the stripe is weaker and the fins clearer.",
+  "look": {
+   "primary": "#b9563f",
+   "secondary": "#e8402c",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Conway, Kottelat and Tan 2011: Review of Sundadanio with seven new species (Ichthyological Exploration of Freshwaters 22)",
+    "url": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief22_3_08.pdf"
+   },
+   {
+    "title": "Practical Fishkeeping: Seven new species of Sundadanio described",
+    "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-news/seven-new-species-of-sundadanio-described/"
+   },
+   {
+    "title": "Aquarium Glaser: Sundadanio retiarius",
+    "url": "https://www.aquariumglaser.de/en/fish-archives/sundadanio-retiarius-2/"
+   },
+   {
+    "title": "Seriously Fish: Sundadanio axelrodi (genus care)",
+    "url": "https://seriouslyfish.com/species/sundadanio-axelrodi"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "neon-green-sundadanio",
+  "name": "Neon Green Sundadanio",
+  "scientific": "Sundadanio margarition",
+  "aliases": [
+   "Neon green rasbora (Sundadanio margarition)",
+   "Green axelrodi rasbora",
+   "Sundadanio axelrodi green"
+  ],
+  "varieties": [],
+  "covers": [
+   "neon-green-rasbora-sundadanio-margarition"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peat swamps of the Rajang and Sarawak river drainages, Sarawak, Borneo",
+  "sizeCm": 2.3,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 15,
+  "groupNote": "Fifteen or more; colour and calling behaviour depend on several males.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "daphnia",
+   "cyclops",
+   "microworms",
+   "micro granules"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "wild-caught",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   6,
+   10
+  ],
+  "compatibility": "Good beside chocolate gouramis, phoenix rasboras and dwarf shrimp. It is not the same fish as the kubotai or green neon rasbora, which accepts more ordinary water.",
+  "care": "The largest of the genus but no tougher: soft acidic blackwater, leaf litter, tiny live foods and small water changes. Skip it unless you can produce water under 5 dGH.",
+  "sexing": "Males shimmer emerald green and have a dark red-black patch on the anal fin; females lack the patch.",
+  "look": {
+   "primary": "#3fa67c",
+   "secondary": "#5a1c26",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Conway, Kottelat and Tan 2011: Review of Sundadanio with seven new species (Ichthyological Exploration of Freshwaters 22)",
+    "url": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief22_3_08.pdf"
+   },
+   {
+    "title": "Practical Fishkeeping: Seven new species of Sundadanio described",
+    "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-news/seven-new-species-of-sundadanio-described/"
+   },
+   {
+    "title": "Seriously Fish: Sundadanio axelrodi (genus care)",
+    "url": "https://seriouslyfish.com/species/sundadanio-axelrodi"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "green-neon-rasbora",
+  "name": "Neon Green Rasbora",
+  "scientific": "Microdevario kubotai",
+  "aliases": [
+   "Green neon rasbora",
+   "Kubotai rasbora",
+   "Yellow neon rasbora",
+   "Microrasbora kubotai"
+  ],
+  "varieties": [],
+  "covers": [
+   "neon-green-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Clear headwater streams of peninsular Thailand and southern Myanmar",
+  "sizeCm": 2.2,
+  "bodyShape": "slender",
+  "minTankL": 50,
+  "minTankLengthCm": 50,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more; it schools tightly when settled.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "micro granules",
+   "crushed flake"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Mixes well with chilli or strawberry rasboras, lambchop rasboras, pygmy corydoras and adult shrimp. Gouramis or barbs over 6 cm frighten it off its food.",
+  "care": "It wants clean, oxygen-rich water with light flow rather than still blackwater. Introduce it to a mature planted tank and change 30 percent weekly.",
+  "sexing": "Females are larger and deeper bodied; males are compact and brighter.",
+  "look": {
+   "primary": "#a8d84a",
+   "secondary": "#d8c04a",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Microdevario kubotai",
+    "url": "https://seriouslyfish.com/species/microdevario-kubotai"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Neon Green Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/neon-green-rasbora-"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nana-rasbora",
+  "name": "Nana Rasbora",
+  "scientific": "Microdevario nanus",
+  "aliases": [
+   "Green dwarf rasbora",
+   "Microrasbora nana",
+   "Microdevario nana"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Lowland paddies, swamps and ditches of southern Myanmar",
+  "sizeCm": 1.8,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "micro granules",
+   "microworms"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Natural partners are panther danios, glowlight danios and dwarf spotted danios from Myanmar, plus shrimp. Too small for any general community with gouramis or barbs.",
+  "care": "Plain in the shop, faintly green under planted-tank light. Weedy, slow-moving water and frequent tiny meals are all it asks once the tank is mature.",
+  "sexing": "Females are deeper and larger; males are more compact and greener.",
+  "look": {
+   "primary": "#b9c78c",
+   "secondary": "#2f3330",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Microdevario nanus",
+    "url": "https://seriouslyfish.com/species/microdevario-nanus"
+   },
+   {
+    "title": "Wikipedia: Microdevario nana",
+    "url": "https://en.wikipedia.org/wiki/Microdevario_nana"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "red-dwarf-rasbora",
+  "name": "Red Dwarf Rasbora",
+  "scientific": "Microrasbora rubescens",
+  "aliases": [
+   "Red-line dwarf rasbora"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Inle Lake and its watershed, Shan State, Myanmar",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more; retiring in small numbers.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "daphnia",
+   "cyclops",
+   "crushed flake"
+  ],
+  "wasteFactor": 0.7,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "hard-water",
+   "needs-cover",
+   "cool-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   10
+  ],
+  "compatibility": "The natural companion for emerald dwarf danios and sawbwa rasboras in hard, cool water. Also fine with cherry shrimp; avoid acidic-water nano fish such as Boraras.",
+  "care": "Treat it as an alkaline lake fish: no peat, no blackwater, and keep the tank under 25 C. Floating plants and gentle filtration calm it.",
+  "sexing": "Males are compact and redder; females are larger and deeper.",
+  "look": {
+   "primary": "#c97a55",
+   "secondary": "#c23a2c",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Microrasbora rubescens",
+    "url": "https://seriouslyfish.com/species/microrasbora-rubescens"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Red Dwarf Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/danios-minnows/red-dwarf-rasbora"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "sawbwa-rasbora",
+  "name": "Sawbwa Rasbora",
+  "scientific": "Sawbwa resplendens",
+  "aliases": [
+   "Asian rummynose",
+   "Sawbwa barb",
+   "Rummynose rasbora",
+   "Naked microrasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "asian-rummynose",
+   "sawbwa-barb"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Inle Lake and its watershed, Shan State, Myanmar",
+  "sizeCm": 4,
+  "bodyShape": "standard",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   18,
+   23
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more with about four females to each male, because rival males fight.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp",
+   "crushed flake",
+   "cyclops"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "cool-water",
+   "scaleless",
+   "medication-sensitive",
+   "conspecific-aggression",
+   "fin-nipper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   6,
+   11
+  ],
+  "compatibility": "Works with emerald dwarf danios, red dwarf rasboras and small stone loaches from the same water. Long-finned fish may be nipped, and soft-water tetras or discus need opposite conditions.",
+  "care": "Hard, alkaline water below 24 C is the deciding factor; it fades and sickens in warm, acidic tanks. It has no scales, so check that any medication is safe for scaleless fish before dosing.",
+  "sexing": "Males have red snouts and tail tips with a blue sheen; females are plain olive-silver.",
+  "look": {
+   "primary": "#8fa6b5",
+   "secondary": "#d9382c",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Sawbwa resplendens",
+    "url": "https://seriouslyfish.com/species/sawbwa-resplendens"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Asian Rummynose",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/asian-rummynose-naked-microrasbora-"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "scissortail-rasbora",
+  "popular": true,
+  "name": "Scissortail Rasbora",
+  "scientific": "Rasbora trilineata",
+  "aliases": [
+   "Three-lined rasbora",
+   "Scissortail",
+   "Three-line rasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "scissortail-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Thailand, Laos, Cambodia, Peninsular Malaysia, Sumatra and Borneo",
+  "sizeCm": 12,
+  "bodyShape": "slender",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more; eight shows proper schooling.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "insects"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   4,
+   7
+  ],
+  "compatibility": "Goes with medium barbs, rainbowfish, pearl gouramis, Siamese algae eaters and loaches. It can eat fish fry and very small rasboras, and shy fish find its speed tiring.",
+  "care": "Sold at 4 cm but grows past 10, so start with a 120 cm tank. It lives just below the surface and jumps when startled, making a lid essential.",
+  "sexing": "Females are rounder and slightly longer.",
+  "look": {
+   "primary": "#c3c8c2",
+   "secondary": "#1f2126",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora trilineata",
+    "url": "https://seriouslyfish.com/species/rasbora-trilineata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Scissortail Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/scissortail-rasbora-"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   },
+   {
+    "title": "10 Best Aquarium Fish for Beginners, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "greater-scissortail-rasbora",
+  "name": "Greater Scissortail Rasbora",
+  "scientific": "Rasbora caudimaculata",
+  "aliases": [
+   "Red scissortail",
+   "Red scissortail rasbora"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peninsular Malaysia, Borneo and Sumatra",
+  "sizeCm": 16,
+  "bodyShape": "slender",
+  "minTankL": 300,
+  "minTankLengthCm": 150,
+  "tempC": [
+   21,
+   26
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   2,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "floating pellets",
+   "bloodworm",
+   "krill",
+   "insects"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "high-oxygen",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   6,
+   14
+  ],
+  "compatibility": "A show school for big tanks shared with larger barbs, Garra and Botia. Small rasboras, tetras and fry are at risk from its mouth.",
+  "care": "Twice the fish the ordinary scissortail is, so allow 150 cm of tank length. Needs very clean water and slow acclimatisation over a couple of hours.",
+  "sexing": "Males are slimmer with a hint of yellow in the anal fin.",
+  "look": {
+   "primary": "#b9bfb6",
+   "secondary": "#c9402f",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora caudimaculata",
+    "url": "https://seriouslyfish.com/species/rasbora-caudimaculata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Red Scissortail",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/red-scissortail"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "gangetic-scissortail-rasbora",
+  "name": "Gangetic Scissortail Rasbora",
+  "scientific": "Rasbora rasbora",
+  "aliases": [
+   "Gangetic rasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "gangetic-scissortail-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Rivers and streams of India, Bangladesh and Myanmar",
+  "sizeCm": 12,
+  "bodyShape": "slender",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more; nervous and pale when fewer.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "high-oxygen",
+   "wild-caught",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Pairs with Bengal danios, pearl danios, Botia and Schistura from the same rivers. Leave out long-finned fish, shrimp and anything small enough to be mouthed.",
+  "care": "Cannot stand a build-up of waste, so size the filter up and keep to weekly water changes. A 120 cm covered tank with current suits its cruising habit.",
+  "sexing": "Adult females are visibly broader across the belly.",
+  "look": {
+   "primary": "#bcc2ba",
+   "secondary": "#2a2c2f",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora rasbora",
+    "url": "https://seriouslyfish.com/species/rasbora-rasbora"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Gangetic Scissortail Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/gangetic-scissortail-rasbora"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "slender-rasbora",
+  "name": "Slender Rasbora",
+  "scientific": "Rasbora daniconius",
+  "aliases": [
+   "Green slender rasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "green-slender-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Widespread from the Indus and Sri Lanka to the Mekong, in sandy streams, ponds and paddies",
+  "sizeCm": 10,
+  "bodyShape": "slender",
+  "minTankL": 200,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "mosquito larvae",
+   "bloodworm",
+   "insects"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   9
+  ],
+  "compatibility": "Calm with medium barbs, pearl danios and loaches of its own size. Can reach 15 cm in the wild and will eat fry, shrimplets and the tiniest rasboras.",
+  "care": "Hardy and unfussy once settled, but it feeds at the surface and leaps readily. Bogwood, shade and a long open lane keep it from skittering.",
+  "sexing": "Females are fuller bodied; males are slimmer.",
+  "look": {
+   "primary": "#b7bfa8",
+   "secondary": "#26323f",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Rasbora daniconius",
+    "url": "https://www.fishbase.se/summary/Rasbora-daniconius.html"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Green Slender Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/green-slender-rasbora"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blackline-rasbora",
+  "name": "Blackline Rasbora",
+  "scientific": "Rasbora borapetensis",
+  "aliases": [
+   "Red-tailed rasbora",
+   "Bora bora rasbora",
+   "Magnificent rasbora",
+   "Brilliant rasbora (shared trade name)",
+   "Black line rasbora"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Mekong, Chao Phraya and Mae Klong basins, south to Peninsular Malaysia",
+  "sizeCm": 5,
+  "bodyShape": "slender",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "daphnia",
+   "bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   3,
+   6
+  ],
+  "compatibility": "An easy community school beside harlequins, cherry barbs, dwarf gouramis and corydoras. No real conflicts other than fish large enough to eat it.",
+  "care": "One of the hardiest rasboras and a sound first choice. It looks dull in shops; a planted tank and two weeks of good food bring out the red tail.",
+  "sexing": "Females are bigger and rounder; males are slimmer with a stronger red tail.",
+  "look": {
+   "primary": "#c9c3a6",
+   "secondary": "#1f1f22",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora borapetensis",
+    "url": "https://seriouslyfish.com/species/rasbora-borapetensis"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Red-tailed Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/red-tailed-rasbora"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "brilliant-rasbora",
+  "name": "Brilliant Rasbora",
+  "scientific": "Rasbora einthovenii",
+  "aliases": [
+   "Einthoven's rasbora",
+   "Long-band rasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "brilliant-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Southern Thailand, Peninsular Malaysia, Singapore, Sumatra and Borneo, mostly in blackwater",
+  "sizeCm": 8,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   5,
+   7.2
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 8,
+  "groupNote": "Six is the floor; eight or more is calmer.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "bloodworm",
+   "daphnia",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "blackwater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   4,
+   9
+  ],
+  "compatibility": "Sits well with redline rasboras, eyespot rasboras, kuhli loaches and pearl gouramis. Adults may pick off shrimplets and micro rasboras.",
+  "care": "Check the tail before buying: blackline rasboras share this trade name but have a red tail and stay smaller. Soft, tea-coloured water and dim light suit the real one.",
+  "sexing": "Females are rounder and usually a little longer.",
+  "look": {
+   "primary": "#b9ab90",
+   "secondary": "#26202a",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora einthovenii",
+    "url": "https://seriouslyfish.com/species/rasbora-einthovenii"
+   },
+   {
+    "title": "FishBase: Rasbora einthovenii",
+    "url": "https://www.fishbase.se/summary/10371"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "porthole-rasbora",
+  "name": "Porthole Rasbora",
+  "scientific": "Rasbora cephalotaenia",
+  "aliases": [
+   "Leuciscus cephalotaenia"
+  ],
+  "varieties": [],
+  "covers": [
+   "porthole-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peat swamp rivers of southern Thailand, Peninsular Malaysia, Sumatra and Borneo",
+  "sizeCm": 11,
+  "bodyShape": "slender",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "insects"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "blackwater",
+   "wild-caught",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "Suits large soft-water tanks with clown rasboras, pearl gouramis and kuhli loaches. Micro rasboras and dwarf shrimp are too small to be safe with it.",
+  "care": "Often bought tiny and mislabelled as a small rasbora, then passes 10 cm. Give it a mature, covered 120 cm tank with stained water to keep the rows of dots crisp.",
+  "sexing": "Mature females are deeper in the belly.",
+  "look": {
+   "primary": "#bdb59a",
+   "secondary": "#2a2622",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora cephalotaenia",
+    "url": "https://seriouslyfish.com/species/rasbora-cephalotaenia"
+   },
+   {
+    "title": "Quality Marine: Porthole Rasbora",
+    "url": "https://www.qualitymarine.com/news/porthole-rasbora-rasbora-cephalotaenia/"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "clown-rasbora",
+  "name": "Clown Rasbora",
+  "scientific": "Rasbora kalochroma",
+  "aliases": [
+   "Big-spot rasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "clown-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peat swamps and blackwater streams of Peninsular Malaysia, Sumatra and Borneo",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "minTankL": 200,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to twelve. Males compete for females, and a bigger group spreads that out.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "small pellets",
+   "flake",
+   "bloodworm",
+   "daphnia",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "blackwater",
+   "wild-caught",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "Fits chocolate gouramis, kuhli and eel loaches and small peaceful barbs in warm, soft water. Not for tanks with tiny rasboras or shrimp.",
+  "care": "Needs warmer, softer water than most larger rasboras and a tank that has matured for months. Tannins deepen the red, and a tight lid stops losses.",
+  "sexing": "Females are larger and rounder; breeding males redden.",
+  "look": {
+   "primary": "#cc6e4e",
+   "secondary": "#26222b",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora kalochroma",
+    "url": "https://seriouslyfish.com/species/rasbora-kalochroma"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Clown Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/clown-rasbora"
+   },
+   {
+    "title": "Aquarium Co-Op: Top 10 Rasboras",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-rasboras"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "redline-rasbora",
+  "name": "Redline Rasbora",
+  "scientific": "Trigonopoma pauciperforatum",
+  "aliases": [
+   "Red-line rasbora",
+   "Red-striped rasbora",
+   "Glowlight rasbora (shared trade name)",
+   "Rasbora pauciperforata"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Peat swamp streams of Peninsular Malaysia, Sumatra and Borneo",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 90,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "micro pellets",
+   "flake",
+   "daphnia",
+   "bloodworm",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "blackwater",
+   "jumper"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Quiet company for harlequins, kuhli loaches, pearl gouramis and sparkling gouramis. It loses food to zebra danios and tiger barbs.",
+  "care": "Shade, wood and soft acidic water make the red stripe glow; hard bright tanks turn it silver. Add it only once the tank is well matured.",
+  "sexing": "Females are fuller; males are slimmer with a more intense stripe.",
+  "look": {
+   "primary": "#c0b49a",
+   "secondary": "#d8342a",
+   "pattern": "neon-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Trigonopoma pauciperforatum",
+    "url": "https://seriouslyfish.com/species/trigonopoma-pauciperforatum"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Redline Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/redline-rasbora"
+   },
+   {
+    "title": "Aquatics Unlimited: rasbora price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/rasboras/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "eyespot-rasbora",
+  "name": "Eyespot Rasbora",
+  "scientific": "Brevibora dorsiocellata",
+  "aliases": [
+   "Green-eyed rasbora",
+   "Emerald eye rasbora",
+   "Hi-spot rasbora",
+   "Rasbora dorsiocellata",
+   "Brevibora cheeya (very similar)"
+  ],
+  "varieties": [
+   "Red-tailed wild form"
+  ],
+  "covers": [
+   "eyespot-rasbora",
+   "green-eyed-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Blackwater streams of southern Thailand, Peninsular Malaysia, Sumatra and Borneo",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 45,
+  "minTankLengthCm": 50,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   3,
+   6
+  ],
+  "compatibility": "Mixes with lambchop rasboras, small tetras, licorice gouramis and pygmy corydoras. Large active fish scatter the school.",
+  "care": "Farmed fish accept neutral water, wild ones want it soft and acidic. Low light and a dark background show the green eye and the black dorsal spot.",
+  "sexing": "Females are rounder and slightly longer.",
+  "look": {
+   "primary": "#c5c6b4",
+   "secondary": "#1b1c1f",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Brevibora dorsiocellata",
+    "url": "https://seriouslyfish.com/species/brevibora-dorsiocellata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Eyespot Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/emerald-eye-rasbora"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "cherryspot-rasbora",
+  "name": "Cherryspot Rasbora",
+  "scientific": "Rasbora rubrodorsalis",
+  "aliases": [
+   "Cherry spot rasbora",
+   "Rasbora beauforti (misidentification)"
+  ],
+  "varieties": [],
+  "covers": [
+   "cherryspot-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Shallow weedy margins of the lower Mekong basin, north-eastern Thailand",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 45,
+  "minTankLengthCm": 50,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   10
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Small and mild: keep with lambchop rasboras, honey gouramis and pygmy corydoras. Do not add boisterous barbs or anything over 8 cm.",
+  "care": "Weak current and fine-leaved plants match its marshy home. Told from the blackline rasbora by the red blotch on the dorsal fin.",
+  "sexing": "Males are smaller and slimmer with a brighter dorsal spot.",
+  "look": {
+   "primary": "#c4b795",
+   "secondary": "#c9302f",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora rubrodorsalis",
+    "url": "https://seriouslyfish.com/species/rasbora-rubrodorsalis"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Cherryspot Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/cherry-spot-rasbora"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "red-cherry-rasbora",
+  "name": "Red Cherry Rasbora",
+  "scientific": "Rasbora lacrimula",
+  "aliases": [
+   "Bornean redfin rasbora",
+   "Sunshine rasbora",
+   "Dwarf volcano rasbora",
+   "Cherry spot rasbora (shared trade name)"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Lower Mahakam system, East Kalimantan, Borneo",
+  "sizeCm": 3.7,
+  "bodyShape": "slender",
+  "minTankL": 45,
+  "minTankLengthCm": 50,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more; more males means more red.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "micro pellets",
+   "crushed flake",
+   "daphnia",
+   "baby brine shrimp",
+   "cyclops"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "A gentle match for harlequins, small gouramis, corydoras and shrimp. Large or nippy barbs spoil its display.",
+  "care": "Daily small frozen or live foods make the cherry patches at the tail base and dorsal bloom. Keep organic waste low even though flow can be slight.",
+  "sexing": "Males are slimmer and clearly redder.",
+  "look": {
+   "primary": "#c7a883",
+   "secondary": "#d4322d",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora lacrimula",
+    "url": "https://seriouslyfish.com/species/rasbora-lacrimula"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Red Cherry Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/red-cherry-rasbora"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "volcano-rasbora",
+  "name": "Volcano Rasbora",
+  "scientific": "Rasbora vulcanus",
+  "aliases": [
+   "Rasbora reticulata (misidentification)"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Clear streams near Painan, West Sumatra",
+  "sizeCm": 4.5,
+  "bodyShape": "slender",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6.3,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more. Shops often sell all males, so ask for some of the paler females.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "daphnia",
+   "bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   9
+  ],
+  "compatibility": "Peaceful with blackline rasboras, cherry barbs, small gouramis and hillstream loaches. Shrimplets may be eaten, adults are usually ignored.",
+  "care": "Comes from clear flowing water, so it does not need tannins, only clean stable conditions and a lid. Put it in an established tank.",
+  "sexing": "Males are orange-red; females are pale yellow and fuller.",
+  "look": {
+   "primary": "#df6a2c",
+   "secondary": "#8a3a1e",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora vulcanus",
+    "url": "https://seriouslyfish.com/species/rasbora-vulcanus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Volcano Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/volcano-rasbora"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blue-line-rasbora",
+  "name": "Blue Line Rasbora",
+  "scientific": "Rasbora sarawakensis",
+  "aliases": [
+   "Sarawak rasbora",
+   "Blue-line rasbora",
+   "Rasbora taeniata (shares the common name)"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-line-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Slow forest streams of Sarawak and West Kalimantan, Borneo",
+  "sizeCm": 5,
+  "bodyShape": "slender",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6,
+   7.3
+  ],
+  "gh": [
+   2,
+   10
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten or more; males light up when competing.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   10
+  ],
+  "compatibility": "Peaceful with blackline and brilliant rasboras, small barbs, kuhli loaches and calm gouramis. The trade name is also applied to other blue-striped rasboras, so confirm the Latin name.",
+  "care": "Floating plants, dark substrate and light tannins turn the plain shop fish into a violet-blue one. Use mild filtration and frozen or live food most days.",
+  "sexing": "Females are rounder; males are slimmer with a stronger blue line.",
+  "look": {
+   "primary": "#a99a94",
+   "secondary": "#4b6fc4",
+   "pattern": "neon-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasbora sarawakensis",
+    "url": "https://seriouslyfish.com/species/rasbora-sarawakensis"
+   },
+   {
+    "title": "Wikipedia: Rasbora sarawakensis",
+    "url": "https://en.wikipedia.org/wiki/Rasbora_sarawakensis"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blue-cardinal-rasbora",
+  "name": "Blue Cardinal Rasbora",
+  "scientific": "Rasbora rutteni",
+  "aliases": [
+   "Blue cardinal"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-cardinal-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Bontang, East Kalimantan, Borneo",
+  "sizeCm": 4.5,
+  "bodyShape": "slender",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more, although six is often quoted.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro granules",
+   "daphnia",
+   "cyclops",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "Combine with similar-sized soft-water fish such as harlequins, ember tetras and small gouramis. Avoid fast danios and larger barbs.",
+  "care": "Seldom imported and thinly documented, so follow the closely related blue line rasbora. A mature, heavily planted tank with peat or leaf litter gives the strongest colour.",
+  "sexing": "Females are fuller; males are slimmer and brighter.",
+  "look": {
+   "primary": "#a8a099",
+   "secondary": "#3f6fd0",
+   "pattern": "neon-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Blue Cardinal Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/blue-cardinal-rasbora"
+   },
+   {
+    "title": "Seriously Fish: Rasbora sarawakensis (closest relative)",
+    "url": "https://seriouslyfish.com/species/rasbora-sarawakensis"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "orange-spot-torpedo-rasbora",
+  "name": "Double Orange Spot Torpedo Rasbora",
+  "scientific": "Pectenocypris korthausae",
+  "aliases": [
+   "Mini whale rasbora",
+   "Double orange spot rasbora"
+  ],
+  "varieties": [],
+  "covers": [
+   "double-orange-spot-torpedo-rasbora"
+  ],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Forest streams and peat swamps of Sumatra and southern Borneo",
+  "sizeCm": 4.3,
+  "bodyShape": "slender",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   5,
+   6.8
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more of its own kind.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "cyclops",
+   "daphnia",
+   "baby brine shrimp",
+   "powdered spirulina",
+   "crushed flake"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   10
+  ],
+  "compatibility": "Gentle with harlequins, eyespot rasboras, kuhli loaches and shrimp. Greedy midwater fish strip out the fine food it depends on.",
+  "care": "A close relative filters plankton, so offer very fine foods and algae powder several times a day as well as flake. The orange spots at the tail appear only once it is settled in soft, shaded water.",
+  "sexing": "Females look fuller when mature; there are no reliable colour differences.",
+  "look": {
+   "primary": "#b8b7a4",
+   "secondary": "#ef7f2d",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Double Orange Spot Torpedo Rasbora",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/double-orange-spot-torpedo-rasbora"
+   },
+   {
+    "title": "FishBase: Pectenocypris korthausae",
+    "url": "https://nrm-fishbaselinux01.nrm.se/summary/17458"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "fire-rasbora",
+  "name": "Fire Rasbora",
+  "scientific": "Rasboroides vaterifloris",
+  "aliases": [
+   "Pearly rasbora",
+   "Vateria flower rasbora",
+   "Orange-finned barb",
+   "Singhalese fire barb",
+   "Rasbora vaterifloris"
+  ],
+  "varieties": [
+   "Orange form",
+   "Red form",
+   "Blue form"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "rasbora",
+  "origin": "Shaded forest streams of south-western Sri Lanka",
+  "sizeCm": 4,
+  "bodyShape": "deep",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more; it is shy in small groups.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "micro pellets",
+   "crushed flake",
+   "daphnia",
+   "baby brine shrimp",
+   "cyclops"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   10
+  ],
+  "compatibility": "Good with cherry barbs, lambchop rasboras, small Pethia and kuhli loaches in soft water. Pushy danios and hard-water livebearers are a poor fit.",
+  "care": "Ships badly, so buy fish that have been in the shop for two weeks and are eating. Change about 10 percent at a time with matched soft water, because large changes upset it.",
+  "sexing": "Males are smaller, slimmer and stronger orange or red.",
+  "look": {
+   "primary": "#d99658",
+   "secondary": "#e85f28",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rasboroides vaterifloris",
+    "url": "https://seriouslyfish.com/species/rasboroides-vaterifloris"
+   },
+   {
+    "title": "Aquatic Community: Fire Rasbora",
+    "url": "https://www.aquaticcommunity.com/barbs/fire-rasbora.php"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "eurasian-minnow",
+  "name": "Eurasian Minnow",
+  "scientific": "Phoxinus phoxinus",
+  "aliases": [
+   "Common minnow",
+   "European minnow",
+   "Minnow"
+  ],
+  "varieties": [],
+  "covers": [
+   "eurasian-minnow"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Cold, clean streams and lakes across Europe and northern Asia",
+  "sizeCm": 8,
+  "bodyShape": "slender",
+  "minTankL": 200,
+  "minTankLengthCm": 120,
+  "tempC": [
+   6,
+   20
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more; it is a strongly shoaling fish.",
+  "levels": [
+   "mid",
+   "bottom"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "bloodworm",
+   "daphnia",
+   "gammarus",
+   "flake"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "invasive-regulated",
+   "not-recommended",
+   "jumper",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   3,
+   6
+  ],
+  "priceUsd": [
+   3,
+   8
+  ],
+  "compatibility": "Only for a coldwater stream tank or clean pond with stone loaches or gudgeon. Tropical fish, goldfish and warm living rooms are all wrong for it.",
+  "care": "Summer heat is the limit: above 20 C it struggles, so an unheated room may still need a chiller. In the US it is federally listed as injurious wildlife, so it cannot be imported without a permit; elsewhere check native-species rules, and never release it.",
+  "sexing": "Breeding males have a red belly, dark throat and white spots at the fin bases; females are plainer and rounder.",
+  "look": {
+   "primary": "#8f8a63",
+   "secondary": "#4a4a38",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Phoxinus phoxinus",
+    "url": "https://fishbase.se/summary/4661"
+   },
+   {
+    "title": "Zoo Roco: Phoxinus phoxinus husbandry profile",
+    "url": "https://www.zoo-roco.ch/en/index.php/detail/9786eb2732f64f9989e9a4e4632dba8a"
+   },
+   {
+    "title": "Federal Register 2016: Injurious Wildlife Species, 10 freshwater fish and 1 crayfish",
+    "url": "https://www.federalregister.gov/documents/2016/09/30/2016-22778/injurious-wildlife-species-listing-10-freshwater-fish-and-1-crayfish"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "rainbow-shiner",
+  "name": "Rainbow Shiner",
+  "scientific": "Notropis chrosomus",
+  "aliases": [
+   "Hydrophlox chrosomus"
+  ],
+  "varieties": [],
+  "covers": [
+   "rainbow-shiner"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Clear, cool streams of Alabama, Georgia and Tennessee, USA",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   12,
+   22
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   4,
+   18
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more of both sexes; males only turn violet in front of rivals and females.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "jumper"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "Made for a cool stream tank with white clouds, hillstream loaches, Rhinogobius gobies and other shiners. Avoid heated tropical communities and long-finned fish.",
+  "care": "Run it unheated with strong flow and extra aeration, and let winter drop to the mid teens. Spring warming plus clean gravel sets off spawning colour; move adults out if you want eggs.",
+  "sexing": "Spawning males turn purple-blue on the head and back with a silver stripe; females are fuller and pinker.",
+  "look": {
+   "primary": "#d9785f",
+   "secondary": "#7a5fd0",
+   "pattern": "neon-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Practical Fishkeeping: Rainbow shiner",
+    "url": "https://www.practicalfishkeeping.co.uk/features/rainbow-shiner-notropsis-chrosomus/"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Rainbow Shiner",
+    "url": "https://fishkeeper.co.uk/fish/freshwater/cyprinids/rainbow-shiner"
+   },
+   {
+    "title": "Aquatics Unlimited: Rainbow Shiner",
+    "url": "https://aquaticsunlimited.com/product/minnow-rainbow-shiner-notropis-chrosomus/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yellowfin-shiner",
+  "name": "Yellowfin Shiner",
+  "scientific": "Notropis lutipinnis",
+  "aliases": [
+   "Hydrophlox lutipinnis"
+  ],
+  "varieties": [],
+  "covers": [
+   "yellowfin-shiner"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Rocky headwater pools of the Carolinas and Georgia, USA",
+  "sizeCm": 6.5,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   12,
+   22
+  ],
+  "ph": [
+   6.5,
+   7.6
+  ],
+  "gh": [
+   3,
+   15
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "micro pellets",
+   "bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "jumper"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   8,
+   18
+  ],
+  "compatibility": "Keep with rainbow shiners, white clouds and hillstream loaches in a cool, fast tank. It does not belong with tropical fish that need 25 C.",
+  "care": "Good circulation with calm pockets behind rocks matters more than decor. Stock may be stream-collected, so ask the seller about the source and quarantine new fish.",
+  "sexing": "Breeding males flush scarlet with yellow fins; females stay silvery with pale fins.",
+  "look": {
+   "primary": "#c9604a",
+   "secondary": "#e8c63c",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Hydrophlox lutipinnis",
+    "url": "https://www.fishbase.se/summary/2875"
+   },
+   {
+    "title": "Nu Aqua: Yellowfin Shiner",
+    "url": "https://nuaquashop.com/products/yellowfin-shiner"
+   },
+   {
+    "title": "Wikipedia: Yellowfin shiner",
+    "url": "https://en.wikipedia.org/wiki/Yellowfin_shiner"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "red-shiner",
+  "name": "Red Shiner",
+  "scientific": "Cyprinella lutrensis",
+  "aliases": [
+   "Rainbow dace (UK trade name)",
+   "Red horse minnow",
+   "Notropis lutrensis"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Mississippi basin and western Gulf rivers, USA and Mexico",
+  "sizeCm": 8,
+  "bodyShape": "deep",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   12,
+   23
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more; breeding males spar over crevices.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "invasive-regulated",
+   "hybridises",
+   "jumper",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   4,
+   9
+  ],
+  "compatibility": "Tough enough for rosy barbs, giant danios, weather loaches and Rhinogobius gobies. Avoid long-finned fish and keep it apart from other Cyprinella, with which it hybridises.",
+  "care": "Give flow, oxygen and a cool winter rest. It has invaded many western and south-eastern US drainages and harms native shiners, so check state rules and never use or release it as bait.",
+  "sexing": "Breeding males are steel blue with orange-red fins and rough spots on the head; females are olive-silver.",
+  "look": {
+   "primary": "#6f8fb5",
+   "secondary": "#dc4a2d",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Red Shiner",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/red-shiner"
+   },
+   {
+    "title": "US Fish and Wildlife Service: Ecological Risk Screening Summary, Red Shiner",
+    "url": "https://www.fws.gov/media/ecological-risk-screening-summary-red-shiner-cyprinella-lutrensis-high-risk"
+   },
+   {
+    "title": "Smithsonian NEMESIS: Cyprinella lutrensis",
+    "url": "https://invasions.si.edu/nemesis/species_summary/163792"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "rosy-red-minnow",
+  "name": "Rosy Red Minnow",
+  "scientific": "Pimephales promelas",
+  "aliases": [
+   "Fathead minnow",
+   "Rosy minnow",
+   "Tuffy"
+  ],
+  "varieties": [
+   "Rosy red (xanthic form)",
+   "Wild-type fathead minnow"
+  ],
+  "covers": [
+   "rosy-red-minnow"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Central North America, in ponds, ditches and slow streams",
+  "sizeCm": 7,
+  "bodyShape": "standard",
+  "minTankL": 100,
+  "minTankLengthCm": 90,
+  "tempC": [
+   10,
+   22
+  ],
+  "ph": [
+   6.5,
+   8.5
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more with extra females, plus one cave per male.",
+  "levels": [
+   "mid",
+   "bottom"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "algae wafers",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "invasive-regulated",
+   "territorial"
+  ],
+  "lifespanYears": [
+   1,
+   3
+  ],
+  "priceUsd": [
+   0.3,
+   1.5
+  ],
+  "compatibility": "Fine with danios, white clouds and red shiners in an unheated tank or summer pond. Do not mix with goldfish, and expect nesting males to butt anything near their cave.",
+  "care": "Mostly sold as feeder fish, so quarantine for a month because parasites and fungal infections are common. Britain regulates it as a non-native fish that may be kept in indoor tanks but not put in ponds; check your state or country before buying.",
+  "sexing": "Males are larger with a spongy pad behind the head and bumps on the snout; females are slimmer and smaller.",
+  "look": {
+   "primary": "#e6a679",
+   "secondary": "#d98058",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Practical Fishkeeping: Fathead minnow",
+    "url": "https://www.practicalfishkeeping.co.uk/features/fathead-minnow-pimephales-promelas/"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Rosy Minnow",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/rosy-minnow"
+   },
+   {
+    "title": "The Aquarium Wiki: Fathead Minnow",
+    "url": "https://theaquariumwiki.com/wiki/Rosy_Reds"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "taiwan-bitterling",
+  "name": "Taiwan Bitterling",
+  "scientific": "Paratanakia himantegus",
+  "aliases": [
+   "Tanakia himantegus",
+   "Paracheilognathus himantegus",
+   "Blue Amur bitterling",
+   "Taiwanese bitterling"
+  ],
+  "varieties": [],
+  "covers": [
+   "taiwan-bitterling"
+  ],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Taiwan and mainland China, in slow streams and ponds with mussels",
+  "sizeCm": 7,
+  "bodyShape": "deep",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   16,
+   25
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   5,
+   15
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more, with two females per male because males quarrel.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "algae wafers",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "conspecific-aggression"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   8,
+   16
+  ],
+  "compatibility": "Use with danios, white clouds, small barbs, Stiphodon and Rhinogobius gobies. Long-finned fish get nipped, and any live freshwater mussels in the tank will be used as egg hosts.",
+  "care": "Likes a cooler winter and well-oxygenated water rather than steady tropical heat. Breeding needs a healthy live unionid mussel, which rarely lasts in a filtered tank, so enjoy the colour and skip the mussel.",
+  "sexing": "Males are brighter, with a red eye and a blue stripe towards the tail; females grow a thin egg tube when ripe.",
+  "look": {
+   "primary": "#a9b4b0",
+   "secondary": "#3a78b0",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Taiwan Bitterling",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/taiwan-bitterling-"
+   },
+   {
+    "title": "FishBase: Paratanakia himantegus",
+    "url": "https://fishbase.mnhn.fr/summary/17290"
+   },
+   {
+    "title": "The Aquarium Wiki: Taiwanese Bitterling",
+    "url": "https://www.theaquariumwiki.com/wiki/Taiwan_Bitterling"
+   },
+   {
+    "title": "Aquatic Arts: Blue Amur Taiwanese Bitterling",
+    "url": "https://aquaticarts.com/products/blue-amur-taiwanese-bitterling"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "rosy-bitterling",
+  "name": "Rosy Bitterling",
+  "scientific": "Rhodeus ocellatus",
+  "aliases": [
+   "Rose bitterling",
+   "Tairiku baratanago"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "China, Taiwan and Korea; introduced to Japan",
+  "sizeCm": 6.5,
+  "bodyShape": "deep",
+  "minTankL": 100,
+  "minTankLengthCm": 80,
+  "tempC": [
+   14,
+   24
+  ],
+  "ph": [
+   7,
+   7.8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "algae wafers",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   7,
+   15
+  ],
+  "compatibility": "A shy fish for a quiet unheated tank with Rhinogobius gobies, white clouds, amano shrimp and snails. Rough barbs, goldfish and long-finned fish do not suit it.",
+  "care": "Keep seasons in the tank: up to 24 C in summer and the mid teens in winter, since constant warmth weakens it. Never release it, because it displaces and crosses with native bitterling abroad.",
+  "sexing": "Males flush rose-pink with bumps on the snout; females are smaller with a dark dorsal spot and an egg tube when ripe.",
+  "look": {
+   "primary": "#c98f8f",
+   "secondary": "#3f86b5",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Practical Fishkeeping: Rosy bitterling",
+    "url": "https://www.practicalfishkeeping.co.uk/features/rosy-bitterling-rhodeus-ocellatus-ocellatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Rosy Bitterling",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/rosy-bitterling"
+   },
+   {
+    "title": "Japan Times: Rosy bitterling",
+    "url": "https://japantimes.co.jp/life/2007/11/14/environment/rosy-bitterling"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "european-bitterling",
+  "name": "European Bitterling",
+  "scientific": "Rhodeus amarus",
+  "aliases": [
+   "Bitterling",
+   "Rhodeus sericeus amarus"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "danio-minnow",
+  "origin": "Still and slow waters of central and eastern Europe",
+  "sizeCm": 6,
+  "bodyShape": "deep",
+  "minTankL": 120,
+  "minTankLengthCm": 100,
+  "tempC": [
+   8,
+   22
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "algae wafers",
+   "spirulina flake",
+   "small pellets",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   2,
+   5
+  ],
+  "priceUsd": [
+   4,
+   10
+  ],
+  "compatibility": "For unheated tanks and planted ponds with small, calm coldwater fish. Koi and large goldfish crowd it out, and tropical company is out of the question.",
+  "care": "Eats a lot of plant matter, so include algae-based food, and give it a cold winter. It is rated high risk as an invader in the US and bitterling are banned or restricted in several states, so check the law and never stock open water.",
+  "sexing": "Spring males are iridescent violet and red with a blue tail stripe; females trail a long egg tube.",
+  "look": {
+   "primary": "#a8b3ad",
+   "secondary": "#3d8fae",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Rhodeus amarus",
+    "url": "https://fishbase.se/summary/4483"
+   },
+   {
+    "title": "US Fish and Wildlife Service: Ecological Risk Screening Summary, European Bitterling",
+    "url": "https://www.fws.gov/media/ecological-risk-screening-summary-european-bitterling-rhodeus-amarus-high-risk"
+   },
+   {
+    "title": "State of Michigan: Bitterling",
+    "url": "https://www.michigan.gov/invasives/id-report/fish/bitterling"
+   },
+   {
+    "title": "Canal and River Trust: Bitterling",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/invasive-and-non-native-fish/bitterling"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "medaka",
+  "name": "Japanese Rice Fish",
+  "scientific": "Oryzias latipes",
+  "aliases": [
+   "Medaka",
+   "Japanese ricefish",
+   "Japanese killifish",
+   "Rice fish"
+  ],
+  "varieties": [
+   "Miyuki medaka",
+   "Yokihi orange medaka",
+   "Golden medaka",
+   "Platinum medaka",
+   "Black medaka",
+   "Longfin medaka",
+   "Albino medaka"
+  ],
+  "covers": [
+   "japanese-rice-fish-medaka"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Paddies, ditches and slow streams of Japan and neighbouring East Asia",
+  "sizeCm": 4,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   16,
+   24
+  ],
+  "ph": [
+   6.8,
+   8.2
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Six to eight or more, with more females than males.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "cool-water",
+   "jumper",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   5
+  ],
+  "priceUsd": [
+   4,
+   12
+  ],
+  "compatibility": "Peaceful with white clouds, cherry shrimp, nerite snails and hillstream loaches. Never mix with other ricefish, since they hybridise, and leave out goldfish.",
+  "care": "No heater needed: it lives happily in an indoor tank or summer patio tub, and steady heat above 24 C may shorten its life. Females carry egg clusters most mornings; move the egg-laden plants to save fry.",
+  "sexing": "Males have a larger, squared anal fin and a notch in the dorsal fin; females are rounder with a smaller tapered anal fin.",
+  "look": {
+   "primary": "#d9c79a",
+   "secondary": "#8fb7c9",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Oryzias latipes",
+    "url": "https://seriouslyfish.com/species/oryzias-latipes"
+   },
+   {
+    "title": "Aquarium Co-Op: Medaka rice fish care guide",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/medaka-rice-fish"
+   },
+   {
+    "title": "Life span of wild populations of Oryzias latipes under natural conditions",
+    "url": "https://archive.org/download/biostor-106971/biostor-106971.pdf"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "chinese-medaka",
+  "name": "Chinese Medaka",
+  "scientific": "Oryzias sinensis",
+  "aliases": [
+   "Chinese rice fish",
+   "Chinese ricefish",
+   "Oryzias latipes sinensis"
+  ],
+  "varieties": [],
+  "covers": [
+   "chinese-medaka"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Ponds, swamps and rice fields of China and nearby Southeast Asia",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   16,
+   25
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "micro granules",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "cool-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   1,
+   4
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "As mild as the Japanese medaka and slightly smaller; white clouds, small shrimp and snails are good company. Keep it away from other Oryzias to avoid crosses.",
+  "care": "The wild fish survives cold winters and hot paddies, but a steady 18 to 24 C is kinder. Still water, floating plants and small surface foods cover its needs.",
+  "sexing": "Males have longer dorsal and anal fins; females are fuller and often carry eggs.",
+  "look": {
+   "primary": "#cfc6a4",
+   "secondary": "#9aa7a0",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Oryzias sinensis",
+    "url": "https://www.fishbase.org/summary/52632"
+   },
+   {
+    "title": "Wikipedia: Chinese rice fish",
+    "url": "https://en.wikipedia.com/wiki/Oryzias_sinensis"
+   },
+   {
+    "title": "Seriously Fish: Oryzias latipes (closest relative, care values)",
+    "url": "https://seriouslyfish.com/species/oryzias-latipes"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "javanese-ricefish",
+  "name": "Javanese Rice Fish",
+  "scientific": "Oryzias javanicus",
+  "aliases": [
+   "Javanese medaka",
+   "Blue-eyed ricefish",
+   "Aplocheilus javanicus"
+  ],
+  "varieties": [],
+  "covers": [
+   "javanese-rice-fish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Mangroves, coastal pools and streams from Thailand to Sulawesi",
+  "sizeCm": 4,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7.2,
+   8.5
+  ],
+  "gh": [
+   8,
+   25
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more; males spar without real damage.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "brackish",
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Fits a lightly brackish nano with bumblebee gobies, Pseudomugil cyanodorsalis and nerite snails. Soft-water rasboras and tetras, and any other ricefish, are unsuitable.",
+  "care": "Hard, alkaline water is a must, and long-term acidity wears it down. If the source is unknown, 1 to 3 grams of marine salt per litre is a safe starting point.",
+  "sexing": "Males are slimmer with yellow tail margins and trailing dorsal and anal rays.",
+  "look": {
+   "primary": "#cfd2bd",
+   "secondary": "#6fa8c9",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Oryzias javanicus",
+    "url": "https://seriouslyfish.com/species/oryzias-javanicus"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "daisys-ricefish",
+  "name": "Daisy's Blue Ricefish",
+  "scientific": "Oryzias woworae",
+  "aliases": [
+   "Daisy's ricefish",
+   "Neon ricefish",
+   "Woworae ricefish",
+   "Daisy blue ricefish"
+  ],
+  "varieties": [],
+  "covers": [
+   "daisys-blue-ricefish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "A single known stream system on Muna Island, Southeast Sulawesi, Indonesia",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more; males flash at each other but do not injure.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp",
+   "cyclops"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   6,
+   12
+  ],
+  "compatibility": "Good with green neon rasboras, forktail rainbowfish, pygmy corydoras, otocinclus and adult shrimp. Other ricefish, including the similar Kendari form, will hybridise with it.",
+  "care": "Needs a heater, unlike medaka. Medium-hard neutral water, floating plants or moss and a closed lid suit it; eggs take one to three weeks to hatch and adults eat fry.",
+  "sexing": "Males are steel blue with red fin edges and longer dorsal and anal fins; females are paler with shorter fins.",
+  "look": {
+   "primary": "#4f86c2",
+   "secondary": "#e04a30",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Oryzias woworae",
+    "url": "https://seriouslyfish.com/species/oryzias-woworae"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Daisy's Blue Ricefish",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/daisys-blue-ricefish"
+   },
+   {
+    "title": "Aquatics Unlimited: Ricefish Daisy's Blue",
+    "url": "https://aquaticsunlimited.com/product/misc-ricefish-daisys-blue-oryzias-woworae/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "celebes-ricefish",
+  "name": "Celebes Ricefish",
+  "scientific": "Oryzias celebensis",
+  "aliases": [
+   "Celebes medaka",
+   "Celebes rice fish"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "South-western Sulawesi, Indonesia, and Timor",
+  "sizeCm": 4.5,
+  "bodyShape": "slender",
+  "minTankL": 45,
+  "minTankLengthCm": 50,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   7,
+   8.5
+  ],
+  "gh": [
+   6,
+   22
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more.",
+  "levels": [
+   "top",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "fine flake",
+   "micro pellets",
+   "daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   10
+  ],
+  "compatibility": "Settles with emerald dwarf danios, small livebearers, snails and shrimp in hard water. Not with other Oryzias, nor with large or pushy fish.",
+  "care": "Good choice for hard tap water, where many nano fish fail; acidic tanks slowly wear it down. Give still, planted water and collect eggs from fine-leaved plants or a mop.",
+  "sexing": "Males are slimmer with longer dorsal and anal rays and orange tail edges; females have a shorter anal fin.",
+  "look": {
+   "primary": "#cbbf98",
+   "secondary": "#e79a3a",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Oryzias celebensis",
+    "url": "https://seriouslyfish.com/species/oryzias-celebensis"
+   }
+  ],
+  "confidence": "medium"
+ }
+]

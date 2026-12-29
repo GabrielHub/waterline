@@ -1,0 +1,167 @@
+{
+ "file": "species-livebearers-killifish",
+ "ids": [
+  "humpback-limia",
+  "knife-livebearer",
+  "least-killifish",
+  "tiger-teddy",
+  "dusky-millions-fish",
+  "mosquito-fish",
+  "butterfly-goodeid",
+  "redtail-splitfin",
+  "dark-edged-splitfin",
+  "tequila-splitfin",
+  "halfbeak",
+  "celebes-halfbeak"
+ ],
+ "hashes": {
+  "humpback-limia": "2b04f3d050f0",
+  "knife-livebearer": "2c20f5351810",
+  "least-killifish": "fe6383bf966d",
+  "tiger-teddy": "d220d1d551c5",
+  "dusky-millions-fish": "3e9e5a697f5c",
+  "mosquito-fish": "cfac0558d38b",
+  "butterfly-goodeid": "4e82204d84a0",
+  "redtail-splitfin": "d6f04a91fb7c",
+  "dark-edged-splitfin": "dd305a9bb5e0",
+  "tequila-splitfin": "819b0aeae80e",
+  "halfbeak": "56d77b18a2da",
+  "celebes-halfbeak": "f9d18caff6d5"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "humpback-limia",
+  "knife-livebearer",
+  "least-killifish",
+  "tiger-teddy",
+  "dusky-millions-fish",
+  "mosquito-fish",
+  "butterfly-goodeid",
+  "redtail-splitfin",
+  "dark-edged-splitfin",
+  "tequila-splitfin",
+  "halfbeak",
+  "celebes-halfbeak"
+ ],
+ "corrections": [
+  {
+   "id": "tiger-teddy",
+   "path": "flags",
+   "current": "[\"species-only\",\"needs-cover\",\"slow-eater\"]",
+   "proposed": "[\"species-only\",\"needs-cover\",\"slow-eater\",\"conspecific-aggression\"]",
+   "reason": "Female aggression can cause casualties, especially without dense planting. The existing group note acknowledges this risk but the flags omit it.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/neoheterandria-elegans/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "dusky-millions-fish",
+   "path": "care",
+   "current": "\"Sudden changes in chemistry kill this fish more often than cold does. Replace small volumes often, add the new water slowly, and avoid long spells above 24 C. Feral populations are pests in Australia and New Zealand, so never release it.\"",
+   "proposed": "\"Sudden changes in water chemistry can kill this fish. Replace small volumes often, add the new water slowly, and avoid long spells above 24 C. It is a pest in parts of Australia. Wild populations in New Zealand remain unconfirmed. Never release it.\"",
+   "reason": "New Zealand authorities report fish in stock troughs but have not confirmed established wild populations or classified the species as harmful. The comparative mortality claim is also unsupported.",
+   "sourceUrl": "https://teara.govt.nz/en/photograph/15729/caudo",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mosquito-fish",
+   "path": "aliases",
+   "current": "[\"western mosquitofish\",\"gambusia\",\"eastern mosquitofish (Gambusia holbrooki)\"]",
+   "proposed": "[\"western mosquitofish\",\"gambusia\"]",
+   "reason": "The eastern mosquitofish, Gambusia holbrooki, is a distinct species. Both species have separate entries on the EU invasive species list.",
+   "sourceUrl": "https://invasives.ie/app/uploads/2026/02/114_IASUnionConcern.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mosquito-fish",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "This is an opportunistic omnivore. Small invertebrates dominate its diet, but it also consumes algae and other plant material.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/gambusia-affinis/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "redtail-splitfin",
+   "path": "aliases",
+   "current": "[\"red-tailed goodeid\",\"orange-tailed goodeid\",\"San Marcos redtail (Xenotoca doadrioi)\",\"Xenotoca lyonsi\"]",
+   "proposed": "[\"red-tailed goodeid\",\"orange-tailed goodeid\"]",
+   "reason": "Xenotoca doadrioi and Xenotoca lyonsi were described as separate species in 2016. Treating them as aliases risks mixing conservation breeding lines.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/colourful-goodeids-san-marcos-redtail-splitfin/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "redtail-splitfin",
+   "path": "flags",
+   "current": "[\"fin-nipper\",\"species-only\",\"conspecific-aggression\",\"cool-water\",\"shrimp-eater\",\"high-oxygen\"]",
+   "proposed": "[\"fin-nipper\",\"species-only\",\"conspecific-aggression\",\"cool-water\",\"shrimp-eater\",\"high-oxygen\",\"hybridises\"]",
+   "reason": "The Goodeid Working Group explicitly warns of hybridisation between redtail species and the resulting loss of conservation value.",
+   "sourceUrl": "https://goodeidworkinggroup.com/Xenotoca-eiseni",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tequila-splitfin",
+   "path": "flags",
+   "current": "[\"fin-nipper\",\"conspecific-aggression\",\"cool-water\",\"shrimp-eater\",\"needs-cover\"]",
+   "proposed": "[\"fin-nipper\",\"conspecific-aggression\",\"cool-water\",\"shrimp-eater\",\"needs-cover\",\"high-oxygen\"]",
+   "reason": "The Goodeid Working Group recommends high dissolved oxygen of at least 8 mg/L for this spring-dwelling species.",
+   "sourceUrl": "https://goodeidworkinggroup.com/Zoogoneticus-tequila",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "halfbeak",
+   "path": "origin",
+   "current": "\"Still and slow fresh to slightly brackish water across Southeast Asia\"",
+   "proposed": "\"Still and slow fresh to slightly brackish water in Java, Indonesia\"",
+   "reason": "The taxonomic revision restricted Dermogenys pusilla to Java. Older accounts combined several Southeast Asian species under this name.",
+   "sourceUrl": "https://www.fishbase.se/summary/Dermogenys-pusilla.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "halfbeak",
+   "path": "groupNote",
+   "current": "\"One male with several females, or a big tank with six or more males so attacks are shared out. Two or three males wrestle until one is hurt.\"",
+   "proposed": "\"One male with several females, or a big tank with six or more males so attacks are shared out. Males wrestle, but lasting injuries are uncommon unless space is restricted.\"",
+   "reason": "Both Seriously Fish and the Swedish 3Rs Center report that wrestling rarely causes injury when sufficient space is available. Injury is not inevitable with two or three males.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/dermogenys-pusilla/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "celebes-halfbeak",
+   "path": "aliases",
+   "current": "[\"Sulawesi halfbeak\",\"red and black halfbeak\",\"Nomorhamphus celebensis (similar)\"]",
+   "proposed": "[\"Sulawesi halfbeak\",\"red and black halfbeak\"]",
+   "reason": "Nomorhamphus celebensis is a separate species with different behaviour. Historical misidentification accounts for the association with N. liemi.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/nomorhamphus-celebensis-and-n-towoetii/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "knife-livebearer",
+   "note": "Sources disagree about aggression. I could not establish that pairs in small tanks routinely injure one another or that shy tankmates are invariably bullied."
+  },
+  {
+   "id": "redtail-splitfin",
+   "note": "Misidentification is documented, but I could not substantiate how frequently shop fish are actually X. doadrioi. Practical Fishkeeping describes that species as uncommon in stores."
+  },
+  {
+   "id": "halfbeak",
+   "note": "Predation on tiny fish and fry is documented, but I could not verify the specific claim about swallowing hatchetfish-sized fry."
+  },
+  {
+   "id": "celebes-halfbeak",
+   "note": "Reliable sources confirm the fleshy jaw hook and variable fin colours. I could not independently confirm a red jaw hook or the exact captive lifespan."
+  }
+ ]
+}

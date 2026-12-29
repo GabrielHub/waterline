@@ -1,0 +1,72 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "choosing-a-filter-and-flow",
+  "heaters-and-wattage",
+  "lighting-and-par"
+ ],
+ "hashes": {
+  "choosing-a-filter-and-flow": "d4d7cbfd5448",
+  "heaters-and-wattage": "a8287007f977",
+  "lighting-and-par": "eefa6d7f39ec"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "choosing-a-filter-and-flow",
+  "heaters-and-wattage",
+  "lighting-and-par"
+ ],
+ "corrections": [
+  {
+   "id": "choosing-a-filter-and-flow",
+   "path": "sections.3.body",
+   "current": "\"Aim for a slow loop around the whole tank. Put the outlet at one end, near the surface, pointing along the length. Put the inlet at the same end or in the corner where waste collects. Watch a pinch of fine food: it should drift past every area within a minute or so.\\n\\n- The surface should ripple gently. A still, oily surface limits oxygen.\\n- In a CO2 tank keep the ripple light, because strong splashing drives gas off.\\n- Break up a harsh jet with a spray bar, a sponge on the nozzle or a piece of wood.\\n- Leaves should sway. Leaves pinned flat mean too much flow, and dust settling on them means too little.\\n\\nLong-finned bettas, gouramis and fancy goldfish tire in strong current. Fish that hide behind objects all day or always face the outlet are telling you to turn it down.\"",
+   "proposed": "\"Aim for a slow loop around the whole tank. Put the outlet at one end, near the surface, pointing along the length. Put the inlet at the same end or in the corner where waste collects. Watch a pinch of fine food: it should drift past every area within a minute or so.\\n\\n- The surface should ripple gently. A still, oily surface limits oxygen.\\n- In a CO2 tank keep the ripple light, because strong splashing drives gas off.\\n- Break up a harsh jet with a spray bar, a sponge on the nozzle or a piece of wood.\\n- Leaves should sway. Leaves pinned flat mean too much flow, and dust settling on them means too little.\\n\\nLong-finned bettas, gouramis and fancy goldfish tire in strong current. Reduce the current if fish struggle to swim or constantly seek shelter from it. Facing the current is normal for many fish. If fish gather at the outlet and breathe heavily, increase aeration and check water quality.\"",
+   "reason": "Facing a current is normal fish behaviour called rheotaxis. Fish may also gather where oxygenated water enters during oxygen shortages. Reducing flow in that situation could make matters worse.",
+   "sourceUrl": "https://vfa.vic.gov.au/aquaculture/murray-cod-aquaculture/fish-health-management",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "heaters-and-wattage",
+   "path": "sections.3.body",
+   "current": "\"- Place the heater where water moves past it, close to the filter inlet or outlet.\\n- Submersible heaters can lie at an angle or flat along the back. Keep the glass off the substrate and away from wood.\\n- Check the minimum water line. A heater exposed during a water change can crack.\\n- Unplug the heater before every water change. Let it cool for about 15 minutes before lifting it out, and fill the tank before plugging it back in.\\n- With large cichlids, turtles or plecos, use a guard, a titanium heater or an in-line heater in the filter hose. Mount an in-line heater upright so air cannot collect inside.\\n- Give the cord a drip loop and use a ground-fault protected socket.\\n\\nIf the glass is cracked, switch off the circuit before you touch the water.\"",
+   "proposed": "\"- Place the heater where water moves past it, close to the filter inlet or outlet.\\n- Follow the maker's mounting instructions. Some submersible heaters must stand upright. Keep the glass off the substrate and away from wood.\\n- Check the minimum water line. A heater exposed during a water change can crack.\\n- Unplug the heater before every water change. Let it cool under water for at least 30 minutes before exposing or removing it. After refilling, wait the time specified by the maker before plugging it back in.\\n- With large cichlids, turtles or plecos, use a guard, a titanium heater or an in-line heater in the filter hose. Mount an in-line heater upright so air cannot collect inside.\\n- Give the cord a drip loop and use a ground-fault protected socket.\\n\\nIf the glass is cracked, switch off the circuit before you touch the water.\"",
+   "reason": "EHEIM specifies vertical installation and at least 30 minutes of cooling under water for its thermocontrol heaters. Fluval and Aqueon also specify 30 minutes of cooling. The original instructions risk burns and heater damage.",
+   "sourceUrl": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=12",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "heaters-and-wattage",
+   "path": "sections.4.body",
+   "current": "\"Do not trust the dial. Put a separate thermometer at the far end of the tank from the heater and look at it every day when you feed. A stick-on strip is fine for a glance, but check it against a glass or digital thermometer.\\n\\nWarning signs are a pilot light that never goes out, a tank that drifts more than 1 C, moisture inside the tube, or fish hanging at the surface on a mild day. Replace a heater that shows any of these.\\n\\nIf the tank has overheated, unplug the heater, add an airstone and bring the temperature down slowly with small cooler water changes. If it has gone cold, warm it at around 1 C per hour. Sudden changes stress fish more than a day at the wrong temperature. Many keepers replace budget heaters every two to three years and keep a spare, because heaters tend to fail in cold weather when shops are shut.\"",
+   "proposed": "\"Do not trust the dial. Put a separate thermometer at the far end of the tank from the heater and look at it every day when you feed. A stick-on strip is fine for a glance, but check it against a glass or digital thermometer.\\n\\nCheck the heater if the temperature drifts more than 1 C or it keeps heating above its setting. Some indicator lights stay on and change colour. Replace a damaged, leaking or faulty heater. If fish are gasping at the surface, increase aeration and check temperature, ammonia and nitrite immediately.\\n\\nIf the tank has overheated, unplug the heater, add an airstone and bring the temperature down slowly with small cooler water changes. If it has gone cold, warm it at around 1 C per hour. Correct dangerous temperatures promptly but gradually. Many keepers replace budget heaters every two to three years and keep a spare.\"",
+   "reason": "Surface gasping can indicate oxygen depletion, ammonia or nitrite poisoning, requiring immediate attention. Replacing the heater alone could leave a lethal problem untreated. Some heaters also have continuously illuminated status lights, and temperature drift alone does not establish heater failure.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lighting-and-par",
+   "path": "keyFacts.2.label",
+   "current": "\"High light, CO2 needed\"",
+   "proposed": "\"High light, CO2 injection usually recommended\"",
+   "reason": "Injected CO2 is helpful at these intensities but is not essential in every setup. The 2Hr Aquarist documents successful carpeting without injection at approximately 100 µmol/m²/s.",
+   "sourceUrl": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/carpeting-plants",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "choosing-a-filter-and-flow",
+   "note": "Dirty hoses demonstrably reduce flow, but I could not verify how often they alone account for a one-third loss."
+  },
+  {
+   "id": "lighting-and-par",
+   "note": "Higher PAR increases algae risk, but the specific claim that small CO2 mistakes above 100 µmol/m²/s produce algae within days lacks a dependable threshold or timetable."
+  }
+ ]
+}

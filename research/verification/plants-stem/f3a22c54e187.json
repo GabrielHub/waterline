@@ -1,0 +1,119 @@
+{
+ "file": "plants-stem",
+ "ids": [
+  "hygrophila-araguaia",
+  "bacopa-caroliniana",
+  "bacopa-monnieri",
+  "bacopa-australis",
+  "bacopa-salzmannii",
+  "cabomba-caroliniana",
+  "cabomba-furcata",
+  "cabomba-aquatica",
+  "hornwort",
+  "limnophila-sessiliflora",
+  "limnophila-aromatica",
+  "limnophila-hippuridoides"
+ ],
+ "hashes": {
+  "hygrophila-araguaia": "edf22025621a",
+  "bacopa-caroliniana": "1a3894bc46d3",
+  "bacopa-monnieri": "4aab396e06ef",
+  "bacopa-australis": "a1a5941899d4",
+  "bacopa-salzmannii": "c71c185165cf",
+  "cabomba-caroliniana": "eceb4f06822a",
+  "cabomba-furcata": "489b85c06dce",
+  "cabomba-aquatica": "2df1f24aed45",
+  "hornwort": "68f254faf6b1",
+  "limnophila-sessiliflora": "02b893a1df24",
+  "limnophila-aromatica": "fc5bfbf480c8",
+  "limnophila-hippuridoides": "536c4663a584"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hygrophila-araguaia",
+  "bacopa-caroliniana",
+  "bacopa-monnieri",
+  "bacopa-australis",
+  "bacopa-salzmannii",
+  "cabomba-caroliniana",
+  "cabomba-furcata",
+  "cabomba-aquatica",
+  "hornwort",
+  "limnophila-sessiliflora",
+  "limnophila-aromatica",
+  "limnophila-hippuridoides"
+ ],
+ "corrections": [
+  {
+   "id": "cabomba-caroliniana",
+   "path": "feeding",
+   "current": "\"water-column\"",
+   "proposed": "\"both\"",
+   "reason": "Research confirms that green cabomba absorbs nutrients from both the water and sediment through its roots.",
+   "sourceUrl": "https://services.austintexas.gov/edims/document.cfm?id=264873#page=9",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cabomba-furcata",
+   "path": "problems",
+   "current": "\"Weak light or missing nutrients makes stems darken, stretch and fall apart. Fine leaves clog with debris, so avoid messy or digging fish.\"",
+   "proposed": "\"Weak light or missing nutrients makes stems darken, stretch and fall apart. Fine leaves clog with debris, so avoid messy or digging fish. It is a prohibited invasive plant in Queensland, Australia.\"",
+   "reason": "Queensland prohibits all Cabomba species other than C. caroliniana, which is separately restricted.",
+   "sourceUrl": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/invasive/restricted/cabomba",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cabomba-aquatica",
+   "path": "feeding",
+   "current": "\"water-column\"",
+   "proposed": "\"both\"",
+   "reason": "Species-specific cultivation guidance reports nutrient uptake from both the substrate and water.",
+   "sourceUrl": "https://www.aquarium-ratgeber.com/aquarienpflanzen/pflanzen-vz/haarnixe/riesen-haarnixe/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "cabomba-aquatica",
+   "path": "problems",
+   "current": "\"Struggles in hard water and dim tanks, where stems go bare and break up. Sources disagree on difficulty, so treat it as fussier than green cabomba.\"",
+   "proposed": "\"Struggles in hard water and dim tanks, where stems go bare and break up. Sources disagree on difficulty, so treat it as fussier than green cabomba. It is a prohibited invasive plant in Queensland, Australia.\"",
+   "reason": "Queensland expressly prohibits the other Cabomba species, including C. aquatica.",
+   "sourceUrl": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/invasive/restricted/cabomba",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hornwort",
+   "path": "problems",
+   "current": "\"Sheds needles after a move or a sudden change, then recovers. It shades everything below if left to spread. Loose needles can clog filter intakes.\"",
+   "proposed": "\"Sheds needles after a move or a sudden change, then recovers. It shades everything below if left to spread. Loose needles can clog filter intakes. New Zealand bans its sale and propagation as an invasive plant.\"",
+   "reason": "Hornwort is an unwanted organism under New Zealand's National Pest Plant Accord, which prohibits sale and propagation.",
+   "sourceUrl": "https://www.orc.govt.nz/environment/biosecurity-and-pests/freshwater-pests/hornwort-r",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "limnophila-aromatica",
+   "path": "co2",
+   "current": "\"required\"",
+   "proposed": "\"helpful\"",
+   "reason": "Added CO2 improves growth and colour, but this species can grow submerged without injection in a well-lit aquarium.",
+   "sourceUrl": "https://aquaessentials.co.uk/collections/best-selling-products/products/limnophila-aromatica",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "hygrophila-araguaia",
+   "note": "Kew treats Hygrophila lancea as a synonym of H. ringens subsp. ringens. Tropica and Flowgrow retain the supplied aquarium name, and the precise identity of the cultivated form remains uncertain."
+  },
+  {
+   "id": "cabomba-furcata",
+   "note": "Sources disagree on whether injected CO2 and rich substrate are strictly necessary. Both are widely recommended for reliable growth."
+  }
+ ]
+}

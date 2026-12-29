@@ -1,0 +1,143 @@
+{
+ "file": "species-tetras-1",
+ "ids": [
+  "congo-tetra",
+  "african-blue-diamond-tetra",
+  "cherry-red-congo-tetra",
+  "fantastique-congo-tetra",
+  "golden-congo-tetra",
+  "african-long-finned-tetra",
+  "african-red-eyed-tetra",
+  "yellow-congo-tetra",
+  "african-moon-tetra",
+  "jelly-bean-tetra",
+  "adonis-tetra",
+  "arowana-tetra"
+ ],
+ "hashes": {
+  "congo-tetra": "496ae6c38829",
+  "african-blue-diamond-tetra": "4c6a76eaf27e",
+  "cherry-red-congo-tetra": "61ab62a15d9c",
+  "fantastique-congo-tetra": "66e12fa7ed72",
+  "golden-congo-tetra": "b3a6c40b3fcf",
+  "african-long-finned-tetra": "59bf9bcb59da",
+  "african-red-eyed-tetra": "fa46bb92612c",
+  "yellow-congo-tetra": "fa011bcc6ed5",
+  "african-moon-tetra": "206822423591",
+  "jelly-bean-tetra": "a79c8258e8c3",
+  "adonis-tetra": "9777ca2d2279",
+  "arowana-tetra": "d65c65cfde51"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "congo-tetra",
+  "african-blue-diamond-tetra",
+  "cherry-red-congo-tetra",
+  "fantastique-congo-tetra",
+  "golden-congo-tetra",
+  "african-long-finned-tetra",
+  "african-red-eyed-tetra",
+  "yellow-congo-tetra",
+  "african-moon-tetra",
+  "jelly-bean-tetra",
+  "adonis-tetra",
+  "arowana-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "congo-tetra",
+   "path": "care",
+   "current": "\"Swimming length and clean water decide whether males grow full fins; stunted ragged fins usually mean high nitrate or a cramped tank. Shop juveniles look plain grey and take months to colour.\"",
+   "proposed": "\"Swimming space and clean water help males develop full fins. Check new fin damage for nipping, poor water quality or fin rot. Shop juveniles look plain grey and take months to colour.\"",
+   "reason": "Ragged fins cannot reliably be attributed to nitrate or crowding. Progressive fin erosion can indicate a potentially fatal bacterial infection.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/the-a-z-of-fish-health-part-2-f-l/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "african-red-eyed-tetra",
+   "path": "flags",
+   "current": "[\"jumper\",\"high-oxygen\",\"shrimp-eater\"]",
+   "proposed": "[\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"fin-nipper\"]",
+   "reason": "The compatibility warning correctly identifies a risk to trailing fins, but the corresponding flag is missing. Fishkeeper also advises avoiding long-finned companions.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/characins/african-red-eyed-tetra-",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-red-eyed-tetra",
+   "path": "sexing",
+   "current": "\"Males have dark stripes in the anal fin and a slimmer build. Females are deeper bodied with a plain anal fin.\"",
+   "proposed": "\"Males have dark stripes in the anal fin and a slimmer build. Females are deeper bodied with a clear anal fin bearing dark spots.\"",
+   "reason": "FishBase and Fishkeeper both describe dark spotting on the female anal fin.",
+   "sourceUrl": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Arnoldichthys&SpeciesName=spilopterus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "african-moon-tetra",
+   "path": "aliases.1",
+   "current": "\"Red-back Congo Tetra\"",
+   "proposed": "\"African Moonfish\"",
+   "reason": "The African fish taxonomic portal lists African Moonfish for B. caudomaculatus. Red-back names are associated with other Bathyaethiops species, including B. flammeus.",
+   "sourceUrl": "https://faunafri.africamuseum.be/drupal_faunafri/alestidae/petersiini/bathyaethiops",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "jelly-bean-tetra",
+   "path": "care",
+   "current": "\"Feed small live or frozen food every day, since it does poorly on flake alone. The species is Endangered in the wild, so choose tank-bred fish and try breeding them.\"",
+   "proposed": "\"Feed small live or frozen food every day, since it does poorly on flake alone. The species is Critically Endangered in the wild, so choose tank-bred fish and try breeding them.\"",
+   "reason": "FishBase reports the IUCN assessment of 6 May 2019 as Critically Endangered, category B2ab(iii).",
+   "sourceUrl": "https://fishbase.se/summary/5248",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "adonis-tetra",
+   "path": "diet",
+   "current": "\"omnivore\"",
+   "proposed": "\"carnivore\"",
+   "reason": "AquaInfo and B-Aqua classify this species as carnivorous. Its natural diet consists primarily of tiny aquatic and surface prey.",
+   "sourceUrl": "https://aquainfo.nl/en/article/lepidarchus-adonis-jellybean-tetra/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "african-blue-diamond-tetra",
+   "note": "Nitrate sensitivity is documented, but I could not establish that nitrate is the usual cause of losses or that floating plants prevent panic."
+  },
+  {
+   "id": "fantastique-congo-tetra",
+   "note": "Aquarium Glaser considers P. deheyni plausible but cannot exclude P. concolor. Captive hardness limits and lifespan remain poorly documented."
+  },
+  {
+   "id": "golden-congo-tetra",
+   "note": "Reliable species-specific lifespan and general hardness data are scarce. Fishkeeper reports carbonate hardness, which cannot establish the GH range."
+  },
+  {
+   "id": "yellow-congo-tetra",
+   "note": "Published hobby lifespan estimates vary substantially. I could not establish whether 5 to 8 years is typical."
+  },
+  {
+   "id": "african-moon-tetra",
+   "note": "The dark tail-base spot is well documented. I could not verify the separate pale moon marking or its response to bogwood and shade."
+  },
+  {
+   "id": "jelly-bean-tetra",
+   "note": "Sources disagree about safety for newborn shrimp. Compatibility with adult dwarf shrimp is reasonable."
+  },
+  {
+   "id": "adonis-tetra",
+   "note": "Adult dwarf shrimp appear compatible, but safety for newborn shrimp and the specific claim about ember tetras remain uncertain."
+  },
+  {
+   "id": "arowana-tetra",
+   "note": "Aquarium Glaser supports the small-fish compatibility advice. Reliable species-specific lifespan and shrimp predation observations are scarce."
+  }
+ ]
+}

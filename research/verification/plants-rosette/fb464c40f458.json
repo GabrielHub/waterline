@@ -1,0 +1,119 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "cryptocoryne-nurii",
+  "lagenandra-meeboldii-red",
+  "vallisneria-spiralis",
+  "vallisneria-corkscrew",
+  "vallisneria-giant",
+  "vallisneria-nana",
+  "vallisneria-tiger",
+  "vallisneria-asiatica",
+  "sagittaria-platyphylla",
+  "aponogeton-crispus",
+  "aponogeton-ulvaceus",
+  "aponogeton-boivinianus"
+ ],
+ "hashes": {
+  "cryptocoryne-nurii": "f4b40c0f67c4",
+  "lagenandra-meeboldii-red": "3f1c973ed1b2",
+  "vallisneria-spiralis": "4801026fd9af",
+  "vallisneria-corkscrew": "a8254c341443",
+  "vallisneria-giant": "d3d6315c4fa1",
+  "vallisneria-nana": "0a9336526fb5",
+  "vallisneria-tiger": "dcf0fa200471",
+  "vallisneria-asiatica": "599bf233ad63",
+  "sagittaria-platyphylla": "d1ce8e25ae27",
+  "aponogeton-crispus": "aa04cae30271",
+  "aponogeton-ulvaceus": "eddd1b3aaa15",
+  "aponogeton-boivinianus": "81ca18426b00"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "cryptocoryne-nurii",
+  "lagenandra-meeboldii-red",
+  "vallisneria-spiralis",
+  "vallisneria-corkscrew",
+  "vallisneria-giant",
+  "vallisneria-nana",
+  "vallisneria-tiger",
+  "vallisneria-asiatica",
+  "sagittaria-platyphylla",
+  "aponogeton-crispus",
+  "aponogeton-ulvaceus",
+  "aponogeton-boivinianus"
+ ],
+ "corrections": [
+  {
+   "id": "vallisneria-spiralis",
+   "path": "toughAgainstFish",
+   "current": "false",
+   "proposed": "true",
+   "reason": "Aquarium Co-Op specifically recommends established V. spiralis for goldfish and African cichlid tanks. INJAF also reports that it generally withstands goldfish.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/vallisneria",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vallisneria-spiralis",
+   "path": "problems",
+   "current": "\"Often sheds its leaves in the first weeks. Strong doses of liquid carbon can melt the leaves, though the roots survive. Goldfish and other grazers may eat it, so let it establish first.\"",
+   "proposed": "\"Often sheds leaves after planting. Strong doses of liquid carbon can melt leaves, though the roots survive. Let it establish before adding grazers. Possession is banned in New Zealand's Wellington region.\"",
+   "reason": "Greater Wellington's Regional Pest Management Plan explicitly prohibits possession of V. spiralis under section 6.4.4.",
+   "sourceUrl": "https://www.gw.govt.nz/assets/Documents/2022/01/J000391-Regional-Pest-Management-Plan-2019-2039-4.2-TE-REO-edit.pdf#page=50",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vallisneria-corkscrew",
+   "path": "toughAgainstFish",
+   "current": "false",
+   "proposed": "true",
+   "reason": "INJAF identifies V. tortifolia as generally capable of withstanding goldfish. Aquarium Co-Op also recommends corkscrew Vallisneria for goldfish and African cichlids.",
+   "sourceUrl": "https://injaf.org/aquarium-fish/the-goldfish-section/planted-tanks-for-goldfish/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vallisneria-corkscrew",
+   "path": "problems",
+   "current": "\"Slightly fussier than the straight form and more likely to melt in soft water. Avoid overdosing liquid carbon products.\"",
+   "proposed": "\"Slightly fussier than the straight form and more likely to melt in soft water. Avoid overdosing liquid carbon products. New Zealand's Wellington region bans possession of V. spiralis.\"",
+   "reason": "The regional prohibition covers the species V. spiralis, including this named form.",
+   "sourceUrl": "https://www.gw.govt.nz/assets/Documents/2022/01/J000391-Regional-Pest-Management-Plan-2019-2039-4.2-TE-REO-edit.pdf#page=50",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vallisneria-giant",
+   "path": "problems",
+   "current": "\"Leaves trail across the surface and cut the light to everything beneath. Keen plant eaters still graze it, and heavy liquid carbon doses can melt it.\"",
+   "proposed": "\"Leaves shade plants below. Keen plant eaters still graze it, and heavy liquid carbon doses can melt it. New Zealand bans its sale, propagation, distribution and release.\"",
+   "reason": "Vallisneria australis is covered nationwide by New Zealand's National Pest Plant Accord.",
+   "sourceUrl": "https://www.conservationauckland.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/valaus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vallisneria-tiger",
+   "path": "problems",
+   "current": "\"Keepers report leaves up to 1 m that shade a tank quickly. The striping is weaker in low light.\"",
+   "proposed": "\"Keepers report leaves up to 1 m that shade a tank quickly. The striping is weaker in low light. V. nana is regulated in New Zealand's Wellington region, so check local rules.\"",
+   "reason": "New Zealand's Department of Conservation lists V. nana under Greater Wellington's regional pest management programme.",
+   "sourceUrl": "https://weeds.doc.govt.nz/species/vallisneria-nana",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "vallisneria-tiger",
+   "note": "Aquasabi rates it cichlid-resistant and Tropica demonstrates it in a cichlid tank, but resistance to heavy grazing remains uncertain."
+  },
+  {
+   "id": "vallisneria-asiatica",
+   "note": "Kew treats the Lake Biwa variety as a synonym of V. natans, while Flowgrow retains the supplied name. Fish resistance of the true variety remains unclear."
+  }
+ ]
+}

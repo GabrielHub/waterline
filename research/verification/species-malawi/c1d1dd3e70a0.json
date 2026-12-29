@@ -1,0 +1,137 @@
+{
+ "file": "species-malawi",
+ "ids": [
+  "electric-yellow-cichlid",
+  "demasoni-cichlid",
+  "pindani",
+  "saulosi-cichlid",
+  "dinghani-elongatus",
+  "elongatus-ornatus",
+  "elongatus-cichlid",
+  "bumblebee-cichlid",
+  "johannii-cichlid",
+  "maingano-cichlid",
+  "yellow-tail-acei",
+  "golden-mbuna"
+ ],
+ "hashes": {
+  "electric-yellow-cichlid": "371dce2c5ff2",
+  "demasoni-cichlid": "db233363874b",
+  "pindani": "1e8250f80147",
+  "saulosi-cichlid": "4239ebbd0c92",
+  "dinghani-elongatus": "d0249ec78c76",
+  "elongatus-ornatus": "c46959b4c4af",
+  "elongatus-cichlid": "5e00e508298c",
+  "bumblebee-cichlid": "2ecaa61e6bae",
+  "johannii-cichlid": "dd60cacc4fee",
+  "maingano-cichlid": "1d7b46f9b9f0",
+  "yellow-tail-acei": "8fd608bd7b39",
+  "golden-mbuna": "66d5968cf7be"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "electric-yellow-cichlid",
+  "demasoni-cichlid",
+  "pindani",
+  "saulosi-cichlid",
+  "dinghani-elongatus",
+  "elongatus-ornatus",
+  "elongatus-cichlid",
+  "bumblebee-cichlid",
+  "johannii-cichlid",
+  "maingano-cichlid",
+  "yellow-tail-acei",
+  "golden-mbuna"
+ ],
+ "corrections": [
+  {
+   "id": "demasoni-cichlid",
+   "path": "groupNote",
+   "current": "\"Start with 12 to 15 juveniles and never keep 3 to 8: in small groups the dominant male kills the others one by one.\"",
+   "proposed": "\"Start with 12 to 15 juveniles. Small groups risk severe bullying, especially when males outnumber females.\"",
+   "reason": "Seriously Fish recommends starting with 6 to 8 juveniles, and Practical Fishkeeping recommends six with a female majority. Fatal aggression is a risk, not an inevitable outcome.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chindongo-demasoni/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "saulosi-cichlid",
+   "path": "groupNote",
+   "current": "\"A colony of 8 to 12 with 2 or 3 males shows both colours at once. A lone male with 2 females tends to harry them.\"",
+   "proposed": "\"Keep one male with several females. A colony of 8 to 12 with 2 or 3 males needs a larger tank with separate rocky territories.\"",
+   "reason": "Males defend unusually large territories. Specialist guidance recommends a single male at the stated minimum tank size and more space for multiple males.",
+   "sourceUrl": "https://www.malawi.si/malawibylocations/Taiwanee%20Reef/slides/Chindongo%20saulosi%20%27Taiwanee%20Reef%27.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "saulosi-cichlid",
+   "path": "sexing",
+   "current": "\"Females and young are orange-yellow. Dominant males turn blue with black bars, while subdominant males keep a dusky in-between colour.\"",
+   "proposed": "\"Females and young are orange-yellow. Dominant males turn blue with black bars, while subdominant males may stay yellow or show paler colours.\"",
+   "reason": "Nonterritorial males can retain the yellow female coloration, making a consistently intermediate colour unreliable for sexing.",
+   "sourceUrl": "https://aquainfo.nl/en/article/chindongo-saulosi/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "elongatus-ornatus",
+   "path": "sexing",
+   "current": "\"Males are larger, with a blue body and yellow to orange markings on the head and back. Females are smaller and browner.\"",
+   "proposed": "\"Males are larger and blue with black vertical bars. Females are smaller and pale yellow with faint grey bars.\"",
+   "reason": "The original field survey describes black and blue males and yellowish females at the stated locality, including detailed colour descriptions for Ndumbi Rocks.",
+   "sourceUrl": "https://malawicichlids.com/ribbink_marsh_etal_1983_a_preliminary_survey_of_the_cichlid_fishes_of_rocky_habitats_in_lake_malawi.pdf#page=44",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "elongatus-cichlid",
+   "path": "care",
+   "current": "\"Over 30 local forms exist, and they interbreed, so keep only one. Crowded stocking with plenty of crevices spreads the male's attacks.\"",
+   "proposed": "\"Several distinct species are sold as elongatus, so avoid mixing similar forms. Crowded stocking with plenty of crevices spreads the male's attacks.\"",
+   "reason": "The 2016 taxonomic revision establishes that the historical elongatus complex contains distinct species across several genera. Treating them all as freely interbreeding local forms of C. elongatus is misleading.",
+   "sourceUrl": "https://ecosystems.psu.edu/research/labs/stauffer/publications/2010-present/0617li_proof2-1.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bumblebee-cichlid",
+   "path": "sexing",
+   "current": "\"Mature males are bigger and stay dark brown to black. Females keep more of the yellow and brown barring.\"",
+   "proposed": "\"Mature males are bigger and usually darker, especially when breeding. Both sexes can quickly switch between barred and dark colours.\"",
+   "reason": "Adult males can revert to female-like barring, and females can turn nearly black. Persistent darkness is unreliable for sexing.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/85-pseudotropheus-crabro.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-mbuna",
+   "path": "care",
+   "current": "\"Cheap striped juveniles are a common beginner trap, since males become relentless at 6 to 7 cm. Add it last, to at least 20 established mbuna.\"",
+   "proposed": "\"Cheap striped juveniles are a common beginner trap, since males become relentless at 6 to 7 cm. Add it last in a mixed tank, or keep a single-species group.\"",
+   "reason": "A minimum of 20 established tankmates is unnecessary. Tropical Fish Hobbyist specifically recommends a single-species tank with one male and several females. Fixed stocking requirements can encourage excessive stocking.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/melanochromis-auratus",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "pindani",
+   "note": "The Snow White strain is albino, but I could not confirm species-specific evidence that it consistently has impaired vision."
+  },
+  {
+   "id": "dinghani-elongatus",
+   "note": "Captive profiles support a vegetable-based diet, while field studies document substantial plankton feeding. The specific long-gut claim remains unverified."
+  },
+  {
+   "id": "elongatus-ornatus",
+   "note": "I could not substantiate the precise 180 cm threshold for fatal aggression between males."
+  },
+  {
+   "id": "johannii-cichlid",
+   "note": "The colour change and territorial behaviour are documented, but the exact 6 cm onset and 150 cm two-male threshold remain uncertain."
+  }
+ ]
+}

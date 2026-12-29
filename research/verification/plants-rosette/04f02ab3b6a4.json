@@ -1,0 +1,99 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "red-diamond-sword",
+  "red-rubin-sword",
+  "reni-sword",
+  "red-flame-sword",
+  "red-devil-sword",
+  "double-red-osiris-sword",
+  "mini-radican-sword",
+  "kleiner-baer-sword",
+  "aflame-sword",
+  "chain-sword-broadleaf",
+  "chain-sword-quadricostatus",
+  "narrow-chain-sword"
+ ],
+ "hashes": {
+  "red-diamond-sword": "5b91fc34334f",
+  "red-rubin-sword": "3957210b97b7",
+  "reni-sword": "b1f3399981ef",
+  "red-flame-sword": "bb532a46f223",
+  "red-devil-sword": "f20bb2420235",
+  "double-red-osiris-sword": "4f1f848ebc66",
+  "mini-radican-sword": "5813090411e3",
+  "kleiner-baer-sword": "d055e4ea68c0",
+  "aflame-sword": "6d93b726866b",
+  "chain-sword-broadleaf": "ea02a259fa6d",
+  "chain-sword-quadricostatus": "8e6a30d3c6cf",
+  "narrow-chain-sword": "b3417351148c"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "red-diamond-sword",
+  "red-rubin-sword",
+  "reni-sword",
+  "red-flame-sword",
+  "red-devil-sword",
+  "double-red-osiris-sword",
+  "mini-radican-sword",
+  "kleiner-baer-sword",
+  "aflame-sword",
+  "chain-sword-broadleaf",
+  "chain-sword-quadricostatus",
+  "narrow-chain-sword"
+ ],
+ "corrections": [
+  {
+   "id": "red-flame-sword",
+   "path": "toughAgainstFish",
+   "current": "false",
+   "proposed": "true",
+   "reason": "Aquarium Co-Op specifically recommends Red Flame for African cichlid tanks because established plants have extensive roots that help them survive digging.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/plants-for-african-cichlids",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "double-red-osiris-sword",
+   "path": "problems",
+   "current": "\"Only the newest leaves are deep red. If they open green, raise the light a little and check iron.\"",
+   "proposed": "\"Young leaves are deep red and can keep their colour for some time. If they open green, raise the light a little and check iron.\"",
+   "reason": "Flowgrow describes the original hybrid as retaining its dark reddish colour for a considerable time even on older leaves.",
+   "sourceUrl": "https://www.flowgrow.de/db/wasserpflanzen/echinodorus-barthii",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "kleiner-baer-sword",
+   "path": "toughAgainstFish",
+   "current": "false",
+   "proposed": "true",
+   "reason": "Flowgrow explicitly classifies this cultivar as cichlid resistant, consistent with the record's own care advice.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/echinodorus-dschungelstar-nr-2-kleiner-bar",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chain-sword-quadricostatus",
+   "path": "widthCm",
+   "current": "[6,12]",
+   "proposed": "[15,20]",
+   "reason": "Tropica and Aquarium Co-Op both report a mature individual rosette width of 15 to 20 cm.",
+   "sourceUrl": "https://tropica.com/products/helanthium-bolivianum-quadricostatus-068",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "red-devil-sword",
+   "note": "Both propagation methods are documented, but their relative reliability and frequency could not be verified."
+  },
+  {
+   "id": "aflame-sword",
+   "note": "Sources disagree on growth speed. The very dark foliage is documented, but its ranking as the darkest common red sword is unverified."
+  }
+ ]
+}

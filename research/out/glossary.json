@@ -1,0 +1,3543 @@
+[
+  {
+    "id": "acclimation",
+    "term": "Acclimation",
+    "definition": "Helping new animals adjust to the temperature and chemistry of your tank. Float the bag to match the temperature, mix water slowly if the chemistry differs, and do not pour shop water into the tank.",
+    "related": [
+      "drip-acclimation",
+      "temperature-shock",
+      "osmotic-shock",
+      "quarantine"
+    ]
+  },
+  {
+    "id": "activated-carbon",
+    "term": "Activated carbon",
+    "definition": "Treated charcoal that removes tannins, odours, many medicines and other organic compounds from water. It does not remove ammonia, nitrite or nitrate, and you must take it out before dosing medicine.",
+    "related": [
+      "chemical-filtration",
+      "tannins",
+      "medication",
+      "zeolite"
+    ]
+  },
+  {
+    "id": "active-substrate",
+    "term": "Active substrate (aquasoil)",
+    "definition": "Baked soil granules that feed plants and lower pH and KH. Many release ammonia for the first weeks, and the buffering fades over a year or two.",
+    "related": [
+      "inert-substrate",
+      "cation-exchange-capacity",
+      "kh",
+      "cycling"
+    ]
+  },
+  {
+    "id": "adult-size",
+    "term": "Adult size",
+    "definition": "The length an animal reaches when fully grown and well cared for. Plan the tank around it, because shop fish are usually young and fish do not stay small to suit a small tank.",
+    "related": [
+      "stocking-level",
+      "stunting",
+      "inch-per-gallon-rule"
+    ]
+  },
+  {
+    "id": "air-pump",
+    "term": "Air pump",
+    "definition": "A pump that pushes air through tubing to an air stone or sponge filter. The bubbles help mostly by stirring the water and moving the surface.",
+    "related": [
+      "air-stone",
+      "sponge-filter",
+      "check-valve",
+      "gas-exchange"
+    ]
+  },
+  {
+    "id": "air-stone",
+    "term": "Air stone",
+    "definition": "A porous block that breaks air into fine bubbles. It is a cheap way to add oxygen in hot weather or during treatment.",
+    "related": [
+      "air-pump",
+      "dissolved-oxygen",
+      "surface-agitation"
+    ]
+  },
+  {
+    "id": "air-breathing-fish",
+    "term": "Air-breathing fish",
+    "definition": "Fish that can take oxygen from swallowed air as well as from water, including labyrinth fish, corydoras and some loaches. An occasional dash to the surface is normal for them, but constant trips suggest poor water.",
+    "related": [
+      "labyrinth-fish",
+      "gasping",
+      "dissolved-oxygen"
+    ]
+  },
+  {
+    "id": "algae",
+    "term": "Algae",
+    "definition": "Simple plant-like organisms that grow wherever there is light and water. Some is normal and useful, and a sudden outbreak points to too much light, unstable CO2, waste or weak plant growth.",
+    "related": [
+      "photoperiod",
+      "light-intensity",
+      "diatoms",
+      "green-water",
+      "hair-algae"
+    ]
+  },
+  {
+    "id": "algae-eater",
+    "term": "Algae eater",
+    "definition": "An animal that grazes on algae, such as an otocinclus, nerite snail or Amano shrimp. None eats every type, most need extra food, and the common pleco grows far too large for most homes.",
+    "related": [
+      "algae",
+      "adult-size",
+      "herbivore",
+      "aufwuchs"
+    ]
+  },
+  {
+    "id": "algae-scraper",
+    "term": "Algae scraper",
+    "definition": "A blade, pad or magnet used to clean the glass. Plastic edges are safer on acrylic, and trapped sand will scratch either material.",
+    "related": [
+      "algae",
+      "green-spot-algae"
+    ]
+  },
+  {
+    "id": "algaecide",
+    "term": "Algaecide",
+    "definition": "A chemical that kills algae. Many contain copper or other compounds that harm shrimp, snails and plants, and the algae returns unless its cause is fixed.",
+    "related": [
+      "copper",
+      "algae",
+      "liquid-carbon"
+    ]
+  },
+  {
+    "id": "alkalinity",
+    "term": "Alkalinity",
+    "definition": "The capacity of water to neutralise acid, which is what keeps pH steady. It is not the same as being alkaline, which only means a pH above 7.",
+    "related": [
+      "kh",
+      "buffer",
+      "ph",
+      "nitrification"
+    ]
+  },
+  {
+    "id": "allelopathy",
+    "term": "Allelopathy",
+    "definition": "The release of chemicals by one plant that slow the growth of others or of algae. It is proven in laboratory work, but how much it matters in an aquarium is uncertain.",
+    "related": [
+      "algae",
+      "floating-plant"
+    ]
+  },
+  {
+    "id": "ammonia",
+    "term": "Ammonia",
+    "definition": "A toxic waste that fish release mainly through their gills and that also comes from rotting food and plants. In a working tank bacteria and plants use it up, so any reading above zero needs attention.",
+    "related": [
+      "ammonium",
+      "total-ammonia-nitrogen",
+      "nitrogen-cycle",
+      "ammonia-burn",
+      "bioload"
+    ]
+  },
+  {
+    "id": "ammonia-binder",
+    "term": "Ammonia binder",
+    "definition": "A conditioner sold to make ammonia temporarily less harmful. How well these products work is disputed, so treat one as a short stopgap and keep testing and changing water.",
+    "related": [
+      "ammonia",
+      "dechlorinator",
+      "water-change"
+    ]
+  },
+  {
+    "id": "ammonia-burn",
+    "term": "Ammonia burn",
+    "definition": "Damage to skin and gills from ammonia, seen as redness, dark patches or fast breathing. Change water straight away and find out why the filter is not keeping up.",
+    "related": [
+      "ammonia",
+      "gills",
+      "water-change",
+      "new-tank-syndrome"
+    ]
+  },
+  {
+    "id": "ammonium",
+    "term": "Ammonium",
+    "definition": "The much less toxic form that ammonia takes in water. Lower pH and cooler water shift more of the total toward ammonium, while higher pH and warmer water shift it back toward toxic ammonia.",
+    "related": [
+      "ammonia",
+      "total-ammonia-nitrogen",
+      "ph"
+    ]
+  },
+  {
+    "id": "anaerobic-zone",
+    "term": "Anaerobic zone",
+    "definition": "A part of the tank with almost no oxygen, usually deep in fine or compacted substrate. Plant roots and burrowing snails help stop such areas from turning foul.",
+    "related": [
+      "hydrogen-sulphide",
+      "denitrification",
+      "malaysian-trumpet-snail",
+      "substrate"
+    ]
+  },
+  {
+    "id": "anchor-worm",
+    "term": "Anchor worm",
+    "definition": "A parasitic crustacean that buries its head in a fish and trails a thin, stick-like body from the skin. Medicines that kill it also kill shrimp.",
+    "related": [
+      "fish-lice",
+      "secondary-infection",
+      "medication",
+      "invertebrate"
+    ]
+  },
+  {
+    "id": "annual-killifish",
+    "term": "Annual killifish",
+    "definition": "Killifish from pools that dry up each year. The adults live for a short time, and their eggs survive buried in the mud until rain returns.",
+    "related": [
+      "diapause",
+      "egg-layer"
+    ]
+  },
+  {
+    "id": "antibiotic",
+    "term": "Antibiotic",
+    "definition": "A medicine that kills bacteria or stops them from growing. It does nothing against parasites or viruses, misuse breeds resistant bacteria, and many countries require a prescription.",
+    "related": [
+      "medication",
+      "columnaris",
+      "biological-filtration"
+    ]
+  },
+  {
+    "id": "moss",
+    "term": "Aquarium moss",
+    "definition": "A soft, rootless plant that clings to wood, rock or mesh. It gives fry and shrimp cover and food, but it traps debris.",
+    "related": [
+      "epiphyte",
+      "fry",
+      "biofilm"
+    ]
+  },
+  {
+    "id": "aquarium-safe",
+    "term": "Aquarium safe",
+    "definition": "Said of an item that will not leach toxins, rust or change the water in a harmful way. Avoid metal, unsealed paint and finds from polluted places, and be sure silicone contains no mould inhibitor.",
+    "related": [
+      "hardscape",
+      "vinegar-test",
+      "copper"
+    ]
+  },
+  {
+    "id": "aquarium-salt",
+    "term": "Aquarium salt",
+    "definition": "Plain sodium chloride sold for use in fresh water as a short-term treatment. Freshwater tanks do not need it all the time, and plants, snails and some catfish and loaches tolerate it poorly.",
+    "related": [
+      "salt-bath",
+      "marine-salt",
+      "osmoregulation",
+      "scaleless-fish",
+      "epsom-salt"
+    ]
+  },
+  {
+    "id": "aquarium-stand",
+    "term": "Aquarium stand",
+    "definition": "Furniture built to carry the full weight of a tank on a flat, level surface. Water alone weighs 1 kilogram per litre, before you add glass, rock and substrate.",
+    "related": [
+      "footprint",
+      "levelling-mat"
+    ]
+  },
+  {
+    "id": "aquascaping",
+    "term": "Aquascaping",
+    "definition": "Arranging rock, wood, substrate and plants to make a planned underwater scene. The layout still has to give the animals the space and shelter they need.",
+    "related": [
+      "hardscape",
+      "iwagumi",
+      "nature-aquarium",
+      "dutch-style",
+      "jungle-style"
+    ]
+  },
+  {
+    "id": "aufwuchs",
+    "term": "Aufwuchs",
+    "definition": "The living crust of algae, microbes and tiny animals that grows on rocks and wood. It is the natural food of many rift lake cichlids and small grazing fish.",
+    "related": [
+      "biofilm",
+      "herbivore",
+      "algae-eater"
+    ]
+  },
+  {
+    "id": "auto-feeder",
+    "term": "Automatic feeder",
+    "definition": "A timed device that drops dry food into the tank. Test it for several days before a trip, because an overfeeding fault can foul the water.",
+    "related": [
+      "overfeeding",
+      "timer"
+    ]
+  },
+  {
+    "id": "baby-brine-shrimp",
+    "term": "Baby brine shrimp",
+    "definition": "Newly hatched Artemia, a nourishing first or second food for fry and small fish. They are hatched in salt water, so rinse them before feeding.",
+    "related": [
+      "fry",
+      "live-food",
+      "infusoria"
+    ]
+  },
+  {
+    "id": "background",
+    "term": "Background",
+    "definition": "The rear of the tank, usually filled with tall plants that hide equipment. The word is also used for a film or panel fixed to the back glass.",
+    "related": [
+      "foreground",
+      "midground",
+      "stem-plant"
+    ]
+  },
+  {
+    "id": "bacterial-bloom",
+    "term": "Bacterial bloom",
+    "definition": "A sudden milky haze caused by bacteria multiplying in the open water, most often in a new or overfed tank. It usually clears by itself, but test for ammonia and keep the surface moving because the bacteria use oxygen.",
+    "related": [
+      "heterotrophic-bacteria",
+      "new-tank-syndrome",
+      "overfeeding",
+      "green-water"
+    ]
+  },
+  {
+    "id": "barbels",
+    "term": "Barbels",
+    "definition": "Whisker-like feelers around the mouth that a fish uses to taste and find food. Dirty or sharp substrate and poor water can wear them down.",
+    "related": [
+      "bottom-dweller",
+      "grain-size",
+      "detritus"
+    ]
+  },
+  {
+    "id": "beneficial-bacteria",
+    "term": "Beneficial bacteria",
+    "definition": "The everyday name for the microbes that carry out nitrification. They live on surfaces such as filter media and gravel rather than drifting in the water, and studies show that many of them in freshwater tanks are Nitrospira bacteria or archaea.",
+    "related": [
+      "nitrification",
+      "filter-media",
+      "biofilm",
+      "cycling"
+    ]
+  },
+  {
+    "id": "berried",
+    "term": "Berried",
+    "definition": "Said of a female shrimp or crayfish carrying eggs under her tail. Cherry shrimp carry them for roughly two to four weeks, less in warmer water.",
+    "related": [
+      "saddle",
+      "neocaridina",
+      "moulting"
+    ]
+  },
+  {
+    "id": "biofilm",
+    "term": "Biofilm",
+    "definition": "A thin, slimy layer of microbes that grows on every wet surface. It does much of the filtering work and is a natural food for shrimp, snails and many young fish.",
+    "related": [
+      "beneficial-bacteria",
+      "aufwuchs",
+      "surface-film",
+      "driftwood"
+    ]
+  },
+  {
+    "id": "bioload",
+    "term": "Bioload",
+    "definition": "The total waste load that all the animals in a tank put on the filter and water. It depends on body mass and feeding, not just on the number of fish.",
+    "related": [
+      "stocking-level",
+      "overfeeding",
+      "ammonia",
+      "inch-per-gallon-rule"
+    ]
+  },
+  {
+    "id": "biological-filtration",
+    "term": "Biological filtration",
+    "definition": "The removal of ammonia and nitrite by microbes living on filter media and other surfaces. It is the one kind of filtration that every stocked aquarium needs.",
+    "related": [
+      "beneficial-bacteria",
+      "nitrification",
+      "ceramic-media",
+      "filter-media",
+      "undergravel-filter"
+    ]
+  },
+  {
+    "id": "biosecurity",
+    "term": "Biosecurity",
+    "definition": "The habits that keep disease from moving between tanks, such as quarantine and separate or disinfected nets. Dry equipment fully between uses if you cannot give each tank its own.",
+    "related": [
+      "quarantine",
+      "invasive-species",
+      "uv-steriliser"
+    ]
+  },
+  {
+    "id": "biotope",
+    "term": "Biotope aquarium",
+    "definition": "A tank that copies one real habitat, using animals, plants, substrate and water that occur together in nature.",
+    "related": [
+      "blackwater",
+      "aquascaping",
+      "species-only-tank"
+    ]
+  },
+  {
+    "id": "black-beard-algae",
+    "term": "Black beard algae (BBA)",
+    "definition": "A tough red alga that grows as dark tufts on wood, equipment and leaf edges. Keepers most often link it to low or unstable CO2 and built-up waste, and few animals eat it.",
+    "related": [
+      "algae",
+      "co2-injection",
+      "staghorn-algae",
+      "liquid-carbon"
+    ]
+  },
+  {
+    "id": "blackout",
+    "term": "Blackout",
+    "definition": "Keeping the tank completely dark for about three days to weaken algae. Turn off CO2, add aeration, and remove the dead algae afterwards with a water change.",
+    "related": [
+      "green-water",
+      "cyanobacteria",
+      "algae",
+      "photoperiod"
+    ]
+  },
+  {
+    "id": "blackwater",
+    "term": "Blackwater",
+    "definition": "Very soft, acidic, tea-coloured water that is stained by decaying leaves and wood. Aquarists copy it with botanicals, driftwood and low-mineral water for fish that come from such rivers.",
+    "related": [
+      "tannins",
+      "soft-water",
+      "botanicals",
+      "biotope"
+    ]
+  },
+  {
+    "id": "bloat",
+    "term": "Bloat",
+    "definition": "A swollen belly caused by constipation, infection, parasites or fluid. In rift lake cichlids it can come on suddenly and kill within days, so treat loss of appetite with swelling as urgent.",
+    "related": [
+      "dropsy",
+      "herbivore",
+      "swim-bladder-disorder"
+    ]
+  },
+  {
+    "id": "botanicals",
+    "term": "Botanicals",
+    "definition": "Dried leaves, seed pods and cones added for looks, tannins, and food for shrimp and microbes. Add them slowly, because they use oxygen as they decay.",
+    "related": [
+      "catappa-leaf",
+      "tannins",
+      "blackwater",
+      "biofilm"
+    ]
+  },
+  {
+    "id": "bottom-dweller",
+    "term": "Bottom dweller",
+    "definition": "An animal that spends most of its time on or near the substrate, such as a corydoras or loach. It needs clean, smooth substrate and food that reaches the bottom.",
+    "related": [
+      "barbels",
+      "grain-size",
+      "sinking-food",
+      "swimming-level"
+    ]
+  },
+  {
+    "id": "brackish-water",
+    "term": "Brackish water",
+    "definition": "Water saltier than fresh water but less salty than the sea, as found in estuaries and mangroves. Brackish tanks need marine salt mix, not table or aquarium salt, and often run at a specific gravity of about 1.005 to 1.012.",
+    "related": [
+      "salinity",
+      "specific-gravity",
+      "marine-salt",
+      "hydrometer"
+    ]
+  },
+  {
+    "id": "breeder-box",
+    "term": "Breeder box",
+    "definition": "A small container that hangs in or on the tank to separate fry, eggs or a bullied fish. It is for short stays, because space and water flow are limited.",
+    "related": [
+      "fry",
+      "livebearer",
+      "egg-layer"
+    ]
+  },
+  {
+    "id": "bubble-counter",
+    "term": "Bubble counter",
+    "definition": "A small water-filled chamber that lets you see CO2 as bubbles per second. It helps you repeat a setting but does not tell you how much CO2 is in the tank.",
+    "related": [
+      "co2-regulator",
+      "drop-checker"
+    ]
+  },
+  {
+    "id": "bubble-nest",
+    "term": "Bubble nest",
+    "definition": "A floating raft of mucus-coated bubbles that bettas and many gouramis build to hold their eggs. A male betta may build one without a female, and it does not prove that the water is good.",
+    "related": [
+      "labyrinth-fish",
+      "egg-layer"
+    ]
+  },
+  {
+    "id": "buffer",
+    "term": "Buffer",
+    "definition": "Anything dissolved in water that resists a change in pH, mostly carbonates in fresh water. Bottled buffers exist too, but altering pH without managing KH often leads to swings.",
+    "related": [
+      "kh",
+      "alkalinity",
+      "ph",
+      "ph-crash"
+    ]
+  },
+  {
+    "id": "bulb-plant",
+    "term": "Bulb plant",
+    "definition": "A plant that grows from a bulb or tuber, such as many Aponogeton and tiger lotus. Do not bury the bulb completely, and expect some kinds to rest for part of the year.",
+    "related": [
+      "root-feeder",
+      "crown"
+    ]
+  },
+  {
+    "id": "camallanus",
+    "term": "Camallanus worm",
+    "definition": "A gut parasite seen as thin red threads sticking out of the vent of a fish. It needs a specific dewormer such as levamisole or fenbendazole; many general worm products do not clear it.",
+    "related": [
+      "medication",
+      "livebearer",
+      "quarantine"
+    ]
+  },
+  {
+    "id": "canister-filter",
+    "term": "Canister filter",
+    "definition": "A sealed filter that sits below the tank and connects by hoses. It holds a lot of media and hides equipment, but it costs more and takes longer to clean.",
+    "related": [
+      "hang-on-back-filter",
+      "spray-bar",
+      "lily-pipe",
+      "filter-media"
+    ]
+  },
+  {
+    "id": "captive-bred",
+    "term": "Captive-bred",
+    "definition": "Raised by breeders or farms. Captive-bred fish usually accept prepared food and a wider range of water, but still need quarantine.",
+    "related": [
+      "wild-caught",
+      "quarantine"
+    ]
+  },
+  {
+    "id": "caridina",
+    "term": "Caridina",
+    "definition": "A genus of shrimp that includes crystal and bee shrimp, which want soft, slightly acidic water, and the tougher Amano shrimp.",
+    "related": [
+      "neocaridina",
+      "soft-water",
+      "active-substrate",
+      "remineralisation"
+    ]
+  },
+  {
+    "id": "carnivore",
+    "term": "Carnivore",
+    "definition": "An animal that eats mostly other animals. In a tank, any fish small enough to fit in its mouth is at risk.",
+    "related": [
+      "omnivore",
+      "herbivore",
+      "live-food"
+    ]
+  },
+  {
+    "id": "carpet-plant",
+    "term": "Carpet plant",
+    "definition": "A low plant that spreads to cover the foreground. Most need strong light and do far better with CO2.",
+    "related": [
+      "foreground",
+      "co2-injection",
+      "dry-start-method",
+      "runner"
+    ]
+  },
+  {
+    "id": "cation-exchange-capacity",
+    "term": "Cation exchange capacity (CEC)",
+    "definition": "How well a substrate can hold nutrients such as ammonium, potassium and calcium and pass them to plant roots. Soils and clays have a high value, while sand and gravel have almost none.",
+    "related": [
+      "active-substrate",
+      "substrate",
+      "root-feeder"
+    ]
+  },
+  {
+    "id": "ceramic-media",
+    "term": "Ceramic media",
+    "definition": "Porous rings, balls or blocks with a large surface for microbes to live on. Do not replace it on a schedule; a gentle rinse in old tank water is enough.",
+    "related": [
+      "biological-filtration",
+      "filter-media",
+      "beneficial-bacteria"
+    ]
+  },
+  {
+    "id": "check-valve",
+    "term": "Check valve",
+    "definition": "A one-way valve in air or CO2 tubing. It stops tank water from siphoning back into the pump or regulator when the power goes off.",
+    "related": [
+      "air-pump",
+      "co2-injection",
+      "siphon"
+    ]
+  },
+  {
+    "id": "chelate",
+    "term": "Chelate",
+    "definition": "A molecule that holds a metal such as iron in a dissolved form plants can take up. The common types differ in the pH range where they stay stable.",
+    "related": [
+      "iron",
+      "micronutrients",
+      "ph"
+    ]
+  },
+  {
+    "id": "chemical-filtration",
+    "term": "Chemical filtration",
+    "definition": "Using a material that removes dissolved substances from the water, such as activated carbon or zeolite. It is optional for most tanks and stops working once the material is full.",
+    "related": [
+      "activated-carbon",
+      "zeolite",
+      "filter-media"
+    ]
+  },
+  {
+    "id": "chiller",
+    "term": "Chiller",
+    "definition": "A refrigeration unit that cools tank water. It is used for cool-water species or in hot climates, where a fan across the surface may be the cheaper answer.",
+    "related": [
+      "heater",
+      "evaporation",
+      "cool-water-fish"
+    ]
+  },
+  {
+    "id": "chloramine",
+    "term": "Chloramine",
+    "definition": "A longer-lasting disinfectant made from chlorine and ammonia. It does not leave water that has merely stood overnight, and treating it releases ammonia, so choose a conditioner that is labelled for chloramine.",
+    "related": [
+      "chlorine",
+      "dechlorinator",
+      "ammonia-binder",
+      "ammonia"
+    ]
+  },
+  {
+    "id": "chlorine",
+    "term": "Chlorine",
+    "definition": "A disinfectant added to many tap water supplies. Even traces damage fish gills and can kill filter microbes, so treat tap water with a dechlorinator before it goes in the tank.",
+    "related": [
+      "chloramine",
+      "dechlorinator",
+      "water-change"
+    ]
+  },
+  {
+    "id": "chlorosis",
+    "term": "Chlorosis",
+    "definition": "Yellowing of leaves because they lack chlorophyll. Yellow new leaves often point to iron, and yellow old leaves often point to nitrogen or magnesium.",
+    "related": [
+      "nutrient-deficiency",
+      "iron",
+      "necrosis"
+    ]
+  },
+  {
+    "id": "clamped-fins",
+    "term": "Clamped fins",
+    "definition": "Fins held tight against the body instead of open. It is a general sign that a fish feels unwell or stressed, so test the water first.",
+    "related": [
+      "stress",
+      "water-parameters",
+      "velvet"
+    ]
+  },
+  {
+    "id": "diffuser",
+    "term": "CO2 diffuser",
+    "definition": "A ceramic or mesh part that breaks CO2 into a fine mist so more of it dissolves. Clean it when the bubbles grow large or uneven.",
+    "related": [
+      "co2-injection",
+      "co2-reactor"
+    ]
+  },
+  {
+    "id": "co2-injection",
+    "term": "CO2 injection",
+    "definition": "Adding carbon dioxide gas to the water so plants grow faster. Too much suffocates fish, so raise it slowly over days and watch for gasping.",
+    "related": [
+      "drop-checker",
+      "co2-regulator",
+      "high-tech-tank",
+      "gasping",
+      "diffuser"
+    ]
+  },
+  {
+    "id": "co2-reactor",
+    "term": "CO2 reactor",
+    "definition": "A chamber on the filter line that churns CO2 into the water until it dissolves. It leaves no mist in the tank and suits larger setups.",
+    "related": [
+      "diffuser",
+      "canister-filter",
+      "co2-injection"
+    ]
+  },
+  {
+    "id": "co2-regulator",
+    "term": "CO2 regulator",
+    "definition": "The valve assembly that lowers the high pressure in a CO2 cylinder to a safe, steady flow. A model with a needle valve lets you make fine adjustments.",
+    "related": [
+      "solenoid-valve",
+      "bubble-counter",
+      "end-of-tank-dump",
+      "co2-injection"
+    ]
+  },
+  {
+    "id": "colour-strain",
+    "term": "Colour strain",
+    "definition": "A form of a species bred for a certain colour, pattern or fin shape. Care is mostly the same, though extreme body or fin shapes can bring health problems.",
+    "related": [
+      "selective-breeding",
+      "hybrid",
+      "neocaridina"
+    ]
+  },
+  {
+    "id": "colour-temperature",
+    "term": "Colour temperature",
+    "definition": "How warm or cool white light looks, given in kelvin. Lower numbers look yellow and higher numbers look blue; plants grow under a wide range, so it is largely a matter of taste.",
+    "related": [
+      "cri",
+      "lumens",
+      "par"
+    ]
+  },
+  {
+    "id": "columnaris",
+    "term": "Columnaris",
+    "definition": "A bacterial infection that makes pale patches, frayed fins or a cotton-like growth, often around the mouth and back. It is easily mistaken for fungus, moves fast in warm water and needs an antibacterial treatment.",
+    "related": [
+      "fungus",
+      "fin-rot",
+      "medication",
+      "secondary-infection"
+    ]
+  },
+  {
+    "id": "community-tank",
+    "term": "Community tank",
+    "definition": "A tank that holds several peaceful species with similar needs for water, temperature and space.",
+    "related": [
+      "species-only-tank",
+      "temperament",
+      "stocking-level"
+    ]
+  },
+  {
+    "id": "concave-layout",
+    "term": "Concave layout",
+    "definition": "A composition with high sides and a low, open middle, like a valley.",
+    "related": [
+      "island-layout",
+      "triangular-layout",
+      "negative-space"
+    ]
+  },
+  {
+    "id": "conditioning",
+    "term": "Conditioning",
+    "definition": "Feeding adults rich and varied food for a week or more before breeding so they produce healthy eggs.",
+    "related": [
+      "live-food",
+      "spawning-trigger"
+    ]
+  },
+  {
+    "id": "conductivity",
+    "term": "Conductivity",
+    "definition": "How easily water carries an electric current, which rises as more salts dissolve in it. It is given in microsiemens per centimetre, and meters multiply it by roughly 0.5 to 0.7 to estimate TDS.",
+    "related": [
+      "tds",
+      "salinity",
+      "remineralisation"
+    ]
+  },
+  {
+    "id": "conspecific",
+    "term": "Conspecific",
+    "definition": "A member of the same species. Some fish need conspecifics for company, while others attack them on sight.",
+    "related": [
+      "shoaling-fish",
+      "territorial-fish",
+      "species-only-tank"
+    ]
+  },
+  {
+    "id": "cool-water-fish",
+    "term": "Cool-water fish",
+    "definition": "Fish that do best below normal tropical temperatures, such as goldfish and white cloud mountain minnows. Constant tropical heat can shorten their lives.",
+    "related": [
+      "chiller",
+      "heater",
+      "dissolved-oxygen"
+    ]
+  },
+  {
+    "id": "copepods",
+    "term": "Copepods",
+    "definition": "Tiny crustaceans that look like jerking white dots on the glass or in the water. Most are harmless and make good food for small fish.",
+    "related": [
+      "seed-shrimp",
+      "fry",
+      "live-food"
+    ]
+  },
+  {
+    "id": "copper",
+    "term": "Copper",
+    "definition": "A metal used in some fish medicines and algae treatments, and one that can leach from household pipes. Small amounts kill shrimp and snails, and it is more dangerous to fish in water with low alkalinity.",
+    "related": [
+      "algaecide",
+      "alkalinity",
+      "velvet",
+      "medication"
+    ]
+  },
+  {
+    "id": "cri",
+    "term": "CRI (colour rendering index)",
+    "definition": "A score up to 100 for how natural colours look under a lamp. A higher score shows fish and red plants more accurately but does not mean better plant growth.",
+    "related": [
+      "colour-temperature",
+      "lumens"
+    ]
+  },
+  {
+    "id": "crown",
+    "term": "Crown",
+    "definition": "The point where the leaves of a rosette plant meet its roots. Burying it is a common reason for new plants to rot.",
+    "related": [
+      "rosette-plant",
+      "rhizome",
+      "melt"
+    ]
+  },
+  {
+    "id": "crypt-melt",
+    "term": "Crypt melt",
+    "definition": "The sudden loss of leaves that Cryptocoryne plants often show after planting or a change in water or light. The roots usually survive and send up new leaves within a few weeks.",
+    "related": [
+      "melt",
+      "root-feeder",
+      "rosette-plant"
+    ]
+  },
+  {
+    "id": "culling",
+    "term": "Culling",
+    "definition": "Removing animals from a breeding group to keep a line healthy or true to type. It does not have to mean killing, since they can be kept in another tank.",
+    "related": [
+      "selective-breeding",
+      "colour-strain"
+    ]
+  },
+  {
+    "id": "cyanobacteria",
+    "term": "Cyanobacteria (blue-green algae, BGA)",
+    "definition": "Bacteria that photosynthesise and form slimy, smelly sheets that peel off in one piece. Some kinds make toxins, so remove it by hand and correct waste, poor flow and nutrient imbalance.",
+    "related": [
+      "algae",
+      "blackout",
+      "dead-spot"
+    ]
+  },
+  {
+    "id": "cycling",
+    "term": "Cycling",
+    "definition": "Growing enough nitrifying microbes in a new filter to process the waste of the animals you plan to keep. It often takes three to eight weeks, and it is finished when a test dose of ammonia is gone within a day and nitrite also reads zero.",
+    "related": [
+      "fishless-cycling",
+      "fish-in-cycling",
+      "nitrogen-cycle",
+      "seeding",
+      "new-tank-syndrome"
+    ]
+  },
+  {
+    "id": "dead-spot",
+    "term": "Dead spot",
+    "definition": "An area where water barely moves, so waste settles and plants may struggle. Moving the filter outlet or some decor usually fixes it.",
+    "related": [
+      "flow-rate",
+      "powerhead",
+      "detritus"
+    ]
+  },
+  {
+    "id": "dechlorinator",
+    "term": "Dechlorinator (water conditioner)",
+    "definition": "A liquid or powder that neutralises chlorine in tap water, and in most products chloramine as well. Dose it at every water change according to the label.",
+    "related": [
+      "chlorine",
+      "chloramine",
+      "ammonia-binder",
+      "water-change"
+    ]
+  },
+  {
+    "id": "degree-of-hardness",
+    "term": "Degree of hardness (dGH, dKH)",
+    "definition": "The unit used for GH and KH on most aquarium test kits. One degree equals about 17.8 ppm measured as calcium carbonate.",
+    "related": [
+      "gh",
+      "kh",
+      "ppm"
+    ]
+  },
+  {
+    "id": "deionised-water",
+    "term": "Deionised (DI) water",
+    "definition": "Water that has passed through resins which swap its dissolved minerals for pure water. An RODI unit uses this step after reverse osmosis, and the result needs minerals added before use.",
+    "related": [
+      "reverse-osmosis",
+      "remineralisation",
+      "tds"
+    ]
+  },
+  {
+    "id": "denitrification",
+    "term": "Denitrification",
+    "definition": "A process in which bacteria living where there is almost no oxygen turn nitrate into nitrogen gas. It happens a little in deep substrate, but rarely enough to replace water changes.",
+    "related": [
+      "nitrate",
+      "anaerobic-zone",
+      "water-change"
+    ]
+  },
+  {
+    "id": "detritivore",
+    "term": "Detritivore",
+    "definition": "An animal that feeds on decaying matter and the microbes in it, such as many shrimp and snails. It helps tidy the tank but still needs feeding and does not replace maintenance.",
+    "related": [
+      "detritus",
+      "biofilm",
+      "neocaridina",
+      "filter-feeder"
+    ]
+  },
+  {
+    "id": "detritus",
+    "term": "Detritus",
+    "definition": "Loose waste made of droppings, uneaten food and decaying plant matter. Some feeds shrimp and microbes, but thick piles use oxygen and add to nitrate.",
+    "related": [
+      "mulm",
+      "gravel-vacuum",
+      "detritivore",
+      "detritus-worms"
+    ]
+  },
+  {
+    "id": "detritus-worms",
+    "term": "Detritus worms",
+    "definition": "Thin, wriggling worms, white to reddish, that live in the substrate and eat waste. They are harmless, and large numbers mean there is too much food or dirt.",
+    "related": [
+      "planaria",
+      "detritus",
+      "gravel-vacuum",
+      "overfeeding"
+    ]
+  },
+  {
+    "id": "diapause",
+    "term": "Diapause",
+    "definition": "A natural pause in the growth of an egg or embryo that lets it wait out harsh conditions. Annual killifish eggs may need weeks or months of it in damp peat before they hatch.",
+    "related": [
+      "annual-killifish",
+      "egg-layer"
+    ]
+  },
+  {
+    "id": "diatoms",
+    "term": "Diatoms (brown algae)",
+    "definition": "A brown, dusty film that wipes off easily and is common in tanks a few weeks old. It normally fades as the tank matures.",
+    "related": [
+      "silicate",
+      "algae",
+      "algae-eater"
+    ]
+  },
+  {
+    "id": "dissolved-oxygen",
+    "term": "Dissolved oxygen",
+    "definition": "The oxygen gas held in the water that fish, shrimp and filter microbes breathe. Warm water holds less of it, and most fish do best above about 5 mg per litre.",
+    "related": [
+      "gas-exchange",
+      "gasping",
+      "surface-agitation",
+      "air-pump"
+    ]
+  },
+  {
+    "id": "dither-fish",
+    "term": "Dither fish",
+    "definition": "Calm, active fish that swim in open water and make shy species feel safe enough to come out.",
+    "related": [
+      "target-fish",
+      "shoaling-fish",
+      "stress"
+    ]
+  },
+  {
+    "id": "dragon-stone",
+    "term": "Dragon stone (ohko)",
+    "definition": "A light, clay-like rock full of holes that has little or no effect on water chemistry. Rinse the dirt out of the holes before use, and handle it gently because it breaks.",
+    "related": [
+      "hardscape",
+      "limestone",
+      "iwagumi"
+    ]
+  },
+  {
+    "id": "driftwood",
+    "term": "Driftwood",
+    "definition": "Wood that has been dried and cleaned so it is safe to keep underwater. Soak or boil it first to help it sink and reduce tannins, and expect a harmless white film in the early weeks.",
+    "related": [
+      "tannins",
+      "hardscape",
+      "biofilm",
+      "epiphyte"
+    ]
+  },
+  {
+    "id": "drip-acclimation",
+    "term": "Drip acclimation",
+    "definition": "Adding tank water to the transport water a few drops a second through a thin tube. It suits shrimp and snails, but many keepers avoid it for fish that travelled for many hours, because the pH can rise once the bag is open and make the ammonia inside more toxic.",
+    "related": [
+      "acclimation",
+      "osmotic-shock",
+      "ammonia",
+      "neocaridina"
+    ]
+  },
+  {
+    "id": "drip-loop",
+    "term": "Drip loop",
+    "definition": "A low bend in a power cable that lets water drip off before it reaches the socket. Every cable leaving an aquarium should have one.",
+    "related": [
+      "rcd"
+    ]
+  },
+  {
+    "id": "drop-checker",
+    "term": "Drop checker",
+    "definition": "A small glass bulb of indicator fluid that changes from blue to green to yellow as CO2 rises. With 4 dKH fluid, green is commonly read as about 30 ppm, but it lags by an hour or two and is only a rough guide.",
+    "related": [
+      "co2-injection",
+      "kh",
+      "bubble-counter"
+    ]
+  },
+  {
+    "id": "dropsy",
+    "term": "Dropsy",
+    "definition": "Swelling from fluid trapped in the body, which can make the scales stand out like a pine cone. It is a sign of serious internal trouble and not a disease in itself, and the outlook is often poor.",
+    "related": [
+      "osmoregulation",
+      "popeye",
+      "bloat",
+      "euthanasia"
+    ]
+  },
+  {
+    "id": "dry-start-method",
+    "term": "Dry start method (DSM)",
+    "definition": "Growing carpet plants in damp substrate under cling film for several weeks before you fill the tank. It lets roots take hold, but watch for mould and still cycle the filter before adding animals.",
+    "related": [
+      "carpet-plant",
+      "emersed",
+      "cycling"
+    ]
+  },
+  {
+    "id": "dutch-style",
+    "term": "Dutch style",
+    "definition": "A layout tradition from the Netherlands built on tidy groups of contrasting plants, often in rising terraces and with little or no hardscape. It needs frequent trimming.",
+    "related": [
+      "stem-plant",
+      "trimming",
+      "aquascaping",
+      "terracing"
+    ]
+  },
+  {
+    "id": "egg-layer",
+    "term": "Egg layer",
+    "definition": "A fish that releases eggs which develop outside the body of the female. Most aquarium fish reproduce this way.",
+    "related": [
+      "egg-scatterer",
+      "mouthbrooder",
+      "substrate-spawner",
+      "livebearer"
+    ]
+  },
+  {
+    "id": "egg-scatterer",
+    "term": "Egg scatterer",
+    "definition": "A fish that drops its eggs among plants or over the bottom and gives no care. Adults often eat the eggs, so breeders move them out after spawning.",
+    "related": [
+      "egg-layer",
+      "spawning-mop",
+      "fry"
+    ]
+  },
+  {
+    "id": "emergent-plant",
+    "term": "Emergent plant",
+    "definition": "A plant rooted underwater with leaves that rise above the surface. It can use carbon dioxide from the air, so it grows quickly and takes up a lot of waste.",
+    "related": [
+      "emersed",
+      "marginal-plant",
+      "riparium"
+    ]
+  },
+  {
+    "id": "emersed",
+    "term": "Emersed",
+    "definition": "Growing with leaves in the air and roots in water or wet soil. Many shop plants are farmed this way and drop those leaves after planting underwater.",
+    "related": [
+      "submersed",
+      "melt",
+      "marginal-plant",
+      "wabi-kusa"
+    ]
+  },
+  {
+    "id": "end-of-tank-dump",
+    "term": "End-of-tank dump",
+    "definition": "A surge of gas that some regulators release when a CO2 cylinder is almost empty. It can kill fish, and a dual-stage regulator or replacing the cylinder early lowers the risk.",
+    "related": [
+      "co2-regulator",
+      "co2-injection"
+    ]
+  },
+  {
+    "id": "epiphyte",
+    "term": "Epiphyte",
+    "definition": "A plant that grows on wood or rock and feeds from the water. Tie or glue it in place with thread or cyanoacrylate gel.",
+    "related": [
+      "rhizome",
+      "hardscape",
+      "moss",
+      "liquid-fertiliser"
+    ]
+  },
+  {
+    "id": "epsom-salt",
+    "term": "Epsom salt",
+    "definition": "Magnesium sulphate, which raises GH and supplies magnesium to plants. It is a different substance from aquarium salt, and the two are not interchangeable.",
+    "related": [
+      "gh",
+      "aquarium-salt",
+      "nutrient-deficiency"
+    ]
+  },
+  {
+    "id": "estimative-index",
+    "term": "Estimative index (EI)",
+    "definition": "A dosing method that supplies more nutrients than plants need and resets the water with a large weekly change, typically about half the tank. It suits bright tanks with CO2 and is too rich for most lightly planted ones.",
+    "related": [
+      "lean-dosing",
+      "high-tech-tank",
+      "water-change",
+      "liquid-fertiliser"
+    ]
+  },
+  {
+    "id": "euthanasia",
+    "term": "Euthanasia",
+    "definition": "Ending the life of an animal that cannot recover, in a way that spares it suffering. Ask a vet if you can; a measured clove oil overdose is a commonly advised method, while flushing or slow freezing is not humane.",
+    "related": [
+      "dropsy",
+      "fish-tuberculosis"
+    ]
+  },
+  {
+    "id": "evaporation",
+    "term": "Evaporation",
+    "definition": "Water leaving the surface as vapour, which cools the tank and lowers the water level. A lid slows it, while fans and warm dry rooms speed it up.",
+    "related": [
+      "topping-off",
+      "lid",
+      "chiller"
+    ]
+  },
+  {
+    "id": "exoskeleton",
+    "term": "Exoskeleton",
+    "definition": "The hard outer shell of shrimp, crabs and crayfish. A clear, empty shell in the tank is usually a normal moult and can be left for them to eat.",
+    "related": [
+      "moulting",
+      "gh",
+      "invertebrate"
+    ]
+  },
+  {
+    "id": "filter",
+    "term": "Filter",
+    "definition": "A device that moves tank water through material that traps dirt and houses helpful microbes. It must run day and night, because the microbes inside need a steady flow of oxygen.",
+    "related": [
+      "filter-media",
+      "biological-filtration",
+      "mechanical-filtration",
+      "turnover"
+    ]
+  },
+  {
+    "id": "filter-feeder",
+    "term": "Filter feeder",
+    "definition": "An animal that strains tiny food from the water, such as bamboo shrimp and freshwater clams. Many starve slowly in very clean tanks unless they are given fine food.",
+    "related": [
+      "flow-rate",
+      "biofilm"
+    ]
+  },
+  {
+    "id": "filter-floss",
+    "term": "Filter floss",
+    "definition": "Fine white fibre that catches tiny particles and clears hazy water. It clogs quickly, so rinse or replace it often.",
+    "related": [
+      "mechanical-filtration",
+      "filter-media"
+    ]
+  },
+  {
+    "id": "filter-media",
+    "term": "Filter media",
+    "definition": "The materials inside a filter, such as sponge, ceramic rings or floss. Rinse them in removed tank water rather than tap water, and never replace everything at once, or you lose the microbes.",
+    "related": [
+      "biological-filtration",
+      "filter-floss",
+      "ceramic-media",
+      "beneficial-bacteria"
+    ]
+  },
+  {
+    "id": "fin-nipping",
+    "term": "Fin nipping",
+    "definition": "Biting the fins of other fish. It is common in some barbs and tetras, worse in groups that are too small, and most harmful to slow or long-finned tankmates.",
+    "related": [
+      "shoaling-fish",
+      "fin-rot",
+      "temperament"
+    ]
+  },
+  {
+    "id": "fin-rot",
+    "term": "Fin rot",
+    "definition": "Fins that fray, redden or shorten because bacteria are eating into them. It usually follows poor water or injury, so test and change water first and add medicine if it keeps spreading.",
+    "related": [
+      "fin-nipping",
+      "secondary-infection",
+      "water-change",
+      "columnaris"
+    ]
+  },
+  {
+    "id": "fish-lice",
+    "term": "Fish lice",
+    "definition": "Flat, round crustacean parasites a few millimetres wide that crawl over the skin and feed through a sharp mouthpart. They arrive most often on pond fish and goldfish.",
+    "related": [
+      "anchor-worm",
+      "flashing",
+      "quarantine"
+    ]
+  },
+  {
+    "id": "fish-tuberculosis",
+    "term": "Fish tuberculosis (mycobacteriosis)",
+    "definition": "A slow bacterial disease that causes wasting, sores or a bent spine and has no dependable cure in home tanks. It can infect people through broken skin, so cover cuts, wear gloves and wash your hands.",
+    "related": [
+      "zoonosis",
+      "siphon",
+      "euthanasia"
+    ]
+  },
+  {
+    "id": "fish-in-cycling",
+    "term": "Fish-in cycling",
+    "definition": "Cycling a tank while fish already live in it. It puts them at risk, so it calls for very light stocking, small meals, daily tests and water changes whenever ammonia or nitrite appears.",
+    "related": [
+      "cycling",
+      "fishless-cycling",
+      "new-tank-syndrome",
+      "water-change"
+    ]
+  },
+  {
+    "id": "fishless-cycling",
+    "term": "Fishless cycling",
+    "definition": "Cycling a tank with a measured dose of bottled ammonia or another ammonia source and no animals in the water. It is the kinder method because nothing is exposed to ammonia or nitrite.",
+    "related": [
+      "cycling",
+      "fish-in-cycling",
+      "seeding",
+      "ammonia"
+    ]
+  },
+  {
+    "id": "flashing",
+    "term": "Flashing",
+    "definition": "A fish darting and rubbing itself against objects. An occasional rub is normal, but repeated flashing suggests parasites or irritating water.",
+    "related": [
+      "ich",
+      "flukes",
+      "velvet",
+      "ammonia"
+    ]
+  },
+  {
+    "id": "floating-plant",
+    "term": "Floating plant",
+    "definition": "A plant that drifts on the surface with its roots hanging in the water. It takes up waste quickly and calms shy fish, but it shades plants below and must not cover the whole surface.",
+    "related": [
+      "nutrient-export",
+      "gas-exchange",
+      "labyrinth-fish",
+      "allelopathy"
+    ]
+  },
+  {
+    "id": "flow-rate",
+    "term": "Flow rate",
+    "definition": "The volume of water a pump or filter moves, given in litres per hour. Match it to the animals, since bettas want calm water and hillstream fish want a strong current.",
+    "related": [
+      "turnover",
+      "head-height",
+      "powerhead"
+    ]
+  },
+  {
+    "id": "flukes",
+    "term": "Flukes",
+    "definition": "Tiny flatworms that cling to the skin or gills and cause scratching, extra mucus and fast breathing. Praziquantel is the usual medicine, and egg-laying kinds need repeat doses.",
+    "related": [
+      "flashing",
+      "gills",
+      "medication",
+      "quarantine",
+      "camallanus"
+    ]
+  },
+  {
+    "id": "focal-point",
+    "term": "Focal point",
+    "definition": "The spot in a layout that draws the eye first, such as a large stone or a red plant. One clear focal point usually looks better than several.",
+    "related": [
+      "rule-of-thirds",
+      "main-stone",
+      "negative-space"
+    ]
+  },
+  {
+    "id": "footprint",
+    "term": "Footprint",
+    "definition": "The length and width of the tank base. For most fish it matters more than height, since it sets swimming room, territory and surface area.",
+    "related": [
+      "gas-exchange",
+      "territorial-fish",
+      "aquarium-stand"
+    ]
+  },
+  {
+    "id": "foreground",
+    "term": "Foreground",
+    "definition": "The front of the tank, where the lowest plants and open sand go.",
+    "related": [
+      "midground",
+      "background",
+      "carpet-plant"
+    ]
+  },
+  {
+    "id": "frozen-food",
+    "term": "Frozen food",
+    "definition": "Small food animals such as bloodworms or brine shrimp sold in frozen cubes. Thaw and drain them first, and offer them alongside a good dry food.",
+    "related": [
+      "live-food",
+      "sinking-food",
+      "overfeeding"
+    ]
+  },
+  {
+    "id": "fry",
+    "term": "Fry",
+    "definition": "Newly hatched or newborn fish. They need tiny food several times a day and very clean water, and most adult fish will eat them.",
+    "related": [
+      "infusoria",
+      "baby-brine-shrimp",
+      "breeder-box",
+      "sponge-filter"
+    ]
+  },
+  {
+    "id": "fungus",
+    "term": "Fungus",
+    "definition": "White or grey fluffy growth that takes hold on wounds, dead tissue and infertile eggs. It rarely attacks healthy skin, so look for the injury or water problem behind it.",
+    "related": [
+      "columnaris",
+      "secondary-infection",
+      "slime-coat"
+    ]
+  },
+  {
+    "id": "gas-exchange",
+    "term": "Gas exchange",
+    "definition": "The movement of oxygen into the water and carbon dioxide out of it, almost all of it at the surface. A wide, moving surface does far more than a tall, still one.",
+    "related": [
+      "dissolved-oxygen",
+      "surface-agitation",
+      "surface-film",
+      "footprint"
+    ]
+  },
+  {
+    "id": "gas-supersaturation",
+    "term": "Gas supersaturation",
+    "definition": "Water holding more dissolved gas than it normally can, often from cold pressurised tap water or a pump sucking in air. In severe cases bubbles form in the fins, eyes and gills of fish, so aerate the water and fix the source.",
+    "related": [
+      "dissolved-oxygen",
+      "popeye",
+      "water-change"
+    ]
+  },
+  {
+    "id": "gasping",
+    "term": "Gasping (piping)",
+    "definition": "Fish hanging at the surface and breathing rapidly. It is an emergency sign of low oxygen, too much CO2, gill damage or toxins, so add aeration and test the water at once.",
+    "related": [
+      "dissolved-oxygen",
+      "nitrite-poisoning",
+      "co2-injection",
+      "gills"
+    ]
+  },
+  {
+    "id": "genus",
+    "term": "Genus",
+    "definition": "A group of closely related species, shown by the first word of a scientific name. In Betta splendens the genus is Betta.",
+    "related": [
+      "scientific-name",
+      "l-number"
+    ]
+  },
+  {
+    "id": "gh",
+    "term": "GH (general hardness)",
+    "definition": "A measure of dissolved minerals, mainly calcium and magnesium. Animals need them for bones, shells and body fluids, and each species suits a certain range.",
+    "related": [
+      "kh",
+      "hard-water",
+      "soft-water",
+      "degree-of-hardness",
+      "moulting"
+    ]
+  },
+  {
+    "id": "gills",
+    "term": "Gills",
+    "definition": "The organs behind the head where a fish takes in oxygen and releases carbon dioxide and most of its ammonia. Chlorine, ammonia and many parasites do their damage here first.",
+    "related": [
+      "dissolved-oxygen",
+      "ammonia-burn",
+      "gasping",
+      "operculum"
+    ]
+  },
+  {
+    "id": "gonopodium",
+    "term": "Gonopodium",
+    "definition": "The narrow, rod-shaped anal fin that male guppies, mollies and related livebearers use for mating. It is the easiest way to tell the sexes apart.",
+    "related": [
+      "livebearer",
+      "sexual-dimorphism"
+    ]
+  },
+  {
+    "id": "grain-size",
+    "term": "Grain size",
+    "definition": "The width of substrate particles in millimetres. Fine rounded sand suits bottom fish with barbels, while coarse gravel lets food fall out of reach and rot.",
+    "related": [
+      "substrate",
+      "barbels",
+      "gravel-vacuum"
+    ]
+  },
+  {
+    "id": "gravel-vacuum",
+    "term": "Gravel vacuum",
+    "definition": "A wide tube on a hose that lifts waste out of the substrate while it drains water. On sand, hold it just above the surface.",
+    "related": [
+      "siphon",
+      "water-change",
+      "detritus",
+      "substrate"
+    ]
+  },
+  {
+    "id": "gravid-spot",
+    "term": "Gravid spot",
+    "definition": "A dark patch near the anal fin of many female livebearers that often grows larger and darker as the young develop.",
+    "related": [
+      "livebearer",
+      "gonopodium",
+      "fry"
+    ]
+  },
+  {
+    "id": "green-spot-algae",
+    "term": "Green spot algae (GSA)",
+    "definition": "Hard green dots on glass and slow-growing leaves. They are often linked to strong light and low phosphate, and a blade removes them from glass.",
+    "related": [
+      "algae",
+      "phosphate",
+      "algae-scraper",
+      "light-intensity"
+    ]
+  },
+  {
+    "id": "green-water",
+    "term": "Green water",
+    "definition": "Single-celled algae floating in such numbers that the water looks like pea soup. A UV steriliser or a blackout clears it more reliably than water changes alone.",
+    "related": [
+      "uv-steriliser",
+      "blackout",
+      "algae",
+      "bacterial-bloom"
+    ]
+  },
+  {
+    "id": "hair-algae",
+    "term": "Hair algae",
+    "definition": "Soft green threads that tangle through plants and moss. Remove it by hand or with a toothbrush, then shorten the light and check CO2 and nutrients.",
+    "related": [
+      "algae",
+      "photoperiod",
+      "algae-eater"
+    ]
+  },
+  {
+    "id": "hang-on-back-filter",
+    "term": "Hang-on-back filter (HOB)",
+    "definition": "A filter that clips to the rim, draws water up a tube and returns it as a small waterfall. It is cheap and easy to service, though it needs a gap in the lid.",
+    "related": [
+      "canister-filter",
+      "internal-filter",
+      "pre-filter",
+      "filter"
+    ]
+  },
+  {
+    "id": "hard-water",
+    "term": "Hard water",
+    "definition": "Water rich in calcium and magnesium, often with a high pH as well. It suits most livebearers, African rift lake cichlids and snails.",
+    "related": [
+      "gh",
+      "soft-water",
+      "livebearer",
+      "limestone"
+    ]
+  },
+  {
+    "id": "hardscape",
+    "term": "Hardscape",
+    "definition": "The rock, wood and other solid items in a layout. Place it before planting, and rest heavy rock on the base or on a protective sheet rather than on loose sand.",
+    "related": [
+      "driftwood",
+      "aquascaping",
+      "focal-point",
+      "epiphyte",
+      "lava-rock"
+    ]
+  },
+  {
+    "id": "head-height",
+    "term": "Head height",
+    "definition": "The vertical distance a pump has to lift water. The higher the lift, the less water arrives, and at the maximum head the flow stops.",
+    "related": [
+      "flow-rate",
+      "sump",
+      "canister-filter"
+    ]
+  },
+  {
+    "id": "heater",
+    "term": "Heater",
+    "definition": "A device that warms the water and holds it at a set temperature. About 1 watt per litre is a common starting point in a heated room, with more needed for cold rooms or very small tanks.",
+    "related": [
+      "thermostat",
+      "heater-controller",
+      "thermometer",
+      "chiller"
+    ]
+  },
+  {
+    "id": "heater-controller",
+    "term": "Heater controller",
+    "definition": "An external unit with its own temperature probe that cuts power to the heater if the water gets too hot. It protects against a heater that sticks on.",
+    "related": [
+      "heater",
+      "thermostat"
+    ]
+  },
+  {
+    "id": "herbivore",
+    "term": "Herbivore",
+    "definition": "An animal that eats mostly plants and algae. Herbivorous fish need fibre and vegetable foods, and a rich, meaty diet can make them ill.",
+    "related": [
+      "omnivore",
+      "carnivore",
+      "aufwuchs"
+    ]
+  },
+  {
+    "id": "heterotrophic-bacteria",
+    "term": "Heterotrophic bacteria",
+    "definition": "Bacteria that feed on organic waste such as leftover food and dead leaves. They multiply quickly, use oxygen and release ammonia as they break waste down.",
+    "related": [
+      "bacterial-bloom",
+      "detritus",
+      "dissolved-oxygen"
+    ]
+  },
+  {
+    "id": "hiding-place",
+    "term": "Hiding place",
+    "definition": "Plants, caves, wood or leaves where an animal can get out of sight. Fish with enough cover are less stressed and often show themselves more.",
+    "related": [
+      "stress",
+      "territorial-fish",
+      "hardscape"
+    ]
+  },
+  {
+    "id": "high-tech-tank",
+    "term": "High-tech tank",
+    "definition": "A planted tank with strong light, added CO2 and regular fertiliser. Growth is fast, but so is the pace of trimming and the speed at which mistakes show.",
+    "related": [
+      "low-tech-tank",
+      "co2-injection",
+      "estimative-index"
+    ]
+  },
+  {
+    "id": "hole-in-the-head",
+    "term": "Hole in the head",
+    "definition": "Pits or open sores on the head and along the lateral line, seen mostly in cichlids such as oscars and discus. Gut parasites, poor diet and poor water have all been linked to it.",
+    "related": [
+      "lateral-line",
+      "medication",
+      "nitrate"
+    ]
+  },
+  {
+    "id": "hospital-tank",
+    "term": "Hospital tank",
+    "definition": "A bare, easily cleaned tank used to treat sick fish away from the display. It protects plants, invertebrates and filter microbes from medicine.",
+    "related": [
+      "quarantine-tank",
+      "medication",
+      "sponge-filter"
+    ]
+  },
+  {
+    "id": "humic-substances",
+    "term": "Humic substances",
+    "definition": "Brown, complex compounds left over when leaves and wood break down. They give blackwater rivers their colour and occur naturally around many soft-water fish.",
+    "related": [
+      "tannins",
+      "blackwater",
+      "botanicals"
+    ]
+  },
+  {
+    "id": "hybrid",
+    "term": "Hybrid",
+    "definition": "The offspring of two different species. Some are sold on purpose, others appear by accident when related species share a tank, and neither should be passed on as a pure species.",
+    "related": [
+      "colour-strain",
+      "scientific-name"
+    ]
+  },
+  {
+    "id": "hydra",
+    "term": "Hydra",
+    "definition": "A tiny relative of jellyfish with a thin stalk and stinging tentacles, usually seen on glass or plants. It can catch newborn shrimp and fry but does not harm larger animals.",
+    "related": [
+      "planaria",
+      "fry",
+      "baby-brine-shrimp"
+    ]
+  },
+  {
+    "id": "hydrogen-sulphide",
+    "term": "Hydrogen sulphide",
+    "definition": "A very toxic gas with a rotten egg smell, made by bacteria in substrate that has no oxygen. If you smell it, move the fish or increase aeration and change water before you disturb the area further.",
+    "related": [
+      "anaerobic-zone",
+      "substrate",
+      "detritus"
+    ]
+  },
+  {
+    "id": "hydrometer",
+    "term": "Hydrometer",
+    "definition": "A cheap tool that floats to show specific gravity. Many are made for marine tanks and read poorly at low brackish levels.",
+    "related": [
+      "specific-gravity",
+      "refractometer",
+      "brackish-water"
+    ]
+  },
+  {
+    "id": "ich",
+    "term": "Ich (white spot)",
+    "definition": "A common parasite that shows as white grains, like salt, on the skin and fins. Medicine only kills the free-swimming stage, so treatment has to continue after the spots disappear.",
+    "related": [
+      "velvet",
+      "flashing",
+      "quarantine",
+      "medication"
+    ]
+  },
+  {
+    "id": "impeller",
+    "term": "Impeller",
+    "definition": "The spinning magnetic rotor that moves water in a pump or filter. Grit, snails or slime on it are common causes of rattling or weak flow.",
+    "related": [
+      "filter",
+      "powerhead"
+    ]
+  },
+  {
+    "id": "inch-per-gallon-rule",
+    "term": "Inch-per-gallon rule",
+    "definition": "An old guide that allows one inch of fish per US gallon, about 2.5 centimetres per 3.8 litres. It ignores body mass, activity and temperament, so do not rely on it for anything beyond small, slim fish.",
+    "related": [
+      "stocking-level",
+      "bioload",
+      "adult-size"
+    ]
+  },
+  {
+    "id": "catappa-leaf",
+    "term": "Indian almond leaf (catappa)",
+    "definition": "A dried tropical leaf that releases tannins and gives shrimp a surface to graze. Many betta keepers use it, though proof of its health benefits in home tanks is limited.",
+    "related": [
+      "botanicals",
+      "tannins",
+      "blackwater"
+    ]
+  },
+  {
+    "id": "inert-substrate",
+    "term": "Inert substrate",
+    "definition": "Material that does not change the water or feed plants, such as quartz sand or plain gravel. It lasts for years, and rooted plants in it need root tabs.",
+    "related": [
+      "active-substrate",
+      "root-tab",
+      "substrate"
+    ]
+  },
+  {
+    "id": "infusoria",
+    "term": "Infusoria",
+    "definition": "Microscopic organisms used as the first food for fry too small to eat anything else.",
+    "related": [
+      "fry",
+      "baby-brine-shrimp"
+    ]
+  },
+  {
+    "id": "internal-filter",
+    "term": "Internal filter",
+    "definition": "A compact pump and media box that sits inside the tank. It is simple and leak-free, but it takes up swimming space and usually holds less media.",
+    "related": [
+      "hang-on-back-filter",
+      "canister-filter",
+      "filter"
+    ]
+  },
+  {
+    "id": "invasive-species",
+    "term": "Invasive species",
+    "definition": "A species released outside its native range that spreads and does harm there. Never release aquarium animals, plants or water outdoors, and check local law, because some species are banned.",
+    "related": [
+      "biosecurity",
+      "scientific-name",
+      "pest-snail"
+    ]
+  },
+  {
+    "id": "invertebrate",
+    "term": "Invertebrate",
+    "definition": "An animal without a backbone, such as a shrimp, snail, crab or clam. Many fish medicines are lethal to them, copper above all.",
+    "related": [
+      "neocaridina",
+      "copper",
+      "moulting",
+      "medication"
+    ]
+  },
+  {
+    "id": "iron",
+    "term": "Iron",
+    "definition": "A trace nutrient plants need to make chlorophyll. When it is short, new leaves come out pale or yellow while the veins stay darker.",
+    "related": [
+      "micronutrients",
+      "chelate",
+      "chlorosis"
+    ]
+  },
+  {
+    "id": "island-layout",
+    "term": "Island layout",
+    "definition": "A composition with the main mass near the middle and open space on both sides.",
+    "related": [
+      "triangular-layout",
+      "concave-layout",
+      "negative-space"
+    ]
+  },
+  {
+    "id": "iwagumi",
+    "term": "Iwagumi",
+    "definition": "A Japanese style of layout built around a few carefully placed stones and low carpet plants. It looks simple but is hard for beginners, because few plants are present to compete with algae.",
+    "related": [
+      "main-stone",
+      "carpet-plant",
+      "nature-aquarium",
+      "aquascaping"
+    ]
+  },
+  {
+    "id": "jumper",
+    "term": "Jumper",
+    "definition": "A species known for leaping out of the water. Keep it under a tight lid with no gaps around hoses and cables.",
+    "related": [
+      "lid",
+      "rimless-tank"
+    ]
+  },
+  {
+    "id": "jungle-style",
+    "term": "Jungle style",
+    "definition": "A dense, loosely arranged layout where plants grow large and overlap. It hides equipment, needs less trimming and gives shy fish plenty of cover.",
+    "related": [
+      "low-tech-tank",
+      "aquascaping",
+      "floating-plant"
+    ]
+  },
+  {
+    "id": "kh",
+    "term": "KH (carbonate hardness)",
+    "definition": "A measure of the carbonates and bicarbonates in water, used by aquarists as a stand-in for alkalinity. Low KH lets pH move easily, while higher KH holds it steady, usually on the alkaline side.",
+    "related": [
+      "alkalinity",
+      "gh",
+      "ph-crash",
+      "degree-of-hardness"
+    ]
+  },
+  {
+    "id": "l-number",
+    "term": "L-number",
+    "definition": "A code such as L046 given to armoured suckermouth catfish in the trade, often before science has named them. The German magazine DATZ began the system in 1988.",
+    "related": [
+      "scientific-name",
+      "genus"
+    ]
+  },
+  {
+    "id": "labyrinth-fish",
+    "term": "Labyrinth fish",
+    "definition": "Fish such as bettas and gouramis that have an extra organ for breathing air from the surface. They need open access to the surface and warm, humid air above it.",
+    "related": [
+      "air-breathing-fish",
+      "bubble-nest",
+      "lid"
+    ]
+  },
+  {
+    "id": "lateral-line",
+    "term": "Lateral line",
+    "definition": "A row of sense organs along each side of a fish that detects movement and pressure in the water.",
+    "related": [
+      "swim-bladder",
+      "hole-in-the-head"
+    ]
+  },
+  {
+    "id": "lava-rock",
+    "term": "Lava rock",
+    "definition": "A light, porous volcanic rock that does not normally change the water. Microbes and epiphytes hold on to it well, but its rough edges can injure delicate fish.",
+    "related": [
+      "hardscape",
+      "epiphyte",
+      "ceramic-media"
+    ]
+  },
+  {
+    "id": "lean-dosing",
+    "term": "Lean dosing",
+    "definition": "Keeping nutrients in the water low and relying more on a rich substrate. It can bring out red colours in some plants, but leaves less margin before a shortage shows.",
+    "related": [
+      "estimative-index",
+      "active-substrate",
+      "nutrient-deficiency"
+    ]
+  },
+  {
+    "id": "levelling-mat",
+    "term": "Levelling mat",
+    "definition": "A thin foam sheet that goes under a rimless tank to even out small bumps. Do not use one under a tank with a raised plastic frame unless the maker says so.",
+    "related": [
+      "aquarium-stand",
+      "rimless-tank"
+    ]
+  },
+  {
+    "id": "lid",
+    "term": "Lid",
+    "definition": "A cover that keeps fish in, slows evaporation and holds in heat. Many species jump, so an open top is a real risk for them.",
+    "related": [
+      "jumper",
+      "evaporation",
+      "rimless-tank"
+    ]
+  },
+  {
+    "id": "light-intensity",
+    "term": "Light intensity",
+    "definition": "How strong the light is where a plant is growing. More light speeds growth but also raises the need for CO2 and nutrients, and algae benefits if those fall short.",
+    "related": [
+      "par",
+      "photoperiod",
+      "limiting-factor",
+      "algae"
+    ]
+  },
+  {
+    "id": "lily-pipe",
+    "term": "Lily pipe",
+    "definition": "A clear glass or acrylic filter outlet with a flared, flower-like end. It gives a broad, gentle flow and is less visible in a planted tank.",
+    "related": [
+      "spray-bar",
+      "canister-filter",
+      "aquascaping"
+    ]
+  },
+  {
+    "id": "limestone",
+    "term": "Limestone",
+    "definition": "Rock made mostly of calcium carbonate, which slowly raises hardness and pH. Seiryu-type stones often act the same way, so they suit hard-water fish better than soft-water ones.",
+    "related": [
+      "hard-water",
+      "vinegar-test",
+      "gh",
+      "kh",
+      "dragon-stone"
+    ]
+  },
+  {
+    "id": "limiting-factor",
+    "term": "Limiting factor",
+    "definition": "The one resource, such as light, CO2 or a nutrient, that is holding back plant growth. Adding more of anything else will not help until you fix it.",
+    "related": [
+      "light-intensity",
+      "co2-injection",
+      "nutrient-deficiency"
+    ]
+  },
+  {
+    "id": "liquid-carbon",
+    "term": "Liquid carbon",
+    "definition": "Bottled products sold as a carbon source for plants, often made with glutaraldehyde or a related compound. They do not replace CO2 gas, and although they can suppress algae, too much harms animals, Vallisneria and some mosses.",
+    "related": [
+      "co2-injection",
+      "algaecide",
+      "algae"
+    ]
+  },
+  {
+    "id": "liquid-fertiliser",
+    "term": "Liquid fertiliser",
+    "definition": "Dissolved plant nutrients dosed into the water. Some bottles hold only trace elements, so check whether yours also contains nitrogen, phosphorus and potassium.",
+    "related": [
+      "root-tab",
+      "npk",
+      "micronutrients",
+      "estimative-index"
+    ]
+  },
+  {
+    "id": "liquid-test-kit",
+    "term": "Liquid test kit",
+    "definition": "A set of bottled chemicals that change colour to show the level of one substance in a water sample. Follow the shaking and waiting times closely, since skipping them is a common cause of wrong results.",
+    "related": [
+      "test-strip",
+      "water-parameters",
+      "ammonia",
+      "nitrate"
+    ]
+  },
+  {
+    "id": "live-food",
+    "term": "Live food",
+    "definition": "Food animals offered alive, such as daphnia or blackworms. It encourages natural hunting, but wild-collected food can bring in parasites.",
+    "related": [
+      "frozen-food",
+      "baby-brine-shrimp",
+      "conditioning",
+      "biosecurity"
+    ]
+  },
+  {
+    "id": "livebearer",
+    "term": "Livebearer",
+    "definition": "A fish that gives birth to free-swimming young instead of laying eggs, such as guppies, platies and mollies. Females can store sperm and keep having young for months without a male present.",
+    "related": [
+      "gonopodium",
+      "gravid-spot",
+      "fry",
+      "egg-layer"
+    ]
+  },
+  {
+    "id": "low-iron-glass",
+    "term": "Low-iron glass",
+    "definition": "Extra clear glass without the green tint of ordinary glass. It shows colours better, but it costs more and is often said to scratch more easily.",
+    "related": [
+      "rimless-tank",
+      "algae-scraper"
+    ]
+  },
+  {
+    "id": "low-tech-tank",
+    "term": "Low-tech tank",
+    "definition": "A planted tank with modest light and no added CO2. It grows slowly, costs less and suits hardy plants such as Anubias, Java fern and many Cryptocoryne.",
+    "related": [
+      "high-tech-tank",
+      "epiphyte",
+      "walstad-method"
+    ]
+  },
+  {
+    "id": "lumens",
+    "term": "Lumens",
+    "definition": "A measure of how bright a lamp looks to human eyes. Lumens per litre is a rough guide for planted tanks, but PAR tells you more about what plants receive.",
+    "related": [
+      "par",
+      "colour-temperature",
+      "light-intensity"
+    ]
+  },
+  {
+    "id": "macronutrients",
+    "term": "Macronutrients",
+    "definition": "The nutrients plants use in larger amounts, mainly nitrogen, phosphorus and potassium, plus calcium, magnesium and sulphur. Fish waste supplies some, but seldom enough potassium.",
+    "related": [
+      "npk",
+      "micronutrients",
+      "nutrient-deficiency"
+    ]
+  },
+  {
+    "id": "main-stone",
+    "term": "Main stone (oyaishi)",
+    "definition": "The largest and most striking stone in an iwagumi layout. It is usually set off centre and tilted as if shaped by a current.",
+    "related": [
+      "iwagumi",
+      "focal-point",
+      "rule-of-thirds"
+    ]
+  },
+  {
+    "id": "malaysian-trumpet-snail",
+    "term": "Malaysian trumpet snail (MTS)",
+    "definition": "A cone-shaped snail that burrows through the substrate by day and gives birth to live young. It helps keep sand loose and does no harm in the tank, but numbers climb fast when there is spare food.",
+    "related": [
+      "pest-snail",
+      "anaerobic-zone",
+      "overfeeding"
+    ]
+  },
+  {
+    "id": "marginal-plant",
+    "term": "Marginal plant",
+    "definition": "A plant from wet banks and shallow edges. Many are sold as aquarium plants, but some rot if kept fully underwater for long, so check before you buy.",
+    "related": [
+      "emersed",
+      "emergent-plant",
+      "paludarium"
+    ]
+  },
+  {
+    "id": "marine-salt",
+    "term": "Marine salt mix",
+    "definition": "A blend that recreates seawater, including calcium, magnesium and carbonates as well as sodium chloride. It is the right salt for brackish tanks.",
+    "related": [
+      "brackish-water",
+      "aquarium-salt",
+      "salinity"
+    ]
+  },
+  {
+    "id": "matten-filter",
+    "term": "Mattenfilter",
+    "definition": "A filter made from a sheet of foam that walls off one end or corner of the tank, with a pump or air lift behind it. It is gentle, slow to clog and popular with breeders.",
+    "related": [
+      "sponge-filter",
+      "fry",
+      "biological-filtration"
+    ]
+  },
+  {
+    "id": "mechanical-filtration",
+    "term": "Mechanical filtration",
+    "definition": "Trapping solid particles in sponge or floss. The dirt stays in the water system until you clean the material.",
+    "related": [
+      "filter-floss",
+      "biological-filtration",
+      "filter-media"
+    ]
+  },
+  {
+    "id": "medication",
+    "term": "Medication",
+    "definition": "A product used to treat disease in fish. Match it to the problem, measure the real water volume, take out activated carbon, add aeration and check that it is safe for plants and invertebrates.",
+    "related": [
+      "activated-carbon",
+      "hospital-tank",
+      "copper",
+      "invertebrate",
+      "antibiotic"
+    ]
+  },
+  {
+    "id": "melt",
+    "term": "Melt",
+    "definition": "Leaves turning soft and see-through and falling apart after a plant is moved or its conditions change. If the roots or rhizome are firm, leave it in place and new leaves usually follow.",
+    "related": [
+      "crypt-melt",
+      "emersed",
+      "rhizome"
+    ]
+  },
+  {
+    "id": "micronutrients",
+    "term": "Micronutrients (trace elements)",
+    "definition": "Nutrients plants need in tiny amounts, such as iron, manganese, zinc and boron. Overdosing can harm shrimp and plants, so follow the label.",
+    "related": [
+      "iron",
+      "macronutrients",
+      "chelate"
+    ]
+  },
+  {
+    "id": "midground",
+    "term": "Midground",
+    "definition": "The middle zone of the tank, used for medium plants, rocks and wood that link the front to the back.",
+    "related": [
+      "foreground",
+      "background",
+      "hardscape"
+    ]
+  },
+  {
+    "id": "moulting",
+    "term": "Moulting",
+    "definition": "The shedding of the outer shell by shrimp, crabs and crayfish so they can grow. The new shell is soft for a while, so they hide, and they need enough minerals to finish the process.",
+    "related": [
+      "gh",
+      "white-ring-of-death",
+      "exoskeleton",
+      "berried"
+    ]
+  },
+  {
+    "id": "mouthbrooder",
+    "term": "Mouthbrooder",
+    "definition": "A fish that carries its eggs, and often its young, in its mouth for protection. The carrying parent may not eat for weeks, so leave it undisturbed.",
+    "related": [
+      "egg-layer",
+      "fry",
+      "conditioning"
+    ]
+  },
+  {
+    "id": "mulm",
+    "term": "Mulm",
+    "definition": "The soft brown sediment that settles on the substrate and in the filter, made of broken-down detritus and microbes. A thin layer is normal and feeds plant roots.",
+    "related": [
+      "detritus",
+      "gravel-vacuum",
+      "substrate"
+    ]
+  },
+  {
+    "id": "nano-tank",
+    "term": "Nano tank",
+    "definition": "A very small aquarium, often under about 40 litres. It costs less to fill but is less forgiving, because temperature and water quality change faster in a small volume.",
+    "related": [
+      "bioload",
+      "water-parameters",
+      "neocaridina"
+    ]
+  },
+  {
+    "id": "nature-aquarium",
+    "term": "Nature aquarium",
+    "definition": "A style made popular by Takashi Amano that suggests natural landscapes with wood, stone and dense planting.",
+    "related": [
+      "iwagumi",
+      "aquascaping",
+      "dutch-style",
+      "driftwood"
+    ]
+  },
+  {
+    "id": "necrosis",
+    "term": "Necrosis",
+    "definition": "Dead tissue, seen on plants as brown or black patches and holes. Damaged leaves do not heal, so judge a fix by the new growth.",
+    "related": [
+      "chlorosis",
+      "nutrient-deficiency",
+      "melt"
+    ]
+  },
+  {
+    "id": "negative-space",
+    "term": "Negative space",
+    "definition": "An area left open on purpose, such as bare sand. It makes the planted parts stand out and gives fish room to swim.",
+    "related": [
+      "focal-point",
+      "concave-layout",
+      "foreground"
+    ]
+  },
+  {
+    "id": "neocaridina",
+    "term": "Neocaridina",
+    "definition": "A genus of small, hardy shrimp that includes the cherry shrimp and its many colours. They accept ordinary tap water better than most Caridina shrimp.",
+    "related": [
+      "caridina",
+      "colour-strain",
+      "moulting",
+      "biofilm"
+    ]
+  },
+  {
+    "id": "new-tank-syndrome",
+    "term": "New tank syndrome",
+    "definition": "Illness and deaths caused by ammonia and nitrite building up in a tank that was stocked before its filter was cycled. It usually strikes in the first few weeks.",
+    "related": [
+      "cycling",
+      "ammonia",
+      "nitrite",
+      "fishless-cycling"
+    ]
+  },
+  {
+    "id": "nitrate",
+    "term": "Nitrate",
+    "definition": "The end product of the nitrogen cycle in most filters, and far less toxic than ammonia or nitrite. It builds up over time and is lowered by water changes and growing plants; staying under about 20 ppm is a cautious target.",
+    "related": [
+      "nitrogen-cycle",
+      "water-change",
+      "nutrient-export",
+      "denitrification"
+    ]
+  },
+  {
+    "id": "nitrification",
+    "term": "Nitrification",
+    "definition": "The oxygen-using process in which microbes convert ammonia to nitrite and nitrite to nitrate. It also uses up alkalinity, which is why pH can drift down in a tank that rarely gets fresh water.",
+    "related": [
+      "nitrogen-cycle",
+      "beneficial-bacteria",
+      "alkalinity",
+      "dissolved-oxygen"
+    ]
+  },
+  {
+    "id": "nitrite",
+    "term": "Nitrite",
+    "definition": "The substance bacteria make from ammonia in the middle step of the nitrogen cycle. It stops fish blood from carrying oxygen properly, so the safe target is zero.",
+    "related": [
+      "nitrogen-cycle",
+      "nitrite-poisoning",
+      "nitrate",
+      "cycling"
+    ]
+  },
+  {
+    "id": "nitrite-poisoning",
+    "term": "Nitrite poisoning (brown blood disease)",
+    "definition": "Suffocation caused by nitrite changing the blood so that it cannot carry oxygen; the gills may look brown. Change water and add aeration, and note that chloride from salt slows further uptake in species that tolerate it.",
+    "related": [
+      "nitrite",
+      "gasping",
+      "aquarium-salt",
+      "water-change"
+    ]
+  },
+  {
+    "id": "nitrogen-cycle",
+    "term": "Nitrogen cycle",
+    "definition": "The chain in which microbes turn toxic ammonia into nitrite and then into much safer nitrate. Every aquarium depends on it to keep animals alive.",
+    "related": [
+      "nitrification",
+      "ammonia",
+      "nitrite",
+      "nitrate",
+      "cycling"
+    ]
+  },
+  {
+    "id": "nocturnal",
+    "term": "Nocturnal",
+    "definition": "Active mainly at night. Feed nocturnal fish after the lights go out so they are not outcompeted.",
+    "related": [
+      "bottom-dweller",
+      "sinking-food"
+    ]
+  },
+  {
+    "id": "node",
+    "term": "Node",
+    "definition": "The point on a stem where leaves and roots grow. Cut just above a node, and bury at least one or two when you plant a cutting.",
+    "related": [
+      "stem-plant",
+      "trimming",
+      "propagation"
+    ]
+  },
+  {
+    "id": "npk",
+    "term": "NPK",
+    "definition": "Shorthand for nitrogen, phosphorus and potassium, the three main nutrients in plant fertiliser. In the tank they are usually measured as nitrate, phosphate and potassium.",
+    "related": [
+      "macronutrients",
+      "nitrate",
+      "phosphate",
+      "potassium"
+    ]
+  },
+  {
+    "id": "nutrient-deficiency",
+    "term": "Nutrient deficiency",
+    "definition": "Poor growth caused by too little of one or more nutrients. Signs on old leaves suggest nutrients the plant can move, such as nitrogen and potassium, and signs on new leaves suggest ones it cannot, such as iron.",
+    "related": [
+      "chlorosis",
+      "potassium",
+      "iron",
+      "limiting-factor"
+    ]
+  },
+  {
+    "id": "nutrient-export",
+    "term": "Nutrient export",
+    "definition": "Taking nutrients out of the tank for good, by changing water or by trimming and discarding plants. Leaving cuttings to rot puts the nutrients straight back.",
+    "related": [
+      "water-change",
+      "nitrate",
+      "floating-plant",
+      "trimming"
+    ]
+  },
+  {
+    "id": "old-tank-syndrome",
+    "term": "Old tank syndrome",
+    "definition": "A slow decline in a tank that gets too few water changes: the KH runs out, the pH falls and waste builds up. Residents adapt slowly, but new fish may die, and a sudden large correction can harm the old ones.",
+    "related": [
+      "kh",
+      "ph-crash",
+      "water-change",
+      "alkalinity"
+    ]
+  },
+  {
+    "id": "omnivore",
+    "term": "Omnivore",
+    "definition": "An animal that eats both plant and animal foods. Most community fish are omnivores and do well on a varied diet.",
+    "related": [
+      "herbivore",
+      "carnivore"
+    ]
+  },
+  {
+    "id": "operculum",
+    "term": "Operculum",
+    "definition": "The bony cover over the gills of a fish. In many snails the same word means the hard door that closes the shell.",
+    "related": [
+      "gills",
+      "malaysian-trumpet-snail"
+    ]
+  },
+  {
+    "id": "osmoregulation",
+    "term": "Osmoregulation",
+    "definition": "The constant work a fish does to keep the right balance of salt and water in its body. Freshwater fish take in water all the time and must pump it back out, which is harder when they are stressed or injured.",
+    "related": [
+      "osmotic-shock",
+      "dropsy",
+      "aquarium-salt",
+      "gh"
+    ]
+  },
+  {
+    "id": "osmotic-shock",
+    "term": "Osmotic shock",
+    "definition": "Harm caused when an animal moves too quickly between waters with very different mineral or salt content. Shrimp and snails are especially sensitive, and slow acclimation prevents it.",
+    "related": [
+      "drip-acclimation",
+      "osmoregulation",
+      "tds",
+      "acclimation"
+    ]
+  },
+  {
+    "id": "overfeeding",
+    "term": "Overfeeding",
+    "definition": "Giving more food than the animals finish, usually within a minute or two for most fish. It is among the most common causes of cloudy water, ammonia and algae.",
+    "related": [
+      "ammonia",
+      "bacterial-bloom",
+      "detritus",
+      "pest-snail",
+      "auto-feeder"
+    ]
+  },
+  {
+    "id": "overstocking",
+    "term": "Overstocking",
+    "definition": "Keeping more or larger animals than the tank can support. Rising nitrate, aggression, gasping and frequent illness are common signs.",
+    "related": [
+      "stocking-level",
+      "bioload",
+      "stress",
+      "gasping"
+    ]
+  },
+  {
+    "id": "paludarium",
+    "term": "Paludarium",
+    "definition": "A display that combines water with land, so aquatic and land plants and animals can share it.",
+    "related": [
+      "riparium",
+      "marginal-plant",
+      "lid"
+    ]
+  },
+  {
+    "id": "par",
+    "term": "PAR",
+    "definition": "The light plants can use for photosynthesis, between 400 and 700 nanometres. Meters report how much reaches a spot, and it falls as water gets deeper.",
+    "related": [
+      "lumens",
+      "photoperiod",
+      "light-intensity",
+      "photosynthesis"
+    ]
+  },
+  {
+    "id": "pearling",
+    "term": "Pearling",
+    "definition": "Streams or beads of oxygen bubbles on plant leaves. It happens when plants make oxygen faster than the water can absorb it, and also for a while after a water change.",
+    "related": [
+      "photosynthesis",
+      "dissolved-oxygen",
+      "co2-injection"
+    ]
+  },
+  {
+    "id": "pest-snail",
+    "term": "Pest snail",
+    "definition": "A small snail, often a bladder or ramshorn snail, that arrives on plants and multiplies when food is plentiful. It does little harm, and feeding less is the best long-term control.",
+    "related": [
+      "overfeeding",
+      "malaysian-trumpet-snail",
+      "tissue-culture"
+    ]
+  },
+  {
+    "id": "ph",
+    "term": "pH",
+    "definition": "A scale showing how acidic or alkaline water is, where 7 is neutral. Each whole step is a tenfold change, and a steady pH that suits your species matters more than chasing an exact number.",
+    "related": [
+      "kh",
+      "buffer",
+      "ph-swing",
+      "acclimation"
+    ]
+  },
+  {
+    "id": "ph-crash",
+    "term": "pH crash",
+    "definition": "A sudden drop in pH that happens when the water has run out of KH to absorb acids. It stresses fish and slows the filter microbes, so ammonia often rises with it.",
+    "related": [
+      "kh",
+      "old-tank-syndrome",
+      "buffer",
+      "alkalinity"
+    ]
+  },
+  {
+    "id": "ph-swing",
+    "term": "pH swing",
+    "definition": "A rise and fall in pH, often over a single day. Plants and algae push it up in the light by taking in carbon dioxide, and it drops at night when they release it again.",
+    "related": [
+      "ph",
+      "photosynthesis",
+      "respiration",
+      "kh"
+    ]
+  },
+  {
+    "id": "phosphate",
+    "term": "Phosphate",
+    "definition": "A form of phosphorus that plants need and that enters the tank through food, tap water and fertiliser. It is not harmful to fish at normal aquarium levels, and algae problems usually have more causes than phosphate alone.",
+    "related": [
+      "macronutrients",
+      "algae",
+      "green-spot-algae",
+      "overfeeding"
+    ]
+  },
+  {
+    "id": "photoperiod",
+    "term": "Photoperiod",
+    "definition": "The number of hours the light is on each day. Six to eight hours suits most planted tanks, and new tanks do well at the shorter end.",
+    "related": [
+      "light-intensity",
+      "algae",
+      "timer"
+    ]
+  },
+  {
+    "id": "photosynthesis",
+    "term": "Photosynthesis",
+    "definition": "The process in which plants use light, carbon dioxide and water to make sugars and release oxygen. It stops in the dark.",
+    "related": [
+      "respiration",
+      "par",
+      "pearling",
+      "dissolved-oxygen"
+    ]
+  },
+  {
+    "id": "planaria",
+    "term": "Planaria",
+    "definition": "Flatworms with a triangular head that glide smoothly over the glass. Some prey on young or weak shrimp, and several of the usual treatments are dangerous to snails.",
+    "related": [
+      "detritus-worms",
+      "hydra",
+      "overfeeding",
+      "neocaridina"
+    ]
+  },
+  {
+    "id": "plantlet",
+    "term": "Plantlet",
+    "definition": "A small new plant that forms on a leaf, stem or runner of its parent. Detach it once it has its own roots.",
+    "related": [
+      "runner",
+      "propagation",
+      "rhizome"
+    ]
+  },
+  {
+    "id": "popeye",
+    "term": "Popeye",
+    "definition": "One or both eyes bulging out of the head. One eye often means an injury, while both suggest infection, poor water or another problem inside the body.",
+    "related": [
+      "dropsy",
+      "gas-supersaturation",
+      "secondary-infection"
+    ]
+  },
+  {
+    "id": "potassium",
+    "term": "Potassium",
+    "definition": "A main plant nutrient that is often short in planted tanks because fish food adds little. Small holes and yellow edges on older leaves are the typical signs.",
+    "related": [
+      "macronutrients",
+      "nutrient-deficiency",
+      "npk"
+    ]
+  },
+  {
+    "id": "powerhead",
+    "term": "Powerhead",
+    "definition": "A small submersible pump used to add flow or drive other equipment. Choose one with a guarded intake if you keep shrimp or small fish.",
+    "related": [
+      "flow-rate",
+      "dead-spot",
+      "pre-filter",
+      "impeller"
+    ]
+  },
+  {
+    "id": "ppm",
+    "term": "ppm (parts per million)",
+    "definition": "A unit for very small amounts dissolved in water. In fresh water 1 ppm is effectively the same as 1 milligram per litre.",
+    "related": [
+      "degree-of-hardness",
+      "tds",
+      "liquid-test-kit"
+    ]
+  },
+  {
+    "id": "pre-filter",
+    "term": "Pre-filter",
+    "definition": "A sponge or mesh fitted over the filter intake. It keeps shrimp and fry from being sucked in and catches dirt before it reaches the main media.",
+    "related": [
+      "filter",
+      "fry",
+      "mechanical-filtration"
+    ]
+  },
+  {
+    "id": "propagation",
+    "term": "Propagation",
+    "definition": "Making more plants from the ones you have by cutting stems, splitting rhizomes or separating runners.",
+    "related": [
+      "stem-plant",
+      "rhizome",
+      "runner",
+      "plantlet"
+    ]
+  },
+  {
+    "id": "quarantine",
+    "term": "Quarantine",
+    "definition": "Keeping new animals apart from your main tank so that any illness shows before it can spread. Four weeks or more is a sensible length, and the count restarts if you add another animal.",
+    "related": [
+      "quarantine-tank",
+      "biosecurity",
+      "acclimation",
+      "ich"
+    ]
+  },
+  {
+    "id": "quarantine-tank",
+    "term": "Quarantine tank",
+    "definition": "A separate, simple tank where new animals are watched before they join the main one. Four weeks or more gives most problems time to show.",
+    "related": [
+      "quarantine",
+      "hospital-tank",
+      "sponge-filter"
+    ]
+  },
+  {
+    "id": "rcd",
+    "term": "RCD or GFCI",
+    "definition": "A safety device that cuts the power within a fraction of a second if current leaks, for example through water or a person. Run all aquarium equipment through one, and unplug it before you put your hands in the tank.",
+    "related": [
+      "drip-loop",
+      "heater"
+    ]
+  },
+  {
+    "id": "refractometer",
+    "term": "Refractometer",
+    "definition": "A handheld tool that measures salinity from how a drop of water bends light. It is more accurate than most hydrometers if you calibrate it regularly.",
+    "related": [
+      "hydrometer",
+      "salinity",
+      "specific-gravity"
+    ]
+  },
+  {
+    "id": "remineralisation",
+    "term": "Remineralisation",
+    "definition": "Adding measured minerals to very pure water to reach a chosen GH and KH. Shrimp keepers use it to get the same water every time.",
+    "related": [
+      "reverse-osmosis",
+      "gh",
+      "kh",
+      "tds"
+    ]
+  },
+  {
+    "id": "respiration",
+    "term": "Respiration",
+    "definition": "The use of oxygen and release of carbon dioxide by all living things, plants included. At night plants only respire, so oxygen in a crowded planted tank is lowest just before dawn.",
+    "related": [
+      "photosynthesis",
+      "dissolved-oxygen",
+      "ph-swing"
+    ]
+  },
+  {
+    "id": "reverse-osmosis",
+    "term": "Reverse osmosis (RO) water",
+    "definition": "Water pushed through a fine membrane that removes nearly all dissolved minerals and pollutants. It must be blended with tap water or remineralised, because pure RO water lacks the minerals animals need.",
+    "related": [
+      "remineralisation",
+      "deionised-water",
+      "soft-water",
+      "tds"
+    ]
+  },
+  {
+    "id": "rhizome",
+    "term": "Rhizome",
+    "definition": "A thick horizontal stem that sends out leaves and roots, as in Anubias and Java fern. Attach it to wood or rock, because it tends to rot if buried.",
+    "related": [
+      "epiphyte",
+      "crown",
+      "propagation"
+    ]
+  },
+  {
+    "id": "rimless-tank",
+    "term": "Rimless tank",
+    "definition": "A tank without a plastic frame around the top, popular for aquascaping. It usually needs a mat beneath it, and jumping fish need a separate cover.",
+    "related": [
+      "levelling-mat",
+      "low-iron-glass",
+      "lid"
+    ]
+  },
+  {
+    "id": "riparium",
+    "term": "Riparium",
+    "definition": "A tank set up like a river bank, with plants rooted at or above the waterline along the back and open water in front.",
+    "related": [
+      "paludarium",
+      "emergent-plant",
+      "marginal-plant"
+    ]
+  },
+  {
+    "id": "root-feeder",
+    "term": "Root feeder",
+    "definition": "A plant that takes many of its nutrients through its roots. It grows best in rich substrate or with root tabs.",
+    "related": [
+      "root-tab",
+      "active-substrate",
+      "rosette-plant"
+    ]
+  },
+  {
+    "id": "root-tab",
+    "term": "Root tab",
+    "definition": "A slow-release fertiliser tablet pushed into the substrate near heavy root feeders such as swords and Cryptocoryne. It is most useful in plain gravel or sand and is replaced every few months.",
+    "related": [
+      "root-feeder",
+      "inert-substrate",
+      "liquid-fertiliser"
+    ]
+  },
+  {
+    "id": "rosette-plant",
+    "term": "Rosette plant",
+    "definition": "A plant whose leaves all grow from one central crown, such as a sword or Cryptocoryne. Keep the crown just above the substrate so it does not rot.",
+    "related": [
+      "crown",
+      "root-feeder",
+      "runner",
+      "bulb-plant"
+    ]
+  },
+  {
+    "id": "rule-of-thirds",
+    "term": "Rule of thirds",
+    "definition": "A guide that places the main feature about a third of the way in from one side instead of in the centre. It is a simple stand-in for the golden ratio.",
+    "related": [
+      "focal-point",
+      "aquascaping"
+    ]
+  },
+  {
+    "id": "runner",
+    "term": "Runner",
+    "definition": "A side shoot that creeps along or under the substrate and forms new plants. Vallisneria and dwarf sagittaria spread this way.",
+    "related": [
+      "plantlet",
+      "propagation",
+      "carpet-plant"
+    ]
+  },
+  {
+    "id": "saddle",
+    "term": "Saddle",
+    "definition": "The patch of developing eggs seen behind the head of a female shrimp before she lays them. It means she is maturing, not that the eggs are fertilised.",
+    "related": [
+      "berried",
+      "neocaridina"
+    ]
+  },
+  {
+    "id": "salinity",
+    "term": "Salinity",
+    "definition": "The amount of salt dissolved in water, usually given in parts per thousand. Fresh water is close to zero and the sea is about 35.",
+    "related": [
+      "brackish-water",
+      "specific-gravity",
+      "conductivity"
+    ]
+  },
+  {
+    "id": "salt-bath",
+    "term": "Salt bath",
+    "definition": "A short, timed soak in salt water, done in a separate container, to treat some parasites and wounds. Strength and time depend on the species, so follow veterinary directions and end it if the fish rolls over.",
+    "related": [
+      "aquarium-salt",
+      "medication",
+      "scaleless-fish",
+      "hospital-tank"
+    ]
+  },
+  {
+    "id": "scaleless-fish",
+    "term": "Scaleless fish",
+    "definition": "Fish with bare skin or very small scales, such as many catfish and loaches. They can be more sensitive to salt and some medicines, so check the label for a reduced dose or ask a vet.",
+    "related": [
+      "slime-coat",
+      "medication",
+      "aquarium-salt"
+    ]
+  },
+  {
+    "id": "schooling-fish",
+    "term": "Schooling fish",
+    "definition": "Fish that swim in the same direction in a coordinated way, usually when alert or on the move. Shops often use the word for any fish that lives in groups.",
+    "related": [
+      "shoaling-fish",
+      "conspecific"
+    ]
+  },
+  {
+    "id": "scientific-name",
+    "term": "Scientific name",
+    "definition": "The two-part Latin name of a species: the genus followed by the species. Use it when you check care needs, because one common name can cover several very different fish.",
+    "related": [
+      "genus",
+      "l-number",
+      "conspecific"
+    ]
+  },
+  {
+    "id": "secondary-infection",
+    "term": "Secondary infection",
+    "definition": "An infection by bacteria or fungus that takes hold because something else, such as a wound or parasite, came first. Treat the original cause as well, or it will return.",
+    "related": [
+      "fungus",
+      "fin-rot",
+      "stress"
+    ]
+  },
+  {
+    "id": "seed-shrimp",
+    "term": "Seed shrimp (ostracods)",
+    "definition": "Tiny, bean-shaped crustaceans with a hinged shell that scoot over surfaces. They eat algae and waste and do no harm.",
+    "related": [
+      "copepods",
+      "detritus",
+      "pest-snail"
+    ]
+  },
+  {
+    "id": "seeding",
+    "term": "Seeding",
+    "definition": "Moving used filter media or other established material into a new tank to bring its microbes along. It can shorten cycling a lot, but only take material from a healthy tank because it can also carry disease.",
+    "related": [
+      "cycling",
+      "filter-media",
+      "beneficial-bacteria",
+      "biosecurity"
+    ]
+  },
+  {
+    "id": "selective-breeding",
+    "term": "Selective breeding",
+    "definition": "Choosing which animals breed in order to strengthen a trait such as colour. Close inbreeding over many generations can weaken a line.",
+    "related": [
+      "colour-strain",
+      "hybrid",
+      "culling"
+    ]
+  },
+  {
+    "id": "semi-aggressive",
+    "term": "Semi-aggressive",
+    "definition": "Describes fish that may chase, nip or defend space but can live with well-chosen tankmates. They need more room and cover than peaceful fish.",
+    "related": [
+      "temperament",
+      "territorial-fish",
+      "fin-nipping"
+    ]
+  },
+  {
+    "id": "sexual-dimorphism",
+    "term": "Sexual dimorphism",
+    "definition": "Visible differences between males and females, such as size, colour or fin shape. In many species it appears only in adults.",
+    "related": [
+      "gonopodium",
+      "gravid-spot"
+    ]
+  },
+  {
+    "id": "shoaling-fish",
+    "term": "Shoaling fish",
+    "definition": "Fish that stay together for safety and company without always swimming in step. Most need at least six of their own kind, and larger groups are usually calmer.",
+    "related": [
+      "schooling-fish",
+      "conspecific",
+      "stress"
+    ]
+  },
+  {
+    "id": "silicate",
+    "term": "Silicate",
+    "definition": "A dissolved form of silica found in many tap waters. Diatoms use it to build their hard shells, which is one reason brown film is common in new tanks.",
+    "related": [
+      "diatoms",
+      "source-water"
+    ]
+  },
+  {
+    "id": "sinking-food",
+    "term": "Sinking food",
+    "definition": "Pellets or wafers that drop to the bottom for catfish, loaches and shrimp. Bottom fish cannot live on what the others leave behind.",
+    "related": [
+      "bottom-dweller",
+      "nocturnal",
+      "overfeeding"
+    ]
+  },
+  {
+    "id": "siphon",
+    "term": "Siphon",
+    "definition": "A hose that moves water downhill by gravity once it has been started. Use a bulb or tap adapter to start it rather than your mouth, because tank water carries germs.",
+    "related": [
+      "gravel-vacuum",
+      "water-change",
+      "fish-tuberculosis"
+    ]
+  },
+  {
+    "id": "slime-coat",
+    "term": "Slime coat",
+    "definition": "The layer of mucus on the skin that protects a fish from infection and helps it control its salt balance. Rough handling, poor water and parasites damage it.",
+    "related": [
+      "osmoregulation",
+      "stress",
+      "scaleless-fish"
+    ]
+  },
+  {
+    "id": "soft-water",
+    "term": "Soft water",
+    "definition": "Water with few dissolved minerals, often slightly acidic. Many fish from South American and Southeast Asian forest streams come from soft water, though farm-bred fish often accept moderate hardness.",
+    "related": [
+      "gh",
+      "hard-water",
+      "blackwater",
+      "reverse-osmosis"
+    ]
+  },
+  {
+    "id": "solenoid-valve",
+    "term": "Solenoid valve",
+    "definition": "An electric valve that opens and closes the CO2 supply. On a timer it can start the gas an hour or two before the lights and stop it before they go out.",
+    "related": [
+      "co2-regulator",
+      "timer",
+      "photoperiod"
+    ]
+  },
+  {
+    "id": "source-water",
+    "term": "Source water",
+    "definition": "The water you fill the tank with, whether from a tap, a well or an RO unit. Test it first, because its hardness, pH and nitrate decide which animals are easy for you to keep.",
+    "related": [
+      "gh",
+      "kh",
+      "chlorine",
+      "water-parameters"
+    ]
+  },
+  {
+    "id": "spawning-mop",
+    "term": "Spawning mop",
+    "definition": "A bundle of synthetic yarn that gives fish a place to lay eggs. You can lift it out and move the eggs to safety.",
+    "related": [
+      "egg-scatterer",
+      "egg-layer"
+    ]
+  },
+  {
+    "id": "spawning-trigger",
+    "term": "Spawning trigger",
+    "definition": "A change that tells fish it is time to breed, such as a cooler water change that copies seasonal rain.",
+    "related": [
+      "conditioning",
+      "egg-layer",
+      "water-change"
+    ]
+  },
+  {
+    "id": "species-only-tank",
+    "term": "Species-only tank",
+    "definition": "A tank kept for a single species, usually because it is aggressive, delicate, or best seen without competition.",
+    "related": [
+      "community-tank",
+      "biotope",
+      "temperament"
+    ]
+  },
+  {
+    "id": "specific-gravity",
+    "term": "Specific gravity",
+    "definition": "The density of water compared with pure water, used as a quick way to track salinity. Pure water reads 1.000 and seawater about 1.026.",
+    "related": [
+      "salinity",
+      "hydrometer",
+      "refractometer",
+      "brackish-water"
+    ]
+  },
+  {
+    "id": "sponge-filter",
+    "term": "Sponge filter",
+    "definition": "A block of foam that draws water through itself, usually powered by an air pump. Its gentle flow and safe intake suit shrimp, fry and hospital tanks.",
+    "related": [
+      "air-pump",
+      "hospital-tank",
+      "fry",
+      "biological-filtration",
+      "matten-filter"
+    ]
+  },
+  {
+    "id": "spray-bar",
+    "term": "Spray bar",
+    "definition": "A tube with a row of holes that spreads the filter return along the tank. It softens the current and can be angled to ripple the surface.",
+    "related": [
+      "surface-agitation",
+      "lily-pipe",
+      "canister-filter"
+    ]
+  },
+  {
+    "id": "staghorn-algae",
+    "term": "Staghorn algae",
+    "definition": "A grey, branching red alga that looks like tiny antlers. It tends to show up where CO2 is short or waste has built up.",
+    "related": [
+      "black-beard-algae",
+      "algae",
+      "co2-injection"
+    ]
+  },
+  {
+    "id": "stem-plant",
+    "term": "Stem plant",
+    "definition": "A plant that grows upward on a stem with leaves at intervals. Most grow fast, and you can replant the cut tops to make new plants.",
+    "related": [
+      "node",
+      "trimming",
+      "background",
+      "propagation"
+    ]
+  },
+  {
+    "id": "stocking-level",
+    "term": "Stocking level",
+    "definition": "How full a tank is once waste, swimming space, behaviour and adult size are all considered. A strong filter can handle more waste, but it cannot create more room.",
+    "related": [
+      "bioload",
+      "inch-per-gallon-rule",
+      "footprint",
+      "overstocking"
+    ]
+  },
+  {
+    "id": "stress",
+    "term": "Stress",
+    "definition": "The response of an animal to bad water, bullying, crowding or sudden change. Long-lasting stress weakens its defences, and disease often follows.",
+    "related": [
+      "hiding-place",
+      "clamped-fins",
+      "quarantine",
+      "overstocking"
+    ]
+  },
+  {
+    "id": "stunting",
+    "term": "Stunting",
+    "definition": "Growth held back by poor water, poor diet or lack of space. A stunted fish is not a healthy small fish, and it often has a deformed body and a shorter life.",
+    "related": [
+      "adult-size",
+      "overstocking",
+      "water-change"
+    ]
+  },
+  {
+    "id": "submersed",
+    "term": "Submersed",
+    "definition": "Growing fully underwater. Submersed leaves are often thinner and softer than the leaves the same plant makes in air.",
+    "related": [
+      "emersed",
+      "melt"
+    ]
+  },
+  {
+    "id": "substrate",
+    "term": "Substrate",
+    "definition": "The material on the bottom of the tank, such as sand, gravel or aquasoil. It anchors plants, houses microbes and should suit any animal that digs or sifts.",
+    "related": [
+      "inert-substrate",
+      "active-substrate",
+      "grain-size",
+      "substrate-cap"
+    ]
+  },
+  {
+    "id": "substrate-cap",
+    "term": "Substrate cap",
+    "definition": "A layer of sand or fine gravel laid over soil to hold it down and keep the water clear. About 2 to 4 centimetres is usual.",
+    "related": [
+      "walstad-method",
+      "substrate",
+      "anaerobic-zone"
+    ]
+  },
+  {
+    "id": "substrate-spawner",
+    "term": "Substrate spawner",
+    "definition": "A fish that lays its eggs on a surface such as rock, wood, a leaf or a cave wall and often guards them. Many cichlids do this and grow aggressive while guarding.",
+    "related": [
+      "egg-layer",
+      "territorial-fish",
+      "spawning-trigger"
+    ]
+  },
+  {
+    "id": "sump",
+    "term": "Sump",
+    "definition": "A second tank, usually in the cabinet, that holds filter media and equipment while water overflows down to it and is pumped back up. It adds water volume and needs careful planning for power cuts.",
+    "related": [
+      "filter",
+      "check-valve",
+      "turnover"
+    ]
+  },
+  {
+    "id": "surface-agitation",
+    "term": "Surface agitation",
+    "definition": "Ripples or movement at the water surface made by a filter outlet, air stone or pump. It brings in oxygen and breaks up surface film, but it also lets some added CO2 escape.",
+    "related": [
+      "gas-exchange",
+      "spray-bar",
+      "air-stone",
+      "co2-injection"
+    ]
+  },
+  {
+    "id": "surface-film",
+    "term": "Surface film",
+    "definition": "An oily or cloudy skin on the water made of proteins, fats and bacteria. More surface movement, less food or a surface skimmer will usually clear it.",
+    "related": [
+      "surface-skimmer",
+      "surface-agitation",
+      "overfeeding",
+      "biofilm"
+    ]
+  },
+  {
+    "id": "surface-skimmer",
+    "term": "Surface skimmer",
+    "definition": "An intake that draws water from the very top of the tank to remove surface film. Check the guard, because small fish and shrimp can be pulled in.",
+    "related": [
+      "surface-film",
+      "gas-exchange",
+      "filter"
+    ]
+  },
+  {
+    "id": "swim-bladder",
+    "term": "Swim bladder",
+    "definition": "A gas-filled organ that lets a fish hover without sinking or floating. In many species it also helps with hearing.",
+    "related": [
+      "swim-bladder-disorder",
+      "lateral-line"
+    ]
+  },
+  {
+    "id": "swim-bladder-disorder",
+    "term": "Swim bladder disorder",
+    "definition": "Trouble staying upright or at the right depth. It is a symptom with many causes, including constipation, infection, injury and the short body shape of fancy goldfish.",
+    "related": [
+      "swim-bladder",
+      "bloat",
+      "overfeeding"
+    ]
+  },
+  {
+    "id": "swimming-level",
+    "term": "Swimming level",
+    "definition": "The part of the water a species normally uses: bottom, middle or top. Mixing levels spreads fish out but does not reduce the total bioload.",
+    "related": [
+      "bottom-dweller",
+      "community-tank",
+      "stocking-level"
+    ]
+  },
+  {
+    "id": "tannins",
+    "term": "Tannins",
+    "definition": "Natural plant compounds that leach from driftwood and dried leaves and tint the water yellow to brown. They are mildly acidic and harmless to most fish, and activated carbon or water changes remove the colour.",
+    "related": [
+      "driftwood",
+      "blackwater",
+      "botanicals",
+      "activated-carbon",
+      "humic-substances"
+    ]
+  },
+  {
+    "id": "target-fish",
+    "term": "Target fish",
+    "definition": "Tough, quick fish added to spread out the aggression of a dominant fish or breeding pair. They are not victims, so remove them if they are being hurt.",
+    "related": [
+      "dither-fish",
+      "territorial-fish",
+      "temperament"
+    ]
+  },
+  {
+    "id": "tds",
+    "term": "TDS (total dissolved solids)",
+    "definition": "The amount of everything dissolved in the water, given in ppm. A TDS meter estimates it from conductivity, so it shows that something has changed but not what.",
+    "related": [
+      "conductivity",
+      "ppm",
+      "gh",
+      "reverse-osmosis"
+    ]
+  },
+  {
+    "id": "temperament",
+    "term": "Temperament",
+    "definition": "How a species usually behaves toward others: peaceful, semi-aggressive or aggressive. Individuals vary, and breeding or cramped quarters can make a calm fish hostile.",
+    "related": [
+      "semi-aggressive",
+      "territorial-fish",
+      "community-tank"
+    ]
+  },
+  {
+    "id": "temperature-shock",
+    "term": "Temperature shock",
+    "definition": "Stress or death from a sudden change in water temperature. Match new water closely to the tank and float sealed bags before you release fish.",
+    "related": [
+      "acclimation",
+      "water-change",
+      "stress",
+      "heater"
+    ]
+  },
+  {
+    "id": "terracing",
+    "term": "Terracing",
+    "definition": "Building up the substrate in steps, or planting groups in rising heights, to add depth. Stones or barriers keep the raised soil from sliding down.",
+    "related": [
+      "dutch-style",
+      "substrate",
+      "hardscape"
+    ]
+  },
+  {
+    "id": "territorial-fish",
+    "term": "Territorial fish",
+    "definition": "A fish that defends an area against others, often only its own kind or similar-looking species. Broken sight lines and several hiding places reduce fights.",
+    "related": [
+      "temperament",
+      "footprint",
+      "conspecific",
+      "hiding-place"
+    ]
+  },
+  {
+    "id": "test-strip",
+    "term": "Test strip",
+    "definition": "A paper strip with coloured pads that gives several water readings in about a minute. Strips are handy for routine checks but less precise than liquid kits, and many do not include ammonia.",
+    "related": [
+      "liquid-test-kit",
+      "water-parameters"
+    ]
+  },
+  {
+    "id": "thermometer",
+    "term": "Thermometer",
+    "definition": "A simple tool for checking the water temperature. Look at it daily, because temperature faults can kill fish before any other sign shows.",
+    "related": [
+      "heater",
+      "thermostat",
+      "temperature-shock"
+    ]
+  },
+  {
+    "id": "thermostat",
+    "term": "Thermostat",
+    "definition": "The part of a heater that switches it on and off to hold the set temperature. It can fail in either position, so always keep a separate thermometer in the tank.",
+    "related": [
+      "heater",
+      "thermometer",
+      "heater-controller"
+    ]
+  },
+  {
+    "id": "timer",
+    "term": "Timer",
+    "definition": "A plug or built-in control that switches the light, and sometimes the CO2, on and off at set times. A regular day helps plants, fish and algae control.",
+    "related": [
+      "photoperiod",
+      "solenoid-valve"
+    ]
+  },
+  {
+    "id": "tissue-culture",
+    "term": "Tissue culture plant",
+    "definition": "A plant grown in sterile gel in a sealed cup. It arrives free of snails, algae and pesticides, but it is small and must have the gel rinsed off.",
+    "related": [
+      "melt",
+      "pest-snail",
+      "carpet-plant"
+    ]
+  },
+  {
+    "id": "topping-off",
+    "term": "Topping off",
+    "definition": "Replacing water that has evaporated. Only pure water evaporates, so minerals and waste stay behind and grow more concentrated unless you also change water.",
+    "related": [
+      "water-change",
+      "evaporation",
+      "tds",
+      "old-tank-syndrome"
+    ]
+  },
+  {
+    "id": "total-ammonia-nitrogen",
+    "term": "Total ammonia nitrogen (TAN)",
+    "definition": "Ammonia and ammonium measured together, which is what most home test kits report. To judge the danger you also need the pH and temperature, because they decide how much of the total is the toxic form.",
+    "related": [
+      "ammonia",
+      "ammonium",
+      "ph",
+      "liquid-test-kit"
+    ]
+  },
+  {
+    "id": "triangular-layout",
+    "term": "Triangular layout",
+    "definition": "A composition that is tall at one end and slopes down toward the other. It gives a strong sense of direction and leaves clear swimming space.",
+    "related": [
+      "island-layout",
+      "concave-layout",
+      "aquascaping"
+    ]
+  },
+  {
+    "id": "trimming",
+    "term": "Trimming",
+    "definition": "Cutting plants back to keep their shape, let in light and remove old leaves. Avoid taking off more than about half of a plant at once.",
+    "related": [
+      "stem-plant",
+      "nutrient-export",
+      "node"
+    ]
+  },
+  {
+    "id": "turnover",
+    "term": "Turnover",
+    "definition": "How many times an hour the filter moves the full volume of the tank. Four to six times is a common starting point, and real flow is lower than the figure on the box once media is added.",
+    "related": [
+      "flow-rate",
+      "filter",
+      "dead-spot"
+    ]
+  },
+  {
+    "id": "undergravel-filter",
+    "term": "Undergravel filter",
+    "definition": "A raised plate under the gravel that pulls water down through the bed so the gravel itself becomes the filter. It needs regular gravel cleaning and works poorly with fine sand or rooted plants.",
+    "related": [
+      "biological-filtration",
+      "gravel-vacuum",
+      "substrate"
+    ]
+  },
+  {
+    "id": "uv-steriliser",
+    "term": "UV steriliser",
+    "definition": "A unit that passes water by an ultraviolet lamp to kill free-floating algae, bacteria and some parasites. It clears green water well but does nothing to parasites already on the fish.",
+    "related": [
+      "green-water",
+      "ich",
+      "biosecurity"
+    ]
+  },
+  {
+    "id": "velvet",
+    "term": "Velvet",
+    "definition": "A parasite that coats fish in a fine gold or rust-coloured dust, easiest to see with a torch held at an angle. It attacks the gills and can kill quickly, so act the same day.",
+    "related": [
+      "ich",
+      "flashing",
+      "gasping",
+      "clamped-fins"
+    ]
+  },
+  {
+    "id": "vinegar-test",
+    "term": "Vinegar test",
+    "definition": "A quick check that involves dripping vinegar on a rock and looking for fizz, which shows carbonates that will harden the water. A weak reaction is easy to miss, so also soak the rock and test the water before and after.",
+    "related": [
+      "limestone",
+      "hardscape",
+      "gh",
+      "aquarium-safe"
+    ]
+  },
+  {
+    "id": "wabi-kusa",
+    "term": "Wabi-kusa",
+    "definition": "A ball or pad of substrate planted with emersed aquarium plants. It can be grown in a shallow dish or placed in a tank as a ready-made clump.",
+    "related": [
+      "emersed",
+      "nature-aquarium",
+      "moss"
+    ]
+  },
+  {
+    "id": "walstad-method",
+    "term": "Walstad method",
+    "definition": "A low-tech approach named after Diana Walstad that uses a thin layer of soil under a gravel or sand cap and many plants from the first day. The plants and soil supply most of the filtering and nutrients.",
+    "related": [
+      "substrate-cap",
+      "low-tech-tank",
+      "emergent-plant"
+    ]
+  },
+  {
+    "id": "water-change",
+    "term": "Water change",
+    "definition": "Removing part of the tank water and replacing it with treated water of about the same temperature. It lowers nitrate and other waste and restores minerals, which topping up cannot do.",
+    "related": [
+      "nitrate",
+      "dechlorinator",
+      "topping-off",
+      "gravel-vacuum"
+    ]
+  },
+  {
+    "id": "water-parameters",
+    "term": "Water parameters",
+    "definition": "The measurable qualities of the water, such as temperature, pH, hardness, ammonia, nitrite and nitrate. Stable readings inside the right range are safer than frequent adjustments.",
+    "related": [
+      "liquid-test-kit",
+      "ph",
+      "gh",
+      "nitrate",
+      "nano-tank"
+    ]
+  },
+  {
+    "id": "white-ring-of-death",
+    "term": "White ring of death",
+    "definition": "A pale band around the body of a shrimp whose old shell has split all the way round instead of opening behind the head. Affected shrimp often die, and the usual suspects are low minerals and sudden water changes.",
+    "related": [
+      "moulting",
+      "gh",
+      "osmotic-shock"
+    ]
+  },
+  {
+    "id": "wild-caught",
+    "term": "Wild-caught",
+    "definition": "Collected from nature rather than bred on a farm. Such fish may carry parasites, refuse dry food at first and need water closer to that of their home.",
+    "related": [
+      "captive-bred",
+      "quarantine",
+      "biotope"
+    ]
+  },
+  {
+    "id": "zeolite",
+    "term": "Zeolite",
+    "definition": "A mineral that takes up ammonium from fresh water. Adding salt makes it release the ammonium again, so never combine the two.",
+    "related": [
+      "chemical-filtration",
+      "ammonia",
+      "aquarium-salt"
+    ]
+  },
+  {
+    "id": "zoonosis",
+    "term": "Zoonosis",
+    "definition": "A disease that can pass from animals to people. The risk from aquariums is small, but washing your hands and covering cuts are sensible habits.",
+    "related": [
+      "fish-tuberculosis",
+      "biosecurity"
+    ]
+  }
+]

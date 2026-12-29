@@ -1,0 +1,116 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "erysipelothrix-mouth-ulcers",
+  "lymphocystis",
+  "dwarf-gourami-iridovirus",
+  "koi-herpesvirus",
+  "goldfish-herpesvirus",
+  "carp-pox",
+  "bacterial-gill-disease",
+  "cryptobia-in-cichlids",
+  "malawi-bloat"
+ ],
+ "hashes": {
+  "erysipelothrix-mouth-ulcers": "881a0f6daa08",
+  "lymphocystis": "dc68a7a4a5da",
+  "dwarf-gourami-iridovirus": "25bdeaf656cc",
+  "koi-herpesvirus": "95cc6ea3af15",
+  "goldfish-herpesvirus": "e47f7b6b3c9f",
+  "carp-pox": "c4db9fe981de",
+  "bacterial-gill-disease": "1638e961da7c",
+  "cryptobia-in-cichlids": "670615abae03",
+  "malawi-bloat": "54c5310baf87"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "erysipelothrix-mouth-ulcers",
+  "lymphocystis",
+  "dwarf-gourami-iridovirus",
+  "koi-herpesvirus",
+  "goldfish-herpesvirus",
+  "carp-pox",
+  "bacterial-gill-disease",
+  "cryptobia-in-cichlids",
+  "malawi-bloat"
+ ],
+ "corrections": [
+  {
+   "id": "dwarf-gourami-iridovirus",
+   "path": "treatment",
+   "current": "\"No treatment exists. Supportive care means clean, warm, well-aerated water and quiet. Antibiotics do not act on viruses. If the fish stops eating and swimming, ask a vet about humane euthanasia.\"",
+   "proposed": "\"No treatment exists. Keep the water clean, well aerated and at a steady temperature suitable for the fish. Avoid raising the temperature. Antibiotics do not act on viruses. If the fish stops eating and swimming, ask a vet about humane euthanasia.\"",
+   "reason": "Warmer water and temperature spikes can promote megalocytivirus disease. Describing warmth as supportive care risks encouraging extra heating.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA182/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "dwarf-gourami-iridovirus",
+   "path": "cautions.0",
+   "current": "\"Do not add new gouramis or cichlids to a tank after an outbreak without cleaning and disinfecting it.\"",
+   "proposed": "\"Do not add new fish after an outbreak until a vet advises on the exposed fish and the tank has been disinfected.\"",
+   "reason": "Other fish, including livebearers, are susceptible. Apparently healthy exposed fish may remain infected, so cleaning alone does not establish that restocking is safe.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA182/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "koi-herpesvirus",
+   "path": "cause",
+   "current": "\"A virus of koi and common carp. It is active at about 22 to 27 C and kills 80 to 100 percent of affected fish. Survivors can carry it for life. Goldfish do not fall ill from it but may carry it.\"",
+   "proposed": "\"A virus of koi and common carp. Outbreaks can occur at about 16 to 28 C and deaths can reach 80 to 100%. Survivors can carry it for life. Goldfish do not fall ill from it but may carry it.\"",
+   "reason": "Outbreaks occur well below 22 C. Mortality varies with temperature and other factors. The narrower range could lead keepers to overlook a suspected outbreak in cooler water.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/VM113/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "koi-herpesvirus",
+   "path": "prevention",
+   "current": "\"Buy koi from tested sources and quarantine them for at least 30 days at about 24 C, so that a hidden infection shows.\"",
+   "proposed": "\"Buy koi from tested sources and quarantine them for at least 30 days at about 24 C. Infected koi can still show no signs.\"",
+   "reason": "The recommended temperature and duration are reasonable, but quarantine cannot guarantee that carriers develop visible disease.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/VM113/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "carp-pox",
+   "path": "cause",
+   "current": "\"A herpesvirus of koi and common carp. It causes harmless skin growths that come and go with the temperature.\"",
+   "proposed": "\"A herpesvirus of koi and common carp. It usually causes harmless skin growths that come and go with the temperature, but can kill young fry.\"",
+   "reason": "CyHV-1 can cause severe, often fatal systemic disease in young carp. The recurring skin growths in older fish are generally benign.",
+   "sourceUrl": "https://journals.asm.org/doi/full/10.1128/jvi.03206-12",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "carp-pox",
+   "path": "firstSteps.0",
+   "current": "\"Confirm that the patch is smooth and firm. Fluffy growth is fungus.\"",
+   "proposed": "\"Check that the patch is smooth and firm. Fluffy growth may be fungus or a bacterial infection such as columnaris.\"",
+   "reason": "Columnaris can produce cotton-like material on skin lesions. Assuming fungus may delay effective treatment.",
+   "sourceUrl": "https://www.merckvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish?client=v",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "malawi-bloat",
+   "path": "treatment",
+   "current": "\"Metronidazole is the drug most often used, preferably in food while the fish still eats, on a vet's advice. It helps only when a sensitive gut parasite is involved. Fish with advanced swelling rarely recover.\"",
+   "proposed": "\"Metronidazole is the drug most often used, preferably in food while the fish still eats, on a vet's advice. It acts against some gut parasites and anaerobic bacteria. Fish with advanced swelling rarely recover.\"",
+   "reason": "Metronidazole also acts against susceptible anaerobic bacteria. Its activity is not limited to parasites.",
+   "sourceUrl": "https://www.seachem.com/metroplex.php",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "goldfish-herpesvirus",
+   "note": "Merck supports supervised warming to 28 C, but a study found fatal CyHV-2 infection at 28 C. It did not test warming already sick fish, so the reliability of this intervention remains uncertain. https://www.mdpi.com/1999-4915/13/9/1761"
+  }
+ ]
+}

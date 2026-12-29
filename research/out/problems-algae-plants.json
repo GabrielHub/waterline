@@ -1,0 +1,3211 @@
+[
+  {
+    "id": "diatoms-brown-algae",
+    "name": "Brown algae (diatoms)",
+    "aliases": [
+      "brown algae",
+      "diatoms",
+      "brown dust",
+      "new tank algae",
+      "Bacillariophyta"
+    ],
+    "category": "algae",
+    "signs": [
+      "brown dusty film on glass, sand and leaves",
+      "wipes off easily with a finger",
+      "appears one to three weeks after setup",
+      "tank is new or dimly lit"
+    ],
+    "cause": "Diatoms are single-celled algae that build their shells from silicate. They are early settlers in a new tank, feeding on silicate and ammonia before other microbes and green algae take over.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Test ammonia and nitrite, because a new tank with brown algae is often still cycling.",
+      "Wipe the glass and siphon the loosened film out during a water change.",
+      "Brush dusty leaves gently between your fingers so they can take in light."
+    ],
+    "treatment": "Nothing beyond wiping and siphoning is usually needed. The film normally fades within a few weeks as the tank matures. If it keeps returning in a tank older than about three months, test the tap water for silicate and check that the filter is mature. Reverse osmosis water or a silicate-binding resin lowers silicate.",
+    "prevention": "Let the tank mature, rinse new sand well and plant heavily from the start. Nerite snails and shrimp keep small amounts in check once the tank is cycled.",
+    "cautions": [
+      "Otocinclus eat diatoms but often starve or die in new tanks. Wait until the tank is cycled and several months old.",
+      "Silicate-removing media and reverse osmosis water also strip phosphate, which plants need."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Brown algae (diatoms)",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_brown-algae"
+      },
+      {
+        "title": "Practical Fishkeeping: How to win the algae battle",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-win-the-algae-battle-in-your-aquarium/"
+      },
+      {
+        "title": "Aquarium Co-Op: Aquarium algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/aquarium-algae"
+      },
+      {
+        "title": "TFH Magazine: How to get rid of algae in a planted fish tank",
+        "url": "https://www.tfhmagazine.com/articles/aquatic-plants/how-to-get-rid-of-algae-in-a-planted-fish-tank"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "green-dust-algae",
+    "name": "Green dust algae",
+    "aliases": [
+      "GDA",
+      "green film on glass",
+      "green glass dust"
+    ],
+    "category": "algae",
+    "signs": [
+      "soft green dust coating the glass",
+      "wipes off in a green cloud",
+      "comes back within hours or days",
+      "mostly on glass and smooth stones"
+    ],
+    "cause": "Free-swimming algal cells settle on the glass, grow, then release new cells. Outbreaks often follow setup, a hard trim, a change in light or equipment, or a jump in nitrogen. Unsteady CO2 or a nutrient shortage makes them last longer.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Look for a change in light, CO2, dosing or plant mass in recent weeks. Undo it if you can.",
+      "Keep CO2 and fertiliser steady instead of adjusting daily.",
+      "Decide whether to wait it out or keep the viewing pane clear."
+    ],
+    "treatment": "Frequent wiping spreads the cells and can restart the cycle. The usual cure is to leave the film alone for three to four weeks until it turns thick and loose, then lower the water level, wipe it off and remove it with the drained water. If you cannot stand the view, wipe only the front pane, and do it during a water change so the cells leave with the water.",
+    "prevention": "In planted tanks aim for nitrate 10 to 25 mg/L, phosphate 0.1 to 1 mg/L, potassium 5 to 10 mg/L, with weekly water changes. Make changes to light in small steps.",
+    "cautions": [
+      "This film is harmless to fish. Do not dose algicides for it."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Green dust algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_gda-green-dust-algae"
+      },
+      {
+        "title": "Practical Fishkeeping: How to win the algae battle",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-win-the-algae-battle-in-your-aquarium/"
+      },
+      {
+        "title": "2Hr Aquarist: How to get rid of green dust algae",
+        "url": "https://www.2hraquarist.com/blogs/algae-control/how-to-control-green-dust-algae"
+      },
+      {
+        "title": "Wikipedia: Freshwater aquarium algae",
+        "url": "https://en.wikipedia.org/wiki/Freshwater_aquarium_algae"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "green-spot-algae",
+    "name": "Green spot algae",
+    "aliases": [
+      "GSA",
+      "green dots on glass",
+      "hard green spots",
+      "Coleochaete"
+    ],
+    "category": "algae",
+    "signs": [
+      "small hard round green dots on glass",
+      "spots on old slow-growing leaves such as anubias",
+      "does not wipe off with a sponge",
+      "needs a blade to remove"
+    ],
+    "cause": "A slow, tough green algae that favours strong light. In planted tanks it is linked to low CO2 and to phosphate that is either very low or very high.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Scrape glass with a blade, or use a plastic card on acrylic.",
+      "Cut off old leaves that are badly spotted.",
+      "Check how long the lights run and shorten the day to eight hours or less."
+    ],
+    "treatment": "Test phosphate. In a planted tank, raise it to 0.1 to 1 mg/L if it reads near zero. If it is around 3 mg/L or higher, bring it down with water changes and less food. Keep CO2 steady if you inject it, and improve flow over the affected leaves.",
+    "prevention": "Clean the glass weekly before spots harden. Keep anubias and other slow plants in shade. Nerite snails graze these spots better than most animals.",
+    "cautions": [
+      "Metal blades scratch acrylic and can cut silicone seams.",
+      "Nerite snails lay hard white eggs on glass and wood. The eggs do not hatch in fresh water."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Green spot algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_gsa-green-spot-algae"
+      },
+      {
+        "title": "Practical Fishkeeping: How to win the algae battle",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-win-the-algae-battle-in-your-aquarium/"
+      },
+      {
+        "title": "2Hr Aquarist: Green spot algae causes and control",
+        "url": "https://www.2hraquarist.com/blogs/algae-control/how-to-control-green-spot-algae"
+      },
+      {
+        "title": "Aquarium Co-Op: Aquarium algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/aquarium-algae"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "green-film-algae",
+    "name": "Green film algae",
+    "aliases": [
+      "green algae coats",
+      "green patina",
+      "algae on rocks"
+    ],
+    "category": "algae",
+    "signs": [
+      "thin flat green coating on glass, rocks, wood and equipment",
+      "stays wiped for days instead of hours",
+      "appears two to four weeks after setup",
+      "tank is strongly lit"
+    ],
+    "cause": "Ordinary green algae that move in after the diatom stage. Strong light and spare nutrients feed them. Some keepers also link heavy films to high potassium or urea-based nitrogen.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Wipe the panes you look through and siphon out what comes loose.",
+      "Leave the back and side panes if you keep shrimp, snails or otocinclus, because it is useful food."
+    ],
+    "treatment": "Shorten the lighting period, change up to half the water weekly and clean the glass before the film hardens. Add grazers such as nerite snails once ammonia and nitrite both read zero.",
+    "prevention": "A light film is normal in a healthy tank. Match light to the amount of plants and avoid direct sun on the glass.",
+    "cautions": [
+      "Do not add snails, shrimp or fish to a tank that still shows ammonia or nitrite just to eat algae."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Green algae coats",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_green-algae-coats"
+      },
+      {
+        "title": "Tropica: Types of algae",
+        "url": "https://tropica.com/en/guide/algae-control/types-of-algae/"
+      },
+      {
+        "title": "Aquasabi wiki: Algae in the aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_algae-in-the-aquarium"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "hair-algae",
+    "name": "Hair algae",
+    "aliases": [
+      "Oedogonium",
+      "green hair algae",
+      "algae carpet",
+      "fur algae"
+    ],
+    "category": "algae",
+    "signs": [
+      "dense green fur on leaves and hardscape",
+      "short soft filaments, anchored firmly",
+      "spreads quickly over carpets and moss",
+      "pulls the leaf with it when tugged"
+    ],
+    "cause": "Usually Oedogonium. It takes hold in young tanks and wherever plants stall from low CO2, low nitrate, or light that is too strong or on too long.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Cut off the worst leaves and lift out loose clumps with a toothbrush.",
+      "Cut lighting to about 6 hours a day.",
+      "Test nitrate, and check that CO2 is actually reaching the plants if you inject it."
+    ],
+    "treatment": "Remove by hand every few days, change about half the water weekly and correct the shortage behind it. Planted-tank targets are nitrate 10 to 25 mg/L, phosphate 0.1 to 1 mg/L, potassium 5 to 10 mg/L. Amano shrimp and other dwarf shrimp graze it. For stubborn patches, spot-treat with 3% hydrogen peroxide at no more than 5 ml per 30 L of tank water per day, for three to four days. A blackout of a few days can help with a heavy outbreak.",
+    "prevention": "Start new tanks at 6 hours of light and add 30 minutes a week, to a limit of about 10 hours. Plant heavily with fast stems and keep up water changes.",
+    "cautions": [
+      "Never mix hydrogen peroxide with liquid carbon products.",
+      "Hydrogen peroxide damages Riccia, Riccardia and some mosses. Do not let it touch animals.",
+      "Large die-offs use up oxygen, so run an air stone during treatment."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Hair algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_hair-algae"
+      },
+      {
+        "title": "Aquasabi wiki: Local algae control",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_local-algae-control"
+      },
+      {
+        "title": "Aquarium Co-Op: Aquarium algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/aquarium-algae"
+      },
+      {
+        "title": "TFH Magazine: How to get rid of algae in a planted fish tank",
+        "url": "https://www.tfhmagazine.com/articles/aquatic-plants/how-to-get-rid-of-algae-in-a-planted-fish-tank"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "fuzz-algae",
+    "name": "Fuzz algae",
+    "aliases": [
+      "short green fuzz",
+      "green fluff on leaves"
+    ],
+    "category": "algae",
+    "signs": [
+      "short single green filaments on leaf edges",
+      "looks like light stubble, not a dense mat",
+      "appears four to eight weeks after setup",
+      "also on glass and decor"
+    ],
+    "cause": "A sign that a young tank has not settled, or that carbon or the main nutrients have fallen short in an older one.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Rub it off leaves with your fingers during a water change.",
+      "Test nitrate and phosphate if the tank is planted.",
+      "Check CO2 supply, or lower the light if you do not add CO2."
+    ],
+    "treatment": "Bring nutrients back into range (nitrate 10 to 25 mg/L, phosphate 0.1 to 1 mg/L, potassium 5 to 10 mg/L) and let shrimp do the rest. Amano shrimp are the best grazers for it. Severe cases respond to a course of liquid carbon at the label dose.",
+    "prevention": "Keep fast-growing plants in the tank during the first two months. A small permanent amount is normal.",
+    "cautions": [
+      "Liquid carbon harms Vallisneria, Egeria and some mosses at higher doses and lowers oxygen."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Fuzz algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_fuzz-algae"
+      },
+      {
+        "title": "Aquasabi wiki: Algae in the aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_algae-in-the-aquarium"
+      },
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "green-thread-algae",
+    "name": "Green thread algae",
+    "aliases": [
+      "filamentous algae",
+      "string algae",
+      "thread algae",
+      "fluff algae"
+    ],
+    "category": "algae",
+    "signs": [
+      "long soft green threads wrapped around plants",
+      "threads wind up easily on a stick",
+      "loose tufts drifting in the current",
+      "threads break when pulled apart"
+    ],
+    "cause": "Several green algae grow as long threads. They thrive in new tanks, in tanks with few or slow plants, with long or strong lighting, and where nitrate or CO2 runs short.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Wind the threads onto a rough stick or toothbrush and lift them out.",
+      "Siphon loose pieces during a water change.",
+      "Reduce the light to about 6 hours a day while you fix the cause."
+    ],
+    "treatment": "Repeat hand removal weekly and change at least half the water each time. Add fast-growing stems. Amano shrimp are the most useful grazers, and a temporary group of up to 2 per 5 L is used in new planted tanks if the tank is cycled and you can rehome the extras. Bring nitrate up to 10 to 25 mg/L if it tests near zero in a planted tank.",
+    "prevention": "Match the lighting period to plant mass. Raise it by 30 minutes a week from a 6 hour start. Do not skip water changes.",
+    "cautions": [
+      "Some thread algae are not eaten by any shrimp or fish.",
+      "Chemical algicides can harm snails, shrimp and plants. Treat them as a last resort."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Green thread algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_green-thread-algae"
+      },
+      {
+        "title": "Tropica: Types of algae",
+        "url": "https://tropica.com/en/guide/algae-control/types-of-algae/"
+      },
+      {
+        "title": "TFH Magazine: How to get rid of algae in a planted fish tank",
+        "url": "https://www.tfhmagazine.com/articles/aquatic-plants/how-to-get-rid-of-algae-in-a-planted-fish-tank"
+      },
+      {
+        "title": "Wikipedia: Freshwater aquarium algae",
+        "url": "https://en.wikipedia.org/wiki/Freshwater_aquarium_algae"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "spirogyra",
+    "name": "Spirogyra",
+    "aliases": [
+      "silk algae",
+      "slimy green threads",
+      "water silk"
+    ],
+    "category": "algae",
+    "signs": [
+      "bright green threads that feel slimy",
+      "strands slip through your fingers",
+      "grows centimetres in a few days",
+      "forms silky clouds between plants"
+    ],
+    "cause": "A fast thread algae driven mainly by strong light. It can appear in tanks where plants are growing well, because it likes the same light, CO2 and nutrients that they do.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Pull out as much as possible with a rough stick or a fine net.",
+      "Lower light intensity and cut the day to about 6 hours.",
+      "Clean the filter in tank water and siphon out debris."
+    ],
+    "treatment": "Hand removal alone rarely ends it. Follow it with a blackout of three to four days: lights off, tank covered, CO2 off, strong aeration, very light feeding. Then change about half the water and remove the dead strands. Repeat removal weekly until none returns. If patches persist, spot-treat with 3% hydrogen peroxide at no more than 5 ml per 30 L per day.",
+    "prevention": "Inspect and rinse new plants. Avoid running a strong light at full power over a thinly planted tank.",
+    "cautions": [
+      "A mass die-off can crash oxygen and raise ammonia. Aerate during and after a blackout.",
+      "Shrimp and fish rarely eat enough of it to matter."
+    ],
+    "sources": [
+      {
+        "title": "Rutgers Extension FS1231: Filamentous algae in ponds",
+        "url": "https://extension.rutgers.edu/fs1231/"
+      },
+      {
+        "title": "Aquarium Science: Thread algae",
+        "url": "https://aquariumscience.org/index.php/16-3-thread-algae/"
+      },
+      {
+        "title": "Aquasabi wiki: Black-out treatment",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_black-out-treatment"
+      },
+      {
+        "title": "Aquasabi wiki: Local algae control",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_local-algae-control"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "rhizoclonium",
+    "name": "Rhizoclonium",
+    "aliases": [
+      "cotton algae",
+      "slimy green-brown wisps",
+      "green wool"
+    ],
+    "category": "algae",
+    "signs": [
+      "very fine pale green or brownish wisps",
+      "soft cottony tufts on plants and moss",
+      "comes away easily by hand",
+      "common in the first weeks of a planted tank"
+    ],
+    "cause": "A fine filamentous green algae linked to young tanks, trapped waste, weak flow and CO2 that is too low or swings from day to day. It is hard to tell from other thread algae without a microscope.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Siphon the tufts out, since they detach easily.",
+      "Clean the filter in tank water and check that flow reaches every corner.",
+      "Keep CO2 and light steady for several weeks."
+    ],
+    "treatment": "Remove it weekly, change about half the water and vacuum loose waste. It usually fades as plants fill in. Amano shrimp clear light growth. Use a short blackout or hydrogen peroxide spot treatment only if it keeps coming back.",
+    "prevention": "Keep the filter clean, avoid dead spots and plant densely.",
+    "cautions": [
+      "The name is a best guess from appearance. The same steps work for similar soft thread algae."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Thread algae",
+        "url": "https://aquariumscience.org/index.php/16-3-thread-algae/"
+      },
+      {
+        "title": "Wikipedia: Freshwater aquarium algae",
+        "url": "https://en.wikipedia.org/wiki/Freshwater_aquarium_algae"
+      },
+      {
+        "title": "2Hr Aquarist: Hair algae in planted aquariums",
+        "url": "https://www.2hraquarist.com/blogs/algae-control/hair-algae-planted-aquarium-causes-fixes"
+      },
+      {
+        "title": "Aquasabi wiki: Green thread algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_green-thread-algae"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "cladophora",
+    "name": "Cladophora (blanket weed)",
+    "aliases": [
+      "reticulated algae",
+      "branching algae",
+      "blanket weed",
+      "Cladophora"
+    ],
+    "category": "algae",
+    "signs": [
+      "tough wiry green threads that branch",
+      "feels coarse, not slimy",
+      "smells of mushrooms when lifted out",
+      "tufts tangled in moss and carpet plants"
+    ],
+    "cause": "A branching green algae that almost always arrives as a fragment on a plant, wood or a moss ball. Once in, it grows under the same conditions as your plants.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Turn off the filter so pieces do not drift.",
+      "Pick out every tuft with long tweezers and siphon up fragments.",
+      "Throw away moss or carpet portions that are badly tangled."
+    ],
+    "treatment": "Repeat the picking weekly for as long as new tufts appear. Treat small leftovers with hydrogen peroxide or liquid carbon applied by syringe with the pump off. Changing fertiliser makes little difference. If it has taken over, the only sure fix is to restart with new plants and substrate and disinfected hardscape.",
+    "prevention": "Buy tissue-culture plants, or inspect and quarantine plants from other tanks. Do not move plants or wood out of an infested tank.",
+    "cautions": [
+      "Amano shrimp and most algae eaters leave it alone.",
+      "Some algicides sold for it kill nerite snails and can stunt plants."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Cladophora sp. algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_cladophora-sp-algae"
+      },
+      {
+        "title": "Aquasabi wiki: Algae in the aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_algae-in-the-aquarium"
+      },
+      {
+        "title": "Rutgers Extension FS1231: Filamentous algae in ponds",
+        "url": "https://extension.rutgers.edu/fs1231/"
+      },
+      {
+        "title": "Wikipedia: Freshwater aquarium algae",
+        "url": "https://en.wikipedia.org/wiki/Freshwater_aquarium_algae"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "staghorn-algae",
+    "name": "Staghorn algae",
+    "aliases": [
+      "Compsopogon",
+      "grey branching algae",
+      "antler algae"
+    ],
+    "category": "algae",
+    "signs": [
+      "grey or grey-green strands branching like antlers",
+      "grows from leaf edges and equipment",
+      "hard to pull off",
+      "turns reddish when soaked in alcohol"
+    ],
+    "cause": "A red algae despite its grey colour. It is tied to low or unstable CO2, weak flow, trapped waste, and more iron and trace fertiliser than the plants can use.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Trim off affected leaves.",
+      "Vacuum waste from the substrate and clean the filter in tank water.",
+      "Check CO2 and flow. If you dose iron, reduce it step by step."
+    ],
+    "treatment": "Keep iron at 0.05 to 0.1 mg/L and change about half the water weekly. Liquid carbon dosed at 1 to 2 ml per 50 L a day turns the algae white or pink within a few days. Stop once the colour changes. Shrimp will eat the dead growth.",
+    "prevention": "Steady CO2, good flow, regular waste removal and modest trace dosing keep it away.",
+    "cautions": [
+      "Do not raise liquid carbon above the label dose. It harms fish, shrimp and sensitive plants and lowers oxygen.",
+      "Few animals eat it while it is alive."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Staghorn algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_staghorn-algae"
+      },
+      {
+        "title": "Aquarium Science: Staghorn algae",
+        "url": "https://aquariumscience.org/index.php/16-6-staghorn-algae/"
+      },
+      {
+        "title": "Practical Fishkeeping: How to win the algae battle",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-win-the-algae-battle-in-your-aquarium/"
+      },
+      {
+        "title": "2Hr Aquarist: How to get rid of staghorn algae",
+        "url": "https://www.2hraquarist.com/blogs/algae-control/how-to-get-rid-of-staghorn-algae"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "black-beard-algae",
+    "name": "Black beard algae",
+    "aliases": [
+      "BBA",
+      "black brush algae",
+      "brush algae",
+      "Audouinella",
+      "Rhodochorton"
+    ],
+    "category": "algae",
+    "signs": [
+      "dense black, grey or dark green tufts",
+      "grows on leaf edges, wood and filter outlets",
+      "will not rub off",
+      "turns pink or white when treated"
+    ],
+    "cause": "A red algae that takes hold where CO2 swings or runs low, where waste builds up, and on slow or ageing leaves. High phosphate, iron imbalance and long lighting are also blamed. There is rarely one single cause.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Cut off badly affected leaves.",
+      "Take out decor, drip or spray 3% hydrogen peroxide on it, wait 5 minutes, rinse well and put it back.",
+      "Clean the filter and vacuum the substrate."
+    ],
+    "treatment": "Change about half the water weekly and steady the CO2. In the tank, turn the pumps off and apply liquid carbon or 3% hydrogen peroxide straight onto the tufts with a syringe. Keep to 1 to 2 ml of liquid carbon per 50 L, or 5 ml of peroxide per 30 L, per day for three to four days. Tufts turn pink or white, then shrimp and snails eat them. Expect the full process to take weeks to months.",
+    "prevention": "Feed less, keep flow and CO2 even, and limit light to about 8 hours. True Siamese algae eaters and American flagfish eat some of it, but both need a suitably large tank.",
+    "cautions": [
+      "Never mix hydrogen peroxide and liquid carbon in the same syringe or at the same time.",
+      "Overdosing liquid carbon can kill fish and shrimp. Aerate well and dose in the morning.",
+      "Wear gloves and eye protection."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Black beard algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_bba-black-beard-algae"
+      },
+      {
+        "title": "Aquasabi wiki: Local algae control",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_local-algae-control"
+      },
+      {
+        "title": "Aquarium Co-Op: Aquarium algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/aquarium-algae"
+      },
+      {
+        "title": "TFH Magazine: How to get rid of algae in a planted fish tank",
+        "url": "https://www.tfhmagazine.com/articles/aquatic-plants/how-to-get-rid-of-algae-in-a-planted-fish-tank"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "red-spot-algae",
+    "name": "Red spot algae",
+    "aliases": [
+      "Hildenbrandia",
+      "red crust on glass",
+      "reddish-brown spots"
+    ],
+    "category": "algae",
+    "signs": [
+      "reddish-brown rings or crust on glass",
+      "red coating on old leaves or stones",
+      "stuck so hard it barely scrapes off",
+      "spreads slowly"
+    ],
+    "cause": "A slow encrusting red algae, probably Hildenbrandia. It tends to show up in older tanks with high nitrate or iron.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Scrape glass with a blade held flat.",
+      "Remove leaves that are fully coated.",
+      "Test nitrate and review trace dosing."
+    ],
+    "treatment": "Physical removal is the only method with reliable support. On stones it does no harm, and many keepers leave it for its colour.",
+    "prevention": "Regular water changes and modest iron dosing slow it down.",
+    "cautions": [
+      "Do not use blades on acrylic."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Red spot algae",
+        "url": "https://aquariumscience.org/index.php/16-12-red-spot-algae/"
+      },
+      {
+        "title": "Wikipedia: Freshwater aquarium algae",
+        "url": "https://en.wikipedia.org/wiki/Freshwater_aquarium_algae"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "cyanobacteria",
+    "name": "Blue-green algae (cyanobacteria)",
+    "aliases": [
+      "BGA",
+      "blue green algae",
+      "slime algae",
+      "Oscillatoria",
+      "cyano"
+    ],
+    "category": "algae",
+    "signs": [
+      "slimy blue-green, dark green or black sheets",
+      "peels off in large pieces",
+      "earthy or swampy smell",
+      "often starts at the front glass along the substrate"
+    ],
+    "cause": "These are bacteria that photosynthesise, not true algae. They spread where flow is weak and waste collects, in direct sun, in young tanks, and often where nitrate is close to zero while phosphate is not.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Siphon the sheets out. They lift off easily.",
+      "Point more flow at the area and add an air stone.",
+      "Test nitrate and phosphate, and vacuum the waste underneath."
+    ],
+    "treatment": "Change water, keep removing sheets daily and bring nitrate up to 10 to 20 mg/L if it reads zero in a planted tank. If it returns, run a blackout of three to four days with strong aeration and CO2 off, then change half the water. For stubborn cases, 3% hydrogen peroxide at 8 ml per 50 L daily for three to four days is an option. The antibiotic erythromycin works but should come last. Follow the packet and watch ammonia and nitrite.",
+    "prevention": "Avoid dead spots, vacuum open substrate, keep sunlight off the glass and do not let nitrate hit zero in planted tanks.",
+    "cautions": [
+      "Dying mats use up oxygen. Aerate throughout treatment.",
+      "Erythromycin is prescription-only in some countries, including the UK, and may set back filter bacteria.",
+      "Fish, shrimp and snails do not eat it reliably.",
+      "Some cyanobacteria can make toxins. Wash your hands after contact and do not start siphons by mouth."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Blue-green algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_bga-blue-green-algae"
+      },
+      {
+        "title": "Practical Fishkeeping: How to win the algae battle",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-win-the-algae-battle-in-your-aquarium/"
+      },
+      {
+        "title": "Aquarium Co-Op: Blue-green algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/blue-green-algae"
+      },
+      {
+        "title": "2Hr Aquarist: How to control cyanobacteria",
+        "url": "https://www.2hraquarist.com/blogs/algae-control/how-to-control-cynobacteria"
+      },
+      {
+        "title": "Aquasabi wiki: Hydrogen peroxide treatment",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_hydrogen-peroxide-treatment"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "green-water",
+    "name": "Green water",
+    "aliases": [
+      "algae bloom",
+      "pea soup water",
+      "phytoplankton bloom",
+      "Chlorella"
+    ],
+    "category": "algae",
+    "signs": [
+      "water itself turns green",
+      "visibility drops over a few days",
+      "glass is clean but the tank still looks green",
+      "does not clear with water changes"
+    ],
+    "cause": "A bloom of free-floating single-celled algae. Triggers are direct sun, long or strong lighting, an ammonia spike, disturbed soil, or heavy fertiliser in a tank with few plants.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Test ammonia and nitrite, since a spike often starts the bloom.",
+      "Block direct sunlight and shorten the lighting period.",
+      "Add an air stone, because the bloom uses oxygen at night."
+    ],
+    "treatment": "A UV steriliser is the surest cure and usually clears the water in two to three days at a slow flow rate. The alternative is a blackout of three to five days with strong aeration, followed by a large water change to remove the dead cells. Water changes alone rarely clear it.",
+    "prevention": "Keep the tank out of the sun, avoid overfeeding, plant heavily and do not stir up rich soil without a water change afterwards.",
+    "cautions": [
+      "The green water does not hurt fish, but the ammonia behind it can.",
+      "A sudden die-off can strip oxygen. Watch for gasping and aerate.",
+      "Do not run UV permanently in a planted tank, as it may break down chelated iron."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Green water",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_green-water"
+      },
+      {
+        "title": "Aquarium Co-Op: Aquarium algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/aquarium-algae"
+      },
+      {
+        "title": "Aquarium Science: Green water",
+        "url": "https://aquariumscience.org/index.php/16-7-aquarium-green-water/"
+      },
+      {
+        "title": "2Hr Aquarist: Aquarium green water",
+        "url": "https://www.2hraquarist.com/blogs/algae-control/control-green-water-algae"
+      },
+      {
+        "title": "Practical Fishkeeping: How to win the algae battle",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-win-the-algae-battle-in-your-aquarium/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "nitrogen-deficiency",
+    "name": "Nitrogen deficiency in plants",
+    "aliases": [
+      "low nitrate",
+      "yellow old leaves",
+      "nitrate at zero"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "oldest leaves turn yellow, then see-through",
+      "new leaves get smaller",
+      "some stem plants turn unusually red",
+      "nitrate test reads zero",
+      "hair or fuzz algae increasing"
+    ],
+    "cause": "Plants have used up the available nitrogen. They move it out of old leaves to feed new growth. This is common in heavily planted tanks with few fish.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Test nitrate.",
+      "Rule out normal melt if the plant was added in the last month.",
+      "Trim leaves that are already yellow and soft."
+    ],
+    "treatment": "Dose a complete fertiliser that contains nitrogen, or potassium nitrate, to hold nitrate at about 10 to 25 mg/L. As a guide, 1 g of potassium nitrate in 100 L adds about 6 mg/L of nitrate. New leaves show the result in one to three weeks. Old leaves do not recover.",
+    "prevention": "Test nitrate every week or two in planted tanks and dose to match growth. Do not chase a zero reading.",
+    "cautions": [
+      "Never use ammonia-based or urea garden fertiliser in a stocked tank.",
+      "Check that a fertiliser labelled complete really contains nitrogen. Many aquarium brands leave it out."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "Aquarium Co-Op: Plant nutrient deficiencies",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-nutrient-deficiencies"
+      },
+      {
+        "title": "Petco: Aquarium plant nutrient deficiency",
+        "url": "https://www.petco.com/pet-education/fish/health-wellness/aquarium-plant-nutrient-deficiency"
+      },
+      {
+        "title": "University of Delaware: Identifying nutrient deficiencies in ornamental plants",
+        "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/identifying-nutrient-deficiencies-in-ornamental-plants/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "potassium-deficiency",
+    "name": "Potassium deficiency in plants",
+    "aliases": [
+      "pinholes in leaves",
+      "holes in leaves",
+      "low potassium"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "pinholes in older leaves",
+      "holes with yellow or brown rims that slowly widen",
+      "small black dots before the holes appear",
+      "seen on several plant species at once"
+    ],
+    "cause": "Potassium is low in most tap water and fish food supplies little. Java fern, anubias and swords often show it first.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Check whether fish or snails are eating the leaves, which looks different.",
+      "Look at the newest leaves. If they are whole and healthy, the problem may already be over.",
+      "Check whether your fertiliser contains potassium."
+    ],
+    "treatment": "Raise potassium to about 5 to 10 mg/L with a complete fertiliser or potassium sulphate. As a guide, 1 g of potassium sulphate in 100 L adds about 4.5 mg/L of potassium. Judge by new leaves over the next few weeks. Existing holes stay.",
+    "prevention": "Dose a potassium-containing fertiliser weekly, after each water change.",
+    "cautions": [
+      "Hobby potassium tests vary in quality. Trust the trend on new leaves over a single reading."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "Aquarium Co-Op: Plant nutrient deficiencies",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-nutrient-deficiencies"
+      },
+      {
+        "title": "Liverpool Creek Aquariums: Leaf holes, deficiency or delicacy",
+        "url": "https://www.liverpoolcreekaquariums.com.au/blogs/trending-topics/leaf-holes-deficiency-or-delicacy"
+      },
+      {
+        "title": "Petco: Aquarium plant nutrient deficiency",
+        "url": "https://www.petco.com/pet-education/fish/health-wellness/aquarium-plant-nutrient-deficiency"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "phosphate-deficiency",
+    "name": "Phosphate deficiency in plants",
+    "aliases": [
+      "phosphorus deficiency",
+      "low phosphate",
+      "PO4 deficiency"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "growth slows to almost nothing",
+      "shoot tips of fast stems shrink",
+      "leaves turn darker or purplish",
+      "older leaves drop with small dead spots",
+      "green spot algae on leaves"
+    ],
+    "cause": "Phosphate has fallen close to zero. Typical causes are light feeding, many fast plants, or a phosphate-removing filter pad.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Test phosphate with a low-range kit.",
+      "Take out any phosphate-removing media.",
+      "Confirm that CO2 and light have not changed."
+    ],
+    "treatment": "Hold phosphate at 0.1 to 1 mg/L with a complete fertiliser or a phosphate supplement, dosed weekly. Plants store it quickly, so a reading that drops to zero between doses is not a problem by itself.",
+    "prevention": "Do not run phosphate removers in planted tanks unless a test shows a real excess.",
+    "cautions": [
+      "Raise phosphate in small steps. Very high levels are also linked to green spot algae."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "Petco: Aquarium plant nutrient deficiency",
+        "url": "https://www.petco.com/pet-education/fish/health-wellness/aquarium-plant-nutrient-deficiency"
+      },
+      {
+        "title": "Aquasabi wiki: Green spot algae",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_gsa-green-spot-algae"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "iron-deficiency",
+    "name": "Iron deficiency in plants",
+    "aliases": [
+      "iron chlorosis",
+      "pale new leaves",
+      "white shoot tips"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "newest leaves pale yellow or almost white",
+      "leaf veins stay greener than the rest",
+      "older leaves still look normal",
+      "fast stem plants show it first"
+    ],
+    "cause": "Plants cannot move iron from old leaves, so new growth suffers first. Iron may be missing from the fertiliser, or it may drop out of solution in hard, alkaline water before plants can use it.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Check that the pale leaves are the newest ones.",
+      "Look at the label of your fertiliser for iron.",
+      "Check pH and KH, since hard water makes some iron forms useless."
+    ],
+    "treatment": "Dose a chelated iron or trace mix to reach 0.05 to 0.1 mg/L. Small, frequent doses work better than one large one. Give swords and crypts root tabs. New leaves should colour up within one to two weeks.",
+    "prevention": "Dose traces a little at a time each week and pick a chelate suited to your pH.",
+    "cautions": [
+      "Excess iron and trace mix is linked to staghorn and other red algae.",
+      "Many trace mixes contain copper. Stay within the label dose when you keep shrimp or snails."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "Aquarium Co-Op: Plant nutrient deficiencies",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-nutrient-deficiencies"
+      },
+      {
+        "title": "JBL: Deficiency symptoms",
+        "url": "https://www.jbl.de/en/areas/section/95/deficiency-symptoms?country=gb"
+      },
+      {
+        "title": "UF/IFAS EP362: Nutrient deficiency symptoms of woody ornamentals",
+        "url": "https://edis.ifas.ufl.edu/ep362"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "magnesium-deficiency",
+    "name": "Magnesium deficiency in plants",
+    "aliases": [
+      "low magnesium",
+      "Mg deficiency"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "older leaves pale between dark green veins",
+      "leaf edges droop or curl",
+      "new leaves look better than old ones",
+      "water is soft or mixed from reverse osmosis"
+    ],
+    "cause": "Magnesium sits at the centre of chlorophyll, and plants move it from old leaves to new ones. Soft water has little of it. Some hard tap water has plenty of calcium but not much magnesium.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Check that the older leaves are affected first. If the newest are pale, suspect iron.",
+      "Test GH, and look up magnesium in your water supplier's report."
+    ],
+    "treatment": "Aim for at least 10 mg/L of magnesium. Epsom salt (magnesium sulphate) is the usual source, and 1 g in 100 L adds about 1 mg/L. Dissolve it first and raise the level over several days. After that, treat only the new water at each change.",
+    "prevention": "Remineralise reverse osmosis or very soft water with a GH product that contains both calcium and magnesium.",
+    "cautions": [
+      "Epsom salt raises GH. Go slowly with soft-water fish and Caridina shrimp.",
+      "Use plain Epsom salt with no scent or additives."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "Aquasabi wiki: Calcium and magnesium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_the-corellation-between-calcium-and-magnesium"
+      },
+      {
+        "title": "Aquarium Co-Op: Plant nutrient deficiencies",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-nutrient-deficiencies"
+      },
+      {
+        "title": "JBL: Deficiency symptoms",
+        "url": "https://www.jbl.de/en/areas/section/95/deficiency-symptoms?country=gb"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "calcium-deficiency",
+    "name": "Calcium deficiency in plants",
+    "aliases": [
+      "low calcium",
+      "twisted new leaves",
+      "soft water plant problems"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "new leaves twisted, cupped or crinkled",
+      "growing tips hook over or wither",
+      "older leaves look normal",
+      "GH is very low"
+    ],
+    "cause": "Plants cannot move calcium once it is built into a leaf, so new growth deforms. It happens mostly in very soft or unmineralised reverse osmosis water. Low CO2 and trace problems can look the same.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Test GH.",
+      "Check CO2 stability, which causes similar twisting far more often.",
+      "Look at snail shells and shrimp moults for signs of low minerals."
+    ],
+    "treatment": "Raise GH slowly, by 1 to 2 degrees a week, with a GH remineraliser. Crushed coral also works but raises KH and pH as well. New leaves should come in flat within two to three weeks.",
+    "prevention": "Never use pure reverse osmosis or distilled water without adding minerals.",
+    "cautions": [
+      "Fast changes in hardness stress fish and shrimp.",
+      "Keep GH within the range your fish need. Do not raise it past what soft-water species tolerate."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Plant nutrient deficiencies",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-nutrient-deficiencies"
+      },
+      {
+        "title": "Petco: Aquarium plant nutrient deficiency",
+        "url": "https://www.petco.com/pet-education/fish/health-wellness/aquarium-plant-nutrient-deficiency"
+      },
+      {
+        "title": "UF/IFAS: Potential visual symptoms of nutrient deficiencies",
+        "url": "https://branding.ifas.ufl.edu/downloads/uploads/Infographics/Lawn%20And%20Garden/Nutrient-Deficiency.pdf"
+      },
+      {
+        "title": "University of Delaware: Identifying nutrient deficiencies in ornamental plants",
+        "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/identifying-nutrient-deficiencies-in-ornamental-plants/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "manganese-deficiency",
+    "name": "Manganese deficiency in plants",
+    "aliases": [
+      "trace element deficiency",
+      "net-like yellow leaves"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "new leaves yellow between blurry green veins",
+      "looks like iron deficiency but iron dosing does not help",
+      "newest leaves stay small",
+      "water is hard and alkaline"
+    ],
+    "cause": "A trace shortage that shows on new leaves. It is most likely in alkaline water, or when iron is dosed alone without a full trace mix. Most of the evidence comes from land plants.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Confirm that iron has been dosed properly for two weeks without results.",
+      "Check whether you use a single-nutrient iron product instead of a full trace mix."
+    ],
+    "treatment": "Switch to a complete chelated trace fertiliser at the label dose. There is no useful hobby test for manganese, so judge by new leaves over two to three weeks.",
+    "prevention": "Use a complete trace mix instead of iron alone.",
+    "cautions": [
+      "Do not dose manganese on its own. The gap between enough and too much is small."
+    ],
+    "sources": [
+      {
+        "title": "UF/IFAS EP362: Nutrient deficiency symptoms of woody ornamentals",
+        "url": "https://edis.ifas.ufl.edu/ep362"
+      },
+      {
+        "title": "University of Delaware: Identifying nutrient deficiencies in ornamental plants",
+        "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/identifying-nutrient-deficiencies-in-ornamental-plants/"
+      },
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "boron-deficiency",
+    "name": "Boron deficiency in plants",
+    "aliases": [
+      "boron",
+      "brittle twisted tips"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "new leaves small, cupped or puckered",
+      "leaves dark green and brittle",
+      "very short gaps between leaves at the tip",
+      "growing tip dies while old leaves stay fine"
+    ],
+    "cause": "A rare trace shortage. Boron cannot move within the plant, so the growing tip fails first. Low CO2, low calcium and trace overdose are all more likely reasons for the same look.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Rule out unstable CO2 first.",
+      "Test GH to rule out low calcium.",
+      "Check that your fertiliser lists boron among its trace elements."
+    ],
+    "treatment": "Use a complete trace mix at the label dose. Do not add boron separately. Trim the dead tips so side shoots can take over.",
+    "prevention": "A complete fertiliser and regular water changes supply all the boron plants need.",
+    "cautions": [
+      "Boron turns toxic to plants at low levels. Never dose borax or boric acid by guesswork."
+    ],
+    "sources": [
+      {
+        "title": "UF/IFAS EP362: Nutrient deficiency symptoms of woody ornamentals",
+        "url": "https://edis.ifas.ufl.edu/ep362"
+      },
+      {
+        "title": "University of Delaware: Identifying nutrient deficiencies in ornamental plants",
+        "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/identifying-nutrient-deficiencies-in-ornamental-plants/"
+      },
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "crypt-melt",
+    "name": "Crypt melt",
+    "aliases": [
+      "Cryptocoryne melt",
+      "crypt rot",
+      "crypts dissolving"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "crypt leaves turn glassy, then to mush",
+      "starts with one or two leaves and spreads through the plant within days",
+      "roots still firm and white",
+      "followed a move, new light or other change"
+    ],
+    "cause": "Cryptocoryne drop their leaves when conditions change. Triggers include planting, moving, a new light, a heat spike, a change in fertiliser or CO2, and a sudden return to water changes after a long gap. New plants also shed leaves that were grown in air.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Leave the roots where they are. Do not dig the plant up to check it.",
+      "Pinch off melted leaves at the base and siphon out the mush.",
+      "Test ammonia if a lot of leaves melted at once."
+    ],
+    "treatment": "Keep light, temperature and dosing steady and wait. New leaves usually appear within three to four weeks, and slow plants may need two months. Put a root tab nearby once new shoots show.",
+    "prevention": "Plant crypts once and leave them there. Change light and fertiliser gradually, and keep up regular water changes.",
+    "cautions": [
+      "Do not throw the plant away while the roots and crown are firm.",
+      "Rotting leaves feed algae and can raise ammonia in small tanks."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Cryptocoryne",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "Aquarium Co-Op: Why do aquarium plants melt?",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-melt"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "new-plant-melt",
+    "name": "New plant melt",
+    "aliases": [
+      "emersed to submersed melt",
+      "transition melt",
+      "new plants dying"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "leaves yellow or turn see-through one to three weeks after planting",
+      "old leaves fail while small new ones look different",
+      "plant was bought in a pot or grown out of water",
+      "roots and stem still firm"
+    ],
+    "cause": "Most nursery plants are grown in humid air. Those leaves do not work well underwater, so the plant drops them and grows thinner submerged ones.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Check that the crown, rhizome or stem is firm.",
+      "Remove only the leaves that are clearly dead.",
+      "Leave the plant in place."
+    ],
+    "treatment": "Give moderate light and steady conditions, and fertilise lightly. Expect new underwater leaves within two to four weeks. For stem plants, cut the healthy new top and replant it once it is a few centimetres long.",
+    "prevention": "Buy submerged-grown or tissue-culture plants if you want less loss, and plant heavily so a few failures do not matter.",
+    "cautions": [
+      "Do not respond to normal melt by adding a lot of fertiliser. It feeds algae while the plants cannot use it.",
+      "A soft, smelly crown or rhizome is rot, not transition."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Why do aquarium plants melt?",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-melt"
+      },
+      {
+        "title": "Aquarium Co-Op: Cryptocoryne",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "Aquarium Co-Op: Anubias rot",
+        "url": "https://aquariumcoop.com/blogs/aquarium/anubias-rot"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "stunted-tips",
+    "name": "Stunted growing tips",
+    "aliases": [
+      "stunting",
+      "twisted tips",
+      "tiny top leaves"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "top leaves tiny, curled or crowded together",
+      "stem stops getting taller",
+      "side shoots appear below a dead tip",
+      "Rotala, Ludwigia or Ammannia affected first"
+    ],
+    "cause": "The growing tip stopped working. The most common cause in planted tanks is CO2 that is too low or varies from day to day. Others are nitrate dosed heavily in hard water, very low calcium, and too little or too much trace fertiliser.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Check that CO2 is on, the cylinder is not empty and the level is steady when lights come on.",
+      "Look for any recent change in light, dosing or water source.",
+      "Test GH, KH and nitrate."
+    ],
+    "treatment": "Fix one thing at a time, starting with CO2, and give each change two weeks. A stunted tip rarely recovers. Cut below it and let side shoots grow, or replant healthy tops.",
+    "prevention": "Start CO2 one to two hours before the lights. Keep dosing steady, and choose easier species if your water is hard.",
+    "cautions": [
+      "Raise CO2 slowly while watching the fish. Do not go above about 30 mg/L.",
+      "Changing several things at once makes the cause impossible to find."
+    ],
+    "sources": [
+      {
+        "title": "2Hr Aquarist: How to grow Rotala macrandra",
+        "url": "https://2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-rotala-macrandra"
+      },
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "JBL: Deficiency symptoms",
+        "url": "https://www.jbl.de/en/areas/section/95/deficiency-symptoms?country=gb"
+      },
+      {
+        "title": "Petco: Aquarium plant nutrient deficiency",
+        "url": "https://www.petco.com/pet-education/fish/health-wellness/aquarium-plant-nutrient-deficiency"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "low-co2-plants",
+    "name": "Too little CO2 for the plants",
+    "aliases": [
+      "CO2 deficiency",
+      "carbon deficiency",
+      "poor plant growth"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "growth stalls although light and fertiliser are fine",
+      "leaves small, pale or crippled",
+      "staghorn, hair or black beard algae spreading",
+      "carpet plants thin out",
+      "drop checker stays blue"
+    ],
+    "cause": "Under strong light, plants need more carbon than tank water holds. The usual causes are light that is too strong for a tank without CO2, an empty cylinder, a clogged diffuser, or poor flow.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Lower the light first. This is the quickest safe fix.",
+      "If you inject CO2, check the cylinder, tubing, bubble rate and diffuser.",
+      "Watch where the bubbles go, and move the outlet so CO2 reaches the plants."
+    ],
+    "treatment": "Easy plants need no added CO2. Medium plants want roughly 10 to 15 mg/L and demanding ones 15 to 30 mg/L. Raise the rate in small steps over several days while watching the fish, and keep it the same every day.",
+    "prevention": "Match light to carbon. In a tank without CO2, use low to medium light and easy plants.",
+    "cautions": [
+      "30 mg/L is an upper limit for fish, not a target every tank needs.",
+      "A drop checker can turn green at only 10 to 15 mg/L and lags by an hour or more, so do not rely on it alone."
+    ],
+    "sources": [
+      {
+        "title": "Tropica: Fertiliser and CO2",
+        "url": "https://tropica.com/blogs/getting-started/fertiliser-and-co2"
+      },
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "Practical Fishkeeping: CO2, striking the balance",
+        "url": "https://www.practicalfishkeeping.co.uk/features/co2-striking-the-balance/"
+      },
+      {
+        "title": "JBL: Deficiency symptoms",
+        "url": "https://www.jbl.de/en/areas/section/95/deficiency-symptoms?country=gb"
+      },
+      {
+        "title": "2Hr Aquarist: CO2 fine tuning",
+        "url": "https://www.2hraquarist.com/blogs/choosing-co2-why/co2-fine-tuning-3-techniques"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "leggy-plants-low-light",
+    "name": "Leggy plants from low light",
+    "aliases": [
+      "etiolation",
+      "stretched stems",
+      "bare lower stems",
+      "not enough light"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "long bare gaps between leaves",
+      "stems stretch towards the surface",
+      "lower leaves drop or rot",
+      "red plants stay green",
+      "carpet plants grow upwards"
+    ],
+    "cause": "The plant is reaching for light. The lamp may be too weak or too high, floating plants may shade it, or tall stems may be crowded so tightly that the lower leaves sit in the dark.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Thin out floating plants and overgrown stems.",
+      "Cut the healthy tops, replant them with space between, and discard bare lower stems.",
+      "Clean the light cover and the glass lid."
+    ],
+    "treatment": "Raise light intensity in small steps over two to three weeks, not the number of hours. Watch for algae after each step. If the light cannot go higher, switch to low-light plants such as anubias, Java fern and crypts.",
+    "prevention": "Leave space between stems when planting and trim every few weeks before the tops shade the bottoms.",
+    "cautions": [
+      "More light raises the need for CO2 and fertiliser. Without them you get algae instead of growth."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Deficiency symptoms in aquatic plants",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_nutrients_deficiency-symptoms-in-aquatic-plants"
+      },
+      {
+        "title": "JBL: Deficiency symptoms",
+        "url": "https://www.jbl.de/en/areas/section/95/deficiency-symptoms?country=gb"
+      },
+      {
+        "title": "Aquarium Co-Op: Why do aquarium plants melt?",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-melt"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "anubias-rhizome-rot",
+    "name": "Anubias rhizome rot",
+    "aliases": [
+      "anubias rot",
+      "rhizome rot",
+      "mushy rhizome"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "leaves drop off at the base while still green",
+      "rhizome soft, jelly-like, brown or yellow",
+      "foul smell from the stem",
+      "roots near the soft part go brown"
+    ],
+    "cause": "A rot that breaks down the thick creeping stem. The cause is not proven, and bacteria or fungi are suspected. A rhizome buried in substrate rots in a similar way.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Lift the plant out and press along the rhizome to find where it turns firm.",
+      "Cut well into firm, clean tissue with a sharp, clean blade.",
+      "Throw the soft part away and keep the plant away from other anubias."
+    ],
+    "treatment": "There is no medicine shown to work. Fix the firm piece to wood or stone with the rhizome in open water and give it steady conditions. If softness returns, cut again or discard the plant.",
+    "prevention": "Never bury the rhizome, and do not tie thread so tightly that it cuts in. Check new anubias for softness before planting. Tissue-culture plants carry less risk.",
+    "cautions": [
+      "Bleach, hydrogen peroxide and antibiotics have not been shown to cure it.",
+      "Keepers disagree on whether it spreads. Treat it as if it does."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Anubias rot",
+        "url": "https://aquariumcoop.com/blogs/aquarium/anubias-rot"
+      },
+      {
+        "title": "Aquarium Co-Op: Why do aquarium plants melt?",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-melt"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "java-fern-black-spots",
+    "name": "Black spots on Java fern",
+    "aliases": [
+      "Java fern sporangia",
+      "brown dots on fern",
+      "Microsorum spots"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "neat rows of dark bumps under mature leaves",
+      "tiny plantlets growing from leaf tips",
+      "or ragged black patches with holes",
+      "or whole leaf turning black and see-through"
+    ],
+    "cause": "Even rows of raised dots on the underside are spore cases, which are normal. Irregular black patches point to potassium shortage, too much light, ammonia or a buried rhizome. Old leaves also blacken as they die.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Turn a leaf over. Even, raised, regular dots are healthy.",
+      "Check that the rhizome is not buried.",
+      "Test ammonia and nitrate if the patches are ragged and spreading.",
+      "If you find ammonia or nitrite, immediately change 50% of the water with conditioned, temperature-matched water."
+    ],
+    "treatment": "Leave spore cases alone. For ragged patches, dose a fertiliser with potassium, shade the plant and remove the worst leaves at the rhizome. Plantlets can be pinched off and attached elsewhere once they have roots.",
+    "prevention": "Attach Java fern to wood or stone in low to medium light.",
+    "cautions": [
+      "Do not treat healthy spore cases with chemicals."
+    ],
+    "sources": [
+      {
+        "title": "Buce Plant: Java fern care and black spots",
+        "url": "https://buceplant.com/blogs/aquascaping-guides-and-tips/microsorum-java-fern-care-guide-black-spot-causes-solutions"
+      },
+      {
+        "title": "Purdue Extension: Fern is healthier than it appears",
+        "url": "https://www.purdue.edu/hla/sites/yardandgarden/fern-is-healthier-than-it-appears/"
+      },
+      {
+        "title": "Aquarium Co-Op: Plant nutrient deficiencies",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-nutrient-deficiencies"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "plants-eaten-by-animals",
+    "name": "Holes from grazing fish or snails",
+    "aliases": [
+      "fish eating plants",
+      "snails eating plants",
+      "chewed leaves"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "large ragged holes or missing leaf edges",
+      "only one or two plant species damaged",
+      "scraped see-through patches along the middle of the leaf",
+      "damage crosses the leaf veins",
+      "leaf colour otherwise healthy"
+    ],
+    "cause": "Plecos, silver dollars, goldfish, many cichlids and some barbs eat or rasp plants. Most small pest snails eat only dying tissue, though pond snails and some apple snails nibble healthy leaves.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Look at the tank with a torch an hour after lights out.",
+      "Compare several plant species. A shortage affects most of them, but grazing does not.",
+      "List which of your animals are known to eat plants."
+    ],
+    "treatment": "Offer blanched courgette, spinach or algae wafers in the evening to draw grazers away. Move soft plants to another tank, or switch to tough species such as anubias, Java fern and Bolbitis. Remove dying leaves so snails have less to eat.",
+    "prevention": "Check diet before you buy fish. Do not combine plant eaters with soft stems or a new carpet.",
+    "cautions": [
+      "More fertiliser will not fix grazing damage.",
+      "Feeding extra greens reduces grazing but rarely stops it."
+    ],
+    "sources": [
+      {
+        "title": "Liverpool Creek Aquariums: Leaf holes, deficiency or delicacy",
+        "url": "https://www.liverpoolcreekaquariums.com.au/blogs/trending-topics/leaf-holes-deficiency-or-delicacy"
+      },
+      {
+        "title": "JBL: Plant growth problems",
+        "url": "https://www.jbl.de/en/areas/section/100/plant-growth?country=gb"
+      },
+      {
+        "title": "Aquasabi wiki: Snails as accompanying fauna",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_spontaneous-accompanying-fauna-snails"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "liquid-carbon-plant-melt",
+    "name": "Plant melt from liquid carbon",
+    "aliases": [
+      "Excel melt",
+      "glutaraldehyde damage",
+      "Vallisneria melt"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "Vallisneria leaves go glassy and break off",
+      "Egeria or moss browns within days of dosing",
+      "began after starting or raising liquid carbon",
+      "roots stay healthy"
+    ],
+    "cause": "Liquid carbon products are mild biocides based on glutaraldehyde or a relative. Vallisneria, Egeria (Anacharis), Riccia and some mosses are more sensitive than most plants, especially to the larger starting dose.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Stop dosing.",
+      "Change 50% of the water if you overdosed, or if fish or shrimp look unwell.",
+      "Add an air stone.",
+      "Remove the dead leaves."
+    ],
+    "treatment": "Vallisneria usually regrows from the roots within weeks. If you want to continue, restart at a small part of the maintenance dose and increase over several weeks. Skip the double starting dose.",
+    "prevention": "Avoid liquid carbon in tanks built around Vallisneria, Egeria or moss.",
+    "cautions": [
+      "Overdosing harms fish and shrimp and lowers oxygen.",
+      "Do not mix it with hydrogen peroxide.",
+      "Avoid skin and eye contact."
+    ],
+    "sources": [
+      {
+        "title": "Seachem FAQ: Flourish Excel and Vallisneria",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/115000426233-FAQ-Will-Seachem-Flourish-Excel-kill-my-Vals-or-will-they-adapt-over-time"
+      },
+      {
+        "title": "Seachem: Flourish Excel",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "Aquasabi wiki: Easy Carbo treatment",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_easy-carbo-treatment"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "buried-crown-rot",
+    "name": "Rot from planting too deep",
+    "aliases": [
+      "buried rhizome",
+      "crown rot",
+      "bulb rot",
+      "planted too deep"
+    ],
+    "category": "plant-deficiency",
+    "signs": [
+      "sword or crypt goes soft at the base",
+      "Java fern or bucephalandra rotting where it enters the substrate",
+      "lily bulb turns mushy",
+      "leaves detach with a gentle pull"
+    ],
+    "cause": "Crowns, rhizomes and bulbs need contact with moving water. Buried in substrate, they run short of oxygen and rot.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Pull the plant up gently and smell the base.",
+      "Cut away soft tissue.",
+      "Replant at the right depth or attach it to hardscape."
+    ],
+    "treatment": "Bury only the roots of swords and crypts, with the crown just above the surface. Fix Java fern, anubias and bucephalandra to wood or stone. Sit bulbs on the substrate or bury them no more than halfway. Stem plants are the exception and can go deep.",
+    "prevention": "Check how each plant grows before planting, and pull crowns up slightly after pushing the roots in.",
+    "cautions": [
+      "Firm tissue can recover. Hollow or foul-smelling crowns will not."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Why do aquarium plants melt?",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/plant-melt"
+      },
+      {
+        "title": "Aquarium Co-Op: Anubias rot",
+        "url": "https://aquariumcoop.com/blogs/aquarium/anubias-rot"
+      },
+      {
+        "title": "Buce Plant: Java fern care and black spots",
+        "url": "https://buceplant.com/blogs/aquascaping-guides-and-tips/microsorum-java-fern-care-guide-black-spot-causes-solutions"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "pest-snail-outbreak",
+    "name": "Pest snail outbreak",
+    "aliases": [
+      "bladder snails",
+      "ramshorn snails",
+      "pond snails",
+      "Physa",
+      "snail infestation"
+    ],
+    "category": "pest",
+    "signs": [
+      "dozens of small snails on the glass",
+      "clear jelly egg clumps on leaves and glass",
+      "numbers jump within weeks",
+      "arrived after adding plants"
+    ],
+    "cause": "Snails and eggs ride in on plants, and spare food lets them multiply. The population size reflects how much uneaten food, algae and dead leaf there is.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Cut feeding to what the fish finish in a couple of minutes.",
+      "Remove snails and egg clumps by hand every day for a week or two.",
+      "Bait a trap or a slice of blanched courgette overnight and lift it out in the morning."
+    ],
+    "treatment": "Most bladder and small ramshorn snails are harmless and eat algae and waste, so aim for fewer, not none. Vacuum the substrate and trim dying leaves. Assassin snails eat other snails but can breed too. Loaches and puffers eat snails, but only buy them if they suit the tank for life.",
+    "prevention": "Quarantine new plants for three to four weeks, or choose tissue-culture plants. Snail eggs hatch in about one to four weeks, so a single rinse or dip is not enough.",
+    "cautions": [
+      "Copper and snail killers also kill shrimp and ornamental snails.",
+      "A mass die-off of snails causes an ammonia spike. Remove dead snails quickly.",
+      "Never release snails into the wild."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Pest snails",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/pest-snails"
+      },
+      {
+        "title": "Practical Fishkeeping: Problem solver, snails",
+        "url": "https://www.practicalfishkeeping.co.uk/features/problem-solver-snails/"
+      },
+      {
+        "title": "Aquasabi wiki: A plague of snails",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_a-plague-of-snails"
+      },
+      {
+        "title": "Aquasabi wiki: Snails as accompanying fauna",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_spontaneous-accompanying-fauna-snails"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "malaysian-trumpet-snails",
+    "name": "Malaysian trumpet snail outbreak",
+    "aliases": [
+      "MTS",
+      "Melanoides tuberculata",
+      "red-rimmed melania",
+      "trumpet snails"
+    ],
+    "category": "pest",
+    "signs": [
+      "pointed cone-shaped snails",
+      "substrate moves or shows trails",
+      "large numbers on the glass at night",
+      "slopes in the layout slowly flatten"
+    ],
+    "cause": "Burrowing, live-bearing snails that hide by day. They loosen the substrate and eat waste, but heavy feeding can take them into the hundreds or thousands.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Look with a torch after lights out to judge the real number.",
+      "If many are on the glass in daylight, test ammonia and nitrite and check the filter and oxygen.",
+      "Then test ammonia and nitrite. If you find either, change 50% of the water with conditioned, temperature-matched water.",
+      "Reduce feeding and vacuum the substrate."
+    ],
+    "treatment": "Bait at night with blanched vegetable and lift the snails out before morning. Assassin snails and many loaches eat them. A moderate population is useful and safe to keep.",
+    "prevention": "Quarantine plants and used substrate. They survive for months in dry gravel, so do not reuse old substrate if you want to avoid them.",
+    "cautions": [
+      "Snails climbing the glass by day can be a warning of low oxygen or nitrite.",
+      "Do not release them. They are invasive in many warm regions."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Snails as accompanying fauna",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_spontaneous-accompanying-fauna-snails"
+      },
+      {
+        "title": "Aquarium Co-Op: Pest snails",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/pest-snails"
+      },
+      {
+        "title": "Practical Fishkeeping: Problem solver, snails",
+        "url": "https://www.practicalfishkeeping.co.uk/features/problem-solver-snails/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "freshwater-limpets",
+    "name": "Freshwater limpets",
+    "aliases": [
+      "Ferrissia",
+      "cap limpets",
+      "tiny flat snails"
+    ],
+    "category": "pest",
+    "signs": [
+      "flat oval shells 2 to 5 mm long on glass",
+      "look like tiny see-through scales",
+      "barely move",
+      "no coiled shell"
+    ],
+    "cause": "Small snails with a cap-shaped shell that arrive on plants. They graze film and algae.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Confirm that it is a limpet and not a flatworm or a snail egg. A limpet has a firm shell.",
+      "Leave them alone, or scrape them off the front glass."
+    ],
+    "treatment": "No treatment is needed. They do not harm fish, shrimp or plants. If you dislike the look, scrape and siphon them out weekly and feed less.",
+    "prevention": "Inspect and quarantine new plants.",
+    "cautions": [
+      "Do not dose copper to remove them. It kills shrimp and all other snails."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Snails as accompanying fauna",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_spontaneous-accompanying-fauna-snails"
+      },
+      {
+        "title": "Wikipedia: Ferrissia californica",
+        "url": "https://en.wikipedia.org/wiki/Ferrissia_californica"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "planaria",
+    "name": "Planaria",
+    "aliases": [
+      "flatworms",
+      "Dugesia",
+      "planarian worms"
+    ],
+    "category": "pest",
+    "signs": [
+      "flat white or brown worms gliding on the glass",
+      "arrow-shaped head with two eye spots",
+      "come out after dark",
+      "baby shrimp disappear",
+      "shrimp breeding stalls"
+    ],
+    "cause": "Predatory flatworms that arrive on plants, wood or livestock. Spare food, especially meaty food, builds their numbers. They hunt shrimplets, freshly moulted shrimp, snails, eggs and very small fry.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Check the head with a magnifier. A rounded head usually means a harmless relative.",
+      "Cut feeding sharply and vacuum the substrate.",
+      "Bait a planaria trap with raw unseasoned meat overnight and empty it daily."
+    ],
+    "treatment": "Traps reduce numbers but do not clear a tank. If shrimp are at risk, use a planaria product made for shrimp tanks and follow its label. Hobbyists also use the dog and cat wormer fenbendazole at about 0.25 to 0.5 mg of active drug per litre. It has no approved aquarium dose, so ask a vet. After about a week, change 80% of the water and vacuum up the dead worms. Repeat after 14 days, because eggs survive the first dose.",
+    "prevention": "Quarantine plants and wood, feed lightly and remove leftovers the same day.",
+    "cautions": [
+      "Fenbendazole and betel-nut products kill nerites, mystery snails and most ornamental snails. Traces can stay in the substrate for months.",
+      "Never crush or cut planaria. Each piece can regrow.",
+      "Dead worms foul the water, so trap first and test ammonia afterwards."
+    ],
+    "sources": [
+      {
+        "title": "Garnelio: Planaria in the aquarium",
+        "url": "https://www.garnelio.de/en/blog/aquarist-tips/planaria-in-the-aquarium"
+      },
+      {
+        "title": "Aquarium Science: Planaria",
+        "url": "https://aquariumscience.org/index.php/10-13-3-planaria"
+      },
+      {
+        "title": "Aquasabi wiki: Parasites in your aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_parasites-in-your-aquarium"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "harmless-flatworms",
+    "name": "Harmless flatworms (rhabdocoela)",
+    "aliases": [
+      "Rhabdocoela",
+      "tiny white worms on glass",
+      "round-headed flatworms"
+    ],
+    "category": "pest",
+    "signs": [
+      "white specks a few millimetres long gliding on glass",
+      "rounded head with no arrow shape",
+      "large numbers after heavy feeding",
+      "shrimp numbers unaffected"
+    ],
+    "cause": "Small flatworms that eat microbes and tiny animals. They are often mistaken for planaria. They bloom when there is spare food.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Check the head shape with a magnifier or a zoomed phone photo.",
+      "Feed less and vacuum the substrate."
+    ],
+    "treatment": "No medicine is needed. Numbers fall within a few weeks once food is cut. Small fish eat them.",
+    "prevention": "Feed small amounts and remove leftovers.",
+    "cautions": [
+      "Do not treat with wormers unless you are sure you have planaria. Those treatments kill snails."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Planaria",
+        "url": "https://aquariumscience.org/index.php/10-13-3-planaria"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      },
+      {
+        "title": "Garnelio: Planaria in the aquarium",
+        "url": "https://www.garnelio.de/en/blog/aquarist-tips/planaria-in-the-aquarium"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "hydra",
+    "name": "Hydra",
+    "aliases": [
+      "freshwater polyps",
+      "tiny anemone on glass",
+      "Hydra viridissima"
+    ],
+    "category": "pest",
+    "signs": [
+      "tiny stalk with waving tentacles on glass or plants",
+      "up to about 1 cm long",
+      "shrinks to a blob when touched",
+      "common in fry and shrimp tanks",
+      "white, brown or green"
+    ],
+    "cause": "A stinging relative of jellyfish that hitches in on plants or live food. It blooms when a tank is fed heavily with baby brine shrimp or powdered food.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Cut back fine and live foods.",
+      "Vacuum leftovers and change some water.",
+      "Move newborn fry or valuable shrimplets to another tank if there are many hydra."
+    ],
+    "treatment": "Numbers often fall once food is reduced. Gouramis, mollies and some other small fish eat hydra. In a tank without ornamental snails, fenbendazole clears them, but it has no approved aquarium dose, so take advice before using it. Small groups can be treated by syringe with hydrogen peroxide or liquid carbon while the pump is off.",
+    "prevention": "Rinse live foods, quarantine plants and avoid overfeeding fry tanks.",
+    "cautions": [
+      "Hydra can take tiny fry and shrimplets. Adult fish and adult shrimp are safe.",
+      "Do not scrape or crush them, because fragments grow back.",
+      "Fenbendazole kills nerite and apple snails, and an overdose can kill shrimp. Copper kills shrimp and snails."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Hydra in the aquarium",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/hydra-in-aquarium"
+      },
+      {
+        "title": "Aquarium Science: Hydra",
+        "url": "https://aquariumscience.org/index.php/10-13-1-hydra"
+      },
+      {
+        "title": "Aquasabi wiki: Parasites in your aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_parasites-in-your-aquarium"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "detritus-worms",
+    "name": "Detritus worms",
+    "aliases": [
+      "Naididae",
+      "white worms in gravel",
+      "wriggling worms",
+      "tubifex",
+      "blackworms"
+    ],
+    "category": "pest",
+    "signs": [
+      "thin white or reddish worms wriggling in open water",
+      "worms wave from the substrate",
+      "burst out when the gravel is vacuumed",
+      "climb the glass when oxygen is low"
+    ],
+    "cause": "Small segmented worms that live in every mature substrate and eat waste. A visible swarm means too much food or dirt, or too little oxygen.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Check that they are thin, round and wriggling. Flat gliding worms are planaria.",
+      "Test ammonia, nitrite and nitrate.",
+      "Vacuum the substrate and check the filter flow and air."
+    ],
+    "treatment": "No medicine is needed. Feed less, vacuum a section of substrate weekly and keep up water changes. Numbers fall over the following weeks, and most small fish eat them.",
+    "prevention": "Feed only what is eaten in a couple of minutes, remove dead animals and leaves, and choose substrate grains small enough that food stays on top.",
+    "cautions": [
+      "Do not dose wormers for them. A mass die-off fouls the water and the drug can kill snails.",
+      "Thin red worms hanging from a fish's vent are Camallanus, an internal parasite that does need treatment."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Detritus worms",
+        "url": "https://aquariumscience.org/index.php/10-13-2-detritus-worms"
+      },
+      {
+        "title": "Aquasabi wiki: Parasites in your aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_parasites-in-your-aquarium"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "seed-shrimp",
+    "name": "Seed shrimp (ostracods)",
+    "aliases": [
+      "ostracods",
+      "Ostracoda",
+      "tiny white beans swimming"
+    ],
+    "category": "pest",
+    "signs": [
+      "tiny white, tan or grey beans about 0.2 to 2 mm long",
+      "roll smoothly along surfaces like moving seeds",
+      "hide in the substrate and moss",
+      "sudden boom in shrimp tanks"
+    ],
+    "cause": "Harmless crustaceans in a hinged shell. They arrive on plants and multiply when there is spare food.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Feed less and remove leftovers.",
+      "Siphon open substrate during water changes."
+    ],
+    "treatment": "No treatment is needed. In a shrimp tank they compete a little for food, but the shrimp usually win over time. Small fish such as tetras and danios eat them if the tank suits fish.",
+    "prevention": "Quarantine plants and avoid overfeeding.",
+    "cautions": [
+      "No chemical removes them without also killing shrimp."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Seed shrimp profile",
+        "url": "https://aquariumbreeder.com/?p=12115"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "copepods-cyclops",
+    "name": "Copepods (Cyclops)",
+    "aliases": [
+      "Cyclops",
+      "white specks jumping in water",
+      "water fleas"
+    ],
+    "category": "pest",
+    "signs": [
+      "white specks darting in short jerks",
+      "teardrop shape, sometimes with two egg sacs",
+      "most visible on the glass",
+      "peaks after heavy feeding"
+    ],
+    "cause": "Tiny free-living crustaceans that eat microbes and fine waste. A bloom means plenty of spare food and few fish to eat them.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Feed less.",
+      "Look closely to be sure they swim freely. Parasites stay attached to the fish."
+    ],
+    "treatment": "Leave them. Fish of almost any size eat them, and they make good live food for fry that are big enough to swallow them.",
+    "prevention": "Avoid overfeeding.",
+    "cautions": [
+      "Large numbers in a tank of newborn fry may pick off the smallest.",
+      "They can carry the larvae of Camallanus worms, so do not add wild ones while treating for that parasite."
+    ],
+    "sources": [
+      {
+        "title": "The Aquarium Wiki: Cyclops",
+        "url": "https://assets.theaquariumwiki.com/wiki/Cyclops"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "scuds",
+    "name": "Scuds (amphipods)",
+    "aliases": [
+      "amphipods",
+      "Gammarus",
+      "side swimmers",
+      "Hyalella"
+    ],
+    "category": "pest",
+    "signs": [
+      "curved shrimp-like animals 5 to 20 mm long",
+      "swim on their sides",
+      "hide in moss and filter sponges",
+      "moss looks chewed"
+    ],
+    "cause": "Small crustaceans that arrive on plants or live food. They clean up waste, but in large numbers they eat moss and compete with shrimp.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Decide whether you mind them. In a fish tank they are usually free food.",
+      "In a shrimp tank, bait a trap overnight with blanched vegetable and lift them out."
+    ],
+    "treatment": "Trap repeatedly and clean moss and sponges. Many fish eat them. For a breeding shrimp tank, the reliable fix is to move the shrimp by hand to a new, clean tank.",
+    "prevention": "Quarantine plants, moss and live foods. Do not swap sponges or moss with a tank that has scuds.",
+    "cautions": [
+      "Copper, algicides and carbon overdoses that kill scuds also kill shrimp.",
+      "Reports differ on whether scuds attack live shrimplets. Treat it as possible when numbers are high."
+    ],
+    "sources": [
+      {
+        "title": "Aquariadise: Scuds in the aquarium",
+        "url": "https://www.aquariadise.com/scuds-in-aquarium/"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "dragonfly-nymph",
+    "name": "Dragonfly nymph",
+    "aliases": [
+      "dragonfly larva",
+      "Anisoptera nymph"
+    ],
+    "category": "pest",
+    "signs": [
+      "stocky drab insect with six legs and large eyes",
+      "blunt rear end with short spikes and no tail fans",
+      "shrimp or small fish vanish one by one",
+      "found among new plants"
+    ],
+    "cause": "Eggs or tiny nymphs arrive on pond-grown plants. The nymph is an ambush hunter with an extending jaw. It grows to several centimetres and takes shrimp, fry and small fish.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Net it out as soon as you see it. Use long tweezers or a net, not bare fingers.",
+      "Search the plants for more, using a torch at night.",
+      "Count shrimp and small fish."
+    ],
+    "treatment": "Removal by hand is the only safe method. If you cannot find it, take out plants and hardscape one piece at a time over a light-coloured tray. Check again weekly for a month or two.",
+    "prevention": "Rinse and inspect outdoor-grown plants, and quarantine them for several weeks. Tissue-culture plants do not carry nymphs.",
+    "cautions": [
+      "Do not use insecticide. It kills shrimp and can kill fish.",
+      "Do not release nymphs outdoors. Many come from other countries on imported plants, and some native species are protected."
+    ],
+    "sources": [
+      {
+        "title": "Missouri Dept. of Conservation: Dragonfly larvae",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/dragonfly-larvae"
+      },
+      {
+        "title": "Aquasabi wiki: Parasites in your aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_parasites-in-your-aquarium"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "damselfly-nymph",
+    "name": "Damselfly nymph",
+    "aliases": [
+      "damselfly larva",
+      "Zygoptera nymph"
+    ],
+    "category": "pest",
+    "signs": [
+      "slender insect with three leaf-shaped tails",
+      "six long legs and wide-set eyes",
+      "swims with a side-to-side wiggle",
+      "shrimplets or fry disappearing"
+    ],
+    "cause": "Arrives as eggs laid inside plant tissue. It is slimmer than a dragonfly nymph but hunts the same way, taking anything smaller than itself.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Net it out.",
+      "Search moss and fine-leaved plants for more.",
+      "Move fry to safety until you are sure the tank is clear."
+    ],
+    "treatment": "Remove each one by hand and keep checking for several weeks, since small ones are easy to miss. Medium-sized fish will eat young nymphs.",
+    "prevention": "Inspect stems for eggs and tiny nymphs, and quarantine outdoor-grown plants.",
+    "cautions": [
+      "Do not use insecticide in the tank.",
+      "Three tail fans mean damselfly. Mayfly nymphs also have three tails, but theirs are thread-like and they are harmless."
+    ],
+    "sources": [
+      {
+        "title": "Missouri Dept. of Conservation: Damselfly larvae",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/damselfly-larvae"
+      },
+      {
+        "title": "Aquasabi wiki: Parasites in your aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_parasites-in-your-aquarium"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "leeches",
+    "name": "Leeches",
+    "aliases": [
+      "snail leech",
+      "Glossiphonia",
+      "Helobdella",
+      "Barbronia weberi"
+    ],
+    "category": "pest",
+    "signs": [
+      "worm that loops like an inchworm",
+      "sucker at each end",
+      "body stretches long and then contracts",
+      "some swim in waves",
+      "snails found dead or empty"
+    ],
+    "cause": "Leeches arrive on plants, used equipment or pond-caught live food. Most in aquariums eat worms and snails, not fish. Snail leeches are the real risk to ornamental snails.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Lift out every one you see with tweezers or a siphon.",
+      "Check your fish for attached worms. A leech on a fish needs a vet or specialist.",
+      "Move prized snails to a clean tank."
+    ],
+    "treatment": "Keep removing them by hand. Numbers are usually low. Wormers such as fenbendazole do not work on them.",
+    "prevention": "Quarantine plants, avoid pond-caught live food and clean second-hand equipment.",
+    "cautions": [
+      "Copper kills leeches but also kills shrimp, crabs and snails.",
+      "Do not release them outdoors."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Leeches",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_leeches"
+      },
+      {
+        "title": "Aquasabi wiki: Parasites in your aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_parasites_parasites-in-your-aquarium"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "midge-bloodworms",
+    "name": "Midge larvae (bloodworms)",
+    "aliases": [
+      "bloodworms",
+      "Chironomidae",
+      "red worms in tank"
+    ],
+    "category": "pest",
+    "signs": [
+      "bright red segmented larvae with a distinct head",
+      "live in small tubes of debris",
+      "wriggle in figure-of-eight loops",
+      "small gnats near the tank"
+    ],
+    "cause": "A midge laid eggs in the water, or larvae came in on plants. They eat fine waste.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Confirm there is a clear head and short legs at the ends. Plain thin red worms are more likely tubifex.",
+      "Fit a closer lid if gnats keep appearing."
+    ],
+    "treatment": "No treatment is needed. Fish eat them eagerly. In a shrimp-only tank, siphon them from the substrate.",
+    "prevention": "Use a lid and vacuum waste.",
+    "cautions": [
+      "Do not use insect sprays near the tank. They can kill fish and shrimp."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      },
+      {
+        "title": "Aquarium Science: Detritus worms",
+        "url": "https://aquariumscience.org/index.php/10-13-2-detritus-worms"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "mosquito-larvae",
+    "name": "Mosquito larvae",
+    "aliases": [
+      "wrigglers",
+      "mosquitoes breeding in tank"
+    ],
+    "category": "pest",
+    "signs": [
+      "thin larvae hanging head-down from the surface",
+      "wriggle downwards when disturbed",
+      "comma-shaped pupae that tumble",
+      "still water with no surface-feeding fish"
+    ],
+    "cause": "A mosquito found still water. This happens in tubs, unlidded shrimp tanks, quarantine tanks and buckets of aged water. Eggs can become adults in as little as 10 days in warm conditions.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Net out larvae and pupae at the surface.",
+      "Add surface movement with an air stone or filter outlet.",
+      "Cover the tank with a lid or fine mesh."
+    ],
+    "treatment": "Fish that feed at the surface clear them within hours. In a tank without fish, net daily for two weeks and keep the surface moving.",
+    "prevention": "Do not leave uncovered standing water around the tank.",
+    "cautions": [
+      "Do not add oil or insecticide to a stocked tank.",
+      "Larvae collected outdoors may carry other pests."
+    ],
+    "sources": [
+      {
+        "title": "Missouri Dept. of Conservation: Mosquito larvae",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/mosquito-larvae"
+      },
+      {
+        "title": "Aquarium Science: Aquarium pests",
+        "url": "https://aquariumscience.org/index.php/10-13-pests"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "springtails",
+    "name": "Springtails on the surface",
+    "aliases": [
+      "Collembola",
+      "jumping specks on water"
+    ],
+    "category": "pest",
+    "signs": [
+      "tiny white or grey specks on the water surface",
+      "jump when touched",
+      "gather in the corners or on floating plants",
+      "never swim underwater"
+    ],
+    "cause": "Small land animals that live on damp surfaces and eat mould and decaying plant matter. They come from floating plants, houseplant soil or damp wood.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Touch one. If it jumps, it is a springtail.",
+      "Trim leaves that are rotting above the water."
+    ],
+    "treatment": "Leave them. They do not harm fish, plants or people, and surface-feeding fish eat them. Wipe them up with a paper towel if they bother you.",
+    "prevention": "Remove dead floating leaves and keep the rim and lid clean.",
+    "cautions": [
+      "Do not spray insecticide near an aquarium."
+    ],
+    "sources": [
+      {
+        "title": "sera FAQ: Springtails on the water surface",
+        "url": "https://www.sera.de/us/service/faq/faq-detail/jumping-animals-on-the-water-surface-springtails-collembola"
+      },
+      {
+        "title": "Missouri Dept. of Conservation: Water springtail",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/water-springtail"
+      },
+      {
+        "title": "UKAPS forum: Springtail eruption",
+        "url": "https://www.ukaps.org/forum/threads/springtail-eruption-collembola.32263/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "floating-plant-aphids",
+    "name": "Aphids on floating plants",
+    "aliases": [
+      "waterlily aphid",
+      "Rhopalosiphum nymphaeae",
+      "bugs on water lettuce"
+    ],
+    "category": "pest",
+    "signs": [
+      "small green, brown or black insects on floating leaves",
+      "white shed skins on the leaves",
+      "leaves yellow and curl",
+      "numbers double within a week"
+    ],
+    "cause": "The waterlily aphid and similar species fly in or arrive on plants. They suck sap from duckweed, water lettuce, frogbit and leaves above the surface. Females breed without mating, so numbers climb fast.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Throw away the worst leaves.",
+      "Rinse the rest under running water.",
+      "Hold the plants under the surface for a while so the aphids wash off and fish can eat them."
+    ],
+    "treatment": "Repeat every two or three days for two weeks. Frogbit and water lettuce can lose roots if held under for hours, so keep dunks short. If the infestation is heavy, discard the floating plants and start again from clean ones.",
+    "prevention": "Quarantine floating plants, and check pond or window-grown plants before bringing them in.",
+    "cautions": [
+      "Never use insecticide, soap or oil sprays on plants in or over the tank. They kill fish and shrimp."
+    ],
+    "sources": [
+      {
+        "title": "UW-Milwaukee Field Station: Waterlily aphid",
+        "url": "https://uwm.edu/field-station/bug-of-the-week/waterlily-aphid/"
+      },
+      {
+        "title": "Aquarium Co-Op forum: Aphids",
+        "url": "https://forum.aquariumcoop.com/topic/34011-aphids"
+      },
+      {
+        "title": "Aquasabi wiki: Getting rid of duckweed",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_aquatic-plants_getting-rid-of-duckweed"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "duckweed-takeover",
+    "name": "Duckweed takeover",
+    "aliases": [
+      "Lemna minor",
+      "duckweed",
+      "tiny floating leaves"
+    ],
+    "category": "pest",
+    "signs": [
+      "tiny green leaves cover the surface",
+      "tank below is dark and plants stall",
+      "comes back after every clean-out",
+      "sticks to hands, nets and glass"
+    ],
+    "cause": "One missed frond is enough to restart it. In warm, bright, nutrient-rich water it can double every few days.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Scoop the bulk out with a cup or fine net.",
+      "Clear at least half the surface so light and air get in.",
+      "Wipe fronds off the glass, tubes and lid."
+    ],
+    "treatment": "To remove it for good, lower the water so fronds stick to the glass, wipe them off, and pick the rest out of moss with tweezers. A small surface skimmer catches strays. Check daily for one to two weeks. If you like it, corral it in a floating ring and thin it weekly. It is an excellent nitrate sponge.",
+    "prevention": "Rinse and inspect new plants, nets and bags of fish water.",
+    "cautions": [
+      "A full cover blocks light and slows gas exchange, which can leave fish short of oxygen at night.",
+      "Do not put it into ponds, drains or waterways.",
+      "Do not use herbicide in an aquarium."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Getting rid of duckweed",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_aquatic-plants_getting-rid-of-duckweed"
+      },
+      {
+        "title": "RHS: Duckweed",
+        "url": "https://www.rhs.org.uk/weeds/duckweed"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "bacterial-bloom",
+    "name": "Bacterial bloom (milky water)",
+    "aliases": [
+      "cloudy water",
+      "white cloudy water",
+      "milky water",
+      "new tank bloom"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "water turns milky white or grey within days",
+      "no visible particles",
+      "tank is new, or the filter was just cleaned",
+      "fish may breathe faster"
+    ],
+    "cause": "Free-floating bacteria multiply on dissolved waste. This is usual in a new tank. In an older one it follows overfeeding, a dead animal, medicine, new wood, or a filter that was cleaned too hard.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Test ammonia and nitrite today.",
+      "Add an air stone or raise the filter outlet, because the bloom uses oxygen.",
+      "Stop feeding for a day or two and look for a dead fish or hidden food."
+    ],
+    "treatment": "If ammonia or nitrite shows, change 30 to 50% of the water with dechlorinated, temperature-matched water and repeat as needed. If both are zero, wait. It normally clears by itself in a few days to a few weeks. A UV steriliser clears the look but not the cause.",
+    "prevention": "Cycle the tank before adding fish, feed lightly and rinse filter media only in old tank water, one part at a time.",
+    "cautions": [
+      "Do not replace all the filter media to fix cloudiness. It makes the problem worse.",
+      "The cloud is harmless in itself. Low oxygen and ammonia are what hurt fish."
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: Why is my aquarium water cloudy?",
+        "url": "https://practicalfishkeeping.co.uk/features/why-is-my-aquarium-water-cloudy/"
+      },
+      {
+        "title": "Aquarium Science: Cloudy water",
+        "url": "https://aquariumscience.org/6-2-3-cloudy-water/"
+      },
+      {
+        "title": "Aquasabi wiki: Bacterial bloom",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_algae_bacterial-bloom"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "substrate-dust-cloud",
+    "name": "Dust cloud from new substrate",
+    "aliases": [
+      "cloudy after setup",
+      "sand dust",
+      "gravel dust",
+      "muddy water"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "white, grey or brown haze straight after filling",
+      "fine dust settles on leaves and glass",
+      "worse after planting or digging",
+      "ammonia test is zero"
+    ],
+    "cause": "Fine dust from sand, gravel, new filter media or aquarium soil that was not rinsed, or was stirred while filling.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Let the filter run with fine floss and leave the substrate alone.",
+      "Wipe dust off leaves and glass.",
+      "Rinse or replace the floss when it clogs."
+    ],
+    "treatment": "It usually settles within a few days. If the tank is not stocked, drain most of the water and refill slowly onto a plate or plastic bag. If it lasts more than a week, test for a bacterial bloom, or take the sand out and wash it.",
+    "prevention": "Rinse sand and gravel in small batches until the water runs clear. Do not rinse aquarium soil, since that breaks the grains. Fill slowly over a plate instead.",
+    "cautions": [
+      "Rinse only new filter media under the tap, never media that is already in use.",
+      "Digging fish keep fine particles suspended. That is normal for them."
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: Why is my aquarium water cloudy?",
+        "url": "https://practicalfishkeeping.co.uk/features/why-is-my-aquarium-water-cloudy/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "microbubble-haze",
+    "name": "Haze of tiny bubbles after a water change",
+    "aliases": [
+      "micro bubbles",
+      "bubbles on everything",
+      "cloudy after water change"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "fine bubbles on glass, plants and fish",
+      "appears within an hour of a water change",
+      "clears within a day",
+      "or a constant stream of fine bubbles from the filter outlet"
+    ],
+    "cause": "Cold tap water holds extra dissolved gas, which comes out as tiny bubbles when the water warms. A constant stream points to a loose hose or seal that lets the filter suck in air.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Check when it started. If it followed a water change, wait 24 hours.",
+      "If fish show distress or bubbles under the skin, aerate vigorously at once.",
+      "If it is constant, check every hose joint and the canister seal.",
+      "Watch the fish for frantic swimming or bubbles under the skin."
+    ],
+    "treatment": "Haze after a water change needs no treatment. For filter bubbles, tighten the joints, reseat or replace the O-ring and purge the air.",
+    "prevention": "Match new water to tank temperature. For large changes, stir or stand the water first so extra gas can escape.",
+    "cautions": [
+      "Heavy gas supersaturation can cause gas bubble disease in fish. Fix an air leak in the filter promptly."
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: Why is my aquarium water cloudy?",
+        "url": "https://practicalfishkeeping.co.uk/features/why-is-my-aquarium-water-cloudy/"
+      },
+      {
+        "title": "Aquarium Science: Cloudy water",
+        "url": "https://aquariumscience.org/6-2-3-cloudy-water/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mineral-haze",
+    "name": "White haze after adding minerals or buffer",
+    "aliases": [
+      "buffer cloud",
+      "calcium precipitate",
+      "pH buffer cloudiness"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "white cloud right after dosing a powder",
+      "white dust settles on surfaces",
+      "pH or KH changed the same day"
+    ],
+    "cause": "A pH buffer or mineral powder was added too fast or straight into the tank, so carbonates came out of solution as fine white solids.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Stop dosing.",
+      "Test pH, KH and GH.",
+      "Watch the fish for fast breathing or darting."
+    ],
+    "treatment": "Change 25 to 30% of the water and siphon up the white dust. If pH has moved by more than about 0.5, bring it back with several small water changes instead of another chemical.",
+    "prevention": "Dissolve powders fully in a bucket of water before use, and split large adjustments over several days.",
+    "cautions": [
+      "Do not chase a pH number with more products. Quick swings hurt fish more than a steady value slightly off target."
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: Why is my aquarium water cloudy?",
+        "url": "https://practicalfishkeeping.co.uk/features/why-is-my-aquarium-water-cloudy/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "surface-film",
+    "name": "Oily film on the water surface",
+    "aliases": [
+      "surface scum",
+      "biofilm",
+      "protein film",
+      "oil slick on water"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "dull or rainbow sheen on the surface",
+      "film cracks when touched",
+      "bubbles sit on the surface",
+      "surface barely moves"
+    ],
+    "cause": "A thin layer of proteins, fats and the bacteria that feed on them. It builds where the surface is still and where there is extra food, dying leaves or fresh wood.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Tilt the filter outlet so the surface ripples.",
+      "Lay a sheet of plain kitchen paper on the water for a few seconds and lift the film off.",
+      "Feed less and remove dying leaves."
+    ],
+    "treatment": "Steady surface movement usually ends it. If you need a calm surface for CO2, use a surface skimmer, on a timer if you like. Smoking, cooking oil and aerosol sprays near the tank can also leave a film.",
+    "prevention": "Keep the surface moving, avoid oily foods and trim plants regularly.",
+    "cautions": [
+      "A thick film slows gas exchange, so watch for fish gasping at night.",
+      "More surface movement drives off CO2. Adjust the rate slowly afterwards.",
+      "Skimmers can pull in shrimplets and very small fish."
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Getting rid of surface scum",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_filtration_getting-rid-of-surface-scum"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "white-fuzz-on-wood",
+    "name": "White fuzz on new wood",
+    "aliases": [
+      "driftwood fungus",
+      "wood biofilm",
+      "white slime on wood",
+      "water mold on wood"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "white or clear jelly-like fuzz on wood",
+      "appears within days of adding the wood",
+      "fish and shrimp behave normally",
+      "only on wood or seed pods"
+    ],
+    "cause": "Water moulds and bacteria feeding on sugars that leach out of new wood. The growth stays on the wood and does not spread to healthy fish.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Leave it if nothing seems wrong. Shrimp, snails and some plecos eat it.",
+      "If you dislike it, brush it off under the tap or siphon it away during a water change.",
+      "Press the wood. Hard wood is fine, soft or smelly wood is not."
+    ],
+    "treatment": "It fades by itself in a few weeks to a few months as the food runs out. It may return a few times after cleaning. Remove wood that is soft, smells rotten or keeps clouding the water.",
+    "prevention": "Use hard, dry aquarium wood and soak it for one to two weeks first, changing the water often.",
+    "cautions": [
+      "White tufts on a fish are a separate problem that needs treatment.",
+      "Do not dose the tank with antifungal medicine for fuzz on wood.",
+      "Keep up surface movement. A very heavy growth uses oxygen."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Water mold",
+        "url": "https://aquariumscience.org/index.php/16-10-water-mold/"
+      },
+      {
+        "title": "Practical Fishkeeping: Why is my aquarium water cloudy?",
+        "url": "https://practicalfishkeeping.co.uk/features/why-is-my-aquarium-water-cloudy/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tannin-stained-water",
+    "name": "Yellow or brown water from tannins",
+    "aliases": [
+      "tea coloured water",
+      "tannins",
+      "blackwater tint",
+      "yellow water"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "water is clear but tinted yellow or tea-brown",
+      "started after adding wood, leaves or cones",
+      "fish behave normally"
+    ],
+    "cause": "Wood, leaves and seed pods release tannins and other humic substances. They tint the water and can lower pH a little when KH is low.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Test nitrate. Yellow water in an old tank without wood can mean overdue water changes.",
+      "Check pH and KH if your water is soft."
+    ],
+    "treatment": "It is safe for most fish, and blackwater species do well in it. To clear it, change water weekly and run activated carbon or a resin such as Purigen in the filter. The wood gives off less over the following weeks to months.",
+    "prevention": "Soak wood for one to two weeks and change the soak water until it stays pale.",
+    "cautions": [
+      "Take carbon out before using medicine, because it removes the drug.",
+      "With KH near zero, tannins can pull pH down further. Test weekly."
+    ],
+    "sources": [
+      {
+        "title": "Aquatic Eden: How to remove tannins from aquarium water",
+        "url": "https://www.aquatic-eden.com/how-to-remove-tannins-from-aquarium-water/"
+      },
+      {
+        "title": "Practical Fishkeeping: Why is my aquarium water cloudy?",
+        "url": "https://practicalfishkeeping.co.uk/features/why-is-my-aquarium-water-cloudy/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "limescale-on-glass",
+    "name": "White crust at the waterline",
+    "aliases": [
+      "limescale",
+      "hard water stains",
+      "calcium deposit on glass"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "white chalky line where the water meets the glass",
+      "crust on the lid, heater or filter outlet",
+      "water is hard",
+      "tank is topped up often"
+    ],
+    "cause": "Water evaporates and leaves its minerals behind. Topping up with hard tap water adds more each time, so hardness in the tank slowly climbs too.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Test GH and KH and compare them with your tap water.",
+      "Scrape soft crust with a plastic card before it hardens."
+    ],
+    "treatment": "Lower the water a few centimetres, hold a cloth dampened with white vinegar on the crust for 15 minutes, then scrape and wipe with clean water. Soak removable parts in vinegar outside the tank and rinse well.",
+    "prevention": "Use a lid. Replace evaporated water with reverse osmosis or distilled water, and use normal mineralised water for water changes.",
+    "cautions": [
+      "Keep vinegar out of the tank water. It lowers pH.",
+      "Never mix vinegar with bleach. It gives off toxic gas.",
+      "Do not use household descaler or glass cleaner on a running tank."
+    ],
+    "sources": [
+      {
+        "title": "Cuteness: How to clean lime scale from a fish tank",
+        "url": "https://www.cuteness.com/article/clean-lime-scale-fish-tank"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "black-substrate-gas",
+    "name": "Black patches and gas in the substrate",
+    "aliases": [
+      "anaerobic substrate",
+      "hydrogen sulphide",
+      "rotten egg smell",
+      "gas pockets"
+    ],
+    "category": "water-quality",
+    "signs": [
+      "black areas in the sand against the glass",
+      "bubbles rise when the substrate is touched",
+      "rotten egg smell",
+      "plant roots brown and soft"
+    ],
+    "cause": "Waste is breaking down where no oxygen reaches. Fine, deep or packed sand and buried food make it likely. Dark colour without a smell is often just harmless iron compounds or humic stain.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Do not stir the whole bed at once.",
+      "Smell the water you siphon out. No bad smell means low concern.",
+      "Add an air stone before you disturb anything.",
+      "If it smells of rotten eggs or fish are distressed, change water immediately without stirring the bed."
+    ],
+    "treatment": "Clear a small section at each water change with the siphon close to the surface, spread over several weeks. Reduce substrate depth to 3 to 5 cm where there are no plants, and add rooted plants or burrowing snails. If the smell is strong throughout, move the animals to another container before you take the bed out.",
+    "prevention": "Keep fine sand shallow, vacuum open areas, remove dead roots and do not bury food.",
+    "cautions": [
+      "Hydrogen sulphide is toxic to fish. Sources disagree on whether aquariums make enough to matter, so work in small sections and aerate.",
+      "If fish gasp after you disturb the bed, change half the water at once."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Anaerobic science",
+        "url": "https://aquariumscience.org/index.php/14-2-4-1-anaerobic-science"
+      },
+      {
+        "title": "FAO: Water quality in ponds, hydrogen sulphide",
+        "url": "https://www.fao.org/4/ac183e/AC183E11.htm"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "heater-stuck-on",
+    "name": "Heater stuck on",
+    "aliases": [
+      "overheated tank",
+      "heater malfunction",
+      "water too hot",
+      "thermostat failure"
+    ],
+    "category": "equipment",
+    "signs": [
+      "water well above the set temperature",
+      "heater light never goes off",
+      "fish gasp at the surface or dart",
+      "glass feels hot"
+    ],
+    "cause": "The heater's switch or thermostat has failed in the on position. Warm water holds less oxygen while fish need more, so they can run short of oxygen quickly.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Switch the heater off at the socket and unplug it.",
+      "Add an air stone and aim the filter outlet at the surface.",
+      "Turn the lights off, open the lid and point a fan across the water.",
+      "Check the temperature with a second thermometer."
+    ],
+    "treatment": "Let the tank cool over several hours. If fish are in distress, change up to 20% of the water with water a couple of degrees cooler, and repeat later if needed. Do not feed that day. Replace the heater and never trust the failed one again. Test ammonia over the next two days, because heat can harm filter bacteria.",
+    "prevention": "Run the heater through a separate temperature controller with a high-limit cut-off, and check a thermometer daily. Two small heaters are safer than one large one, since one stuck unit heats the tank more slowly.",
+    "cautions": [
+      "Do not add ice or a large amount of cold water. A sudden drop can be worse than the heat.",
+      "Let the heater cool in the water for 15 to 30 minutes after unplugging, before you lift it out."
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: How to stop a tank from overheating",
+        "url": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-to-stop-a-tank-from-overheating/"
+      },
+      {
+        "title": "Practical Fishkeeping: What should I do if my fish are gasping?",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/"
+      },
+      {
+        "title": "Bulk Reef Supply: Aquarium heater failure",
+        "url": "https://www.bulkreefsupply.com/content/post/aquarium-heater-failure"
+      },
+      {
+        "title": "Swell UK: Why isn't my aquarium heater working?",
+        "url": "https://www.swelluk.com/help-guides/why-isnt-my-aquarium-heater-working/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "heater-not-heating",
+    "name": "Heater not heating",
+    "aliases": [
+      "cold tank",
+      "heater not working",
+      "heater light off"
+    ],
+    "category": "equipment",
+    "signs": [
+      "water several degrees below the set temperature",
+      "heater light stays off, or is on without warming",
+      "fish slow, pale or resting on the bottom",
+      "room is cold"
+    ],
+    "cause": "Common reasons are a failed element, no power, a wrong setting, a heater sticking out of the water, or one too small for a cold room.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Check the plug, fuse and any timer or controller.",
+      "Confirm the temperature with a second thermometer.",
+      "Make sure the heater is fully underwater to its marked line and sits in good flow.",
+      "Follow its water level markings and place it in good flow before switching it back on.",
+      "Wrap the tank in towels or blankets and close the lid, leaving a gap for air."
+    ],
+    "treatment": "If the light is on and the water stays cold after a few hours, replace the heater. Warm the tank slowly, by about 1 °C per hour. Feed little until the temperature is normal, and watch for white spot over the next two weeks.",
+    "prevention": "Allow about 1 watt per litre, and more in a cold room. Keep a spare heater and check the temperature daily.",
+    "cautions": [
+      "Unplug the heater before every water change. A hot heater out of water can crack.",
+      "Do not pour hot water into the tank. Mix warm water in a bucket first and check it."
+    ],
+    "sources": [
+      {
+        "title": "Swell UK: Why isn't my aquarium heater working?",
+        "url": "https://www.swelluk.com/help-guides/why-isnt-my-aquarium-heater-working/"
+      },
+      {
+        "title": "AllPondSolutions: Troubleshooting your aquarium heater",
+        "url": "https://support.allpondsolutions.co.uk/support/solutions/articles/44001284186-troubleshooting-your-aquarium-heater"
+      },
+      {
+        "title": "NC State Veterinary Medicine: Aquariums and ponds during power outages",
+        "url": "https://cvm.ncsu.edu/news/dealing-with-aquariums-and-ponds-during-power-outages/"
+      },
+      {
+        "title": "Chewy: Keeping aquarium fish alive during a power outage",
+        "url": "https://www.chewy.com/education/fish/general/how-to-keep-your-aquarium-fish-alive-during-a-power-outage"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "electric-shock-from-tank",
+    "name": "Tingle or shock from the water",
+    "aliases": [
+      "stray voltage",
+      "cracked heater",
+      "electric shock aquarium",
+      "RCD keeps tripping"
+    ],
+    "category": "equipment",
+    "signs": [
+      "tingling when you touch the water",
+      "RCD or GFCI trips when a device is plugged in",
+      "cracked heater glass or damaged cable",
+      "water inside the heater tube"
+    ],
+    "cause": "Mains current is leaking into the water from a damaged heater, pump, light or cable. It can kill you.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Do not put your hand back in the water.",
+      "Switch off the power at the breaker or fuse box, not at a wet plug.",
+      "Unplug every aquarium device with dry hands.",
+      "Get medical advice after any real shock, even if you feel fine."
+    ],
+    "treatment": "With the power off, inspect every cable and heater. Discard anything cracked, corroded or with water inside. Restore devices one at a time on a socket protected by an RCD or GFCI. If it trips again, the last item is faulty. Run a battery air pump for the fish while you work.",
+    "prevention": "Put the whole tank on RCD or GFCI protection. Hang each cable in a loop below the socket so drips fall to the floor. Unplug equipment before you put your hands in the water.",
+    "cautions": [
+      "Never lift a cracked heater out while it is plugged in.",
+      "A grounding probe does not replace an RCD or GFCI.",
+      "If you are not sure the wiring is safe, call an electrician."
+    ],
+    "sources": [
+      {
+        "title": "Reef Builders: Aquariums and electrical safety",
+        "url": "https://reefbuilders.com/2024/05/13/what-you-need-to-know-about-aquariums-and-electrical-safety"
+      },
+      {
+        "title": "Swell UK: Why isn't my aquarium heater working?",
+        "url": "https://www.swelluk.com/help-guides/why-isnt-my-aquarium-heater-working/"
+      },
+      {
+        "title": "AllPondSolutions: Troubleshooting your aquarium heater",
+        "url": "https://support.allpondsolutions.co.uk/support/solutions/articles/44001284186-troubleshooting-your-aquarium-heater"
+      },
+      {
+        "title": "Bulk Reef Supply: Aquarium heater failure",
+        "url": "https://www.bulkreefsupply.com/content/post/aquarium-heater-failure"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "filter-stopped",
+    "name": "Filter stopped working",
+    "aliases": [
+      "filter not running",
+      "pump failure",
+      "filter won't start"
+    ],
+    "category": "equipment",
+    "signs": [
+      "no flow from the outlet",
+      "motor silent or humming without moving water",
+      "fish near the surface",
+      "water still or cloudy"
+    ],
+    "cause": "Usual causes are a jammed or worn impeller, lost prime after cleaning, a blocked hose or intake, or an electrical fault. Without flow the tank loses oxygen first. The filter bacteria then start to die within hours, fastest in a sealed canister.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Add an air stone straight away.",
+      "Unplug the filter, then clean the impeller and its well.",
+      "Check the hoses, taps and intake, then refill and prime.",
+      "If it was off more than about 4 hours, open it and rinse the media in tank water before restarting."
+    ],
+    "treatment": "If it will not run, keep the media wet and oxygenated. Hang it in the tank near the air stone, or put it in a spare filter. Feed very little, test ammonia and nitrite daily for a week, and change 30 to 50% of the water if either shows.",
+    "prevention": "Clean the impeller every month or two and keep a spare impeller, seal and small air pump.",
+    "cautions": [
+      "Do not restart a canister that has sat for many hours without emptying it. The stale water inside can poison fish.",
+      "Never wash the media under chlorinated tap water."
+    ],
+    "sources": [
+      {
+        "title": "Chewy: Keeping aquarium fish alive during a power outage",
+        "url": "https://www.chewy.com/education/fish/general/how-to-keep-your-aquarium-fish-alive-during-a-power-outage"
+      },
+      {
+        "title": "iFixit: Fluval 306 canister filter troubleshooting",
+        "url": "https://www.ifixit.com/Wiki/Fluval_306_Canister_Filter_Troubleshooting"
+      },
+      {
+        "title": "Aquarium Co-Op: Power outage",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/power-outage"
+      },
+      {
+        "title": "Aquarium Science: Anaerobic science",
+        "url": "https://aquariumscience.org/index.php/14-2-4-1-anaerobic-science"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "filter-weak-flow",
+    "name": "Weak filter flow",
+    "aliases": [
+      "low flow",
+      "filter slow",
+      "clogged filter"
+    ],
+    "category": "equipment",
+    "signs": [
+      "outlet flow weaker than it used to be",
+      "waste settling in corners",
+      "plants stop swaying",
+      "surface film appears"
+    ],
+    "cause": "Clogged sponge or floss is the usual cause. Others are dirty hoses, a blocked intake, a worn impeller, trapped air, or a kinked pipe.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Clear leaves and debris from the intake.",
+      "Squeeze the sponges in a bucket of old tank water.",
+      "Check the hoses for kinks and slime."
+    ],
+    "treatment": "Clean the mechanical sponge first and leave the biological media mostly alone. Brush the hoses and impeller well. If flow is still poor, replace the impeller, then the hoses.",
+    "prevention": "Rinse mechanical media every two to four weeks and brush hoses every few months. A sponge over the intake keeps debris out but needs weekly rinsing.",
+    "cautions": [
+      "Do not clean or replace all media on the same day. You can lose the filter bacteria.",
+      "Unplug the filter before you open it."
+    ],
+    "sources": [
+      {
+        "title": "iFixit: Fluval 306 canister filter troubleshooting",
+        "url": "https://www.ifixit.com/Wiki/Fluval_306_Canister_Filter_Troubleshooting"
+      },
+      {
+        "title": "AllPondSolutions: Why is my external filter making noise?",
+        "url": "https://support.allpondsolutions.co.uk/support/solutions/articles/44001284059-why-is-my-external-filter-making-noise-"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "noisy-filter",
+    "name": "Noisy filter",
+    "aliases": [
+      "rattling filter",
+      "gurgling filter",
+      "humming pump",
+      "air in canister"
+    ],
+    "category": "equipment",
+    "signs": [
+      "rattle, grind or buzz from the motor",
+      "gurgling or spitting bubbles",
+      "noise began after cleaning",
+      "cabinet vibrates"
+    ],
+    "cause": "Gurgling is trapped air. Rattling or grinding is grit, a chipped or badly seated impeller, or a worn shaft. A hum that stops when you lift the filter is vibration through the cabinet.",
+    "urgency": "watch",
+    "firstSteps": [
+      "Check that the water level covers the intake and that all joints are tight.",
+      "Rock the canister gently and work the primer to release air.",
+      "Unplug it, then clean and reseat the impeller and its cover."
+    ],
+    "treatment": "Replace a chipped impeller, a bent shaft or missing rubber bushes. Refill the canister to the top before closing it. Put a soft mat under the filter and keep it from touching the cabinet walls. If it still grinds, stop using it before it seizes.",
+    "prevention": "Clean the impeller every month or two, grease the seal lightly with silicone grease, and keep sand away from the intake.",
+    "cautions": [
+      "Unplug the filter before touching the impeller.",
+      "Constant fine bubbles from the outlet mean an air leak, which can harm fish.",
+      "Do not use petroleum jelly on rubber seals."
+    ],
+    "sources": [
+      {
+        "title": "AllPondSolutions: Why is my external filter making noise?",
+        "url": "https://support.allpondsolutions.co.uk/support/solutions/articles/44001284059-why-is-my-external-filter-making-noise-"
+      },
+      {
+        "title": "iFixit: Fluval 306 canister filter troubleshooting",
+        "url": "https://www.ifixit.com/Wiki/Fluval_306_Canister_Filter_Troubleshooting"
+      },
+      {
+        "title": "Practical Fishkeeping: Why is my aquarium water cloudy?",
+        "url": "https://practicalfishkeeping.co.uk/features/why-is-my-aquarium-water-cloudy/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "canister-filter-leak",
+    "name": "Leaking canister filter",
+    "aliases": [
+      "external filter leak",
+      "O-ring leak",
+      "hose leak"
+    ],
+    "category": "equipment",
+    "signs": [
+      "water under the filter or in the cabinet",
+      "drips from the lid or hose taps",
+      "started after cleaning",
+      "bubbles in the outlet"
+    ],
+    "cause": "The lid seal is dry, dirty, twisted or cracked, or a hose fitting is not fully seated.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Unplug the filter with dry hands.",
+      "Close both hose taps and stand the filter in a bucket or tray.",
+      "Dry everything, then find out whether the drip comes from the top, a fitting or a hose.",
+      "Add an air stone while the filter is off."
+    ],
+    "treatment": "Clean the seal and its groove, look for grit, coat it lightly with silicone grease, and reseat the lid evenly. Push the hose fittings fully home. Replace cracked seals, clips or hoses. Test it in a tray for an hour before you leave it unattended.",
+    "prevention": "Replace the main seal every year or two and keep a spare. Stand the filter in a tray with a cheap leak alarm.",
+    "cautions": [
+      "Silicone grease only. Petroleum products can damage or spoil the seal.",
+      "Keep plugs and power strips off the cabinet floor.",
+      "If the filter is off for more than a few hours, rinse the media in tank water before restarting."
+    ],
+    "sources": [
+      {
+        "title": "AllPondSolutions: My external filter is leaking",
+        "url": "https://support.allpondsolutions.co.uk/support/solutions/articles/44001284081-my-external-filter-is-leaking"
+      },
+      {
+        "title": "iFixit: Fluval 306 canister filter troubleshooting",
+        "url": "https://www.ifixit.com/Wiki/Fluval_306_Canister_Filter_Troubleshooting"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tank-leak",
+    "name": "Leaking or cracked tank",
+    "aliases": [
+      "aquarium leak",
+      "cracked glass",
+      "seam leak",
+      "water on floor"
+    ],
+    "category": "equipment",
+    "signs": [
+      "water on the stand or floor",
+      "water level drops faster than normal evaporation",
+      "bead of water along a seam",
+      "visible crack or chip in the glass"
+    ],
+    "cause": "A silicone seam has aged or been cut, or a pane has cracked from a knock, an uneven stand or a hot heater against the glass. A small leak can open up without warning.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Switch off and unplug everything near the water with dry hands.",
+      "Rule out a filter, hose, airline or lid drip by drying everything and watching.",
+      "Drain the tank below the leak, saving clean tank water in buckets or tubs.",
+      "Move the fish, filter media and heater into a tub or spare tank with an air stone.",
+      "Let the unplugged heater cool before you move it. Follow its instructions before switching it back on."
+    ],
+    "treatment": "A weeping seam in a small, sound tank can be resealed. Empty and dry it, cut out all the old inner silicone, and apply a fresh bead of aquarium-safe silicone. Let it cure for as long as the maker says, at least 48 hours and longer for thick beads. Fill it somewhere safe and watch it for several days before moving fish back. Replace any tank with a cracked pane.",
+    "prevention": "Use a flat, level stand, with a mat under rimless tanks. Keep blades away from the seams and heaters away from the glass. Look over the seams once a year.",
+    "cautions": [
+      "New silicone does not bond to old silicone, so patching over a leak fails.",
+      "Silicone does not make cracked glass safe under water pressure.",
+      "Use only silicone sold as aquarium safe, without mould inhibitor.",
+      "One litre of water weighs one kilogram. Never move a tank with water in it."
+    ],
+    "sources": [
+      {
+        "title": "Loctite: How to patch a leaky fish tank",
+        "url": "https://www.loctiteproducts.com/ideas/fix-stuff/aquarium-silicone-how-to-patch-a-leaky-fish-tank.html"
+      },
+      {
+        "title": "iFixit: How to reseal a 55 gallon fish tank",
+        "url": "https://www.ifixit.com/Guide/How+to+Reseal+a+55+Gallon+Fish+Tank/158155"
+      },
+      {
+        "title": "Aquarium Science: Silicone",
+        "url": "https://aquariumscience.org/index.php/14-12-silicone"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "power-cut",
+    "name": "Power cut",
+    "aliases": [
+      "power outage",
+      "electricity off",
+      "blackout no power"
+    ],
+    "category": "equipment",
+    "signs": [
+      "filter, heater and lights all off",
+      "fish rising to the surface after some hours",
+      "water temperature falling"
+    ],
+    "cause": "With no pump there is little gas exchange, so oxygen is the first danger, sooner in warm or crowded tanks. Heat loss and ammonia follow more slowly. Sealed canister filters go stale in about 4 to 6 hours.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Do not feed.",
+      "Run a battery or USB air pump.",
+      "Without one, if fish are gasping, repeatedly scoop tank water into a jug and pour it back from a height.",
+      "Unplug the heater and filter so they do not restart unattended.",
+      "Wrap the tank in blankets, leaving a gap at the top for air.",
+      "In hot weather keep the surface open for gas exchange."
+    ],
+    "treatment": "For a cut longer than a few hours, open the canister and keep the media wet in the tank near the air stone. Most tropical fish cope with a slow drop to about 18 °C for several hours. When power returns, empty and rinse the filter body in tank water before restarting, warm the tank slowly and wait 24 hours before feeding. Test ammonia and nitrite daily for several days, and watch for white spot for two weeks.",
+    "prevention": "Keep a battery air pump with charged batteries. Light stocking and live plants buy you time.",
+    "cautions": [
+      "Do not restart a canister that sat off for many hours without emptying it first.",
+      "Do not pour hot water straight into the tank.",
+      "Never run a generator, camp stove or charcoal indoors. The carbon monoxide can kill you."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Power outage",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/power-outage"
+      },
+      {
+        "title": "NC State Veterinary Medicine: Aquariums and ponds during power outages",
+        "url": "https://cvm.ncsu.edu/news/dealing-with-aquariums-and-ponds-during-power-outages/"
+      },
+      {
+        "title": "Chewy: Keeping aquarium fish alive during a power outage",
+        "url": "https://www.chewy.com/education/fish/general/how-to-keep-your-aquarium-fish-alive-during-a-power-outage"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "air-pump-back-siphon",
+    "name": "Water siphoning back through the airline",
+    "aliases": [
+      "back siphon",
+      "air pump flood",
+      "missing check valve"
+    ],
+    "category": "equipment",
+    "signs": [
+      "water inside the airline or air pump",
+      "puddle under the air pump",
+      "water level drops after a power cut",
+      "air pump sits below the waterline"
+    ],
+    "cause": "When an air pump stops, water can run back down the airline. If the pump sits below the water level, the siphon keeps draining the tank onto the floor and into the pump.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Lift the airline out of the water to break the siphon.",
+      "Switch off the socket and unplug the pump with dry hands.",
+      "Mop up and check nearby plugs and power strips."
+    ],
+    "treatment": "Throw away an air pump that has had water inside it. Fit a check valve in each airline near the tank rim, with the flapper side towards the pump, and test it by switching the pump off.",
+    "prevention": "Use a check valve on every airline and CO2 line, and replace stiff or old valves and tubing. Placing the pump above the waterline also prevents it.",
+    "cautions": [
+      "If air does not flow, the valve is fitted backwards.",
+      "CO2 lines need a valve rated for CO2. Ordinary plastic ones can fail."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: How to use a check valve",
+        "url": "https://aquariumcoop.com/blogs/faqs/how-to-use-a-check-valve"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "co2-overdose",
+    "name": "CO2 overdose",
+    "aliases": [
+      "too much CO2",
+      "CO2 poisoning",
+      "fish gasping CO2"
+    ],
+    "category": "equipment",
+    "signs": [
+      "fish gasp at the surface or hang near the outlet",
+      "fish sluggish, lying down or not responding",
+      "shrimp stop moving or climb out of the water",
+      "drop checker yellow",
+      "worst late in the lighting period or at first light"
+    ],
+    "cause": "Dissolved CO2 has risen so high that fish cannot clear it from their blood, even when oxygen is good. Causes include a rate turned up too fast, a stuck solenoid or timer, a regulator surge as the cylinder empties, or less surface movement than before.",
+    "urgency": "act-today",
+    "firstSteps": [
+      "Turn the CO2 off at the cylinder.",
+      "Point the filter outlet at the surface and run an air stone at full power.",
+      "Change about 50% of the water with dechlorinated water at the same temperature.",
+      "Open a window if the cylinder itself is leaking."
+    ],
+    "treatment": "Fish that are still breathing often recover once the gas is driven off. Leave the CO2 off for at least a day. Restart at a lower rate, raise it in small steps over several days, and stay in the room for the first full lighting period.",
+    "prevention": "Keep CO2 at or below about 30 mg/L, or 15 mg/L in low-energy tanks. Run it on a timer that stops before lights out, and keep the surface rippling. Replace the cylinder before it is empty, or use a two-stage regulator.",
+    "cautions": [
+      "A drop checker lags by an hour or more, so watch the fish first.",
+      "Do not add pH-raising chemicals. Driving off the CO2 brings the pH back by itself.",
+      "Never raise CO2 just before you go out or go to bed."
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: CO2, striking the balance",
+        "url": "https://www.practicalfishkeeping.co.uk/features/co2-striking-the-balance/"
+      },
+      {
+        "title": "Practical Fishkeeping: What should I do if my fish are gasping?",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/"
+      },
+      {
+        "title": "2Hr Aquarist: CO2 fine tuning",
+        "url": "https://www.2hraquarist.com/blogs/choosing-co2-why/co2-fine-tuning-3-techniques"
+      },
+      {
+        "title": "Aquarium Co-Op: Single stage vs two stage regulators",
+        "url": "https://www.aquariumcoop.com/blogs/faqs/what-is-the-difference-between-a-single-stage-vs-two-stage-regulator"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "co2-cylinder-empty",
+    "name": "CO2 cylinder running out",
+    "aliases": [
+      "empty CO2 bottle",
+      "end of tank dump",
+      "CO2 pressure dropping"
+    ],
+    "category": "equipment",
+    "signs": [
+      "high-pressure gauge dropping quickly",
+      "bubble rate slows or surges",
+      "drop checker turns blue",
+      "plants stall or algae appears after weeks of good growth"
+    ],
+    "cause": "Cylinder pressure stays steady while liquid CO2 remains, then falls fast once only gas is left. As it falls, some single-stage regulators let the output rise and push a burst of CO2 into the tank.",
+    "urgency": "act-this-week",
+    "firstSteps": [
+      "Check the high-pressure gauge.",
+      "Close the cylinder valve if the pressure is well below its usual reading.",
+      "Lower the light until CO2 is running again."
+    ],
+    "treatment": "Swap or refill the cylinder, fit a new washer if your regulator uses one, and test the joints with soapy water. Reset the bubble rate from low and bring it up over a few days while watching the fish.",
+    "prevention": "Note the date of each refill and swap before the gauge drops. A two-stage regulator holds its output steady as the cylinder empties.",
+    "cautions": [
+      "Do not leave a nearly empty cylinder running on a single-stage regulator while you are away.",
+      "Have cylinders refilled only by a qualified supplier, and store them upright and secured."
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Single stage vs two stage regulators",
+        "url": "https://www.aquariumcoop.com/blogs/faqs/what-is-the-difference-between-a-single-stage-vs-two-stage-regulator"
+      },
+      {
+        "title": "Practical Fishkeeping: CO2, striking the balance",
+        "url": "https://www.practicalfishkeeping.co.uk/features/co2-striking-the-balance/"
+      },
+      {
+        "title": "JBL: Deficiency symptoms",
+        "url": "https://www.jbl.de/en/areas/section/95/deficiency-symptoms?country=gb"
+      }
+    ],
+    "confidence": "medium"
+  }
+]

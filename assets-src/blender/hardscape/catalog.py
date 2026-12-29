@@ -1,0 +1,36 @@
+"""What each asset is, for the baker and for public/assets/hardscape/index.json."""
+TRIS, TEX = (13900, 2450), 2048
+_LIME = "Slowly dissolves and raises hardness and pH."
+CATALOG = {
+    # Rocks ------------------------------------------------------------------
+    "seiryu-a": dict(name="Seiryu peak", category="rock", material="seiryu", depth=.005, steep=.45, affectsWater="raises", materialNote="Fluted blue-grey limestone with white calcite veins. " + _LIME, charts=84),
+    "seiryu-b": dict(name="Seiryu ridge", category="rock", material="seiryu", depth=.005, steep=.45, affectsWater="raises", materialNote="A long, low ridge of fluted blue-grey limestone. " + _LIME, charts=84),
+    "seiryu-c": dict(name="Seiryu companion", category="rock", material="seiryu", depth=.005, steep=.45, affectsWater="raises", materialNote="A small fluted limestone to set beside a larger one. " + _LIME, charts=70, tris=(9000, 1800)),
+    "dragon-a": dict(name="Dragon stone tower", category="rock", material="dragon", affectsWater="neutral", materialNote="Ohko clay stone, full of holes that hold moss and small plants. Does not change the water.", charts=96),
+    "dragon-b": dict(name="Dragon stone ledge", category="rock", material="dragon", affectsWater="neutral", materialNote="A low, pitted piece of ohko clay stone. Does not change the water.", charts=96),
+    "lava-a": dict(name="Lava rock", category="rock", material="lava", affectsWater="neutral", materialNote="Porous basalt. Its pores house filter bacteria. Rough on soft bellies.", charts=80),
+    "lava-b": dict(name="Lava rock, small", category="rock", material="lava", affectsWater="neutral", materialNote="A small piece of porous basalt. Its pores house filter bacteria.", charts=70, tris=(10000, 2000)),
+    "slate-stack": dict(name="Slate stack", category="rock", material="slate", affectsWater="neutral", materialNote="Flat slate plates laid on top of each other. Does not change the water.", ao=.022, charts=90),
+    "slate-shard": dict(name="Slate shards", category="rock", material="slate", affectsWater="neutral", materialNote="Upright blades of split slate. Does not change the water.", charts=70),
+    "river-stones": dict(name="River stones", category="rock", material="pebbles", affectsWater="neutral", materialNote="Mixed smooth stones: granite, basalt, quartzite. Safe for bottom fish.", charts=76, views=[(-25, 24, 1.15, (0, 0, 0)), (40, 48, 1.15, (0, 0, 0)), (10, 16, 2.6, (0, 0, .05))]),
+    "river-boulder": dict(name="River boulder", category="rock", material="boulder", affectsWater="neutral", materialNote="A water-worn granite boulder. Does not change the water.", charts=30, tris=(9000, 1600)),
+    "petrified-wood-a": dict(name="Petrified wood", category="rock", material="petrified", affectsWater="neutral", materialNote="Fossil wood turned to silica, with its grain and rings. Does not change the water.", charts=80),
+    "sandstone-ledge": dict(name="Sandstone ledge", category="rock", material="sandstone", affectsWater="neutral", materialNote="Layered golden sandstone with an overhang to hide under. Test with vinegar: some sandstone holds lime.", charts=84),
+    "quartz-a": dict(name="Quartz cluster", category="rock", material="quartz", affectsWater="neutral", materialNote="Milky quartz with crystal points. Does not change the water. Tips are sharp, so keep it away from long fins.", charts=110),
+    "texas-holey-rock": dict(name="Texas holey rock", category="rock", material="holey", affectsWater="raises", materialNote="Honeycomb limestone, a classic for African cichlids. " + _LIME, charts=96),
+    # Woods ------------------------------------------------------------------
+    "malaysian-driftwood-a": dict(name="Malaysian driftwood", category="wood", material="driftwood", grain="woods", affectsWater="lowers", materialNote="Dense dark wood that sinks by itself. Releases tannins that tint the water and gently lower pH.", charts=60),
+    "malaysian-driftwood-b": dict(name="Malaysian driftwood, upright", category="wood", material="driftwood", grain="woods", affectsWater="lowers", materialNote="An upright forked piece of dense dark wood. Releases tannins that gently lower pH.", charts=60),
+    "spider-wood-a": dict(name="Spider wood crown", category="wood", material="spider", grain="woods", affectsWater="lowers", materialNote="Azalea root with long winding branches. Floats until soaked and may grow a harmless white film at first.", charts=90),
+    "spider-wood-b": dict(name="Spider wood arch", category="wood", material="spider", grain="woods", affectsWater="lowers", materialNote="A sweeping arch of azalea root. Floats until soaked and may grow a harmless white film at first.", charts=90),
+    "manzanita-branch": dict(anchor="foot", name="Manzanita branch", category="wood", material="manzanita", grain="woods", affectsWater="neutral", materialNote="Hard, smooth red branches. Releases few tannins.", charts=70),
+    "cholla-wood": dict(name="Cholla wood", category="wood", material="cholla", affectsWater="lowers", materialNote="The hollow skeleton of a cactus. Shrimp graze on it and hide inside. Softens within a year or two.", charts=70, ao=.03),
+    "bogwood-stump": dict(name="Bogwood stump", category="wood", material="bogwood", grain="woods", affectsWater="lowers", materialNote="An old hollow stump with spreading roots. Releases tannins that tint the water and gently lower pH.", charts=76),
+    "bonsai-tree-wood": dict(anchor="foot", name="Bonsai tree", category="wood", material="bonsai", grain="woods", affectsWater="lowers", materialNote="A tree shape built from twisted driftwood. Tie moss to the branches to make a crown.", charts=90),
+    "bamboo-canes": dict(name="Bamboo canes", category="wood", material="bamboo", affectsWater="neutral", materialNote="Dried canes. Untreated bamboo rots in water, so use sealed canes.", charts=70),
+    # Botanicals ---------------------------------------------------------------
+    "almond-leaves": dict(name="Indian almond leaves", category="botanical", material="leaf", plate="almond-leaf-dry", affectsWater="lowers", materialNote="Dried Terminalia leaves. They release tannins, gently lower pH and feed shrimp. Replace after four to eight weeks.", ao=.03, views=[(-25, 28, 1.25, (0, 0, 0)), (40, 55, 1.25, (0, 0, 0)), (10, 22, 3.0, (0, -.1, 0))]),
+    "alder-cones": dict(name="Alder cones", category="botanical", material="cones", affectsWater="lowers", materialNote="Small black alder cones, rich in tannins. One or two per 10 litres is a gentle start.", charts=100, tex=1024, ao=.004, views=[(-25, 24, 1.1, (0, 0, 0)), (40, 50, 1.1, (0, 0, 0)), (10, 18, 2.8, (0, 0, 0))]),
+    "oak-leaves": dict(name="Oak leaves", category="botanical", material="leaf", plate="oak-leaf-dry", affectsWater="lowers", materialNote="Dried brown oak leaves. They release tannins slowly and give fry and shrimp cover.", ao=.02, views=[(-25, 28, 1.25, (0, 0, 0)), (40, 55, 1.25, (0, 0, 0)), (10, 22, 3.0, (0, -.1, 0))]),
+    "seed-pods": dict(name="Seed pods", category="botanical", material="pods", affectsWater="lowers", materialNote="A dried lotus pod with small woody husks. Boil before use. They release tannins and make caves for small fish.", charts=90, ao=.03, views=[(-25, 22, 1.15, (0, 0, 0)), (40, 42, 1.15, (0, 0, 0)), (-6, 20, 2.6, (-.2, 0, 0))]),
+}

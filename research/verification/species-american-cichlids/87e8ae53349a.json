@@ -1,0 +1,133 @@
+{
+ "file": "species-american-cichlids",
+ "ids": [
+  "umbee-cichlid",
+  "yellowjacket-cichlid",
+  "topaz-cichlid",
+  "panda-uaru",
+  "three-spot-cichlid",
+  "bay-snook"
+ ],
+ "hashes": {
+  "umbee-cichlid": "21dfc35e2aca",
+  "yellowjacket-cichlid": "20d0496c3cfb",
+  "topaz-cichlid": "46a4a9030ad6",
+  "panda-uaru": "6df3c54d48ea",
+  "three-spot-cichlid": "64070007779a",
+  "bay-snook": "2edec00fb8bf"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "umbee-cichlid",
+  "yellowjacket-cichlid",
+  "topaz-cichlid",
+  "panda-uaru",
+  "three-spot-cichlid",
+  "bay-snook"
+ ],
+ "corrections": [
+  {
+   "id": "umbee-cichlid",
+   "path": "flags",
+   "current": "[\"predator\",\"territorial\",\"conspecific-aggression\",\"not-recommended\",\"jumper\",\"shrimp-eater\"]",
+   "proposed": "[\"predator\",\"territorial\",\"conspecific-aggression\",\"not-recommended\",\"jumper\",\"shrimp-eater\",\"digger\",\"hybridises\"]",
+   "reason": "Umbees dig extensively, can undermine rocks and may hybridise with Vieja maculicauda.",
+   "sourceUrl": "https://cichlidamerique.fr/blog/kronoheros-umbriferum",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "umbee-cichlid",
+   "path": "compatibility",
+   "current": "\"A half-metre hunter that eats fish, shrimp and crabs. Temper differs by strain, from tolerant to fierce, so have a separate tank ready before trying big Vieja or Parachromis with it.\"",
+   "proposed": "\"A half-metre hunter that eats fish, shrimp and crabs. Temper differs by strain. Keep alone unless you have a much larger tank and a separate tank ready. Avoid Vieja maculicauda because of hybridisation risk.\"",
+   "reason": "The blanket suggestion of large Vieja includes a species specifically discouraged because of aggression and hybridisation risk.",
+   "sourceUrl": "https://aquainfo.nl/artikel/kronoheros-umbrifer/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "yellowjacket-cichlid",
+   "path": "scientific",
+   "current": "\"Parachromis friedrichsthalii\"",
+   "proposed": "\"Parachromis multifasciatus\"",
+   "reason": "Morgenstern's 2018 revision assigned the northern yellow jacket guapote described here to P. multifasciatus. P. friedrichsthalii applies to the more southerly species formerly called P. loisellei.",
+   "sourceUrl": "https://pdfs.semanticscholar.org/1b35/b2abb12e81bc56c444d927d066e30f3f6ff5.pdf#page=7",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "yellowjacket-cichlid",
+   "path": "sexing",
+   "current": "\"Females turn bright yellow with black markings. Males are larger and more silver with fine red spots.\"",
+   "proposed": "\"Females are brighter yellow with clearer black markings. Males are larger with fine black spots on the body and fins.\"",
+   "reason": "The Nordic Cichlid Society describes black spotting in males of P. multifasciatus. Red spotting is not a reliable identifying feature.",
+   "sourceUrl": "https://www.ciklid.org/artregister/art.php?ID=464",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "topaz-cichlid",
+   "path": "groupNote",
+   "current": "\"One pair in 90 cm; more pairs only with 40 cm or more of floor each.\"",
+   "proposed": "\"One pair in 90 cm. For multiple pairs, allow at least 120 cm with separate territories and plenty of cover.\"",
+   "reason": "The existing rule allows two pairs in 90 cm, which Seriously Fish considers barely adequate for one pair. Tropical Fish Hobbyist recommends at least 120 cm for multiple pairs.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/twelve-types-of-dwarf-cichlids-from-central-america",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "three-spot-cichlid",
+   "path": "flags",
+   "current": "[\"territorial\",\"predator\",\"conspecific-aggression\",\"digger\",\"species-only\",\"hybridises\",\"shrimp-eater\"]",
+   "proposed": "[\"territorial\",\"predator\",\"conspecific-aggression\",\"digger\",\"species-only\",\"hybridises\",\"shrimp-eater\",\"invasive-regulated\"]",
+   "reason": "Indonesia's official invasive alien fish quarantine identification guide lists this species. Invasive populations are also documented in peer-reviewed research.",
+   "sourceUrl": "https://jdih.karantinaindonesia.go.id/storage/common/dokumen/2024KepDeputiKI13.pdf#page=46",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "three-spot-cichlid",
+   "path": "compatibility",
+   "current": "\"A main ancestor of the flowerhorn and just as hostile. Large armoured catfish in 750 L are the only common success.\"",
+   "proposed": "\"A likely ancestor of the flowerhorn and very aggressive. Best kept alone. Very large catfish or robust cichlids may work in a very large tank, but be ready to separate them.\"",
+   "reason": "Specialist accounts describe occasional success with other robust cichlids and warn that even large tankmates can be killed. There is no reliable 750 L catfish exception.",
+   "sourceUrl": "https://cichlidamerique.fr/amphilophus-trimaculatum-article-n4-eau-comportement-alimentation-aquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "bay-snook",
+   "path": "compatibility",
+   "current": "\"The jaws shoot forward to swallow surprisingly large fish, but it is not a brawler. Calm big fish such as Vieja melanura or silver dollars over 15 cm fit; red devils do not.\"",
+   "proposed": "\"The jaws shoot forward to swallow fish up to half its own length. Choose calm, large tankmates such as adult Vieja melanura that are too big to swallow. Avoid red devils.\"",
+   "reason": "Experienced breeders report predation on fish up to half the snook's length. A 15 cm threshold cannot protect tankmates from a 36 cm or larger adult.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/central-american-cichlids/135-petenia-splendida.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "umbee-cichlid",
+   "note": "Reliable species-specific evidence for habitual jumping and the upper lifespan estimate was limited."
+  },
+  {
+   "id": "yellowjacket-cichlid",
+   "note": "Older husbandry sources conflate two species. The exact lifespan and 700 L mixed-tank recommendation remain uncertain."
+  },
+  {
+   "id": "topaz-cichlid",
+   "note": "Sources disagree about which sex is more colourful. The existing description agrees with Maidenhead Aquatics and the Dutch Cichlid Association."
+  },
+  {
+   "id": "panda-uaru",
+   "note": "The husbandry ranges and group requirements are supported, but reliable lifespan evidence is sparse."
+  },
+  {
+   "id": "bay-snook",
+   "note": "Specialist sources describe primarily upper-water swimming. The permitted category for that level was not supplied. I could not verify that many new arrivals accept only live fish."
+  }
+ ]
+}

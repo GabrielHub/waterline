@@ -1,0 +1,223 @@
+{
+ "file": "species-tetras-2",
+ "ids": [
+  "oblique-penguin-tetra",
+  "rainbow-tetra",
+  "redeye-tetra",
+  "silvertip-tetra",
+  "silver-tetra",
+  "silvery-black-tail-tetra",
+  "white-skirt-tetra",
+  "mexican-tetra",
+  "moenkhausia-rubra",
+  "piaba-tetra",
+  "xingu-black-neon-tetra",
+  "nego-dagua-tetra"
+ ],
+ "hashes": {
+  "oblique-penguin-tetra": "23963d108453",
+  "rainbow-tetra": "e4dfeddee7f7",
+  "redeye-tetra": "4b0293bfd570",
+  "silvertip-tetra": "bfe889a559fd",
+  "silver-tetra": "e0e36c270344",
+  "silvery-black-tail-tetra": "4edec61aeca7",
+  "white-skirt-tetra": "39593fa297ec",
+  "mexican-tetra": "d24041fbd4a0",
+  "moenkhausia-rubra": "5ef5ee8931b0",
+  "piaba-tetra": "8415964401b5",
+  "xingu-black-neon-tetra": "328e468de214",
+  "nego-dagua-tetra": "ede450fd957b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "oblique-penguin-tetra",
+  "rainbow-tetra",
+  "redeye-tetra",
+  "silvertip-tetra",
+  "silver-tetra",
+  "silvery-black-tail-tetra",
+  "white-skirt-tetra",
+  "mexican-tetra",
+  "moenkhausia-rubra",
+  "piaba-tetra",
+  "xingu-black-neon-tetra",
+  "nego-dagua-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "oblique-penguin-tetra",
+   "path": "care",
+   "current": "\"The black band runs only along the lower tail, not the whole flank. Give more length than for T. boehlkei and slightly acidic water.\"",
+   "proposed": "\"The black band runs from the lower tail onto the rear flank, fading before the dorsal fin. Give more length than for T. boehlkei and slightly acidic water.\"",
+   "reason": "The stripe extends onto the body and slopes upwards. This is an important identification feature.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/thayeria-obliqua",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "oblique-penguin-tetra",
+   "path": "flags",
+   "current": "[\"jumper\",\"wild-caught\"]",
+   "proposed": "[\"jumper\",\"wild-caught\",\"fin-nipper\"]",
+   "reason": "Seriously Fish documents a risk of fin nipping, particularly in undersized groups.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/thayeria-obliqua",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "redeye-tetra",
+   "path": "origin",
+   "current": "\"Paraguay, southern Brazil and Argentina; all shop fish are farmed\"",
+   "proposed": "\"Paraguay, southern Brazil and Argentina; most shop fish are farmed\"",
+   "reason": "Aquarium Glaser documented a commercial shipment of wild-caught specimens from Paraguay.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/moenkhausia_sanctaefilomenae_wild_en/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "redeye-tetra",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Redeye tetras sometimes eat duckweed and tender leaves of aquarium plants.",
+   "sourceUrl": "https://www.garnelio.de/en/products/rotaugenmoenkhausia-moenkhausia-sanctaefilomenae",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "silvery-black-tail-tetra",
+   "path": "aliases",
+   "current": "[\"Bandtail tetra\",\"Scissortail tetra\",\"Moenkhausia dichroura\"]",
+   "proposed": "[\"Scissortail tetra\"]",
+   "reason": "M. dichroura and M. intermedia are distinct valid species. Brazil's ornamental fish list assigns Bandtail tetra to M. dichroura and Scissortail tetra to M. intermedia.",
+   "sourceUrl": "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/saude-animal/programas-de-saude-animal/arquivos-programas-sanitarios/in_inter_mpa_mma_01_2012_.pdf#page=23",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "silvery-black-tail-tetra",
+   "path": "gh",
+   "current": "[2,12]",
+   "proposed": "[2,4]",
+   "reason": "FishBase reports hardness up to 4 dGH, and Aquarismo Paulista recommends 1 to 4 dGH. The stated upper limit substantially exceeds those species-specific recommendations.",
+   "sourceUrl": "https://www.aquarismopaulista.com/tetra-corintiano-moenkhausia-intermedia/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "silvery-black-tail-tetra",
+   "path": "flags",
+   "current": "[\"jumper\",\"wild-caught\"]",
+   "proposed": "[\"jumper\",\"wild-caught\",\"fin-nipper\"]",
+   "reason": "The species can nip slow or long-finned tankmates, especially when crowded or kept in small groups.",
+   "sourceUrl": "https://www.aquarismopaulista.com/tetra-corintiano-moenkhausia-intermedia/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "moenkhausia-rubra",
+   "path": "sexing",
+   "current": "\"Not documented for the hobby; ripe females are probably deeper.\"",
+   "proposed": "\"Adult males have slightly longer pelvic fins than females.\"",
+   "reason": "The original species description documents this difference and confirms sex by dissection.",
+   "sourceUrl": "https://pdfs.semanticscholar.org/5b53/77abeeae1e4fd95d2d240f599836763a6283.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "piaba-tetra",
+   "path": "origin",
+   "current": "\"Upper Tapajós basin, Mato Grosso, Brazil\"",
+   "proposed": "\"Upper Tapajós and upper Xingu basins, Mato Grosso, Brazil\"",
+   "reason": "A peer-reviewed taxonomic study records M. phaeonota from a clear-water stream in the upper Xingu basin as well.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/4g9smvHztHYDd4HVTCSKKFH/?lang=en",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "xingu-black-neon-tetra",
+   "path": "groupNote",
+   "current": "\"Eight or more; they form loose schools in current.\"",
+   "proposed": "\"Eight or more. They form loose schools in rocky shelters out of the direct current.\"",
+   "reason": "Field observations published under the synonym Astyanax dnophos found loose groups sheltering from direct current among rocks in rapids.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/rcx9bNwdQ4z7RCcs3RnTVVg/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "xingu-black-neon-tetra",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"jumper\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"jumper\",\"wild-caught\",\"needs-cover\"]",
+   "reason": "Field observations and aquarium guidance both describe the importance of shaded rocky crevices and sheltered areas.",
+   "sourceUrl": "https://www.aquarismopaulista.com/tetraxingu-moenkhausia-heikoi/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "xingu-black-neon-tetra",
+   "path": "sexing",
+   "current": "\"Not documented for the hobby.\"",
+   "proposed": "\"Males are slimmer with stronger blue reflections. Females are rounder when carrying eggs.\"",
+   "reason": "Aquarismo Paulista provides a species-specific account of visible differences between adult males and females.",
+   "sourceUrl": "https://www.aquarismopaulista.com/tetraxingu-moenkhausia-heikoi/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "nego-dagua-tetra",
+   "path": "scientific",
+   "current": "\"Hyphessobrycon negodagua\"",
+   "proposed": "\"Hasemania negodagua\"",
+   "reason": "The 2024 phylogenomic revision transferred this species to Hasemania. FishBase accepts the new combination.",
+   "sourceUrl": "https://www.fishbase.se/summary/58392",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nego-dagua-tetra",
+   "path": "care",
+   "current": "\"New arrivals are plain silver and need weeks of settling before males darken. Floating plants and a planted border speed that up, and it does not need high heat.\"",
+   "proposed": "\"New arrivals are plain silver. Males may darken during courtship after just a few days. Provide floating plants and a planted border. It does not need high heat.\"",
+   "reason": "Aquarium Glaser observed acclimated males displaying their black courtship colour within days. Several weeks are not required.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/hyphessobrycon-negodagua-4/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "rainbow-tetra",
+   "note": "Seriously Fish recommends 120 cm, while Aqualog accepts substantially shorter tanks. The precise 30 cm territory allowance per male remains unverified."
+  },
+  {
+   "id": "silvertip-tetra",
+   "note": "Aquarium Co-Op warns that adults eat dwarf shrimp, while other keepers report successful coexistence with adult shrimp. The existing caution rating is defensible."
+  },
+  {
+   "id": "silver-tetra",
+   "note": "Published tank recommendations vary considerably. Reliable species-specific captive longevity and shrimp predation data are limited."
+  },
+  {
+   "id": "silvery-black-tail-tetra",
+   "note": "The exact Silvery black-tail trade name is ambiguous. Some distribution records may also involve closely related species."
+  },
+  {
+   "id": "moenkhausia-rubra",
+   "note": "Species-specific captive longevity, breeding difficulty and water tolerance remain poorly documented."
+  },
+  {
+   "id": "piaba-tetra",
+   "note": "Very soft acidic water is documented, but clear-water collections make the blackwater designation uncertain. Captive lifespan is also poorly documented."
+  },
+  {
+   "id": "xingu-black-neon-tetra",
+   "note": "The published 8.7 cm total length is supported. Reliable confirmation of successful aquarium breeding and long-term captive lifespan remains limited."
+  },
+  {
+   "id": "nego-dagua-tetra",
+   "note": "Courtship darkening is documented, but I could not establish that both rival males and females must be present for it to occur."
+  }
+ ]
+}

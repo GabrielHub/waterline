@@ -1,0 +1,229 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "duckbill-catfish",
+  "tiger-shovelnose-catfish",
+  "redtail-catfish",
+  "tigrinus-catfish",
+  "juruense-catfish",
+  "dorado-catfish",
+  "marbled-pim",
+  "sailfin-pim",
+  "sturgeon-catfish",
+  "mees-imitator-catfish"
+ ],
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "duckbill-catfish",
+  "tiger-shovelnose-catfish",
+  "redtail-catfish",
+  "tigrinus-catfish",
+  "juruense-catfish",
+  "dorado-catfish",
+  "marbled-pim",
+  "sailfin-pim",
+  "sturgeon-catfish",
+  "mees-imitator-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "tiger-shovelnose-catfish",
+   "path": "aliases.3",
+   "current": "\"Pseudoplatystoma fasciatum\"",
+   "proposed": "\"Pseudoplatystoma fasciatum (often confused)\"",
+   "reason": "The taxonomic revision recognizes P. fasciatum as a separate species from P. tigrinum.",
+   "sourceUrl": "https://mapress.com/zootaxa/2007f/z01512p038f.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tiger-shovelnose-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"predator\",\"shrimp-eater\",\"not-recommended\",\"hybrid\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"predator\",\"territorial\",\"conspecific-aggression\",\"shrimp-eater\",\"not-recommended\"]",
+   "reason": "P. tigrinum is a naturally occurring species. Farmed hybrids are separate crosses. Adults defend territory against their own species and other large pimelodids.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pseudoplatystoma-tigrinum/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tiger-shovelnose-catfish",
+   "path": "compatibility",
+   "current": "\"It swallows tankmates up to half its own length. Only fish such as adult pacu, arowana and other giant catfish are safe with it.\"",
+   "proposed": "\"It swallows smaller tankmates. Adult pacu and giant armoured catfish may work in public displays. Avoid other large pimelodids because of territorial aggression.\"",
+   "reason": "Other giant catfish are not universally safe companions. The species can attack similarly sized members of its own family.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pseudoplatystoma-tigrinum/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "redtail-catfish",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Redtails consume substantial amounts of fleshy fruit in flooded forests as well as fish and crustaceans.",
+   "sourceUrl": "https://en.aguasamazonicas.org/fish/pirarara",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "redtail-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"predator\",\"territorial\",\"digger\",\"conspecific-aggression\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"predator\",\"territorial\",\"digger\",\"conspecific-aggression\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Hawaii explicitly lists this species as a prohibited animal. Restrictions vary by jurisdiction.",
+   "sourceUrl": "https://dab.hawaii.gov/wp-content/uploads/2012/12/AR-71P.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "juruense-catfish",
+   "path": "care",
+   "current": "\"Bright gold bands on young fish fade to dull brown bars with age. Plan for a 3 m tank, heavy filtration and strong oxygenation, and quarantine first because wild fish carry parasites.\"",
+   "proposed": "\"Young fish may have spots or stripes. Adults develop broad dark bars on a pale yellowish body. Plan for a 3 m tank, heavy filtration and strong oxygenation, and quarantine wild imports for parasites.\"",
+   "reason": "Juvenile markings vary, and spots develop into bars. The stated progression from bright gold juvenile bands to dull brown adult bars is inaccurate.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Zebra-Catfish.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "dorado-catfish",
+   "path": "aliases.2",
+   "current": "\"Brachyplatystoma flavicans\"",
+   "proposed": "\"Brachyplatystoma flavicans (historically misapplied)\"",
+   "reason": "The name B. flavicans has been used for the dorado, but its accepted taxonomic synonymy is with Zungaro zungaro.",
+   "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Brachyplatystoma",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dorado-catfish",
+   "path": "temperament",
+   "current": "\"aggressive\"",
+   "proposed": "\"peaceful\"",
+   "reason": "Species-specific husbandry accounts describe a generally peaceful predator toward fish too large to swallow. The predator flag remains appropriate.",
+   "sourceUrl": "https://www.aquarismopaulista.com/brachyplatystoma-rousseauxii/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "dorado-catfish",
+   "path": "compatibility",
+   "current": "\"An open-water hunter that eats most fish shorter than its own head and body combined. Only other giant river fish in a public aquarium make sense beside it.\"",
+   "proposed": "\"An open-water hunter that eats fish it can swallow. Only other giant river fish too large to swallow in a public aquarium make sense beside it.\"",
+   "reason": "The stated prey-size threshold implies that almost any shorter fish can be eaten. Specialist guidance bases compatibility on whether a fish can be swallowed.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/brachyplatystoma-rousseauxii/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-pim",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Research on wild adults confirms omnivorous feeding. Field records include seeds and fruit alongside fish and crustaceans.",
+   "sourceUrl": "https://revistas.elpoli.edu.co/index.php/pol/article/view/1498",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-pim",
+   "path": "sexing",
+   "current": "\"Not known from external features.\"",
+   "proposed": "\"Mature females tend to be fuller-bodied. Their genital papilla may redden and protrude when ready to spawn.\"",
+   "reason": "Reproductive research documents visible changes in mature females, and Fishkeeper also describes their fuller body shape.",
+   "sourceUrl": "https://educapes.capes.gov.br/bitstream/capes/714841/1/Investigaci%C3%B3n.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "sailfin-pim",
+   "path": "origin",
+   "current": "\"Amazon basin\"",
+   "proposed": "\"Amazon, Essequibo and Orinoco basins\"",
+   "reason": "FishBase records all three basins. Seriously Fish and ScotCat independently confirm the Orinoco distribution.",
+   "sourceUrl": "https://www.fishbase.se/summary/Leiarius-pictus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mees-imitator-catfish",
+   "path": "origin",
+   "current": "\"Amazon basin near Belem, Brazil, and in Peru\"",
+   "proposed": "\"Upper Amazon basin in Brazil and Peru\"",
+   "reason": "A field and museum study established the upper Amazon distribution and found the original Belém locality likely erroneous.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2017/04/ief27_4_09.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mees-imitator-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"shrimp-eater\",\"conspecific-aggression\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"conspecific-aggression\",\"wild-caught\"]",
+   "reason": "Fishkeeper identifies this species as nocturnal and warns that it eats neon-sized fish. ScotCat also documents predation on fry and small tetras.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/mees-imitator-catfish-",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mees-imitator-catfish",
+   "path": "compatibility",
+   "current": "\"In nature it swims among corydoras that share its eye mask, and it will do the same at home with C. melanistius types. Fry and tiny tetras are eaten.\"",
+   "proposed": "\"It may shoal with similarly marked corydoras, but watch for nipping during feeding. Fry and tiny tetras are eaten.\"",
+   "reason": "Shoaling is possible, but both Fishkeeper and ScotCat warn that these fish may nip corydoras during feeding.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/brachyrhamdia_meesi.htm",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mees-imitator-catfish",
+   "path": "care",
+   "current": "\"Unlike a corydoras it has no armour, so treat with half-dose medicines. Give it an open sandy run with wood at the sides and feed at dusk.\"",
+   "proposed": "\"Unlike a corydoras it has no armour. Use medicines suitable for scaleless fish and follow the product instructions. Give it an open sandy run with wood at the sides and feed at dusk.\"",
+   "reason": "Automatic half-dosing can leave infections undertreated. Some medications, including Hikari Ich-X, are specifically formulated for scaleless fish at the labelled dose.",
+   "sourceUrl": "https://www.hikariusa.com/water_quality_folder/ich_x.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "duckbill-catfish",
+   "note": "Specialist accounts disagree about adult territoriality and the importance of group housing."
+  },
+  {
+   "id": "tiger-shovelnose-catfish",
+   "note": "Published enclosure recommendations vary substantially. The exact growth timetable and prevalence of hybrids remain uncertain."
+  },
+  {
+   "id": "redtail-catfish",
+   "note": "The exact monthly growth rate and 40-year lifespan are poorly documented in the stronger sources."
+  },
+  {
+   "id": "tigrinus-catfish",
+   "note": "Tank recommendations range from 180 cm to 1000 cm. I could not establish the precise minimum or confirm that power cuts and heat cause most deaths."
+  },
+  {
+   "id": "juruense-catfish",
+   "note": "The precise lifespan, minimum enclosure and claim that adults chase one another lack consistent specialist evidence."
+  },
+  {
+   "id": "dorado-catfish",
+   "note": "The minimum enclosure is unverified. The IUCN reports wild longevity of at least 16 years, but typical captive lifespan is unclear."
+  },
+  {
+   "id": "marbled-pim",
+   "note": "The exact 30 cm feeding transition and 20 cm prey threshold could not be substantiated."
+  },
+  {
+   "id": "sturgeon-catfish",
+   "note": "Sources disagree on territoriality. The lifespan, 8 cm prey threshold and need for live worms on arrival remain uncertain."
+  },
+  {
+   "id": "mees-imitator-catfish",
+   "note": "The stated lifespan lacks strong species-specific evidence. Sources also differ on how essential group housing is."
+  }
+ ]
+}

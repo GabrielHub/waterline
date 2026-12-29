@@ -1,0 +1,75 @@
+{
+ "file": "plants-other",
+ "ids": [
+  "anubias-nana",
+  "anubias-nana-petite",
+  "anubias-nana-golden",
+  "anubias-nana-pinto",
+  "anubias-coffeefolia",
+  "anubias-barteri",
+  "anubias-angustifolia",
+  "anubias-caladiifolia",
+  "anubias-glabra",
+  "anubias-afzelii",
+  "anubias-heterophylla",
+  "anubias-hastifolia"
+ ],
+ "hashes": {
+  "anubias-nana": "ffa49112fccd",
+  "anubias-nana-petite": "c8e565c491a6",
+  "anubias-nana-golden": "33f4c315a7f5",
+  "anubias-nana-pinto": "93443bfee55d",
+  "anubias-coffeefolia": "0c0ceaebe9dc",
+  "anubias-barteri": "fe51a33084aa",
+  "anubias-angustifolia": "a161e4ad1417",
+  "anubias-caladiifolia": "87006e81df0a",
+  "anubias-glabra": "1328c8211a9d",
+  "anubias-afzelii": "db7977a7645f",
+  "anubias-heterophylla": "242f74e1afca",
+  "anubias-hastifolia": "d899d90b9151"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "anubias-nana",
+  "anubias-nana-petite",
+  "anubias-nana-golden",
+  "anubias-nana-pinto",
+  "anubias-coffeefolia",
+  "anubias-barteri",
+  "anubias-angustifolia",
+  "anubias-caladiifolia",
+  "anubias-glabra",
+  "anubias-afzelii",
+  "anubias-heterophylla",
+  "anubias-hastifolia"
+ ],
+ "corrections": [
+  {
+   "id": "anubias-nana",
+   "path": "aliases.2",
+   "current": "\"Anubias nana 'Bigfoot'\"",
+   "proposed": "\"Anubias nana\"",
+   "reason": "Dennerle identifies 'Bigfoot' as a distinct cultivar with larger leaves and longer leaf stalks than ordinary nana.",
+   "sourceUrl": "https://dennerleplants.com/en/plants/plantdetails/Anubiasnana%27Bigfoot%27%2830277%29/22979",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "anubias-hastifolia",
+   "path": "care",
+   "current": "\"Give the arrow-shaped leaves room in a tank at least 45 cm tall. It stays well below its wild size when kept under water.\"",
+   "proposed": "\"Give the arrow-shaped leaves room in a tall tank. It stays smaller under water but may struggle when permanently submerged. It grows better with its leaves above water in humid air.\"",
+   "reason": "Flowgrow cites Kasselmann on its limited adaptation to permanent submersion. Aquasabi and Heimbiotop also recommend emersed cultivation.",
+   "sourceUrl": "https://www.flowgrow.de/db/wasserpflanzen/anubias-hastifolia",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "anubias-hastifolia",
+   "note": "Aquarium Co-Op rates submerged care as easy, while specialist references describe limited aquarium suitability. The difficulty rating remains uncertain."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "fish-first-aid",
+  "breeding-basics",
+  "shrimp-keeping"
+ ],
+ "hashes": {
+  "fish-first-aid": "c03d44e9d836",
+  "breeding-basics": "405703847d4e",
+  "shrimp-keeping": "1c8bc4b49385"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fish-first-aid",
+  "breeding-basics",
+  "shrimp-keeping"
+ ],
+ "corrections": [
+  {
+   "id": "fish-first-aid",
+   "path": "sections.0.body",
+   "current": "\"Do these in order, whatever the problem looks like.\\n1. Increase surface movement. Raise the filter outlet or switch on an air pump. Low oxygen kills fastest, and extra air does no harm in any other emergency.\\n2. Read the thermometer and check that the filter and heater are running.\\n3. Test ammonia, nitrite and pH.\\n4. Remove anything dead and any uneaten food.\\n5. Stop feeding.\\n\\nIf you cannot test and several fish are in trouble, change 30 to 50 percent of the water. Use conditioned water at the same temperature. This is the safest guess in most cases.\\n\\nThere is one exception. In a neglected tank where pH has dropped below about 6, a big change with alkaline tap water can turn harmless ammonium into toxic ammonia. Make several changes of 10 to 15 percent over a few days instead, and use a conditioner that binds ammonia.\\n\\nDo not add medicines yet. Most sudden emergencies are not infections.\"",
+   "proposed": "\"Do these in order in most emergencies.\\n1. Increase surface movement. Raise the filter outlet or switch on an air pump. Low oxygen can kill quickly. If the room air contains insecticide or other harmful sprays, do not pump it into the tank.\\n2. Read the thermometer and check that the filter and heater are running.\\n3. Test ammonia, nitrite and pH.\\n4. Remove anything dead and any uneaten food.\\n5. Stop feeding.\\n\\nIf you cannot test and several fish are in trouble, change 30 to 50 percent of the water. Use conditioned water at the same temperature. This is the safest guess in most cases.\\n\\nIn a neglected tank with acidic water, a big change with alkaline tap water can turn ammonium into toxic ammonia. Make several changes of 10 to 15 percent over a few days instead, and use a conditioner that binds ammonia. If total ammonia nitrogen exceeds 5 mg/L and pH is below 7, move the fish to clean water matched for pH and temperature.\\n\\nDo not add medicines yet. Most sudden emergencies are not infections.\"",
+   "reason": "Merck warns of dangerous ammonia conversion above 5 mg/L total ammonia nitrogen at any pH below 7. The claim that extra air is always harmless is also unsafe because air pumps can introduce airborne poisons, as documented by [Practical Fishkeeping](https://www.practicalfishkeeping.co.uk/features/wise-up-on-wipe-outs/).",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fish-first-aid",
+   "path": "sections.2.body",
+   "current": "\"Overheated tank: switch off the heater and the light, open the lid, point a fan at the surface and add an air stone. Swap 10 to 20 percent of the water for slightly cooler water. Aim to come down by about 1 C per hour. Do not tip in ice.\\n\\nCold tank: wrap the sides in blankets. Warm the water slowly with a working heater, or with sealed bottles of hot water. Most tropical fish survive a drop to around 16 C for some hours, but colder than that is dangerous.\\n\\nPower cut: oxygen runs out before heat does. Use a battery air pump, or scoop water up and pour it back every 15 to 30 minutes. Do not feed. If the filter has been off for more than a few hours, open a canister and rinse the media in tank water before restarting, because stagnant water inside it turns foul. Test ammonia daily for a week. Change 10 to 30 percent of the water if it passes 1 mg/L, and sooner if you can.\"",
+   "proposed": "\"Overheated tank: switch off the heater and the light, open the lid, point a fan at the surface and add an air stone. Swap 10 to 20 percent of the water for slightly cooler water. Aim to come down by about 1 C per hour. Do not tip in ice.\\n\\nCold tank: wrap the sides in blankets. Warm the water slowly with a working heater, or with sealed bottles of hot water. Most tropical fish survive a drop to around 16 C for some hours, but colder than that is dangerous.\\n\\nPower cut: monitor both oxygen and temperature. Oxygen is especially urgent in warm or heavily stocked tanks. Use a battery air pump, or scoop water up and pour it back every 15 to 30 minutes. Do not feed. If the filter has been off for more than a few hours, open a canister and rinse the media in tank water before restarting, because stagnant water inside it turns foul. Test ammonia and nitrite daily for a week. Make partial water changes if either rises, taking account of pH and temperature.\"",
+   "reason": "Oxygen does not invariably become dangerous before cooling. Stocking and temperature determine the risk. Filter failure can raise both ammonia and nitrite, and ammonia can be harmful below 1 mg/L at higher pH and temperature.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/stories/dealing-with-a-power-cut-on-your-aquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "breeding-basics",
+   "path": "sections.0.body",
+   "current": "\"Breeding is easy to begin and hard to stop. One pair of guppies can fill a tank within a year. Before you try, work out where the young will go. Ask a local shop or fish club whether they want that species, and at what size. Shops often refuse guppies and convict cichlids because so many people offer them.\\n\\nWork out the space as well. A brood of 50 needs its own tank within a few weeks, with daily feeding and frequent water changes for two to four months.\\n\\nStart with healthy, unrelated adults from different sources. Do not breed fish with bent spines, missing gill covers or poor growth, and do not cross species that would produce hybrids nobody can identify.\\n\\nIf you do not want young at all, keep one sex. An all-male group of guppies is colourful and trouble-free. A single female from a shop is usually already pregnant.\"",
+   "proposed": "\"Breeding is easy to begin and hard to stop. One pair of guppies can fill a tank within a year. Before you try, work out where the young will go. Ask a local shop or fish club whether they want that species, and at what size. Shops often refuse guppies and convict cichlids because so many people offer them.\\n\\nWork out the space as well. A brood of 50 needs its own tank within a few weeks, with daily feeding and frequent water changes for two to four months.\\n\\nStart with healthy, unrelated adults from different sources. Do not breed fish with bent spines, missing gill covers or poor growth, and do not cross species that would produce hybrids nobody can identify.\\n\\nIf you do not want young at all, keep one sex. An all-male group of guppies is colourful, but watch for bullying, especially in small groups. A single female from a shop is usually already pregnant.\"",
+   "reason": "Male guppies can chase and collectively bully weaker males in single-sex groups. Calling these groups trouble-free is misleading.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-livebearers-/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "breeding-basics",
+   "path": "sections.4.body",
+   "current": "\"Food size decides survival. Very small fry, such as those of tetras, rasboras and gouramis, need infusoria or a fine powdered food for the first week or two. Larger fry can take newly hatched brine shrimp straight away. It is the best general food, because it moves and is rich in protein.\\n\\nFeed three to five small meals a day and remove what is left. Change some of the water daily or every other day, a little at a time, using water of the same temperature. Use an air-driven sponge filter, since anything stronger will pull fry in.\\n\\nGrowth depends on space and clean water as much as on food. Thin out the brood as it grows. Sort by size if larger ones begin to bully or eat the smaller ones.\\n\\nStart your food cultures before the fish spawn. Infusoria takes about a week, and brine shrimp eggs take one to two days to hatch.\"",
+   "proposed": "\"Food size decides survival. Very small fry, such as those of tetras, rasboras and gouramis, need infusoria or a fine powdered food for the first week or two. Larger fry can take newly hatched brine shrimp straight away. It is the best general food, because it moves and is rich in protein.\\n\\nFeed three to five small meals a day and remove what is left. Change some of the water daily or every other day, a little at a time, using water of the same temperature. Use an air-driven sponge filter, or cover another filter's intake with fine sponge and keep the flow gentle.\\n\\nGrowth depends on space and clean water as much as on food. Thin out the brood as it grows. Sort by size if larger ones begin to bully or eat the smaller ones.\\n\\nStart your food cultures before the fish spawn. Infusoria takes about a week, and brine shrimp eggs take one to two days to hatch.\"",
+   "reason": "Other filters can safely be used with fry when their intakes are protected and the flow is suitable. Stronger filters do not inevitably draw fry inside.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/raise-baby-fish",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "shrimp-keeping",
+   "path": "sections.1.body",
+   "current": "\"A tank of 20 litres can work, but 40 litres or more is steadier and holds a breeding colony. Use a sponge filter, or cover the intake of any other filter with fine sponge, because young shrimp are about 2 mm long and will be drawn in.\\n\\nCycle the tank fully, then wait. A tank that has run for two or three months grows a film of algae and microbes on every surface. That film is the main food for shrimp, above all for the young. Moss, dried leaves, wood and porous stone all add grazing area.\\n\\nAdd at least ten shrimp, so that you have both sexes and enough variety. Drip acclimate them for one to three hours. Keep the lid on.\\n\\nCheck every product that enters the tank. Many fish medicines, some plant fertilisers in overdose, and new copper pipes can add copper. Insect sprays and flea treatments on your hands are deadly to shrimp.\"",
+   "proposed": "\"A tank of 20 litres can work, but 40 litres or more is steadier and holds a breeding colony. Use a sponge filter, or cover the intake of any other filter with fine sponge, because young shrimp are about 2 mm long and will be drawn in.\\n\\nCycle the tank fully, then wait. A tank that has run for two or three months grows a film of algae and microbes on every surface. That film is the main food for shrimp, above all for the young. Moss, dried leaves, wood and porous stone all add grazing area.\\n\\nAdd at least ten shrimp, so that you have both sexes and enough variety. Drip acclimate them for one to three hours. After a long journey, check for ammonia first. If present, use an ammonia detoxifier as directed before slow acclimation. Keep the lid on.\\n\\nCheck every product that enters the tank. Many fish medicines, some plant fertilisers in overdose, and new copper pipes can add copper. Insect sprays and flea treatments on your hands are deadly to shrimp.\"",
+   "reason": "After prolonged shipping, opening the bag releases carbon dioxide and raises pH. Accumulated ammonia can become lethal during prolonged drip acclimation.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-to-acclimatise-your-new-fish-or-shrimp/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "shrimp-keeping",
+   "path": "sections.4.body",
+   "current": "\"Almost every fish eats baby shrimp. Adults are fairly safe with otocinclus, small rasboras and pygmy corydoras, and the young survive only where moss is dense. For a breeding colony, keep shrimp alone or with snails. Avoid cichlids, loaches, gouramis, bettas with a taste for them, and anything with a mouth wide enough.\\n\\nWhen shrimp die, check in this order.\\n- One a day over weeks: mineral levels, old age, or slow poisoning. Test GH and KH.\\n- Many at once: copper, insecticide, a missed dose of conditioner, or lack of oxygen on a hot night.\\n- Deaths a day after a water change: the new water was too different or too cold.\\n- Deaths in the first two weeks after purchase: a large change of water, or shipping damage.\\n- Deaths during moulting: GH too low or changing too quickly.\\n\\nNever treat a shrimp tank with a copper-based remedy.\"",
+   "proposed": "\"Almost every fish eats baby shrimp. Adults are fairly safe with otocinclus, small rasboras and pygmy corydoras, and the young have a better chance with dense plants or other hiding places. For a breeding colony, keep shrimp alone or with snails. Avoid cichlids, loaches, gouramis, bettas with a taste for them, and anything with a mouth wide enough.\\n\\nWhen shrimp die, check in this order.\\n- One a day over weeks: mineral levels, old age, or slow poisoning. Test GH and KH.\\n- Many at once: copper, insecticide, a missed dose of conditioner, or lack of oxygen on a hot night.\\n- Deaths a day after a water change: check temperature, mineral changes, chlorine and other contaminants.\\n- Deaths in the first two weeks after purchase: a large change of water, or shipping damage.\\n- Deaths during moulting: GH too low, too high or changing too quickly.\\n\\nNever treat a shrimp tank with a copper-based remedy.\"",
+   "reason": "Dense moss is not essential for survival. Other dense foliage and shelters work. [Shrimp Science](https://www.shrimpscience.com/articles/shrimp-tank-gh/) also identifies excessive hardness as a cause of failed moults, and its [mortality guide](https://www.shrimpscience.com/articles/causes-of-dying-shrimp/) identifies contamination after water changes.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/cherry-shrimp-tankmates",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": []
+}

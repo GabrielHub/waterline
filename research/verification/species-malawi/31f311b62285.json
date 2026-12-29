@@ -1,0 +1,191 @@
+{
+ "file": "species-malawi",
+ "ids": [
+  "stripeback-hap",
+  "ericotaenia-hap",
+  "ob-hap",
+  "yellow-lepturus",
+  "malawi-barracuda",
+  "threespot-torpedo",
+  "red-cap-lethrinops",
+  "eastern-happy"
+ ],
+ "hashes": {
+  "stripeback-hap": "28956ca31314",
+  "ericotaenia-hap": "d4f8d8694376",
+  "ob-hap": "af7b95ab0c42",
+  "yellow-lepturus": "72f69d8916b8",
+  "malawi-barracuda": "e6b1c0022bb9",
+  "threespot-torpedo": "64d51d4fd7e6",
+  "red-cap-lethrinops": "edd61984b811",
+  "eastern-happy": "7f903b3dcb2e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "stripeback-hap",
+  "ericotaenia-hap",
+  "ob-hap",
+  "yellow-lepturus",
+  "malawi-barracuda",
+  "threespot-torpedo",
+  "red-cap-lethrinops",
+  "eastern-happy"
+ ],
+ "corrections": [
+  {
+   "id": "stripeback-hap",
+   "path": "bodyShape",
+   "current": "\"slender\"",
+   "proposed": "\"standard\"",
+   "reason": "The species is distinguished by its relatively deep body, broad head and steep forehead.",
+   "sourceUrl": "https://ecoevorxiv.org/repository/object/10901/download/20021/#page=45",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "ericotaenia-hap",
+   "path": "sexing",
+   "current": "\"Males become green-blue with yellow-orange flanks. Females are silver with a dark oblique stripe.\"",
+   "proposed": "\"Males develop a blue sheen with red spots on the flanks. Females show several dark vertical bars.\"",
+   "reason": "Two species-specific accounts describe vertical bars in females and blue coloration in males. A single diagonal stripe is misleading for this species.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/355-mylochromis-ericotaenia.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "yellow-lepturus",
+   "path": "compatibility",
+   "current": "\"Only for a hall-sized tank with Champsochromis, Malawi hawks and Fossorochromis. It is built to eat other cichlids up to a third of its length.\"",
+   "proposed": "\"Only for a very large tank with Champsochromis, Malawi hawks and Fossorochromis. Avoid tank mates less than half its length.\"",
+   "reason": "Specialist husbandry guidance warns that fish below half its length are at risk. The stated one-third limit could encourage unsafe stocking.",
+   "sourceUrl": "https://malawi-guru.de/buccochromis-rhoadesii-buntbarsch-verzeichnis/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "malawi-barracuda",
+   "path": "aliases",
+   "current": "[\"Rhamphochromis\",\"Malawi pike\",\"Rhamphochromis ferox (trade name)\",\"Rhamphochromis macrophthalmus (trade name)\"]",
+   "proposed": "[\"Rhamphochromis\",\"Malawi pike\",\"Rhamphochromis leptosoma\",\"Rhamphochromis melanotus\"]",
+   "reason": "R. ferox and R. macrophthalmus are distinct valid species that share barracuda trade names. R. leptosoma and R. melanotus are documented synonyms of R. esox.",
+   "sourceUrl": "https://ecoevorxiv.org/repository/object/11037/download/20140/#page=48",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "malawi-barracuda",
+   "path": "care",
+   "current": "\"An open-lake hunter that never stops swimming, best left to public aquaria. Several species share the trade name, and even the smaller ones need far more than a 200 cm tank.\"",
+   "proposed": "\"A fast hunter usually found in shallow water near shore, best left to public aquaria. Several species share the trade name, so check the scientific name before buying.\"",
+   "reason": "Field surveys found this species mainly over shallow shelves and reefs and rarely offshore. Its habitat differs from that of several other Rhamphochromis species.",
+   "sourceUrl": "https://www.fishbase.se/summary/2306",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "malawi-barracuda",
+   "path": "sexing",
+   "current": "\"Males may show orange or blue tints in the fins in breeding dress. Outside spawning both sexes are plain silver.\"",
+   "proposed": "\"Mature males have orange pelvic and anal fins, often with egg spots. Both sexes can show a blue sheen along the back.\"",
+   "reason": "Field descriptions distinguish the orange male fins from the blue dorsal sheen, which occurs more generally in adults.",
+   "sourceUrl": "https://ecoevorxiv.org/repository/object/11037/download/20140/#page=48",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "threespot-torpedo",
+   "path": "origin",
+   "current": "\"Sand and rock bottoms of southern Lake Malawi, 5 to 126 m deep\"",
+   "proposed": "\"Sand and rock bottoms throughout Lake Malawi, 5 to 126 m deep\"",
+   "reason": "Northern populations are well documented, including a photographed specimen from Lundo Island in Tanzania by the species' describing scientist.",
+   "sourceUrl": "https://malawicichlids.com/mw08042.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "threespot-torpedo",
+   "path": "temperament",
+   "current": "\"aggressive\"",
+   "proposed": "\"semi-aggressive\"",
+   "reason": "Independent keepers describe a relatively calm predator toward suitably sized fish, with marked aggression during courtship and spawning.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/216-exochochromis-anagenys",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "threespot-torpedo",
+   "path": "sexing",
+   "current": "\"Males turn blue with yellow to orange lower flanks. Females are silver with three dark spots along the side.\"",
+   "proposed": "\"Males develop blue on the head and flanks. Females have three dark spots on a yellow or silver body, depending on locality.\"",
+   "reason": "Females of northern populations commonly kept in aquaria are golden yellow. Southern populations are more silvery.",
+   "sourceUrl": "https://aquainfo.nl/en/article/exochochromis-anagenys/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-cap-lethrinops",
+   "path": "compatibility",
+   "current": "\"Belongs with equally gentle fish: blue orchid and sulfurhead peacocks, mloto and deepwater haps. All mbuna, and most big haps, starve it out.\"",
+   "proposed": "\"Keep with gentle peacocks, mloto and other peaceful haps. Avoid boisterous mbuna and large haps that outcompete it for food.\"",
+   "reason": "Red Caps are easily dominated, but successful combinations with quieter mbuna are documented. The claim that all mbuna starve them out is too absolute.",
+   "sourceUrl": "https://aquainfo.nl/en/article/lethrinops-sp-red-cap-itungi/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "eastern-happy",
+   "path": "groupNote",
+   "current": "\"One male to 3 or more females. He turns on a lone partner within days.\"",
+   "proposed": "\"One male to 3 or more females. A lone female may face persistent harassment.\"",
+   "reason": "Male aggression is well documented, but its onset and severity vary with the individual, tank size and layout. There is no reliable fixed timetable.",
+   "sourceUrl": "https://aquainfo.nl/en/article/astatotilapia-calliptera/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "eastern-happy",
+   "path": "care",
+   "current": "\"A fish of weedy margins and rivers, not deep reefs, so give it tough plants, sand and a cave. It eats algae, plants and small animals, and will nibble soft leaves.\"",
+   "proposed": "\"Give it tough plants, sand and several rocky hiding places with broken sight lines. It eats algae, plants and small animals, and may nibble soft leaves.\"",
+   "reason": "A single cave provides inadequate refuge for a breeding group. Experienced keepers report lethal aggression and recommend multiple hiding places and territorial barriers.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/26-astatotilapia-calliptera.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "stripeback-hap",
+   "note": "FishBase reports 23 cm total length, but specialist sources report substantially larger adults. Recent taxonomic work suggests possible species confusion."
+  },
+  {
+   "id": "ericotaenia-hap",
+   "note": "Sources disagree about the geographic range. I could not establish the exact 4 cm prey threshold."
+  },
+  {
+   "id": "ob-hap",
+   "note": "The label covers multiple hybrid lines. Breeders disagree on diet classification, and temperament and adult size depend on parentage."
+  },
+  {
+   "id": "yellow-lepturus",
+   "note": "Tank minimums and aggression ratings vary considerably between specialist sources. The precise harem volume is uncertain."
+  },
+  {
+   "id": "malawi-barracuda",
+   "note": "The trio recommendation has support, but I could not verify that solitary fish are routinely skittish or settle the captive breeding claim."
+  },
+  {
+   "id": "threespot-torpedo",
+   "note": "I could not verify an exact 8 cm prey limit. Sources agree that this species can swallow substantial prey."
+  },
+  {
+   "id": "red-cap-lethrinops",
+   "note": "Adult size estimates range from 11 to 17 cm. Female-heavy groups are supported, but inevitable food refusal below six fish is unverified."
+  },
+  {
+   "id": "eastern-happy",
+   "note": "Published aquarium minimums vary widely. The stated tank size is within reported practice, but larger tanks are recommended by some specialists."
+  }
+ ]
+}

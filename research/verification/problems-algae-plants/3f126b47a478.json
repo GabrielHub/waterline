@@ -1,0 +1,126 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "leggy-plants-low-light",
+  "anubias-rhizome-rot",
+  "java-fern-black-spots",
+  "plants-eaten-by-animals",
+  "liquid-carbon-plant-melt",
+  "buried-crown-rot",
+  "pest-snail-outbreak",
+  "malaysian-trumpet-snails",
+  "freshwater-limpets"
+ ],
+ "hashes": {
+  "leggy-plants-low-light": "e9ff1fc331a0",
+  "anubias-rhizome-rot": "ffd3a5d891ae",
+  "java-fern-black-spots": "0dd79a6df186",
+  "plants-eaten-by-animals": "ff967b564f6f",
+  "liquid-carbon-plant-melt": "872a4269e2a3",
+  "buried-crown-rot": "cc3b67e88dee",
+  "pest-snail-outbreak": "bb59b2ad9f0a",
+  "malaysian-trumpet-snails": "08aabfb03def",
+  "freshwater-limpets": "b8d5221ec56f"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "leggy-plants-low-light",
+  "anubias-rhizome-rot",
+  "java-fern-black-spots",
+  "plants-eaten-by-animals",
+  "liquid-carbon-plant-melt",
+  "buried-crown-rot",
+  "pest-snail-outbreak",
+  "malaysian-trumpet-snails",
+  "freshwater-limpets"
+ ],
+ "corrections": [
+  {
+   "id": "java-fern-black-spots",
+   "path": "firstSteps.2",
+   "current": "\"Test ammonia and nitrate if the patches are ragged and spreading.\"",
+   "proposed": "\"If the patches are ragged and spreading, test ammonia, nitrite and nitrate.\"",
+   "reason": "Ammonia high enough to damage leaves can endanger fish. The record advises testing but omits the urgent response to a positive result.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "plants-eaten-by-animals",
+   "path": "firstSteps.1",
+   "current": "\"Compare several plant species. A shortage affects most of them, but grazing does not.\"",
+   "proposed": "\"Compare several plant species. Damage limited to one or two suggests grazing, but sensitive plants can show a shortage first.\"",
+   "reason": "Different species respond to nutrient shortages at different rates. Damage confined to one species cannot rule out a deficiency.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_aquatic-plants_indicator-plants-in-the-aquarium",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "liquid-carbon-plant-melt",
+   "path": "cause",
+   "current": "\"Liquid carbon products are mild biocides based on glutaraldehyde or a relative. Vallisneria, Egeria (Anacharis), Riccia and some mosses are more sensitive than most plants, especially to the larger starting dose.\"",
+   "proposed": "\"Some liquid carbon products contain glutaraldehyde or a related biocide. Vallisneria, Egeria (Anacharis), Riccia and some mosses are especially sensitive to these products, particularly at higher doses.\"",
+   "reason": "The formulation varies by product. Some liquid carbon supplements use sodium gluconate or other organic carbon sources without glutaraldehyde.",
+   "sourceUrl": "https://au.aquaculturekings.com/products/carbon-plus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "liquid-carbon-plant-melt",
+   "path": "firstSteps.1",
+   "current": "\"Change 50% of the water if you overdosed, or if fish or shrimp look unwell.\"",
+   "proposed": "\"If you overdosed or animals look unwell, change at least 50% of the water now. Use conditioned, temperature-matched water.\"",
+   "reason": "An overdose can rapidly deplete oxygen. The immediate response needs to be explicit because the record otherwise allows action within a week.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_algae_easy-carbo-treatment",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "liquid-carbon-plant-melt",
+   "path": "treatment",
+   "current": "\"Vallisneria usually regrows from the roots within weeks. If you want to continue, restart at a small part of the maintenance dose and increase over several weeks. Skip the double starting dose.\"",
+   "proposed": "\"Vallisneria usually regrows from the roots within weeks. If you want to continue, restart at a small part of the maintenance dose and increase slowly without exceeding the label dose. Skip any larger starting dose.\"",
+   "reason": "Seachem specifies 5 mL per 40 L initially and 5 mL per 200 L for maintenance. The starting dose is five times the maintenance dose. Other products have different instructions.",
+   "sourceUrl": "https://www.seachem.com/flourish-excel.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "liquid-carbon-plant-melt",
+   "path": "cautions.2",
+   "current": "\"Avoid skin and eye contact.\"",
+   "proposed": "\"Wear gloves and eye protection. Use in a well-ventilated area and avoid breathing mist or vapour.\"",
+   "reason": "Seachem's safety data sheet also identifies respiratory irritation, allergic reactions and possible asthma symptoms from inhalation.",
+   "sourceUrl": "https://customerportal.seachem.com/SDSResources/46/46.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "pest-snail-outbreak",
+   "path": "cautions.0",
+   "current": "\"Copper and snail killers also kill shrimp and ornamental snails.\"",
+   "proposed": "\"Copper and other snail killers can kill shrimp and ornamental snails. Copper can also harm sensitive fish and plants.\"",
+   "reason": "Copper sensitivity extends to some fish and aquatic plants. The existing warning omits these risks and treats all snail killers as equally toxic to shrimp.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/problem-solver-snails/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "malaysian-trumpet-snails",
+   "path": "firstSteps.1",
+   "current": "\"If many are on the glass in daylight, test ammonia and nitrite and check the filter and oxygen.\"",
+   "proposed": "\"If many climb towards the surface in daylight, increase aeration and check the filter immediately.\"",
+   "reason": "Mass climbing can signal dangerous oxygen depletion or nitrite exposure. Testing alone does not protect livestock during an emergency.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "malaysian-trumpet-snails",
+   "note": "Aquarium Co-Op reports survival for months in used dry gravel. Controlled dry-air studies report shorter survival, but the conditions differ, so I could not settle the exact duration."
+  }
+ ]
+}

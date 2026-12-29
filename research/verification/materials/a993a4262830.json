@@ -1,0 +1,163 @@
+{
+ "file": "materials",
+ "ids": [
+  "ryuoh-stone",
+  "dragon-stone",
+  "lava-rock",
+  "slate",
+  "granite",
+  "river-stone",
+  "petrified-wood",
+  "limestone",
+  "ocean-rock",
+  "tufa-rock",
+  "marble",
+  "texas-holey-rock",
+  "quartz",
+  "sandstone"
+ ],
+ "hashes": {
+  "ryuoh-stone": "ce0e95d77760",
+  "dragon-stone": "94872c728f00",
+  "lava-rock": "7edb2fbd8576",
+  "slate": "ded2498f62cd",
+  "granite": "3a89f557a1eb",
+  "river-stone": "ede190c292b7",
+  "petrified-wood": "e8d8973ee066",
+  "limestone": "07d243f6c7e1",
+  "ocean-rock": "174bb52acdf3",
+  "tufa-rock": "b0b24c69a8d9",
+  "marble": "5d21459b9dca",
+  "texas-holey-rock": "66e377c101da",
+  "quartz": "df29011ea229",
+  "sandstone": "3d488d70e0d6"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "ryuoh-stone",
+  "dragon-stone",
+  "lava-rock",
+  "slate",
+  "granite",
+  "river-stone",
+  "petrified-wood",
+  "limestone",
+  "ocean-rock",
+  "tufa-rock",
+  "marble",
+  "texas-holey-rock",
+  "quartz",
+  "sandstone"
+ ],
+ "corrections": [
+  {
+   "id": "river-stone",
+   "path": "aliases.4",
+   "current": "\"field stones\"",
+   "proposed": "\"river cobbles\"",
+   "reason": "Fieldstones are collected from the ground and can include angular rocks and limestone. They are not necessarily water-worn cobbles.",
+   "sourceUrl": "https://geoinfo.nmt.edu/publications/monographs/memoirs/downloads/50/M-50E_INDUSTRIAL.pdf#page=90",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "river-stone",
+   "path": "bestFor",
+   "current": "\"Stream tanks, loach and goby setups, and natural river beds. Water-worn stones have no sharp edges.\"",
+   "proposed": "\"Stream tanks, loach and goby setups, and natural river beds. Choose smooth stones and check for sharp or broken edges.\"",
+   "reason": "River transport can leave stones angular or break previously rounded stones. Sharp edges can injure bottom-dwelling fish.",
+   "sourceUrl": "https://www.usgs.gov/publications/using-pebble-lithology-and-roundness-interpret-gravel-provenance-piedmont-fluvial",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "limestone",
+   "path": "prep",
+   "current": "\"Scrub and rinse. Test KH and GH before and four weeks after adding it, because a few large stones often change less than people expect. Very soft tap water still needs a buffer salt.\"",
+   "proposed": "\"Scrub and rinse. Test KH and GH before and four weeks after adding it, because a few large stones often change less than people expect. Add a buffer salt only if KH remains too low.\"",
+   "reason": "Water with low general hardness can have adequate or high alkalinity. Softness alone does not establish a need for extra buffer.",
+   "sourceUrl": "https://srac.msstate.edu/pdfs/Fact%20Sheets/464%20Interactions%20of%20pH%2C%20Carbon%20Dioxide%2C%20Alkalinity%20and%20Hardness%20in%20Fish%20Ponds.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ocean-rock",
+   "path": "prep",
+   "current": "\"Used marine rock must be bleached, rinsed, dechlorinated and dried first, because dead matter inside releases ammonia. Then soak in fresh water for a week and test.\"",
+   "proposed": "\"Cure used marine rock separately to remove dead matter. Bleach is optional. If used, rinse, dechlorinate and dry the rock. Soak in fresh water and check that chlorine, ammonia and nitrite stay at zero.\"",
+   "reason": "Natural curing is an established alternative to bleaching. The time needed to remove decomposing material varies, so water tests should determine readiness.",
+   "sourceUrl": "https://www.bulkreefsupply.com/content/post/natural-curing-live-rock-for-saltwater-fish-tanks-reef-faq-brstv",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tufa-rock",
+   "path": "prep",
+   "current": "\"Rinse out loose grit and carve it outside the tank. Check that it fizzes in vinegar: volcanic tuff is sold under a similar name but does not buffer water.\"",
+   "proposed": "\"Rinse out loose grit and carve it outside the tank. Check that it fizzes in vinegar. Volcanic tuff is a different rock and its buffering effect varies.\"",
+   "reason": "USGS measurements show that some volcanic tuffs have substantial acid-neutralizing capacity, depending on their mineral content.",
+   "sourceUrl": "https://pubs.usgs.gov/ds/595/download/DS_595.pdf#page=15",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "quartz",
+   "path": "aliases.4",
+   "current": "\"crystals\"",
+   "proposed": "\"quartz crystals\"",
+   "reason": "Crystals can be many different minerals, including soluble or reactive minerals that resemble quartz.",
+   "sourceUrl": "https://commonminerals.esci.umn.edu/minerals-o-s/quartz",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "quartz",
+   "path": "aliases.5",
+   "current": "\"geode\"",
+   "proposed": "\"quartz geode\"",
+   "reason": "Geodes can contain calcite, dolomite, pyrite, galena and other minerals with different water chemistry and safety properties.",
+   "sourceUrl": "https://www.uky.edu/KGS/rocksmineral/rm-rocks-geodes.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sandstone",
+   "path": "aliases.1",
+   "current": "\"flagstone\"",
+   "proposed": "\"sandstone flagstone\"",
+   "reason": "Flagstone describes flat slabs and can also be made from limestone, slate or granite.",
+   "sourceUrl": "https://geoinfo.nmt.edu/publications/monographs/memoirs/downloads/50/M-50E_INDUSTRIAL.pdf#page=90",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "sandstone",
+   "path": "prep",
+   "current": "\"Scratch a hidden spot and add vinegar or a stronger acid test: fizzing means calcite. Then soak it for two weeks and test GH and KH. Reject anything that rubs off on your hand.\"",
+   "proposed": "\"Scratch a hidden spot and add vinegar. Fizzing indicates carbonate minerals. Then soak it for two weeks and test GH and KH. Reject anything that rubs off on your hand.\"",
+   "reason": "Acid fizzing is not specific to calcite. Other carbonate minerals, including siderite in scratched sandstone, can also react.",
+   "sourceUrl": "https://www.uky.edu/KGS/coal/coal-core-sandstone-carbonate-cement.php",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "ryuoh-stone",
+   "note": "The density is plausible for metamorphosed limestone, but I found no direct measurement for ADA Ryuoh stone."
+  },
+  {
+   "id": "petrified-wood",
+   "note": "I could not confirm that the commercial Canyon Petrified Stone is genuine silicified wood."
+  },
+  {
+   "id": "tufa-rock",
+   "note": "The density is plausible for porous tufa, but reliable US aquarium pricing by weight was scarce."
+  },
+  {
+   "id": "texas-holey-rock",
+   "note": "The density is plausible for porous limestone, but I found no direct measurement for Texas holey rock accounting for its tunnels."
+  }
+ ]
+}

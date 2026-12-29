@@ -1,0 +1,167 @@
+{
+ "file": "materials",
+ "ids": [
+  "seachem-flourite",
+  "caribsea-eco-complete",
+  "ada-aqua-soil-amazonia",
+  "tropica-aquarium-soil",
+  "fluval-stratum",
+  "uns-controsoil",
+  "dirted-potting-soil",
+  "tropica-plant-growth-substrate",
+  "calcined-clay",
+  "jbl-manado",
+  "akadama",
+  "laterite",
+  "pumice-gravel",
+  "seiryu-stone"
+ ],
+ "hashes": {
+  "seachem-flourite": "e0538f41f5c5",
+  "caribsea-eco-complete": "f8a16ee280a9",
+  "ada-aqua-soil-amazonia": "7d6b7a8bd7d1",
+  "tropica-aquarium-soil": "15a5885daf0a",
+  "fluval-stratum": "e38dc7af7457",
+  "uns-controsoil": "1f8a4006076f",
+  "dirted-potting-soil": "5a36ceb2cbc9",
+  "tropica-plant-growth-substrate": "afebb78f2a49",
+  "calcined-clay": "fb05b95d3aa7",
+  "jbl-manado": "5471dc01f36c",
+  "akadama": "1bcaac72203d",
+  "laterite": "4b3e6257d1d8",
+  "pumice-gravel": "869c777a9148",
+  "seiryu-stone": "44b6308e045b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "seachem-flourite",
+  "caribsea-eco-complete",
+  "ada-aqua-soil-amazonia",
+  "tropica-aquarium-soil",
+  "fluval-stratum",
+  "uns-controsoil",
+  "dirted-potting-soil",
+  "tropica-plant-growth-substrate",
+  "calcined-clay",
+  "jbl-manado",
+  "akadama",
+  "laterite",
+  "pumice-gravel",
+  "seiryu-stone"
+ ],
+ "corrections": [
+  {
+   "id": "caribsea-eco-complete",
+   "path": "bestFor",
+   "current": "\"Planted community tanks with ordinary tap water. The porous volcanic grains hold roots well and last for the life of the tank.\"",
+   "proposed": "\"Planted community tanks with ordinary tap water. The porous grains hold roots well and last for the life of the tank. Black is volcanic and Red is laterite-based.\"",
+   "reason": "CaribSea identifies Black as basaltic volcanic material and Red as laterite-based. Both variants are included in this record.",
+   "sourceUrl": "https://caribsea.com/freshwater-substrates/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "caribsea-eco-complete",
+   "path": "densityKgPerL",
+   "current": "1.3",
+   "proposed": "0.87",
+   "reason": "CaribSea's product specifications and catalogs give an average density of 54 lb per cubic foot for both colors, equivalent to 0.865 kg/L. Its general FAQ gives a conflicting coverage estimate.",
+   "sourceUrl": "https://caribsea.com/freshwater-substrates/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "tropica-aquarium-soil",
+   "path": "prep",
+   "current": "\"Use it unrinsed at about 5 to 6 cm deep. Change 25 to 50 percent of the water at least twice a week for the first four weeks, and test for ammonia before adding animals.\"",
+   "proposed": "\"Use it unrinsed at about 5 to 6 cm deep. Change 25 to 50 percent of the water at least twice a week for the first four weeks. Wait for zero ammonia and nitrite before adding animals.\"",
+   "reason": "Ammonia can fall to zero while toxic nitrite remains during cycling. Both must be checked before stocking.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/how-to-set-up-a-planted-tropical-community-aquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-stratum",
+   "path": "grainMm",
+   "current": "[2,4]",
+   "proposed": "[3,5]",
+   "reason": "Fluval specifies 3 to 5 mm for standard Stratum. The separately formulated Bio-Stratum has 1 to 3 mm granules.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/stratum-series-page",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-stratum",
+   "path": "densityKgPerL",
+   "current": "0.75",
+   "proposed": "1",
+   "reason": "Fluval's standard Stratum coverage calculation specifies 43.2 kg for a 43.2 L substrate bed. The supplied reference for the lower estimate concerns Betta Stratum, a different grade.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/stratum",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "uns-controsoil",
+   "path": "nutrientRich",
+   "current": "true",
+   "proposed": "false",
+   "reason": "UNS expressly describes Controsoil as having lower nutrient levels to limit ammonia spikes. Glass Aqua also describes its low-nutrient formulation. It still supplies some plant nutrients.",
+   "sourceUrl": "https://ultumnaturesystems.com/controsoil/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "dirted-potting-soil",
+   "path": "prep",
+   "current": "\"Sift out sticks, lay no more than 2.5 cm, and cap with 3 to 5 cm of coarse sand or 2 to 4 mm gravel. Plant heavily, change water often in the first weeks and wait for zero ammonia before adding fish. Poke the cap if gas bubbles collect.\"",
+   "proposed": "\"Sift out sticks, lay no more than 2.5 cm, and cap with 3 to 5 cm of coarse sand or 2 to 4 mm gravel. Plant heavily, change water often in the first weeks and wait for zero ammonia and nitrite before adding fish. Poke the cap if gas bubbles collect.\"",
+   "reason": "Zero ammonia alone does not establish that a new aquarium is safe for fish. Nitrite can remain at toxic levels after ammonia disappears.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/fish-tank-cycling",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "jbl-manado",
+   "path": "bestFor",
+   "current": "\"Planted community tanks that need a light, one-layer substrate without changing pH or hardness. It soaks up spare nutrients and gives them back to roots.\"",
+   "proposed": "\"Planted community tanks that need a light, one-layer substrate. It can briefly raise hardness if poorly rinsed. It soaks up spare nutrients and gives them back to roots.\"",
+   "reason": "JBL confirms that insufficiently rinsed Manado can release calcium and temporarily increase general hardness. Thorough rinsing in warm water helps prevent this.",
+   "sourceUrl": "https://www.jbl.de/?country=hr&faqid=120&func=show_faq&glossary_id=80&lang=en&mod=faquser",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "laterite",
+   "path": "prep",
+   "current": "\"Follow the pack dose. API lists about 28 g per 3.8 L of tank volume. Rinse, mix into the bottom third of the gravel and cover with clean gravel. A red haze in the first days is harmless.\"",
+   "proposed": "\"Follow the pack dose. API granules use at least 28 g per 3.8 L. Rinse and mix them into the bottom gravel. Spread FlorinBase powder dry without rinsing. Cover with clean substrate. A brief red haze is harmless.\"",
+   "reason": "The record includes Brightwell FlorinBase powder, which has different preparation instructions from API granules. Brightwell directs users to spread the powder dry beneath the substrate.",
+   "sourceUrl": "https://www.brightwellaquatics.com/products/florinbase-lateritepowder.php",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "ada-aqua-soil-amazonia",
+   "note": "ADA confirms initial yellow staining from humic acid. I could not establish a specific tannin rating or verify the exact bulk density independently."
+  },
+  {
+   "id": "tropica-aquarium-soil",
+   "note": "Tropica confirms the grain sizes and water-change schedule. The comparative buffering strength against Amazonia and exact 18-month life remain uncertain."
+  },
+  {
+   "id": "dirted-potting-soil",
+   "note": "The pH and hardness effects vary with soil ingredients, added lime and source water. No single category reliably describes every listed soil."
+  },
+  {
+   "id": "calcined-clay",
+   "note": "Turface specifications support the density and grain range. The two-month buffering estimate and one-week conditioning period lack controlled supporting evidence."
+  },
+  {
+   "id": "laterite",
+   "note": "I could not verify a representative bulk density or grain range across both powdered and granular laterite products."
+  }
+ ]
+}

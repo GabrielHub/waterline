@@ -1,0 +1,279 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "reedfish",
+  "alligator-gar",
+  "cuban-gar",
+  "tropical-gar",
+  "florida-gar",
+  "spotted-gar",
+  "longnose-gar",
+  "shortnose-gar",
+  "bowfin",
+  "needle-nose-gar",
+  "west-african-lungfish",
+  "marbled-lungfish"
+ ],
+ "hashes": {
+  "reedfish": "3b3cfbbc7180",
+  "alligator-gar": "8a11ad6d4b43",
+  "cuban-gar": "ae4793097786",
+  "tropical-gar": "a4069aa0cfda",
+  "florida-gar": "1b7cbeedc425",
+  "spotted-gar": "03a56eb1f096",
+  "longnose-gar": "ad34344c1df8",
+  "shortnose-gar": "ede78feed7de",
+  "bowfin": "dbd2ac9f32e2",
+  "needle-nose-gar": "f7513e0d8efb",
+  "west-african-lungfish": "ebde1d754014",
+  "marbled-lungfish": "b683532be33a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "reedfish",
+  "alligator-gar",
+  "cuban-gar",
+  "tropical-gar",
+  "florida-gar",
+  "spotted-gar",
+  "longnose-gar",
+  "shortnose-gar",
+  "bowfin",
+  "needle-nose-gar",
+  "west-african-lungfish",
+  "marbled-lungfish"
+ ],
+ "corrections": [
+  {
+   "id": "reedfish",
+   "path": "flags",
+   "current": "[\"escape-artist\",\"air-breather\",\"jumper\",\"nocturnal\",\"needs-cover\",\"predator\",\"slow-eater\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"escape-artist\",\"air-breather\",\"jumper\",\"nocturnal\",\"needs-cover\",\"predator\",\"slow-eater\",\"shrimp-eater\",\"wild-caught\",\"invasive-regulated\"]",
+   "reason": "New South Wales explicitly lists Erpetoichthys calabaricus as prohibited under its Biosecurity Act.",
+   "sourceUrl": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2015-024%23sch.2.pdf#page=15",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cuban-gar",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"jumper\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"jumper\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Japan regulates all true gars as invasive alien species and explicitly names the Cuban gar.",
+   "sourceUrl": "https://hokkaido.env.go.jp/to_2018/30.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cuban-gar",
+   "path": "compatibility",
+   "current": "\"Calm toward fish too large to swallow, such as big pacu, stingrays and catfish. Rough tank mates break its snout.\"",
+   "proposed": "\"Best alone. It may attack even large new tank mates. Rough tank mates can damage its snout.\"",
+   "reason": "Experienced gar keepers report serious aggression toward newly introduced fish, even when they cannot be swallowed.",
+   "sourceUrl": "https://www.monsterfishkeepers.com/forums/threads/must-read-the-gar-captive-care-guide.372360/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "tropical-gar",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"jumper\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"jumper\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Japan explicitly includes tropical gar among its regulated invasive alien species.",
+   "sourceUrl": "https://hokkaido.env.go.jp/to_2018/30.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tropical-gar",
+   "path": "care",
+   "current": "\"Unlike North American gars it needs constant warmth of 25 C or more. Even this smallest-bodied Atractosteus is close to 1 m long, so the tank must be several metres long and at least 1 m wide. The eggs are poisonous.\"",
+   "proposed": "\"It needs warm water but can be kept at 22 to 28 C. Even this smallest-bodied Atractosteus is close to 1 m long, so the tank must be several metres long and at least 1 m wide. The eggs are poisonous.\"",
+   "reason": "Seriously Fish reports a suitable captive temperature range of 22 to 28 C, contradicting the absolute minimum of 25 C.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/atractosteus-tropicus/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "tropical-gar",
+   "path": "compatibility",
+   "current": "\"The gar that suits heated tanks, with large geophagus, pacu and big catfish. It hunts cichlids in the wild, so anything under 25 cm is prey.\"",
+   "proposed": "\"Best alone or with similarly sized, peaceful fish too large to swallow. Smaller fish are prey.\"",
+   "reason": "A fixed 25 cm threshold is unsafe for selecting companions. Seriously Fish recommends similarly sized, non-aggressive fish that cannot fit into the gar's mouth.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/atractosteus-tropicus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "florida-gar",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"jumper\",\"shrimp-eater\",\"needs-cover\",\"wild-caught\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"jumper\",\"shrimp-eater\",\"needs-cover\",\"wild-caught\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Japan explicitly includes Florida gar among its regulated invasive alien species.",
+   "sourceUrl": "https://hokkaido.env.go.jp/to_2018/30.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "florida-gar",
+   "path": "care",
+   "current": "\"The most common gar in shops because it accepts room-temperature tropical water. A 15 cm juvenile passes 60 cm within a few years and cannot turn in a tank narrower than its own length. The roe is toxic, including to pets.\"",
+   "proposed": "\"The most common gar in shops. A 15 cm juvenile can grow past 60 cm and needs plenty of room to turn. The roe is toxic, including to pets.\"",
+   "reason": "Adult Florida gars range from about 33 to 86 cm. Passing 60 cm within a few years is not assured. Gars can also bend their bodies when turning.",
+   "sourceUrl": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/florida-gar/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "spotted-gar",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"shrimp-eater\",\"needs-cover\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"shrimp-eater\",\"needs-cover\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Japan explicitly includes spotted gar among its regulated invasive alien species.",
+   "sourceUrl": "https://hokkaido.env.go.jp/to_2018/30.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "longnose-gar",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"shrimp-eater\",\"wild-caught\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"shrimp-eater\",\"wild-caught\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Japan explicitly includes longnose gar among its regulated invasive alien species.",
+   "sourceUrl": "https://hokkaido.env.go.jp/to_2018/30.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "longnose-gar",
+   "path": "compatibility",
+   "current": "\"Safe only with cool-water fish too deep-bodied to swallow, such as large koi or bowfin. Its slim jaws break easily in a scuffle.\"",
+   "proposed": "\"Best alone or with large, peaceful cool-water fish too deep-bodied to swallow. Its slim jaws can break in a scuffle.\"",
+   "reason": "Bowfin are unpredictable, powerful predators recommended for solitary housing. Presenting them as safe companions risks injury to the gar.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/amia-calva/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "shortnose-gar",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Japan explicitly includes shortnose gar among its regulated invasive alien species.",
+   "sourceUrl": "https://hokkaido.env.go.jp/to_2018/30.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "shortnose-gar",
+   "path": "compatibility",
+   "current": "\"Lives quietly with fish over about 25 cm, such as adult carp, bowfin or big catfish in cool water. Smaller fish and crayfish are food.\"",
+   "proposed": "\"Best alone or with similarly sized, peaceful cool-water fish too large to swallow. Smaller fish and crayfish are food.\"",
+   "reason": "Size alone does not establish compatibility. Bowfin can attack other large fish and are best kept alone.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/amia-calva/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "shortnose-gar",
+   "path": "care",
+   "current": "\"The smallest gar in regular trade and the least demanding, since it tolerates murky, low-oxygen water. It still passes 60 cm and needs a tank or pond 3 m long. Never let anyone eat its eggs, which are poisonous.\"",
+   "proposed": "\"One of the smaller gars, it tolerates murky, low-oxygen water but startles easily and can injure itself. It still passes 60 cm and needs a tank or pond 3 m long. Never let anyone eat its eggs, which are poisonous.\"",
+   "reason": "The US Fish and Wildlife Service found no records of US trade. Specialist keepers also report unusually high injury and mortality risks, making the claim that it is the least demanding misleading.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/2025-04/ecological-risk-screening-summary-shortnose-gar.pdf",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "bowfin",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"nocturnal\",\"conspecific-aggression\",\"shrimp-eater\",\"wild-caught\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"cool-water\",\"jumper\",\"nocturnal\",\"conspecific-aggression\",\"shrimp-eater\",\"wild-caught\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "New South Wales explicitly lists Amia calva as prohibited under its Biosecurity Act.",
+   "sourceUrl": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2015-024%23sch.2.pdf#page=13",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "west-african-lungfish",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"species-only\",\"escape-artist\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"digger\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"species-only\",\"escape-artist\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"digger\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "New South Wales explicitly lists Protopterus annectens as prohibited aquatic matter.",
+   "sourceUrl": "https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0011/1302986/PUB21-2-Primefact-Notifiable-aquatic-freshwater-pests-in-NSW.pdf#page=9",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-lungfish",
+   "path": "flags",
+   "current": "[\"predator\",\"air-breather\",\"species-only\",\"escape-artist\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"digger\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"air-breather\",\"species-only\",\"escape-artist\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"digger\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "New South Wales explicitly lists Protopterus aethiopicus as prohibited aquatic matter.",
+   "sourceUrl": "https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0011/1302986/PUB21-2-Primefact-Notifiable-aquatic-freshwater-pests-in-NSW.pdf#page=9",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-lungfish",
+   "path": "origin",
+   "current": "\"Nile basin and the East African great lakes\"",
+   "proposed": "\"Nile and Congo basins and the East African great lakes\"",
+   "reason": "Two recognized subspecies occur in the Congo basin, which the current species-level range omits.",
+   "sourceUrl": "https://www.fishbase.se/summary/Protopterus-aethiopicus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "reedfish",
+   "note": "Small groups are supported, but the exact three-fish threshold and increased daytime activity are poorly documented."
+  },
+  {
+   "id": "alligator-gar",
+   "note": "No authoritative adult enclosure minimum or precise captive hardness range was found."
+  },
+  {
+   "id": "cuban-gar",
+   "note": "Reliable adult captive hardness, enclosure minimum and lifespan data are limited."
+  },
+  {
+   "id": "tropical-gar",
+   "note": "The exact adult enclosure minimum and long-term upper temperature limit remain uncertain."
+  },
+  {
+   "id": "florida-gar",
+   "note": "The stated lifespan is plausible but poorly documented in species-specific sources."
+  },
+  {
+   "id": "spotted-gar",
+   "note": "The precise adult tank minimum and claim of rapid fat gain were not established."
+  },
+  {
+   "id": "longnose-gar",
+   "note": "Species-specific captive hardness and minimum enclosure measurements remain uncertain."
+  },
+  {
+   "id": "shortnose-gar",
+   "note": "The precise captive temperature ceiling, hardness range and adult enclosure minimum remain uncertain."
+  },
+  {
+   "id": "bowfin",
+   "note": "The recent split of Amia calva and Amia ocellicauda complicates older captive temperature and distribution reports."
+  },
+  {
+   "id": "needle-nose-gar",
+   "note": "The exact prey-size limit, lifespan and claim that a broken beak is usually fatal lack strong evidence."
+  },
+  {
+   "id": "west-african-lungfish",
+   "note": "Seriously Fish recommends up to 10 dGH. Evidence was insufficient to establish that 15 dGH is unsafe."
+  },
+  {
+   "id": "marbled-lungfish",
+   "note": "The precise adult enclosure minimum and upper captive lifespan remain poorly documented."
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+import { Check } from "lucide-react";
+import { common } from "../../copy/common";
+import { planCopy } from "../../copy/plan";
+import { scheduleSummary } from "../../domain/schedule";
+import type { Task } from "../../domain/schedule";
+import { useApp } from "../../domain/store";
+import type { TankDesign } from "../../domain/types";
+import { Button, DeviceFigure, Disclosure, TextLink } from "../../ui";
+import { applyWithUndo } from "../stock/shared/undo";
+import { toolFor } from "./logic/devices";
+import { groupOf, rhythmOf } from "./logic/jobs";
+import type { JobGroup } from "./logic/jobs";
+import { Section, Status } from "./shared/Section";
+import { NumberPhrase } from "./shared/NumberPhrase";
+
+const copy = planCopy.jobs;
+const ORDER: readonly JobGroup[] = ["due", "soon", "once", "regular", "done"];
+
+function markDone(task: Task): void {
+  const { tasksDone } = useApp.getState().active();
+  applyWithUndo({ tasksDone: { ...tasksDone, [task.id]: new Date().toISOString() } }, copy.done);
+}
+
+/** One job, with what it is done with. */
+function TaskRow({
+  task,
+  design,
+  group,
+  dated,
+}: {
+  task: Task;
+  design: TankDesign;
+  group: JobGroup;
+  dated: boolean;
+}) {
+  const { dueIn } = task;
+  return (
+    <li className="grid grid-cols-[5.5rem_minmax(0,1fr)] gap-x-7 max-md:grid-cols-[min(3.5rem,15vw)_minmax(0,1fr)] max-md:gap-x-4">
+      <DeviceFigure id={toolFor(task.id, design)} className="mx-auto max-h-24 max-md:max-h-16" />
+      <div className="flex min-w-0 items-start justify-between gap-x-8 gap-y-3 max-sm:flex-col">
+        {group === "due" ? (
+          <div className="min-w-0">
+            <h4 className="text-lg">{task.title}</h4>
+            <p className="mt-0.5 text-silt">{rhythmOf(task)}</p>
+            <p className="mt-1.5 max-w-[62ch]">{task.why}</p>
+          </div>
+        ) : (
+          // Read once, and then only looked up.
+          <Disclosure
+            look="heading"
+            className="-mt-1 min-w-0"
+            summary={
+              <>
+                <h4>{task.title}</h4>
+                <span className="block font-sans text-base font-normal tracking-normal text-silt">
+                  {rhythmOf(task)}
+                </span>
+              </>
+            }
+          >
+            <p className="max-w-[62ch] pl-5.5">{task.why}</p>
+          </Disclosure>
+        )}
+        {dated && group !== "done" && (
+          <div className="flex shrink-0 flex-wrap items-center gap-x-4 gap-y-2 max-sm:flex-row-reverse">
+            {dueIn !== null &&
+              (task.overdue ? (
+                <Status health="warn">{copy.dueIn(dueIn)}</Status>
+              ) : (
+                <span className="text-silt">{copy.dueIn(dueIn)}</span>
+              ))}
+            <Button
+              size="sm"
+              icon={Check}
+              aria-label={copy.markDoneLabel(task.title)}
+              onClick={() => markDone(task)}
+            >
+              {copy.markDone}
+            </Button>
+          </div>
+        )}
+      </div>
+    </li>
+  );
+}
+
+interface JobsSectionProps {
+  design: TankDesign;
+  tasks: readonly Task[];
+  /** False for the sample tank, which nobody looks after. */
+  own: boolean;
+}
+
+/** The regular work, with a button to record each job as done. */
+export function JobsSection({ design, tasks, own }: JobsSectionProps) {
+  const update = useApp((s) => s.update);
+  const planning = design.status === "planning";
+  const dated = own && !planning;
+  const { minutesPerWeek, goalMinutes, fits } = scheduleSummary(design, [...tasks]);
+  const groups = new Map<JobGroup, Task[]>();
+  for (const task of tasks) {
+    const group = groupOf(task, dated);
+    groups.set(group, [...(groups.get(group) ?? []), task]);
+  }
+  return (
+    <Section
+      id="jobs"
+      headline={copy.headline(Math.round(minutesPerWeek))}
+      health={fits ? "good" : "note"}
+      detail={
+        <p className="text-silt">
+          {!fits && `${copy.over(Math.round(minutesPerWeek - goalMinutes))} `}
+          {!own ? (
+            <>
+              <TextLink to="/setup">{common.shell.setUp}</TextLink> {copy.sampleNote}
+            </>
+          ) : (
+            planning && copy.planningNote
+          )}
+        </p>
+      }
+      aside={
+        <div
+          role="group"
+          aria-label={copy.time}
+          className="title w-full max-w-xl sentence text-xl max-md:text-lg"
+        >
+          {copy.sentence.have}{" "}
+          <NumberPhrase
+            label={copy.time}
+            unit="min"
+            value={design.goals.minutesPerWeek}
+            min={0}
+            max={2000}
+            step={5}
+            onChange={(minutes) =>
+              update((d) => ({ goals: { ...d.goals, minutesPerWeek: minutes } }))
+            }
+          >
+            {copy.minutes(design.goals.minutesPerWeek)}
+          </NumberPhrase>{" "}
+          {copy.sentence.week}
+        </div>
+      }
+    >
+      <div className="mt-12 space-y-14">
+        {ORDER.map((group) => {
+          const list = groups.get(group);
+          return list ? (
+            <section
+              key={group}
+              className="grid gap-x-16 gap-y-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,4fr)]"
+            >
+              <h3 className="text-xl">{copy.groups[group]}</h3>
+              <ul
+                className={
+                  dated ? "space-y-8 lg:pt-0.5" : "grid gap-x-14 gap-y-9 lg:pt-0.5 xl:grid-cols-2"
+                }
+              >
+                {list.map((task) => (
+                  <TaskRow key={task.id} task={task} design={design} group={group} dated={dated} />
+                ))}
+              </ul>
+            </section>
+          ) : null;
+        })}
+      </div>
+    </Section>
+  );
+}

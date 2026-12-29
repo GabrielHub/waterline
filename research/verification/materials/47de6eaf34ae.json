@@ -1,0 +1,167 @@
+{
+ "file": "materials",
+ "ids": [
+  "pool-filter-sand",
+  "play-sand",
+  "quartz-sand",
+  "cosmetic-sand",
+  "black-aquarium-sand",
+  "black-diamond-blasting-sand",
+  "aragonite-sand",
+  "crushed-coral",
+  "dolomite-gravel",
+  "cichlid-sand-mix",
+  "natural-gravel-fine",
+  "pea-gravel",
+  "coated-coloured-gravel",
+  "basalt-gravel"
+ ],
+ "hashes": {
+  "pool-filter-sand": "a8080177c929",
+  "play-sand": "5740f573a391",
+  "quartz-sand": "62986759454f",
+  "cosmetic-sand": "89bed7129530",
+  "black-aquarium-sand": "5923c3dbea7e",
+  "black-diamond-blasting-sand": "e1080f691355",
+  "aragonite-sand": "037719b43ae9",
+  "crushed-coral": "2cfea1bc4f94",
+  "dolomite-gravel": "4e1186fb09e6",
+  "cichlid-sand-mix": "082829c8bfdf",
+  "natural-gravel-fine": "23d17d83a9a8",
+  "pea-gravel": "1edf1b6876bc",
+  "coated-coloured-gravel": "76355b17ba3e",
+  "basalt-gravel": "681567a6ccc3"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "pool-filter-sand",
+  "play-sand",
+  "quartz-sand",
+  "cosmetic-sand",
+  "black-aquarium-sand",
+  "black-diamond-blasting-sand",
+  "aragonite-sand",
+  "crushed-coral",
+  "dolomite-gravel",
+  "cichlid-sand-mix",
+  "natural-gravel-fine",
+  "pea-gravel",
+  "coated-coloured-gravel",
+  "basalt-gravel"
+ ],
+ "corrections": [
+  {
+   "id": "black-aquarium-sand",
+   "path": "aliases",
+   "current": "[\"coated black sand\",\"black quartz sand\",\"Tahitian Moon sand\",\"Moonlight sand\"]",
+   "proposed": "[\"coated black sand\",\"black quartz sand\",\"Tahitian Moon sand\"]",
+   "reason": "CaribSea Moonlight Sand is white. Tahitian Moon is the black product.",
+   "sourceUrl": "https://caribsea.com/freshwater-substrates/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-aquarium-sand",
+   "path": "safeForBottomDwellers",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "The named Tahitian Moon product is specifically rated unsuitable for soft-bellied and burrowing fish. Rounded black quartz grades can be suitable.",
+   "sourceUrl": "https://www.customaquatic.com/estore/control/product/~product=SS-CS00821",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "aragonite-sand",
+   "path": "avoidWhen",
+   "current": "\"You keep soft-water fish, Caridina shrimp or run CO2 with plants that like low KH. Acid dissolves it, so hardness keeps climbing between water changes.\"",
+   "proposed": "\"You keep soft-water fish, soft-water Caridina shrimp or run CO2 with plants that like low KH. Acid dissolves it, so hardness can rise between water changes.\"",
+   "reason": "Caridina includes Amano shrimp, which can thrive in moderately hard to hard water. Carbonate dissolution also slows as water approaches equilibrium.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/amano-shrimp",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aragonite-sand",
+   "path": "prep",
+   "current": "\"Rinse dry aragonite until the milky dust is gone. Do not use bags of live marine sand in fresh water. Test KH and GH weekly for the first month to learn how far it moves your water.\"",
+   "proposed": "\"Rinse dry aragonite until the milky dust is gone. Use live marine sand only if the maker approves it for your freshwater setup. Drain the liquid from Arag-Alive for African cichlid tanks. Test KH and GH weekly for the first month.\"",
+   "reason": "CaribSea explicitly permits Arag-Alive in freshwater African cichlid aquariums when the packing liquid is drained first.",
+   "sourceUrl": "https://caribsea.com/faq/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "crushed-coral",
+   "path": "prep",
+   "current": "\"Rinse well. As a buffer, start with roughly 450 g per 40 L in a mesh bag and test KH after two weeks. A small bag lasts about 1 to 2 years before it needs replacing, while a full bed lasts far longer.\"",
+   "proposed": "\"Rinse well. Start with roughly 450 g per 40 L mixed into gravel, or use a smaller amount in a filter bag. Test pH and KH regularly. Filter media typically lasts 1 to 3 months and substrate about 1 to 2 years.\"",
+   "reason": "Aquarium Co-Op specifies the stated dose for gravel. Faster dissolution in a filter calls for smaller amounts and much more frequent replacement. Following the current interval could leave the tank without adequate buffering.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/crushed-coral-1-pound-bag",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "dolomite-gravel",
+   "path": "avoidWhen",
+   "current": "\"You keep tetras, discus, Caridina shrimp or anything else from soft water. Garden chippings are often sharp, which is a poor match for digging fish.\"",
+   "proposed": "\"You keep soft-water tetras, discus, soft-water Caridina shrimp or anything else from soft water. Garden chippings are often sharp, which is a poor match for digging fish.\"",
+   "reason": "Some tetras and Caridina tolerate or prefer harder water. The blind cave tetra, for example, comes from limestone habitats and prefers moderately hard water.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/will-these-sightless-fish-fit-in/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cichlid-sand-mix",
+   "path": "grainMm",
+   "current": "[0.5,6]",
+   "proposed": "[0.5,10]",
+   "reason": "CaribSea lists African Cichlid Mix Original at 5 to 10 mm and Eco-Complete African Cichlid Gravel and Zack Black at 4 to 10 mm. The named product families also include sand starting at 0.5 mm.",
+   "sourceUrl": "https://caribsea.com/wp-content/uploads/2025/09/2025-CaribSea-Catalog-new_compressed.pdf#page=11",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "pea-gravel",
+   "path": "bestFor",
+   "current": "\"Large cichlids, goldfish tanks with bare or stony floors, and stream layouts with strong flow.\"",
+   "proposed": "\"Large cichlids and stream layouts with strong flow.\"",
+   "reason": "Goldfish can lodge mouth-sized gravel in their mouths and sometimes require veterinary removal. The recommendation also contradicts the record's own warning.",
+   "sourceUrl": "https://www.whwildgoose.com/mouth-problems-in-goldfish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "coated-coloured-gravel",
+   "path": "bestFor",
+   "current": "\"Children's tanks and bright themed displays. Aquarium brands seal the colour in a cured resin, which does not alter the water.\"",
+   "proposed": "\"Children's tanks and bright themed displays. Choose aquarium gravel labelled water-neutral. Some coloured gravel contains dolomite and can raise pH and hardness.\"",
+   "reason": "Aquarium gravels do not all use an inert resin finish. Practical Fishkeeping identifies powder-coated dolomite gravel as a cause of increased pH and hardness.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/frequently-asked-questions-on-aquarium-substrates",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "black-diamond-blasting-sand",
+   "note": "The supplier reports no aquarium-use testing. Hobby experience supports apparent neutrality, but I could not verify consistent pH, hardness or aquatic safety across batches."
+  },
+  {
+   "id": "cosmetic-sand",
+   "note": "The named ADA sands have support for water neutrality and grain size, but I could not verify their specific bulk density independently."
+  },
+  {
+   "id": "black-aquarium-sand",
+   "note": "Published grain sizes for Tahitian Moon differ substantially. The existing range is reasonable for other black aquarium sands."
+  },
+  {
+   "id": "pea-gravel",
+   "note": "Bulk density varies with stone composition and packing. I could not establish that 1.35 kg/L is outside the plausible range."
+  },
+  {
+   "id": "coated-coloured-gravel",
+   "note": "Water neutrality depends on the underlying mineral and coating. Neither available chemistry category describes every coloured gravel."
+  }
+ ]
+}

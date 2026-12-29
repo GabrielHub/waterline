@@ -1,0 +1,139 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "madagascar-lace-plant",
+  "aponogeton-longiplumulosus",
+  "aponogeton-rigidifolius",
+  "red-tiger-lotus",
+  "green-tiger-lotus",
+  "dwarf-aquarium-lily",
+  "nymphaea-rubra",
+  "nymphaea-micrantha",
+  "nymphaea-glandulifera",
+  "banana-plant",
+  "taiwan-lily",
+  "barclaya-longifolia"
+ ],
+ "hashes": {
+  "madagascar-lace-plant": "f12bbca9e074",
+  "aponogeton-longiplumulosus": "2cd304fc6cb5",
+  "aponogeton-rigidifolius": "d287e3fd780b",
+  "red-tiger-lotus": "acc57b518a34",
+  "green-tiger-lotus": "6f59b373552f",
+  "dwarf-aquarium-lily": "9def806d7595",
+  "nymphaea-rubra": "da7cdb76b063",
+  "nymphaea-micrantha": "825c18347e02",
+  "nymphaea-glandulifera": "306fec97760a",
+  "banana-plant": "a6d58e8f655a",
+  "taiwan-lily": "7b24ef59eb84",
+  "barclaya-longifolia": "986d5b376210"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "madagascar-lace-plant",
+  "aponogeton-longiplumulosus",
+  "aponogeton-rigidifolius",
+  "red-tiger-lotus",
+  "green-tiger-lotus",
+  "dwarf-aquarium-lily",
+  "nymphaea-rubra",
+  "nymphaea-micrantha",
+  "nymphaea-glandulifera",
+  "banana-plant",
+  "taiwan-lily",
+  "barclaya-longifolia"
+ ],
+ "corrections": [
+  {
+   "id": "madagascar-lace-plant",
+   "path": "feeding",
+   "current": "\"water-column\"",
+   "proposed": "\"both\"",
+   "reason": "Tropica reports considerably improved growth with substrate nutrition capsules. The plant takes up nutrients through its roots as well as from the water.",
+   "sourceUrl": "https://tropica.com/collections/all-products/products/aponogeton-madagascariensis",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-tiger-lotus",
+   "path": "problems",
+   "current": "\"Once it reaches the surface it makes mostly floating leaves and darkens the tank. Growing it in a pot limits its size. A firm tuber that drops its leaves is resting, not dead.\"",
+   "proposed": "\"Once it reaches the surface it makes mostly floating leaves and darkens the tank. Growing it in a pot limits its size. A firm tuber that drops its leaves is resting, not dead. Minnesota regulates it as invasive. Never release it into the wild.\"",
+   "reason": "Minnesota regulates all non-native Nymphaea species and their cultivars as invasive. Aquarium ownership is allowed, but release into the wild is prohibited.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticplants/waterlilies.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "green-tiger-lotus",
+   "path": "problems",
+   "current": "\"Crowding or shade makes overlong stalks. Remove the biggest leaves often to delay floating pads.\"",
+   "proposed": "\"Crowding or shade makes overlong stalks. Remove the biggest leaves often to delay floating pads. Minnesota regulates it as invasive. Never release it into the wild.\"",
+   "reason": "Minnesota's regulated invasive classification covers non-native Nymphaea cultivars, including the green tiger lotus.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticplants/waterlilies.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-aquarium-lily",
+   "path": "problems",
+   "current": "\"Shop bulbs under this name may turn out to be the larger Nymphaea rubra. Discard any bulb that goes soft or smells, because it will foul the water.\"",
+   "proposed": "\"Shop bulbs under this name may turn out to be the larger Nymphaea rubra. Discard any bulb that goes soft or smells, because it will foul the water. Minnesota regulates it as invasive. Never release it into the wild.\"",
+   "reason": "Nymphaea nouchali falls under Minnesota's regulated invasive classification for non-native water lilies.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticplants/waterlilies.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nymphaea-rubra",
+   "path": "problems",
+   "current": "\"Strong plants soon send up floating pads 20 cm or more across on long stalks. Cut them early or accept a shaded tank.\"",
+   "proposed": "\"Strong plants soon send up floating pads 20 cm or more across on long stalks. Cut them early or accept a shaded tank. Minnesota regulates it as invasive. Never release it into the wild.\"",
+   "reason": "Nymphaea rubra falls under Minnesota's regulated invasive classification for non-native water lilies.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticplants/waterlilies.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nymphaea-micrantha",
+   "path": "problems",
+   "current": "\"It is rarely sold and size depends heavily on root space. Trim leaves that reach for the surface.\"",
+   "proposed": "\"It is rarely sold and size depends heavily on root space. Trim leaves that reach for the surface. Minnesota regulates it as invasive. Never release it into the wild.\"",
+   "reason": "Minnesota's regulated invasive classification includes non-native Nymphaea species and their cultivars, including this spotted form.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticplants/waterlilies.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nymphaea-glandulifera",
+   "path": "problems",
+   "current": "\"Hard to find for sale. Floating pads are uncommon, but remove any that appear unless you want flowers.\"",
+   "proposed": "\"Hard to find for sale. Floating pads are uncommon, but remove any that appear unless you want flowers. Minnesota regulates it as invasive. Never release it into the wild.\"",
+   "reason": "Nymphaea glandulifera falls under Minnesota's regulated invasive classification for non-native water lilies.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticplants/waterlilies.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "barclaya-longifolia",
+   "path": "feeding",
+   "current": "\"roots\"",
+   "proposed": "\"both\"",
+   "reason": "Flowgrow reports that this plant normally obtains sufficient nutrients from the water and also benefits from substrate fertilisation.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/barclaya-longifolia",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "aponogeton-rigidifolius",
+   "note": "The rhizome and lack of dormancy are supported, but I could not independently confirm unusual sensitivity to replanting."
+  },
+  {
+   "id": "taiwan-lily",
+   "note": "The trade plant's exact identity remains unresolved. DNA evidence points to Nymphoides cristata, so the existing qualified identification and invasive warning are reasonable."
+  }
+ ]
+}

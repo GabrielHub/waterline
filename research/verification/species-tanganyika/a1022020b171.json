@@ -1,0 +1,177 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "blockhead-cichlid",
+  "egyptian-mouthbrooder",
+  "blue-neon-cichlid",
+  "blue-spotted-goby-cichlid",
+  "brevis-shelldweller",
+  "calliurus-shelldweller",
+  "brichards-tropheus",
+  "burtons-mouthbrooder",
+  "calvus-cichlid",
+  "compressiceps-cichlid",
+  "moors-tropheus",
+  "clown-goby-cichlid"
+ ],
+ "hashes": {
+  "blockhead-cichlid": "86460c4fa3b3",
+  "egyptian-mouthbrooder": "209b1a101ead",
+  "blue-neon-cichlid": "4df5ba9466b5",
+  "blue-spotted-goby-cichlid": "ec59b2350ad5",
+  "brevis-shelldweller": "b0f6ac703e30",
+  "calliurus-shelldweller": "4894c70f66ba",
+  "brichards-tropheus": "d8ecc0339ef5",
+  "burtons-mouthbrooder": "f40ae6267c18",
+  "calvus-cichlid": "f3f19fa1eb8b",
+  "compressiceps-cichlid": "850dcf10e3a7",
+  "moors-tropheus": "6d305117665d",
+  "clown-goby-cichlid": "c5f809e0c0e2"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blockhead-cichlid",
+  "egyptian-mouthbrooder",
+  "blue-neon-cichlid",
+  "blue-spotted-goby-cichlid",
+  "brevis-shelldweller",
+  "calliurus-shelldweller",
+  "brichards-tropheus",
+  "burtons-mouthbrooder",
+  "calvus-cichlid",
+  "compressiceps-cichlid",
+  "moors-tropheus",
+  "clown-goby-cichlid"
+ ],
+ "corrections": [
+  {
+   "id": "egyptian-mouthbrooder",
+   "path": "groupNote",
+   "current": "\"One male with three or more females. Two males in a small tank fight until one is dead, and a single female is chased without a break.\"",
+   "proposed": "\"One male with three or more females. Males can fight fiercely in a small tank, and a single female may face persistent chasing.\"",
+   "reason": "Male aggression is well documented, but fatal fighting and uninterrupted chasing are not inevitable. Successful pair keeping is also reported.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pseudocrenilabrus-multicolor/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "egyptian-mouthbrooder",
+   "path": "sexing",
+   "current": "\"Males are a little larger, show blue lips and metallic scales, and have an orange tip to the anal fin. Females are plain sandy brown.\"",
+   "proposed": "\"Males are a little larger, with metallic scales and an orange spot at the tip of the anal fin. Males of the Lake Victoria form have blue lips. Females are plain sandy brown.\"",
+   "reason": "Blue lips distinguish males of the Victoria form and are not a reliable characteristic of males throughout the species.",
+   "sourceUrl": "https://www.batfishaquatics.com/fishpops/Cichlid-Other/victorianmouthbrooder.php",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-spotted-goby-cichlid",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "1",
+   "reason": "This largely solitary species can be kept singly or as a compatible pair. Requiring two risks putting incompatible adults together.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/blue-spotted-goby-cichlid",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "blue-spotted-goby-cichlid",
+   "path": "diet",
+   "current": "\"herbivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Dietary research identifies this species as a mixed feeder consuming algae and substantial quantities of small invertebrates, including ostracods. An algae-rich captive diet remains appropriate.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/mec.17743",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "brichards-tropheus",
+   "path": "compatibility",
+   "current": "\"Goby cichlids such as Eretmodus eat the same food and handle the pace. Do not add T. moorii or T. duboisi, since they cross. Shy fish and fish that need meaty meals, such as Altolamprologus, are poor matches.\"",
+   "proposed": "\"Goby cichlids such as Eretmodus eat the same food and handle the pace. Keep other Tropheus species apart to avoid bullying, and do not mix colour forms because they can cross. Shy fish and fish that need meaty meals, such as Altolamprologus, are poor matches.\"",
+   "reason": "Specialist accounts distinguish aggression between species from the established hybridisation risk between geographic forms. They do not support the blanket claim that both named species cross with T. brichardi.",
+   "sourceUrl": "https://www.tropheus.eu/articles.php?lng=fr&mnuid=363&pg=452&tconfig=0",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "burtons-mouthbrooder",
+   "path": "origin",
+   "current": "\"Edges, river mouths and marshes around Lake Tanganyika and Lake Kivu\"",
+   "proposed": "\"Lake Tanganyika shores, marshes and tributaries, with introduced populations in the Lake Kivu basin\"",
+   "reason": "A 2025 field study confirms that the species is native to the Tanganyika basin and was recently introduced into the Kivu basin. Earlier Kivu specimens had been misidentified.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70185",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "compressiceps-cichlid",
+   "path": "compatibility",
+   "current": "\"Julidochromis marlieri, medium Neolamprologus and Cyprichromis make steady companions. Shell dwellers and any fry become food. Skip Tropheus, whose green diet conflicts with its need for meaty food.\"",
+   "proposed": "\"Julidochromis marlieri, medium Neolamprologus and Cyprichromis make steady companions. Small shell dwellers and fry are at risk of being eaten. Skip Tropheus, whose green diet conflicts with its need for meaty food.\"",
+   "reason": "Predation depends on prey size. Practical Fishkeeping explicitly describes a community containing adult shell dwellers and a pair of compressiceps, so predation on all shell dwellers is not inevitable.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/cichlid-communities-when-cultures-collide/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "moors-tropheus",
+   "path": "aliases",
+   "current": "[\"Blunthead Cichlid\",\"Moorii\",\"Tropheus Cichlid\",\"Tropheus sp. 'Red'\",\"Tropheus sp. 'Black'\"]",
+   "proposed": "[\"Blunthead Cichlid\",\"Moorii\",\"Tropheus Cichlid\"]",
+   "reason": "Tropheus sp. 'Red' and Tropheus sp. 'Black' are separately recognised undescribed taxa that have historically been confused with T. moorii.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/tropheus-home-is-where-the-rocks-are",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "moors-tropheus",
+   "path": "care",
+   "current": "\"Its long gut handles algae, not meat, so rich food can bring on bloat that kills within days. Change 25 to 30 percent of the water every week and watch for stringy white droppings. Trade names such as Firecracker, Cherry Spot and Kaiser mark collection sites, and care is the same.\"",
+   "proposed": "\"Its long gut handles algae, not meat, so rich food can bring on bloat that kills within days. Change 25 to 30 percent of the water every week and watch for stringy white droppings. Firecracker, Cherry Spot and Kaiser are trade names for other Tropheus forms with similar care.\"",
+   "reason": "Firecracker is associated with Tropheus sp. 'Red' and Cherry Spot with Tropheus sp. 'Black'. Kaiser is also used for forms outside true T. moorii. These trade names are not reliable collection-site labels.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/tropheus-moorii",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "clown-goby-cichlid",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "1",
+   "reason": "Both Seriously Fish and Fishkeeper recommend keeping a single individual or a compatible pair. An arbitrary male and female can fight fatally.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/eretmodus-cyanostictus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "clown-goby-cichlid",
+   "path": "groupNote",
+   "current": "\"One fish or one bonded pair. Pairs last for life, and a third adult is usually beaten.\"",
+   "proposed": "\"One fish or one bonded pair. Pairs can stay together for years, and a third adult is likely to be attacked.\"",
+   "reason": "Experimental research documented males changing mates even while their original partners were incubating eggs. The species is usually monogamous, but lifelong pairing is not guaranteed.",
+   "sourceUrl": "https://www.behav.iee.unibe.ch/unibe/portal/fak_naturwis/d_dbio/b_ioekev/abt_be/content/e1010340/e1010392/e1012437/e1044378/e1211095/files1227081/Grueter_BES2005_eng.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "egyptian-mouthbrooder",
+   "note": "FishBase treats the two subspecies as formerly recognised, while specialist aquarium references still distinguish them."
+  },
+  {
+   "id": "blue-spotted-goby-cichlid",
+   "note": "Captive lifespan estimates vary considerably, with little reliable species-specific longevity evidence."
+  },
+  {
+   "id": "burtons-mouthbrooder",
+   "note": "I could not confirm the specific hybridisation risk with Pseudocrenilabrus from reliable breeding records."
+  },
+  {
+   "id": "clown-goby-cichlid",
+   "note": "The stated captive lifespan is plausible, but reliable species-specific longevity data are sparse."
+  }
+ ]
+}

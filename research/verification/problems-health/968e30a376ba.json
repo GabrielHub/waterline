@@ -1,0 +1,136 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "white-stringy-faeces",
+  "sudden-mass-death",
+  "new-fish-dying",
+  "shrimp-failed-molt",
+  "shrimp-vorticella",
+  "shrimp-scutariella",
+  "shrimp-green-fungus",
+  "shrimp-milky-muscle",
+  "crustacean-shell-disease"
+ ],
+ "hashes": {
+  "white-stringy-faeces": "eaf36b04db30",
+  "sudden-mass-death": "ed2070f0fddc",
+  "new-fish-dying": "346fb911d96d",
+  "shrimp-failed-molt": "a6fe28fa5a68",
+  "shrimp-vorticella": "820230886501",
+  "shrimp-scutariella": "c52d48e8921c",
+  "shrimp-green-fungus": "6cd0ca477cec",
+  "shrimp-milky-muscle": "5037fa4493da",
+  "crustacean-shell-disease": "1fbedaaf60c4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "white-stringy-faeces",
+  "sudden-mass-death",
+  "new-fish-dying",
+  "shrimp-failed-molt",
+  "shrimp-vorticella",
+  "shrimp-scutariella",
+  "shrimp-green-fungus",
+  "shrimp-milky-muscle",
+  "crustacean-shell-disease"
+ ],
+ "corrections": [
+  {
+   "id": "sudden-mass-death",
+   "path": "firstSteps.1",
+   "current": "\"Unplug any suspect equipment before reaching into the water.\"",
+   "proposed": "\"Disconnect all equipment before touching the water. If a plug or socket is wet, switch off the circuit breaker first.\"",
+   "reason": "An unidentified electrical fault can cause electrocution. Touching a wet plug to disconnect it is also dangerous.",
+   "sourceUrl": "https://fluvalaquatics.com/uk/wp-content/uploads/2024/11/16650-6_Aquasky_3.0_Manual_DE_UK_ENG_Nov28_24_AB.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "sudden-mass-death",
+   "path": "firstSteps.4",
+   "current": "\"If pH is not very low, change about 50 percent of the water with dechlorinated, matched water. Remove the dead.\"",
+   "proposed": "\"Remove the dead. If pH is below 7 and total ammonia exceeds 5 mg/L, move survivors to clean, matched water.\"",
+   "reason": "A large water change can raise pH and cause lethal ammonia poisoning even when the starting pH is between 6 and 7. Merck specifically recommends transferring fish under these conditions.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "sudden-mass-death",
+   "path": "prevention",
+   "current": "\"Weekly checks, dechlorinator, surface movement, a lid during spraying and a tested power cut plan.\"",
+   "proposed": "\"Weekly checks, dechlorinator, surface movement, no insecticide sprays near the aquarium and a tested power cut plan.\"",
+   "reason": "A lid alone cannot reliably prevent airborne insecticides from entering the aquarium, particularly through an air pump.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/whats-safe-to-spray-around-my-tank/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "new-fish-dying",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "Repeated deaths and reduced feeding warrant immediate water testing. Ammonia or nitrite poisoning can kill remaining fish before the end of the week.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA031/pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "new-fish-dying",
+   "path": "treatment",
+   "current": "\"If nitrate is high and KH is low, treat it as old tank syndrome. If ammonia or nitrite is above 0, treat it as new tank syndrome. If the water is good, use a quarantine tank for the next purchase and acclimatise more slowly.\"",
+   "proposed": "\"Low KH and falling pH in an established tank suggest old tank syndrome, even with high ammonia. Restore water quality with small daily changes. Otherwise, if ammonia or nitrite is present, reduce feeding, check the filter and change water as needed. Quarantine new fish and acclimatise them to suit their transport conditions.\"",
+   "reason": "High ammonia also occurs in old tank syndrome. Treating every detectable reading as new tank syndrome risks a sudden pH rise and ammonia poisoning. Slow acclimation can also be dangerous in opened shipping bags containing accumulated ammonia.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "shrimp-vorticella",
+   "path": "firstSteps.2",
+   "current": "\"Look closely. Moving white finger-like worms on the nose are Scutariella, not Vorticella.\"",
+   "proposed": "\"Look closely. Moving white finger-like worms on the nose may be Scutariella or other worms rather than Vorticella.\"",
+   "reason": "Research documents several worm species on the shrimp's nose, including Holtodrilus and Scutariella. Movement and location alone cannot identify the species.",
+   "sourceUrl": "https://www.mdpi.com/2076-2615/13/10/1616",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "shrimp-green-fungus",
+   "path": "cautions.0",
+   "current": "\"Malachite green is toxic, banned or restricted in many places and not proven safe for shrimp.\"",
+   "proposed": "\"Avoid copper-based algae treatments, which can kill shrimp. Malachite green is toxic, restricted in many places and not proven safe for shrimp.\"",
+   "reason": "Copper algaecides are a particularly dangerous potential treatment for this parasitic alga. Veterinary pathology guidance warns that effective concentrations are likely to kill the shrimp.",
+   "sourceUrl": "https://www.askjpc.org/wsco/wsc_showcase2.php?id=Y2ZVbnJzQnJTRXhIVTgrb1NTRTBCUT09",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "shrimp-milky-muscle",
+   "path": "cause",
+   "current": "\"White muscle is dead muscle tissue. It is a sign with many causes: low oxygen, sudden change in temperature or water values, poor water, bacteria, viruses or microsporidian parasites. Research covers mostly farmed prawns, not dwarf shrimp.\"",
+   "proposed": "\"White muscle can be a sign of stress, tissue death or infection. Causes include low oxygen, sudden changes in temperature or water values, poor water, bacteria, viruses and microsporidian parasites. Research covers mostly farmed prawns, not dwarf shrimp.\"",
+   "reason": "Muscle opacity can precede tissue death and may reverse if environmental stress is corrected promptly. Microsporidian infections can also cause a similar appearance.",
+   "sourceUrl": "https://repository.library.noaa.gov/view/noaa/60726/noaa_60726_DS1.pdf#page=7",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "crustacean-shell-disease",
+   "path": "cautions.2",
+   "current": "\"Crayfish with spots, paralysis and activity by day may have crayfish plague.\"",
+   "proposed": "\"Crayfish with spots, paralysis and activity by day may have crayfish plague. Keep their water and equipment separate and never release crayfish or tank water into the wild.\"",
+   "reason": "Suspected crayfish plague requires immediate precautions against spread. Contaminated water and wet equipment can transmit a disease capable of wiping out susceptible crayfish populations.",
+   "sourceUrl": "https://invasives.ie/species-alerts/crayfish-plague-disease/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "shrimp-scutariella",
+   "note": "The salt dip and 2.5 mg/L praziquantel dose are supported by published hobby guidance. I could not establish which freshwater aquarium snails are at risk from praziquantel at that dose."
+  }
+ ]
+}

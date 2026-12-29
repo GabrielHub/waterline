@@ -1,0 +1,126 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "cladophora",
+  "staghorn-algae",
+  "black-beard-algae",
+  "red-spot-algae",
+  "cyanobacteria",
+  "green-water",
+  "nitrogen-deficiency",
+  "potassium-deficiency",
+  "phosphate-deficiency"
+ ],
+ "hashes": {
+  "cladophora": "aff9c93f8a50",
+  "staghorn-algae": "81ea67d87453",
+  "black-beard-algae": "28820752db6c",
+  "red-spot-algae": "5a8febe60c20",
+  "cyanobacteria": "a4c7550e7e38",
+  "green-water": "471838b2301c",
+  "nitrogen-deficiency": "24a8abb2d905",
+  "potassium-deficiency": "a1128ad7cf49",
+  "phosphate-deficiency": "f8b13ba478e3"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "cladophora",
+  "staghorn-algae",
+  "black-beard-algae",
+  "red-spot-algae",
+  "cyanobacteria",
+  "green-water",
+  "nitrogen-deficiency",
+  "potassium-deficiency",
+  "phosphate-deficiency"
+ ],
+ "corrections": [
+  {
+   "id": "cladophora",
+   "path": "treatment",
+   "current": "\"Repeat the picking weekly for as long as new tufts appear. Treat small leftovers with hydrogen peroxide or liquid carbon applied by syringe with the pump off. Changing fertiliser makes little difference. If it has taken over, the only sure fix is to restart with new plants and substrate and disinfected hardscape.\"",
+   "proposed": "\"Repeat the picking weekly while new tufts appear. For small leftovers, spot treat with EasyCarbo within its daily label dose. Avoid hitting animals or plants, especially mosses. Restart pumps after a few minutes and aerate well. Changing fertiliser makes little difference. Severe infestations may need a restart with new plants and substrate and disinfected equipment and hardscape.\"",
+   "reason": "The syringe treatment gives no concentration or dose limit and omits the risk of direct chemical injury to animals and mosses. Filters and pumps must be restarted promptly.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_algae_local-algae-control",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "staghorn-algae",
+   "path": "treatment",
+   "current": "\"Keep iron at 0.05 to 0.1 mg/L and change about half the water weekly. Liquid carbon dosed at 1 to 2 ml per 50 L a day turns the algae white or pink within a few days. Stop once the colour changes. Shrimp will eat the dead growth.\"",
+   "proposed": "\"Keep iron at 0.05 to 0.1 mg/L and change about half the water weekly. For EasyCarbo, dose 0.5 to 2 ml per 50 L daily according to planting density. Follow the label for other products. Stop once the algae turn white or pink. Shrimp will eat the dead growth.\"",
+   "reason": "The quoted dose is product-specific. EasyCarbo recommends only 0.5 ml per 50 L daily in sparsely planted tanks, and other liquid carbon products have different doses.",
+   "sourceUrl": "https://www.easylife.eu/products/freshwater/plant-food/easycarbo",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-beard-algae",
+   "path": "treatment",
+   "current": "\"Change about half the water weekly and steady the CO2. In the tank, turn the pumps off and apply liquid carbon or 3% hydrogen peroxide straight onto the tufts with a syringe. Keep to 1 to 2 ml of liquid carbon per 50 L, or 5 ml of peroxide per 30 L, per day for three to four days. Tufts turn pink or white, then shrimp and snails eat them. Expect the full process to take weeks to months.\"",
+   "proposed": "\"Change about half the water weekly and steady the CO2. For suitable tanks, turn pumps off and spot treat tufts with EasyCarbo within its daily label dose or 3% hydrogen peroxide at up to 5 ml per 30 L daily for three to four days. Avoid direct contact with animals and plants. Restart pumps after a few minutes. Tufts turn pink or white, then shrimp and snails eat them. Expect the full process to take weeks to months.\"",
+   "reason": "Liquid carbon doses vary by product. The spot treatment also needs instructions to avoid direct chemical exposure and restore circulation after a few minutes.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_algae_local-algae-control",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-beard-algae",
+   "path": "cautions.0",
+   "current": "\"Never mix hydrogen peroxide and liquid carbon in the same syringe or at the same time.\"",
+   "proposed": "\"Never mix hydrogen peroxide and liquid carbon. Avoid in-tank peroxide with sensitive fish such as blue gouramis and common plecos.\"",
+   "reason": "The recommended peroxide dose gives about 5 mg/L. University research found blue gourami mortality at 24-hour exposures of 3.3 to 6 mg/L and marked sensitivity in common plecos.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA157/pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cyanobacteria",
+   "path": "treatment",
+   "current": "\"Change water, keep removing sheets daily and bring nitrate up to 10 to 20 mg/L if it reads zero in a planted tank. If it returns, run a blackout of three to four days with strong aeration and CO2 off, then change half the water. For stubborn cases, 3% hydrogen peroxide at 8 ml per 50 L daily for three to four days is an option. The antibiotic erythromycin works but should come last. Follow the packet and watch ammonia and nitrite.\"",
+   "proposed": "\"Change water, remove sheets daily and bring nitrate up to 10 to 20 mg/L if it reads zero in a planted tank. If it returns, run a three to four day blackout with strong aeration and CO2 off, then change half the water. For stubborn cases, avoid peroxide with sensitive fish such as blue gouramis and common plecos. Otherwise, distribute 8 ml of 3% peroxide per 50 L evenly daily for three to four days, then change half the water. Seek veterinary advice before using erythromycin. Monitor ammonia and nitrite.\"",
+   "reason": "This peroxide dose produces about 4.8 mg/L, within the range that caused mortality in blue gouramis during prolonged exposure. The record needs a species warning before recommending whole-tank treatment.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA157/pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "green-water",
+   "path": "firstSteps.0",
+   "current": "\"Test ammonia and nitrite, since a spike often starts the bloom.\"",
+   "proposed": "\"Test ammonia and nitrite immediately. If either is raised, change about half the water with conditioned, temperature-matched water and retest.\"",
+   "reason": "An ammonia or nitrite spike requires immediate action. Testing alone leaves fish exposed while the slower algae treatment proceeds.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/what-should-i-do-if-i-detect-ammonia/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "green-water",
+   "path": "treatment",
+   "current": "\"A UV steriliser is the surest cure and usually clears the water in two to three days at a slow flow rate. The alternative is a blackout of three to five days with strong aeration, followed by a large water change to remove the dead cells. Water changes alone rarely clear it.\"",
+   "proposed": "\"A UV steriliser is the surest cure and usually clears the water in two to three days at a slow flow rate. The alternative is a blackout of three to five days with strong aeration and CO2 injection off. After either treatment, change a large amount of water to remove dead cells. Water changes alone rarely clear it.\"",
+   "reason": "Injected CO2 should be switched off during a blackout because photosynthesis stops. Dead algae should also be removed after UV treatment to limit water pollution.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_algae_black-out-treatment",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "potassium-deficiency",
+   "path": "firstSteps.1",
+   "current": "\"Look at the newest leaves. If they are whole and healthy, the problem may already be over.\"",
+   "proposed": "\"Check whether new pinholes are appearing on older leaves. The newest leaves can stay healthy during a shortage.\"",
+   "reason": "Potassium is mobile within plants. They move it from older leaves to new growth, so healthy new leaves alone cannot establish that the deficiency has ended.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/potassium-fertilizer",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "red-spot-algae",
+   "note": "The appearance and physical removal advice are plausible. I could not independently verify that high nitrate or iron reliably predicts this growth or that reducing iron slows it."
+  }
+ ]
+}

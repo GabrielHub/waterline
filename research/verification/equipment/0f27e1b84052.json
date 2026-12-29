@@ -1,0 +1,125 @@
+{
+ "file": "equipment",
+ "ids": [
+  "sponge-filter-nano",
+  "sponge-filter-small",
+  "sponge-filter-medium",
+  "sponge-filter-large",
+  "matten-filter-small",
+  "matten-filter-medium",
+  "matten-filter-large",
+  "hang-on-back-filter-small",
+  "hang-on-back-filter-medium",
+  "hang-on-back-filter-large",
+  "internal-filter-small",
+  "internal-filter-medium",
+  "internal-filter-large",
+  "canister-filter-small"
+ ],
+ "hashes": {
+  "sponge-filter-nano": "9c6aaa8f8c15",
+  "sponge-filter-small": "47cf3374230d",
+  "sponge-filter-medium": "2602f659e94b",
+  "sponge-filter-large": "d8fc96c2d1b6",
+  "matten-filter-small": "189712cc5cef",
+  "matten-filter-medium": "f6486611e3bb",
+  "matten-filter-large": "bf732b736dda",
+  "hang-on-back-filter-small": "06b15ebb4f65",
+  "hang-on-back-filter-medium": "39b1db187270",
+  "hang-on-back-filter-large": "e022a03050fc",
+  "internal-filter-small": "437aab3fe1d9",
+  "internal-filter-medium": "4910c1ae528f",
+  "internal-filter-large": "73286b76c519",
+  "canister-filter-small": "3002a681b273"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "sponge-filter-nano",
+  "sponge-filter-small",
+  "sponge-filter-medium",
+  "sponge-filter-large",
+  "matten-filter-small",
+  "matten-filter-medium",
+  "matten-filter-large",
+  "hang-on-back-filter-small",
+  "hang-on-back-filter-medium",
+  "hang-on-back-filter-large",
+  "internal-filter-small",
+  "internal-filter-medium",
+  "internal-filter-large",
+  "canister-filter-small"
+ ],
+ "corrections": [
+  {
+   "id": "sponge-filter-nano",
+   "path": "drawbacks",
+   "current": "\"It takes up visible space, bubbles make some noise, and it does not polish fine particles out of the water. The air pump, airline and check valve cost extra.\"",
+   "proposed": "\"It takes up visible space, bubbles make some noise, and coarse foam misses fine particles. The air pump, airline and check valve cost extra.\"",
+   "reason": "Aquarium Co-Op also sells a fine foam nano sponge specifically designed to polish the water.",
+   "sourceUrl": "https://www.aquariumcoop.com/collections/aquarium-filtration/products/black-easy-flow-sponge-filter-fine",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "sponge-filter-small",
+   "path": "summary",
+   "current": "\"An air driven foam filter for ordinary small community tanks. It has no impeller, so it cannot pull in shrimp or baby fish.\"",
+   "proposed": "\"An air driven foam filter for ordinary small community tanks. It has no impeller. Use fine foam and gentle flow for tiny shrimp and fry.\"",
+   "reason": "Air driven filters still create suction. Tiny fry can be pulled against or into coarse foam, even without an impeller.",
+   "sourceUrl": "https://www.swisstropicals.com/faq/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "matten-filter-small",
+   "path": "summary",
+   "current": "\"A full height sheet of coarse foam fitted across a corner or end of the tank. Water is lifted from behind it with air, so the whole foam face works as a slow biological filter.\"",
+   "proposed": "\"A full height sheet of foam fitted across a corner or end of the tank. Use fine foam for tiny fry and shrimp. Water is lifted from behind it with air, so the whole foam face works as a slow biological filter.\"",
+   "reason": "SwissTropicals recommends fine 45 PPI foam for tiny fry and shrimp to prevent entrapment. Seriously Fish also recommends finer foam for breeding tanks.",
+   "sourceUrl": "https://www.swisstropicals.com/faq/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hang-on-back-filter-large",
+   "path": "summary",
+   "current": "\"A large rim mounted filter, or a pair of medium ones, moving roughly 1,300 to 1,900 L per hour each.\"",
+   "proposed": "\"A large rim mounted filter, or a pair of medium ones, moving roughly 1,300 to 1,900 L per hour in total.\"",
+   "reason": "Fluval rates the medium AC50 at 757 L per hour and the large AC110 at 1,892 L per hour. Two AC50 filters deliver 1,514 L per hour together.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "internal-filter-small",
+   "path": "summary",
+   "current": "\"A small pump and media case that sits under water and sticks to the glass.\"",
+   "proposed": "\"A small pump and media case that attaches inside the tank. Some models need the outlet above the water.\"",
+   "reason": "The cited Tetra Whisper 10i instructions require the outlet lip to remain above the water level. Fully submerged installation depends on the model.",
+   "sourceUrl": "https://www.manualslib.com/manual/1696599/Tetra-Whisper-10i.html?page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "canister-filter-small",
+   "path": "maintenance",
+   "current": "\"Open it every 1 to 3 months and rinse the foam in old tank water. Grease the main seal with silicone once or twice a year and check the hoses for cracks.\"",
+   "proposed": "\"Rinse the foam in old tank water every 1 to 3 months and check the hoses for cracks. Follow the maker's seal schedule. For Fluval 107 and 207 filters, clean and lubricate the main seal with silicone grease monthly and replace it yearly.\"",
+   "reason": "Fluval specifies monthly main gasket cleaning and lubrication and yearly replacement to prevent leaks. Both cited models follow this schedule.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2019/02/07-SERIES-Manual_5L_WEB.pdf#page=6",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "matten-filter-large",
+   "note": "The foam can last over 10 years, but the annual replacement allowance depends on its actual lifespan and sheet size."
+  },
+  {
+   "id": "canister-filter-small",
+   "note": "The annual replacement budget is plausible with reusable media, but complete manufacturer maintenance kits can exceed $50."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "file": "species-barbs-sharks",
+ "ids": [
+  "red-tail-shark",
+  "flying-fox",
+  "siamese-algae-eater",
+  "fishnet-algae-eater",
+  "chinese-algae-eater",
+  "false-siamese-flying-fox",
+  "panda-garra",
+  "redtail-garra",
+  "garra-spilota",
+  "ceylon-stone-sucker",
+  "doctor-fish",
+  "harlequin-shark"
+ ],
+ "hashes": {
+  "red-tail-shark": "b1d98c8bca3f",
+  "flying-fox": "d9ab0c7c71f0",
+  "siamese-algae-eater": "385964957d09",
+  "fishnet-algae-eater": "fd43a2fa042c",
+  "chinese-algae-eater": "322f725fad4e",
+  "false-siamese-flying-fox": "680e5859c52e",
+  "panda-garra": "2cbac1a15565",
+  "redtail-garra": "089893a6eb62",
+  "garra-spilota": "5300e69e98ef",
+  "ceylon-stone-sucker": "db41fc11bf62",
+  "doctor-fish": "f4ddcf750cdf",
+  "harlequin-shark": "afdbcf1fb148"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "red-tail-shark",
+  "flying-fox",
+  "siamese-algae-eater",
+  "fishnet-algae-eater",
+  "chinese-algae-eater",
+  "false-siamese-flying-fox",
+  "panda-garra",
+  "redtail-garra",
+  "garra-spilota",
+  "ceylon-stone-sucker",
+  "doctor-fish",
+  "harlequin-shark"
+ ],
+ "corrections": [
+  {
+   "id": "flying-fox",
+   "path": "scientific",
+   "current": "\"Epalzeorhynchos kalopterus\"",
+   "proposed": "\"Epalzeorhynchos kalopterum\"",
+   "reason": "FishBase and Seriously Fish recognize kalopterum as the accepted spelling following Kottelat's 2013 correction.",
+   "sourceUrl": "https://www.fishbase.se/summary/Epalzeorhynchos-kalopterum.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flying-fox",
+   "path": "aliases.0",
+   "current": "\"Epalzeorhynchos kalopterum\"",
+   "proposed": "\"Epalzeorhynchos kalopterus\"",
+   "reason": "Retain the former spelling as an alias when updating the accepted scientific name.",
+   "sourceUrl": "https://www.fishbase.se/Nomenclature/10832",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "siamese-algae-eater",
+   "path": "care",
+   "current": "\"One of the few fish that eats black beard algae, but only while it is hungry, so feed protein sparingly. Confirm the ID before buying: the black stripe runs right through to the end of the tail and the fins are plain.\"",
+   "proposed": "\"One of the few fish that eats black beard algae, especially when other food is scarce. Feed protein sparingly. Look for two pairs of barbels, a straight lateral line and a dark blotch just before the anal fin.\"",
+   "reason": "The tail stripe also occurs in other Crossocheilus species. The supplied identification test cannot reliably distinguish C. langei from lookalikes that are less effective algae eaters.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/crossocheilus-langei/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chinese-algae-eater",
+   "path": "flags",
+   "current": "[\"not-recommended\",\"territorial\",\"conspecific-aggression\",\"high-oxygen\"]",
+   "proposed": "[\"not-recommended\",\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"jumper\"]",
+   "reason": "Multiple care references document jumping out of aquariums and recommend a secure cover.",
+   "sourceUrl": "https://www.pmf.unizg.hr/_download/repository/Freshwater-aquarium-book%5B1%5D.pdf#page=233",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "false-siamese-flying-fox",
+   "path": "groupNote",
+   "current": "\"Five or more spreads the squabbling. Singles turn on lookalike fish, and pairs bicker constantly.\"",
+   "proposed": "\"Five or more spreads the squabbling. Singles may bully lookalike fish, and smaller groups may bicker.\"",
+   "reason": "Fishkeeper describes occasional squabbling in smaller groups. Constant fighting in pairs and inevitable aggression from solitary fish are overstated.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/false-siamese-flying-fox",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "doctor-fish",
+   "path": "compatibility",
+   "current": "\"Suits other cool stream fish, for example rosy barbs, zebra danios and hillstream loaches. Tropical fish that want 26 C are the wrong match, and it may pester slow fish with broad flanks.\"",
+   "proposed": "\"Suits other cool stream fish, for example rosy barbs, zebra danios and hillstream loaches. Choose tankmates that enjoy current and high oxygen. It may pester slow fish with broad flanks.\"",
+   "reason": "Garra rufa tolerates 26 C well. FishBase reports 15 to 28 C, and controlled research found excellent growth and survival at 26 C. Temperature alone does not rule out those tankmates.",
+   "sourceUrl": "https://www.fishbase.se/summary/Garra-rufa.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "harlequin-shark",
+   "path": "diet",
+   "current": "\"herbivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "This species grazes algae, microscopic animals and detritus. Specialist references recommend regular animal foods alongside vegetables and explicitly classify it as omnivorous.",
+   "sourceUrl": "https://aquainfo.nl/en/article/labeo-cyclorhynchus-harlequin-sharkminnow/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "red-tail-shark",
+   "note": "Sources disagree on nocturnal activity. Several report lifespans exceeding 15 years, although shorter typical lifespans are also reported."
+  },
+  {
+   "id": "siamese-algae-eater",
+   "note": "C. atrilimes and C. oblongus are distinct species sharing trade labels. Sources also disagree on adult dwarf shrimp safety."
+  },
+  {
+   "id": "fishnet-algae-eater",
+   "note": "Reliable species-specific evidence for captive lifespan and shrimp safety is limited."
+  },
+  {
+   "id": "redtail-garra",
+   "note": "The species description supports the identification, but captive lifespan and reliable external sex differences remain poorly documented."
+  },
+  {
+   "id": "garra-spilota",
+   "note": "The omnivorous diet is supported, but a particular preference for meat and the captive lifespan are poorly documented."
+  },
+  {
+   "id": "ceylon-stone-sucker",
+   "note": "I could not confirm mucus rasping on tankmates or a well-established captive lifespan."
+  },
+  {
+   "id": "harlequin-shark",
+   "note": "Published lifespan estimates vary substantially. FishBase and Seriously Fish support the listed approximate adult size despite a larger estimate from Fishkeeper."
+  }
+ ]
+}

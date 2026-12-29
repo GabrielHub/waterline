@@ -1,0 +1,103 @@
+{
+ "file": "articles-water",
+ "ids": [
+  "ro-water-and-remineralising",
+  "water-change-sizing",
+  "temperature-oxygen-and-gas-exchange"
+ ],
+ "hashes": {
+  "ro-water-and-remineralising": "fbbc86a4ca87",
+  "water-change-sizing": "083a78416782",
+  "temperature-oxygen-and-gas-exchange": "c45ce0d488de"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "ro-water-and-remineralising",
+  "water-change-sizing",
+  "temperature-oxygen-and-gas-exchange"
+ ],
+ "corrections": [
+  {
+   "id": "water-change-sizing",
+   "path": "sections.0.body",
+   "current": "\"A filter changes waste into nitrate. It does not remove it. Water changes do three things no filter can:\\n\\n- take out nitrate, dissolved organic waste and leftover medicine or fertiliser;\\n- put back KH, calcium, magnesium and trace minerals that the tank has used;\\n- keep the tank close to your tap water, so any future emergency change is safe.\\n\\nThe third point is easy to miss. A tank that drifts for a year becomes very different from the tap, and then a big change can shock the fish. A tank changed every week can take a 50% change on any day.\\n\\nHeavily planted tanks with few fish may keep nitrate near zero. They still benefit from smaller changes, because minerals run down and organic matter builds up.\"",
+   "proposed": "\"A normal biological filter changes waste into nitrate. Special filter media can remove nitrate and other dissolved waste. Water changes do three things:\\n\\n- take out nitrate, dissolved organic waste and leftover medicine or fertiliser;\\n- put back KH, calcium, magnesium and trace minerals that the tank has used;\\n- keep the tank close to your tap water, making future emergency changes safer.\\n\\nThe third point is easy to miss. A tank that drifts for a year becomes very different from the tap, and then a big change can shock the fish. A tank changed every week can usually take a 50% change if the new water matches.\\n\\nHeavily planted tanks with few fish may keep nitrate near zero. They still benefit from smaller changes, because minerals run down and organic matter builds up.\"",
+   "reason": "Nitrate-removing resins and denitrifying filters exist. Chemical filtration can also remove dissolved organics and medicines. Weekly maintenance alone cannot guarantee that a large change is safe.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/do-i-need-a-filter-for-an-aquarium/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "water-change-sizing",
+   "path": "sections.1.body",
+   "current": "\"Take out half the water and you take out half the nitrate. The rise during the week then adds to what is left. Do this for a few months and the level settles into a steady pattern. The highest point, just before each change, is:\\n\\nPeak = tap nitrate + weekly rise / fraction changed\\n\\nWith no nitrate in the tap:\\n\\n- Rise of 5 mg/L a week: 10% gives a peak of 50, 25% gives 20, 50% gives 10.\\n- Rise of 10 mg/L a week: 10% gives 100, 25% gives 40, 50% gives 20.\\n- Rise of 20 mg/L a week: 25% gives 80, 40% gives 50, 50% gives 40.\\n\\nIf your tap contains 20 mg/L, add 20 to every figure. The table shows why a token 10% change does so little. It also shows that one bigger change beats several tiny ones for the same number of buckets.\"",
+   "proposed": "\"Take out half the water and you take out half the nitrate. The rise during the week then adds to what is left. Do this for a few months and the level settles into a steady pattern. The highest point, just before each change, is:\\n\\nPeak = tap nitrate + weekly rise / fraction changed\\n\\nWith no nitrate in the tap:\\n\\n- Rise of 5 mg/L a week: 10% gives a peak of 50, 25% gives 20, 50% gives 10.\\n- Rise of 10 mg/L a week: 10% gives 100, 25% gives 40, 50% gives 20.\\n- Rise of 20 mg/L a week: 25% gives 80, 40% gives 50, 50% gives 40.\\n\\nIf your tap contains 20 mg/L, add 20 to every figure. The table shows why a token 10% change does so little. With a steady rise, evenly spaced smaller changes using the same total water give the same peak.\"",
+   "reason": "The formula and all nine examples are correct. With a steady rise of 10 mg/L per week, one 50% change or two evenly spaced 25% changes both give a peak of 20 mg/L above tap nitrate. A single larger change gives a lower trough.",
+   "sourceUrl": "https://tankmathlab.com/guides/water-change-math/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "water-change-sizing",
+   "path": "sections.2.body",
+   "current": "\"- Test nitrate right after a water change.\\n- Do nothing different for seven days, then test again. The difference is your weekly rise.\\n- Test your tap.\\n- Decide on the highest level you accept. Under 40 mg/L suits a community tank, and under 20 mg/L suits sensitive fish.\\n- Fraction to change each week = weekly rise / (highest level you accept minus tap nitrate).\\n\\nExample: nitrate goes from 15 to 27 in a week, a rise of 12. The tap has 5 and you want no more than 35. Then 12 / (35 - 5) = 0.4, so change 40% a week.\\n\\nIf the answer is above 60 to 70%, the tank is overstocked, overfed or dirty. Fix that rather than carrying more buckets. Hobby nitrate kits are rough, so measure over two or three weeks and use the average.\"",
+   "proposed": "\"- Test nitrate right after a water change.\\n- Do nothing different for seven days, then test again. The difference is your weekly rise.\\n- Test your tap.\\n- Decide on the highest level you accept. Under 40 mg/L suits a community tank, and under 20 mg/L suits sensitive fish.\\n- Fraction to change each week = weekly rise / (highest level you accept minus tap nitrate).\\n\\nExample: nitrate goes from 15 to 27 in a week, a rise of 12. The tap has 5 and you want no more than 35. Then 12 / (35 - 5) = 0.4, so change 40% a week.\\n\\nIf the answer is above 60 to 70%, check stocking, feeding, waste and tap nitrate. If it exceeds 100%, one weekly change cannot meet the target. If tap nitrate already meets or exceeds the target and nitrate rises, use a lower-nitrate water source. Hobby nitrate kits are rough, so measure over two or three weeks and use the average.\"",
+   "reason": "A high calculated percentage does not establish overstocking, overfeeding or poor maintenance. A rise of only 4 mg/L with tap nitrate of 30 mg/L and a target of 35 mg/L requires 80%. The formula also fails when the denominator is zero or negative.",
+   "sourceUrl": "https://tankmathlab.com/guides/water-change-math/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "water-change-sizing",
+   "path": "sections.3.body",
+   "current": "\"- Switch off the heater first. A heater exposed to air can crack or overheat.\\n- Siphon the dirt from open gravel as the water drains.\\n- Match the new water to within about 2 C. As a general rule, fish should not go through more than about 1 C of change an hour, so do not pour in cold water to save time.\\n- Treat for chlorine and chloramine.\\n- Pour gently onto a plate or your hand to protect plants and sand.\\n- Restart the filter and heater, and check both are working before you walk away.\\n\\nFish can stay in the tank. Catching them is more stressful than the change itself.\\n\\nDo not wash all the filter media on the same day as a big change. Alternate them, so the tank never loses filter capacity and stable water together.\"",
+   "proposed": "\"- Unplug the heater and filter first. Let the heater cool for the time in its instructions before exposing it to air.\\n- Siphon the dirt from open gravel as the water drains.\\n- Match the new water to within about 2 C. As a general rule, fish should not go through more than about 1 C of change an hour, so do not pour in cold water to save time.\\n- Treat for chlorine and chloramine.\\n- Pour gently onto a plate or your hand to protect plants and sand.\\n- Restart the filter. Follow the heater's instructions for restarting after refilling, and check both are working before you walk away.\\n\\nFish can stay in the tank. Catching them is more stressful than the change itself.\\n\\nDo not wash all the filter media on the same day as a big change. Alternate them, so the tank never loses filter capacity and stable water together.\"",
+   "reason": "Switching off a hot heater immediately before draining can still expose hot glass to air. Fluval requires a 30-minute cooling period before removal and directs users to disconnect aquarium appliances before putting hands in the water. Manufacturer instructions vary.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A783_M-Heater-150W_Manual_NA.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "water-change-sizing",
+   "path": "sections.4.body",
+   "current": "\"Bigger, today: ammonia or nitrite above zero, a medicine overdose, something toxic in the water, or fish gasping for no clear reason. A 50% change is the best first response to most emergencies.\\n\\nSmaller and more often: a tank that has been neglected for months. Its pH and KH may be far below the tap. Change 10 to 15% a day or every second day until pH and hardness are close to the tap, then move to your normal size. Test ammonia first, because raising pH makes ammonia more toxic.\\n\\nAlso smaller: tanks with sensitive shrimp, or when the new water differs from the tank on purpose, such as a blackwater setup. Mix the new water to match before you use it.\\n\\nSkipping a week now and then does no harm in a lightly stocked tank. Skipping months does.\"",
+   "proposed": "\"Bigger, today: ammonia or nitrite above zero, a medicine overdose, something toxic in the water, or fish gasping for no clear reason. Add air at once if fish are gasping. A 50% change often helps if the new water is safe and matches the tank.\\n\\nSmaller and more often: a tank that has been neglected for months. Test pH and ammonia first. Raising pH can make ammonia more toxic. If total ammonia nitrogen exceeds 5 mg/L and pH is below 7, move the fish to clean water matched for pH and temperature before correcting the tank. Otherwise, change 10 to 15% a day or every second day until pH and hardness are close to the tap, then move to your normal size.\\n\\nAlso smaller: tanks with sensitive shrimp, or when the new water differs from the tank on purpose, such as a blackwater setup. Mix the new water to match before you use it.\\n\\nSkipping a week now and then does no harm in a lightly stocked tank. Skipping months does.\"",
+   "reason": "The existing advice warns about ammonia but gives no action for dangerously high readings in acidic water. Merck recommends transferring fish to matched clean water when total ammonia nitrogen exceeds 5 mg/L and pH is below 7, because raising pH can cause acute ammonia poisoning.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "temperature-oxygen-and-gas-exchange",
+   "path": "sections.0.body",
+   "current": "\"Oxygen dissolves in water, and less of it fits as the water warms. At sea level, fresh water holds about 9.1 mg/L at 20 C, 8.3 at 25 C and 7.6 at 30 C. At high altitude it holds less again.\\n\\nAt the same time, warmth speeds up a fish's body. It breathes faster, digests faster and uses more oxygen. The microbes in the filter speed up too. So on a hot day supply falls while demand rises.\\n\\nThose figures are the most the water can hold. A crowded tank with a still surface may sit well below them. Oxygen above 5 mg/L is a sound target for fish. Most species are distressed at 2 to 4 mg/L, and below 2 deaths are likely. Large fish usually show trouble before small ones.\"",
+   "proposed": "\"Oxygen dissolves in water, and less of it fits as the water warms. At sea level, fresh water holds about 9.1 mg/L at 20 C, 8.3 at 25 C and 7.6 at 30 C. At high altitude it holds less again.\\n\\nAt the same time, warmth speeds up a fish's body. It breathes faster, digests faster and uses more oxygen. The microbes in the filter speed up too. So on a hot day supply falls while demand rises.\\n\\nThose figures are for water in balance with the air. Photosynthesis can push oxygen higher. A crowded tank with a still surface may sit well below them. Oxygen above 5 mg/L is a sound target for fish. Most species are distressed at 2 to 4 mg/L, and below 2 deaths are likely. Large fish usually show trouble before small ones.\"",
+   "reason": "All three saturation figures are correct. They describe equilibrium with atmospheric oxygen. Dissolved oxygen can exceed 100% air saturation, particularly during strong photosynthesis.",
+   "sourceUrl": "https://sarasota.wateratlas.usf.edu/library/learn-more/learnmore.aspx?toolsection=lm_dissolvedox",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "temperature-oxygen-and-gas-exchange",
+   "path": "sections.3.body",
+   "current": "\"Each species page gives a range. Pick a value that suits every fish in the tank, near the middle of the overlap and not at the hot end. Running a tank warmer than needed shortens lives and lowers oxygen for no benefit.\\n\\nQuick changes weaken fish even when both temperatures are safe. A general limit is about 1 C per hour, and white spot often follows a sudden chill. Usual causes are a cold water change, a failed heater, a window left open, or a stuck thermostat.\\n\\n- Use a separate thermometer and look at it daily.\\n- Two smaller heaters are safer than one large one. If one sticks on, it cannot cook the tank. If one dies, the other slows the fall.\\n- Leave the heater plugged in during summer. A working thermostat keeps it off until it is needed.\"",
+   "proposed": "\"Each species page gives a range. Pick a value that suits every fish in the tank, near the middle of the overlap and not at the hot end. Running a tank warmer than needed shortens lives and lowers oxygen for no benefit.\\n\\nQuick changes weaken fish even when both temperatures are safe. A general limit is about 1 C per hour, and white spot often follows a sudden chill. Usual causes are a cold water change, a failed heater, a window left open, or a stuck thermostat.\\n\\n- Use a separate thermometer and look at it daily.\\n- Two smaller heaters reduce the risk of overheating. If one sticks on, it can still overheat the tank. If one dies, the other slows the fall.\\n- Leave the heater plugged in during summer. A working thermostat keeps it off until it is needed.\"",
+   "reason": "Splitting the heating power reduces the risk from a stuck thermostat but cannot guarantee safety. Even a smaller heater can overheat a tank, especially in a warm room.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/how-to-choose-the-right-aquarium-heater",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "temperature-oxygen-and-gas-exchange",
+   "path": "sections.5.body",
+   "current": "\"Fish hanging at the top and gulping need air now, whatever the cause.\\n\\n- Point the filter at the surface, add an air stone, and change 30 to 50% of the water with treated water at the same temperature.\\n- Test ammonia and nitrite. Both cause gasping when oxygen is fine.\\n- Think about what changed: new medicine, too much carbon dioxide, a dead fish, a stopped filter, a heat wave.\\n\\nSome fish, such as bettas, gouramis and corydoras, take gulps of air as part of normal life. A single quick trip is fine. Constant hanging is not.\\n\\nIn a power cut, oxygen runs short well before temperature or ammonia does. A battery air pump solves it. Without one, scoop up water and pour it back from a height every so often. Wrap the tank in blankets if the room is cold, leaving the top open, and do not feed.\"",
+   "proposed": "\"Fish hanging at the top and gulping need air now, whatever the cause.\\n\\n- Point the filter at the surface and add an air stone.\\n- Test ammonia, nitrite and pH. Ammonia and nitrite can cause gasping when oxygen is fine.\\n- Change 30 to 50% with treated water at the same temperature if water chemistry matches. In an acidic tank with high ammonia, avoid raising pH suddenly.\\n- Think about what changed: new medicine, too much carbon dioxide, a dead fish, a stopped filter, a heat wave.\\n\\nSome fish, such as bettas, gouramis and corydoras, take gulps of air as part of normal life. A single quick trip is fine. Constant hanging is not.\\n\\nIn a power cut, oxygen can run short quickly. A battery air pump helps. Without one, scoop up water and pour it back from a height every so often. Wrap the tank in blankets if the room is cold, leaving the top open, and do not feed.\"",
+   "reason": "An immediate large change matched only for temperature can dangerously increase ammonia toxicity in an acidic tank. Aeration should start immediately. During outages, the order of oxygen depletion, temperature stress and ammonia buildup depends on tank conditions.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

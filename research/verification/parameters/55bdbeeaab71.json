@@ -1,0 +1,199 @@
+{
+ "file": "parameters",
+ "ids": [
+  "aob-max-growth-rate",
+  "nob-max-growth-rate",
+  "nitrifier-decay-rate",
+  "aob-half-saturation-tan",
+  "nob-half-saturation-nitrite",
+  "aob-half-saturation-oxygen",
+  "nob-half-saturation-oxygen",
+  "aob-temperature-theta",
+  "nob-temperature-theta",
+  "biofilm-temperature-theta",
+  "nitrification-optimum-ph",
+  "nitrification-half-rate-ph",
+  "nitrification-rate-fraction-ph6",
+  "nitrification-cutoff-ph",
+  "minimum-buffer-alkalinity",
+  "biofilm-half-saturation-tan",
+  "biofilter-first-order-constant-tan",
+  "biofilter-first-order-constant-nitrite",
+  "nitrification-rate-sponge",
+  "nitrification-rate-ceramic",
+  "nitrification-rate-plastic",
+  "surface-area-sponge",
+  "surface-area-ceramic",
+  "surface-area-plastic"
+ ],
+ "hashes": {
+  "aob-max-growth-rate": "838759228238",
+  "nob-max-growth-rate": "358d96a2274f",
+  "nitrifier-decay-rate": "e91bee04d4e7",
+  "aob-half-saturation-tan": "1d9aa26f49ea",
+  "nob-half-saturation-nitrite": "03db9900abfc",
+  "aob-half-saturation-oxygen": "14f1eb9bb766",
+  "nob-half-saturation-oxygen": "e738bc03a16d",
+  "aob-temperature-theta": "918851bdd278",
+  "nob-temperature-theta": "5d7364354eb2",
+  "biofilm-temperature-theta": "9850612ec177",
+  "nitrification-optimum-ph": "b3f3800eeb99",
+  "nitrification-half-rate-ph": "f74c9772affa",
+  "nitrification-rate-fraction-ph6": "f3bc7ce7098e",
+  "nitrification-cutoff-ph": "65d34cac3ed5",
+  "minimum-buffer-alkalinity": "274946bce8b6",
+  "biofilm-half-saturation-tan": "644f73f614ed",
+  "biofilter-first-order-constant-tan": "00823aa5bdcb",
+  "biofilter-first-order-constant-nitrite": "96d2a81555cb",
+  "nitrification-rate-sponge": "2a5d6544fe81",
+  "nitrification-rate-ceramic": "3eb9321ea331",
+  "nitrification-rate-plastic": "be25d03d2ce3",
+  "surface-area-sponge": "ed364f4609c6",
+  "surface-area-ceramic": "27e86a955491",
+  "surface-area-plastic": "38ed3cfc98c7"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "aob-max-growth-rate",
+  "nob-max-growth-rate",
+  "nitrifier-decay-rate",
+  "aob-half-saturation-tan",
+  "nob-half-saturation-nitrite",
+  "aob-half-saturation-oxygen",
+  "nob-half-saturation-oxygen",
+  "aob-temperature-theta",
+  "nob-temperature-theta",
+  "biofilm-temperature-theta",
+  "nitrification-optimum-ph",
+  "nitrification-half-rate-ph",
+  "nitrification-rate-fraction-ph6",
+  "nitrification-cutoff-ph",
+  "minimum-buffer-alkalinity",
+  "biofilm-half-saturation-tan",
+  "biofilter-first-order-constant-tan",
+  "biofilter-first-order-constant-nitrite",
+  "nitrification-rate-sponge",
+  "nitrification-rate-ceramic",
+  "nitrification-rate-plastic",
+  "surface-area-sponge",
+  "surface-area-ceramic",
+  "surface-area-plastic"
+ ],
+ "corrections": [
+  {
+   "id": "aob-half-saturation-tan",
+   "path": "derivation",
+   "current": "\"Pure cultures of ammonia-oxidising bacteria range from about 1 to 13 mg N/L across 10 to 37 C. Archaea have far higher affinity, with values below 0.001 mg N/L as NH3. Working bead filters show 0.4 to 1.2 mg/L. Aquariums hold a mix, so this default is a judgement.\"",
+   "proposed": "\"Pure cultures of ammonia-oxidising bacteria range from about 1 to 13 mg N/L across 10 to 37 C. Some archaea have values below 0.001 mg N/L as NH3, but others overlap with bacteria. Working bead filters show 0.4 to 1.2 mg/L. Aquariums hold a mix, so this default is a judgement.\"",
+   "reason": "Measured ammonia affinities among archaea span several orders of magnitude. Some strains have affinities comparable to ammonia-oxidising bacteria.",
+   "sourceUrl": "https://academic.oup.com/ismej/article/16/1/272/7474127?searchresult=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aob-temperature-theta",
+   "path": "unit",
+   "current": "\"per C (rate x theta^(T-20))\"",
+   "proposed": "\"dimensionless (rate x theta^(T-20), T in C)\"",
+   "reason": "Theta is a dimensionless multiplier for each degree of temperature change. The formula and numerical values are correct.",
+   "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0144860902000225",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nob-temperature-theta",
+   "path": "unit",
+   "current": "\"per C (rate x theta^(T-20))\"",
+   "proposed": "\"dimensionless (rate x theta^(T-20), T in C)\"",
+   "reason": "Theta is dimensionless in the exponential temperature correction. The formula and numerical values are correct.",
+   "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0144860902000225",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "biofilm-temperature-theta",
+   "path": "unit",
+   "current": "\"per C (rate x theta^(T-20))\"",
+   "proposed": "\"dimensionless (rate x theta^(T-20), T in C)\"",
+   "reason": "The fixed-film nitrification equation explicitly defines theta as dimensionless.",
+   "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0144860902000225",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nitrification-optimum-ph",
+   "path": "sources.0.title",
+   "current": "\"Chesapeake Water Environment Association: How alkalinity affects nitrification\"",
+   "proposed": "\"California Water Environment Association: How alkalinity affects nitrification\"",
+   "reason": "The Water Environment Federation identifies cwea.org as the California association's website.",
+   "sourceUrl": "https://www.wef.org/community/member-associations-contacts/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nitrification-half-rate-ph",
+   "path": "sources.0.title",
+   "current": "\"Chesapeake Water Environment Association: How alkalinity affects nitrification\"",
+   "proposed": "\"California Water Environment Association: How alkalinity affects nitrification\"",
+   "reason": "The cited website belongs to the California association.",
+   "sourceUrl": "https://www.wef.org/community/member-associations-contacts/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nitrification-rate-fraction-ph6",
+   "path": "sources.0.title",
+   "current": "\"Chesapeake Water Environment Association: How alkalinity affects nitrification\"",
+   "proposed": "\"California Water Environment Association: How alkalinity affects nitrification\"",
+   "reason": "The cited website belongs to the California association.",
+   "sourceUrl": "https://www.wef.org/community/member-associations-contacts/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nitrification-cutoff-ph",
+   "path": "sources.1.title",
+   "current": "\"Chesapeake Water Environment Association: How alkalinity affects nitrification\"",
+   "proposed": "\"California Water Environment Association: How alkalinity affects nitrification\"",
+   "reason": "The cited website belongs to the California association.",
+   "sourceUrl": "https://www.wef.org/community/member-associations-contacts/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "minimum-buffer-alkalinity",
+   "path": "sources.1.title",
+   "current": "\"Chesapeake Water Environment Association: How alkalinity affects nitrification\"",
+   "proposed": "\"California Water Environment Association: How alkalinity affects nitrification\"",
+   "reason": "The cited website belongs to the California association.",
+   "sourceUrl": "https://www.wef.org/community/member-associations-contacts/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nitrification-rate-ceramic",
+   "path": "derivation",
+   "current": "\"Set equal to sponge because the bacteria are the same and the difference is usable area. Water does not flow through the inner pores, so apply this rate only to the effective area. A hobby test found that ceramic media oxidised about one fifth as much ammonia as foam of equal volume.\"",
+   "proposed": "\"Set equal to sponge as an estimate. Water can flow through interconnected pores in some ceramic media, so apply this rate only to the effective area. A hobby test found that Matrix oxidised about one fifth as much ammonia as foam of equal volume.\"",
+   "reason": "Some ceramic media have interconnected pores that allow water flow. The cited hobby comparison measured Matrix specifically and cannot establish a ratio for all ceramics.",
+   "sourceUrl": "https://www.cermedia.com/aquaculture/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "nitrification-rate-sponge",
+   "note": "Published foam studies report volumetric removal rates. I could not independently verify the proposed maximum per square metre of active hobby sponge."
+  },
+  {
+   "id": "nitrification-rate-ceramic",
+   "note": "The proposed areal rate is an extrapolation. I found no direct measurement establishing equal rates for ceramic and sponge per unit of effective area."
+  },
+  {
+   "id": "surface-area-ceramic",
+   "note": "The usable area estimate depends on pore connectivity and flow. The cited hobby comparison cannot establish 0.2 m2/L across ceramic and sintered products."
+  }
+ ]
+}

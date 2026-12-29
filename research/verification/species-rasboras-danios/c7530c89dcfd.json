@@ -1,0 +1,201 @@
+{
+ "file": "species-rasboras-danios",
+ "ids": [
+  "three-spot-dwarf-rasbora",
+  "neon-blue-rasbora",
+  "atom-rasbora",
+  "neon-red-rasbora",
+  "neon-green-sundadanio",
+  "green-neon-rasbora",
+  "nana-rasbora",
+  "red-dwarf-rasbora",
+  "sawbwa-rasbora",
+  "scissortail-rasbora",
+  "greater-scissortail-rasbora",
+  "gangetic-scissortail-rasbora"
+ ],
+ "hashes": {
+  "three-spot-dwarf-rasbora": "20de56587873",
+  "neon-blue-rasbora": "c35bdb853a8f",
+  "atom-rasbora": "3871d0087af4",
+  "neon-red-rasbora": "4b0c57fdb68b",
+  "neon-green-sundadanio": "55f029658373",
+  "green-neon-rasbora": "1277b5212994",
+  "nana-rasbora": "e0f2d076efcb",
+  "red-dwarf-rasbora": "fededff26ef7",
+  "sawbwa-rasbora": "76a60f11f3a9",
+  "scissortail-rasbora": "880634107f35",
+  "greater-scissortail-rasbora": "6268e8a64630",
+  "gangetic-scissortail-rasbora": "232c780b9ef0"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "three-spot-dwarf-rasbora",
+  "neon-blue-rasbora",
+  "atom-rasbora",
+  "neon-red-rasbora",
+  "neon-green-sundadanio",
+  "green-neon-rasbora",
+  "nana-rasbora",
+  "red-dwarf-rasbora",
+  "sawbwa-rasbora",
+  "scissortail-rasbora",
+  "greater-scissortail-rasbora",
+  "gangetic-scissortail-rasbora"
+ ],
+ "corrections": [
+  {
+   "id": "three-spot-dwarf-rasbora",
+   "path": "compatibility",
+   "current": "\"Among the tiniest fish in the trade, so only shrimp, otocinclus and similar micro fish are safe company. Tetras, gouramis and danios will outcompete it or eat it.\"",
+   "proposed": "\"Among the tiniest fish in the trade, so choose quiet companions such as shrimp, otocinclus, pygmy corydoras and sparkling gouramis. Avoid large or boisterous fish.\"",
+   "reason": "Maidenhead Aquatics and Seriously Fish both recommend certain small gouramis and other peaceful fish. The blanket exclusion is incorrect.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/three-spotted-dwarf-rasbora",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "three-spot-dwarf-rasbora",
+   "path": "care",
+   "current": "\"Needs live or powdered foods it can fit in its mouth, a mossy mature tank and near-still water. Do not trust labels: many fish sold as red micros are strawberry rasboras.\"",
+   "proposed": "\"Needs tiny foods, a mature planted tank and gentle water movement. Offer live or frozen foods alongside crushed flakes or micro pellets. Red micros may be strawberry, chilli or dwarf rasboras.\"",
+   "reason": "Both specialist profiles report acceptance of small frozen and prepared foods. Moss is optional, and several Boraras species are sold as red micros.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/three-spotted-dwarf-rasbora",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "neon-blue-rasbora",
+   "path": "compatibility",
+   "current": "\"Mix only with other soft-water miniatures such as chilli rasboras, small Trigonostigma and dwarf shrimp. Hard-water fish and lively danios are wrong on both chemistry and temperament.\"",
+   "proposed": "\"Choose quiet soft-water companions such as chilli rasboras, small Trigonostigma and suitable dwarf shrimp. Avoid hard-water fish and lively danios that may outcompete it.\"",
+   "reason": "Some active danios tolerate soft acidic water and are peaceful. Pearl danios, for example, have overlapping water requirements. Their activity is the concern.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/danio-albolineatus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "neon-blue-rasbora",
+   "path": "sexing",
+   "current": "\"Males are brighter blue-green with a red patch at the front of the anal fin; females have a clear anal fin. Stressed males squeak.\"",
+   "proposed": "\"Males are brighter blue-green with a broad red patch at the front of the anal fin. Females have a smaller red patch at its base. Stressed males can squeak.\"",
+   "reason": "The 2011 taxonomic revision describes red pigmentation at the base of the first few anal-fin rays in female S. axelrodi.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief22_3_08.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "atom-rasbora",
+   "path": "compatibility",
+   "current": "\"The smallest Sundadanio at under 16 mm body length, so limit company to dwarf shrimp and Boraras. Keep it apart from other neon rasboras to avoid crosses.\"",
+   "proposed": "\"One of the smallest Sundadanio at under 16 mm body length, so choose tiny companions such as dwarf shrimp and Boraras. Keep it apart from other Sundadanio to avoid possible crosses.\"",
+   "reason": "The revision records S. atomus at 15.7 mm standard length but identifies S. axelrodi as the smallest member in its discussion. The absolute ranking is uncertain.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief22_3_08.pdf",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "neon-red-rasbora",
+   "path": "care",
+   "current": "\"Copes poorly with air exposure and rough transport: move it in water, then drip acclimatise for an hour or more. Afterwards it needs steady pH below 6.5 and shade from floating plants.\"",
+   "proposed": "\"Avoid air exposure and rough handling. Acclimatise gently, but avoid prolonged dripping in shipping water after a long journey. Keep pH steady below 6.5 and provide floating shade.\"",
+   "reason": "After lengthy shipping, opening the bag releases carbon dioxide and raises pH, making accumulated ammonia more toxic. A mandatory hour or more of dripping can damage the gills.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/faqs/how-to-acclimate-new-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "green-neon-rasbora",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Flowgrow and AquaInfo classify this species as omnivorous. Seriously Fish also includes algae alongside small invertebrates in its likely natural diet.",
+   "sourceUrl": "https://www.flowgrow.de/db/fische/microdevario-kubotai",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "green-neon-rasbora",
+   "path": "flags",
+   "current": "[\"needs-cover\"]",
+   "proposed": "[\"needs-cover\",\"jumper\"]",
+   "reason": "Aquarists report losses from jumping, and species-specific care guidance recommends a secure lid.",
+   "sourceUrl": "https://www.ukaps.org/forum/threads/aeration-and-oxygenation-with-co2.64838/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "nana-rasbora",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Seriously Fish includes algae alongside small invertebrates and zooplankton in its likely natural diet. Omnivore better represents the available evidence.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/microdevario-nanus/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "nana-rasbora",
+   "path": "compatibility",
+   "current": "\"Natural partners are panther danios, glowlight danios and dwarf spotted danios from Myanmar, plus shrimp. Too small for any general community with gouramis or barbs.\"",
+   "proposed": "\"Suitable companions include panther danios, glowlight danios, dwarf spotted danios, dwarf barbs and shrimp. Avoid larger or boisterous community fish.\"",
+   "reason": "Seriously Fish specifically recommends the dwarf barb Pethia phutunio. The listed danios are suitable aquarium companions, but they do not all share its natural range.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/microdevario-nanus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "greater-scissortail-rasbora",
+   "path": "care",
+   "current": "\"Twice the fish the ordinary scissortail is, so allow 150 cm of tank length. Needs very clean water and slow acclimatisation over a couple of hours.\"",
+   "proposed": "\"Allow 150 cm of tank length and keep the water very clean. Acclimatise slowly, but avoid prolonged acclimatisation in shipping water after a long journey.\"",
+   "reason": "Slow acclimatisation is appropriate for this fish, but holding it for hours in opened shipping water can expose it to toxic ammonia as pH rises.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/faqs/how-to-acclimate-new-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "three-spot-dwarf-rasbora",
+   "note": "Hybridisation is reported as a possibility. Confirmed crosses and reliable captive lifespan data are scarce."
+  },
+  {
+   "id": "neon-blue-rasbora",
+   "note": "The identity of blue trade imports is often uncertain. Species-specific hybridisation and lifespan evidence is limited."
+  },
+  {
+   "id": "atom-rasbora",
+   "note": "The published description confirms size and origin, but reliable species-specific captive care, lifespan and hybridisation records are scarce."
+  },
+  {
+   "id": "neon-red-rasbora",
+   "note": "The husbandry ranges are plausible genus-level guidance. Species-specific lifespan, hybridisation and minimum group evidence is limited."
+  },
+  {
+   "id": "neon-green-sundadanio",
+   "note": "I could not verify that calling requires several males in this species, or establish its captive lifespan and hybridisation history."
+  },
+  {
+   "id": "green-neon-rasbora",
+   "note": "Schooling tightness varies. I found no reliable evidence for a specific 6 cm threshold at which gouramis or barbs prevent feeding."
+  },
+  {
+   "id": "nana-rasbora",
+   "note": "Seriously Fish considers successful aquarium breeding unconfirmed. Breeding difficulty and captive lifespan remain uncertain."
+  },
+  {
+   "id": "red-dwarf-rasbora",
+   "note": "Hybridisation with Microrasbora cf. rubescens is suspected, but documented crosses and reliable lifespan figures are scarce."
+  },
+  {
+   "id": "greater-scissortail-rasbora",
+   "note": "I could not establish a reliable captive lifespan or confirm successful home aquarium breeding."
+  },
+  {
+   "id": "gangetic-scissortail-rasbora",
+   "note": "Species-specific captive lifespan and successful home aquarium breeding remain poorly documented."
+  }
+ ]
+}

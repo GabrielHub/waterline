@@ -1,0 +1,62 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#000">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+const q = new URLSearchParams(location.search);
+const ids = q.get("ids").split(","), views = q.get("views").split(","), px = +(q.get("px") ?? 800);
+const post = (name, blob) => fetch("/save?name=" + name, { method: "POST", body: blob });
+const log = (m) => fetch("/log", { method: "POST", body: String(m) });
+addEventListener("error", (e) => log("ERR " + e.message)); addEventListener("unhandledrejection", (e) => log("REJ " + (e.reason?.stack ?? e.reason)));
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+r.toneMapping = THREE.NeutralToneMapping; r.toneMappingExposure = 0.95;
+document.body.append(r.domElement);
+const FLOAT = new Set(["frogbit", "red-root-floater", "duckweed", "salvinia", "water-lettuce"]);
+const rnd = (s) => () => ((s = Math.imul(s ^ (s >>> 15), 1 | s)), (s ^= s + Math.imul(s ^ (s >>> 7), 61 | s)), ((s ^ (s >>> 14)) >>> 0) / 4294967296);
+function leafify(m) {
+  m.vertexColors = false; m.side = THREE.DoubleSide; m.shadowSide = THREE.DoubleSide; m.alphaToCoverage = true; m.transparent = false;
+  for (const k of ["map", "normalMap", "roughnessMap"]) if (m[k]) m[k].anisotropy = 8;
+  m.onBeforeCompile = (s) => {
+    s.vertexShader = s.vertexShader.replace("#include <common>", "#include <common>\nattribute vec4 color; varying vec4 vC;").replace("#include <begin_vertex>", "#include <begin_vertex>\nvC=color;");
+    s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nvarying vec4 vC;")
+      .replace("#include <lights_physical_pars_fragment>", THREE.ShaderChunk.lights_physical_pars_fragment.replace("reflectedLight.directDiffuse += irradiance * diffuseBRDF * ( 1.0 - F );",
+        "reflectedLight.directDiffuse += irradiance * diffuseBRDF * ( 1.0 - F ) + 0.62*vec3(1.05,1.08,0.7)*saturate(-dot(geometryNormal, directLight.direction))*directLight.color * BRDF_Lambert( material.diffuseContribution );"))
+      .replace("#include <aomap_fragment>", "float ao = vC.b; reflectedLight.indirectDiffuse *= ao; reflectedLight.indirectSpecular *= ao*ao; reflectedLight.directDiffuse *= mix(0.55,1.0,ao);");
+  };
+}
+const soilTex = (() => { const c = document.createElement("canvas"); c.width = c.height = 512; const g = c.getContext("2d"), R = rnd(5); g.fillStyle = "#120c08"; g.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 5200; i++) { const x = R() * 512, y = R() * 512, a = 3 + R() * 4, l = 14 + R() * 26; const G = g.createRadialGradient(x - a * .3, y - a * .3, 0, x, y, a); G.addColorStop(0, `rgb(${l * 1.6 | 0},${l * 1.15 | 0},${l * .85 | 0})`); G.addColorStop(1, "rgb(10,7,5)"); g.fillStyle = G; for (const dx of [-512, 0, 512]) for (const dy of [-512, 0, 512]) { g.beginPath(); g.arc(x + dx, y + dy, a, 0, 7); g.fill(); } }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.repeat.set(16, 16); t.anisotropy = 8; return t; })();
+async function shots(id) {
+  const g = await new GLTFLoader().loadAsync(`/public/assets/plants/${id}.glb`);
+  const M = {}; g.scene.traverse((o) => { if (o.isMesh) { M[o.name] = o; } });
+  for (const m of new Set(Object.values(M).map((o) => o.material))) leafify(m);
+  const fl = FLOAT.has(id);
+  for (const vw of views) {
+    const s = new THREE.Scene(); s.background = new THREE.Color(0x0b1a1a);
+    s.add(new THREE.HemisphereLight(0xbfe4e0, 0x2a3a30, 2.6));
+    const add = (n, x, z, y = 0, rot = 0, k = 1) => { const o = new THREE.Mesh(M[n].geometry, M[n].material); o.position.set(x, y, z); o.rotation.y = rot; o.scale.setScalar(k); o.castShadow = o.receiveShadow = true; s.add(o); return o; };
+    const v = vw.match(/\d$/) ? +vw.at(-1) : 0, base = vw.replace(/\d$/, "");
+    const G = M["v" + v].geometry; G.computeBoundingBox(); const b = G.boundingBox, sz = b.getSize(new THREE.Vector3()), S = Math.max(sz.x, sz.y, sz.z), H = b.max.y, L = b.min.y;
+    const cam = new THREE.PerspectiveCamera(28, 1, 0.002, 20); let W = px, Ht = px, R = S; const mid = (H + L) / 2;
+    const look = (x, y, z, tx, ty, tz) => { cam.position.set(x, y, z); cam.lookAt(tx, ty, tz); };
+    if (base === "front") { add("v" + v, 0, 0); look(.3 * S, mid + S * (fl ? .5 : .42), 2.35 * S, 0, mid, 0); }
+    else if (base === "close") { add("v" + v, 0, 0); const t = fl ? H * .5 : L + sz.y * .62; look(.25 * S, t + .3 * S, 1.15 * S, 0, t, 0); }
+    else if (base === "macro") { add("v" + v, 0, 0); const t = fl ? 0 : H * .8; look(.12 * S, t + .3 * S, .62 * S, 0, t, 0); }
+    else if (base === "top") { add("v" + v, 0, 0); look(0, H + 2.1 * S, .5 * S, 0, 0, 0); }
+    else if (base === "below") { add("v" + v, 0, 0); look(.3 * S, L * .5 - .55 * S, 1.9 * S, 0, L * .35, 0); }
+    else if (base === "lods") { W = px * 1.6; ["v0", "v1", "v2"].forEach((n, i) => { add(n, (i - 1) * S * 1.1, 0); add(n + "_lod1", (i - 1) * S * 1.1, 0, -S * 1.15); }); look(0, 0, 5.4 * S, 0, -S * .15 + (fl ? -S * .35 : 0), 0); R = S * 2; }
+    else if (base === "scatter" || base === "scatlod") { W = px * 1.4; const q = rnd(9), p = Math.max(sz.x, sz.z) * (fl ? .8 : .62), n = 4; for (let i = -n; i <= n; i++) for (let j = -n; j <= n; j++) add("v" + (q() * 3 | 0) + (base === "scatlod" ? "_lod1" : ""), (i + (q() - .5) * .6) * p, (j + (q() - .5) * .6) * p, 0, q() * 6.28, .88 + q() * .22); look(.3 * S, 1.7 * S, 3.7 * S, 0, 0, 0); R = S * 4; }
+    if (!fl && base !== "lods") { const f = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.MeshStandardMaterial({ map: soilTex, roughness: 1, color: 0x8a8a8a })); f.rotation.x = -Math.PI / 2; f.receiveShadow = true; s.add(f); }
+    const d = new THREE.DirectionalLight(0xfff4e6, 4.2); d.position.set(.35 * R, 2.4 * R + H, .7 * R); d.target.position.set(0, mid * .5, 0); d.castShadow = true; d.shadow.mapSize.set(4096, 4096); const c = d.shadow.camera; c.left = c.bottom = -R * 1.1; c.right = c.top = R * 1.1; c.near = .01; c.far = 6 * R + H; d.shadow.bias = -0.0004; d.shadow.normalBias = 0.0003; d.shadow.radius = 3; s.add(d, d.target);
+    const d2 = new THREE.DirectionalLight(0x9fd8e8, .8); d2.position.set(-2, .8, 1.5); s.add(d2);
+    cam.aspect = W / Ht; cam.updateProjectionMatrix();
+    r.setPixelRatio(2); r.setSize(W, Ht); r.render(s, cam);
+    const o = document.createElement("canvas"); o.width = W; o.height = Ht; const g2 = o.getContext("2d"); g2.imageSmoothingQuality = "high"; g2.drawImage(r.domElement, 0, 0, W, Ht);
+    await post(`rt_${id}_${vw}`, await new Promise((k) => o.toBlob(k, "image/png")));
+  }
+}
+for (const id of ids) { try { await shots(id); } catch (e) { await log(id + " " + (e.stack ?? e)); } }
+await fetch("/done", { method: "POST" });
+</script>

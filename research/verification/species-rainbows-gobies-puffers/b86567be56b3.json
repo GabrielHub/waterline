@@ -1,0 +1,145 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "boesemans-rainbowfish",
+  "black-banded-rainbowfish",
+  "blue-rainbowfish",
+  "dwarf-rainbowfish",
+  "misool-rainbowfish",
+  "neon-rainbowfish",
+  "western-rainbowfish",
+  "aru-rainbowfish",
+  "kamaka-rainbowfish",
+  "indonesian-lake-rainbowfish",
+  "crossing-rainbowfish",
+  "blehers-rainbowfish"
+ ],
+ "hashes": {
+  "boesemans-rainbowfish": "0cf7fbdf5ce9",
+  "black-banded-rainbowfish": "da36047fa422",
+  "blue-rainbowfish": "f6b705cc4ac6",
+  "dwarf-rainbowfish": "dc71d278bb33",
+  "misool-rainbowfish": "26a4de412612",
+  "neon-rainbowfish": "5c5cef1964bd",
+  "western-rainbowfish": "746eb4a83109",
+  "aru-rainbowfish": "d196086e80e9",
+  "kamaka-rainbowfish": "dd8e5eecd23f",
+  "indonesian-lake-rainbowfish": "0471f1af139c",
+  "crossing-rainbowfish": "d49e15216cc4",
+  "blehers-rainbowfish": "be78a7e11c15"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "boesemans-rainbowfish",
+  "black-banded-rainbowfish",
+  "blue-rainbowfish",
+  "dwarf-rainbowfish",
+  "misool-rainbowfish",
+  "neon-rainbowfish",
+  "western-rainbowfish",
+  "aru-rainbowfish",
+  "kamaka-rainbowfish",
+  "indonesian-lake-rainbowfish",
+  "crossing-rainbowfish",
+  "blehers-rainbowfish"
+ ],
+ "corrections": [
+  {
+   "id": "blue-rainbowfish",
+   "path": "care",
+   "current": "\"Hold the water neutral to alkaline and change it often; colour fades from cobalt to grey when nitrate climbs. Wild stocks are Vulnerable, and shop fish are captive bred.\"",
+   "proposed": "\"Hold the water neutral to alkaline and change it often. Wild stocks are Endangered, and shop fish are captive bred.\"",
+   "reason": "The 2020 IUCN assessment lists the species as Endangered. Vulnerable was its previous classification. The specific nitrate-related colour change could not be verified.",
+   "sourceUrl": "https://www.dcceew.gov.au/sites/default/files/documents/melanotaenia-lacustris-report-2023.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-rainbowfish",
+   "path": "origin",
+   "current": "\"Lowland swamps and small streams of north-eastern Australia and southern Papua New Guinea\"",
+   "proposed": "\"Lowland swamps and small streams of north-eastern Queensland, Australia\"",
+   "reason": "The 2019 taxonomic revision restricted M. maccullochi to north-eastern Queensland. The southern New Guinea populations belong to M. sahulensis.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32229939/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "misool-rainbowfish",
+   "path": "minTankLengthCm",
+   "current": "100",
+   "proposed": "120",
+   "reason": "Fishkeeper recommends at least 120 cm of swimming length for a group of six or more. B-Aqua independently gives the same minimum length.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/rainbow-fish/misool-rainbowfish-",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "neon-rainbowfish",
+   "path": "sexing",
+   "current": "\"Males have bright red dorsal, anal and tail edges and grow noticeably high backed. Females have orange or yellow fins and a slimmer profile.\"",
+   "proposed": "\"Males have bright red dorsal, anal and tail edges and grow noticeably high backed. Females are slimmer and usually have orange or yellow fins, though some have red fins.\"",
+   "reason": "ANGFA documents captive lines with red-finned females across successive generations. Fin colour alone cannot reliably distinguish the sexes.",
+   "sourceUrl": "https://rainbowfish.angfa.org.au/rainbowfish_species/chilatherina/melanotaenia_praecox.html",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "aru-rainbowfish",
+   "path": "bodyShape",
+   "current": "\"deep\"",
+   "proposed": "\"slender\"",
+   "reason": "The original species description identifies M. picta as exceptionally slender, with adult male body depth rarely exceeding 30% of standard length.",
+   "sourceUrl": "https://birdsheadseascape.com/download/research/biodiversity/Rainbowfishes%20of%20Aru.pdf#page=26",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "kamaka-rainbowfish",
+   "path": "care",
+   "current": "\"This is an open-lake fish from alkaline water near 29 C, so aim for bright, clean, mineral-rich water rather than leaf litter. Leave most of the tank unplanted for swimming.\"",
+   "proposed": "\"Wild fish gather in shallow, rocky, vegetated margins of an alkaline lake near 29 C. Provide clean, mineral-rich water, planted margins and open swimming space.\"",
+   "reason": "The original field observations describe shoals near shore over rocks and aquatic plants. The open-lake habitat claim misrepresents the species' observed habitat.",
+   "sourceUrl": "https://birdsheadseascape.com/download/research/biodiversity/Description%20of%20Melanotaenia%20kamaka%20lakamora%20and%20pierucciae%20rainbowfish.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blehers-rainbowfish",
+   "path": "flags",
+   "current": "[\"jumper\"]",
+   "proposed": "[\"jumper\",\"hybridises\"]",
+   "reason": "ANGFA and an independent rainbowfish specialist document aquarium hybrids between C. bleheri and C. fasciata sold under the name Kali Biru.",
+   "sourceUrl": "https://www.rainbowfish.angfa.org.au/breeding_and_raising/hybridisation.html",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "boesemans-rainbowfish",
+   "note": "Sources support stronger displays in groups, but I could not establish that male rivals are essential for full colour or that fresh imports face a particular columnaris risk."
+  },
+  {
+   "id": "black-banded-rainbowfish",
+   "note": "The specific recommendation to keep threadfins alongside this active species remains uncertain because threadfins are easily outcompeted at feeding time."
+  },
+  {
+   "id": "misool-rainbowfish",
+   "note": "B-Aqua recommends 200 L for eight fish. I could not establish a reliable minimum volume for six or a species-specific captive lifespan."
+  },
+  {
+   "id": "indonesian-lake-rainbowfish",
+   "note": "The Kaliwensi River is the only confirmed recent locality. Historical lake occupancy, the exact captive water ranges and crossing with M. boesemani remain uncertain."
+  },
+  {
+   "id": "crossing-rainbowfish",
+   "note": "The parental cross is documented, but successful reproduction by the resulting hybrids is uncertain. The breeding rating and hybridises flag could not be confirmed."
+  },
+  {
+   "id": "blehers-rainbowfish",
+   "note": "ANGFA describes a primarily carnivorous natural diet, while captive-care sources classify the species as omnivorous. I found no evidence that plant matter specifically prevents enlarged bellies."
+  }
+ ]
+}

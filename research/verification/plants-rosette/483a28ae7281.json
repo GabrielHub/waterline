@@ -1,0 +1,24 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "broadleaf-water-sprite",
+  "floating-antler-fern"
+ ],
+ "hashes": {
+  "broadleaf-water-sprite": "184767c3e2c1",
+  "floating-antler-fern": "c05149507c99"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "broadleaf-water-sprite",
+  "floating-antler-fern"
+ ],
+ "corrections": [],
+ "unsure": [
+  {
+   "id": "floating-antler-fern",
+   "note": "The fish resistance rating is plausible, but I found no reliable species-specific evidence on survival with goldfish or herbivorous cichlids."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "file": "species-tetras-2",
+ "ids": [
+  "non-red-devil-tetra",
+  "super-red-devil-tetra",
+  "red-back-moon-tetra",
+  "sailfin-tetra",
+  "savage-tetra",
+  "semaphore-tetra"
+ ],
+ "hashes": {
+  "non-red-devil-tetra": "5eeb7e331bdd",
+  "super-red-devil-tetra": "9833d911392a",
+  "red-back-moon-tetra": "216dbe2fc3cc",
+  "sailfin-tetra": "a84e90080945",
+  "savage-tetra": "d15f867d7e2b",
+  "semaphore-tetra": "2451e6f5af6b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "non-red-devil-tetra",
+  "super-red-devil-tetra",
+  "red-back-moon-tetra",
+  "sailfin-tetra",
+  "savage-tetra",
+  "semaphore-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "red-back-moon-tetra",
+   "path": "compatibility",
+   "current": "\"Best with other African fish such as Congo tetras, kribensis and Synodontis nigriventris. Moon tetras can be a little nippy, so skip long-finned fish.\"",
+   "proposed": "\"Best with other African fish such as kribensis and Synodontis nigriventris. Moon tetras can be a little nippy, so skip long-finned fish.\"",
+   "reason": "Male Congo tetras have long, vulnerable fins. Recommending them contradicts the record's own fin-nipping warning and published Congo tetra care guidance.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/phenacogrammus-interruptus",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "sailfin-tetra",
+   "path": "flags",
+   "current": "[\"blackwater\",\"needs-cover\",\"slow-eater\",\"long-fins\",\"territorial\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"blackwater\",\"needs-cover\",\"slow-eater\",\"long-fins\",\"territorial\",\"shrimp-eater\",\"wild-caught\",\"predator\"]",
+   "reason": "Adults are opportunistic predators that can swallow small fish. Aquarium Glaser, Maidenhead Aquatics and independent breeding accounts confirm this risk.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/crenuchus-spilurus-2/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "sailfin-tetra",
+   "path": "compatibility",
+   "current": "\"More like a shy dwarf cichlid than a schooling tetra. House with pencilfish, small tetras and Corydoras, and not with Apistogramma, which want the same caves, or with fin nippers.\"",
+   "proposed": "\"More like a shy dwarf cichlid than a schooling tetra. House with similarly sized peaceful tetras and Corydoras. Avoid fish small enough to swallow, cave competitors such as Apistogramma and fin nippers.\"",
+   "reason": "The unrestricted recommendation of small tetras and pencilfish risks predation. Experienced keepers report small tankmates disappearing, particularly at night.",
+   "sourceUrl": "https://www.foraquarist.com/en/news/277-crenuchus-spilurus-when-a-tetra-is-not-a-typical-schooling-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "semaphore-tetra",
+   "path": "sexing",
+   "current": "\"Males carry one or two long paddle-tipped scales on each flank that they wave at females.\"",
+   "proposed": "\"Mature males carry two long paddle-tipped scales on each flank that they wave at females.\"",
+   "reason": "Bussing's original species diagnosis specifies two paddle scales per flank. The count of one or two describes the genus across both species.",
+   "sourceUrl": "https://tropicalstudies.org/rbt/attachments/volumes/vol22-1/09-Bussing-Fishes.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "non-red-devil-tetra",
+   "note": "The lifespan and full hardness range lack strong species-specific evidence. The published aquarium guidance otherwise supports the record."
+  },
+  {
+   "id": "red-back-moon-tetra",
+   "note": "The cited Practical Fishkeeping article concerns B. breuseghemi. Species-specific evidence for nipping, lifespan and hiding in small groups is scarce. The original description identifies males by their enlarged, convex, black-marked anal fin rather than confirming stronger red coloration."
+  },
+  {
+   "id": "sailfin-tetra",
+   "note": "Sources disagree about solitary, paired and group housing. A pair is defensible, but the exact 100 cm threshold for two males is unverified."
+  },
+  {
+   "id": "savage-tetra",
+   "note": "The conservation status, identity and omnivorous diet are supported. Captive water chemistry, lifespan, group minimum and compatibility remain largely extrapolated."
+  },
+  {
+   "id": "semaphore-tetra",
+   "note": "Bussing observed groups swimming just below the surface, making midwater alone questionable. The permitted upper-level vocabulary was not supplied. Exact captive group and tank minimums also remain uncertain."
+  }
+ ]
+}

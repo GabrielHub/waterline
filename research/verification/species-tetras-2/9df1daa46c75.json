@@ -1,0 +1,103 @@
+{
+ "file": "species-tetras-2",
+ "ids": [
+  "pink-tail-chalceus",
+  "red-tail-hemiodus-tetra",
+  "splash-tetra",
+  "neon-tetra",
+  "rummy-nose-tetra",
+  "true-rummy-nose-tetra",
+  "false-rummynose",
+  "serpae-tetra",
+  "red-phantom-tetra",
+  "yellow-phantom-tetra",
+  "rosy-tetra",
+  "mini-rosy-tetra"
+ ],
+ "hashes": {
+  "pink-tail-chalceus": "a9294b5dafbe",
+  "red-tail-hemiodus-tetra": "50824423cb7a",
+  "splash-tetra": "8298d7b6ad41",
+  "neon-tetra": "f5db89ab43a8",
+  "rummy-nose-tetra": "b900fb5debc3",
+  "true-rummy-nose-tetra": "8aeeabb1aa21",
+  "false-rummynose": "c4b624c8c841",
+  "serpae-tetra": "dfb1fbd31637",
+  "red-phantom-tetra": "61dd69d10fc3",
+  "yellow-phantom-tetra": "5ff6967beefe",
+  "rosy-tetra": "934b39c351aa",
+  "mini-rosy-tetra": "97a80f25bdae"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "pink-tail-chalceus",
+  "red-tail-hemiodus-tetra",
+  "splash-tetra",
+  "neon-tetra",
+  "rummy-nose-tetra",
+  "true-rummy-nose-tetra",
+  "false-rummynose",
+  "serpae-tetra",
+  "red-phantom-tetra",
+  "yellow-phantom-tetra",
+  "rosy-tetra",
+  "mini-rosy-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "pink-tail-chalceus",
+   "path": "groupNote",
+   "current": "\"One, or six or more in a tank of 750 L upwards. Small groups squabble until one fish is left.\"",
+   "proposed": "\"One, or six or more in a tank of 750 L upwards. Small groups can fight fiercely and injure one another.\"",
+   "reason": "Small groups are prone to serious aggression, but fighting until only one survives is not an established outcome.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/characins/pink-tail-chalceus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "splash-tetra",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "This micropredator eats small crustaceans. Adult shrimp are generally safe, but very small shrimp and their young can be eaten.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/copella-arnoldi-spritzsalmler/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "yellow-phantom-tetra",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Yellow phantom tetras generally tolerate adult shrimp but can eat juvenile shrimp.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/hyphessobrycon-roseus-gelber-phantomsalmler/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mini-rosy-tetra",
+   "path": "aliases",
+   "current": "[\"Hyphessobrycon minor\",\"Minor tetra\",\"Dwarf rosy tetra\"]",
+   "proposed": "[\"Hyphessobrycon minor (former trade misidentification)\",\"Minor tetra (former trade misidentification)\",\"Dwarf rosy tetra\"]",
+   "reason": "Hyphessobrycon minor is a separate valid species from Guyana. The importer confirms that H. dorsalis was previously misidentified as H. minor.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/hyphessobrycon-dorsalis-formerly-determined-as-h-minor/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "pink-tail-chalceus",
+   "note": "The exact 750 L group minimum and 12 cm tankmate cutoff lack firm support. Established profiles recommend ample space and similarly sized companions."
+  },
+  {
+   "id": "red-tail-hemiodus-tetra",
+   "note": "Strong oxygenation is well supported, but sources disagree on preferred current strength. Reliable lifespan data are limited."
+  },
+  {
+   "id": "mini-rosy-tetra",
+   "note": "Species-specific evidence is limited for the 60 L minimum, taller male dorsal fin and lifespan. One specialist profile recommends 112 L and 80 cm for a larger shoal."
+  }
+ ]
+}

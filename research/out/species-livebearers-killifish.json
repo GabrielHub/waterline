@@ -1,0 +1,4697 @@
+[
+ {
+  "id": "guppy",
+  "popular": true,
+  "name": "Guppy",
+  "scientific": "Poecilia reticulata",
+  "aliases": [
+   "fancy guppy",
+   "millions fish",
+   "Lebistes reticulatus",
+   "rainbow fish"
+  ],
+  "varieties": [
+   "Black Moscow Guppy",
+   "Black Saddle Guppy",
+   "Black Tail Guppy",
+   "Blonde Koi Guppy",
+   "Blue Grass DBS RB Guppy",
+   "Blue Grass Guppy",
+   "Blue Guppy",
+   "Blue Moscow Guppy",
+   "Dumbo Ear Mosaic Guppy",
+   "Dumbo Guppy",
+   "Famy Guppy",
+   "Fancy Guppy",
+   "Fancy Tail Guppy",
+   "Full Red Guppy",
+   "Green Cobra Guppy",
+   "Half Black Blue Guppy",
+   "Half Black Rose Guppy",
+   "Half Black Ultra Rose Guppy",
+   "Half Black White Guppy",
+   "Koi Red Ribbon Butterfly Ear Guppy",
+   "Koi Tuxedo Guppy",
+   "Lyretail Guppy",
+   "Metal White Tiger Guppy",
+   "Metallic Yellow Lace Guppy",
+   "Neon Blue Tuxedo Guppy",
+   "Panda Guppy",
+   "Pink Tuxedo Guppy",
+   "Red Cap Kohaku Guppy",
+   "Red Citrus Guppy",
+   "Red Dragon Guppy",
+   "Red Tuxedo Guppy",
+   "Snow White Guppy",
+   "Sunset Guppy",
+   "Tequila Sunrise Guppy",
+   "Yellow Cobra Guppy",
+   "Yellow Guppy"
+  ],
+  "covers": [
+   "black-moscow-guppy",
+   "black-saddle-guppy",
+   "black-tail-guppy",
+   "blonde-koi-guppy",
+   "blue-grass-dbs-rb-guppy",
+   "blue-grass-guppy",
+   "blue-guppy",
+   "blue-moscow-guppy",
+   "dumbo-ear-mosaic-guppy",
+   "dumbo-guppy",
+   "famy-guppy",
+   "fancy-guppy",
+   "fancy-tail-guppy",
+   "full-red-guppy",
+   "green-cobra-guppy",
+   "guppy",
+   "half-black-blue-guppy",
+   "half-black-rose-guppy",
+   "half-black-ultra-rose",
+   "half-black-white-guppy",
+   "koi-red-ribbon-butterfly-ear-guppy",
+   "koi-tuxedo-guppy",
+   "lyretail-guppy",
+   "metal-white-tiger-guppy",
+   "metallic-yellow-lace-guppy",
+   "neon-blue-tuxedo-guppy",
+   "panda-guppy",
+   "pink-tuxedo-guppy",
+   "red-cap-kohaku-guppy",
+   "red-citrus-guppy",
+   "red-dragon-guppy",
+   "red-tuxedo-guppy",
+   "snow-white-guppy",
+   "sunset-guppy",
+   "tequila-sunrise-guppy",
+   "yellow-cobra-guppy",
+   "yellow-guppy"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Venezuela, the Guianas, Trinidad and nearby islands; shop fish are farmed strains",
+  "sizeCm": 5,
+  "bodyShape": "standard",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   7,
+   8.2
+  ],
+  "gh": [
+   8,
+   25
+  ],
+  "minGroup": 5,
+  "groupNote": "Keep males only, or at least two and preferably three females for every male. Mixed groups multiply quickly.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "small flake",
+   "micro pellets",
+   "spirulina flake",
+   "baby brine shrimp",
+   "daphnia"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "long-fins",
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   3,
+   15
+  ],
+  "compatibility": "Good with bronze or peppered corydoras, x-ray tetras, small plecos and platies in hard water. Long tails attract tiger barbs, serpae tetras and male bettas, so avoid those. It crosses freely with Endlers.",
+  "care": "Hard, alkaline water and a steady 24 to 26 C matter more than anything else, because farmed strains are inbred and fade in soft or unstable water. Quarantine new fish, and decide before buying whether you want fry, since one stored mating can supply broods for months.",
+  "sexing": "Males are smaller and brighter with a rod-shaped anal fin (gonopodium). Females are larger, rounder and show a dark gravid spot near the vent.",
+  "look": {
+   "primary": "#5b86b8",
+   "secondary": "#e2622b",
+   "pattern": "mottled",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Poecilia reticulata species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/poecilia-reticulata/"
+   },
+   {
+    "title": "Poecilia reticulata, Guppy, FishBase",
+    "url": "https://www.fishbase.se/summary/Poecilia-reticulata.html"
+   },
+   {
+    "title": "Guppy care guide, Practical Fishkeeping",
+    "url": "https://www.practicalfishkeeping.co.uk/features/guppy-care-guide-how-to-keep-healthy-long-lived-guppies"
+   },
+   {
+    "title": "Care Guide for Guppies, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/guppy-care-guide"
+   },
+   {
+    "title": "Guppy Fish Care Sheet, PetMD",
+    "url": "https://www.petmd.com/fish/guppy-fish-care-sheet"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "endlers-livebearer",
+  "popular": true,
+  "name": "Endler's Livebearer",
+  "scientific": "Poecilia wingei",
+  "aliases": [
+   "Endler's guppy",
+   "Endler",
+   "Campoma guppy"
+  ],
+  "varieties": [
+   "Cobra Endler Guppy",
+   "El Tigre Endler",
+   "Japanese Blue Endler",
+   "Tiger Endler",
+   "Yellow Cobra Endler Guppy"
+  ],
+  "covers": [
+   "cobra-endler-guppy",
+   "el-tigre-endler",
+   "endlers-livebearer",
+   "japanese-blue-endler",
+   "tiger-endler",
+   "yellow-cobra-endler-guppy",
+   "yellow-cobra-endler-guppy-poecilia-wingei"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Campoma and Buena Vista lagoons, northeastern Venezuela",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7.2,
+   8.5
+  ],
+  "gh": [
+   12,
+   30
+  ],
+  "minGroup": 6,
+  "groupNote": "All-male groups work and stay the same size. In mixed groups keep two or three females per male.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "spirulina powder",
+   "baby brine shrimp",
+   "cyclops",
+   "soft algae"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   4,
+   12
+  ],
+  "compatibility": "Suited to small, gentle company such as pygmy corydoras, forktail blue-eyes and other tiny hard-water fish. Never house with guppies if you want the line kept pure, because the offspring are fertile hybrids. Adult cherry shrimp are fine but newborn shrimplets get eaten.",
+  "care": "Provide hard, warm water and dense plants including a floating layer. Females drop 5 to 25 fry about every 24 days, so plan for surplus or buy only males. Cobra and other fancy Endlers in shops are usually guppy crosses.",
+  "sexing": "Males reach about 2.5 cm and carry neon orange, green and black patches plus a gonopodium. Females are plain silver-beige, larger and deep-bellied.",
+  "look": {
+   "primary": "#6fae5c",
+   "secondary": "#f26a1b",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Poecilia wingei species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/poecilia-wingei/"
+   },
+   {
+    "title": "Endler's Guppy, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/endlers-guppy"
+   },
+   {
+    "title": "Poecilia wingei, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Poecilia_wingei"
+   },
+   {
+    "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "molly",
+  "popular": true,
+  "name": "Molly",
+  "scientific": "Poecilia sphenops",
+  "aliases": [
+   "short-finned molly",
+   "sphenops molly",
+   "black molly",
+   "fancy molly",
+   "Mollienesia sphenops"
+  ],
+  "varieties": [
+   "Balloon Molly",
+   "Calico Molly",
+   "Gold Panda Molly",
+   "Golden Panda Molly",
+   "Mini Molly",
+   "Orange Black Molly",
+   "White Balloon Molly",
+   "White Molly",
+   "Black Molly",
+   "Dalmatian Molly",
+   "Lyretail Molly"
+  ],
+  "covers": [
+   "balloon-molly",
+   "calico-molly",
+   "gold-panda-molly",
+   "golden-panda-molly",
+   "mini-molly",
+   "molly",
+   "orange-black-molly",
+   "white-ballon-molly",
+   "white-molly"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Mexico to northern South America; shop fish are farmed and often crossed with sailfin mollies",
+  "sizeCm": 9,
+  "bodyShape": "standard",
+  "minTankL": 90,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   28
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   15,
+   30
+  ],
+  "minGroup": 4,
+  "groupNote": "At least two females per male. A single female with one male gets chased without rest.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "algae wafers",
+   "blanched spinach or courgette",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   3,
+   10
+  ],
+  "compatibility": "Works with swordtails, platies, bristlenose plecos and larger rainbowfish that also like hard water. Poor match for cardinal tetras, rams and other soft-water fish. Keep only one kind of molly per tank, since short-finned and sailfin mollies interbreed.",
+  "care": "Shimmying, clamped fins and fungus are the usual signs that water is too soft or acidic; raise calcium and magnesium hardness before reaching for salt. Offer greens daily. Balloon forms have a deformed spine and gut, swim poorly and often live shorter lives, so the normal body shape is the better choice.",
+  "sexing": "Males are slimmer and have a pointed gonopodium. Females keep a fan-shaped anal fin and grow larger.",
+  "look": {
+   "primary": "#1c1c20",
+   "secondary": "#e39a2d",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Poecilia sphenops species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/poecilia-sphenops/"
+   },
+   {
+    "title": "Poecilia sphenops, Molly, FishBase",
+    "url": "https://www.fishbase.se/summary/Poecilia-sphenops.html"
+   },
+   {
+    "title": "Sphenops Molly, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/molly-"
+   },
+   {
+    "title": "Molly Fish Care Sheet, PetMD",
+    "url": "https://www.petmd.com/fish/molly-fish-care-sheet"
+   },
+   {
+    "title": "Fancy molly, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Black_molly"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "liberty-molly",
+  "name": "Liberty Molly",
+  "scientific": "Poecilia salvatoris",
+  "aliases": [
+   "Salvador molly",
+   "red-white-and-blue molly"
+  ],
+  "varieties": [
+   "Red-finned",
+   "Yellow-finned"
+  ],
+  "covers": [
+   "liberty-molly"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "El Salvador",
+  "sizeCm": 7.5,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 80,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   7.2,
+   8.3
+  ],
+  "gh": [
+   12,
+   28
+  ],
+  "minGroup": 3,
+  "groupNote": "One male with two or more females, or three males with six females in about 115 L. Two males alone will fight.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "algae wafers",
+   "blanched spinach",
+   "brine shrimp",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "fin-nipper",
+   "conspecific-aggression",
+   "jumper",
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Best in a tank of its own. It chases and nips, so guppies, fancy bettas and long-finned angelfish are bad choices, and it will cross with other short-finned mollies.",
+  "care": "Fit a lid, break up sight lines with plants and rockwork, and feed vegetable matter every day. Selective breeding matters here because neglected lines lose their red and blue fins.",
+  "sexing": "Both sexes carry the coloured fins, but males are stronger in colour, a little smaller and have a gonopodium.",
+  "look": {
+   "primary": "#b9c3c9",
+   "secondary": "#d8342a",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Liberty molly, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Poecilia_salvatoris"
+   },
+   {
+    "title": "Poecilia salvatoris, FishBase",
+    "url": "https://www.fishbase.se/summary/Poecilia-salvatoris.html"
+   },
+   {
+    "title": "Poecilia sphenops species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/poecilia-sphenops/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "sailfin-molly",
+  "name": "Sailfin Molly",
+  "scientific": "Poecilia latipinna",
+  "aliases": [
+   "Mollienesia latipinna",
+   "topsail molly"
+  ],
+  "varieties": [
+   "Black Sailfin",
+   "Dalmatian Sailfin",
+   "Gold Dust Sailfin",
+   "Green Sailfin",
+   "Silver Sailfin"
+  ],
+  "covers": [
+   "sailfin-molly"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Coastal southeastern USA from North Carolina to Veracruz, Mexico",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 120,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   15,
+   30
+  ],
+  "minGroup": 4,
+  "groupNote": "Two or more females per male. In a tank of 200 L or more, three males with a larger group of females display best.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "herbivore",
+  "foods": [
+   "algae wafers",
+   "spirulina flake",
+   "blanched spinach",
+   "nori",
+   "brine shrimp as a supplement"
+  ],
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "long-fins",
+   "hard-water",
+   "conspecific-aggression",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   5,
+   15
+  ],
+  "compatibility": "Good company for swordtails, hard-water rainbowfish and robust catfish. Big males may bully small tankmates and spar with each other. Tiger barbs and other nippers will shred the sail.",
+  "care": "Needs hard water with a high KH, plenty of swimming length and a mainly green diet; males raised in cramped or poorly fed conditions never grow a full sail. It lives happily in fresh, brackish or even marine water as long as minerals are high.",
+  "sexing": "Males have a tall sail-like dorsal fin and a gonopodium. Females have a low dorsal and a rounder belly.",
+  "look": {
+   "primary": "#8f9d7a",
+   "secondary": "#e88a2c",
+   "pattern": "spots",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Poecilia latipinna species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/poecilia-latipinna/"
+   },
+   {
+    "title": "Poecilia latipinna, Sailfin molly, FishBase",
+    "url": "https://www.fishbase.se/summary/Poecilia-latipinna.html"
+   },
+   {
+    "title": "Sailfin Molly, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/sailfin-molly-"
+   },
+   {
+    "title": "Molly Fish Care Sheet, PetMD",
+    "url": "https://www.petmd.com/fish/molly-fish-care-sheet"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "giant-sailfin-molly",
+  "name": "Giant Sailfin Molly",
+  "scientific": "Poecilia velifera",
+  "aliases": [
+   "Yucatan molly",
+   "Yucatan sailfin molly",
+   "Mollienesia velifera"
+  ],
+  "varieties": [
+   "Black",
+   "Gold",
+   "Red",
+   "Silver"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Yucatan Peninsula and Laguna de Terminos region, southeastern Mexico",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 180,
+  "minTankLengthCm": 100,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   15,
+   35
+  ],
+  "minGroup": 3,
+  "groupNote": "A trio of one male and two females is the smallest sensible group. Crowding stunts the sail of growing males.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "algae wafers",
+   "cucumber",
+   "blanched spinach",
+   "frozen brine shrimp"
+  ],
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "long-fins",
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   8,
+   25
+  ],
+  "compatibility": "Mixes with swordtails, platies, larger rainbowfish and, in brackish setups, orange chromides. Do not combine with other mollies because they cross. Avoid fin nippers such as tiger barbs.",
+  "care": "This is the fussiest of the common mollies about water quality. Weekly large water changes, hard alkaline water and room to grow decide whether males develop the full dorsal of 18 or 19 rays.",
+  "sexing": "Males carry an enormous square dorsal fin and a gonopodium. Young fish are easily confused with P. latipinna, which has about 14 dorsal rays.",
+  "look": {
+   "primary": "#7fa39a",
+   "secondary": "#f0a23a",
+   "pattern": "spots",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Poecilia velifera species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/poecilia-velifera/"
+   },
+   {
+    "title": "Poecilia velifera, Sail-fin molly, FishBase",
+    "url": "https://www.fishbase.se/summary/Poecilia-velifera.html"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "platy",
+  "popular": true,
+  "name": "Platy",
+  "scientific": "Xiphophorus maculatus",
+  "aliases": [
+   "southern platyfish",
+   "moon platy",
+   "Platypoecilus maculatus"
+  ],
+  "varieties": [
+   "Blue Camo Platy",
+   "Blue Mickey Mouse Platy",
+   "Blue Wagtail Platy",
+   "Calico Platy",
+   "Dwarf Platy",
+   "Gold Mickey Mouse Platy",
+   "Gold Wagtail Platy",
+   "Green Lantern Platy",
+   "Marbled Calico Platy",
+   "Mickey Mouse Platy",
+   "Painted Platy",
+   "Peppermint Platy",
+   "Red Tiger Platy",
+   "Red Wagtail Platy",
+   "Red White Platy",
+   "Sunburst Platy",
+   "Sunset Platy"
+  ],
+  "covers": [
+   "blue-camo-platy",
+   "blue-mickey-mouse-platy",
+   "blue-wagtail-platy",
+   "calico-platy",
+   "dwarf-platy",
+   "gold-mickey-mouse-platy",
+   "gold-wagtail-platy",
+   "green-lantern-platy",
+   "marbled-calico-platy",
+   "mickey-mouse-platy",
+   "painted-platy",
+   "peppermint-platy",
+   "platy",
+   "red-tiger-platy",
+   "red-wagtail-platy",
+   "red-white-platy",
+   "sunburst-platy",
+   "sunset-platy"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Atlantic slope from Veracruz, Mexico to Guatemala and Belize; shop strains are farmed hybrids",
+  "sizeCm": 6,
+  "bodyShape": "stocky",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   7,
+   8.2
+  ],
+  "gh": [
+   10,
+   28
+  ],
+  "minGroup": 5,
+  "groupNote": "Two or three females per male, or an odd-numbered group of males if you do not want fry.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "spirulina flake",
+   "small pellets",
+   "daphnia",
+   "blanched peas"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   3,
+   8
+  ],
+  "compatibility": "One of the calmest livebearers; keep it with corydoras, bristlenose plecos, guppies and peaceful hard-water tetras. It crosses with swordtails and variatus platies, so separate them if you care about the strain.",
+  "care": "Keep pH above neutral with at least 10 dGH and do not run the heater hot; 22 to 24 C suits it well. One female can carry stored sperm and release up to 80 fry every four to six weeks.",
+  "sexing": "Males are smaller with a pointed gonopodium. Females have a triangular anal fin and a fuller belly.",
+  "look": {
+   "primary": "#e8622a",
+   "secondary": "#17171a",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Xiphophorus maculatus species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/xiphophorus-maculatus/"
+   },
+   {
+    "title": "Xiphophorus maculatus, Southern platyfish, FishBase",
+    "url": "https://www.fishbase.se/summary/Xiphophorus-maculatus.html"
+   },
+   {
+    "title": "Platy, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/platy-"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "variatus-platy",
+  "popular": true,
+  "name": "Variatus Platy",
+  "scientific": "Xiphophorus variatus",
+  "aliases": [
+   "variable platy",
+   "variegated platy",
+   "Platypoecilus variatus"
+  ],
+  "varieties": [
+   "Hawaii",
+   "Hi-fin",
+   "Marigold",
+   "Parrot",
+   "Sunset"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Southern Tamaulipas to northern Veracruz, Mexico",
+  "sizeCm": 6.5,
+  "bodyShape": "standard",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   17,
+   24
+  ],
+  "ph": [
+   7,
+   8.2
+  ],
+  "gh": [
+   10,
+   25
+  ],
+  "minGroup": 5,
+  "groupNote": "Keep at least two females per male so no one fish is pestered all day.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "spirulina flake",
+   "algae",
+   "mosquito larvae",
+   "daphnia"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   10
+  ],
+  "compatibility": "A good partner for white cloud minnows, peppered corydoras and other fish that like 18 to 23 C. Do not pair it with discus, rams or other warm soft-water fish, or with common platies if you want pure lines.",
+  "care": "Does well unheated in a normally heated home, and cooler water slows breeding and lengthens life. Heavily hybridised colour strains tolerate cold less well than plain ones.",
+  "sexing": "Males are brighter, slimmer and have a gonopodium. Females are plainer and deeper in the belly.",
+  "look": {
+   "primary": "#d9c14a",
+   "secondary": "#d9542b",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Xiphophorus variatus species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/xiphophorus-variatus/"
+   },
+   {
+    "title": "Xiphophorus variatus, Variable platyfish, FishBase",
+    "url": "https://www.fishbase.se/summary/Xiphophorus-variatus.html"
+   },
+   {
+    "title": "Variatus Platy, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/variatus-platy"
+   },
+   {
+    "title": "Variable platyfish, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Variable_platyfish"
+   },
+   {
+    "title": "10 Best Aquarium Fish for Beginners, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "swordtail",
+  "popular": true,
+  "name": "Swordtail",
+  "scientific": "Xiphophorus hellerii",
+  "aliases": [
+   "green swordtail",
+   "red swordtail",
+   "Xiphophorus helleri"
+  ],
+  "varieties": [
+   "Kohaku Swordtail",
+   "Pineapple Swordtail",
+   "Tricolor Swordtail",
+   "Green Swordtail",
+   "Red Velvet Swordtail",
+   "Lyretail Swordtail"
+  ],
+  "covers": [
+   "kohaku-swordtail",
+   "pineapple-swordtail",
+   "swordtail",
+   "tricolor-swordtail"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Veracruz, Mexico to Guatemala, Belize and northwestern Honduras",
+  "sizeCm": 12,
+  "bodyShape": "slender",
+  "minTankL": 120,
+  "minTankLengthCm": 120,
+  "tempC": [
+   20,
+   27
+  ],
+  "ph": [
+   7,
+   8.2
+  ],
+  "gh": [
+   10,
+   25
+  ],
+  "minGroup": 4,
+  "groupNote": "One male with three or more females. If you want several males, use three or more in a longer tank so no single fish is hounded.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "spirulina flake",
+   "daphnia",
+   "bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "hard-water",
+   "conspecific-aggression",
+   "one-male",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   4,
+   12
+  ],
+  "compatibility": "Shares a large tank well with mollies, rainbowfish, corydoras and mild Central American cichlids such as firemouths. Rival males chase hard in short tanks. It crosses with both platy species.",
+  "care": "Swimming length and current come first, since wild adults live in flowing streams. Cover the tank, keep water hard and well oxygenated, and expect females to give birth about once a month.",
+  "sexing": "Mature males have a gonopodium and a long lower tail extension. Females are larger, rounder and lack the sword.",
+  "look": {
+   "primary": "#e0482a",
+   "secondary": "#1f1f22",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Xiphophorus hellerii species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/xiphophorus-hellerii/"
+   },
+   {
+    "title": "Xiphophorus hellerii, Green swordtail, FishBase",
+    "url": "https://www.fishbase.se/summary/Xiphophorus-hellerii.html"
+   },
+   {
+    "title": "Swordtail, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/swordtail"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "picta-swamp-guppy",
+  "name": "Picta Swamp Guppy",
+  "scientific": "Micropoecilia picta",
+  "aliases": [
+   "Poecilia picta",
+   "scarlet livebearer",
+   "swamp guppy"
+  ],
+  "varieties": [
+   "Red Picta"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Coastal ditches and canals from Trinidad to the Amazon delta",
+  "sizeCm": 4,
+  "bodyShape": "slender",
+  "minTankL": 45,
+  "minTankLengthCm": 45,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   7.4,
+   8.4
+  ],
+  "gh": [
+   15,
+   30
+  ],
+  "minGroup": 6,
+  "groupNote": "Two or more females per male, in a settled colony rather than a pair.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "crushed flake",
+   "cyclops",
+   "baby brine shrimp",
+   "daphnia",
+   "soft algae"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   1.5,
+   3
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "Safest in a species tank. Bumblebee gobies are workable in very lightly brackish water, but anything boisterous or nippy will outcompete it.",
+  "care": "Add it only to a mature tank. Imported fish settle and breed better with a little marine salt in hard water than in plain soft water, so ask the seller what they were kept in and match it.",
+  "sexing": "Males are red to orange with dark spots and stay near 3 cm. Females are plain silver-grey and larger.",
+  "look": {
+   "primary": "#d9472b",
+   "secondary": "#20242b",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Picta Swamp Guppy, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/picta-swamp-guppy"
+   },
+   {
+    "title": "Micropoecilia picta, FishBase",
+    "url": "https://www.fishbase.se/summary/Micropoecilia-picta.html"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "black-chin-livebearer",
+  "name": "Black Chin Livebearer",
+  "scientific": "Girardinus metallicus",
+  "aliases": [
+   "metallic livebearer",
+   "metallic girardinus",
+   "black belly girardinus"
+  ],
+  "varieties": [
+   "Black-bellied",
+   "Yellow-bellied"
+  ],
+  "covers": [
+   "black-chin-livebearer"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Ponds, ditches and slow streams in Cuba",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Two females or more for each male; males court without pause.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "spirulina flake",
+   "daphnia",
+   "mosquito larvae",
+   "algae"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Pairs well with hardy corydoras, small rainbowfish and tetras that accept medium-hard water, or with bumblebee gobies in light brackish water. Larger boisterous barbs make it hide.",
+  "care": "A calm, planted tank with floating cover brings out the metallic flank bars. Change small amounts of water often, and move heavily pregnant females if you want to save the 15 to 30 fry, because adults eat them.",
+  "sexing": "Males are much smaller and the black-bellied form has a dark stripe from chin to gonopodium. Females are plain and can reach 7 cm or more.",
+  "look": {
+   "primary": "#a89b63",
+   "secondary": "#1d1b18",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Girardinus metallicus species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/girardinus-metallicus/"
+   },
+   {
+    "title": "Girardinus metallicus, Metallic livebearer, FishBase",
+    "url": "https://www.fishbase.se/summary/Girardinus-metallicus.html"
+   },
+   {
+    "title": "Black Chin Livebearer, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/black-chin-livebearer"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "blue-bellied-limia",
+  "name": "Blue-bellied Limia",
+  "scientific": "Limia melanogaster",
+  "aliases": [
+   "black-bellied limia",
+   "blackbelly limia",
+   "blue limia",
+   "Poecilia melanogaster"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-bellied-limia"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Streams, springs and lagoons of southern and western Jamaica",
+  "sizeCm": 5.5,
+  "bodyShape": "standard",
+  "minTankL": 70,
+  "minTankLengthCm": 75,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   18,
+   30
+  ],
+  "minGroup": 6,
+  "groupNote": "Two males with four females is a sound starting colony.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "algae",
+   "daphnia",
+   "mosquito larvae",
+   "cyclops"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "jumper",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "Mix with platies, small hard-water rainbowfish or corydoras of similar size. Leave out humpback limia and other Limia species, which may hybridise with it.",
+  "care": "It wants properly hard water, around 18 dGH or more, plus some algae to browse. Males chase so energetically that fish leap, so keep the lid closed and plant thickly.",
+  "sexing": "Males show a steel-blue sheen, yellow and black fins and a gonopodium. Females are larger with a dark patch on the belly.",
+  "look": {
+   "primary": "#5f7f96",
+   "secondary": "#e3b23c",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Limia melanogaster species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/limia-melanogaster/"
+   },
+   {
+    "title": "Limia melanogaster, Blackbelly limia, FishBase",
+    "url": "https://www.fishbase.se/summary/Limia-melanogaster.html"
+   },
+   {
+    "title": "Blue-bellied Limia, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/blue-bellied-limia-"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "humpback-limia",
+  "name": "Humpback Limia",
+  "scientific": "Limia nigrofasciata",
+  "aliases": [
+   "humpbacked limia",
+   "black-barred limia",
+   "Poecilia nigrofasciata"
+  ],
+  "varieties": [],
+  "covers": [
+   "humpback-limia"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Shallow, weedy fresh and brackish water in Haiti",
+  "sizeCm": 6.5,
+  "bodyShape": "deep",
+  "minTankL": 70,
+  "minTankLengthCm": 75,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   7.2,
+   8.2
+  ],
+  "gh": [
+   12,
+   25
+  ],
+  "minGroup": 6,
+  "groupNote": "Use two or three females per male, or a bachelor group whose rivalry brings out the best colour.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "vegetable flake",
+   "blanched spinach",
+   "kale",
+   "micro pellets",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "hard-water",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "Combines with livebearers of other genera, small loricariids and hardy corydoras. Do not house with blue-bellied limia or mollies because of crossbreeding.",
+  "care": "Include greens in most feeds or it turns to soft plants. The arched back on older males is normal fatty tissue, not a disease. Warmer water appears to produce more female fry.",
+  "sexing": "Adult males have the hump, black bars and yellow fins. Females are plainer and lack the arch.",
+  "look": {
+   "primary": "#b9a65a",
+   "secondary": "#26231f",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Limia nigrofasciata species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/limia-nigrofasciata/"
+   },
+   {
+    "title": "Limia nigrofasciata, Blackbarred limia, FishBase",
+    "url": "https://www.fishbase.se/summary/Limia-nigrofasciata.html"
+   },
+   {
+    "title": "Humpback Limia, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/humpbacked-limia-"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "knife-livebearer",
+  "name": "Knife Livebearer",
+  "scientific": "Alfaro cultratus",
+  "aliases": [
+   "knife-edged livebearer",
+   "Alfaro livebearer"
+  ],
+  "varieties": [],
+  "covers": [
+   "knife-livebearer"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Rivers, creeks and ditches of Costa Rica, Nicaragua and Panama",
+  "sizeCm": 8,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep more females than males and break up the view, because pairs in small tanks end with one battered fish.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "mosquito larvae",
+   "fruit flies",
+   "daphnia",
+   "brine shrimp",
+   "floating micro pellets"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "conspecific-aggression",
+   "high-oxygen",
+   "needs-cover",
+   "jumper"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   8,
+   18
+  ],
+  "compatibility": "Suits a species tank or company of the same size that can hold its own, such as swordtails and mid-sized Central American cichlids. Small livebearers and shy tetras get bullied.",
+  "care": "Give it current, aeration and regular water changes, as it reacts badly to accumulated waste. It is oddly shy for an aggressive fish, so tall and floating plants keep it in view.",
+  "sexing": "Males have a gonopodium and longer ventral fins. Females are longer and heavier.",
+  "look": {
+   "primary": "#9db7a8",
+   "secondary": "#5fa7c7",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Alfaro cultratus species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/alfaro-cultratus/"
+   },
+   {
+    "title": "Alfaro cultratus, FishBase",
+    "url": "https://www.fishbase.se/summary/Alfaro-cultratus.html"
+   },
+   {
+    "title": "Knife Livebearer, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/knife-livebearer-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "least-killifish",
+  "notWith": [
+   "betta",
+   "gourami"
+  ],
+  "name": "Least Killifish",
+  "scientific": "Heterandria formosa",
+  "aliases": [
+   "dwarf livebearer",
+   "dwarf topminnow",
+   "midget livebearer",
+   "mosquito fish (misapplied)"
+  ],
+  "varieties": [
+   "Gold"
+  ],
+  "covers": [
+   "least-killifish"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Weedy still water from North Carolina to Louisiana, USA",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 25,
+  "minTankLengthCm": 40,
+  "tempC": [
+   20,
+   26
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "Start with a small colony of both sexes. Male squabbles rarely cause harm.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "baby brine shrimp",
+   "daphnia",
+   "crushed spirulina flake",
+   "cyclops"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover",
+   "slow-eater"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   4,
+   8
+  ],
+  "compatibility": "Males are only about 2 cm, so most community fish see them as food. Good neighbours are cherry shrimp, otocinclus, pygmy corydoras and small pencilfish.",
+  "care": "A mossy, still tank of 25 L supports a self-renewing colony, because females release one or two fry every few days instead of a single brood. Check the species before buying: young Gambusia look similar and are vicious.",
+  "sexing": "Females are roughly half again as long as males. Males have a very long gonopodium.",
+  "look": {
+   "primary": "#a98f5a",
+   "secondary": "#2a211a",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Heterandria formosa species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/heterandria-formosa/"
+   },
+   {
+    "title": "Heterandria formosa, Least killifish, FishBase",
+    "url": "https://www.fishbase.se/summary/Heterandria-formosa.html"
+   },
+   {
+    "title": "Heterandria formosa, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Heterandria_formosa"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tiger-teddy",
+  "name": "Tiger Teddy",
+  "scientific": "Neoheterandria elegans",
+  "aliases": [
+   "elegant dwarf livebearer",
+   "tiger teddy livebearer"
+  ],
+  "varieties": [],
+  "covers": [
+   "tiger-teddy"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Rio Atrato drainage, northwestern Colombia",
+  "sizeCm": 2.5,
+  "bodyShape": "slender",
+  "minTankL": 27,
+  "minTankLengthCm": 40,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   7.8
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "minGroup": 8,
+  "groupNote": "Colony fish. Keep more females than males and expect some females to be sharp with each other when cover is thin.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "baby brine shrimp",
+   "cyclops",
+   "small daphnia",
+   "crushed flake"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "species-only",
+   "needs-cover",
+   "slow-eater"
+  ],
+  "lifespanYears": [
+   1.5,
+   3
+  ],
+  "priceUsd": [
+   8,
+   18
+  ],
+  "compatibility": "Keep it alone, or with nothing more than small shrimp and snails. Even ember tetras and least killifish are bolder at the food.",
+  "care": "Clean water is the deciding factor: change up to half the volume weekly through a gentle sponge filter and keep nitrate very low. Fry are only 2 to 3 mm long and need infusoria or a mature mossy tank for the first days.",
+  "sexing": "Males are clearly smaller, near 2 cm, with a long gonopodium.",
+  "look": {
+   "primary": "#c9a24b",
+   "secondary": "#2b2118",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Neoheterandria elegans species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/neoheterandria-elegans/"
+   },
+   {
+    "title": "Neoheterandria elegans, FishBase",
+    "url": "https://www.fishbase.se/summary/Neoheterandria-elegans.html"
+   },
+   {
+    "title": "Tiger Teddy, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/tiger-teddy"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dusky-millions-fish",
+  "name": "Dusky Millions Fish",
+  "scientific": "Phalloceros caudimaculatus",
+  "aliases": [
+   "caudo",
+   "speckled livebearer",
+   "one-spot livebearer",
+   "Girardinus caudimaculatus"
+  ],
+  "varieties": [
+   "Auratus",
+   "Reticulatus",
+   "Reticulatus Auratus"
+  ],
+  "covers": [
+   "dusky-millions-fish"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Southern Brazil, Uruguay and northern Argentina",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   16,
+   22
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Two or three females to each male, ideally six to eight fish in all.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "algae wafers",
+   "mosquito larvae",
+   "baby brine shrimp",
+   "blanched greens"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "hard-water",
+   "needs-cover",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "A species tank is simplest. Quick, short-finned cool-water fish such as white cloud minnows can share its unheated tank, but tropical companions want water that is too warm.",
+  "care": "Sudden changes in chemistry kill this fish more often than cold does. Replace small volumes often, add the new water slowly, and avoid long spells above 24 C. Feral populations are pests in Australia and New Zealand, so never release it.",
+  "sexing": "Males are about half the length of females and have a conspicuous gonopodium.",
+  "look": {
+   "primary": "#b79a5c",
+   "secondary": "#1f1c1a",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Phalloceros caudimaculatus species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/phalloceros-caudimaculatus/"
+   },
+   {
+    "title": "Phalloceros caudimaculatus, Dusky millions fish, FishBase",
+    "url": "https://www.fishbase.se/summary/Phalloceros-caudimaculatus.html"
+   },
+   {
+    "title": "Dusky Millions Fish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/dusky-millions-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "mosquito-fish",
+  "name": "Mosquitofish",
+  "scientific": "Gambusia affinis",
+  "aliases": [
+   "western mosquitofish",
+   "gambusia",
+   "eastern mosquitofish (Gambusia holbrooki)"
+  ],
+  "varieties": [
+   "Melanistic (holbrooki)"
+  ],
+  "covers": [
+   "mosquito-fish"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Mississippi basin and Gulf slope of the USA to Mexico; introduced worldwide",
+  "sizeCm": 6,
+  "bodyShape": "standard",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   16,
+   27
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   5,
+   25
+  ],
+  "minGroup": 6,
+  "groupNote": "Males bicker constantly. Keep a colony weighted to females with thick cover.",
+  "levels": [
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "mosquito larvae",
+   "daphnia",
+   "flake",
+   "brine shrimp",
+   "small insects"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "predator",
+   "conspecific-aggression",
+   "shrimp-eater",
+   "species-only",
+   "cool-water",
+   "invasive-regulated",
+   "not-recommended"
+  ],
+  "lifespanYears": [
+   1,
+   3
+  ],
+  "priceUsd": [
+   1,
+   4
+  ],
+  "compatibility": "Not a community fish. It strips fins from guppies, goldfish and fancy bettas, steals food and eats fry and shrimp, so it belongs alone if kept at all.",
+  "care": "Check the law first: it is on the EU invasive species list, is treated as a pest in New Zealand and is restricted in many other places. Never put it in a pond that connects to natural water; native minnows control mosquitoes with less damage.",
+  "sexing": "Females reach 6 cm with a dark belly patch. Males are near 3 to 4 cm and have a gonopodium.",
+  "look": {
+   "primary": "#9a9a86",
+   "secondary": "#4a4f55",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Gambusia affinis species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/gambusia-affinis/"
+   },
+   {
+    "title": "Gambusia affinis, Mosquitofish, FishBase",
+    "url": "https://www.fishbase.se/summary/Gambusia-affinis.html"
+   },
+   {
+    "title": "Gambusia affinis fact sheet, USGS Nonindigenous Aquatic Species",
+    "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=846"
+   },
+   {
+    "title": "Gambusia, New Zealand Department of Conservation",
+    "url": "https://www.doc.govt.nz/nature/pests-and-threats/freshwater-pests/gambusia/"
+   },
+   {
+    "title": "List of invasive alien species of Union concern, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "butterfly-goodeid",
+  "name": "Butterfly Goodeid",
+  "scientific": "Ameca splendens",
+  "aliases": [
+   "butterfly splitfin",
+   "ameca"
+  ],
+  "varieties": [],
+  "covers": [
+   "butterfly-goodeid"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Springs of the Rio Ameca drainage and Sayula valley, Jalisco, Mexico",
+  "sizeCm": 9,
+  "bodyShape": "stocky",
+  "minTankL": 200,
+  "minTankLengthCm": 100,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   10,
+   22
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight to ten with two or three females per male. Aggression falls as the group gets bigger.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "nori",
+   "blanched spinach",
+   "algae",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "fin-nipper",
+   "conspecific-aggression",
+   "cool-water",
+   "hard-water",
+   "high-oxygen",
+   "plant-eater"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Only fast, short-finned fish of similar bulk, such as swordtails or larger danios, cope with it. Angelfish, guppies and other trailing fins get chewed.",
+  "care": "A messy feeder that needs strong filtration, high oxygen and very large weekly water changes. Let the tank drop below 20 C for two or three months in winter; constant warmth above 25 C shortens its life.",
+  "sexing": "Males have a black and yellow tail edge, glittering flanks and a notched anal fin. Females are larger with dark speckles and no yellow band.",
+  "look": {
+   "primary": "#7d9aa6",
+   "secondary": "#e8c23a",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Ameca splendens species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/ameca-splendens/"
+   },
+   {
+    "title": "Ameca splendens, Goodeid Working Group",
+    "url": "https://goodeidworkinggroup.com/Ameca-splendens"
+   },
+   {
+    "title": "Butterfly Goodeid, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/butterfly-goodeid-"
+   },
+   {
+    "title": "Ameca splendens, Butterfly splitfin, FishBase",
+    "url": "https://www.fishbase.se/summary/Ameca-splendens.html"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "redtail-splitfin",
+  "name": "Redtail Splitfin",
+  "scientific": "Xenotoca eiseni",
+  "aliases": [
+   "red-tailed goodeid",
+   "orange-tailed goodeid",
+   "San Marcos redtail (Xenotoca doadrioi)",
+   "Xenotoca lyonsi"
+  ],
+  "varieties": [
+   "San Marcos"
+  ],
+  "covers": [
+   "redtail-splitfin"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Springs and creeks around Tepic, Nayarit, western Mexico (the San Marcos relative comes from Jalisco)",
+  "sizeCm": 7,
+  "bodyShape": "deep",
+  "minTankL": 150,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 8,
+  "groupNote": "As large a group as space allows, so that no single fish becomes the target.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "algae",
+   "blanched kale",
+   "bloodworm",
+   "daphnia"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "species-only",
+   "conspecific-aggression",
+   "cool-water",
+   "shrimp-eater",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   7,
+   18
+  ],
+  "compatibility": "Keep it on its own. Some groups behave for months and then strip fins or eat the eyes of corydoras and other catfish, so a community tank is a gamble.",
+  "care": "Hardy in almost any clean water, but it stays healthier with a cool winter below 20 C and big weekly water changes. Many shop fish are really Xenotoca doadrioi, a critically endangered species split off in 2016, so record the locality and do not mix lines.",
+  "sexing": "Males have a blue sheen, an orange-red tail base, a high back and a notched anal fin. Females are plain grey-olive.",
+  "look": {
+   "primary": "#6f8796",
+   "secondary": "#e4572e",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Xenotoca eiseni species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/xenotoca-eiseni/"
+   },
+   {
+    "title": "Xenotoca eiseni, Goodeid Working Group",
+    "url": "https://goodeidworkinggroup.com/Xenotoca-eiseni"
+   },
+   {
+    "title": "Xenotoca doadrioi, Goodeid Working Group",
+    "url": "https://goodeidworkinggroup.com/xenotoca-doadrioi"
+   },
+   {
+    "title": "Red-tailed Goodeid, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/red-tailed-goodeid"
+   },
+   {
+    "title": "Xenotoca eiseni, Redtail splitfin, FishBase",
+    "url": "https://www.fishbase.se/summary/Xenotoca-eiseni.html"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dark-edged-splitfin",
+  "name": "Dark-edged Splitfin",
+  "scientific": "Girardinichthys multiradiatus",
+  "aliases": [
+   "darkedged splitfin",
+   "amarillo fish",
+   "Lermichthys multiradiatus"
+  ],
+  "varieties": [],
+  "covers": [
+   "dark-edged-splitfin"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Highland lakes and ponds of the upper Rio Lerma, central Mexico",
+  "sizeCm": 5.5,
+  "bodyShape": "deep",
+  "minTankL": 90,
+  "minTankLengthCm": 80,
+  "tempC": [
+   12,
+   22
+  ],
+  "ph": [
+   7,
+   8.5
+  ],
+  "gh": [
+   8,
+   25
+  ],
+  "minGroup": 6,
+  "groupNote": "Six to eight or more, with at least two females per male.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "daphnia",
+   "mosquito larvae",
+   "baby brine shrimp",
+   "micro pellets",
+   "a little spirulina flake"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "species-only",
+   "high-oxygen",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   12,
+   30
+  ],
+  "compatibility": "A species tank protects both the fish and the strain. No tropical community species shares its need for water under 22 C.",
+  "care": "Heat is the killer. Run it without a heater, give two or three months below 18 C in winter, and replace well over half the water weekly. The species is endangered in the wild, so breed it with a named population and pass on surplus.",
+  "sexing": "Males have oversized yellow dorsal and anal fins edged in black. Females have clear fins, a gravid spot and bars toward the tail.",
+  "look": {
+   "primary": "#cdb35a",
+   "secondary": "#1e1b18",
+   "pattern": "vertical-bars",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Girardinichthys multiradiatus, Goodeid Working Group",
+    "url": "https://goodeidworkinggroup.com/Girardinichthys-multiradiatus"
+   },
+   {
+    "title": "Dark-edged Splitfin, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/dark-edged-splitfin"
+   },
+   {
+    "title": "Girardinichthys multiradiatus, Darkedged splitfin, FishBase",
+    "url": "https://www.fishbase.se/summary/Girardinichthys-multiradiatus.html"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tequila-splitfin",
+  "name": "Tequila Splitfin",
+  "scientific": "Zoogoneticus tequila",
+  "aliases": [
+   "crescent goodeid",
+   "tequila goodeid"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Rio Teuchitlan springs, Jalisco, Mexico; survived in captivity and since reintroduced",
+  "sizeCm": 6,
+  "bodyShape": "stocky",
+  "minTankL": 90,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   24
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Colony of six or more with extra females and plenty of hiding places for losing males.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "bloodworm",
+   "daphnia",
+   "mysis",
+   "brine shrimp",
+   "sinking micro pellets"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "conspecific-aggression",
+   "cool-water",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Nippy, so avoid guppies, long-finned fish and anything much smaller. Larger hard-water livebearers in a roomy tank are the realistic option.",
+  "care": "Offer dense cover plus an open patch where males can display. A cooler winter rest with lighter feeding, below 20 C, gives females a break from breeding and keeps the colony healthy for years.",
+  "sexing": "Mature males have an orange crescent in the tail and a notched anal fin. Females are larger and plain olive.",
+  "look": {
+   "primary": "#5d6656",
+   "secondary": "#ef8a2b",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Zoogoneticus tequila species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/zoogoneticus-tequila/"
+   },
+   {
+    "title": "Zoogoneticus tequila, Goodeid Working Group",
+    "url": "https://goodeidworkinggroup.com/Zoogoneticus-tequila"
+   },
+   {
+    "title": "Zoogoneticus tequila, Tequila splitfin, FishBase",
+    "url": "https://www.fishbase.se/summary/Zoogoneticus-tequila.html"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "halfbeak",
+  "name": "Wrestling Halfbeak",
+  "scientific": "Dermogenys pusilla",
+  "aliases": [
+   "halfbeak",
+   "silver halfbeak",
+   "Malayan halfbeak",
+   "Hemiramphus fluviatilis"
+  ],
+  "varieties": [
+   "Golden",
+   "Platinum",
+   "Silver"
+  ],
+  "covers": [
+   "halfbeak"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Still and slow fresh to slightly brackish water across Southeast Asia",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 75,
+  "minTankLengthCm": 75,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "One male with several females, or a big tank with six or more males so attacks are shared out. Two or three males wrestle until one is hurt.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "wingless fruit flies",
+   "mosquito larvae",
+   "daphnia",
+   "brine shrimp",
+   "floating flake once settled"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "conspecific-aggression",
+   "one-male",
+   "needs-cover",
+   "predator",
+   "slow-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Peaceful to other species. Corydoras, platies and small rainbowfish that leave the surface free work well, while hatchetfish-sized fry and tiny rasboras may be swallowed.",
+  "care": "Fright is the main danger: a startled fish rams the glass, breaks its lower jaw and starves. Use a quiet spot, a tight lid, floating plants and planted side panes, and provide food that stays at the surface.",
+  "sexing": "Males are smaller with a red mark on the dorsal fin and a modified, folded anal fin.",
+  "look": {
+   "primary": "#b7c4bd",
+   "secondary": "#c9402f",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Dermogenys pusilla species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/dermogenys-pusilla/"
+   },
+   {
+    "title": "Dermogenys pusilla, Wrestling halfbeak, FishBase",
+    "url": "https://www.fishbase.se/summary/Dermogenys-pusilla.html"
+   },
+   {
+    "title": "Wrestling Halfbeak, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/wrestling-halfbeak"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "celebes-halfbeak",
+  "name": "Celebes Halfbeak",
+  "scientific": "Nomorhamphus liemi",
+  "aliases": [
+   "Sulawesi halfbeak",
+   "red and black halfbeak",
+   "Nomorhamphus celebensis (similar)"
+  ],
+  "varieties": [
+   "Black-finned",
+   "Red-finned (snijdersi)"
+  ],
+  "covers": [
+   "celebes-halfbeak"
+  ],
+  "kind": "fish",
+  "group": "livebearer",
+  "origin": "Shallow running streams of southern Sulawesi, Indonesia",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   5,
+   12
+  ],
+  "minGroup": 5,
+  "groupNote": "One male with four or so females. Several males need a larger tank with at least six of them.",
+  "levels": [
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "fruit flies",
+   "small crickets",
+   "white mosquito larvae",
+   "bloodworm",
+   "enriched brine shrimp"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "conspecific-aggression",
+   "one-male",
+   "predator",
+   "high-oxygen",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Hardy corydoras, clown plecos, kribensis and medium rainbowfish are sensible partners. It will eat fry and very small fish, including its own young.",
+  "care": "Treat it as a stream fish: oxygen-rich moving water no warmer than 25 C with a calm corner to rest in. Insects at the surface keep females in condition, and a snug lid is essential.",
+  "sexing": "Males are smaller and brighter with a curved black or red lobe under the jaw. Females are longer and heavier.",
+  "look": {
+   "primary": "#a9b0a4",
+   "secondary": "#b8322a",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Celebes Halfbeak, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/livebearers/celebes-halfbeak"
+   },
+   {
+    "title": "Nomorhamphus liemi, FishBase",
+    "url": "https://www.fishbase.se/summary/Nomorhamphus-liemi.html"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "borneo-redline-halfbeak",
+  "name": "Borneo Redline Halfbeak",
+  "scientific": "Hemirhamphodon tengah",
+  "aliases": [
+   "redline halfbeak",
+   "Tengah halfbeak"
+  ],
+  "varieties": [],
+  "covers": [
+   "borneo-redline-halfbeak"
+  ],
+  "kind": "fish",
+  "group": "oddball",
+  "origin": "Peat swamp streams of southern Borneo, Indonesia",
+  "sizeCm": 5,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   6
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more with extra females. Males each hold a patch of surface, so spread floating plants around.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "white mosquito larvae",
+   "baby brine shrimp",
+   "daphnia",
+   "fruit flies",
+   "fine floating granules"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "blackwater",
+   "needs-cover",
+   "slow-eater",
+   "territorial",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   12,
+   25
+  ],
+  "compatibility": "Built for a soft-water peat setup with chocolate gouramis, adult chilli rasboras, harlequins or kuhli loaches. It starves beside greedy surface feeders.",
+  "care": "Soft acidic water, dim light and tannins are required, not optional. Bring lights up gradually and cover every gap, because a sudden flash sends it into the glass or out of the tank. It lays eggs in floating moss, unlike other halfbeaks.",
+  "sexing": "Males have larger, more colourful fins and hold small territories. Females are plainer and fuller.",
+  "look": {
+   "primary": "#b98a5e",
+   "secondary": "#c8352b",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Guide to caring for the Borneo redline halfbeak, Practical Fishkeeping",
+    "url": "https://www.practicalfishkeeping.co.uk/features/guide-to-caring-for-the-borneo-redline-halfbeak/"
+   },
+   {
+    "title": "Borneo Redline Halfbeak, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/borneo-redline-halfbeak"
+   },
+   {
+    "title": "Hemirhamphodon tengah, Aquarium Glaser",
+    "url": "https://www.aquariumglaser.de/en/19-halfbeaks/hemirhamphodon-tengah-2/"
+   },
+   {
+    "title": "Hemirhamphodon tengah, FishBase",
+    "url": "https://www.fishbase.se/summary/Hemirhamphodon-tengah.html"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "four-eyed-fish",
+  "name": "Four-eyed Fish",
+  "scientific": "Anableps anableps",
+  "aliases": [
+   "largescale foureyes",
+   "anableps",
+   "cuatro ojos"
+  ],
+  "varieties": [],
+  "covers": [
+   "four-eyed-fish"
+  ],
+  "kind": "fish",
+  "group": "oddball",
+  "origin": "Mangrove estuaries from Trinidad and Venezuela to northern Brazil",
+  "sizeCm": 25,
+  "bodyShape": "slender",
+  "minTankL": 300,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   15,
+   35
+  ],
+  "minGroup": 6,
+  "groupNote": "Six at the very least and a dozen is better. Lone fish and pairs stay in a panic.",
+  "levels": [
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina pellets",
+   "algae",
+   "bloodworm",
+   "brine shrimp",
+   "chopped earthworm",
+   "fruit flies"
+  ],
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "brackish",
+   "jumper",
+   "predator",
+   "shrimp-eater",
+   "semi-aquatic",
+   "wild-caught",
+   "not-recommended"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   25,
+   60
+  ],
+  "compatibility": "Best alone. In a very large brackish tank it can live with mollies or knight gobies, but archerfish and scats beat it to every meal.",
+  "care": "It needs a wide brackish tank (specific gravity about 1.005 to 1.015) with water only 15 cm or so deep, a sloping bank or flat rocks to rest on, warm humid air and a sealed cover. A group needs a 150 by 45 cm footprint, so plan it as a dedicated display. Feed twice a day and include algae.",
+  "sexing": "Males are smaller with a thick tubular gonopodium. Females grow much larger.",
+  "look": {
+   "primary": "#8a8466",
+   "secondary": "#4b4038",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Anableps anableps species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/anableps-anableps/"
+   },
+   {
+    "title": "Anableps anableps, Largescale foureyes, FishBase",
+    "url": "https://www.fishbase.se/summary/Anableps-anableps.html"
+   },
+   {
+    "title": "Anableps anableps, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anableps_anableps"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "american-flagfish",
+  "name": "American Flagfish",
+  "scientific": "Jordanella floridae",
+  "aliases": [
+   "Florida flagfish",
+   "flag fish",
+   "Cyprinodon floridae"
+  ],
+  "varieties": [
+   "Balloon (deformed strain)"
+  ],
+  "covers": [
+   "american-flagfish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Weedy ponds, marshes and ditches of peninsular Florida, USA",
+  "sizeCm": 6,
+  "bodyShape": "deep",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6.8,
+   8.2
+  ],
+  "gh": [
+   6,
+   20
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair, or one male with two females, in 60 L. Several males need far more floor space and thick planting between territories.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "hair algae",
+   "spirulina flake",
+   "algae wafers",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "fin-nipper",
+   "cool-water",
+   "plant-eater",
+   "needs-cover",
+   "conspecific-aggression"
+  ],
+  "notWith": [
+    "gourami"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Pair it with quick, short-finned fish such as larger danios or robust barbs. Guppies, gouramis with trailing feelers and bettas get nipped, and spawning males drive everything out of their corner.",
+  "care": "One of the few fish that reliably eats hair algae, but it moves on to soft plants when that runs out, so feed greens. Room temperature suits it better than a hot tropical tank.",
+  "sexing": "Males have red horizontal lines and a blue-green sheen. Females are plainer and rounder, with a dark spot at the back of the dorsal fin.",
+  "look": {
+   "primary": "#8f9f7a",
+   "secondary": "#b5342e",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Jordanella floridae species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/jordanella-floridae/"
+   },
+   {
+    "title": "Jordanella floridae, Flagfish, FishBase",
+    "url": "https://www.fishbase.se/summary/Jordanella-floridae.html"
+   },
+   {
+    "title": "American Flagfish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/american-flagfish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "clown-killifish",
+  "popular": true,
+  "name": "Clown Killifish",
+  "scientific": "Epiplatys annulatus",
+  "aliases": [
+   "rocket killifish",
+   "rocket panchax",
+   "banded panchax",
+   "Pseudepiplatys annulatus"
+  ],
+  "varieties": [
+   "Monrovia",
+   "Kasewe"
+  ],
+  "covers": [
+   "clown-killifish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Coastal swamps and slow streams of Guinea, Sierra Leone and Liberia",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more. Small groups stay hidden, while a larger one spreads out and males flare at each other harmlessly.",
+  "levels": [
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "baby brine shrimp",
+   "micro worms",
+   "small daphnia",
+   "cyclops",
+   "powdered flake"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "needs-cover",
+   "slow-eater",
+   "blackwater"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Keep with tiny calm species such as chilli rasboras, pygmy corydoras, ember tetras or sparkling gouramis. Anything with a mouth big enough, including angelfish, will eat it.",
+  "care": "Wait until the tank is several months old, because it reacts badly to swings and fresh setups. Still water, floating plants and tiny live foods delivered at the surface are what keep it alive.",
+  "sexing": "Males have a flame-coloured tail with blue and red rays. Females have a clear tail.",
+  "look": {
+   "primary": "#e3cf9a",
+   "secondary": "#2b211c",
+   "pattern": "vertical-bars",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Epiplatys annulatus species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/epiplatys-annulatus/"
+   },
+   {
+    "title": "Epiplatys annulatus, Banded panchax, FishBase",
+    "url": "https://www.fishbase.se/summary/Epiplatys-annulatus.html"
+   },
+   {
+    "title": "Clown Killifish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/rocket-panchax"
+   },
+   {
+    "title": "Top 10 Stunning Nano Fish, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/nano-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "firemouth-panchax",
+  "name": "Firemouth Panchax",
+  "scientific": "Epiplatys dageti",
+  "aliases": [
+   "red-chinned panchax",
+   "firemouth killifish",
+   "Epiplatys dageti monroviae",
+   "Epiplatys chaperi (old misidentification)"
+  ],
+  "varieties": [
+   "Monrovia"
+  ],
+  "covers": [
+   "firemouth-panchax"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Coastal swamps and brooks from Liberia to southwestern Ghana",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   21,
+   26
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six to eight, weighted to females. Grown males bicker but settle if plants block their view.",
+  "levels": [
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "fruit flies",
+   "bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "floating flake"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "predator",
+   "needs-cover",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   6,
+   14
+  ],
+  "compatibility": "Good over corydoras, dwarf cichlids and deep-bodied tetras. Fry, chilli rasboras and dwarf shrimp are food to it.",
+  "care": "A forgiving first killifish for a dim planted tank with a tight lid. Hatching eggs at 21 to 23 C gives a balanced sex ratio, while warmer water produces mostly males.",
+  "sexing": "Males have an orange-red throat and a pointed lower tail edge. Females have a plain throat and rounded fins.",
+  "look": {
+   "primary": "#a88f58",
+   "secondary": "#e2542a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Epiplatys dageti species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/epiplatys-dageti-dageti/"
+   },
+   {
+    "title": "Epiplatys dageti, Redchin panchax, FishBase",
+    "url": "https://www.fishbase.se/summary/Epiplatys-dageti.html"
+   },
+   {
+    "title": "Firemouth Panchax, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/firemouth-panchax"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "golden-wonder-panchax",
+  "name": "Golden Wonder Panchax",
+  "scientific": "Aplocheilus lineatus",
+  "aliases": [
+   "golden wonder killifish",
+   "striped panchax",
+   "lineatus killifish",
+   "Panchax lineatus"
+  ],
+  "varieties": [
+   "Golden Wonder",
+   "Wild-type Striped",
+   "Red"
+  ],
+  "covers": [
+   "golden-wonder-panchax"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Streams, paddies and lakes of peninsular India and Sri Lanka; the gold form is line-bred",
+  "sizeCm": 10,
+  "bodyShape": "slender",
+  "swallowsCm": 5,
+  "minTankL": 90,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.8
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair, or one male with two or three females. Extra males need a tank well over 100 cm.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "crickets",
+   "fruit flies",
+   "bloodworm",
+   "brine shrimp",
+   "floating pellets"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "predator",
+   "jumper",
+   "conspecific-aggression",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Its mouth is far wider than it looks from the side, so neon tetras, guppies and shrimp disappear. Good with bristlenose plecos, corydoras, larger tetras and peaceful cichlids.",
+  "care": "Cover the tank completely, including the filter cut-out, because it hunts at the surface and leaps at movement above. Floating plants calm it and reduce fights.",
+  "sexing": "Males are larger with pointed fins and rows of metallic spots. Females show wider dark bars toward the tail.",
+  "look": {
+   "primary": "#e4b93c",
+   "secondary": "#c2532c",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Aplocheilus lineatus species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/aplocheilus-lineatus/"
+   },
+   {
+    "title": "Aplocheilus lineatus, Striped panchax, FishBase",
+    "url": "https://www.fishbase.se/summary/Aplocheilus-lineatus.html"
+   },
+   {
+    "title": "Golden Wonder Panchax, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/golden-wonder-panchax-"
+   },
+   {
+    "title": "Striped Panchax, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/striped-panchax"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "green-panchax",
+  "name": "Green Panchax",
+  "scientific": "Aplocheilus blockii",
+  "aliases": [
+   "Block's panchax",
+   "dwarf panchax"
+  ],
+  "varieties": [],
+  "covers": [
+   "green-panchax"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Coastal paddies, marshes and mangroves of southern India and Sri Lanka",
+  "sizeCm": 5.5,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   6.2,
+   8
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "minGroup": 5,
+  "groupNote": "One or two males with twice as many females. Juveniles group happily, but adult males claim surface areas.",
+  "levels": [
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "mosquito larvae",
+   "fruit flies",
+   "bloodworm",
+   "brine shrimp",
+   "fine floating pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "predator",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Smallest of the common panchax, so harlequin rasboras, honey gouramis and corydoras are safe with it. Newly released fry and half-grown neon tetras are not.",
+  "care": "Adapts to soft or fairly hard water as long as it is not changed abruptly. Give it floating cover, slow flow and insect-type food at the surface.",
+  "sexing": "Males are greener with lines of bright spots and slightly longer fins. Females are duller, often with a dark mark in the dorsal fin.",
+  "look": {
+   "primary": "#7fb08a",
+   "secondary": "#d8c24a",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Aplocheilus blockii species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/aplocheilus-blockii/"
+   },
+   {
+    "title": "Aplocheilus blockii, Green panchax, FishBase",
+    "url": "https://www.fishbase.se/summary/Aplocheilus-blockii.html"
+   },
+   {
+    "title": "Green Panchax, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/green-panchax"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "blue-panchax",
+  "name": "Blue Panchax",
+  "scientific": "Aplocheilus panchax",
+  "aliases": [
+   "whitespot",
+   "Panchax buchanani"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-panchax"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Lowland ditches, ponds and estuaries from Pakistan to Indonesia",
+  "sizeCm": 7.5,
+  "bodyShape": "slender",
+  "minTankL": 90,
+  "minTankLengthCm": 90,
+  "tempC": [
+   21,
+   26
+  ],
+  "ph": [
+   6.2,
+   8
+  ],
+  "gh": [
+   5,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair, or a male with several females. Add males only in a tank longer than 120 cm.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "mosquito larvae",
+   "bloodworm",
+   "small crickets",
+   "brine shrimp",
+   "floating granules"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "predator",
+   "jumper",
+   "shrimp-eater",
+   "needs-cover",
+   "conspecific-aggression",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Mix it with medium fish that live lower down, such as three-spot gouramis, corydoras and larger barbs. Do not add neon tetras or shrimp.",
+  "care": "Wild imports are common and can come from fresh or brackish water, so ask and acclimate slowly. A lidded tank with rafts of floating plants suits its habit of hanging motionless under the surface.",
+  "sexing": "Males are larger, with a stronger blue sheen and slightly longer, orange-edged fins. The difference is small in young fish.",
+  "look": {
+   "primary": "#8ea9b8",
+   "secondary": "#e09a3b",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Blue Panchax, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/blue-panchax"
+   },
+   {
+    "title": "Aplocheilus panchax, Blue panchax, FishBase",
+    "url": "https://www.fishbase.se/summary/Aplocheilus-panchax.html"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "lyretail-killifish",
+  "name": "Lyretail Killifish",
+  "scientific": "Aphyosemion australe",
+  "aliases": [
+   "Cape Lopez lyretail",
+   "lyretail panchax",
+   "golden lyretail"
+  ],
+  "varieties": [
+   "Chocolate",
+   "Gold",
+   "Orange"
+  ],
+  "covers": [
+   "lyretail-killifish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Coastal swamps and forest streams of Gabon and the Republic of the Congo",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 35,
+  "minTankLengthCm": 45,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair, or one male with two females. Two males can share a longer tank with thick moss.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "daphnia",
+   "baby brine shrimp",
+   "white mosquito larvae",
+   "bloodworm",
+   "good flake"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "long-fins",
+   "needs-cover",
+   "slow-eater",
+   "blackwater"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   8,
+   18
+  ],
+  "compatibility": "Shy and easily beaten to food. Pencilfish, small corydoras, kuhli loaches and sparkling gouramis are fair company, but tiger barbs and lively danios are not.",
+  "care": "Cool, soft, dim and tightly covered is the recipe. It is not an annual species and can pass three years, though a constant 27 C shortens that. Spawns readily on moss or a yarn mop.",
+  "sexing": "Males are orange or brown with red dots and white-tipped lyre-shaped tails. Females are plain tan with round fins.",
+  "look": {
+   "primary": "#e08a35",
+   "secondary": "#c52b2b",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Aphyosemion australe species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/aphyosemion-australe/"
+   },
+   {
+    "title": "Aphyosemion australe, Lyretail panchax, FishBase",
+    "url": "https://www.fishbase.se/summary/Aphyosemion-australe.html"
+   },
+   {
+    "title": "Lyretail Killifish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/lyretail-killifish"
+   },
+   {
+    "title": "Raising Aphyosemion australe, American Killifish Association library",
+    "url": "https://aka.org/aka-public-library/library-species/one-method-for-raising-aphyosemion-australe-bswg-97-24-port-gentil/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "gardneri-killifish",
+  "name": "Steel Blue Killifish",
+  "scientific": "Fundulopanchax gardneri",
+  "aliases": [
+   "gardneri killifish",
+   "Gardner's killi",
+   "blue lyretail",
+   "Aphyosemion gardneri"
+  ],
+  "varieties": [
+   "Akure",
+   "Albino",
+   "Gold",
+   "Lafia",
+   "Misaje",
+   "N'sukka",
+   "Nigerianus P82"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Cross and Benue river systems of Nigeria and western Cameroon",
+  "sizeCm": 6.5,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 3,
+  "groupNote": "One male with two or three females. A bigger group of males needs many plants or mops to hide behind.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "daphnia",
+   "brine shrimp",
+   "bloodworm",
+   "white worms",
+   "small pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "conspecific-aggression",
+   "one-male",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "The sturdiest of the common killifish. Kribensis, corydoras and medium tetras work in a larger tank, while small rasboras may be harassed and dwarf shrimp hunted.",
+  "care": "Accepts most clean water, although softer water improves egg survival. Regular water changes and a gap-free lid do more for it than any special setup.",
+  "sexing": "Males are blue-green with red spots and yellow or white fin edges. Females are brown with small dark dots.",
+  "look": {
+   "primary": "#4fa3b0",
+   "secondary": "#b52a35",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Fundulopanchax gardneri species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/fundulopanchax-gardneri-gardneri/"
+   },
+   {
+    "title": "Fundulopanchax gardneri, Blue lyretail, FishBase",
+    "url": "https://www.fishbase.se/summary/Fundulopanchax-gardneri.html"
+   },
+   {
+    "title": "Steel Blue Killifish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/steel-blue-killifish"
+   },
+   {
+    "title": "Fundulopanchax gardneri, American Killifish Association library",
+    "url": "https://aka.org/aka-public-library/library-species/fundulopanchax-gardneri-back-to-the-basics-for-my-favorite-fish/"
+   },
+   {
+    "title": "The AKA Beginner's Guide, American Killifish Association",
+    "url": "https://aka.org/aka-public-library/the-aka-beginners-guide/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "striatum-killifish",
+  "name": "Red-striped Killifish",
+  "scientific": "Aphyosemion striatum",
+  "aliases": [
+   "striatum killifish",
+   "five-banded killifish",
+   "red-striped lyretail"
+  ],
+  "varieties": [
+   "Cap Esterias",
+   "Lambarene",
+   "Libreville"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Rainforest brooks and swamps of Equatorial Guinea and northwestern Gabon",
+  "sizeCm": 5.5,
+  "bodyShape": "slender",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   3,
+   12
+  ],
+  "minGroup": 2,
+  "groupNote": "Pair or trio. The top male chases rivals without mercy, so do not keep just two males.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "grindal worms",
+   "daphnia",
+   "baby brine shrimp",
+   "mosquito larvae",
+   "flake"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "jumper",
+   "needs-cover",
+   "conspecific-aggression",
+   "slow-eater"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   10,
+   20
+  ],
+  "compatibility": "Fine with harlequin rasboras, glowlight tetras, pencilfish and corydoras. Busy feeders such as zebra danios leave it hungry.",
+  "care": "A true beginner killifish: a covered, mossy 40 L tank at room temperature with weekly 10 percent water changes will raise fry alongside the adults. Older fry eat younger siblings, so move them on.",
+  "sexing": "Males are green with four or five horizontal red stripes. Females are grey-brown and about 1 cm shorter.",
+  "look": {
+   "primary": "#4f9a7d",
+   "secondary": "#c8262c",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Aphyosemion striatum species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/aphyosemion-striatum/"
+   },
+   {
+    "title": "Aphyosemion striatum, FishBase",
+    "url": "https://www.fishbase.se/summary/Aphyosemion-striatum.html"
+   },
+   {
+    "title": "Striatum Killifish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/striatum-killifish"
+   },
+   {
+    "title": "Aphyosemion striatum, American Killifish Association library",
+    "url": "https://aka.org/aka-public-library/library-species/aphyosemion-striatum-or-how-i-got-started-with-killifish/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "blue-gularis-killifish",
+  "name": "Blue Gularis Killifish",
+  "scientific": "Fundulopanchax sjostedti",
+  "aliases": [
+   "golden pheasant",
+   "blue gularis",
+   "Aphyosemion sjostedti"
+  ],
+  "varieties": [
+   "Dwarf Red",
+   "Loe",
+   "Niger Delta",
+   "USA Blue"
+  ],
+  "covers": [
+   "blue-gularis-killifish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Swampy coastal rainforest of southern Nigeria and southwestern Cameroon",
+  "sizeCm": 12,
+  "bodyShape": "slender",
+  "minTankL": 90,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   25
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   4,
+   15
+  ],
+  "minGroup": 3,
+  "groupNote": "One male with two or three females. Rival males fight and need a much larger tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "earthworm pieces",
+   "bloodworm",
+   "mysis",
+   "adult brine shrimp",
+   "meaty pellets if accepted"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "predator",
+   "jumper",
+   "one-male",
+   "conspecific-aggression",
+   "long-fins",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   1.5,
+   3
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "The giant of the group. Congo tetras, larger corydoras, kribensis and plecos are the right scale, but anything under about 4 cm is prey.",
+  "care": "Budget for frozen and live meaty food, as many never take dry food reliably. Use dark substrate, dim light and a weighted lid, since a 12 cm jumper can lift a loose one.",
+  "sexing": "Males are blue and orange with a three-pointed tail. Females are smaller, brown and round-finned.",
+  "look": {
+   "primary": "#4d8fb8",
+   "secondary": "#e2662b",
+   "pattern": "mottled",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Fundulopanchax sjostedti species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/fundulopanchax-sjostedti/"
+   },
+   {
+    "title": "Fundulopanchax sjostedti, Blue gularis, FishBase",
+    "url": "https://www.fishbase.se/summary/Fundulopanchax-sjostedti.html"
+   },
+   {
+    "title": "The AKA Beginner's Guide, American Killifish Association",
+    "url": "https://aka.org/aka-public-library/the-aka-beginners-guide/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bluefin-notho",
+  "name": "Bluefin Notho",
+  "scientific": "Nothobranchius rachovii",
+  "aliases": [
+   "bluefin nothobranch",
+   "Rachow's notho",
+   "rainbow notho",
+   "Nothobranchius pienaari and N. krysanovi (relatives once sold under this name)"
+  ],
+  "varieties": [
+   "Beira 98"
+  ],
+  "covers": [
+   "bluefin-notho"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Seasonal floodplain pools of the lower Pungwe and Zambezi, Mozambique",
+  "sizeCm": 5.5,
+  "bodyShape": "stocky",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   4,
+   15
+  ],
+  "minGroup": 3,
+  "groupNote": "One male with two or more females. Males raised together from fry tolerate each other better than strangers do.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "live daphnia",
+   "brine shrimp",
+   "chopped bloodworm",
+   "white worms",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "species-only",
+   "jumper",
+   "conspecific-aggression",
+   "one-male",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   0.5,
+   1
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "A species tank is the sensible home. Kuhli loaches or small corydoras can share a larger one, but fast community fish take its food during its short adult life.",
+  "care": "Expect months, not years: this annual fish matures in weeks and dies within about a year, so keep it only if you plan to store eggs in damp peat. It is prone to velvet, and clean, moderately hard water with a little salt helps prevent that.",
+  "sexing": "Males have alternating pale blue and orange bars and a black tail edge. Females are plain beige and smaller.",
+  "look": {
+   "primary": "#6fb4d8",
+   "secondary": "#e8492a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Nothobranchius rachovii species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/nothobranchius-rachovii/"
+   },
+   {
+    "title": "Nothobranchius rachovii, Bluefin notho, FishBase",
+    "url": "https://www.fishbase.se/summary/Nothobranchius-rachovii.html"
+   },
+   {
+    "title": "Bluefin Notho, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/bluefin-notho"
+   },
+   {
+    "title": "The Genus Nothobranchius, American Killifish Association",
+    "url": "https://aka.org/aka-public-library/library-species/the-genus-nothobranchius/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "redfin-notho",
+  "name": "Redfin Notho",
+  "scientific": "Nothobranchius rubripinnis",
+  "aliases": [
+   "rubripinnis notho",
+   "Mbezi notho"
+  ],
+  "varieties": [
+   "Mbezi River"
+  ],
+  "covers": [
+   "redfin-notho"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Seasonal pools of the Mbezi and Luhule rivers, coastal Tanzania",
+  "sizeCm": 4.5,
+  "bodyShape": "stocky",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   4,
+   15
+  ],
+  "minGroup": 3,
+  "groupNote": "Trio of one male and two females. Give a second male his own end of a longer, densely planted tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "live daphnia",
+   "baby brine shrimp",
+   "grindal worms",
+   "chopped bloodworm"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "species-only",
+   "jumper",
+   "conspecific-aggression",
+   "one-male",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   0.5,
+   1
+  ],
+  "priceUsd": [
+   12,
+   25
+  ],
+  "compatibility": "Keep apart from other fish, and above all from other Nothobranchius species, whose plain females are nearly impossible to tell apart.",
+  "care": "Feed heavily with live or frozen food two or three times a day and siphon the leftovers, because it packs a whole life into one season. Eggs rest in damp peat for roughly two to four months. The wild population is endangered, so keep the locality name with the fish.",
+  "sexing": "Males are blue-green with red unpaired fins. Females are brownish and unmarked.",
+  "look": {
+   "primary": "#6aa7a6",
+   "secondary": "#cf2e2a",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Redfin Notho, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/redfin-notho"
+   },
+   {
+    "title": "Nothobranchius rubripinnis, FishBase",
+    "url": "https://www.fishbase.se/summary/Nothobranchius-rubripinnis.html"
+   },
+   {
+    "title": "Nothobranchius rubripinnis, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nothobranchius_rubripinnis"
+   },
+   {
+    "title": "The Genus Nothobranchius, American Killifish Association",
+    "url": "https://aka.org/aka-public-library/library-species/the-genus-nothobranchius/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "redtail-notho",
+  "name": "Redtail Notho",
+  "scientific": "Nothobranchius guentheri",
+  "aliases": [
+   "Gunther's nothobranch",
+   "Zanzibar notho",
+   "redtail nothobranch"
+  ],
+  "varieties": [
+   "Blue",
+   "Gold",
+   "Zanzibar"
+  ],
+  "covers": [
+   "redtail-notho"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Seasonal pools on Unguja, the main island of Zanzibar, Tanzania",
+  "sizeCm": 5,
+  "bodyShape": "stocky",
+  "minTankL": 40,
+  "minTankLengthCm": 45,
+  "tempC": [
+   22,
+   25
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   4,
+   15
+  ],
+  "minGroup": 3,
+  "groupNote": "One male and two or three females; a lone female is worn out by constant spawning.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "daphnia",
+   "brine shrimp",
+   "bloodworm",
+   "white worms",
+   "dried food only occasionally"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "species-only",
+   "jumper",
+   "conspecific-aggression",
+   "one-male",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   0.7,
+   1.2
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Better alone than in a community, since males harass their own kind and slow tankmates still outlive them. Do not mix with other nothos.",
+  "care": "The easiest annual killifish to start with. Collect eggs in a tub of peat, dry it until barely damp, and rewet after 8 to 14 weeks. Watch for the fine gold dust of velvet and quarantine new arrivals.",
+  "sexing": "Males are blue-green with a black-edged red tail. Females are smaller and yellowish brown.",
+  "look": {
+   "primary": "#5b9c9a",
+   "secondary": "#d2342c",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Nothobranchius guentheri species profile, Seriously Fish",
+    "url": "https://www.seriouslyfish.com/species/nothobranchius-guentheri/"
+   },
+   {
+    "title": "Nothobranchius guentheri, Redtail notho, FishBase",
+    "url": "https://www.fishbase.se/summary/Nothobranchius-guentheri.html"
+   },
+   {
+    "title": "The Genus Nothobranchius, American Killifish Association",
+    "url": "https://aka.org/aka-public-library/library-species/the-genus-nothobranchius/"
+   },
+   {
+    "title": "The AKA Beginner's Guide, American Killifish Association",
+    "url": "https://aka.org/aka-public-library/the-aka-beginners-guide/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "schlesers-longfin-killifish",
+  "name": "Schleser's Longfin Killifish",
+  "scientific": "Moema schleseri",
+  "aliases": [
+   "Aphyolebias schleseri",
+   "Rio Itaya longfin"
+  ],
+  "varieties": [
+   "Rio Itaya KCA 80/08"
+  ],
+  "covers": [
+   "schlesers-longfin-killifish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Seasonal forest pools in Loreto, northern Peru",
+  "sizeCm": 8,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 3,
+  "groupNote": "One male with two or more females. Males of this genus fight one another.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live mosquito larvae",
+   "live daphnia",
+   "blackworms",
+   "earthworm pieces",
+   "some frozen bloodworm"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "species-only",
+   "jumper",
+   "long-fins",
+   "one-male",
+   "predator",
+   "shrimp-eater",
+   "blackwater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   0.6,
+   1.2
+  ],
+  "priceUsd": [
+   25,
+   60
+  ],
+  "compatibility": "Strictly a species tank. It eats small fish, including slower-growing siblings, and its trailing fins would be a target for anything nippy.",
+  "care": "You must be able to supply live food every day, as it may starve rather than accept dry diets. It dives into deep peat to spawn, and the eggs need about four months in peat that stays moist rather than dry. Usually available only as eggs or pairs from killifish hobbyists.",
+  "sexing": "Males carry long streaming dorsal, anal and tail fins with bars and spots. Females are brown with short rounded fins.",
+  "look": {
+   "primary": "#8b6a4a",
+   "secondary": "#c9a45b",
+   "pattern": "mottled",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Aphyolebias schleseri, It Rains Fishes",
+    "url": "https://www.itrainsfishes.net/content/aphyolebias_schleseri_001.php"
+   },
+   {
+    "title": "The genus Moema, It Rains Fishes",
+    "url": "https://www.itrainsfishes.net/content/moema_introduction_001.php"
+   },
+   {
+    "title": "Moema, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Moema_(fish)"
+   },
+   {
+    "title": "Aphyolebias schleseri, FishBase",
+    "url": "https://www.fishbase.se/summary/Aphyolebias-schleseri.html"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "lampeye",
+  "name": "Norman's Lampeye",
+  "scientific": "Poropanchax normani",
+  "aliases": [
+   "lampeye",
+   "African lampeye",
+   "Aplocheilichthys normani",
+   "Micropanchax normani"
+  ],
+  "varieties": [],
+  "covers": [
+   "lampeye"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Vegetated streams and swamps across the West African savannah",
+  "sizeCm": 4,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   3,
+   14
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more. In fours and fives they lose colour, hide and waste away.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cyclops",
+   "baby brine shrimp",
+   "small daphnia",
+   "crushed flake",
+   "micro pellets"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "needs-cover",
+   "jumper"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   3,
+   7
+  ],
+  "compatibility": "Swims happily with ember tetras, Boraras, pygmy corydoras and small gouramis. Big or pushy fish, even full-grown swordtails, keep it pinned in the plants.",
+  "care": "Settle it in a mature tank with stable water, since new setups cause early losses. Dark substrate and subdued light make the glowing blue eye crescent stand out.",
+  "sexing": "Males have longer, pointed dorsal and anal fins. Females have short rounded fins.",
+  "look": {
+   "primary": "#b8bfae",
+   "secondary": "#57c8f0",
+   "pattern": "translucent",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Lampeye, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/lampeye"
+   },
+   {
+    "title": "Poropanchax normani, Norman's lampeye, FishBase",
+    "url": "https://www.fishbase.se/summary/Poropanchax-normani.html"
+   },
+   {
+    "title": "Norman's lampeye, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Poropanchax_normani"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "blue-green-lampeye",
+  "name": "Blue-green Lampeye",
+  "scientific": "Procatopus aberrans",
+  "aliases": [
+   "bluegreen procatopus",
+   "bluegreen lampeye",
+   "Procatopus nototaenia"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-green-lampeye"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Shaded, flowing forest streams of Nigeria and western Cameroon",
+  "sizeCm": 5.5,
+  "bodyShape": "deep",
+  "minTankL": 90,
+  "minTankLengthCm": 80,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   4,
+   15
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more of both sexes; males colour up only when females and rivals are present.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "white mosquito larvae",
+   "daphnia",
+   "baby brine shrimp",
+   "bloodworm",
+   "fine granules"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "high-oxygen",
+   "jumper",
+   "needs-cover",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   10,
+   22
+  ],
+  "compatibility": "African tetras, kribensis and small plecos that like moving water suit it, though a species tank is safer for new imports. Large or rough fish keep it from feeding.",
+  "care": "Unlike most killifish it needs current and high oxygen, so add a small circulation pump. It has almost no tolerance for ammonia, nitrite or rising nitrate, and dies quickly in a neglected or immature tank.",
+  "sexing": "Males shine blue-green with coloured fins and a white-tipped upper tail lobe. Females are grey and transparent.",
+  "look": {
+   "primary": "#6fc2c0",
+   "secondary": "#d9727a",
+   "pattern": "plain",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Blue-green Lampeye, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/blue-green-lampeye-"
+   },
+   {
+    "title": "Procatopus aberrans, Bluegreen lampeye, FishBase",
+    "url": "https://www.fishbase.se/summary/Procatopus-aberrans.html"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "banded-lampeye",
+  "name": "Banded Lampeye",
+  "scientific": "Aplocheilichthys spilauchen",
+  "aliases": [
+   "brackish lampeye",
+   "spilauchen lampeye"
+  ],
+  "varieties": [],
+  "covers": [
+   "banded-lampeye"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Mangroves, lagoons and river mouths from Senegal to Angola",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 90,
+  "minTankLengthCm": 80,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   12,
+   30
+  ],
+  "minGroup": 8,
+  "groupNote": "Shoal of eight or more. Keep extra females to dilute the attention of males.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "mosquito larvae",
+   "brine shrimp",
+   "daphnia",
+   "chopped bloodworm",
+   "small floating pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "brackish",
+   "hard-water",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   2,
+   5
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "Match it with other small brackish fish such as bumblebee gobies and orange chromides of modest size. Soft-water tetras and rasboras cannot share its water.",
+  "care": "It lives in estuaries and only rarely enters pure fresh water, so plan a lightly brackish tank from the start. Other lampeyes sold beside it are freshwater fish; check for the barred rear half before buying.",
+  "sexing": "Males have 10 to 15 grey-silver bars toward the tail and yellow-orange fins. Females are translucent silver without bars.",
+  "look": {
+   "primary": "#c3c9b8",
+   "secondary": "#6f8fa3",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Aplocheilichthys spilauchen, Banded lampeye, FishBase",
+    "url": "https://www.fishbase.se/summary/Aplocheilichthys-spilauchen.html"
+   },
+   {
+    "title": "Banded lampeye, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aplocheilichthys_spilauchen"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "jamaican-killifish",
+  "name": "Jamaican Killifish",
+  "scientific": "Cubanichthys pengelleyi",
+  "aliases": [
+   "Chriopeoides pengelleyi",
+   "Pengelley killifish"
+  ],
+  "varieties": [],
+  "covers": [
+   "jamaican-killifish"
+  ],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Clear limestone springs of Manchester, St. Elizabeth and Westmoreland, Jamaica",
+  "sizeCm": 6,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   24,
+   26
+  ],
+  "ph": [
+   7.3,
+   8.2
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "minGroup": 6,
+  "groupNote": "Mixed group of six. Males posture but rarely do damage where plants are dense.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live daphnia",
+   "mosquito larvae",
+   "baby brine shrimp",
+   "cyclops",
+   "small snails"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "species-only",
+   "hard-water",
+   "fine-sand",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "Keep it by itself. It is mild and slow to accept food, and an endangered species is better used for breeding than for a mixed tank.",
+  "care": "Copy a limestone spring: soft sand, shade from floating plants, hard clear water and very low nitrate. Many never take dry food, so have live or frozen supplies ready. Buy captive-bred fish only.",
+  "sexing": "Males are larger with stronger colour and a dark side stripe. Females are paler and slightly smaller.",
+  "look": {
+   "primary": "#c4ab6d",
+   "secondary": "#4c5d86",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Jamaican Killifish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/jamaican-killifish-"
+   },
+   {
+    "title": "Cubanichthys pengelleyi, Jamaican killifish, FishBase",
+    "url": "https://www.fishbase.se/summary/Cubanichthys-pengelleyi.html"
+   },
+   {
+    "title": "Jamaican killifish, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cubanichthys_pengelleyi"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "bluefin-killifish",
+  "name": "Bluefin Killifish",
+  "scientific": "Lucania goodei",
+  "aliases": [
+   "bluefin topminnow",
+   "Florida blue dace"
+  ],
+  "varieties": [
+   "Blue-finned",
+   "Red-finned",
+   "Yellow-finned"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Springs, ponds and slow streams of Florida and the adjoining coastal plain, USA",
+  "sizeCm": 4.5,
+  "bodyShape": "slender",
+  "minTankL": 54,
+  "minTankLengthCm": 60,
+  "tempC": [
+   16,
+   24
+  ],
+  "ph": [
+   6.8,
+   8
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "minGroup": 6,
+  "groupNote": "Two males with four or more females, so males have someone to display to.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "daphnia",
+   "baby brine shrimp",
+   "cyclops",
+   "micro pellets",
+   "algae film"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "needs-cover",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   1,
+   2
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Makes a good native planted tank with least killifish, or lives with white cloud minnows in an unheated room. Avoid mosquitofish, which come mixed in with wild collections and nip it to pieces.",
+  "care": "It swims well below the surface among plants and prefers room temperature to tropical heat. Dense hornwort or moss gives it spawning sites and keeps males in colour.",
+  "sexing": "Males have bright blue, yellow or red dorsal and anal fins edged in black. Females have clear fins.",
+  "look": {
+   "primary": "#b7a77a",
+   "secondary": "#3f8fe0",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Lucania goodei, Bluefin killifish, FishBase",
+    "url": "https://www.fishbase.se/summary/Lucania-goodei.html"
+   },
+   {
+    "title": "Bluefin killifish, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lucania_goodei"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "golden-topminnow",
+  "name": "Golden Topminnow",
+  "scientific": "Fundulus chrysotus",
+  "aliases": [
+   "golden ear killifish",
+   "goldear topminnow"
+  ],
+  "varieties": [
+   "Melanistic"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Weedy swamps and backwaters of the southeastern USA, from South Carolina to Texas",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6.8,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 4,
+  "groupNote": "One male with three females, or several males in a tank over 100 cm with floating plants.",
+  "levels": [
+   "top"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "small insects",
+   "bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "floating pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "jumper",
+   "predator",
+   "cool-water",
+   "shrimp-eater",
+   "conspecific-aggression",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   2,
+   3
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Holds its own with flagfish, sailfin mollies and mid-sized danios. It will pick off fry, least killifish and dwarf shrimp.",
+  "care": "An adaptable native that needs no heater in most homes, only a lid and surface plants. Eggs are placed singly on plant roots over many weeks in spring and summer.",
+  "sexing": "Males show red and gold dots on the rear half and reddish fins. Females are plainer olive with pale gold flecks.",
+  "look": {
+   "primary": "#9aa35e",
+   "secondary": "#c9472e",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fundulus chrysotus, Golden topminnow, FishBase",
+    "url": "https://www.fishbase.se/summary/Fundulus-chrysotus.html"
+   },
+   {
+    "title": "Golden topminnow, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Golden_topminnow"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "tanganyika-killifish",
+  "name": "Tanganyika Killifish",
+  "scientific": "Lamprichthys tanganicanus",
+  "aliases": [
+   "Tanganyikan killifish",
+   "Tanganyika pearl killifish",
+   "lamprichthys"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "killifish",
+  "origin": "Rocky shores and open water of Lake Tanganyika, East Africa",
+  "sizeCm": 12,
+  "bodyShape": "slender",
+  "minTankL": 300,
+  "minTankLengthCm": 150,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   8,
+   9
+  ],
+  "gh": [
+   12,
+   25
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight or more with at least two females per male, bought young and grown on together.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 5,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "enriched brine shrimp",
+   "mysis",
+   "white mosquito larvae",
+   "bloodworm",
+   "fine granules"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "hard-water",
+   "high-oxygen",
+   "jumper",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Choose calm lake companions such as Cyprichromis or Paracyprichromis. Tropheus, large Neolamprologus and other pushy cichlids stress it to death.",
+  "care": "Handle it as little as possible, as it damages easily in nets and bags. It needs a long, well-aerated tank with rock crevices for eggs and new water matched closely in pH, hardness and temperature.",
+  "sexing": "Males are larger with rows of electric blue spots and yellowish fins. Females are smaller and silvery.",
+  "look": {
+   "primary": "#9fb3bd",
+   "secondary": "#3fa8ee",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Tanganyikan Killifish, Fishkeeper (Maidenhead Aquatics)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/tanganyikan-killifish"
+   },
+   {
+    "title": "Lamprichthys tanganicanus, Tanganyika killifish, FishBase",
+    "url": "https://www.fishbase.se/summary/Lamprichthys-tanganicanus.html"
+   },
+   {
+    "title": "Tanganyika killifish, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lamprichthys_tanganicanus"
+   }
+  ],
+  "confidence": "medium"
+ }
+]

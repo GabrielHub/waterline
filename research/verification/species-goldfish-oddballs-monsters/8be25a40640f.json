@@ -1,0 +1,187 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "gilled-african-lungfish",
+  "spotted-african-lungfish",
+  "south-american-lungfish",
+  "australian-lungfish",
+  "fire-eel",
+  "tire-track-eel",
+  "zig-zag-eel",
+  "peacock-eel",
+  "lesser-spiny-eel",
+  "barred-spiny-eel",
+  "half-banded-spiny-eel",
+  "tanganyikan-spiny-eel"
+ ],
+ "hashes": {
+  "gilled-african-lungfish": "9fcabb1986ba",
+  "spotted-african-lungfish": "7fcdf3b0fd1e",
+  "south-american-lungfish": "c06911869699",
+  "australian-lungfish": "d0c347de5ee9",
+  "fire-eel": "d56dc93a2cdf",
+  "tire-track-eel": "89f5d2b59349",
+  "zig-zag-eel": "29914762763b",
+  "peacock-eel": "51c8c5ba4ba9",
+  "lesser-spiny-eel": "6e53e5352ede",
+  "barred-spiny-eel": "a38c07ab9e92",
+  "half-banded-spiny-eel": "446477eb261b",
+  "tanganyikan-spiny-eel": "b66c97e39a26"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "gilled-african-lungfish",
+  "spotted-african-lungfish",
+  "south-american-lungfish",
+  "australian-lungfish",
+  "fire-eel",
+  "tire-track-eel",
+  "zig-zag-eel",
+  "peacock-eel",
+  "lesser-spiny-eel",
+  "barred-spiny-eel",
+  "half-banded-spiny-eel",
+  "tanganyikan-spiny-eel"
+ ],
+ "corrections": [
+  {
+   "id": "south-american-lungfish",
+   "path": "compatibility",
+   "current": "\"The one lungfish with a record of living in company, with large thorny catfish, silver arowana, bichirs and big characins. Bottom dwellers smaller than itself are at risk.\"",
+   "proposed": "\"It can live with large thorny catfish, silver arowana, bichirs and big characins. Bottom dwellers smaller than itself are at risk.\"",
+   "reason": "Australian lungfish have also been documented living with other fish in captivity.",
+   "sourceUrl": "https://mrccc.org.au/wp-content/uploads/2018/06/CODLINE-No29-2018-colour.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "south-american-lungfish",
+   "path": "flags",
+   "current": "[\"air-breather\",\"escape-artist\",\"snail-eater\",\"shrimp-eater\",\"digger\",\"predator\",\"wild-caught\",\"not-recommended\"]",
+   "proposed": "[\"air-breather\",\"escape-artist\",\"snail-eater\",\"shrimp-eater\",\"digger\",\"predator\",\"wild-caught\",\"not-recommended\",\"nocturnal\"]",
+   "reason": "The species has documented nocturnal feeding habits.",
+   "sourceUrl": "https://pdfs.semanticscholar.org/5bf7/e549661cfda6725fba1720473b040ca5ab27.pdf#page=2",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "australian-lungfish",
+   "path": "flags",
+   "current": "[\"air-breather\",\"snail-eater\",\"shrimp-eater\",\"plant-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "proposed": "[\"air-breather\",\"snail-eater\",\"shrimp-eater\",\"plant-eater\",\"not-recommended\",\"invasive-regulated\",\"nocturnal\",\"predator\",\"escape-artist\"]",
+   "reason": "Australia's national recovery plan confirms nocturnal feeding and predation on small fish. Seriously Fish also warns that this species escapes through unsecured covers.",
+   "sourceUrl": "https://www.legislation.gov.au/F2026L00704/asmade/2026-06-09/text/original/pdf#page=27",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fire-eel",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Georgia Aquarium, Practical Fishkeeping and Seriously Fish describe an omnivorous diet including plant material, although meaty foods are preferred in captivity.",
+   "sourceUrl": "https://www.georgiaaquarium.org/animal/fire-eel/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fire-eel",
+   "path": "compatibility",
+   "current": "\"Calm with medium and large fish such as severums, bala sharks, angelfish and synodontis. Fish slimmer than about 6 cm vanish at night, and nipping barbs or big cichlids damage its skin.\"",
+   "proposed": "\"Calm with medium and large fish such as severums, bala sharks, angelfish and synodontis. Fish small enough to swallow are at risk at night, and nipping barbs or big cichlids can damage its skin.\"",
+   "reason": "Prey size depends on the eel's mouth and the other fish's shape. A fixed 6 cm cutoff is unreliable.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-do-i-keep-a-fire-eel-in-the-aquarium/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "peacock-eel",
+   "path": "flags",
+   "current": "[\"nocturnal\",\"burrower\",\"fine-sand\",\"escape-artist\",\"medication-sensitive\",\"needs-cover\",\"shrimp-eater\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"nocturnal\",\"burrower\",\"fine-sand\",\"escape-artist\",\"medication-sensitive\",\"needs-cover\",\"shrimp-eater\",\"slow-eater\",\"wild-caught\",\"predator\"]",
+   "reason": "Adult peacock eels prey on small fish, including neon tetras, as well as fry and shrimp.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/mission-impossible-the-search-for-the-community-tank-oddball",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lesser-spiny-eel",
+   "path": "flags",
+   "current": "[\"nocturnal\",\"burrower\",\"fine-sand\",\"escape-artist\",\"medication-sensitive\",\"needs-cover\",\"shrimp-eater\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"nocturnal\",\"burrower\",\"fine-sand\",\"escape-artist\",\"medication-sensitive\",\"needs-cover\",\"shrimp-eater\",\"slow-eater\",\"wild-caught\",\"predator\"]",
+   "reason": "Lesser spiny eels hunt and consume small fish as adults.",
+   "sourceUrl": "https://fishprofiles.com/profiles/freshwater/OthersFW/Macrognathus_aculeatus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lesser-spiny-eel",
+   "path": "compatibility",
+   "current": "\"Mixes with medium, even-tempered fish such as larger gouramis, rasboras and corydoras. Keep it apart from fish below 4 cm and from pushy bottom feeders like clown loaches.\"",
+   "proposed": "\"Mixes with medium, even-tempered fish such as larger gouramis, rasboras and corydoras. Keep it apart from fish small enough to swallow and from pushy bottom feeders like clown loaches.\"",
+   "reason": "Adults can eat fish larger than 4 cm. One species profile recommends companions over 7.5 cm, and others advise choosing fish too large to swallow.",
+   "sourceUrl": "https://www.aquaticcommunity.com/fish/lesserspinyeel.php",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "half-banded-spiny-eel",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Aquarium spawning, hatching and successful fry rearing have been documented. AquaInfo independently reports several breeding cases.",
+   "sourceUrl": "https://spinyeels.org/2026/09/14/macrognathus-circumcinctus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tanganyikan-spiny-eel",
+   "path": "aliases",
+   "current": "[\"Moore's spiny eel\",\"Mastacembelus ellipsifer\",\"Mastacembelus plagiostomus\",\"Aethiomastacembelus moorii\"]",
+   "proposed": "[\"Moore's spiny eel\",\"Afromastacembelus moorii\",\"Caecomastacembelus moorii\",\"Aethiomastacembelus moori\"]",
+   "reason": "M. ellipsifer and M. plagiostomus are distinct species. The FishBase-derived synonym list also spells the historical Aethiomastacembelus combination with one final i.",
+   "sourceUrl": "https://fish-commercial-names.ec.europa.eu/fish-names/species/mastacembelus-moorii_en",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "gilled-african-lungfish",
+   "note": "Species-specific feeding, longevity and captive husbandry evidence is sparse. Much published advice extrapolates from other African lungfish."
+  },
+  {
+   "id": "spotted-african-lungfish",
+   "note": "The diet is supported, but I could not verify that this is usually the easiest African lungfish to feed."
+  },
+  {
+   "id": "south-american-lungfish",
+   "note": "Longevity estimates conflict. Animal Diversity Web reports about eight years on average, while Seriously Fish reports over 20 years. I could not establish 40 years."
+  },
+  {
+   "id": "australian-lungfish",
+   "note": "Sources disagree about keeping pairs. Successful public aquarium housing does not establish reliable pair compatibility in private tanks."
+  },
+  {
+   "id": "tire-track-eel",
+   "note": "Sources disagree about aggression toward its own species. Keeping one is a reasonable precaution."
+  },
+  {
+   "id": "peacock-eel",
+   "note": "Group keeping is supported, but I found no reliable evidence that pairs specifically tend to squabble."
+  },
+  {
+   "id": "barred-spiny-eel",
+   "note": "Published wild longevity estimates are around five years. Reliable captive lifespan data are limited."
+  },
+  {
+   "id": "half-banded-spiny-eel",
+   "note": "Group advice varies. Some keepers report successful groups, while a breeder reports aggression and better results with single fish or compatible pairs."
+  },
+  {
+   "id": "tanganyikan-spiny-eel",
+   "note": "Captive lifespan and reliable visual sexing remain poorly documented for M. moorii specifically."
+  }
+ ]
+}

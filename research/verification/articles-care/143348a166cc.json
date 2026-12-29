@@ -1,0 +1,102 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "choosing-your-first-tank",
+  "choosing-tank-size",
+  "stocking-order"
+ ],
+ "hashes": {
+  "choosing-your-first-tank": "478c16b9dbd6",
+  "choosing-tank-size": "a10a8b4faf44",
+  "stocking-order": "3bb4a28e06d5"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "choosing-your-first-tank",
+  "choosing-tank-size",
+  "stocking-order"
+ ],
+ "corrections": [
+  {
+   "id": "choosing-your-first-tank",
+   "path": "keyFacts.2.value",
+   "current": "\"Ammonia and nitrite both read 0 for several days\"",
+   "proposed": "\"Ammonia and nitrite both reach 0 within 24 hours of a 2 mg/L ammonia dose\"",
+   "reason": "An uncycled tank without an ammonia source can also give consecutive zero readings. The test dose confirms that the filter can process waste.",
+   "sourceUrl": "https://injaf.org/articles-guides/beginners-guides/the-nitrogen-cycle-and-the-fishless-cycle-getting-your-aquarium-ready-for-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "choosing-your-first-tank",
+   "path": "sections.1.body",
+   "current": "\"Spend on the parts that keep animals alive and save on decoration.\\n- A rectangular tank with a lid. Wide, shallow shapes exchange more oxygen than tall columns.\\n- A filter rated for your real water volume or a size above, with sponge or ceramic media you can rinse and reuse.\\n- A heater with a thermostat for tropical species, plus a separate thermometer. Heaters can stick on or off, and the thermometer is how you find out.\\n- Water conditioner that treats both chlorine and chloramine.\\n- A liquid test kit for ammonia, nitrite, nitrate and pH, with hardness if you can.\\n- A gravel cleaner, a bucket used only for the aquarium, and a timer for the light.\\n\\nBowls, jars and novelty tanks are not a cheap way to start. They have no room for a working filter, little surface for oxygen, and their temperature follows the room.\"",
+   "proposed": "\"Spend on the parts that keep animals alive and save on decoration.\\n- A rectangular tank with a lid. Wide, shallow shapes exchange more oxygen than tall columns.\\n- A filter rated for your real water volume or a size above, with sponge or ceramic media you can rinse and reuse.\\n- A heater with a thermostat for tropical species, plus a separate thermometer. Heaters can stick on or off, and the thermometer is how you find out.\\n- Water conditioner that treats both chlorine and chloramine.\\n- A liquid test kit for ammonia, nitrite, nitrate and pH, with hardness if you can.\\n- A gravel cleaner, a bucket used only for the aquarium, and a timer for the light.\\n\\nBowls, jars and novelty tanks are not a cheap way to start. Many small ones have little room for a working filter, little surface for oxygen, and temperatures that follow the room.\"",
+   "reason": "Some bowl-shaped aquariums have integrated biological and mechanical filtration and aeration. The blanket claim that none can accommodate a working filter is incorrect.",
+   "sourceUrl": "https://us.biorb.com/products/72005",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "choosing-your-first-tank",
+   "path": "sections.2.body",
+   "current": "\"Water weighs one kilogram per litre before you add glass, sand and stone, so plan for at least 1.2 kg per litre in total. A 60 litre tank is a two-person problem at about 75 kg. A 200 litre tank is well over 240 kg and needs a purpose-built stand on a floor you trust, ideally against a load-bearing wall and across the joists. If you are unsure about an upper floor, ask someone qualified.\\n\\nKeep the tank out of direct sun and away from radiators, draughty doors and kitchens. Sun drives algae and overheating. Aerosol sprays and smoke can dissolve into the water.\\n\\nLeave room behind for the filter pipes and enough height above the lid to get your arm in. Make sure there is a socket nearby, and let every cable hang in a loop below the socket so drips fall to the floor. Check the stand with a spirit level before filling, because you cannot correct it afterwards.\"",
+   "proposed": "\"Water weighs one kilogram per litre before you add glass, sand and stone, so plan for at least 1.2 kg per litre in total. A filled 60 litre tank weighs about 75 kg. Never lift or move a tank with water or gravel in it. A 200 litre tank can weigh over 240 kg and needs a purpose-built stand on a floor you trust, ideally against a load-bearing wall and across the joists. If you are unsure about an upper floor, ask someone qualified.\\n\\nKeep the tank out of direct sun and away from radiators, draughty doors and kitchens. Sun drives algae and overheating. Aerosol sprays and smoke can dissolve into the water.\\n\\nLeave room behind for the filter pipes and enough height above the lid to get your arm in. Make sure there is a socket nearby, and let every cable hang in a loop below the socket so drips fall to the floor. Check the stand with a spirit level before filling, because you cannot correct it afterwards.\"",
+   "reason": "Calling a filled aquarium a two-person problem suggests it can be carried with help. Aqueon explicitly warns against lifting any aquarium containing water or gravel because the glass or seals can fail.",
+   "sourceUrl": "https://www.aqueon.com/articles/how-to-move-an-aquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "choosing-tank-size",
+   "path": "sections.0.body",
+   "current": "\"The same mistake does less damage in more water. A dead fish hidden behind a rock, a double feeding or a missed water change raises ammonia twice as much in 50 litres as it does in 100. Temperature behaves the same way. A small tank follows the room through the day, while a large one drifts slowly.\\n\\nLarger tanks also give fish somewhere to go. Most trouble between tank mates is about space, and a chased fish in a long tank can leave the area.\\n\\nThere is a ceiling to this. Water changes scale with volume, and 25 percent of 400 litres is 100 litres every week. Heating, lighting and floor loading rise too. For most first-time keepers the comfortable range is 60 to 200 litres. That is big enough to be stable and small enough to maintain with a hose or a couple of buckets.\"",
+   "proposed": "\"The same mistake does less damage in more water. The same amount of ammonia gives twice the concentration in 50 litres as in 100 before the filter processes it. A missed water change usually lets nitrate build up in a cycled tank. Temperature also changes more slowly in a large tank. A small tank follows the room through the day, while a large one drifts slowly.\\n\\nLarger tanks also give fish somewhere to go. Most trouble between tank mates is about space, and a chased fish in a long tank can leave the area.\\n\\nThere is a ceiling to this. Water changes scale with volume, and 25 percent of 400 litres is 100 litres every week. Heating, lighting and floor loading rise too. For most first-time keepers the comfortable range is 60 to 200 litres. That is big enough to be stable and small enough to maintain with a hose or a couple of buckets.\"",
+   "reason": "The twofold dilution calculation requires an equal amount of unprocessed ammonia. A functioning biofilter converts ammonia to nitrate, so missing a water change does not predictably cause an ammonia rise.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/nitrogen-cycle",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "stocking-order",
+   "path": "keyFacts.0.value",
+   "current": "\"Ammonia 0 and nitrite 0 for several days\"",
+   "proposed": "\"Ammonia and nitrite both reach 0 within 24 hours of a 2 mg/L ammonia dose\"",
+   "reason": "Zero readings alone cannot distinguish an unused aquarium from a mature biofilter. Confirm that the aquarium processes an ammonia dose before stocking.",
+   "sourceUrl": "https://injaf.org/articles-guides/beginners-guides/the-nitrogen-cycle-and-the-fishless-cycle-getting-your-aquarium-ready-for-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "stocking-order",
+   "path": "sections.0.body",
+   "current": "\"Two separate things need time when you stock a tank.\\n\\nThe first is the filter. Its bacteria grow to match the waste they receive. When you add fish, the bacteria need days to catch up, and ammonia or nitrite can appear in between. Small batches keep that gap too small to hurt anything.\\n\\nThe second is territory. Fish that arrive first learn the tank and claim the best places. If the first arrival is a strong, territorial species, it may treat the whole aquarium as its own and attack everything that follows. If the peaceful fish are settled first, the late arrival has to fit in around them.\\n\\nA good order therefore goes from calm to assertive, and from hardy to delicate. Sensitive animals go in once the tank has aged, because very new tanks have unsteady water and little natural food.\"",
+   "proposed": "\"Two separate things need time when you stock a tank.\\n\\nThe first is the filter. Its bacteria grow to match the waste they receive. When you add fish, the bacteria need days to catch up, and ammonia or nitrite can appear in between. Small batches reduce the risk, but harmful spikes are still possible.\\n\\nThe second is territory. Fish that arrive first learn the tank and claim the best places. If the first arrival is a strong, territorial species, it may treat the whole aquarium as its own and attack everything that follows. If the peaceful fish are settled first, the late arrival has to fit in around them.\\n\\nA good order therefore goes from calm to assertive, and from hardy to delicate. Sensitive animals go in once the tank has aged, because very new tanks have unsteady water and little natural food.\"",
+   "reason": "Even a few additional fish can raise ammonia and nitrite. The filter's capacity and the animals' sensitivity determine whether the increase causes harm.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-stocking-densities/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "stocking-order",
+   "path": "sections.3.body",
+   "current": "\"Some tanks break the usual order.\\n- African lake cichlids are often added together as a large group of juveniles, so that no single fish holds the tank when the rest arrive.\\n- Bettas and other single feature fish can go in last, after a small shoal and snails have settled, so the betta is the newcomer.\\n- Angelfish that will live with small tetras should go in as juveniles after the tetras are adult. Even then, thin tetras such as neons may be eaten later.\\n- Shrimp should be added before small peaceful fish if you want a breeding colony, so numbers build up first.\\n- Snails can go in early, once ammonia and nitrite are zero, as long as you feed them. A new tank has little algae.\\n\\nNever use fish to start the cycle on purpose. If you already have fish in an uncycled tank, test daily and change water whenever ammonia or nitrite reaches 0.25 mg/L.\"",
+   "proposed": "\"Some tanks break the usual order.\\n- African lake cichlids are often added together as a large group of juveniles, so that no single fish holds the tank when the rest arrive.\\n- Bettas and other single feature fish can go in last, after a small shoal and snails have settled, so the betta is the newcomer.\\n- Angelfish that will live with small tetras should go in as juveniles after the tetras are adult. Even then, thin tetras such as neons may be eaten later.\\n- Shrimp should be added before small peaceful fish if you want a breeding colony, so numbers build up first.\\n- Snails can go in early, once ammonia and nitrite are zero, as long as you feed them. A new tank has little algae.\\n\\nNever use fish to start the cycle on purpose. If you already have fish in an uncycled tank, test daily and make a partial water change whenever ammonia or nitrite is detected. Use conditioned water and retest.\"",
+   "reason": "Waiting for 0.25 mg/L can expose sensitive fish to harmful nitrite concentrations. Ammonia toxicity also varies with pH and temperature, so a single threshold is unreliable.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/frequently-asked-questions-on-nitrite",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "choosing-your-first-tank",
+   "note": "I could not verify the claim that buying the tank before choosing the fish accounts for most first-tank failures."
+  },
+  {
+   "id": "choosing-tank-size",
+   "note": "Space is a documented cause of aggression, but I could not establish that it accounts for most tank-mate problems."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "file": "equipment",
+ "ids": [
+  "tank-rimless-nano",
+  "tank-rimless-mid",
+  "tank-rimless-large",
+  "tank-acrylic",
+  "tank-kit-nano",
+  "tank-kit-38-76",
+  "tank-kit-208",
+  "tank-set-473-stand",
+  "stand-38",
+  "stand-76-140",
+  "stand-150-340",
+  "stand-470-760",
+  "stand-rimless-cabinet",
+  "lid-hinged-glass"
+ ],
+ "hashes": {
+  "tank-rimless-nano": "e590661cbd9b",
+  "tank-rimless-mid": "904a249151eb",
+  "tank-rimless-large": "7339f46418db",
+  "tank-acrylic": "052a731505e0",
+  "tank-kit-nano": "bf5ce2e72efe",
+  "tank-kit-38-76": "8dbe444af19b",
+  "tank-kit-208": "ef12c94750c7",
+  "tank-set-473-stand": "47616a5bf970",
+  "stand-38": "3c7ad26637b6",
+  "stand-76-140": "d26ac7db43aa",
+  "stand-150-340": "c76273269fde",
+  "stand-470-760": "4fab6ccf6ebb",
+  "stand-rimless-cabinet": "43dee48072e2",
+  "lid-hinged-glass": "193b9d7ba70a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "tank-rimless-nano",
+  "tank-rimless-mid",
+  "tank-rimless-large",
+  "tank-acrylic",
+  "tank-kit-nano",
+  "tank-kit-38-76",
+  "tank-kit-208",
+  "tank-set-473-stand",
+  "stand-38",
+  "stand-76-140",
+  "stand-150-340",
+  "stand-470-760",
+  "stand-rimless-cabinet",
+  "lid-hinged-glass"
+ ],
+ "corrections": [
+  {
+   "id": "tank-rimless-mid",
+   "path": "sizing",
+   "current": "\"A 60 cm tank of about 76 L suits most first aquascapes. Shallow 90 cm models look good but hold only 45 to 79 L, so stock them by volume and length together.\"",
+   "proposed": "\"A 60 cm tank of about 76 L suits most first aquascapes. Narrow 90 cm models can hold about 45 to 81 L, so stock them by volume and length together.\"",
+   "reason": "UNS identifies its 45 L and 81 L models as long tanks. Its 90 cm shallow model holds 181.4 L.",
+   "sourceUrl": "https://ultumnaturesystems.com/wp-content/uploads/2018/05/UNS-Tank-Size-Chart-2024v4.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tank-kit-38-76",
+   "path": "maintenance",
+   "current": "\"Add a sponge to the filter so that you can discard cartridges without losing the bacteria. Change 25 percent of the water weekly.\"",
+   "proposed": "\"Run the new sponge alongside the old cartridge for 4 to 6 weeks before discarding it. Change 25 percent of the water weekly.\"",
+   "reason": "A new sponge needs time to develop beneficial bacteria. Removing established filter media immediately can cause ammonia or nitrite to rise.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-do-i-safely-cycle-this-larger-set-up/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tank-set-473-stand",
+   "path": "sizing",
+   "current": "\"The set holds about 635 kg of tank and water, plus the stand. Budget for two filters and two heaters of 150 to 200 W each.\"",
+   "proposed": "\"Allow about 635 kg for the filled and decorated tank, plus the stand. Budget for two filters and two heaters of 150 to 200 W each.\"",
+   "reason": "Aqueon's 635 kg estimate includes allowance for substrate and decorations. Its empty tank weighs about 80 kg, so tank and water alone weigh at most about 553 kg.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/set-up-guides/criticaldimensions2023.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "stand-38",
+   "path": "sizing",
+   "current": "\"It must carry at least 50 kg and match the tank footprint. Never use ordinary furniture for tanks above about 38 L unless its rated load is higher than the filled weight.\"",
+   "proposed": "\"Match the tank footprint and choose a stand rated above the full weight of the tank, water, gravel and decorations. A 38 L setup can weigh about 54 kg.\"",
+   "reason": "The cited Top Fin stand instructions warn that a decorated 38 L aquarium can weigh 54 kg. A stand rated for only 50 kg could be overloaded.",
+   "sourceUrl": "https://www.petsmart.com/fish/tanks-aquariums-and-nets/aquarium-stands/top-fin-aquarium-fish-tank-stand---10-gallon-5309115.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "stand-rimless-cabinet",
+   "path": "sizing",
+   "current": "\"The top should match the tank footprint and be flat to within about 1 to 2 mm. Use the foam mat supplied with the tank unless its maker says not to.\"",
+   "proposed": "\"The top must be flat and level and support the whole tank base evenly. Use the foam mat supplied with the tank unless its maker says not to.\"",
+   "reason": "Manufacturers require a flat, level installation with continuous support. A general allowance of 1 to 2 mm could permit unsupported areas that stress the glass.",
+   "sourceUrl": "https://www.coralvue.com/69-aquariums-sumps/37068-icecap-cube-aquarium-24gal?category=69",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "tank-set-473-stand",
+   "note": "The listed kits include LED lights, but I could not verify their combined 15 to 40 W power draw."
+  },
+  {
+   "id": "stand-470-760",
+   "note": "I could not confirm the 1,060 kg benchmark for a 757 L aquarium. The cited GDLF stand has a tabletop rating of about 998 kg."
+  }
+ ]
+}

@@ -1,0 +1,5664 @@
+[
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Micralestes interruptus"
+    ],
+    "varieties": [
+      "Albino Congo Tetra"
+    ],
+    "covers": [
+      "congo-tetra",
+      "albino-congo-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "long-fins",
+      "jumper",
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "congo-tetra",
+    "popular": true,
+    "name": "Congo Tetra",
+    "scientific": "Phenacogrammus interruptus",
+    "origin": "Lower and middle Congo River basin, DR Congo and Republic of the Congo",
+    "sizeCm": 9,
+    "bodyShape": "standard",
+    "minTankL": 200,
+    "minTankLengthCm": 120,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 or more with extra females. Small groups turn shy and the males stop displaying.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "small pellets",
+      "algae flake or wafers",
+      "frozen mosquito larvae",
+      "frozen brine shrimp",
+      "mysis"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      7,
+      19
+    ],
+    "compatibility": "Good with African red-eyed tetras, Synodontis catfish, kribensis and rainbowfish. Avoid tiger barbs, serpae tetras and Buenos Aires tetras, which shred the males' trailing fins. Dwarf shrimp and fry get eaten.",
+    "care": "Swimming length and clean water decide whether males grow full fins; stunted ragged fins usually mean high nitrate or a cramped tank. Shop juveniles look plain grey and take months to colour.",
+    "sexing": "Males are larger, with a long dorsal fin and ragged extensions from the centre of the tail. Females are smaller, plainer and have short fins.",
+    "look": {
+      "primary": "#7FA3B8",
+      "secondary": "#D9913A",
+      "pattern": "lateral-stripe",
+      "fins": "flowing"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Phenacogrammus interruptus",
+        "url": "https://www.seriouslyfish.com/species/phenacogrammus-interruptus"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Congo Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/congo-tetra-"
+      },
+      {
+        "title": "FishBase: Phenacogrammus interruptus",
+        "url": "https://fishbase.se/summary/10660"
+      },
+      {
+        "title": "Aquarium Source: Congo tetra care",
+        "url": "https://www.aquariumsource.com/congo-tetra/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Blue Diamond Congo Tetra",
+      "Blue Congo Tetra",
+      "Blue Diamond Characin",
+      "Hemigrammopetersius smykalai"
+    ],
+    "varieties": [],
+    "covers": [
+      "african-blue-diamond-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "jumper",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "confidence": "high",
+    "id": "african-blue-diamond-tetra",
+    "name": "African Blue Diamond Tetra",
+    "scientific": "Alestopetersius smykalai",
+    "origin": "Imo and lower Niger drainages, Nigeria",
+    "sizeCm": 7,
+    "bodyShape": "standard",
+    "minTankL": 130,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Buy 8 to 10 of both sexes. A second calm shoaling species helps settle this nervous fish.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake with some plant content",
+      "micropellets",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      13,
+      23
+    ],
+    "compatibility": "Peaceful but easily startled. Pair with yellow Congo tetras, kribensis or calm barbs of about 6 cm, and leave out fin nippers and boisterous cichlids.",
+    "care": "Nitrate build-up is the usual cause of losses, so change water often and wait until the tank is mature. Open water in the middle with floating plants overhead stops it from panicking.",
+    "sexing": "Males carry the blue back, longer white-edged fins and a red iris in breeding condition. Females have only slightly extended front dorsal rays.",
+    "look": {
+      "primary": "#5E86B5",
+      "secondary": "#1F2A3A",
+      "pattern": "two-tone",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Alestopetersius smykalai",
+        "url": "https://seriouslyfish.com/species/alestopetersius-smykalai"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): African Blue Diamond Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blue-diamond-tetra"
+      },
+      {
+        "title": "Aquarium Glaser: Alestopetersius smykalai",
+        "url": "https://www.aquariumglaser.de/en/fish-archives/alestopetersius_smykalai_en"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red Congo Tetra",
+      "Super Red Congo Tetra",
+      "Brichard's Congo Tetra",
+      "Alestopetersius nigropterus (misapplied)"
+    ],
+    "varieties": [],
+    "covers": [
+      "cherry-red-congo-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "long-fins",
+      "jumper",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "cherry-red-congo-tetra",
+    "name": "Cherry Red Congo Tetra",
+    "scientific": "Alestopetersius brichardi",
+    "origin": "Middle Congo and tributaries such as the Ruki, Busira and Tshuapa, DR Congo",
+    "sizeCm": 9,
+    "bodyShape": "standard",
+    "minTankL": 180,
+    "minTankLengthCm": 120,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 to 10 with several males. Rivals bring out the red in each other.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp",
+      "fruit flies",
+      "flake with plant content"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      20,
+      45
+    ],
+    "compatibility": "Suits other African characins, calm medium barbs, Synodontis and mild cichlids. Nippy tankmates ruin the males' extended tail rays, and small shrimp are food.",
+    "care": "Does not cope with a new or neglected tank; plan on 20 to 30% water changes every week. Insects and frozen foods keep the red strong.",
+    "sexing": "Males have extended dorsal, pelvic, anal and tail fins and flush red when courting. Females have a longer centre tail ray but short fins otherwise.",
+    "look": {
+      "primary": "#B4574A",
+      "secondary": "#E2A15C",
+      "pattern": "two-tone",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Alestopetersius brichardi",
+        "url": "https://www.seriouslyfish.com/species/alestopetersius-brichardi"
+      },
+      {
+        "title": "FishBase: Alestopetersius brichardi",
+        "url": "https://fishbase.se/summary/11105"
+      },
+      {
+        "title": "Wikipedia: Alestopetersius brichardi",
+        "url": "https://en.wikipedia.org/wiki/Alestopetersius_brichardi"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Phenacogrammus sp. Fantastique",
+      "Phenacogrammus deheyni"
+    ],
+    "varieties": [],
+    "covers": [
+      "fantastique-congo-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "long-fins",
+      "blackwater",
+      "wild-caught",
+      "jumper",
+      "needs-cover"
+    ],
+    "confidence": "low",
+    "id": "fantastique-congo-tetra",
+    "name": "Fantastique Congo Tetra",
+    "scientific": "Phenacogrammus sp. 'Fantastique' (probably P. deheyni)",
+    "origin": "Blackwater forest streams of the Likouala area, central Congo basin",
+    "sizeCm": 7,
+    "bodyShape": "standard",
+    "minTankL": 180,
+    "minTankLengthCm": 120,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Seen in groups of 30 to 50 in the wild. Keep at least 8.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "frozen mosquito larvae",
+      "daphnia",
+      "brine shrimp",
+      "small insects",
+      "flake"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      40,
+      60
+    ],
+    "compatibility": "Treat it like a more delicate Congo tetra: quiet African tetras, Synodontis and small Pelvicachromis are the best company. Keep it away from fin nippers and anything that rushes the food.",
+    "care": "Imports travel badly and stay prone to disease for weeks, so buy fish the shop has held and fed for a while. Collection sites are very soft and acidic at about pH 4.5 and 24 C.",
+    "sexing": "Males are orange-copper with reddish fins, two deep red tail spots and a black thread from the middle of the tail. Females are plain.",
+    "look": {
+      "primary": "#C47A3D",
+      "secondary": "#C23B2A",
+      "pattern": "two-tone",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Phenacogrammus sp. Fantastique",
+        "url": "https://www.aquariumglaser.de/en/fisharchive/phenacogrammus-sp-fantastique-2/"
+      },
+      {
+        "title": "The Wet Spot: Fantastique Congo Tetra",
+        "url": "https://wetspottropicalfish.com/?p=684409"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Lamp Eye Congo Tetra",
+      "Blue-eyed Congo Tetra",
+      "Hemigrammopetersius aurantiacus"
+    ],
+    "varieties": [
+      "Lefini River Golden Congo Tetra"
+    ],
+    "covers": [
+      "golden-congo-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "fin-nipper",
+      "jumper",
+      "wild-caught",
+      "conspecific-aggression"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "confidence": "medium",
+    "id": "golden-congo-tetra",
+    "name": "Golden Congo Tetra",
+    "scientific": "Phenacogrammus aurantiacus",
+    "origin": "Kouilou, Ogooue and middle Congo basins, Gabon and the Congos",
+    "sizeCm": 8,
+    "bodyShape": "standard",
+    "minTankL": 180,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 or more. Males spar hard when crowded, so give each some room.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "frozen mosquito larvae",
+      "brine shrimp",
+      "mysis",
+      "colour flake",
+      "granules"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      35,
+      50
+    ],
+    "compatibility": "Mixes with similar-sized African characins, West African dwarf cichlids and Synodontis. It may nip long-finned fish, so skip gouramis, guppies and male Congo tetras in full fin.",
+    "care": "Far less domesticated than the common Congo tetra, so it needs soft water and low nitrate from day one. Stock is wild-caught, fragile and costly; experienced keepers only.",
+    "sexing": "Males are larger and deeper, with a blue-green flank band edged in red and a concave front edge to the anal fin.",
+    "look": {
+      "primary": "#C9A24B",
+      "secondary": "#5FA3B0",
+      "pattern": "lateral-stripe",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Golden Congo Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/golden-congo-tetra"
+      },
+      {
+        "title": "Fishipedia: Phenacogrammus aurantiacus",
+        "url": "https://www.fishipedia.fr/fr/poissons/phenacogrammus-aurantiacus"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Long-finned Alestes",
+      "Brycinus longipinnis",
+      "Alestes longipinnis",
+      "Alestes chaperi"
+    ],
+    "varieties": [],
+    "covers": [
+      "african-long-finned-tetra",
+      "long-finned-alestes"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "long-fins",
+      "jumper",
+      "high-oxygen",
+      "wild-caught",
+      "shrimp-eater"
+    ],
+    "confidence": "medium",
+    "id": "african-long-finned-tetra",
+    "name": "African Long-finned Tetra",
+    "scientific": "Bryconalestes longipinnis",
+    "origin": "Coastal rivers of West and Central Africa, Gambia to the Congos",
+    "sizeCm": 13,
+    "bodyShape": "standard",
+    "swallowsCm": 3.5,
+    "minTankL": 250,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      4,
+      18
+    ],
+    "minGroup": 6,
+    "groupNote": "Six is the floor and 8 is better. This is a big, restless shoaler.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 5,
+    "foods": [
+      "flake",
+      "slow-sinking pellets",
+      "algae flake",
+      "frozen bloodworm",
+      "chopped prawn",
+      "chopped earthworm"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      14,
+      25
+    ],
+    "compatibility": "Belongs with Congo tetras, African red-eyed tetras, Synodontis, adult kribensis and mild eartheaters. Adults swallow neon-sized fish and shrimp, and slow feeders lose out at mealtimes.",
+    "care": "It is very sensitive to nitrate, so use a large filter and frequent water changes. New imports are fussy; start with live or frozen food.",
+    "sexing": "Mature males are larger, with a long trailing dorsal fin and a convex anal fin. Females have a short dorsal and a straight anal edge.",
+    "look": {
+      "primary": "#B9BFB4",
+      "secondary": "#1C1C1C",
+      "pattern": "lateral-stripe",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Bryconalestes longipinnis",
+        "url": "https://www.seriouslyfish.com/species/brycinus-longipinnis"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): African Long-finned Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/long-finned-alestes"
+      },
+      {
+        "title": "FishBase: Bryconalestes longipinnis",
+        "url": "https://fishbase.se/summary/5234"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Niger Tetra",
+      "Red-eyed Characin",
+      "African Red Eye Tetra",
+      "Large-scaled African Characin"
+    ],
+    "varieties": [],
+    "covers": [
+      "african-red-eyed-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "jumper",
+      "high-oxygen",
+      "shrimp-eater"
+    ],
+    "confidence": "high",
+    "id": "african-red-eyed-tetra",
+    "name": "African Red-eyed Tetra",
+    "scientific": "Arnoldichthys spilopterus",
+    "origin": "Ogun and lower Niger rivers, Nigeria",
+    "sizeCm": 10,
+    "bodyShape": "standard",
+    "minTankL": 200,
+    "minTankLengthCm": 120,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 to 10. Older fish shoal more loosely but still need company.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 5,
+    "foods": [
+      "flake",
+      "algae flake",
+      "slow-sinking pellets",
+      "frozen bloodworm",
+      "brine shrimp",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      5,
+      10
+    ],
+    "priceUsd": [
+      18,
+      25
+    ],
+    "compatibility": "Works with Congo tetras, small Synodontis and kribensis in a long tank. Too fast for timid fish and too large for neons or shrimp, and it may nip trailing fins.",
+    "care": "Give it a tank at least 120 cm long with a tight lid, because it swims hard and jumps well. Clean, oxygen-rich water at a steady temperature keeps the scale colours bright.",
+    "sexing": "Males have dark stripes in the anal fin and a slimmer build. Females are deeper bodied with a plain anal fin.",
+    "look": {
+      "primary": "#A8B88A",
+      "secondary": "#C8402E",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Arnoldichthys spilopterus",
+        "url": "https://www.seriouslyfish.com/species/arnoldichthys-spilopterus"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): African Red-eyed Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/african-red-eyed-tetra-"
+      },
+      {
+        "title": "Aqua-Fish.net: Red eyed characin",
+        "url": "https://en.aqua-fish.net/fish/red-eyed-characin"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Yellow-tailed Congo Tetra",
+      "Yellowtail Tetra",
+      "Yellow-finned Congo Tetra",
+      "Petersius caudalis"
+    ],
+    "varieties": [],
+    "covers": [],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "jumper",
+      "needs-cover",
+      "conspecific-aggression"
+    ],
+    "confidence": "medium",
+    "id": "yellow-congo-tetra",
+    "name": "Yellow Congo Tetra",
+    "scientific": "Alestopetersius caudalis",
+    "origin": "Lower Congo River up to the Lake Tumba outflow",
+    "sizeCm": 7,
+    "bodyShape": "standard",
+    "minTankL": 130,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more of both sexes. Colours fade in single-sex or tiny groups.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake with plant content",
+      "micropellets",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "A calm partner for emperor tetras, blue diamond tetras, Synodontis and small Pelvicachromis. Avoid nippy tetras and barbs, which go for the white fin tips.",
+    "care": "Males knock scales off each other in cramped tanks, so length and plant cover matter more than volume alone. Keep nitrate low with frequent water changes.",
+    "sexing": "Males have extended dorsal, pelvic, anal and tail fins with white tips. Females lack the extensions.",
+    "look": {
+      "primary": "#9FB3BE",
+      "secondary": "#E3C23C",
+      "pattern": "two-tone",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Alestopetersius caudalis",
+        "url": "https://seriouslyfish.com/species/alestopetersius-caudalis"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Yellow Congo Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/yellow-congo-tetra"
+      },
+      {
+        "title": "Coastal Pets: yellow-tailed Congo tetra",
+        "url": "https://coastalpets.co.za/products/tetra-yellow-tail-congo"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Moon Tetra",
+      "Red-back Congo Tetra"
+    ],
+    "varieties": [],
+    "covers": [],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "african-moon-tetra",
+    "name": "African Moon Tetra",
+    "scientific": "Bathyaethiops caudomaculatus",
+    "origin": "Congo basin, including Pool Malebo, Lake Tumba and the Sangha",
+    "sizeCm": 7,
+    "bodyShape": "deep",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      6,
+      7.3
+    ],
+    "gh": [
+      4,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 or more in a roomy tank; it looks washed out in twos and threes.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "small pellets",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      8,
+      25
+    ],
+    "compatibility": "Fits a Congo tank with other African tetras and small West African dwarf cichlids. Leave out large or pushy fish. The similar Breuseghem's tetra sold under the same name can nip.",
+    "care": "Fresh imports are delicate, so buy fish that have been quarantined for at least a week and are feeding. Soft water, bogwood and shade bring out the pale moon mark ahead of the tail spot.",
+    "sexing": "Females are rounder and fuller; males are slimmer.",
+    "look": {
+      "primary": "#C5CBC6",
+      "secondary": "#1B1B1D",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Bathyaethiops caudomaculatus",
+        "url": "https://fishbase.se/summary/SpeciesSummary.php?id=11115"
+      },
+      {
+        "title": "Aqua-Fish.net: African moon tetra",
+        "url": "https://en.aqua-fish.net/fish/african-moon-tetra"
+      },
+      {
+        "title": "Practical Fishkeeping: Breuseghem's tetra",
+        "url": "https://www.practicalfishkeeping.co.uk/features/breuseghems-tetra-bathyaethiops-breuseghemi/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Jellybean Tetra",
+      "Sierra Leone Dwarf Characin",
+      "Roloff's Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "jelly-bean-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "jumper"
+    ],
+    "confidence": "high",
+    "id": "jelly-bean-tetra",
+    "name": "Jelly Bean Tetra",
+    "scientific": "Ladigesia roloffi",
+    "origin": "Forest streams of Sierra Leone, with one record from Liberia",
+    "sizeCm": 3.5,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "At least 8 to 10. Fewer than that and it hides.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "foods": [
+      "baby brine shrimp",
+      "daphnia",
+      "moina",
+      "micropellets",
+      "crushed flake"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      9,
+      12
+    ],
+    "compatibility": "House it with clown killifish, small pencilfish, pygmy corydoras or adult dwarf shrimp. Anything large enough to swallow a 3 cm fish, or quick enough to beat it to the food, is a poor match.",
+    "care": "Feed small live or frozen food every day, since it does poorly on flake alone. The species is Endangered in the wild, so choose tank-bred fish and try breeding them.",
+    "sexing": "Males have slightly longer front rays in the anal fin. Females look rounder when carrying eggs.",
+    "look": {
+      "primary": "#D9A84E",
+      "secondary": "#C8432B",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Ladigesia roloffi",
+        "url": "https://www.seriouslyfish.com/species/ladigesia-roloffi"
+      },
+      {
+        "title": "The Wet Spot: Ladigesia roloffi",
+        "url": "https://www.wetspottropicalfish.com/product/ladigesia-roloffi/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Adonis Characin",
+      "Jellybean Tetra (FishBase name)",
+      "Lepidarchus adonis signifer"
+    ],
+    "varieties": [],
+    "covers": [],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "slow-eater"
+    ],
+    "confidence": "medium",
+    "id": "adonis-tetra",
+    "name": "Adonis Tetra",
+    "scientific": "Lepidarchus adonis",
+    "origin": "Small coastal rivers of Ghana, Cote d'Ivoire and Liberia",
+    "sizeCm": 2.2,
+    "bodyShape": "slender",
+    "minTankL": 45,
+    "minTankLengthCm": 45,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      5.8,
+      6.8
+    ],
+    "gh": [
+      1,
+      6
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more, because this 2 cm fish only relaxes in numbers.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 2,
+    "foods": [
+      "baby brine shrimp",
+      "moina",
+      "cyclops",
+      "microworms",
+      "powdered dry food"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      7,
+      12
+    ],
+    "compatibility": "Best alone or with clown killifish, jelly bean tetras and dwarf shrimp. Even ember tetras can outcompete it for food.",
+    "care": "Tiny live foods and gentle sponge filtration decide success. Keep the water soft and acidic; it is listed as Vulnerable in the wild, so ask for tank-bred stock.",
+    "sexing": "Males have strong brown spots, dark bars across the tail lobes and a rounded anal fin edge. Females are greyer with only small tail spots.",
+    "look": {
+      "primary": "#D8C9A6",
+      "secondary": "#4A2A22",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Lepidarchus adonis",
+        "url": "https://www.fishbase.se/summary/Lepidarchus-adonis"
+      },
+      {
+        "title": "Wikipedia: Adonis tetra",
+        "url": "https://en.wikipedia.org/wiki/Adonis_tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 4",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/4/"
+      },
+      {
+        "title": "Beaufortia 234: description of Lepidarchus adonis signifer",
+        "url": "https://repository.naturalis.nl/pub/505051/BEAU1970018234001.pdf"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Biting Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "arowana-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "carnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "predator",
+      "jumper",
+      "blackwater",
+      "wild-caught",
+      "shrimp-eater"
+    ],
+    "confidence": "medium",
+    "id": "arowana-tetra",
+    "name": "Arowana Tetra",
+    "scientific": "Gnathocharax steindachneri",
+    "origin": "Amazon and Orinoco basins, in quiet blackwater and clearwater streams",
+    "sizeCm": 6,
+    "bodyShape": "slender",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 6,
+    "groupNote": "Stays with its own kind near the surface. Six is a sensible start.",
+    "levels": [
+      "top"
+    ],
+    "activity": 3,
+    "foods": [
+      "frozen mosquito larvae",
+      "bloodworm",
+      "brine shrimp",
+      "fruit flies",
+      "floating flake"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      8,
+      14
+    ],
+    "compatibility": "Safe with cardinals and other tetras longer than about 2 cm, plus corydoras and small plecos below. It hunts fry, newborn livebearers and baby shrimp.",
+    "care": "Floating plants and a gap-free lid suit this surface hunter. Offer meaty foods at the top; most settle onto dry food quickly.",
+    "sexing": "No reliable outward difference is described. Females usually look fuller when mature.",
+    "look": {
+      "primary": "#C9CDC4",
+      "secondary": "#C27A3E",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Gnathocharax steindachneri",
+        "url": "https://www.aquariumglaser.de/en/fish-archives/gnathocharax-steindachneri/"
+      },
+      {
+        "title": "FishBase: Gnathocharax steindachneri",
+        "url": "https://www.fishbase.se/summary/26387"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 4",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/4/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Ornate Tetra",
+      "White-tipped Tetra",
+      "Bentos' Tetra",
+      "Hyphessobrycon bentosi"
+    ],
+    "varieties": [
+      "Bentosi White Fin Tetra"
+    ],
+    "covers": [
+      "bentosi-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "bentosi-tetra",
+    "name": "Bentosi Tetra",
+    "scientific": "Megalamphodus bentosi",
+    "origin": "Amazon side arms and forest lakes in Brazil and Peru",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.3
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Mixed group of 8 to 10. Males form a loose pecking order and display constantly.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "mosquito larvae",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Easily frightened, so pick quiet company: hatchetfish, pencilfish, corydoras, apistos and rams. Fast barbs and Buenos Aires tetras keep it in hiding.",
+    "care": "Add it only to a mature tank, since it reacts badly to organic waste. Dark sand, bogwood and dim light turn a pale pink fish into a red one.",
+    "sexing": "Males are redder, slimmer and have a taller dorsal fin. Females are deeper bodied with shorter white-tipped fins.",
+    "look": {
+      "primary": "#D98A7A",
+      "secondary": "#F2EFE9",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus bentosi",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-bentosi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Bentosi Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/bentosi-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Black Morpho Tetra",
+      "Black Morpho"
+    ],
+    "varieties": [],
+    "covers": [
+      "black-morpho-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "diet": "carnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "territorial",
+      "conspecific-aggression",
+      "long-fins",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught",
+      "fine-sand"
+    ],
+    "confidence": "high",
+    "id": "black-darter-tetra",
+    "notWith": ["corydoras"],
+    "name": "Black Darter Tetra",
+    "scientific": "Poecilocharax weitzmani",
+    "origin": "Upper Rio Negro, Orinoco and Solimoes blackwaters",
+    "sizeCm": 4.5,
+    "bodyShape": "slender",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      4.5,
+      6.5
+    ],
+    "gh": [
+      0,
+      5
+    ],
+    "minGroup": 3,
+    "groupNote": "Keep one male with two or more females, or allow about 30 x 30 cm of floor for each extra male.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "foods": [
+      "live baby brine shrimp",
+      "daphnia",
+      "grindal worms",
+      "frozen bloodworm",
+      "cyclops"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      7,
+      28
+    ],
+    "compatibility": "Best as the main fish, with hatchetfish, small pencilfish or Otocinclus above it. Leave out apistos, corydoras and other bottom dwellers that take its space or food.",
+    "care": "Rarely accepts dry food, so have live or frozen food ready every day and never buy one with a hollow belly. It needs very soft, acidic, leaf-littered water in a settled tank.",
+    "sexing": "Males are darker and larger, and some grow tall dorsal and anal fins. Females are paler with short fins.",
+    "look": {
+      "primary": "#2B2326",
+      "secondary": "#C89A5A",
+      "pattern": "mottled",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Poecilocharax weitzmani",
+        "url": "https://www.seriouslyfish.com/species/poecilocharax-weitzmani"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Black Morpho Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/black-morpho-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Aquatic Arts: Black Darter Tetra",
+        "url": "https://aquaticarts.com/products/black-darter-tetra-poecilocharax-weitzmani"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [],
+    "varieties": [
+      "Albino Black Neon",
+      "Brilliant / Diamond Black Neon",
+      "Long-fin Black Neon"
+    ],
+    "covers": [
+      "black-neon-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [],
+    "confidence": "high",
+    "id": "black-neon-tetra",
+    "popular": true,
+    "name": "Black Neon Tetra",
+    "scientific": "Hyphessobrycon herbertaxelrodi",
+    "origin": "Upper Rio Paraguay basin, Mato Grosso, Brazil",
+    "sizeCm": 4,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight is a good start and 12 gives proper shoaling.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen daphnia",
+      "bloodworm",
+      "mosquito larvae"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      3,
+      5
+    ],
+    "compatibility": "One of the easiest community tetras: corydoras, rasboras, honey gouramis, Otocinclus and dwarf cichlids all work. Adults are big enough to live beside calm angelfish, but small juveniles are not.",
+    "care": "Farmed fish adapt to most tap water if changes are gradual. Dark substrate and some shade make the white stripe and red eye stand out.",
+    "sexing": "Females are deeper bodied and a little larger; males are slim.",
+    "look": {
+      "primary": "#2E2F33",
+      "secondary": "#D8E6DC",
+      "pattern": "neon-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon herbertaxelrodi",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-herbertaxelrodi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Black Neon Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/black-neon-tetra"
+      },
+      {
+        "title": "Aquarium Source: Black neon tetra",
+        "url": "https://www.aquariumsource.com/black-neon-tetra/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Hyphessobrycon megalopterus"
+    ],
+    "varieties": [
+      "Long-fin Black Phantom Tetra"
+    ],
+    "covers": [
+      "black-phantom-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "black-phantom-tetra",
+    "notWith": ["serpae-tetra", "black-skirt-tetra"],
+    "popular": true,
+    "name": "Black Phantom Tetra",
+    "scientific": "Megalamphodus megalopterus",
+    "origin": "Upper Madeira, Guapore and upper Paraguay basins, Bolivia and Brazil",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.3
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep both sexes. Two or three males per group gives fin-flaring contests that rarely cause harm.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "daphnia",
+      "moina"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      6
+    ],
+    "compatibility": "Mixes well with rummy-nose tetras, pencilfish, corydoras, small plecos and apistos. Keep it away from serpae and black skirt tetras, which may go for the males' sail-like fins.",
+    "care": "Shade from floating plants and a dark floor bring males to full black. It dislikes heavy organic waste, so keep up weekly water changes.",
+    "sexing": "Males are smoky grey with large black fins. Females are plumper with red pelvic, anal and adipose fins.",
+    "look": {
+      "primary": "#6E6A70",
+      "secondary": "#17161A",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus megalopterus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-megalopterus"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Black Phantom Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/black-phantom-tetra-"
+      },
+      {
+        "title": "Aquarium Source: Black phantom tetra",
+        "url": "https://www.aquariumsource.com/black-phantom-tetra/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Black Widow Tetra",
+      "Butterfly Tetra",
+      "Black Tetra",
+      "Petticoat Tetra"
+    ],
+    "varieties": [
+      "GloFish Tetra",
+      "GloFish Long-fin Tetra",
+      "GloFish Starfire Red Tetra",
+      "Long-fin White Skirt Tetra",
+      "White Skirt Tetra",
+      "Long-fin Black Skirt Tetra"
+    ],
+    "covers": [
+      "black-skirt-tetra",
+      "glofish-tetra",
+      "glofish-long-fin-tetra",
+      "glofish-starfire-red-tetra",
+      "long-fin-white-skirt-tetra"
+    ],
+    "breeding": "easy",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "confidence": "high",
+    "id": "black-skirt-tetra",
+    "popular": true,
+    "name": "Black Skirt Tetra",
+    "scientific": "Gymnocorymbus ternetzi",
+    "origin": "Rio Paraguay and Guapore basins, Brazil, Bolivia and Argentina",
+    "sizeCm": 6,
+    "bodyShape": "deep",
+    "minTankL": 90,
+    "minTankLengthCm": 80,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      4,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 to 12. Groups under six pick at each other and at slow tankmates.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "granules",
+      "frozen bloodworm",
+      "daphnia",
+      "spirulina flake"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      3,
+      10
+    ],
+    "compatibility": "Fine with danios, platies, corydoras, bristlenose plecos and other sturdy tetras. Do not mix with bettas, angelfish, fancy guppies or gouramis, whose fins it nips.",
+    "care": "A bigger group cures most nipping. GloFish are genetically modified skirt tetras with the same needs, and keeping them is banned in the EU. Refuse dyed or injected fish.",
+    "sexing": "Females are larger and rounder. Males are slimmer with a narrower, more pointed dorsal fin and a broader front to the anal fin.",
+    "look": {
+      "primary": "#8C8F94",
+      "secondary": "#1E1E22",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Gymnocorymbus ternetzi",
+        "url": "https://www.seriouslyfish.com/species/gymnocorymbus-ternetzi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Black Widow Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/black-widow-tetra-black-skirt-tetra-"
+      },
+      {
+        "title": "Swedish Agency for Marine and Water Management: banned GM fish (Swedish)",
+        "url": "https://www.havochvatten.se/download/18.1d58828a15f50337fd4cf8c8/1708781710938/folder-forbjudna-gmo-fiskar.pdf"
+      },
+      {
+        "title": "Aquarium Source: Black skirt tetra",
+        "url": "https://www.aquariumsource.com/black-skirt-tetra/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Black-lined Tetra",
+      "Blackband Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "blackline-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "plant-eater"
+    ],
+    "confidence": "medium",
+    "id": "blackline-tetra",
+    "name": "Blackline Tetra",
+    "scientific": "Hyphessobrycon scholzei",
+    "origin": "Lower Amazon basin, Brazil",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 90,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Do best in a large shoal of 8 or more.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "spirulina flake",
+      "micropellets",
+      "daphnia",
+      "mosquito larvae"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "A sturdy dither fish for apistos, rams and other dwarf cichlids. It can swallow slim fish such as young neon tetras and any fry it finds.",
+    "care": "It grazes on fine-leaved stems, so plant with Anubias, Java fern or crypts and give it some vegetable food. Otherwise undemanding in clear, soft to medium water.",
+    "sexing": "Females are fuller in the body once mature.",
+    "look": {
+      "primary": "#C4C3AE",
+      "secondary": "#1A1A1A",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Blackline Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blackline-tetra"
+      },
+      {
+        "title": "Catalog of Fishes: Hyphessobrycon scholzei",
+        "url": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=29167"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red-Blue Peru Tetra",
+      "Hyphessobrycon sp. Red-Blue Peru",
+      "Imperial Blue Rainbow Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "bleeding-blue-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "bleeding-blue-tetra",
+    "name": "Bleeding Blue Tetra",
+    "scientific": "Hyphessobrycon margitae",
+    "origin": "Slow, tannin-stained rivers of Peru",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 75,
+    "tempC": [
+      24,
+      26
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Ten or more is ideal. Small groups squabble while they sort out space.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "flake",
+      "frozen daphnia",
+      "cyclops",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      10,
+      18
+    ],
+    "compatibility": "Keep with corydoras, small plecos, dwarf cichlids and other tetras of about 4 cm. Leave out larger fish that would chase it.",
+    "care": "Often looks dull in the shop and colours up after a few weeks in a planted tank with nitrate below 20 ppm. Get it used to bright lighting slowly.",
+    "sexing": "Males are more strongly coloured with redder fins. Females are fuller in the belly.",
+    "look": {
+      "primary": "#5C86B0",
+      "secondary": "#C93A35",
+      "pattern": "neon-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Red-Blue Peru Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/imperial-blue-rainbow-tetra-"
+      },
+      {
+        "title": "Quality Marine: Red-Blue Peru tetra",
+        "url": "https://www.qualitymarine.com/news/highly-underrated-fish-redblue-peru/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 4",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/4/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Hyphessobrycon erythrostigma",
+      "Hyphessobrycon rubrostigma",
+      "Cherry-spotted Tetra",
+      "Tetra Perez"
+    ],
+    "varieties": [],
+    "covers": [
+      "bleeding-heart-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "needs-cover",
+      "fin-nipper"
+    ],
+    "confidence": "high",
+    "id": "bleeding-heart-tetra",
+    "name": "Bleeding Heart Tetra",
+    "scientific": "Megalamphodus erythrostigma",
+    "origin": "Upper Amazon where Brazil, Peru and Colombia meet",
+    "sizeCm": 7,
+    "bodyShape": "deep",
+    "minTankL": 120,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Lone fish and trios turn nippy or hide.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "foods": [
+      "granules",
+      "flake with plant content",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      6
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Large enough for calm angelfish, eartheaters, corydoras and bristlenose plecos. Avoid guppies and bettas, whose trailing fins tempt it, and rough barbs that damage its own.",
+    "care": "Move it only into a mature tank and keep weekly water changes regular, because it handles waste and swings poorly. Bogwood and dense planting stop it hanging in a corner.",
+    "sexing": "Males grow a tall sickle-shaped dorsal fin and long anal fin. Females are rounder with short fins.",
+    "look": {
+      "primary": "#C99A8E",
+      "secondary": "#D2322D",
+      "pattern": "spots",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus erythrostigma",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-erythrostigma"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Bleeding Heart Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/bleeding-heart-tetra-"
+      },
+      {
+        "title": "Animal Diversity Web: Hyphessobrycon erythrostigma",
+        "url": "https://animaldiversity.org/accounts/Hyphessobrycon_erythrostigma/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Hyphessobrycon pyrrhonotus",
+      "Red-back Bleeding Heart Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "flameback-bleeding-heart-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "blackwater",
+      "wild-caught",
+      "needs-cover",
+      "conspecific-aggression"
+    ],
+    "confidence": "medium",
+    "id": "flameback-bleeding-heart-tetra",
+    "name": "Flameback Bleeding Heart Tetra",
+    "scientific": "Megalamphodus pyrrhonotus",
+    "origin": "Rio Erere and nearby Rio Negro tributaries, Brazil",
+    "sizeCm": 6,
+    "bodyShape": "deep",
+    "minTankL": 90,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10 of both sexes, with sight breaks for the males.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp",
+      "quality granules",
+      "small pieces of fruit"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      10,
+      18
+    ],
+    "compatibility": "Good with pencilfish, hatchetfish, corydoras and peaceful cichlids from soft water. Males can hassle similar deep-bodied tetras such as rosy and bentosi tetras.",
+    "care": "A softwater fish that needs a settled tank and weekly water changes. Some wild fish carry harmless-looking metallic gold scales, thought to be a reaction to parasites.",
+    "sexing": "Males have a tall dorsal and long pelvic and anal fins plus a stronger red wedge on the back. Females are rounder.",
+    "look": {
+      "primary": "#C58E80",
+      "secondary": "#D43A24",
+      "pattern": "spots",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon pyrrhonotus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-pyrrhonotus"
+      },
+      {
+        "title": "Predatory Fins: Flameback bleeding heart tetra",
+        "url": "https://www.predatoryfins.com/products/flameback-bleeding-heart-tetra-hyphessobrycon-pyrrhonotus"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red-finned Tetra",
+      "Aphyocharax rubropinnis",
+      "True Bloodfin"
+    ],
+    "varieties": [],
+    "covers": [
+      "bloodfin-tetra"
+    ],
+    "breeding": "easy",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper",
+      "jumper",
+      "cool-water"
+    ],
+    "confidence": "high",
+    "id": "bloodfin-tetra",
+    "popular": true,
+    "name": "Bloodfin Tetra",
+    "scientific": "Aphyocharax anisitsi",
+    "origin": "Parana River drainage, Brazil, Paraguay and Argentina",
+    "sizeCm": 5.5,
+    "bodyShape": "slender",
+    "minTankL": 75,
+    "minTankLengthCm": 75,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      3,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Six works, 8 to 10 cuts down on nipping.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 5,
+    "foods": [
+      "flake",
+      "granules",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      5,
+      10
+    ],
+    "priceUsd": [
+      3,
+      5
+    ],
+    "compatibility": "Pairs with zebra danios, corydoras, small plecos and short-finned tetras. Keep it away from bettas, guppies and other slow, long-finned fish.",
+    "care": "Tough enough for an unheated tank in a warm room, down to about 18 C. Fit a tight lid, because it is a strong jumper.",
+    "sexing": "Males are slimmer and carry tiny hooks on the anal fin that catch in nets. Females are fuller.",
+    "look": {
+      "primary": "#A9BDC0",
+      "secondary": "#C6262B",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Aphyocharax anisitsi",
+        "url": "https://www.seriouslyfish.com/species/aphyocharax-anisitsi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Bloodfin Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/bloodfin-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 4",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/4/"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Translucent Bloodfin",
+      "Glass Bloodfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "glass-bloodfin-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper"
+    ],
+    "confidence": "high",
+    "id": "glass-bloodfin-tetra",
+    "name": "Glass Bloodfin Tetra",
+    "scientific": "Prionobrama filigera",
+    "origin": "Amazon drainage in Ecuador, Colombia, Peru, Bolivia and Brazil",
+    "sizeCm": 6,
+    "bodyShape": "slender",
+    "minTankL": 90,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more spreads out squabbles between rivals.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "daphnia",
+      "cyclops",
+      "frozen bloodworm",
+      "micropellets",
+      "flake"
+    ],
+    "lifespanYears": [
+      5,
+      10
+    ],
+    "priceUsd": [
+      4,
+      6
+    ],
+    "compatibility": "Milder than the common bloodfin and fine with corydoras, rams, apistos and similar tetras. Large fast fish crowd it out of the upper water and the food.",
+    "care": "Hardy and long-lived; keep the lid closed and leave clear water near the surface. Floating plants calm it down.",
+    "sexing": "Males have a dark line along the anal fin behind its white front edge. Females are fuller in the belly.",
+    "look": {
+      "primary": "#CFD8D2",
+      "secondary": "#D23B2F",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Prionobrama filigera",
+        "url": "https://www.seriouslyfish.com/species/prionobrama-filigera"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Glass Bloodfin Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/glass-bloodfin-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Rathbun's Bloodfin",
+      "Redflank Bloodfin"
+    ],
+    "varieties": [],
+    "covers": [
+      "green-fire-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper",
+      "needs-cover"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "confidence": "high",
+    "id": "green-fire-tetra",
+    "name": "Green Fire Tetra",
+    "scientific": "Aphyocharax rathbuni",
+    "origin": "Paraguay River drainage and neighbouring rivers, southern South America",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 or more, with more females than males.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "micropellets",
+      "flake",
+      "frozen daphnia",
+      "brine shrimp",
+      "mosquito larvae"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      6
+    ],
+    "compatibility": "Suits danios, corydoras and quick short-finned tetras. It has a name for nipping, so avoid gouramis, bettas, angelfish and long-finned livebearers.",
+    "care": "It looks pale until settled among plants and bogwood with patches of shade. Prefers the cooler half of the tropical range.",
+    "sexing": "Females are fuller, most obviously before spawning. Males show stronger red on the rear belly and white fin tips.",
+    "look": {
+      "primary": "#8FA66B",
+      "secondary": "#C4342B",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Aphyocharax rathbuni",
+        "url": "https://www.seriouslyfish.com/species/aphyocharax-rathbuni"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Rathbun's Bloodfin Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/rathbuns-bloodfin-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Purple Emperor Tetra",
+      "Royal Tetra",
+      "Regal Tetra",
+      "Kerri Tetra"
+    ],
+    "varieties": [
+      "Golden Purple Emperor Tetra",
+      "Golden Blue Emperor Tetra",
+      "Super Blue Emperor Tetra"
+    ],
+    "covers": [
+      "blue-emperor-tetra",
+      "golden-purple-emperor-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "conspecific-aggression"
+    ],
+    "confidence": "high",
+    "id": "blue-emperor-tetra",
+    "name": "Blue Emperor Tetra",
+    "scientific": "Inpaichthys kerri",
+    "origin": "Rio Aripuana and upper Rio Madeira basins, Brazil",
+    "sizeCm": 4,
+    "bodyShape": "standard",
+    "minTankL": 70,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10. In very small groups it nips fins and males bully each other.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "brine shrimp",
+      "daphnia",
+      "frozen bloodworm",
+      "micropellets",
+      "flake"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      3,
+      8
+    ],
+    "compatibility": "Good with corydoras, apistos, rams and pencilfish. It fades and hides beside boisterous barbs or large cichlids, and adults may pick off baby shrimp.",
+    "care": "Fades in hard alkaline water, so aim for soft and slightly acidic. Sudden changes in chemistry and high nitrate both set it back.",
+    "sexing": "Males have the blue sheen and a blue adipose fin. Females are stockier and brownish with a mostly red adipose fin.",
+    "look": {
+      "primary": "#4F6FB2",
+      "secondary": "#1D1C2C",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Inpaichthys kerri",
+        "url": "https://www.seriouslyfish.com/species/inpaichthys-kerri"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Blue Emperor Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blue-emperor-tetra"
+      },
+      {
+        "title": "Aquatic Arts: Golden Blue/Purple Emperor Tetra",
+        "url": "https://aquaticarts.com/products/golden-blue-purple-emperor-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Cochu's Blue Tetra",
+      "Blue King Tetra",
+      "Blue Peru Tetra",
+      "Boehlkea fredcochui (usual trade misidentification)"
+    ],
+    "varieties": [
+      "Albino Blue Tetra"
+    ],
+    "covers": [
+      "blue-tetra",
+      "cochu-s-blue-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper",
+      "jumper",
+      "high-oxygen"
+    ],
+    "confidence": "high",
+    "id": "blue-tetra",
+    "name": "Blue Tetra",
+    "scientific": "Knodus borki",
+    "origin": "Upper Amazon around Iquitos, Peru, and nearby Colombia and Brazil",
+    "sizeCm": 5,
+    "bodyShape": "slender",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more in a long tank. Crowded or small groups nip each other hard at feeding time.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 5,
+    "foods": [
+      "flake",
+      "spirulina flake",
+      "frozen bloodworm",
+      "daphnia",
+      "blanched spinach"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      7
+    ],
+    "compatibility": "Keep with fast short-finned tetras, corydoras and small plecos. Too restless for apistos and other shy fish, and long-finned gouramis or angelfish will be nipped.",
+    "care": "Acclimatise it slowly and keep the water well oxygenated. Fish sold as Cochu's blue tetra (Boehlkea fredcochui) are nearly always this species, and care is the same.",
+    "sexing": "Females are rounder in the belly. Males are a deeper blue with brighter tail tips.",
+    "look": {
+      "primary": "#5E8FC4",
+      "secondary": "#2D4E7E",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Knodus borki",
+        "url": "https://seriouslyfish.com/species/knodus-borki"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Blue Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blue-tetra-"
+      },
+      {
+        "title": "Aquarium Glaser: Knodus borki, formerly misidentified",
+        "url": "https://www.aquariumglaser.de/en/fisharchive/knodus-borki-previously-incorrectly-identified-as-boehlkea-fredcochui/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Wadai Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "blueberry-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "blueberry-tetra",
+    "name": "Blueberry Tetra",
+    "scientific": "Hyphessobrycon wadai",
+    "origin": "Clearwater streams of the upper Rio Tapajos, Brazil",
+    "sizeCm": 4,
+    "bodyShape": "standard",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.3
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, with a few males to show off to each other.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "flake",
+      "daphnia",
+      "frozen mosquito larvae",
+      "baby brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "A gentle dither fish for apistos and shy catfish, and a good partner for ember and green neon tetras. Skip anything that would chase or eat a 4 cm fish.",
+    "care": "Shop fish look washed out; the blue-violet body and red fins come up in a mature planted tank. Most stock is tank-bred and settles easily.",
+    "sexing": "Males are a stronger violet-blue with redder fins. Females are fuller and paler.",
+    "look": {
+      "primary": "#5A5F9E",
+      "secondary": "#B8323A",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Blueberry Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blueberry-tetra"
+      },
+      {
+        "title": "Aquatic Arts: Blueberry Tetra spotlight",
+        "url": "https://aquaticarts.com/blogs/news/community-fish-spotlight-blueberry-tetra-hyphessobrycon-wadai"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon wadai",
+        "url": "https://fishbase.se/summary/SpeciesSummary.php?id=68265"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Ulrey's Tetra",
+      "Goldentip Tetra",
+      "Tetragonopterus ulreyi"
+    ],
+    "varieties": [],
+    "covers": [
+      "broken-line-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "broken-line-tetra",
+    "name": "Broken-line Tetra",
+    "scientific": "Hemigrammus ulreyi",
+    "origin": "Rio Paraguay and middle Parana basins, Brazil, Bolivia and Argentina",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 75,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Six at least, ten if the tank allows.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "brine shrimp",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Very peaceful with corydoras, apistos, rams and pencilfish. Large boisterous tankmates stop it feeding.",
+    "care": "Stable pH and temperature matter more than exact numbers. It is scarce and often sold under the wrong name, so compare the fish with photos before buying.",
+    "sexing": "Females are larger with a rounder belly.",
+    "look": {
+      "primary": "#C3C0A6",
+      "secondary": "#2A2724",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hemigrammus ulreyi",
+        "url": "https://seriouslyfish.com/species/hemigrammus-ulreyi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Broken-line Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/broken-line-tetra"
+      },
+      {
+        "title": "Wikipedia: Hemigrammus ulreyi",
+        "url": "https://en.wikipedia.org/wiki/Hemigrammus_ulreyi"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Exodon Tetra",
+      "Bucktoothed Characin"
+    ],
+    "varieties": [],
+    "covers": [
+      "bucktooth-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "aggressive",
+    "difficulty": "advanced",
+    "diet": "carnivore",
+    "wasteFactor": 1.4,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "predator",
+      "species-only",
+      "conspecific-aggression",
+      "fin-nipper",
+      "jumper",
+      "shrimp-eater"
+    ],
+    "confidence": "high",
+    "id": "bucktooth-tetra",
+    "name": "Bucktooth Tetra",
+    "scientific": "Exodon paradoxus",
+    "origin": "Amazon and Tocantins basins, Brazil, and Guyana",
+    "sizeCm": 10,
+    "bodyShape": "standard",
+    "minTankL": 250,
+    "minTankLengthCm": 120,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      18
+    ],
+    "minGroup": 12,
+    "groupNote": "Buy 12 or more of the same size together. Smaller groups pick off their weakest member until few are left.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "foods": [
+      "frozen krill",
+      "chopped prawn",
+      "mussel",
+      "bloodworm",
+      "earthworm",
+      "carnivore pellets"
+    ],
+    "lifespanYears": [
+      5,
+      10
+    ],
+    "priceUsd": [
+      7,
+      20
+    ],
+    "compatibility": "Keep it alone. It feeds on the scales of other fish and will strip even larger silver tankmates; armoured plecos and loaches are the only company with a reasonable record.",
+    "care": "Feed small meaty meals several times a day, since hungry fish turn on each other. It needs a long tank, heavy filtration and a tight lid.",
+    "sexing": "Females are deeper bodied. Males are slimmer with slightly longer dorsal and anal rays.",
+    "look": {
+      "primary": "#D6CBA8",
+      "secondary": "#1D1B1A",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Exodon paradoxus",
+        "url": "https://www.seriouslyfish.com/species/exodon-paradoxus"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Bucktoothed Characin",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/bucktoothed-characin"
+      },
+      {
+        "title": "FishBase: Exodon paradoxus",
+        "url": "https://www.fishbase.se/summary/5145"
+      },
+      {
+        "title": "Los Angeles Zoo: Bucktooth tetra",
+        "url": "https://lazoo.org/explore-your-zoo/our-animals/fish/bucktooth-tetra/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Hyphessobrycon anisitsi",
+      "Hemigrammus caudovittatus",
+      "Diamond Spot Characin"
+    ],
+    "varieties": [
+      "Albino / Gold Buenos Aires Tetra"
+    ],
+    "covers": [
+      "buenos-aires-tetra"
+    ],
+    "breeding": "easy",
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "fin-nipper",
+      "plant-eater",
+      "cool-water",
+      "jumper",
+      "shrimp-eater"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "confidence": "high",
+    "id": "buenos-aires-tetra",
+    "name": "Buenos Aires Tetra",
+    "scientific": "Psalidodon anisitsi",
+    "origin": "Parana and Uruguay river systems, Argentina, Brazil, Paraguay and Uruguay",
+    "sizeCm": 7.5,
+    "bodyShape": "standard",
+    "minTankL": 120,
+    "minTankLengthCm": 100,
+    "tempC": [
+      18,
+      25
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more keeps the chasing inside the shoal.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 5,
+    "foods": [
+      "flake",
+      "spirulina flake",
+      "pellets",
+      "frozen bloodworm",
+      "blanched courgette or spinach"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Suits giant danios, rosy barbs, severums and sturdy catfish. Bad company for bettas, gouramis, angelfish, fancy guppies and any shy small tetra.",
+    "care": "It strips soft plants, so use Anubias, Java fern or none. It is a cool-water fish: 20 to 24 C suits it better than a hot community tank.",
+    "sexing": "Males are slimmer with redder fins. Females are larger and stockier.",
+    "look": {
+      "primary": "#AEB9BC",
+      "secondary": "#C8372D",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Psalidodon anisitsi",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-anisitsi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Buenos Aires Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/buenos-aires-tetra-"
+      },
+      {
+        "title": "Petco: Buenos Aires Tetra",
+        "url": "https://www.petco.com/product/buenos-aires-tetra"
+      },
+      {
+        "title": "Aquarium Source: Buenos Aires tetra",
+        "url": "https://www.aquariumsource.com/buenos-aires-tetra/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red Neon Tetra",
+      "Cheirodon axelrodi",
+      "Hyphessobrycon cardinalis"
+    ],
+    "varieties": [
+      "Gold Cardinal Tetra",
+      "Platinum Cardinal Tetra",
+      "Albino Cardinal Tetra"
+    ],
+    "covers": [
+      "cardinal-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "wild-caught",
+      "medication-sensitive"
+    ],
+    "confidence": "high",
+    "id": "cardinal-tetra",
+    "popular": true,
+    "name": "Cardinal Tetra",
+    "scientific": "Paracheirodon axelrodi",
+    "origin": "Upper Orinoco and Rio Negro basins, Brazil, Colombia and Venezuela",
+    "sizeCm": 4,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      29
+    ],
+    "ph": [
+      4.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. The shoal tightens and colours up as numbers grow.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "crushed flake",
+      "baby brine shrimp",
+      "daphnia",
+      "frozen mosquito larvae"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      7
+    ],
+    "compatibility": "One of the few tetras happy at discus and ram temperatures. Good with corydoras, pencilfish, apistos and Otocinclus; adult angelfish will eat it.",
+    "care": "Do not add it to a new tank. Wild-caught fish especially need soft acidic water, very low nitrate and slow acclimatisation.",
+    "sexing": "Females are rounder and slightly larger. Males are slim with a tiny hook on the anal fin.",
+    "look": {
+      "primary": "#C8202F",
+      "secondary": "#2FB6D9",
+      "pattern": "neon-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Paracheirodon axelrodi",
+        "url": "https://www.seriouslyfish.com/species/paracheirodon-axelrodi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Cardinal Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/cardinal-tetra"
+      },
+      {
+        "title": "Practical Fishkeeping: Cardinal tetra",
+        "url": "https://www.practicalfishkeeping.co.uk/features/cardinal-tetra-paracheirodon-axelrodi/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Hyphessobrycon innesi",
+      "Cheirodon innesi"
+    ],
+    "varieties": [
+      "Diamond Head Neon Tetra",
+      "Platinum White Neon Tetra",
+      "Gold Neon Tetra",
+      "Albino Neon Tetra",
+      "Long-fin Neon Tetra"
+    ],
+    "covers": [
+      "diamond-head-neon-tetra",
+      "platinum-white-neon"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "medication-sensitive"
+    ],
+    "confidence": "high",
+    "id": "neon-tetra",
+    "popular": true,
+    "name": "Neon Tetra",
+    "scientific": "Paracheirodon innesi",
+    "origin": "Forest streams of the western Amazon, Peru, Colombia and Brazil",
+    "sizeCm": 3.5,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      21,
+      25
+    ],
+    "ph": [
+      5,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight at least; 12 to 20 look and behave far better.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "crushed flake",
+      "daphnia",
+      "cyclops",
+      "baby brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      2,
+      6
+    ],
+    "compatibility": "Good with corydoras, small rasboras, Otocinclus and honey gouramis. Angelfish and other fish with a mouth big enough will eat it, and discus tanks run too hot.",
+    "care": "Buy only from a tank with no pale, twitchy or isolated fish, because neon tetra disease has no reliable cure. It prefers 21 to 25 C, cooler than a cardinal. Diamond head and white strains need the same care.",
+    "sexing": "Females are deeper bellied, which bends the blue stripe. Males are slimmer with a straighter stripe.",
+    "look": {
+      "primary": "#2AA7D6",
+      "secondary": "#D3242E",
+      "pattern": "neon-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Paracheirodon innesi",
+        "url": "https://www.seriouslyfish.com/species/paracheirodon-innesi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Neon Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/neon-tetra-"
+      },
+      {
+        "title": "Oregon State University fish pathogens: Pleistophora",
+        "url": "https://fishpathogens.net.prod.acquia.cosine.oregonstate.edu/pathogen/pleistophora"
+      },
+      {
+        "title": "The Wet Spot: Diamond Head Neon Tetra",
+        "url": "https://wetspottropicalfish.com/?p=684384"
+      },
+      {
+        "title": "PetPlace: Ich and medication-sensitive tetras",
+        "url": "https://www.petplace.com/article/fish/general/ich-white-spot-disease"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "False Neon Tetra",
+      "Blue Neon Tetra",
+      "Hyphessobrycon simulans"
+    ],
+    "varieties": [
+      "Gold / Platinum Green Neon"
+    ],
+    "covers": [
+      "green-neon-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "blackwater",
+      "wild-caught",
+      "needs-cover",
+      "medication-sensitive"
+    ],
+    "confidence": "high",
+    "id": "green-neon-tetra",
+    "popular": true,
+    "name": "Green Neon Tetra",
+    "scientific": "Paracheirodon simulans",
+    "origin": "Blackwater headwaters of the Rio Negro and Orinoco",
+    "sizeCm": 2.8,
+    "bodyShape": "slender",
+    "minTankL": 45,
+    "minTankLengthCm": 45,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      4.5,
+      6.8
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more, and 20 is easily housed in 60 litres.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "powdered flake",
+      "micropellets",
+      "baby brine shrimp",
+      "cyclops",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      4,
+      7
+    ],
+    "compatibility": "Choose tiny calm company: ember tetras, pygmy corydoras, small pencilfish and adult dwarf shrimp. Too small and shy for a general community with barbs or gouramis.",
+    "care": "Almost all stock is wild and often arrives thin, so quarantine it and feed small foods several times a day. Needs soft acidic water in a tank that has run for months.",
+    "sexing": "Females are fuller and a little longer than males.",
+    "look": {
+      "primary": "#25B5A8",
+      "secondary": "#C8404A",
+      "pattern": "neon-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Paracheirodon simulans",
+        "url": "https://www.seriouslyfish.com/species/paracheirodon-simulans"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Green Neon Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/green-neon-tetra-false-neon-tetra-"
+      },
+      {
+        "title": "Petco: Green Neon Tetra",
+        "url": "https://www.petco.com/product/green-neon-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      },
+      {
+        "title": "Top 10 Stunning Nano Fish, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/nano-fish"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Cherry Tetra",
+      "Muzel Red Cherry Tetra",
+      "Mato Grosso Red Cherry Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "cherry-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [],
+    "confidence": "low",
+    "id": "red-cherry-tetra",
+    "name": "Red Cherry Tetra",
+    "scientific": "Hyphessobrycon sp. 'Muzel' (undescribed)",
+    "origin": "Mato Grosso region, Brazil; most stock is farmed",
+    "sizeCm": 3.8,
+    "bodyShape": "standard",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Never fewer than six; 8 to 12 brings it into open water.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "flake",
+      "daphnia",
+      "cyclops",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      10,
+      30
+    ],
+    "compatibility": "Works with corydoras, pencilfish, green neon tetras and dwarf cichlids, and tempts shy fish into the open. Leave out anything that preys on 4 cm fish.",
+    "care": "Leave open swimming room in front of the plants and hold nitrate under 20 ppm. The trade name is loose and the species has no formal description, so confirm the fish by photo.",
+    "sexing": "Expect males to be redder and slimmer and females rounder, as in related tetras.",
+    "look": {
+      "primary": "#C6323C",
+      "secondary": "#F0C7B4",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Quality Marine: Muzel Red Cherry Tetra",
+        "url": "https://qualitymarine.com/news/muzels-are-a-cherry-of-a-tetra"
+      },
+      {
+        "title": "The Wet Spot: Red Cherry Tetra",
+        "url": "https://wetspottropicalfish.com/?p=684602"
+      },
+      {
+        "title": "Nu Aqua: Mato Grosso Red Cherry Tetra",
+        "url": "https://nuaquashop.com/products/mato-grosso-red-cherry-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Takase's Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "coffee-bean-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "coffee-bean-tetra",
+    "name": "Coffee Bean Tetra",
+    "scientific": "Hyphessobrycon takasei",
+    "origin": "Lower Amazon region of northern Brazil",
+    "sizeCm": 4,
+    "bodyShape": "deep",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Six is workable; 10 or more shows natural sparring.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "flake",
+      "frozen bloodworm",
+      "brine shrimp",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      8,
+      18
+    ],
+    "compatibility": "Peaceful with corydoras, rams, apistos, pencilfish and small plecos. Keep fancy guppies and other long-finned fish elsewhere.",
+    "care": "Plenty of wood, dim light and a mature filter suit it. It copes with harder water after slow acclimatisation but dislikes sudden swings.",
+    "sexing": "Females have a clearly fuller belly than males.",
+    "look": {
+      "primary": "#C9A98C",
+      "secondary": "#2A1B14",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Coffee Bean Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/coffee-bean-tetra"
+      },
+      {
+        "title": "Practical Fishkeeping: Coffee bean tetra",
+        "url": "https://www.practicalfishkeeping.co.uk/features/coffee-bean-tetra-hyphessobrycon-takasei/"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon takasei",
+        "url": "https://fishbase.org/summary/12387"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red-Blue Colombian Tetra",
+      "Colombian Redfin Tetra",
+      "Blue Flame Tetra",
+      "Hyphessobrycon ecuadoriensis (misapplied)"
+    ],
+    "varieties": [
+      "Albino Colombian Tetra"
+    ],
+    "covers": [
+      "colombian-tetra"
+    ],
+    "breeding": "easy",
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "fin-nipper",
+      "shrimp-eater"
+    ],
+    "confidence": "high",
+    "id": "colombian-tetra",
+    "name": "Colombian Tetra",
+    "scientific": "Hyphessobrycon columbianus",
+    "origin": "Rio Acandi, Choco, northern Colombia",
+    "sizeCm": 6.5,
+    "bodyShape": "deep",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Short-handed groups turn their nipping on other fish.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "granules",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Bold enough for medium barbs, giant danios, rainbowfish and mild cichlids. It out-eats timid fish, may bully small tetras and nips long fins.",
+    "care": "Feed slow tankmates separately, because it grabs food from under larger mouths. It may nibble soft fine-leaved plants, but tough species are safe.",
+    "sexing": "Males are slimmer, with a longer dorsal fin and richer colour. Females are rounder and slightly bigger.",
+    "look": {
+      "primary": "#8FA9BE",
+      "secondary": "#CF3B35",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon columbianus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-columbianus"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Colombian Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/colombian-tetra"
+      },
+      {
+        "title": "TFH Magazine: Hyphessobrycon columbianus",
+        "url": "https://www.tfhmagazine.com/articles/freshwater/hyphessobrycon-columbianus"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red-tailed Tetra",
+      "Tetragonopterus copei",
+      "Moenkhausia copei"
+    ],
+    "varieties": [],
+    "covers": [
+      "copes-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "low",
+    "id": "copes-tetra",
+    "name": "Cope's Tetra",
+    "scientific": "Hemigrammus copei",
+    "origin": "Floodplains of the Amazon and Orinoco, Brazil, Colombia, Peru and Venezuela",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 90,
+    "minTankLengthCm": 80,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Looks and feels best in large numbers, so begin with 8 or more.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "micropellets",
+      "daphnia",
+      "frozen mosquito larvae"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      12
+    ],
+    "compatibility": "Big enough to live with discus, eartheaters and calm angelfish that would eat smaller tetras. Avoid long-finned companions.",
+    "care": "Males claim small patches, so break up sight lines with wood and plants. Tail colour varies from red to orange by population; it is easily confused with other red-tailed Hemigrammus.",
+    "sexing": "Males are brighter. Females are more heavily built.",
+    "look": {
+      "primary": "#C2C3B0",
+      "secondary": "#CE4A2C",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Cope's Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/cope-s-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Costae Tetra",
+      "Black Line Tail Tetra",
+      "Blackline Tail Tetra",
+      "Tetragonopterus costae"
+    ],
+    "varieties": [],
+    "covers": [
+      "costas-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "confidence": "medium",
+    "id": "costas-tetra",
+    "name": "Costa's Tetra",
+    "scientific": "Moenkhausia costae",
+    "origin": "Sao Francisco and Itapicuru rivers, eastern Brazil",
+    "sizeCm": 6,
+    "bodyShape": "standard",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; a larger shoal reduces nipping.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "brine shrimp",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      6,
+      10
+    ],
+    "compatibility": "Fine with sturdy tetras, corydoras, small plecos and quick barbs. Can be nippy, so no bettas, gouramis or long-finned livebearers.",
+    "care": "Adapts to a wide range of water once settled. A planted tank with a dark floor and back shows the slanting black tail line best.",
+    "sexing": "Females are deeper bodied than males.",
+    "look": {
+      "primary": "#CFCDB8",
+      "secondary": "#191919",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Costa's Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blackline-tail-tetra"
+      },
+      {
+        "title": "Aquarius (Montreal): Tetra costae",
+        "url": "https://www.aquariusweb.qc.ca/en/fish/tetra-costae.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 4",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/4/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "January Tetra",
+      "Hemigrammus hyanuary (sold as Green Neon Tetra)"
+    ],
+    "varieties": [],
+    "covers": [
+      "costello-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "costello-tetra",
+    "name": "Costello Tetra",
+    "scientific": "Hemigrammus hyanuary",
+    "origin": "Amazon basin of Peru and Brazil",
+    "sizeCm": 4.2,
+    "bodyShape": "slender",
+    "minTankL": 70,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.8,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Keep 8 to 10. It loses confidence in small groups.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "flake",
+      "frozen mosquito larvae",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Very mild: good with apistos, corydoras, pencilfish and small rasboras. Barbs and large tetras push it off its food.",
+    "care": "Colour fades in alkaline water, so aim for pH below 7 with some tannins. Do not confuse it with the true green neon tetra, which is smaller and wants more acidic water.",
+    "sexing": "Males are slimmer with a tiny hook on the anal fin. Females are larger with a full belly.",
+    "look": {
+      "primary": "#A9B27E",
+      "secondary": "#1F2320",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hemigrammus hyanuary",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-hyanuary"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Costello Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/january-tetra"
+      },
+      {
+        "title": "Aqua-Fish.net: January tetra",
+        "url": "https://en.aqua-fish.net/fish/january-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Darter Characin",
+      "Banded Darter Characin",
+      "Characidium sp."
+    ],
+    "varieties": [],
+    "covers": [
+      "darter-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "carnivore",
+    "wasteFactor": 0.9,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "high-oxygen",
+      "cool-water",
+      "jumper",
+      "fine-sand",
+      "wild-caught"
+    ],
+    "confidence": "medium",
+    "id": "darter-tetra",
+    "name": "Darter Tetra",
+    "scientific": "Characidium fasciatum",
+    "origin": "Fast streams of the Sao Francisco and upper Parana, Brazil",
+    "sizeCm": 6.5,
+    "bodyShape": "slender",
+    "minTankL": 80,
+    "minTankLengthCm": 75,
+    "tempC": [
+      19,
+      25
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "minGroup": 6,
+    "groupNote": "Keep six or more. They squabble over perches but rarely do damage.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "foods": [
+      "frozen bloodworm",
+      "mosquito larvae",
+      "brine shrimp",
+      "daphnia",
+      "cyclops",
+      "sinking granules"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      6,
+      15
+    ],
+    "compatibility": "Matches a river tank with danios, white clouds, Garra and hillstream loaches. Warm slow-water fish such as discus and gouramis need the opposite conditions.",
+    "care": "Strong flow, high oxygen and low nitrate are essential, over sand with smooth stones. Many never take dry food reliably, so stock frozen insect larvae and cover the tank.",
+    "sexing": "Females are fuller. Males of some species have a row of dark dots at the base of the dorsal fin.",
+    "look": {
+      "primary": "#B79B6D",
+      "secondary": "#4A3522",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Darter Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/darter-tetra"
+      },
+      {
+        "title": "Practical Fishkeeping: How to keep darter characins",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-keep-darter-characins/"
+      },
+      {
+        "title": "FishBase: Characidium fasciatum",
+        "url": "https://fishbase.se/summary/12335"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Moenkhausia pittieri"
+    ],
+    "varieties": [],
+    "covers": [
+      "diamond-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "fin-nipper",
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "diamond-tetra",
+    "popular": true,
+    "name": "Diamond Tetra",
+    "scientific": "Makunaima pittieri",
+    "origin": "Lake Valencia basin, Venezuela",
+    "sizeCm": 6,
+    "bodyShape": "deep",
+    "minTankL": 100,
+    "minTankLengthCm": 80,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.3
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. In small numbers it is skittish and more likely to nip.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "granules",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      10
+    ],
+    "compatibility": "Good with corydoras, rainbowfish, pearl danios and most dwarf cichlids. Leave out bettas and fancy guppies, and nippy barbs that fray the males' long fins.",
+    "care": "Shop juveniles are plain silver; the glittering scales need about a year, a dark planted tank and low nitrate. Regular frozen food speeds it up.",
+    "sexing": "Males have long violet-tinted dorsal and anal fins and more sparkle. Females have short, nearly clear fins.",
+    "look": {
+      "primary": "#B8BCC6",
+      "secondary": "#8E7FB0",
+      "pattern": "plain",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Makunaima pittieri",
+        "url": "https://www.seriouslyfish.com/species/moenkhausia-pittieri"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Diamond Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/diamond-tetra-"
+      },
+      {
+        "title": "Aquarium Source: Diamond tetra",
+        "url": "https://www.aquariumsource.com/diamond-tetra/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Silver Dollar Tetra",
+      "Poptella orbicularis",
+      "Ephippicharax orbicularis"
+    ],
+    "varieties": [],
+    "covers": [
+      "discus-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "plant-eater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "confidence": "medium",
+    "id": "discus-tetra",
+    "name": "Discus Tetra",
+    "scientific": "Brachychalcinus orbicularis",
+    "origin": "Coastal rivers of Guyana and Suriname, possibly wider",
+    "sizeCm": 9,
+    "bodyShape": "deep",
+    "minTankL": 200,
+    "minTankLengthCm": 120,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      5.5,
+      7.3
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "A tight, nervous shoaler. Keep 8 to 10.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "spirulina granules",
+      "blanched spinach",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      8,
+      20
+    ],
+    "compatibility": "Right size for severums, Geophagus, keyhole cichlids, corydoras and plecos. Its size and greedy feeding intimidate neons and other small shy fish.",
+    "care": "Eats soft-leaved plants, so use Java fern and Anubias on wood. Dim light and shaded cover keep it from bolting around the tank.",
+    "sexing": "Females are slightly larger and rounder. Males have tiny hooks on the anal fin.",
+    "look": {
+      "primary": "#C6CBC9",
+      "secondary": "#5C6266",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Brachychalcinus orbicularis",
+        "url": "https://www.seriouslyfish.com/species/brachychalcinus-orbicularis"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Discus Tetra",
+        "url": "https://fishkeeper.co.uk/fish/freshwater/characins/discus-tetra-"
+      },
+      {
+        "title": "Aqua-Fish.net: Discus tetra",
+        "url": "https://en.aqua-fish.net/fish/discus-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Amanda's Tetra",
+      "Dwarf Red Tetra",
+      "Fire Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "ember-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "ember-tetra",
+    "popular": true,
+    "name": "Ember Tetra",
+    "scientific": "Hyphessobrycon amandae",
+    "origin": "Rio das Mortes, Araguaia system, Mato Grosso, Brazil",
+    "sizeCm": 2,
+    "bodyShape": "slender",
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. A 2 cm fish needs numbers to feel safe.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "foods": [
+      "crushed flake",
+      "micropellets",
+      "baby brine shrimp",
+      "moina",
+      "grindal worms"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      3,
+      5
+    ],
+    "compatibility": "Ideal with pygmy corydoras, chili rasboras, sparkling gouramis, Otocinclus and cherry shrimp, though newborn shrimplets may be picked off. Anything with a mouth over 1 cm wide is a risk.",
+    "care": "Small mouths need small food, so crush flake and offer baby brine shrimp a few times a week. Dense plants and a dark floor deepen the orange.",
+    "sexing": "Males are slimmer and more intensely orange. Females are noticeably round when carrying eggs.",
+    "look": {
+      "primary": "#E2672A",
+      "secondary": "#F3A45A",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon amandae",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-amandae"
+      },
+      {
+        "title": "Aquarium Co-Op: Ember tetra care guide",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/ember-tetra-care-guide"
+      },
+      {
+        "title": "Aquarium Source: Ember tetra",
+        "url": "https://www.aquariumsource.com/ember-tetra/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Nematobrycon amphiloxus"
+    ],
+    "varieties": [
+      "Black Emperor Tetra"
+    ],
+    "covers": [
+      "emperor-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "territorial",
+      "conspecific-aggression",
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "emperor-tetra",
+    "popular": true,
+    "name": "Emperor Tetra",
+    "scientific": "Nematobrycon palmeri",
+    "origin": "San Juan and Atrato basins, western Colombia",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 80,
+    "minTankLengthCm": 75,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with two or three females per male.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "foods": [
+      "daphnia",
+      "brine shrimp",
+      "frozen bloodworm",
+      "micropellets",
+      "flake"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      5,
+      8
+    ],
+    "compatibility": "A calm, slow tetra for apistos, corydoras, yellow Congo tetras, small plecos and pencilfish. Keep it from serpaes and tiger barbs, and from fish large enough to eat it.",
+    "care": "Males hold small territories, so plant densely enough that each can get out of sight. Regular frozen or live food keeps the violet sheen.",
+    "sexing": "Males have blue eyes and a three-pointed tail with a long black centre ray. Females have green eyes and short fins.",
+    "look": {
+      "primary": "#8A86A8",
+      "secondary": "#1B1A20",
+      "pattern": "lateral-stripe",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nematobrycon palmeri",
+        "url": "https://www.seriouslyfish.com/species/nematobrycon-palmeri"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Emperor Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/emperor-tetra"
+      },
+      {
+        "title": "Practical Fishkeeping: Emperor tetras",
+        "url": "https://www.practicalfishkeeping.co.uk/features/emperor-tetras-the-elegant-secret-agents-of-the-aquarium/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Ant Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "fire-ant-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "fire-ant-tetra",
+    "name": "Fire Ant Tetra",
+    "scientific": "Hyphessobrycon myrmex",
+    "origin": "Rio Formiga, upper Juruena and Tapajos basin, Mato Grosso, Brazil",
+    "sizeCm": 3,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight at least and 10 or more is better. Buy a mix of red and yellow fish to get both sexes.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "crushed flake",
+      "baby brine shrimp",
+      "daphnia",
+      "frozen bloodworm"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      12,
+      45
+    ],
+    "compatibility": "Suits ember tetras, pygmy corydoras, Otocinclus and small pencilfish. Larger or rowdy fish stress it and win the food.",
+    "care": "Poor water shows quickly, so run a mature filter and change water weekly. Small foods once or twice a day beat one large feed.",
+    "sexing": "Adult males are red to orange. Females and young fish are pale yellow.",
+    "look": {
+      "primary": "#D9452B",
+      "secondary": "#E9C46A",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Novataxa: Hyphessobrycon myrmex description",
+        "url": "https://novataxa.blogspot.com/2017/09/hyphessobrycon-myrmex.html"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon myrmex",
+        "url": "https://fishbase.se/summary/70048"
+      },
+      {
+        "title": "Riverpark Aquatics: Fire Ant Tetra",
+        "url": "https://riverparkaquatics.co.uk/fire-ant-tetra-hyphessobrycon-myrmex/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Von Rio Tetra",
+      "Red Tetra from Rio",
+      "Fire Tetra"
+    ],
+    "varieties": [
+      "Orange Von Rio Tetra",
+      "Golden Flame Tetra",
+      "Diamond Flame Tetra",
+      "Albino Flame Tetra"
+    ],
+    "covers": [
+      "flame-tetra"
+    ],
+    "breeding": "easy",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [],
+    "confidence": "high",
+    "id": "flame-tetra",
+    "name": "Flame Tetra",
+    "scientific": "Hyphessobrycon flammeus",
+    "origin": "Coastal rivers of Rio de Janeiro and Sao Paulo states, Brazil",
+    "sizeCm": 3.5,
+    "bodyShape": "standard",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10 with both sexes. Males colour up when they compete.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "small sinking granules",
+      "daphnia",
+      "baby brine shrimp",
+      "chopped bloodworm"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      3,
+      5
+    ],
+    "compatibility": "A gentle classic for corydoras, hatchetfish, small plecos, rams and other small tetras. Avoid large boisterous fish and known fin nippers.",
+    "care": "Easy in a mature tank with weekly water changes, and among the simplest tetras to spawn. The species is threatened in Brazil, but shop fish are farmed.",
+    "sexing": "Males are slimmer and redder, with a straight-edged anal fin. In females the anal fin edge is curved and the body deeper.",
+    "look": {
+      "primary": "#C9593F",
+      "secondary": "#D9B07A",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon flammeus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-flammeus"
+      },
+      {
+        "title": "Aqua-Fish.net: Flame tetra",
+        "url": "https://en.aqua-fish.net/fish/flame-tetra"
+      },
+      {
+        "title": "Wikipedia: Flame tetra",
+        "url": "https://en.wikipedia.org/wiki/Flame_tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [],
+    "varieties": [
+      "Albino Glowlight Tetra",
+      "Gold Glowlight Tetra"
+    ],
+    "covers": [
+      "glowlight-tetra",
+      "albino-glowlight-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "glowlight-tetra",
+    "popular": true,
+    "name": "Glowlight Tetra",
+    "scientific": "Hemigrammus erythrozonus",
+    "origin": "Essequibo River, Guyana",
+    "sizeCm": 4,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10. Six works in a pinch, but shy groups hide.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 2,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen daphnia",
+      "cyclops",
+      "bloodworm"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      3,
+      5
+    ],
+    "compatibility": "Quiet partner for corydoras, honey gouramis, rasboras, livebearers and dwarf cichlids. Adult angelfish treat it as food.",
+    "care": "Dim light and tannin-stained water make the copper line glow; under bright light on pale gravel it looks colourless. Hardy and cheap for a first softwater tank.",
+    "sexing": "Females are rounder and slightly larger.",
+    "look": {
+      "primary": "#C9B79A",
+      "secondary": "#E8562A",
+      "pattern": "neon-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hemigrammus erythrozonus",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-erythrozonus"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Glowlight Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/glowlight-tetra-"
+      },
+      {
+        "title": "Aquarium Source: Glowlight tetra",
+        "url": "https://www.aquariumsource.com/glowlight-tetra/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Golden Tetra",
+      "Brass Tetra",
+      "Hemigrammus armstrongi"
+    ],
+    "varieties": [],
+    "covers": [
+      "gold-tetra",
+      "golden-tetra"
+    ],
+    "breeding": "easy",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "wild-caught"
+    ],
+    "confidence": "high",
+    "id": "gold-tetra",
+    "name": "Gold Tetra",
+    "scientific": "Hemigrammus rodwayi",
+    "origin": "Guianas and Amazon lowlands, in slow rivers and floodplain lakes",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 70,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; 10 to 12 gives a proper shoal.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Peaceful with pencilfish, hatchetfish, apistos, corydoras and small rasboras. Pushy barbs and big cichlids keep it off the food.",
+    "care": "The metallic gold is a skin reaction to worm larvae picked up in the wild, so tank-bred fish are silver. The worm needs fish-eating birds to complete its life cycle. Many shop fish labelled gold tetra are the smaller Colombian H. saizi, which takes the same care.",
+    "sexing": "Males have more red and a white leading edge on the anal fin. Females are rounder.",
+    "look": {
+      "primary": "#D6B65A",
+      "secondary": "#C2492F",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hemigrammus rodwayi",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-rodwayi"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Gold Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/gold-tetra"
+      },
+      {
+        "title": "Wikipedia: Gold tetra",
+        "url": "https://en.wikipedia.org/wiki/Gold_tetra"
+      },
+      {
+        "title": "Aquarium Glaser: Colombian gold tetra (H. saizi)",
+        "url": "https://aquariumglaser.de/en/fisharchive/hyphessobrycon-saizi-hyphessobrycon-eos-colombian-gold-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Hemigrammus ocellifer",
+      "Beacon Tetra",
+      "Head and Taillight Tetra"
+    ],
+    "varieties": [
+      "Albino Head and Tail Light Tetra"
+    ],
+    "covers": [
+      "head-tail-light-tetra"
+    ],
+    "breeding": "easy",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [],
+    "confidence": "high",
+    "id": "head-and-tail-light-tetra",
+    "name": "Head and Tail Light Tetra",
+    "scientific": "Holopristis ocellifera",
+    "origin": "Guianas and the Amazon basin of Brazil and Peru",
+    "sizeCm": 4.8,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "minGroup": 8,
+    "groupNote": "Shows best in groups of eight or more.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      3,
+      5
+    ],
+    "compatibility": "Works in nearly any peaceful community with danios, platies, corydoras and dwarf gouramis. Big angelfish may eat it.",
+    "care": "A forgiving starter tetra. Dark substrate and floating plants make the copper spots at the eye and tail base shine.",
+    "sexing": "Backlit, the swim bladder looks pointed in males and rounded in females. Females are heavier.",
+    "look": {
+      "primary": "#C2C1A5",
+      "secondary": "#D98A32",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Holopristis ocellifera",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-ocellifer"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Head and Tail Light Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/head-tail-light-tetra-"
+      },
+      {
+        "title": "Aqua-Fish.net: Head and tail light tetra",
+        "url": "https://en.aqua-fish.net/fish/head-and-tail-light-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Crystal Rainbow Tetra",
+      "Orange-tailed Glass Tetra",
+      "Ornate Glass Tetra",
+      "Heterocharax sp."
+    ],
+    "varieties": [],
+    "covers": [
+      "hummingbird-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "blackwater",
+      "wild-caught",
+      "needs-cover",
+      "slow-eater"
+    ],
+    "confidence": "medium",
+    "id": "hummingbird-tetra",
+    "name": "Hummingbird Tetra",
+    "scientific": "Trochilocharax ornatus",
+    "origin": "Blackwater tributaries near Iquitos, Peru",
+    "sizeCm": 2,
+    "bodyShape": "slender",
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5,
+      6.5
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more with several males, which hover and spar face to face.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "baby brine shrimp",
+      "moina",
+      "daphnia",
+      "grindal worms",
+      "powdered dry food"
+    ],
+    "lifespanYears": [
+      2,
+      3
+    ],
+    "priceUsd": [
+      10,
+      15
+    ],
+    "compatibility": "Keep it alone or with fish its own size, such as green neon tetras, pygmy corydoras and small Otocinclus. Anything bigger takes the food or the fish.",
+    "care": "Feed live or frozen food daily and do not rely on flake. At under 2 cm it needs a settled softwater tank with leaf litter and a sponge or guarded filter intake.",
+    "sexing": "Males are larger, brighter and have longer fins with a pouch scale near the tail. Females look rounder.",
+    "look": {
+      "primary": "#BFCBD6",
+      "secondary": "#E08A3C",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Trochilocharax ornatus",
+        "url": "https://www.seriouslyfish.com/species/trochilocharax-ornatus"
+      },
+      {
+        "title": "Wikipedia: Trochilocharax",
+        "url": "https://en.wikipedia.org/wiki/Trochilocharax"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Hyphessobrycon robertsi",
+      "Sickle-fin Tetra",
+      "Robert's Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "hyphessobrycon-jackrobertsi"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "robertsi-tetra",
+    "name": "Robertsi Tetra",
+    "scientific": "Hyphessobrycon jackrobertsi",
+    "origin": "Rio Pastaza basin, Peru",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 100,
+    "minTankLengthCm": 80,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10 with several males, so you see the tall dorsal fins raised in display.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "flake",
+      "frozen bloodworm",
+      "daphnia",
+      "mosquito larvae"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      8,
+      15
+    ],
+    "compatibility": "House with cardinals, corydoras, hatchetfish and apistos. Keep serpae, Colombian and black skirt tetras away from the males' long fins.",
+    "care": "Imports are mostly wild and slower to settle than farmed tetras, so quarantine first. Often sold as a bentosi or rosy tetra; the males' near-black sickle dorsal gives it away.",
+    "sexing": "Males have a very long, mostly black dorsal fin and a black-edged anal fin. Females have a short rounded dorsal with a white tip.",
+    "look": {
+      "primary": "#C98474",
+      "secondary": "#1D1A1C",
+      "pattern": "plain",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Hyphessobrycon jackrobertsi",
+        "url": "https://aquariumglaser.de/en/fish-archives/hyphessobrycon-jackrobertsi-2"
+      },
+      {
+        "title": "Fishipedia: Hyphessobrycon jackrobertsi",
+        "url": "https://www.fishipedia.fr/fr/poissons/hyphessobrycon-jackrobertsi"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon jackrobertsi",
+        "url": "https://fishbase.se/summary/67525"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "kitty-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "kitty-tetra",
+    "name": "Kitty Tetra",
+    "scientific": "Hyphessobrycon heliacus",
+    "origin": "Upper Rio Tapajos basin, Brazil",
+    "sizeCm": 3,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5.8,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, roughly equal males and females.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "crushed flake",
+      "daphnia",
+      "mosquito larvae",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Peaceful with ember tetras, pygmy corydoras, Otocinclus and small rasboras. Too small for tanks with angelfish or large barbs.",
+    "care": "Colour improves with age in a heavily planted tank. Many fish sold under this name are reed (veilfin) tetras, which are silver rather than gold and have white tail marks.",
+    "sexing": "Mature males grow a taller dorsal and longer pelvic fins. Females are fuller.",
+    "look": {
+      "primary": "#D2A24A",
+      "secondary": "#2B2620",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Kitty Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/kitty-tetra-"
+      },
+      {
+        "title": "Aqua-Fish.net: Kitty tetra",
+        "url": "https://en.aqua-fish.net/fish/kitty-tetra"
+      },
+      {
+        "title": "Flowgrow: Hyphessobrycon heliacus",
+        "url": "https://www.flowgrow.de/db/fish/hyphessobrycon-heliacus"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "kyburz-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "territorial",
+      "conspecific-aggression",
+      "needs-cover",
+      "high-oxygen",
+      "shrimp-eater",
+      "wild-caught"
+    ],
+    "confidence": "medium",
+    "id": "kyburz-tetra",
+    "name": "Kyburz Tetra",
+    "scientific": "Pseudochalceus kyburzi",
+    "origin": "Pacific coastal rivers of Colombia",
+    "sizeCm": 7,
+    "bodyShape": "standard",
+    "minTankL": 130,
+    "minTankLengthCm": 100,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      5.8,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 6,
+    "groupNote": "Not a tight shoaler, but six to 10 spreads male rivalry.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "small granules",
+      "frozen mosquito larvae",
+      "brine shrimp",
+      "daphnia",
+      "spirulina flake"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      5,
+      15
+    ],
+    "compatibility": "Pick tankmates of similar size and nerve, such as medium barbs, robust tetras and mid-sized catfish. Do not add long-finned, tiny or shy fish.",
+    "care": "Reports range from calm to aggressive, and space plus sight breaks make the difference. Use rockwork, bogwood and dense planting in a mature, well-oxygenated tank.",
+    "sexing": "Breeding males show brighter tail colours and a longer dorsal fin.",
+    "look": {
+      "primary": "#B7A277",
+      "secondary": "#C94A33",
+      "pattern": "mottled",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Kyburz Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/kyburz-tetra-"
+      },
+      {
+        "title": "Practical Fishkeeping: Kyburz tetra",
+        "url": "https://www.practicalfishkeeping.co.uk/features/kyburz-tetra-pseudochalceus-kyburzi/"
+      },
+      {
+        "title": "Aquarium Glaser: Pseudochalceus kyburzi",
+        "url": "https://www.aquariumglaser.de/en/fish-archives/pseudochalceus-kyburzi-4/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [],
+    "varieties": [
+      "Albino Lemon Tetra",
+      "Orange Lemon Tetra (possibly a separate species)"
+    ],
+    "covers": [
+      "lemon-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "lemon-tetra",
+    "popular": true,
+    "name": "Lemon Tetra",
+    "scientific": "Hyphessobrycon pulchripinnis",
+    "origin": "Rio Tapajos basin, central Brazil",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10 with both sexes; rival males hold small display patches.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "mosquito larvae",
+      "daphnia"
+    ],
+    "lifespanYears": [
+      4,
+      8
+    ],
+    "priceUsd": [
+      4,
+      6
+    ],
+    "compatibility": "Good with corydoras, pencilfish, small plecos, rams and calm eartheaters. Large predatory cichlids are the main thing to avoid.",
+    "care": "Bright bare shop tanks hide its yellow; plants, dark sand and a carotenoid-rich diet bring it out over a few weeks. Tank-bred stock accepts most tap water.",
+    "sexing": "Males have a broad black edge on the anal fin. In females that edge is a thin line, and the body is deeper.",
+    "look": {
+      "primary": "#D8C878",
+      "secondary": "#1C1B18",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon pulchripinnis",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-pulchripinnis"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Lemon Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/lemon-tetra-"
+      },
+      {
+        "title": "Wikipedia: Lemon tetra",
+        "url": "https://en.wikipedia.org/wiki/Lemon_tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Moenkhausia cosmops",
+      "Red-lipped Tetra",
+      "Cosmet Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "lipstick-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "needs-cover",
+      "jumper"
+    ],
+    "confidence": "low",
+    "id": "lipstick-tetra",
+    "name": "Lipstick Tetra",
+    "scientific": "Bario cosmops",
+    "origin": "Upper Sepotuba (Paraguay basin) and Juruena (Tapajos basin) tributaries, Mato Grosso, Brazil",
+    "sizeCm": 5.5,
+    "bodyShape": "standard",
+    "minTankL": 120,
+    "minTankLengthCm": 90,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; new arrivals stay shy until the shoal settles.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "granules",
+      "small insects",
+      "frozen bloodworm",
+      "daphnia",
+      "spirulina flake"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "Lively but wary of bigger fish. Pair with medium peaceful tetras, corydoras and small plecos, and watch it with tiny species, since it can turn on other fish.",
+    "care": "Wild fish eat ants, plant matter and algae, so mix insect-based and vegetable foods. Give it swimming length with cover at the back and a closed lid.",
+    "sexing": "No clear outward difference is documented; ripe females look fuller.",
+    "look": {
+      "primary": "#B7B59C",
+      "secondary": "#D0392F",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Bario cosmops",
+        "url": "https://fishbase.se/summary/SpeciesSummary.php?id=63567"
+      },
+      {
+        "title": "Fishipedia: Moenkhausia cosmops",
+        "url": "https://www.fishipedia.fr/fr/poissons/moenkhausia-cosmops"
+      },
+      {
+        "title": "Imperial Tropicals: Lipstick Tetra",
+        "url": "https://imperialtropicals.com/products/lipstick-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red Minor Tetra",
+      "Jewel Tetra",
+      "Blood Tetra",
+      "Callistus Tetra",
+      "Hyphessobrycon eques",
+      "Hyphessobrycon serpae"
+    ],
+    "varieties": [
+      "Long-fin Red Minor Tetra",
+      "Hi-Fin Serpae Tetra (Hi-Fin Tetra)",
+      "Balloon Serpae Tetra"
+    ],
+    "covers": [
+      "long-fin-red-minor-tetra",
+      "hi-fin-tetra"
+    ],
+    "breeding": "moderate",
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper",
+      "conspecific-aggression"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "confidence": "high",
+    "id": "serpae-tetra",
+    "popular": true,
+    "name": "Serpae Tetra",
+    "scientific": "Megalamphodus eques",
+    "origin": "Amazon and Paraguay drainages, Brazil, Peru, Bolivia, Paraguay and Argentina",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 100,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten to 12 as the only midwater shoal. Small groups are the usual cause of torn fins.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "foods": [
+      "flake",
+      "granules",
+      "frozen bloodworm",
+      "daphnia",
+      "mosquito larvae"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Choose quick, sturdy company: danios, larger rasboras, barbs, corydoras and plecos. Never with bettas, gouramis, angelfish, fancy guppies or male Congo tetras.",
+    "care": "Numbers and space control the nipping, so give the shoal its own stretch of tank with plants as sight breaks. Do not mix the long-fin strain with normal serpaes, which chew its fins.",
+    "sexing": "Females are rounder and slightly larger. Males are slimmer and often a deeper red.",
+    "look": {
+      "primary": "#BF2E2A",
+      "secondary": "#171515",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus eques",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-eques"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Serpae Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/serpae-tetra-"
+      },
+      {
+        "title": "PetSmart: Long Fin Red Minor Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/long-fin-red-minor-tetra-15271.html"
+      },
+      {
+        "title": "That Pet Place: Hifin Serpae Tetra",
+        "url": "https://www.thatpetplace.com/Hyphessobrycon-eques-serpae-tetra-255222"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/2/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Red-tail Loreto Tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "loreto-tetra"
+    ],
+    "breeding": "advanced",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "high",
+    "id": "loreto-tetra",
+    "name": "Loreto Tetra",
+    "scientific": "Hyphessobrycon loretoensis",
+    "origin": "Upper Amazon of Peru, Colombia and Ecuador",
+    "sizeCm": 3,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more; expect brief, harmless squabbles.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "micropellets",
+      "crushed flake",
+      "daphnia",
+      "frozen mosquito larvae",
+      "baby brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      12
+    ],
+    "compatibility": "Small and very gentle, so match it with pencilfish, hatchetfish, dwarf corydoras and apistos. Avoid barbs and larger tetras.",
+    "care": "Most are wild-caught, so ask how long the shop has held them and quarantine at home. A dark, planted, softwater tank with gentle flow suits it.",
+    "sexing": "Females are rounder and slightly larger than males.",
+    "look": {
+      "primary": "#B8B196",
+      "secondary": "#C9402E",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon loretoensis",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-loretoensis"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Loreto Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/loreto-tetra"
+      },
+      {
+        "title": "Nu Aqua: Loreto Tetra",
+        "url": "https://nuaquashop.com/products/loreto-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Peruvian Tetra",
+      "Hyphessobrycon metae (misapplied)"
+    ],
+    "varieties": [],
+    "covers": [],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "blue-loreto-tetra",
+    "name": "Blue Loreto Tetra",
+    "scientific": "Hyphessobrycon peruvianus",
+    "origin": "Upper Amazon around Iquitos, Loreto, Peru",
+    "sizeCm": 4,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10 of both sexes; other small shoaling fish nearby give it confidence.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake with plant content",
+      "micropellets",
+      "daphnia",
+      "frozen bloodworm",
+      "brine shrimp"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Mixes with hatchetfish, pencilfish, small corydoras and peaceful dwarf cichlids. Barbs and Colombian tetras are too rough for it.",
+    "care": "Dislikes new tanks, bright light and waste build-up. It is sold interchangeably with the Loreto and purple tetras, whose care is close enough that a mix-up does no harm.",
+    "sexing": "Males are more strongly coloured. Females are slightly larger and rounder.",
+    "look": {
+      "primary": "#6F8FAE",
+      "secondary": "#1E2230",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon peruvianus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-peruvianus"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: tetra price list, page 4",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/tetras/page/4/"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "HY511 Tetra",
+      "White-finned Bentosi (trade)",
+      "Hyphessobrycon rosaceus / bentosi (trade labels)"
+    ],
+    "varieties": [],
+    "covers": [],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [],
+    "confidence": "medium",
+    "id": "candy-cane-tetra",
+    "name": "Candy Cane Tetra",
+    "scientific": "Hyphessobrycon sp. HY511",
+    "origin": "South America; exact origin unclear, most stock is farmed",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 80,
+    "minTankLengthCm": 75,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Six minimum, 10 to 12 for a settled display.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen daphnia",
+      "brine shrimp",
+      "bloodworm"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "A hardy, peaceful choice with corydoras, rasboras, honey gouramis and dwarf cichlids. Adult dwarf shrimp usually survive, but shrimplets are eaten.",
+    "care": "Easy in a mature planted tank; frozen food deepens the pink and the red tail marks. The name covers a form that may belong to the rosy tetra group, so treat labels loosely.",
+    "sexing": "Males have a taller dorsal fin and deeper colour. Females are rounder.",
+    "look": {
+      "primary": "#D9A396",
+      "secondary": "#C8322F",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Aquatic Arts: HY511 Candy Cane Tetra spotlight",
+        "url": "https://aquaticarts.com/blogs/news/community-fish-spotlight-hy511-candy-cane-tetra"
+      },
+      {
+        "title": "Live Aquaria: Candy Cane Tetra",
+        "url": "https://www.liveaquaria.com/products/candy-cane-tetra"
+      },
+      {
+        "title": "Petco: Candy Cane Tetra",
+        "url": "https://www.petco.com/product/candy-cane-tetra"
+      }
+    ]
+  },
+  {
+    "kind": "fish",
+    "group": "tetra",
+    "aliases": [
+      "Belgian Flag Tetra",
+      "False Ulrey's Tetra",
+      "Tetragonopterus heterorhabdus"
+    ],
+    "varieties": [],
+    "covers": [],
+    "breeding": "moderate",
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "diet": "omnivore",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "needs-cover"
+    ],
+    "confidence": "medium",
+    "id": "flag-tetra",
+    "name": "Flag Tetra",
+    "scientific": "Hyphessobrycon heterorhabdus",
+    "origin": "Lower Amazon and coastal streams of Para and Maranhao, Brazil",
+    "sizeCm": 4,
+    "bodyShape": "slender",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to 10, both sexes, with another small shoal for company.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "foods": [
+      "flake",
+      "micropellets",
+      "frozen bloodworm",
+      "mosquito larvae",
+      "moina"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Very peaceful with pencilfish, hatchetfish, small corydoras and dwarf cichlids. Not for tanks with boisterous barbs or adult angelfish.",
+    "care": "Keep it in soft, slightly acidic water that has been running for months. Look-alikes such as H. eschwartzae are also sold as flag tetras, so check the scientific name on the label.",
+    "sexing": "Females are deeper bodied and a little larger.",
+    "look": {
+      "primary": "#BDB79B",
+      "secondary": "#C23A2E",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon heterorhabdus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-heterorhabdus"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon heterorhabdus",
+        "url": "https://fishbase.se/summary/Hyphessobrycon-heterorhabdus"
+      },
+      {
+        "title": "Wikipedia: Hyphessobrycon heterorhabdus",
+        "url": "https://en.wikipedia.org/wiki/Hyphessobrycon_heterorhabdus"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1144 @@
+@import "tailwindcss";
+@import "@fontsource-variable/mona-sans/wght.css";
+@import "@fontsource-variable/besley/wght.css";
+
+/* Tailwind's own palette, type scale, radii and shadows are cleared on purpose:
+   the only values available are the ones in docs/design.md. */
+@theme {
+  --color-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --font-*: initial;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-glass: var(--glass);
+  --color-ink: var(--ink);
+  --color-silt: var(--silt);
+  --color-edge: var(--edge);
+  --color-water: var(--water);
+  --color-fern: var(--fern);
+  --color-amber: var(--amber);
+  --color-cardinal: var(--cardinal);
+  /* Control outlines need 3:1 against the band; the edge hairline is for grouping only. */
+  --color-rim: var(--rim);
+  /* The marker of where you are. Nothing else is this colour. */
+  --color-float: var(--float);
+  /* The water right under its surface. Only in `deep`. */
+  --color-shallow: var(--shallow);
+
+  --color-series-1: var(--series-1);
+  --color-series-2: var(--series-2);
+  --color-series-3: var(--series-3);
+  --color-series-4: var(--series-4);
+  --color-series-5: var(--series-5);
+
+  --font-sans: "Mona Sans Variable", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --font-display: "Besley Variable", Rockwell, "Roboto Slab", Georgia, serif;
+
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.125rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5625rem;
+  --text-lg: 1.1875rem;
+  --text-lg--line-height: 1.5rem;
+  --text-xl: 1.5rem;
+  --text-xl--line-height: 1.22;
+  --text-2xl: 2rem;
+  --text-2xl--line-height: 1.16;
+  --text-3xl: 2.75rem;
+  --text-3xl--line-height: 1.1;
+  --text-4xl: 4rem;
+  --text-4xl--line-height: 1.04;
+
+  /* Controls are drops, panes are cut glass. The tank and pictures have square corners. */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  --shadow-float: 0 2px 6px rgb(4 30 27 / 0.12), 0 18px 48px rgb(4 30 27 / 0.24);
+
+  --ease-settle: var(--spring-settle);
+  --ease-press: var(--spring-press);
+  --ease-float: var(--spring-float);
+}
+
+/* A window with little height: a phone held sideways, or a page enlarged to 400%. */
+@custom-variant low (@media (height < 30rem));
+
+@custom-variant dark {
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme="light"]), :root:not([data-theme="light"]) *) {
+      @slot;
+    }
+  }
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+}
+
+:root {
+  color-scheme: light dark;
+
+  /* Springs, sampled from the same constants as src/ui/motion.ts. Press answers a finger, settle moves things,
+     float is water: it overshoots once and comes back. */
+  --spring-press: linear(0, 0.36 9%, 0.78 19%, 1.05 30%, 1.13 39%, 1.1 50%, 1.02 64%, 0.99 78%, 1);
+  --spring-settle: linear(
+    0,
+    0.13 6%,
+    0.42 15%,
+    0.7 26%,
+    0.88 38%,
+    0.97 51%,
+    1.006 66%,
+    1.006 82%,
+    1
+  );
+  --spring-float: linear(
+    0,
+    0.07 5%,
+    0.26 11%,
+    0.62 21%,
+    0.93 31%,
+    1.09 41%,
+    1.12 48%,
+    1.08 57%,
+    1.01 69%,
+    0.985 79%,
+    0.995 90%,
+    1
+  );
+
+  /* Chart lines. Checked for colour-blind separation and contrast on both papers. */
+  --series-1: light-dark(#2a6db0, #6fabec);
+  --series-2: light-dark(#b0560a, #eb9a45);
+  --series-3: light-dark(#15795f, #4cc4a5);
+  --series-4: light-dark(#7b4cb3, #bb9cf0);
+  --series-5: light-dark(#b8413a, #f48a80);
+
+  /* Height of the header, and the part of the window the shell covers. Pages use the second pair to place sticky and
+     floating things. In rem like the bars, which grow with the text. */
+  --bar: 4.5rem;
+  --bar-top: var(--bar);
+  --bar-bottom: 0px;
+  /* Height of a PageBar, the one line of a page that docks under the header. */
+  --page-bar: 3.25rem;
+  /* The part of a floating title that is in the air. In the evening it is dimmer than the part under water. */
+  --afloat: light-dark(#10302a, #7e988c);
+  /* The same for a bar of the page that stays in view beside them. Set by useStickyBar, and 0 inside that bar. */
+  --cover-top: 0px;
+  --cover-bottom: 0px;
+
+  /* The grounds of the strata by name, for the bars of the shell, which cross them. */
+  --c-air: light-dark(#c9d8c5, #12211e);
+  --c-bed: #35251d;
+
+  /* Left and right edge of the content in a full-width band. */
+  --gutter: max(2.5rem, calc((100vw - 105rem) / 2));
+}
+
+@layer components {
+  /* The strata of docs/design.md. Each gives the same names its own values, so a component works in all of them. */
+  :root,
+  .air {
+    --paper: light-dark(#c9d8c5, #12211e);
+    --glass: light-dark(#dee9da, #1c302c);
+    --ink: light-dark(#10302a, #dde9db);
+    --silt: light-dark(#3a574d, #9db5aa);
+    --rim: light-dark(#58766a, #6a877c);
+    --edge: color-mix(in srgb, var(--ink) 16%, transparent);
+    --water: color-mix(in srgb, var(--ink) 9%, transparent);
+    --fern: light-dark(#1f5c31, #8fd19a);
+    --amber: light-dark(#7a4500, #edbb62);
+    --cardinal: light-dark(#9e1c16, #ff9f90);
+    --float: light-dark(#d2411e, #f0593a);
+  }
+  .deep {
+    --shallow: light-dark(#0c4c50, #0d5055);
+    --paper: light-dark(#062931, #052229);
+    --glass: light-dark(#175156, #17545a);
+    --ink: light-dark(#edf6e6, #f0f8ea);
+    --silt: light-dark(#c3dfd5, #c8e2d8);
+    --rim: light-dark(#7ea89b, #8cb5a8);
+    --edge: color-mix(in srgb, var(--ink) 16%, transparent);
+    --water: color-mix(in srgb, var(--ink) 11%, transparent);
+    --fern: light-dark(#9fdda0, #a9e5a8);
+    --amber: light-dark(#f5c469, #f8cc76);
+    --cardinal: light-dark(#ffb0a1, #ffbcaf);
+    --float: #f0593a;
+    --series-1: #7fb8f5;
+    --series-2: #f3a552;
+    --series-3: #63d3b4;
+    --series-4: #c9adf5;
+    --series-5: #ff9c90;
+  }
+  /* Text on the bed lies on the substrate of the tank, which Bed in src/ui/Strata.tsx darkens enough for it. */
+  .bed {
+    --paper: #35251d;
+    --glass: color-mix(in srgb, var(--ink) 14%, var(--paper));
+    --ink: #f8efe2;
+    --silt: #d9c9b8;
+    --rim: #a8937f;
+    --edge: color-mix(in srgb, var(--ink) 18%, transparent);
+    --water: color-mix(in srgb, var(--ink) 12%, transparent);
+    --fern: #a9dda5;
+    --amber: #f5c469;
+    --cardinal: #ffb3a4;
+    --float: #f0593a;
+    --series-1: #7fb8f5;
+    --series-2: #f3a552;
+    --series-3: #63d3b4;
+    --series-4: #c9adf5;
+    --series-5: #ff9c90;
+  }
+  .pane {
+    --paper: light-dark(#f3f8ef, #20332f);
+    --glass: light-dark(#ffffff, #2a403b);
+    --ink: light-dark(#10302a, #e8f1e4);
+    --silt: light-dark(#46635a, #a9c0b5);
+    --rim: light-dark(#6e8a7f, #7b988d);
+    --edge: color-mix(in srgb, var(--ink) 14%, transparent);
+    --water: color-mix(in srgb, var(--ink) 8%, transparent);
+    --fern: light-dark(#25693a, #97d9a0);
+    --amber: light-dark(#8a5200, #f0c06a);
+    --cardinal: light-dark(#ae2219, #ffa899);
+    --float: light-dark(#d2411e, #f0593a);
+    --series-1: light-dark(#2a6db0, #6fabec);
+    --series-2: light-dark(#b0560a, #eb9a45);
+    --series-3: light-dark(#15795f, #4cc4a5);
+    --series-4: light-dark(#7b4cb3, #bb9cf0);
+    --series-5: light-dark(#b8413a, #f48a80);
+  }
+  .air,
+  .deep,
+  .bed,
+  .pane {
+    color: var(--ink);
+  }
+  .air,
+  .pane {
+    background-color: var(--paper);
+  }
+  .wl-ground {
+    position: absolute;
+    inset: -2rem 0 0;
+    clip-path: var(--dunes);
+    background-image:
+      linear-gradient(rgb(20 14 10 / 0.12), rgb(20 14 10 / 0.72) 9rem), var(--substrate);
+    background-size:
+      auto,
+      26rem auto;
+  }
+  /* Under a page that already ends on the bed the same ground goes on: no second row of dunes, and no seam. */
+  #main:has([data-band].bed:last-child) ~ * > footer > .wl-ground {
+    inset: -5rem 0 0;
+    clip-path: none;
+    background-image: linear-gradient(rgb(20 14 10 / 0.72), rgb(20 14 10 / 0.72)), var(--substrate);
+    mask-image: linear-gradient(transparent, #000 5rem);
+  }
+  /* The water darkens over the first metre and then stays as it is. The band with the surface leaves room for its
+     waves: WaterSurface draws those, and the light in the water where the browser can. */
+  .deep {
+    background: linear-gradient(var(--shallow), var(--paper) 56rem) var(--paper);
+  }
+  .deep:has(> .wl-sea) {
+    background: linear-gradient(transparent 3rem, var(--shallow) 3rem, var(--paper) 56rem);
+  }
+  .wl-sea[data-lit="true"] .wl-sea-plain {
+    display: none;
+  }
+
+  /* The ground of the header, in the colour of the layer it lies on. It ends softly. A bar of the page that docks under
+     the header pulls it down behind itself. */
+  .wl-bar-ground {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 25;
+    height: calc(var(--bar) + var(--page-bar) + 1.5rem);
+    pointer-events: none;
+    mask-image: linear-gradient(#000 calc(100% - 1.5rem), transparent);
+    translate: 0 calc(var(--page-bar) * -1 - 0.5rem);
+    transition: translate 420ms var(--spring-settle);
+  }
+  :root[data-page-bar] .wl-bar-ground {
+    translate: 0 0;
+  }
+  /* The same from below, behind a bar that floats above the places on phones. */
+  .wl-foot-ground {
+    position: absolute;
+    bottom: calc((var(--bar-bottom) + 1rem) * -1);
+    left: 50%;
+    z-index: -1;
+    width: 100vw;
+    height: calc(var(--bar-bottom) + var(--cover-bottom) + 3.25rem);
+    background: var(--paper);
+    pointer-events: none;
+    mask-image: linear-gradient(transparent, #000 1.75rem);
+    transform: translateX(-50%);
+    transition: opacity 160ms;
+  }
+  /* What scrolls sideways fades at its two ends instead of being cut. */
+  .wl-strip {
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: calc(var(--gutter) - 0.75rem);
+    mask-image: linear-gradient(
+      to right,
+      transparent,
+      #000 var(--gutter) calc(100% - var(--gutter)),
+      transparent
+    );
+  }
+}
+
+/* The h1 of a floating title: read aloud and printed, while its picture is drawn on a canvas. */
+.wl-floating-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media print, (forced-colors: active) {
+  .wl-floating-text {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+    font-size: 2rem;
+    line-height: 1.16;
+  }
+  .wl-floating-art {
+    display: none;
+  }
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+@media (width < 48rem) {
+  :root {
+    --bar: 3.5rem;
+    --bar-bottom: calc(4rem + env(safe-area-inset-bottom));
+    --gutter: 1.25rem;
+  }
+  :root[data-asking] {
+    --bar-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+/* Large text: the places keep only their pictures. */
+@media (width < 20rem) {
+  :root:not([data-asking]) {
+    --bar-bottom: calc(3.25rem + env(safe-area-inset-bottom));
+  }
+}
+/* A window with little height keeps only the places. Where they are at its foot, the header goes with the page. */
+@media (height < 30rem) {
+  :root {
+    --bar: 3.25rem;
+  }
+}
+@media (height < 30rem) and (width < 48rem) {
+  :root {
+    --bar-top: 0px;
+  }
+  :root:not([data-asking]) {
+    --bar-bottom: calc(2.75rem + env(safe-area-inset-bottom));
+  }
+  :root[data-under-words] header:not(:focus-within) {
+    translate: 0 -6rem;
+  }
+  .wl-bar-ground,
+  .wl-foot-ground {
+    display: none;
+  }
+}
+/* Light and dark change places in one frame, and so do the words of the header with its ground: see src/ui/atOnce.ts. */
+:root[data-at-once="all"] *,
+:root[data-at-once="bars"] :is(header, #page-bars, [data-docked]) :is(a, button, a *, button *) {
+  transition: none !important;
+}
+
+@layer base {
+  html {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: calc(var(--bar-top) + 1rem);
+    scroll-padding-bottom: calc(var(--bar-bottom) + 1rem);
+  }
+  body {
+    font-size: 1rem;
+    line-height: 1.5625rem;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  a,
+  button,
+  summary,
+  label,
+  input,
+  select {
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:not(:disabled),
+  summary,
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+  ::placeholder {
+    color: var(--silt);
+    opacity: 1;
+  }
+  ::selection {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+  /* What is scrolled to or takes the focus keeps clear of the bars of the page. Panels over the page have none. */
+  main * {
+    scroll-margin-block: var(--cover-top) var(--cover-bottom);
+  }
+  dialog,
+  [popover] {
+    --cover-top: 0px;
+    --cover-bottom: 0px;
+  }
+  /* The page and its title only take focus so screen readers land on new content. */
+  main:focus-visible,
+  main h1:focus-visible {
+    outline: none;
+  }
+}
+
+/* Title setting for text that is not a heading element. */
+@utility title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+/* Side margins of the content in a full-width band. */
+@utility gutter {
+  padding-inline: var(--gutter);
+}
+
+/* Gives way under the finger at once and springs back. */
+@utility give {
+  transition:
+    scale 420ms var(--spring-press),
+    background-color 160ms,
+    color 160ms,
+    opacity 160ms;
+  &:active:not(:disabled) {
+    scale: 0.94;
+    transition-duration: 60ms, 60ms, 60ms, 60ms;
+  }
+}
+
+/* The same for small round controls, where less would not be seen. */
+@utility pinch {
+  transition:
+    scale 420ms var(--spring-press),
+    background-color 160ms,
+    color 160ms,
+    opacity 160ms;
+  &:active:not(:disabled) {
+    scale: 0.8;
+    transition-duration: 60ms, 60ms, 60ms, 60ms;
+  }
+}
+
+/* The fill of a secondary control in any stratum. */
+@utility drop {
+  background-color: var(--drop);
+  @media (hover: hover) {
+    &:hover:not(:disabled) {
+      background-color: color-mix(in srgb, var(--ink) 9%, var(--drop));
+    }
+  }
+}
+
+/* A sentence with words that can be changed, see Phrase in src/ui. All its lines stand a finger apart, not only those
+   with such words in them. */
+@utility sentence {
+  line-height: 1.75;
+  @media (pointer: coarse) {
+    line-height: 2.75rem;
+  }
+}
+
+@utility hide-scrollbar {
+  scrollbar-width: none;
+}
+
+@layer components {
+  /* Words in a sentence that can be changed. The line under them is what tells. */
+  .wl-phrase {
+    text-decoration: underline;
+    text-decoration-thickness: 0.085em;
+    text-underline-offset: 0.2em;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  }
+  .wl-phrase[data-quiet] {
+    color: var(--silt);
+    text-decoration-style: dotted;
+  }
+  .wl-phrase:hover,
+  .wl-phrase[aria-expanded="true"] {
+    color: inherit;
+    text-decoration-color: currentColor;
+  }
+  /* A finger needs 44 px. The padding reaches from line to line without moving any. */
+  @media (pointer: coarse) {
+    .wl-phrase {
+      line-height: 2.75rem;
+      padding-block: calc((2.75rem - 1.3em) / 2);
+    }
+  }
+  .wl-phrase:active {
+    text-decoration-thickness: 0.16em;
+  }
+
+  /* What a secondary control is made of. A pane is glass already, so there a little ink makes the shape. */
+  :root,
+  .air,
+  .deep,
+  .bed {
+    --drop: var(--glass);
+  }
+  .pane {
+    --drop: color-mix(in srgb, var(--ink) 9%, var(--paper));
+  }
+
+  /* Range input: a thin tube with a drop in it that swells while it is held. --fill is 0% to 100%. */
+  .wl-range {
+    appearance: none;
+    width: 100%;
+    background: none;
+    cursor: pointer;
+    touch-action: pan-y;
+    --tube: linear-gradient(
+      to right,
+      var(--ink) var(--fill),
+      color-mix(in srgb, var(--ink) 24%, transparent) var(--fill)
+    );
+  }
+  .wl-range:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+  .wl-range::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 99px;
+    background: var(--tube);
+  }
+  .wl-range::-moz-range-track {
+    height: 6px;
+    border-radius: 99px;
+    background: var(--tube);
+  }
+  .wl-range::-webkit-slider-thumb {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    transition: scale 420ms var(--spring-press);
+  }
+  .wl-range::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--ink);
+    transition: scale 420ms var(--spring-press);
+  }
+  .wl-range:active:not(:disabled)::-webkit-slider-thumb {
+    scale: 1.36;
+  }
+  .wl-range:active:not(:disabled)::-moz-range-thumb {
+    scale: 1.36;
+  }
+  .wl-range:focus-visible {
+    outline: none;
+  }
+  .wl-range:focus-visible::-webkit-slider-thumb {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+  }
+  .wl-range:focus-visible::-moz-range-thumb {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+  }
+  @media (forced-colors: active) {
+    .wl-range {
+      forced-color-adjust: none;
+      --tube: linear-gradient(to right, Highlight var(--fill), GrayText var(--fill));
+    }
+    .wl-range::-webkit-slider-thumb {
+      background: ButtonText;
+    }
+    .wl-range::-moz-range-thumb {
+      background: ButtonText;
+    }
+  }
+  /* What the thumb says, over it. */
+  .wl-bubble {
+    position: absolute;
+    bottom: calc(50% + 20px);
+    left: var(--fill);
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateX(-50%) translateY(8px) scale(0.6);
+    transform-origin: 50% 100%;
+    transition:
+      opacity 100ms,
+      transform 140ms var(--spring-settle);
+  }
+  .wl-bubble[data-held] {
+    opacity: 1;
+    transform: translateX(-50%);
+    transition-duration: 80ms, 380ms;
+    transition-timing-function: linear, var(--spring-press);
+  }
+
+  /* A tick box fills from its middle, then the tick is drawn. It empties at once. */
+  .wl-check-fill {
+    opacity: 0;
+    scale: 0.4;
+    transition:
+      opacity 90ms,
+      scale 120ms;
+  }
+  .wl-check-tick {
+    clip-path: inset(0 100% 0 0);
+  }
+  .wl-check:checked ~ .wl-check-fill {
+    opacity: 1;
+    scale: 1;
+    transition:
+      opacity 60ms,
+      scale 360ms var(--spring-press);
+  }
+  .wl-check:checked ~ .wl-check-tick {
+    clip-path: inset(0);
+    transition: clip-path 260ms 60ms var(--spring-settle);
+  }
+  /* The drop in a switch gets longer under the finger, towards the side it will run to. */
+  .wl-switch-drop {
+    transform-origin: 0 50%;
+    transition:
+      translate 420ms var(--spring-press),
+      scale 300ms var(--spring-settle),
+      background-color 160ms;
+  }
+  .wl-switch:checked + .wl-switch-drop {
+    translate: 20px 0;
+    transform-origin: 100% 50%;
+  }
+  label:active > * > .wl-switch:not(:disabled) + .wl-switch-drop {
+    scale: 1.35 1;
+  }
+
+  /* Menus, lists and tooltips open out of what was pressed: useAnchored sets where that is. */
+  .wl-pop {
+    opacity: 0;
+    scale: 0.94;
+    pointer-events: none;
+    transition:
+      opacity 130ms,
+      scale 150ms var(--spring-settle),
+      overlay 150ms allow-discrete,
+      display 150ms allow-discrete;
+  }
+  .wl-pop:popover-open {
+    opacity: 1;
+    scale: 1;
+    transition:
+      opacity 110ms,
+      scale 420ms var(--spring-press),
+      overlay 420ms allow-discrete,
+      display 420ms allow-discrete;
+  }
+  /* Its shadow does not fall on what it belongs to. */
+  .wl-pop[data-side="top"] {
+    clip-path: inset(-4rem -4rem 0 -4rem);
+  }
+  .wl-pop:popover-open:not([role="tooltip"]) {
+    pointer-events: auto;
+  }
+  @starting-style {
+    .wl-pop:popover-open {
+      opacity: 0;
+      scale: 0.8;
+    }
+  }
+
+  /* Without colours of our own nothing but a line tells a pane from the page. */
+  @media (forced-colors: active) {
+    .wl-pop,
+    .wl-sheet,
+    .wl-toast {
+      border: 1px solid;
+    }
+  }
+
+  /* A finger moves the sheet with `translate`, so it comes and goes with `transform`. */
+  .wl-sheet {
+    --away: translateX(calc(100% + 2rem));
+    transform: var(--away);
+    transition:
+      transform var(--leave, 220ms) var(--spring-settle),
+      overlay var(--leave, 220ms) allow-discrete,
+      display var(--leave, 220ms) allow-discrete;
+  }
+  .wl-sheet[open] {
+    transform: none;
+    transition:
+      transform 520ms var(--spring-settle),
+      overlay 520ms allow-discrete,
+      display 520ms allow-discrete;
+  }
+  .wl-sheet::backdrop {
+    background: rgb(8 48 45 / 0.56);
+    opacity: 0;
+    transition:
+      opacity 200ms,
+      overlay 200ms allow-discrete,
+      display 200ms allow-discrete;
+  }
+  .wl-sheet[open]::backdrop {
+    opacity: 1;
+  }
+  @starting-style {
+    .wl-sheet[open] {
+      transform: var(--away);
+    }
+    .wl-sheet[open]::backdrop {
+      opacity: 0;
+    }
+  }
+  @media (width < 48rem) {
+    .wl-sheet {
+      --away: translateY(calc(100% + 2rem));
+    }
+  }
+  /* Where there is room a dialog is no sheet: it grows out of what was pressed. */
+  @media (width >= 48rem) {
+    .wl-dialog {
+      --away: none;
+      opacity: 0;
+      scale: 0.95;
+      transition:
+        opacity 150ms,
+        scale 170ms var(--spring-settle),
+        overlay 170ms allow-discrete,
+        display 170ms allow-discrete;
+    }
+    .wl-dialog[open] {
+      opacity: 1;
+      scale: 1;
+      transition:
+        opacity 130ms,
+        scale 460ms var(--spring-press),
+        overlay 460ms allow-discrete,
+        display 460ms allow-discrete;
+    }
+    @starting-style {
+      .wl-dialog[open] {
+        opacity: 0;
+        scale: 0.84;
+      }
+    }
+  }
+
+  /* Where the browser can animate to the height of the content, what opens grows and moves what is below it. */
+  .wl-turn {
+    transition: rotate 380ms var(--spring-press);
+  }
+  .wl-details[open] > summary > .wl-turn {
+    rotate: 90deg;
+  }
+  .wl-details[open] > summary > .wl-turn[data-half] {
+    rotate: 180deg;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .wl-details {
+      interpolate-size: allow-keywords;
+    }
+    .wl-details::details-content {
+      height: 0;
+      opacity: 0;
+      overflow: clip;
+      overflow-clip-margin: 0.5rem;
+      transition:
+        height 260ms var(--spring-settle),
+        opacity 140ms,
+        content-visibility 260ms allow-discrete;
+    }
+    .wl-details[open]::details-content {
+      height: auto;
+      opacity: 1;
+      transition:
+        height 460ms var(--spring-settle),
+        opacity 260ms 60ms,
+        content-visibility 460ms allow-discrete;
+    }
+  }
+
+  /* The list of a select, for a mouse. Phones keep their own picker. Its colours are those of `.pane`, which cannot
+     be given to a part of the browser's own control. */
+  .wl-select {
+    appearance: none;
+  }
+  .wl-select option {
+    background: var(--glass);
+    color: var(--ink);
+  }
+  @media (pointer: fine) {
+    @supports (appearance: base-select) {
+      .wl-select,
+      .wl-select::picker(select) {
+        appearance: base-select;
+      }
+      .wl-select::picker-icon {
+        display: none;
+      }
+      .wl-select {
+        align-items: center;
+      }
+      .wl-select::picker(select) {
+        --ink: light-dark(#10302a, #e8f1e4);
+        --pane: light-dark(#f3f8ef, #20332f);
+        min-width: anchor-size(width);
+        max-height: min(26rem, 60vh);
+        position-try-order: normal;
+        margin-block: 6px;
+        padding: 6px;
+        border: 0;
+        border-radius: 24px;
+        background: var(--pane);
+        color: var(--ink);
+        box-shadow:
+          0 2px 6px rgb(4 30 27 / 0.12),
+          0 18px 48px rgb(4 30 27 / 0.24);
+        opacity: 0;
+        scale: 0.94;
+        transform-origin: 50% 0;
+        transition:
+          opacity 130ms,
+          scale 150ms var(--spring-settle),
+          overlay 150ms allow-discrete,
+          display 150ms allow-discrete;
+      }
+      .wl-select:open::picker(select) {
+        opacity: 1;
+        scale: 1;
+        transition:
+          opacity 110ms,
+          scale 420ms var(--spring-press),
+          overlay 420ms allow-discrete,
+          display 420ms allow-discrete;
+      }
+      @starting-style {
+        .wl-select:open::picker(select) {
+          opacity: 0;
+          scale: 0.8;
+        }
+      }
+      .wl-select option {
+        min-height: 2.75rem;
+        padding: 0.5rem 0.875rem;
+        gap: 0.625rem;
+        border-radius: 18px;
+        background: none;
+        color: inherit;
+        font-weight: 400;
+      }
+      .wl-select option:checked {
+        font-weight: 600;
+      }
+      .wl-select option:is(:hover, :focus-visible) {
+        background: color-mix(in srgb, currentColor 9%, transparent);
+      }
+      .wl-select option:focus-visible {
+        outline-offset: -2px;
+      }
+      .wl-select option::checkmark {
+        order: 1;
+        margin-inline-start: auto;
+      }
+    }
+  }
+
+  /* The mark of a meter at --at percent of its container. */
+  .wl-reading {
+    translate: clamp(0px, calc(var(--at) * 1cqw - 50%), calc(100cqw - 100%)) 0;
+    transition: translate 520ms var(--spring-settle);
+  }
+
+  /* The lines of a chart are drawn once, from left to right, when it is first seen. */
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .wl-chart-lines {
+      clip-path: inset(-8px 100% -8px -8px);
+    }
+    .wl-chart-ends {
+      opacity: 0;
+    }
+    .wl-chart[data-seen] .wl-chart-lines {
+      clip-path: inset(-8px);
+      transition: clip-path 1300ms var(--spring-settle);
+    }
+    .wl-chart[data-seen] .wl-chart-ends {
+      opacity: 1;
+      transition: opacity 240ms 620ms;
+    }
+  }
+
+  /* Messages come up like something light in water, and sink away faster. */
+  .wl-toast {
+    animation: wl-toast 760ms var(--spring-float) backwards;
+  }
+  .wl-toast[data-leaving] {
+    animation: wl-toast-leave 180ms var(--spring-settle) forwards;
+  }
+  /* What a new page brings comes in while the water finds its level. No sliding: the water is what moves. What stands
+     over the title waits until that has fallen past it. */
+  .wl-arrive {
+    animation: wl-arrive 220ms var(--after, 70ms) var(--spring-settle) backwards;
+  }
+  [data-band].air .wl-arrive {
+    --after: 270ms;
+  }
+  /* The page before, for the moment in which its words fade: see src/ui/surface/leaving.ts. */
+  .wl-leaving {
+    position: fixed;
+    inset: 0;
+    z-index: 22;
+    overflow: hidden;
+    padding-top: var(--bar);
+    pointer-events: none;
+    /* The padding counts for what is sticky, too. */
+    --bar-top: 0px;
+    & > * > [data-band]:nth-child(-n + 2) {
+      background: none;
+    }
+    & * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+  /* Its title, and the room over the old level, on their own way out. */
+  .wl-away {
+    position: fixed;
+    z-index: 23;
+    max-width: none;
+    pointer-events: none;
+  }
+  /* A picture on its way from one page to the next: see src/ui/useCarried.ts. */
+  .wl-carried {
+    position: fixed;
+    inset: 0 auto auto 0;
+    z-index: 24;
+    pointer-events: none;
+    transform-origin: 0 0;
+  }
+  .wl-room {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 21;
+    pointer-events: none;
+  }
+  /* The next page is under it already, so nothing of the one before stays in the way. */
+  body:has(> .wl-room) > :is(.wl-leaving, .wl-away) {
+    display: none;
+  }
+  /* It goes as it was: nothing in it comes up a second time. */
+  [data-parting] * {
+    transition: none !important;
+    animation: none !important;
+  }
+  .wl-late {
+    animation: wl-late 1ms 500ms backwards;
+  }
+  .wl-landing {
+    animation: wl-late 1ms 2600ms backwards;
+  }
+  .wl-pending {
+    animation: wl-pending 1.4s 500ms ease-in-out infinite backwards;
+  }
+}
+
+@keyframes wl-toast {
+  from {
+    transform: translateY(5rem);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+}
+@keyframes wl-toast-leave {
+  to {
+    transform: translateY(1.5rem);
+    opacity: 0;
+  }
+}
+@keyframes wl-arrive {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes wl-late {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes wl-pending {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+/* On paper only what the main area holds is printed, in dark on white. The plan has a sheet of its own. */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  :root,
+  :root[data-theme] {
+    color-scheme: light;
+    --bar: 0px;
+    --bar-bottom: 0px;
+  }
+  *:has(> #main) > :not(#main) {
+    display: none;
+  }
+  /* Browsers leave out backgrounds, so the light type of the water and the bed would vanish. */
+  .air,
+  .deep,
+  .bed,
+  .pane {
+    --paper: #fff;
+    --glass: #fff;
+    --ink: #10302a;
+    --silt: #46635a;
+    --rim: #6e8a7f;
+    --fern: #25693a;
+    --amber: #8a5200;
+    --cardinal: #ae2219;
+    background: none;
+  }
+  .wl-sea,
+  .wl-ground {
+    display: none;
+  }
+  /* A stage that a script has laid out in px for the screen. It keeps that layout and shrinks to the sheet. */
+  .wl-drawn {
+    width: var(--drawn);
+    height: var(--drawn-height);
+    zoom: min(1, tan(atan2(100vw - 2 * var(--gutter), var(--drawn))));
+  }
+}
+
+/* The reader's own colours. The browser sets them for text and boxes, and what is drawn follows here. Water and
+   ground would only stand behind the words, so the surface is a line. */
+@media (forced-colors: active) {
+  svg,
+  canvas {
+    --paper: Canvas;
+    --glass: Canvas;
+    --shallow: Canvas;
+    --ink: CanvasText;
+    --silt: CanvasText;
+    --rim: CanvasText;
+    --edge: CanvasText;
+    --fern: CanvasText;
+    --amber: CanvasText;
+    --cardinal: CanvasText;
+    --float: Highlight;
+    --series-1: CanvasText;
+    --series-2: Highlight;
+    --series-3: LinkText;
+    --series-4: GrayText;
+  }
+  .deep,
+  .bed,
+  .deep:has(> .wl-sea) {
+    background: Canvas;
+  }
+  .deep:has(> .wl-sea) {
+    border-top: 2px solid;
+  }
+  .wl-sea,
+  .wl-ground {
+    display: none;
+  }
+  /* What can be pressed keeps its shape, and what is on has a thicker one. Words in a sentence have a sign. */
+  .drop,
+  button[aria-pressed] {
+    border: 1px solid;
+  }
+  button[aria-pressed="true"] {
+    border: 3px solid Highlight;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  *::backdrop {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    /* Not a very short one: that would hold back every change of every size by a frame. */
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  /* Even the shortest animation shows its first frame, in which these are not there yet. */
+  .wl-arrive {
+    animation: none !important;
+  }
+  /* What is only there when something takes long comes as late as ever. The line at the top then stands still. */
+  .wl-late,
+  .wl-pending {
+    animation: wl-late 1ms 500ms backwards !important;
+  }
+}

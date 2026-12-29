@@ -1,0 +1,181 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "mineral-haze",
+  "surface-film",
+  "white-fuzz-on-wood",
+  "tannin-stained-water",
+  "limescale-on-glass",
+  "black-substrate-gas",
+  "heater-stuck-on",
+  "heater-not-heating",
+  "electric-shock-from-tank"
+ ],
+ "hashes": {
+  "mineral-haze": "651b63dc4e5e",
+  "surface-film": "0d9dd46b15dc",
+  "white-fuzz-on-wood": "092bfbbd957a",
+  "tannin-stained-water": "81f6b50b0719",
+  "limescale-on-glass": "79e1a260c2eb",
+  "black-substrate-gas": "c30a2c90d90e",
+  "heater-stuck-on": "dc182cd9be02",
+  "heater-not-heating": "690b3fcb9c47",
+  "electric-shock-from-tank": "c6f2a90509cf"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "mineral-haze",
+  "surface-film",
+  "white-fuzz-on-wood",
+  "tannin-stained-water",
+  "limescale-on-glass",
+  "black-substrate-gas",
+  "heater-stuck-on",
+  "heater-not-heating",
+  "electric-shock-from-tank"
+ ],
+ "corrections": [
+  {
+   "id": "mineral-haze",
+   "path": "cause",
+   "current": "\"A pH buffer or mineral powder was added too fast or straight into the tank, so carbonates came out of solution as fine white solids.\"",
+   "proposed": "\"Some mineral powders cause a temporary haze as they dissolve. Some buffers make calcium and magnesium come out of solution as fine white solids, even when used correctly.\"",
+   "reason": "Correctly dosed mineral products can cause temporary haze. Precipitation is not always caused by incorrect dosing or limited to carbonates.",
+   "sourceUrl": "https://seachem.com/equilibrium.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mineral-haze",
+   "path": "firstSteps.1",
+   "current": "\"Test pH, KH and GH.\"",
+   "proposed": "\"Test pH, KH and GH. If pH has risen, test ammonia too.\"",
+   "reason": "A rise in pH increases the proportion of ammonia in its highly toxic form, which can make existing ammonia dangerous.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mineral-haze",
+   "path": "treatment",
+   "current": "\"Change 25 to 30% of the water and siphon up the white dust. If pH has moved by more than about 0.5, bring it back with several small water changes instead of another chemical.\"",
+   "proposed": "\"If the dose was correct and the fish and water tests are normal, let the haze clear. For an overdose or unsafe pH change, make small water changes with conditioned water and retest. Siphon up settled dust.\"",
+   "reason": "Some correctly dosed products cause harmless haze that clears within 15 to 30 minutes. A water change or reversal of an intended pH adjustment is not automatically necessary.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/115000196774-Info-Seachem-Equilibrium-Dosing-Instructions",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "surface-film",
+   "path": "treatment",
+   "current": "\"Steady surface movement usually ends it. If you need a calm surface for CO2, use a surface skimmer, on a timer if you like. Smoking, cooking oil and aerosol sprays near the tank can also leave a film.\"",
+   "proposed": "\"Steady surface movement usually clears a biofilm. A surface skimmer can also help. If you suspect contamination from sprays or other chemicals, remove the source, change water immediately and use fresh activated carbon.\"",
+   "reason": "Aerosol contamination can cause acute poisoning. Surface movement and skimming alone do not adequately treat chemical exposure.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/toxic-shock-the-everyday-chemicals-that-can-kill-your-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tannin-stained-water",
+   "path": "cautions.0",
+   "current": "\"Take carbon out before using medicine, because it removes the drug.\"",
+   "proposed": "\"Remove carbon and Purigen before medicating unless the medicine's instructions say otherwise. Both can remove some medicines.\"",
+   "reason": "The recommended resin can also remove medication ingredients such as malachite green and reduce treatment effectiveness.",
+   "sourceUrl": "https://www.seachem.com/paraguard.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "limescale-on-glass",
+   "path": "treatment",
+   "current": "\"Lower the water a few centimetres, hold a cloth dampened with white vinegar on the crust for 15 minutes, then scrape and wipe with clean water. Soak removable parts in vinegar outside the tank and rinse well.\"",
+   "proposed": "\"Unplug the heater and filter and let the heater cool before lowering the water. Scrape the crust with a plastic card. Use white vinegar on removable parts outside the tank and rinse well before replacing them.\"",
+   "reason": "Lowering the water can expose a powered heater. Acid can also run into an occupied tank despite partial draining.",
+   "sourceUrl": "https://www.vetofish.com/en/frequently-asked-questions/271396-how-to-remove-limescale-deposits-in-an-aquarium/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-substrate-gas",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "A rotten egg smell can indicate hydrogen sulphide exposure. Detectable hydrogen sulphide is a serious problem that can cause sudden mass mortality.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-substrate-gas",
+   "path": "firstSteps.1",
+   "current": "\"Smell the water you siphon out. No bad smell means low concern.\"",
+   "proposed": "\"Do not deliberately sniff siphoned water. A lack of smell does not rule out hydrogen sulphide.\"",
+   "reason": "Smell is an unreliable safety test for hydrogen sulphide. Exposure can quickly reduce the ability to detect it by smell.",
+   "sourceUrl": "https://www.cdc.gov/Niosh/npg/npgd0337.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-substrate-gas",
+   "path": "firstSteps.2",
+   "current": "\"Add an air stone before you disturb anything.\"",
+   "proposed": "\"Aerate strongly before disturbing anything.\"",
+   "reason": "Vigorous aeration removes hydrogen sulphide and fresh water dilutes it. Suspected exposure needs immediate action before routine substrate cleaning.",
+   "sourceUrl": "https://vfa.vic.gov.au/aquaculture/murray-cod-aquaculture/fish-health-management",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "heater-stuck-on",
+   "path": "cautions.1",
+   "current": "\"Let the heater cool in the water for 15 to 30 minutes after unplugging, before you lift it out.\"",
+   "proposed": "\"After unplugging, let the heater cool in the water for the time specified by its maker. If unsure, wait at least 30 minutes before lifting it out.\"",
+   "reason": "Some heaters permit 15 minutes, but others require at least 30 minutes. Removing a hot heater too soon risks burns and glass breakage.",
+   "sourceUrl": "https://fluvalaquatics.com/uk/wp-content/uploads/2023/05/1056-Fluval-T-Heaters_Manual_EU_May2_23_AP_WEB.pdf#page=6",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "heater-not-heating",
+   "path": "firstSteps.2",
+   "current": "\"Make sure the heater is fully underwater to its marked line and sits in good flow.\"",
+   "proposed": "\"Unplug the heater and let it cool before moving it.\"",
+   "reason": "A heater exposed to air may be dangerously hot. Handling or repositioning a powered heater risks injury, and some models cannot be fully submerged.",
+   "sourceUrl": "https://www.mbl.edu/research/resources-research-facilities/laboratory-operations/submersible-heaters",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "electric-shock-from-tank",
+   "path": "cause",
+   "current": "\"Mains current is leaking into the water from a damaged heater, pump, light or cable. It can kill you.\"",
+   "proposed": "\"A damaged heater, pump, light or cable may be leaking current into the water. Faulty electrical wiring can also cause a shock. It can kill you.\"",
+   "reason": "A shock can indicate a fault in the building's wiring or electricity supply as well as aquarium equipment.",
+   "sourceUrl": "https://www.electricalsafety.qld.gov.au/electrical-safety-home/shocks-and-tingles",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "electric-shock-from-tank",
+   "path": "firstSteps",
+   "current": "[\"Do not put your hand back in the water.\",\"Switch off the power at the breaker or fuse box, not at a wet plug.\",\"Unplug every aquarium device with dry hands.\",\"Get medical advice after any real shock, even if you feel fine.\"]",
+   "proposed": "[\"Stay away from the tank and warn others to keep clear.\",\"Seek medical attention immediately, even after a slight tingle.\",\"Call emergency services for loss of consciousness, breathing problems or an abnormal heartbeat.\",\"Call a licensed electrician or electricity supplier to make the area safe before touching equipment.\"]",
+   "reason": "A tingle is an electrical shock and warrants medical assessment. An unknown wiring fault can make equipment and the switchboard dangerous to touch.",
+   "sourceUrl": "https://worksafe.nt.gov.au/electrical-safety/information-for-the-community/what-to-do-if-you-get-an-electric-shock-or-tingle",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "electric-shock-from-tank",
+   "path": "treatment",
+   "current": "\"With the power off, inspect every cable and heater. Discard anything cracked, corroded or with water inside. Restore devices one at a time on a socket protected by an RCD or GFCI. If it trips again, the last item is faulty. Run a battery air pump for the fish while you work.\"",
+   "proposed": "\"Leave suspect equipment disconnected until a licensed electrician has checked the wiring and equipment. Replace damaged devices. Restore power only when confirmed safe. Use a battery air pump once the area is safe to approach.\"",
+   "reason": "Reconnecting suspect equipment after a shock risks further injury. An RCD trip does not conclusively identify the last appliance connected as faulty.",
+   "sourceUrl": "https://www.electricalsafety.qld.gov.au/electrical-safety-home/shocks-and-tingles",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+const say = (x) => fetch("/log", { method: "POST", body: String(x) });
+window.onerror = (m) => say(m); window.onunhandledrejection = (e) => say(e.reason?.stack ?? e.reason);
+const q = new URLSearchParams(location.search), room = q.get("room"), mode = q.get("mode"), geo = mode === "geo";
+const base = `/public/assets/rooms/${room}/`;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.toneMapping = THREE.AgXToneMapping; r.toneMappingExposure = geo ? 1 : 2.4;
+r.shadowMap.enabled = geo; r.shadowMap.type = THREE.PCFShadowMap;
+const scene = new THREE.Scene(); scene.background = new THREE.Color(geo ? 0xff00ff : 0);
+const tl = new THREE.TextureLoader(), load = (u) => tl.loadAsync(u);
+const index = await (await fetch("/public/assets/materials/index.json")).json();
+const gltf = await new GLTFLoader().loadAsync(geo ? `/assets-src/renders/${room}/cache/geo.glb` : base + "room.glb");
+const on = (k) => (mode.split("+").includes(k) ? 1 : 0), mix = new THREE.Vector3(on("day"), on("evening"), on("glow"));
+let day, evening, glow;
+if (geo) {
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x887766, 1.6));
+  const d = new THREE.DirectionalLight(0xfff0dd, 2.2); d.position.set(-6, 5.2, 4.5); d.castShadow = true; d.shadow.mapSize.set(4096, 4096); d.shadow.bias = -.0004; d.shadow.normalBias = .004;
+  Object.assign(d.shadow.camera, { left: -5, right: 5, top: 5, bottom: -5, near: .1, far: 20 }); d.target.position.set(0, 0, 1.5); scene.add(d, d.target);
+} else {
+  [day, evening, glow] = await Promise.all(["day", "evening", "glow"].map((n) => load(base + n + ".webp")));
+  for (const t of [day, evening, glow]) { t.flipY = false; t.colorSpace = THREE.NoColorSpace; t.channel = 1; t.anisotropy = 4; }
+  const px = async (n) => { const b = await createImageBitmap(await (await fetch(base + n)).blob()), c = new OffscreenCanvas(b.width, b.height).getContext("2d"); c.drawImage(b, 0, 0); return c.getImageData(0, 0, b.width, b.height); };
+  const [ed, ee] = await Promise.all([px("env-day.webp"), px("env-evening.webp")]);
+  const f = new Float32Array(ed.width * ed.height * 4), dec = Array.from({ length: 256 }, (_, i) => 8 * (i / 255) ** 2.2);
+  for (let y = 0; y < ed.height; y++) for (let x = 0; x < ed.width; x++) { const a = (y * ed.width + x) * 4, b = ((ed.height - 1 - y) * ed.width + x) * 4; for (let k = 0; k < 3; k++) f[b + k] = dec[ed.data[a + k]] * mix.x + dec[ee.data[a + k]] * mix.y; f[b + 3] = 1; }
+  const env = new THREE.DataTexture(f, ed.width, ed.height, THREE.RGBAFormat, THREE.FloatType); env.mapping = THREE.EquirectangularReflectionMapping; env.magFilter = env.minFilter = THREE.LinearFilter; env.needsUpdate = true;
+  scene.environment = new THREE.PMREMGenerator(r).fromEquirectangular(env).texture;
+}
+const maps = {};
+const shared = (mid) => (maps[mid] ??= (async () => {
+  const i = index.find((m) => m.id === mid), d = `/public/assets/materials/${mid}/`;
+  const [a, n, o] = await Promise.all(["albedo", "normal", "orm"].map((x) => load(d + x + ".webp")));
+  for (const t of [a, n, o]) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.setScalar(1 / i.metersPerTile); t.anisotropy = 8; t.flipY = false; }
+  a.colorSpace = THREE.SRGBColorSpace;
+  return new THREE.MeshPhysicalMaterial({ map: a, normalMap: n, normalScale: new THREE.Vector2(i.normalScale, i.normalScale), roughnessMap: o, metalnessMap: o, roughness: 1, metalness: 1, clearcoat: i.clearcoat, clearcoatRoughness: .12 });
+})());
+await Promise.all(gltf.scene.children.slice().map(async (o) => {
+  let m = o.material; const name = m.name;
+  if (name.startsWith("mat:")) { m = (await shared(name.slice(4))).clone(); m.name = name; }
+  if (geo) { if (name === "own:courtyard") o.visible = false; else o.castShadow = o.receiveShadow = !name.includes("glass"); if (m.metalness > .5) { m.metalness = .3; m.metalnessMap = null; } }
+  else if (name !== "own:window-glass") {
+    m.lightMap = day; m.lightMapIntensity = 1;
+    m.onBeforeCompile = (s) => {
+      s.uniforms.lmE = { value: evening }; s.uniforms.lmG = { value: glow }; s.uniforms.lmMix = { value: mix };
+      s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nuniform sampler2D lmE, lmG; uniform vec3 lmMix; vec3 lmDec(vec4 t){return 8.*pow(t.rgb,vec3(2.2));}")
+        .replace("#include <lights_fragment_maps>", THREE.ShaderChunk.lights_fragment_maps
+          .replace("lightMapTexel.rgb * lightMapIntensity", "lmDec(lightMapTexel)*lmMix.x + lmDec(texture2D(lmE, vLightMapUv))*lmMix.y + lmDec(texture2D(lmG, vLightMapUv))*lmMix.z")
+          .replace("irradiance += getIBLIrradiance( geometryNormal );", "")
+          + "\n#ifdef USE_LIGHTMAP\n float so = clamp(dot(lightMapIrradiance, vec3(.33)) * 2.2, .12, 1.); radiance *= so;\n #ifdef USE_CLEARCOAT\n clearcoatRadiance *= so;\n #endif\n#endif\n");
+    };
+  }
+  o.material = m;
+}));
+scene.add(gltf.scene);
+for (const v of q.get("views").split("|")) {
+  const [name, rest] = v.split("="), [p, t, fov, w = 1280, h = 800] = rest.split(";"), cam = new THREE.PerspectiveCamera(+fov, w / h, .03, 60);
+  cam.position.set(...p.split(",").map(Number)); cam.lookAt(...t.split(",").map(Number));
+  r.setSize(+w, +h); r.render(scene, cam); r.render(scene, cam);
+  const b = await new Promise((ok) => r.domElement.toBlob(ok, "image/png"));
+  await fetch(`/save?name=gl-${name}-${mode}`, { method: "POST", body: b });
+}
+say(JSON.stringify(r.info.render)); await fetch("/done", { method: "POST" });
+</script></body></html>

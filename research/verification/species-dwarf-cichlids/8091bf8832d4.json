@@ -1,0 +1,93 @@
+{
+ "file": "species-dwarf-cichlids",
+ "ids": [
+  "african-butterfly-cichlid",
+  "agassizs-dwarf-cichlid",
+  "altum-angelfish",
+  "angelfish",
+  "apistogramma-borellii",
+  "cockatoo-dwarf-cichlid",
+  "apistogramma-ortegai",
+  "apistogramma-panduro",
+  "german-blue-ram",
+  "banded-dwarf-cichlid",
+  "blue-dwarf-cichlid",
+  "blue-steel-dwarf-cichlid"
+ ],
+ "hashes": {
+  "african-butterfly-cichlid": "5d13aecec5f9",
+  "agassizs-dwarf-cichlid": "3eb2e6c5d79f",
+  "altum-angelfish": "5b1a4252366f",
+  "angelfish": "a910a17641da",
+  "apistogramma-borellii": "3e7bcafb485e",
+  "cockatoo-dwarf-cichlid": "964cd9b5309a",
+  "apistogramma-ortegai": "a4b2eeece4e0",
+  "apistogramma-panduro": "f66534f7d007",
+  "german-blue-ram": "d168a6afe14d",
+  "banded-dwarf-cichlid": "91485226c4d8",
+  "blue-dwarf-cichlid": "2465c0ab087a",
+  "blue-steel-dwarf-cichlid": "25728fc6310f"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "african-butterfly-cichlid",
+  "agassizs-dwarf-cichlid",
+  "altum-angelfish",
+  "angelfish",
+  "apistogramma-borellii",
+  "cockatoo-dwarf-cichlid",
+  "apistogramma-ortegai",
+  "apistogramma-panduro",
+  "german-blue-ram",
+  "banded-dwarf-cichlid",
+  "blue-dwarf-cichlid",
+  "blue-steel-dwarf-cichlid"
+ ],
+ "corrections": [
+  {
+   "id": "altum-angelfish",
+   "path": "groupNote",
+   "current": "\"Keep 5 or 6 together from a young age. Small numbers stay nervous and stop feeding.\"",
+   "proposed": "\"Keep 5 or 6 together from a young age. Fish kept alone may become nervous and withdrawn.\"",
+   "reason": "Groups of five or six are recommended, but smaller groups do not inevitably stop feeding. Established breeding pairs can be maintained separately.",
+   "sourceUrl": "https://aquainfo.nl/en/article/pterophyllum-altum/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cockatoo-dwarf-cichlid",
+   "path": "aliases.3",
+   "current": "\"A201\"",
+   "proposed": "\"A200\"",
+   "reason": "The DATZ code for A. cacatuoides is A200. A201 identifies the related Rio Jurua form.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/apistogramma-cacatuoides/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-steel-dwarf-cichlid",
+   "path": "compatibility",
+   "current": "\"A shoal of ember, neon or cardinal tetras overhead makes it bolder. Do not keep it with true umbrella dwarf cichlids or Agassiz's dwarf cichlids, since it is sold under both names and will crossbreed.\"",
+   "proposed": "\"A shoal of ember, neon or cardinal tetras overhead makes it bolder. Keep it apart from umbrella dwarf cichlids and Agassiz's dwarf cichlids, as it is often sold under both names.\"",
+   "reason": "Misidentification is documented, but inevitable crossbreeding with both named species is unsupported. The reported successful crosses involved A. caetei.",
+   "sourceUrl": "https://dwarfcichlid.com/apistogramma/sp-steel-blue/",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "apistogramma-ortegai",
+   "note": "The original description reports clear acidic water. Blackwater dependence and crossbreeding with A. agassizii or A. bitaeniata remain unverified."
+  },
+  {
+   "id": "german-blue-ram",
+   "note": "Six adults in 150 L is disputed. Some breeders report success, while Aquarium Co-Op recommends that volume for two pairs and Seriously Fish advises separating breeding pairs."
+  },
+  {
+   "id": "blue-steel-dwarf-cichlid",
+   "note": "Hybrid ancestry remains probable but unconfirmed. Reliable species-specific GH and lifespan data are limited."
+  }
+ ]
+}

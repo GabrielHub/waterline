@@ -1,0 +1,129 @@
+{
+ "file": "species-livebearers-killifish",
+ "ids": [
+  "guppy",
+  "endlers-livebearer",
+  "molly",
+  "liberty-molly",
+  "sailfin-molly",
+  "giant-sailfin-molly",
+  "platy",
+  "variatus-platy",
+  "swordtail",
+  "picta-swamp-guppy",
+  "black-chin-livebearer",
+  "blue-bellied-limia"
+ ],
+ "hashes": {
+  "guppy": "f28cb70da962",
+  "endlers-livebearer": "b7fb5f9cddbf",
+  "molly": "f23a43e235df",
+  "liberty-molly": "d3f88ac8544f",
+  "sailfin-molly": "01f41abd036f",
+  "giant-sailfin-molly": "4148bdf83fe3",
+  "platy": "ba44720c241b",
+  "variatus-platy": "557683caf664",
+  "swordtail": "31edece933c0",
+  "picta-swamp-guppy": "0f2d9847720b",
+  "black-chin-livebearer": "792374c921f2",
+  "blue-bellied-limia": "0c042d6ce8d1"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "guppy",
+  "endlers-livebearer",
+  "molly",
+  "liberty-molly",
+  "sailfin-molly",
+  "giant-sailfin-molly",
+  "platy",
+  "variatus-platy",
+  "swordtail",
+  "picta-swamp-guppy",
+  "black-chin-livebearer",
+  "blue-bellied-limia"
+ ],
+ "corrections": [
+  {
+   "id": "guppy",
+   "path": "flags",
+   "current": "[\"long-fins\",\"hard-water\",\"hybridises\"]",
+   "proposed": "[\"long-fins\",\"hard-water\",\"hybridises\",\"jumper\"]",
+   "reason": "A peer-reviewed study documented spontaneous jumps out of home aquariums and specifically recommended tight covers.",
+   "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061617",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "endlers-livebearer",
+   "path": "flags",
+   "current": "[\"hard-water\",\"hybridises\"]",
+   "proposed": "[\"hard-water\",\"hybridises\",\"jumper\"]",
+   "reason": "Endlers are documented aquarium jumpers and need a secure cover.",
+   "sourceUrl": "https://aquariumtidings.com/endlers-livebearers-care/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "molly",
+   "path": "flags",
+   "current": "[\"hard-water\",\"hybridises\"]",
+   "proposed": "[\"hard-water\",\"hybridises\",\"jumper\"]",
+   "reason": "Short-finned mollies can jump out of aquariums. Their husbandry guidance recommends a fitted cover.",
+   "sourceUrl": "https://www.allfishes.org/fishes/freshwater/black-molly/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "sailfin-molly",
+   "path": "flags",
+   "current": "[\"long-fins\",\"hard-water\",\"conspecific-aggression\",\"hybridises\"]",
+   "proposed": "[\"long-fins\",\"hard-water\",\"conspecific-aggression\",\"hybridises\",\"jumper\"]",
+   "reason": "Sailfin mollies can jump out. Researchers specifically covered breeding tanks with netting to prevent escapes.",
+   "sourceUrl": "https://ija.scholasticahq.com/article/20409-effect-of-salinity-on-gestation-period-fry-production-and-growth-performance-of-the-sailfin-molly-poecilia-latipinna-lesueur-in-captivity/attachment/52691.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "picta-swamp-guppy",
+   "path": "scientific",
+   "current": "\"Micropoecilia picta\"",
+   "proposed": "\"Poecilia picta\"",
+   "reason": "FishBase, NCBI and the Smithsonian recognise Poecilia picta as the current scientific name. Micropoecilia picta is a synonym.",
+   "sourceUrl": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=69234",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "picta-swamp-guppy",
+   "path": "aliases.0",
+   "current": "\"Poecilia picta\"",
+   "proposed": "\"Micropoecilia picta\"",
+   "reason": "Retain the former scientific combination as an alias after updating the accepted name.",
+   "sourceUrl": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=69234",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "picta-swamp-guppy",
+   "path": "sexing",
+   "current": "\"Males are red to orange with dark spots and stay near 3 cm. Females are plain silver-grey and larger.\"",
+   "proposed": "\"Males have a gonopodium, dark spots and a grey-green or orange-red body, and reach about 3 cm. Females are grey and larger.\"",
+   "reason": "Red colouring occurs in only some males. The Smithsonian describes grey-green as the usual male colour, and published research confirms both red and non-red males.",
+   "sourceUrl": "https://biogeodb.stri.si.edu/caribbean/en/thefishes/species/5647",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "liberty-molly",
+   "note": "FishBase lists only El Salvador, while Eschmeyer's Catalog and livebearer specialists report a wider Central American range."
+  },
+  {
+   "id": "giant-sailfin-molly",
+   "note": "Sources disagree on whether this species is particularly prone to jumping. A cover is prudent, but the jumper flag remains uncertain."
+  }
+ ]
+}

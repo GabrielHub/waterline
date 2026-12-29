@@ -1,0 +1,83 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "feeding-amounts-and-schedules",
+  "holiday-care",
+  "stress-signs"
+ ],
+ "hashes": {
+  "feeding-amounts-and-schedules": "960b76d6a888",
+  "holiday-care": "200732c8c9ea",
+  "stress-signs": "cdd80f2ab38a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "feeding-amounts-and-schedules",
+  "holiday-care",
+  "stress-signs"
+ ],
+ "corrections": [
+  {
+   "id": "feeding-amounts-and-schedules",
+   "path": "sections.0.body",
+   "current": "\"Fish are cold-blooded and do not spend energy keeping warm, so they need far less food than people expect. A useful upper figure for an adult is about 3 percent of body weight a day. Ten small tetras weighing half a gram each weigh 5 g together, so their daily ration is about 0.15 g. That is a small pinch.\\n\\nYou do not need scales. Offer a little, watch, and stop while the fish are still interested. Everything should be gone within two minutes. If food reaches the bottom and stays there, you gave too much. Cut the next portion by a third.\\n\\nLook at the fish from the front and from above. A gently rounded belly is right. A hollow belly or a sharp ridge along the back means it is underfed or ill. A belly that stays swollen for days suggests overfeeding, constipation, eggs or disease.\"",
+   "proposed": "\"Fish are cold-blooded and do not spend energy keeping warm, so they need far less food than people expect. A useful upper figure for an adult is about 3 percent of body weight a day. Ten small tetras weighing half a gram each weigh 5 g together, so their daily ration is about 0.15 g. That is a small pinch.\\n\\nYou do not need scales. Offer a little, watch, and stop while the fish are still interested. Most flakes and small pellets should be gone within two minutes. Allow longer for sinking wafers and slow grazers, following the food label. If food remains uneaten after the feeding period, cut the next portion by a third.\\n\\nLook at the fish from the front and from above. A gently rounded belly is right. A hollow belly or a sharp ridge along the back means it is underfed or ill. A belly that stays swollen for days suggests overfeeding, constipation, eggs or disease.\"",
+   "reason": "The two-minute rule does not apply to all foods. Hikari allows 20 minutes for sinking wafers and two hours for mini algae wafers. Cutting portions because these remain on the bottom could underfeed grazers.",
+   "sourceUrl": "https://hikariusa.com/tropical_folder/mini_algae_wafers.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "feeding-amounts-and-schedules",
+   "path": "sections.3.body",
+   "current": "\"Overfeeding harms fish mostly through the water. Uneaten food rots and releases ammonia. Extra waste raises nitrate and phosphate. The bacteria that break it all down use up oxygen. The first signs are cloudy water, a smell, more algae, a rising number of snails and flatworms, and brown sludge in the gravel.\\n\\nIf someone has tipped in half a pot of food, act straight away.\\n1. Net and siphon out as much as you can.\\n2. Change 50 percent of the water, temperature matched and conditioned.\\n3. Add an air stone.\\n4. Do not feed for two days.\\n5. Test ammonia and nitrite daily for a week, and change water again if either reaches 0.25 mg/L.\\n\\nWhen several people share a tank, agree on one feeder, or put the day's food in a labelled pill box. An empty compartment means the fish have been fed.\"",
+   "proposed": "\"Overfeeding harms fish mostly through the water. Uneaten food rots and releases ammonia. Extra waste raises nitrate and phosphate. The bacteria that break it all down use up oxygen. The first signs are cloudy water, a smell, more algae, a rising number of snails and flatworms, and brown sludge in the gravel.\\n\\nIf someone has tipped in half a pot of food, act straight away.\\n1. Net and siphon out as much as you can.\\n2. Change 50 percent of the water, temperature matched and conditioned.\\n3. Add an air stone.\\n4. Stop feeding healthy adults for two days. Give fry small, carefully measured meals.\\n5. Test ammonia and nitrite daily for at least a week, and change water again if either is detected. Continue testing until both stay at zero.\\n\\nWhen several people share a tank, agree on one feeder, or put the day's food in a labelled pill box. An empty compartment means the fish have been fed.\"",
+   "reason": "UF/IFAS excludes fry from its advice that a short fast is generally safe. Merck also identifies nitrite toxicity above 0.1 mg/L in susceptible fish, so waiting for 0.25 mg/L can delay intervention.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA031/pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "holiday-care",
+   "path": "sections.4.body",
+   "current": "\"Put the light on a timer. Six to eight hours a day is plenty while you are away, and it slows algae. Leaving a light on all the time stresses fish, and leaving it off for a week will not kill established plants, although it does set them back.\\n\\nIn summer, think about heat. A closed room can pass 30 C. Leave the blinds down, raise the lid a little if your fish do not jump, and add an air stone, since warm water holds less oxygen. In winter, leave the room heating on low so that the heater can cope.\\n\\nFor two weeks or more, arrange one 25 percent water change around the middle, with water conditioner measured out in advance. A plug that reports power use or a cheap Wi-Fi camera pointed at the thermometer gives real peace of mind.\\n\\nWhen you return, look at the fish first, test the water, change 25 percent, and go back to normal portions over two days.\"",
+   "proposed": "\"Put the light on a timer. Six to eight hours a day is plenty while you are away, and it slows algae. Leaving a light on all the time stresses fish. A week without light can set plants back or kill sensitive ones.\\n\\nIn summer, think about heat. A closed room can pass 30 C. Leave the blinds down, raise the lid a little if your fish do not jump, and add an air stone, since warm water holds less oxygen. In winter, leave the room heating on low so that the heater can cope.\\n\\nFor two weeks or more, arrange water changes according to the tank's usual needs, with water conditioner measured out in advance. A plug that reports power use or a cheap Wi-Fi camera pointed at the thermometer gives real peace of mind.\\n\\nWhen you return, look at the fish first, test the water, change 25 percent, and go back to normal portions over two days.\"",
+   "reason": "Practical Fishkeeping warns that weaker plants can die with the lights left off. A single water change also cannot cover every extended absence because the required frequency depends on stocking and filtration.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-do-i-look-after-my-aquarium-while-on-holiday/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "stress-signs",
+   "path": "sections.0.body",
+   "current": "\"Stress is what happens when a fish has to work to keep its body in balance. A short scare is harmless. Heart and breathing rate rise, stored sugar is released, and the fish recovers within hours.\\n\\nStress that lasts is different. The fish keeps drawing on its reserves. The slime coat, which is its main barrier against infection, becomes thinner. White blood cells work less well, and cold water makes this worse. Freshwater fish also take on water all the time and have to pump it out, and that job becomes harder.\\n\\nFor a while the fish may look normal. Then a parasite or bacterium that was always present gets the upper hand. That is why disease so often follows a move, a cold spell or a filter failure by one or two weeks. If you treat the disease but leave the cause, it returns.\"",
+   "proposed": "\"Stress is what happens when a fish has to work to keep its body in balance. A short scare is usually harmless. Heart and breathing rate can rise, stored sugar is released, and the fish often recovers within hours.\\n\\nStress that lasts is different. The fish keeps drawing on its reserves. The slime coat, which is its main barrier against infection, can become less effective. Some stressed fish produce extra mucus. White blood cells work less well, and cold water makes this worse. Freshwater fish also take on water all the time and have to pump it out, and that job becomes harder.\\n\\nFor a while the fish may look normal. Then a parasite or bacterium that was always present gets the upper hand. That is why disease so often follows a move, a cold spell or a filter failure by one or two weeks. If you treat the disease but leave the cause, it can return.\"",
+   "reason": "Stress can impair the protective properties of mucus without thinning it. Some stressors cause excessive mucus production. The Southern Regional Aquaculture Center describes both responses.",
+   "sourceUrl": "https://extension.msstate.edu/sites/default/files/topic-files/diseases/diseases-landing-page/SRAC_0474.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "stress-signs",
+   "path": "sections.2.body",
+   "current": "\"1. Read the thermometer. Compare it with last week, and feel whether the heater is working.\\n2. Look at the filter. Is water moving as strongly as usual?\\n3. Test ammonia and nitrite. Either one above zero in an established tank is a finding. Above 0.25 mg/L, act today.\\n4. Test pH and, if you can, KH. A pH well below its usual value in an old tank means the buffer has run out.\\n5. Test nitrate. Over about 50 mg/L means water changes have fallen behind.\\n6. Think back over 48 hours. New fish, a new product, a missed dose of conditioner, spray in the room, a large clean, extra food?\\n7. Watch for five minutes without moving. Bullying often stops when people come close.\\n\\nWrite the results down. The pattern over two or three tests tells you more than any single number.\"",
+   "proposed": "\"1. Read the thermometer. Compare it with last week and check the heater indicator without touching the heater.\\n2. Look at the filter. Is water moving as strongly as usual?\\n3. Test ammonia and nitrite. If either is detected in an established tank, investigate and act straight away.\\n4. Test pH and, if you can, KH. A pH well below its usual value in an old tank can mean the buffer has run out.\\n5. Test nitrate. Over about 50 mg/L warrants checking the source water, feeding, stocking and water changes.\\n6. Think back over 48 hours. New fish, a new product, a missed dose of conditioner, spray in the room, a large clean, extra food?\\n7. Watch for five minutes without moving. Bullying often stops when people come close.\\n\\nWrite the results down. The pattern over two or three tests tells you more than any single number.\"",
+   "reason": "Aqueon explicitly warns against touching hot heaters. Nitrite can cause stress below 0.25 mg/L. Carbon dioxide can lower pH without exhausting KH, and high source-water nitrate can produce high tank readings despite regular water changes.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/instructions/heating/glass-adjustable-heater_instruction_all-sizes-pdf.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "stress-signs",
+   "path": "sections.3.body",
+   "current": "\"- Ammonia or nitrite: change at least 50 percent of the water, stop feeding, find out why the filter is not coping.\\n- Low oxygen: more surface movement, an air stone, fewer fish, cooler water in hot weather.\\n- Chlorine or chloramine: dose conditioner for the whole tank volume at once.\\n- Wrong or swinging temperature: correct it slowly, by about 1 C per hour.\\n- Bullying: separate, add cover, correct the group size.\\n- Too few of its own kind: enlarge the group or rehome.\\n- Too much light or open space: floating plants, shade, a dark background, at least 8 hours of darkness.\\n- Noise and vibration: move speakers, stop children tapping the glass.\\n- Wrong water for the species: adjust over weeks, or keep fish that suit your tap.\\n\\nFix one thing at a time where you can, so that you learn what the problem was. Ammonia, nitrite, chlorine and low oxygen cannot wait. Deal with those first.\"",
+   "proposed": "\"- Ammonia or nitrite: normally change at least 50 percent of the water with conditioned, temperature-matched water. Reduce or stop feeding and check the filter. If total ammonia is very high and pH is low, avoid a sudden pH rise. Move fish to clean water matched for pH and temperature.\\n- Low oxygen: more surface movement, an air stone, fewer fish, cooler water in hot weather.\\n- Chlorine or chloramine: immediately use a conditioner suitable for the contaminant, following the label for treatment in the tank.\\n- Wrong or swinging temperature: correct it slowly, by about 1 C per hour.\\n- Bullying: separate, add cover, correct the group size.\\n- Too few of its own kind: enlarge the group or rehome.\\n- Too much light or open space: floating plants, shade, a dark background, at least 8 hours of darkness.\\n- Noise and vibration: move speakers, stop children tapping the glass.\\n- Wrong water for the species: adjust over weeks, or keep fish that suit your tap.\\n\\nFix one thing at a time where you can, so that you learn what the problem was. Ammonia, nitrite, chlorine and low oxygen cannot wait. Deal with those first.\"",
+   "reason": "Merck warns that a large water change in acidic water with very high total ammonia can raise pH and convert ammonium into toxic ammonia. Chloramine treatment also requires a suitable product because ordinary dechlorination can release ammonia.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

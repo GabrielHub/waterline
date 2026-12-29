@@ -1,0 +1,173 @@
+{
+ "file": "species-tetras-2",
+ "ids": [
+  "silver-hatchetfish",
+  "platinum-hatchetfish",
+  "marbled-hatchetfish",
+  "pygmy-hatchet-fish",
+  "marbled-headstander",
+  "spotted-headstander",
+  "striped-headstander",
+  "flagtail-prochilodus",
+  "silver-prochilodus",
+  "silver-dollar",
+  "spotted-silver-dollar",
+  "redhook-silver-dollar"
+ ],
+ "hashes": {
+  "silver-hatchetfish": "5112b295fcfa",
+  "platinum-hatchetfish": "56b79cf0bbf9",
+  "marbled-hatchetfish": "e7c739772dd8",
+  "pygmy-hatchet-fish": "eed8ec3cca25",
+  "marbled-headstander": "b3883251d01b",
+  "spotted-headstander": "d41ba8447685",
+  "striped-headstander": "eda960e8ec4d",
+  "flagtail-prochilodus": "4178ee9814b2",
+  "silver-prochilodus": "fd9fc595a39e",
+  "silver-dollar": "8ce902c8d5ed",
+  "spotted-silver-dollar": "9862d4d2ebc9",
+  "redhook-silver-dollar": "a9b2cd3b6892"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "silver-hatchetfish",
+  "platinum-hatchetfish",
+  "marbled-hatchetfish",
+  "pygmy-hatchet-fish",
+  "marbled-headstander",
+  "spotted-headstander",
+  "striped-headstander",
+  "flagtail-prochilodus",
+  "silver-prochilodus",
+  "silver-dollar",
+  "spotted-silver-dollar",
+  "redhook-silver-dollar"
+ ],
+ "corrections": [
+  {
+   "id": "silver-hatchetfish",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Successful captive breeding has been reported on rare occasions. Aquarium Co-Op and Aquarium Glaser also confirm captive-bred stock.",
+   "sourceUrl": "https://fish.mongabay.com/gasteropelecidae.htm",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "platinum-hatchetfish",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "An Ostrava Zoo aquarist documented three aquarium spawnings and successfully raised hundreds of fry.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/first-spotfin-hatchetfish-aquarium-breeding-on-record",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "platinum-hatchetfish",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Dwarf shrimp can be eaten. Larger Amano shrimp are safer companions.",
+   "sourceUrl": "https://www.garnelio.de/en/products/platinbeilbauch-thoracocharax-stellatus",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "marbled-hatchetfish",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Tropical Fish Hobbyist confirms successful aquarium breeding. FishBase also describes egg development and hatching.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/carnegiella-strigata",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-headstander",
+   "path": "flags",
+   "current": "[\"conspecific-aggression\",\"fin-nipper\",\"plant-eater\",\"needs-cover\",\"wild-caught\"]",
+   "proposed": "[\"conspecific-aggression\",\"fin-nipper\",\"plant-eater\",\"needs-cover\",\"wild-caught\",\"jumper\"]",
+   "reason": "Marbled headstanders can jump when frightened. Practical Fishkeeping and Mongabay both recommend precautions against escape.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-to-keep-headstanders-in-the-aquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "spotted-headstander",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"slow-eater\",\"blackwater\",\"wild-caught\"]",
+   "proposed": "[\"needs-cover\",\"slow-eater\",\"blackwater\",\"wild-caught\",\"jumper\"]",
+   "reason": "Practical Fishkeeping specifically includes spotted headstanders among species that can jump when disturbed and need a tight cover.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-to-keep-headstanders-in-the-aquarium",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "striped-headstander",
+   "path": "flags",
+   "current": "[\"conspecific-aggression\",\"territorial\",\"jumper\",\"high-oxygen\",\"needs-cover\"]",
+   "proposed": "[\"conspecific-aggression\",\"territorial\",\"jumper\",\"high-oxygen\",\"needs-cover\",\"fin-nipper\"]",
+   "reason": "Striped headstanders can nip trailing fins, particularly on slow-moving tankmates. Practical Fishkeeping and Mongabay both warn of this behavior.",
+   "sourceUrl": "https://amp.mongabay.com/fish/species/Anostomus_anostomus.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "silver-prochilodus",
+   "path": "origin",
+   "current": "\"Central Amazon basin, Brazil\"",
+   "proposed": "\"Amazon basin in Brazil, Colombia and Peru\"",
+   "reason": "A 2024 peer-reviewed study confirmed the species in Peru through morphology and DNA barcoding and documented earlier records from Brazil and Colombia.",
+   "sourceUrl": "https://repositorio.iiap.gob.pe/items/454dd5e5-9bbf-4405-a1e4-d6053c2f5324",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "redhook-silver-dollar",
+   "path": "sexing",
+   "current": "\"Not established; males may carry a longer anal fin.\"",
+   "proposed": "\"Mature males have a second lobe on the anal fin. Females have a single red hook.\"",
+   "reason": "FishBase and the scientific identification guide Peixes do Rio Madeira describe the distinctive second anal-fin lobe in males.",
+   "sourceUrl": "https://www.fishbase.se/summary/Myloplus-rubripinnis.html",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "pygmy-hatchet-fish",
+   "note": "Reliable species-specific lifespan data are scarce. Published aquarium estimates overlap the stated range."
+  },
+  {
+   "id": "spotted-headstander",
+   "note": "Group recommendations vary considerably. Aquarium Glaser recommends 10 to 15 and reports mostly captive-bred stock, while other suppliers still sell wild fish."
+  },
+  {
+   "id": "striped-headstander",
+   "note": "Commercial breeding is established, but reports of successful home aquarium breeding remain poorly documented."
+  },
+  {
+   "id": "flagtail-prochilodus",
+   "note": "Species-specific evidence for a typical captive lifespan of 10 to 15 years is limited."
+  },
+  {
+   "id": "silver-prochilodus",
+   "note": "Aquarium Industries gives a lifespan of 5 to 10 years, while other aquarium sources report longer lives. A typical range remains uncertain."
+  },
+  {
+   "id": "silver-dollar",
+   "note": "Metynnis hypsauchen is a separate valid species sharing the common name and care requirements. Its inclusion as an alias depends on whether aliases serve as trade-name search terms or taxonomic synonyms."
+  },
+  {
+   "id": "spotted-silver-dollar",
+   "note": "Species-specific longevity evidence is limited. Commercial breeding has been reported, but reliable home aquarium breeding accounts are scarce."
+  },
+  {
+   "id": "redhook-silver-dollar",
+   "note": "A hobbyist reported raising about 50 fry in 2017, but established species profiles still describe aquarium breeding as unrecorded. Independent confirmation is lacking."
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "melanogenys-sand-cichlid",
+  "macrops-sand-cichlid",
+  "flame-rainbow-sand-cichlid",
+  "papilio-sand-cichlid",
+  "kendalli-lamprologus",
+  "trewavasae-petrochromis",
+  "spotfin-goby-cichlid",
+  "helianthus-cichlid",
+  "marunguensis-cichlid",
+  "permaxillaris-cichlid",
+  "moorii-lamprologus",
+  "sumbu-dwarf-compressiceps"
+ ],
+ "hashes": {
+  "melanogenys-sand-cichlid": "c1f33b38328b",
+  "macrops-sand-cichlid": "33cb1c3f02d4",
+  "flame-rainbow-sand-cichlid": "e76eaac67de8",
+  "papilio-sand-cichlid": "e820e9da3190",
+  "kendalli-lamprologus": "c5eb7bd83f4d",
+  "trewavasae-petrochromis": "71b7edb1f365",
+  "spotfin-goby-cichlid": "7eb8c9039344",
+  "helianthus-cichlid": "28def88c9f36",
+  "marunguensis-cichlid": "beb5f1e0eaa8",
+  "permaxillaris-cichlid": "ac8c27fc3671",
+  "moorii-lamprologus": "43aab17cb52d",
+  "sumbu-dwarf-compressiceps": "15efeff29b1c"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "melanogenys-sand-cichlid",
+  "macrops-sand-cichlid",
+  "flame-rainbow-sand-cichlid",
+  "papilio-sand-cichlid",
+  "kendalli-lamprologus",
+  "trewavasae-petrochromis",
+  "spotfin-goby-cichlid",
+  "helianthus-cichlid",
+  "marunguensis-cichlid",
+  "permaxillaris-cichlid",
+  "moorii-lamprologus",
+  "sumbu-dwarf-compressiceps"
+ ],
+ "corrections": [
+  {
+   "id": "melanogenys-sand-cichlid",
+   "path": "aliases",
+   "current": "[\"Xenotilapia melanogenys\",\"Enantiopus Kilesa\",\"Shimmering Sand Cichlid\"]",
+   "proposed": "[\"Xenotilapia melanogenys\",\"Black-Chinned Xenotilapia\",\"Shimmering Sand Cichlid\"]",
+   "reason": "Kilesa is a distinct, potentially undescribed taxon with different jaw proportions and breeding colours.",
+   "sourceUrl": "https://tanganyika.si/Tanganjika/Enantiopus/Enantiopus%20melanogenys/slides/Enantiopus%20melanogenys.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "melanogenys-sand-cichlid",
+   "path": "origin",
+   "current": "\"Shallow sand plains of Lake Tanganyika\"",
+   "proposed": "\"Sandy bottoms of Lake Tanganyika, moving into shallow water to breed\"",
+   "reason": "The species normally occupies deeper sandy areas and moves into shallower water for breeding.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/xenotilapia-melanogenys/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "melanogenys-sand-cichlid",
+   "path": "sexing",
+   "current": "\"Males are larger with a yellow and black throat and blue streaks in breeding dress. Females stay pale.\"",
+   "proposed": "\"Males are larger with a black chin and longer dorsal and anal fins. Females stay pale.\"",
+   "reason": "The yellow throat is characteristic of Kilesa. Melanogenys has a dark chin.",
+   "sourceUrl": "https://www.destin-tanganyika.com/les-enantiopus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flame-rainbow-sand-cichlid",
+   "path": "origin",
+   "current": "\"Wave-swept sandy shallows of Lake Tanganyika\"",
+   "proposed": "\"Shallow, sediment-rich sand near sheltered bays and river mouths in Lake Tanganyika\"",
+   "reason": "Species accounts describe sheltered, often turbid shallows as its typical habitat.",
+   "sourceUrl": "https://www.tanganyika.si/Tanganjika/Callochromis/Callochromis%20pleurospilus/slides/Callochromis%20pleurospilus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flame-rainbow-sand-cichlid",
+   "path": "care",
+   "current": "\"It vanishes into the sand in a blink, so use grains under 1 mm and no buried stones. Oblique light brings out the green, red and gold spangles. Keep water moving across the bottom, as it comes from wave-washed shores.\"",
+   "proposed": "\"It vanishes into the sand in a blink, so use grains under 1 mm and no buried stones. Oblique light brings out the green, red and gold spangles. Provide rocks and hiding places for females.\"",
+   "reason": "The wave-washed habitat explanation is incorrect. Sheltered sandy habitats are typical, and females benefit from refuges.",
+   "sourceUrl": "https://www.tanganyika.si/Tanganjika/Callochromis/Callochromis%20pleurospilus/slides/Callochromis%20pleurospilus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flame-rainbow-sand-cichlid",
+   "path": "groupNote",
+   "current": "\"One male and at least four females. Another male can be added only with a second open sand patch.\"",
+   "proposed": "\"One male and at least four females. Keep only one male in this tank and give females places to hide.\"",
+   "reason": "Males can chase rivals throughout the aquarium until they die of exhaustion. A second sand patch alone does not protect a subordinate male.",
+   "sourceUrl": "https://basny.org/Documents/Aquatica/2013/BAS-Aquatica-May-June-2013-COLOR.pdf#page=21",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "papilio-sand-cichlid",
+   "path": "minTankL",
+   "current": "200",
+   "proposed": "300",
+   "reason": "Several species-specific guides recommend at least 300 litres for the stated starting group of six to eight fish.",
+   "sourceUrl": "https://www.foraquarist.com/en/inspiration/409-tanganjikaseecichliden-kurzportrait-xenotilapia-papilio-buscher-1990",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "papilio-sand-cichlid",
+   "path": "minTankLengthCm",
+   "current": "120",
+   "proposed": "130",
+   "reason": "Specialist accounts recommend at least 130 cm for a juvenile group, with 150 cm preferred by some breeders.",
+   "sourceUrl": "https://aquainfo.nl/artikel/xenotilapia-papilio/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "papilio-sand-cichlid",
+   "path": "groupNote",
+   "current": "\"Raise six to eight until pairs form, then give each pair about 60 cm of floor.\"",
+   "proposed": "\"Raise six to eight juveniles until pairs form. Keep one pair unless the tank is large enough for separate territories hidden from each other.\"",
+   "reason": "Formed pairs can severely harass other fish of their species. A fixed 60 cm allowance per pair omits the need for visual separation and removal of stressed fish.",
+   "sourceUrl": "https://aquainfo.nl/artikel/xenotilapia-papilio/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kendalli-lamprologus",
+   "path": "origin",
+   "current": "\"Deep rock slopes of southern Lake Tanganyika\"",
+   "proposed": "\"Shallow and deep rocky habitats of southern Lake Tanganyika\"",
+   "reason": "The species occurs from shallow rocky water to depths of approximately 45 m or more.",
+   "sourceUrl": "https://aquainfo.nl/en/article/lepidiolamprologus-kendalli/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "trewavasae-petrochromis",
+   "path": "minGroup",
+   "current": "8",
+   "proposed": "12",
+   "reason": "Two specialist accounts recommend starting with at least 12 juveniles to distribute severe aggression.",
+   "sourceUrl": "https://fliphtml5.com/pfunc/wahp/African_cichlid_magazin_issue_4/15/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "trewavasae-petrochromis",
+   "path": "groupNote",
+   "current": "\"Raise eight or more together so no male can hold a border. Expect to remove the losing males as they mature.\"",
+   "proposed": "\"Raise at least twelve juveniles together to spread aggression. Expect to remove surplus males as they mature.\"",
+   "reason": "Males remain territorial even in groups. Specialist guidance recommends starting with 12 or more juveniles.",
+   "sourceUrl": "https://www.tanganyika.si/Tanganjika/Petrochromis/Petrochromis%20trewavasae/slides/Petrochromis%20trewavasae.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "trewavasae-petrochromis",
+   "path": "compatibility",
+   "current": "\"Its worst violence is aimed at its own kind and at fish of the same shape. Other Petrochromis or a big group of Tropheus on the same green diet are the usual partners. Gentle Tanganyikans do not cope.\"",
+   "proposed": "\"Its worst violence is aimed at its own kind and at similar fish. A species tank is safest. Other Petrochromis and Tropheus can also be attacked.\"",
+   "reason": "Experienced keepers specifically warn about attacks on Tropheus, and this species can be intolerant of other Petrochromis.",
+   "sourceUrl": "https://fliphtml5.com/pfunc/wahp/African_cichlid_magazin_issue_4/16/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "trewavasae-petrochromis",
+   "path": "care",
+   "current": "\"This is a fish for people who have already kept Tropheus well. The gut is many times the body length and is built for algae, so animal protein can cause fatal bloat. Run heavy filtration and strong light over smooth rock.\"",
+   "proposed": "\"This is a fish for people who have already kept Tropheus well. Its long gut is suited to algae, so feed mainly vegetable foods and avoid overfeeding. Run heavy filtration and strong light over smooth rock.\"",
+   "reason": "Animal protein itself is not established as the cause of bloat. Species-specific guidance allows occasional small portions of mysis.",
+   "sourceUrl": "https://aquainfo.nl/en/article/petrochromis-trewavasae/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "trewavasae-petrochromis",
+   "path": "sexing",
+   "current": "\"Males are brighter with longer fin tips. Females are duller and smaller.\"",
+   "proposed": "\"Males are larger with longer fin tips. Both sexes are similarly coloured, but dominant males may lose their white spots.\"",
+   "reason": "The sexes have similar coloration. Dominant males can become uniformly dark while females retain their conspicuous spotting.",
+   "sourceUrl": "https://fliphtml5.com/pfunc/wahp/African_cichlid_magazin_issue_4/14/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "spotfin-goby-cichlid",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "1",
+   "reason": "Both Seriously Fish and Maidenhead Aquatics explicitly recommend single fish or compatible pairs. Two unbonded adults can be dangerous together.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tanganicodus-irsacae",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "helianthus-cichlid",
+   "path": "care",
+   "current": "\"Feed shrimp-rich foods to hold the orange tone. Provide one main rock pile, because the clan defends a single centre. Check the gill cover for a V-shaped mark, which separates it from its lookalikes.\"",
+   "proposed": "\"Feed shrimp-rich foods to hold the orange tone. Provide one main rock pile with several caves. Look for yellow-orange colouring and a V-shaped mark on the gill cover.\"",
+   "reason": "Neolamprologus splendens also has a V-shaped mark. Colour helps distinguish the two forms.",
+   "sourceUrl": "https://www.tanganyika.si/Tanganjika/Neolamprologus/Neolamprologus%20splendens/slides/Neolamprologus%20splendens%20%27Kanoni%27.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "moorii-lamprologus",
+   "path": "plantSafe",
+   "current": "\"caution\"",
+   "proposed": "\"yes\"",
+   "reason": "Two species-specific accounts report that aquarium plants are left undamaged. Grazing filamentous algae does not establish a tendency to eat aquarium plants.",
+   "sourceUrl": "https://aquainfo.nl/en/article/variabilichromis-moorii/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "moorii-lamprologus",
+   "path": "flags",
+   "current": "[\"hard-water\",\"territorial\",\"plant-eater\"]",
+   "proposed": "[\"hard-water\",\"territorial\"]",
+   "reason": "The plant-eater flag conflicts with accounts explicitly reporting that this algae grazer leaves aquarium plants intact.",
+   "sourceUrl": "https://www.cichlidenschmidt.de/pages/cichlidenliste/variabilichromis-moorii.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sumbu-dwarf-compressiceps",
+   "path": "minGroup",
+   "current": "4",
+   "proposed": "2",
+   "reason": "A compatible pair is an established husbandry arrangement. Four fish are unnecessary as a minimum.",
+   "sourceUrl": "https://klub-tanganika.pl/alto/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sumbu-dwarf-compressiceps",
+   "path": "groupNote",
+   "current": "\"One male with three females, or a small colony with shells to spare.\"",
+   "proposed": "\"A bonded pair, or one male with several females if each female has her own territory and shells.\"",
+   "reason": "Breeders document successful pairs and harems with separate female territories. A colony is not required.",
+   "sourceUrl": "https://klub-tanganika.pl/alto/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "melanogenys-sand-cichlid",
+   "note": "Published lifespan estimates vary widely. I could not verify medication sensitivity or the specific two-week shop holding rule."
+  },
+  {
+   "id": "macrops-sand-cichlid",
+   "note": "The core husbandry checks out. I could not independently confirm the sand-diving claim or a reliable captive lifespan."
+  },
+  {
+   "id": "flame-rainbow-sand-cichlid",
+   "note": "Sources differ on hardness limits, and I found little reliable evidence for an exact captive lifespan."
+  },
+  {
+   "id": "papilio-sand-cichlid",
+   "note": "Sunflower is documented as a historical trade name, but some specialists distinguish it as a separate undescribed taxon."
+  },
+  {
+   "id": "kendalli-lamprologus",
+   "note": "Several specialists recommend 200 cm and report males reaching 20–22 cm, while smaller estimates also exist. The exact adult feeding frequency is unverified."
+  },
+  {
+   "id": "trewavasae-petrochromis",
+   "note": "The precise captive lifespan and minimum sustainable adult group after removing surplus males remain uncertain."
+  },
+  {
+   "id": "spotfin-goby-cichlid",
+   "note": "Captive diet recommendations emphasize greens, while field research documents invertebrate picking. The omnivore classification is defensible."
+  },
+  {
+   "id": "helianthus-cichlid",
+   "note": "Authorities differ on whether helianthus and splendens are separate species. FishBase retains helianthus."
+  },
+  {
+   "id": "marunguensis-cichlid",
+   "note": "I could not establish the claimed 100 cm shell-dweller combination or reliable adult dwarf-shrimp safety."
+  },
+  {
+   "id": "permaxillaris-cichlid",
+   "note": "Published tank recommendations vary substantially. The suitability of 150 cm for five or six mature fish remains uncertain."
+  },
+  {
+   "id": "moorii-lamprologus",
+   "note": "Sources disagree about the balance of algae and invertebrates in its diet. Peer-reviewed research supports describing it as herbivorous."
+  },
+  {
+   "id": "sumbu-dwarf-compressiceps",
+   "note": "Reported male sizes range from 5–6 cm to 9 cm in captivity. The current size is supported by a breeder account."
+  }
+ ]
+}

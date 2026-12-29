@@ -1,0 +1,175 @@
+{
+ "file": "species-labyrinth",
+ "ids": [
+  "moonspot-licorice-gourami",
+  "paradise-fish",
+  "black-paradise-fish",
+  "brown-spike-tailed-paradise-fish",
+  "honeycomb-combtail",
+  "red-combtail",
+  "leopard-ctenopoma",
+  "tailspot-ctenopoma",
+  "ornate-ctenopoma",
+  "banded-ctenopoma",
+  "noble-gourami",
+  "pikehead"
+ ],
+ "hashes": {
+  "moonspot-licorice-gourami": "903898c38272",
+  "paradise-fish": "85f4b87bb661",
+  "black-paradise-fish": "bd0c9915d11f",
+  "brown-spike-tailed-paradise-fish": "ce0ddd443feb",
+  "honeycomb-combtail": "e91087cf81c5",
+  "red-combtail": "47ebf4969781",
+  "leopard-ctenopoma": "75be1b89e2dc",
+  "tailspot-ctenopoma": "f9e3e3f072b9",
+  "ornate-ctenopoma": "ddd5b75ee1de",
+  "banded-ctenopoma": "31b132538c68",
+  "noble-gourami": "9e01edee82a9",
+  "pikehead": "8a1c268d4a3e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "moonspot-licorice-gourami",
+  "paradise-fish",
+  "black-paradise-fish",
+  "brown-spike-tailed-paradise-fish",
+  "honeycomb-combtail",
+  "red-combtail",
+  "leopard-ctenopoma",
+  "tailspot-ctenopoma",
+  "ornate-ctenopoma",
+  "banded-ctenopoma",
+  "noble-gourami",
+  "pikehead"
+ ],
+ "corrections": [
+  {
+   "id": "moonspot-licorice-gourami",
+   "path": "sexing",
+   "current": "\"Males have one to three dark spots inside the side stripe, dotted fins and a spear-shaped tail. Females are pale with clear fins.\"",
+   "proposed": "\"Both sexes have spotted fins and may have dark spots in the side stripe. Males are larger with longer dorsal fins and a longer tail filament.\"",
+   "reason": "The Parosphromenus Project documents spotted fins and flank markings in both sexes. Clear fins are not a reliable female characteristic.",
+   "sourceUrl": "https://parosphromenus-project.org/species/parosphromenus-linkei/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "moonspot-licorice-gourami",
+   "path": "compatibility",
+   "current": "\"Nothing larger than Boraras should share its tank, and never another Parosphromenus. Shrimp are ignored apart from newborns.\"",
+   "proposed": "\"Nothing larger than Boraras should share its tank, and never another Parosphromenus species. Small shrimp that fit in its mouth may be eaten.\"",
+   "reason": "Specialist breeders feed young and small shrimp to licorice gouramis. Predation is not limited to newborn shrimp.",
+   "sourceUrl": "https://parosphromenus-project.org/prachtgurami-aquaristics/food/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "moonspot-licorice-gourami",
+   "path": "flags",
+   "current": "[\"blackwater\",\"species-only\",\"air-breather\",\"needs-cover\",\"slow-eater\",\"hybridises\",\"medication-sensitive\"]",
+   "proposed": "[\"blackwater\",\"species-only\",\"air-breather\",\"needs-cover\",\"slow-eater\",\"hybridises\",\"medication-sensitive\",\"jumper\"]",
+   "reason": "Experienced Parosphromenus breeders explicitly warn about jumping and recommend tight-fitting covers.",
+   "sourceUrl": "https://parosphromenus-project.org/wp-content/uploads/2012/09/AMAZONAS-Licorice-Gouramis-ae4.pdf#page=11",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "paradise-fish",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "A peer-reviewed comparative digestive anatomy study identifies predominantly omnivorous adaptations in this species. Aquarium husbandry references also classify it as omnivorous.",
+   "sourceUrl": "https://www.mdpi.com/2076-2615/13/16/2613",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "paradise-fish",
+   "path": "flags",
+   "current": "[\"territorial\",\"conspecific-aggression\",\"one-male\",\"long-fins\",\"jumper\",\"air-breather\",\"cool-water\",\"predator\",\"shrimp-eater\"]",
+   "proposed": "[\"territorial\",\"conspecific-aggression\",\"one-male\",\"long-fins\",\"jumper\",\"air-breather\",\"cool-water\",\"predator\",\"shrimp-eater\",\"hybridises\"]",
+   "reason": "The International Labyrinth Fish Association documents repeated aquarium crosses with Macropodus spechti and other Macropodus species.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/macropodus/macropodus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-paradise-fish",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "The International Labyrinth Fish Association classifies Macropodus as omnivores and applies its general feeding guidance to M. spechti. Species-specific husbandry accounts agree.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/macropodus/macropodus/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-paradise-fish",
+   "path": "care",
+   "current": "\"Needs only slight warmth and handles a room-temperature season well above 20 °C. Red edging in the fins points to a different species or a cross, so choose fish with plain dark, pale-tipped fins.\"",
+   "proposed": "\"Needs only slight warmth and handles a room-temperature season well above 20 °C. Red pelvic fins are normal, and fin colours vary between populations.\"",
+   "reason": "Red pelvic fin rays are a documented characteristic of M. spechti. Specialist accounts also describe populations with red pigmentation in other fins, making the identification rule unreliable.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/macropodus/macropodus-spechtii/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "honeycomb-combtail",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Stomach-content research found substantial phytoplankton consumption and classified this species as omnivorous. A separate Indonesian fisheries study also classifies it as an omnivore.",
+   "sourceUrl": "https://repository.ubb.ac.id/id/eprint/5866/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "leopard-ctenopoma",
+   "path": "flags",
+   "current": "[\"predator\",\"nocturnal\",\"needs-cover\",\"air-breather\",\"shrimp-eater\",\"slow-eater\"]",
+   "proposed": "[\"predator\",\"nocturnal\",\"needs-cover\",\"air-breather\",\"shrimp-eater\",\"slow-eater\",\"jumper\"]",
+   "reason": "Maidenhead Aquatics specifically warns that startled specimens can jump clear of the aquarium.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/anabantids/spotted-climbing-perch-",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "noble-gourami",
+   "path": "care",
+   "current": "\"Imports are often thin and carry velvet and worms, so quarantine and start on live food. Keep it under 25 °C with a cooler winter; tropical community heat is what kills it.\"",
+   "proposed": "\"Imports are often thin and carry velvet and worms, so quarantine and start on live food. Give it a cooler winter. Excessive warmth can increase aggression and cause it to stop feeding.\"",
+   "reason": "Seriously Fish describes increased aggression and feeding problems at higher temperatures. Captive breeding research also documents successful reproduction at 27 to 32 °C, contradicting the claim that tropical temperatures are inherently lethal.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ctenops-nobilis/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "moonspot-licorice-gourami",
+   "note": "Seriously Fish gives 3.5 cm standard length, while specialist sources give up to 4.5 cm total length. Typical adult total length is less certain."
+  },
+  {
+   "id": "black-paradise-fish",
+   "note": "Pair and group housing are supported, but I could not verify that only one male nests at a time in 150 L."
+  },
+  {
+   "id": "honeycomb-combtail",
+   "note": "Practical Fishkeeping reports that 10 to 15 years is not unusual, while other husbandry references give shorter lifespans."
+  },
+  {
+   "id": "tailspot-ctenopoma",
+   "note": "A field study found substantial fruit and plant consumption alongside insects, while other references classify it as an invertebrate predator. Typical captive longevity is also poorly documented."
+  },
+  {
+   "id": "banded-ctenopoma",
+   "note": "Sources support territorial males and a covered tank, but I could not substantiate an unusual sensitivity to sudden pH and temperature changes."
+  },
+  {
+   "id": "pikehead",
+   "note": "Published aquarium lifespan estimates vary considerably, and I could not establish a reliable typical captive lifespan."
+  }
+ ]
+}

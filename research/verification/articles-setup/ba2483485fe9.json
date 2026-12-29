@@ -1,0 +1,63 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "aquarium-backgrounds",
+  "nano-tanks",
+  "african-cichlid-tanks"
+ ],
+ "hashes": {
+  "aquarium-backgrounds": "200d394b56ce",
+  "nano-tanks": "29cfed009b4c",
+  "african-cichlid-tanks": "b2251cc539f2"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "aquarium-backgrounds",
+  "nano-tanks",
+  "african-cichlid-tanks"
+ ],
+ "corrections": [
+  {
+   "id": "aquarium-backgrounds",
+   "path": "sections.2.body",
+   "current": "\"Paint gives the cleanest finish and never bubbles. It is close to permanent, though a razor blade takes most paints off glass.\\n\\n- Paint the outside only. Never paint an inside surface.\\n- Mask the edges, the silicone seams and any drilled holes.\\n- Clean the glass twice so that no grease is left.\\n- Roll on thin coats of matt acrylic or latex paint and let each one dry fully. Thick or damp coats peel.\\n- Look at it from the front with a lamp behind, and add a coat if light shows through. Three or four coats is normal.\\n\\nWork in fresh air and let the smell go completely before bringing the tank indoors. Do not use spray paint near a running tank. Acrylic tanks scratch and can craze with solvents, so use water-based paint on them and test a corner first. Leave a small area clear if you want to see into a hang-on-back filter or check the water level behind.\"",
+   "proposed": "\"Paint gives a clean finish, but rolling too quickly can cause bubbles. It is close to permanent, though a razor blade takes most paints off glass.\\n\\n- Paint the outside only. Never paint an inside surface.\\n- Mask the edges, the silicone seams and any drilled holes.\\n- Clean the glass twice so that no grease is left.\\n- Roll on thin coats of matt acrylic or latex paint and let each one dry fully. Thick or damp coats peel.\\n- Look at it from the front with a lamp behind, and add a coat if light shows through. Three or four coats is normal.\\n\\nWork in fresh air and let the smell go completely before bringing the tank indoors. Do not use spray paint near a running tank. Acrylic tanks scratch and can craze with solvents, so use water-based paint on them and test a corner first. Leave a small area clear if you want to see into a hang-on-back filter or check the water level behind.\"",
+   "reason": "Paint can develop air bubbles during application and drying, particularly when rolled too quickly.",
+   "sourceUrl": "https://www.sherwin-williams.com/painting-contractors/scaffolding/resources/SW-ARTICLE-PRO-BUBBLINGFOAMING",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aquarium-backgrounds",
+   "path": "sections.3.body",
+   "current": "\"A moulded rock or root wall gives real depth and can hide the filter inlet and heater. It costs far more than film and has practical drawbacks.\\n\\n- It takes up water. A panel averaging 5 cm thick in a tank 120 cm long and 50 cm high removes about 30 litres, so stock for the smaller volume.\\n- Water behind it goes stale unless you move it. Leave slots top and bottom, and run a small pump or place the filter inlet there. JBL suggests a small pump for this purpose.\\n- Fish and shrimp find gaps and get trapped. Seal every edge with silicone, or cover openings with mesh finer than your smallest fish.\\n- Foam floats hard. It must be glued across its whole area.\\n\\nFit it in a dry, empty tank, use plain aquarium-safe silicone with no mould inhibitor, let it cure for at least 48 hours or as long as the maker says, then fill, soak for a day and empty once before use.\"",
+   "proposed": "\"A moulded rock or root wall gives real depth and can hide the filter inlet and heater. It costs far more than film and has practical drawbacks.\\n\\n- It takes up water. A panel averaging 5 cm thick in a tank 120 cm long and 50 cm high removes about 30 litres, so stock for the smaller volume.\\n- Water behind it goes stale unless you move it. Leave slots top and bottom, and run a small pump or place the filter inlet there. JBL suggests a small pump for this purpose.\\n- Fish and shrimp find gaps and get trapped. Seal every edge with silicone, or cover openings with mesh finer than your smallest fish or shrimp.\\n- Foam floats hard. Secure it with the adhesive and application pattern the panel maker recommends.\\n\\nFit it in a dry, empty tank. If using silicone, choose aquarium-safe silicone with no mould inhibitor. Let the adhesive cure fully according to the maker's instructions, then fill, soak for a day and empty once before use.\"",
+   "reason": "Full-surface bonding is not universally required. JUWEL specifies spots of its recommended adhesive. Silicone curing time also depends on thickness and humidity, and the mesh must exclude shrimp as well as fish.",
+   "sourceUrl": "https://www.juwel-aquarium.de/website/service/Tutorials/EN_Setup_Trigon190.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nano-tanks",
+   "path": "sections.3.body",
+   "current": "\"Short and frequent works best.\\n\\n- Daily: look at the fish, the thermometer and the water line. Feed only what is eaten in about a minute.\\n- Twice a week: top up evaporation with RO or distilled water, since tap water adds more minerals each time.\\n- Weekly: change 20 to 30%. Match temperature to within 1 C and dechlorinate before pouring. Add it slowly, through airline or down the glass.\\n- Every two to four weeks: squeeze the sponge in old tank water.\\n- Test ammonia, nitrite and nitrate weekly for the first three months, then monthly.\\n\\nFor shrimp, keep changes near 10 to 15% and drip the new water in. Large sudden shifts in hardness can make them moult at the wrong time.\\n\\nMeasure medicines and fertiliser with a syringe, not a cap. If you will be away, a missed week of food is safer than a neighbour with a full tub.\"",
+   "proposed": "\"Short and frequent works best.\\n\\n- Daily: look at the fish, the thermometer and the water line. Feed only what is eaten in about a minute.\\n- Twice a week: top up evaporation with RO or distilled water, since tap water adds more minerals each time.\\n- Weekly: change 20 to 30%. Match temperature to within 1 C and dechlorinate before pouring. Add it slowly, through airline or down the glass.\\n- Every two to four weeks: squeeze the sponge in old tank water.\\n- Test ammonia, nitrite and nitrate every two to three days while cycling and after adding fish, then weekly once ammonia and nitrite stay at zero.\\n\\nFor shrimp, keep changes near 10 to 15% and drip the new water in. Large sudden shifts in hardness can make them moult at the wrong time.\\n\\nMeasure medicines and fertiliser with a syringe, not a cap. If you will be away, a missed week of food is safer than a neighbour with a full tub.\"",
+   "reason": "Weekly testing during cycling can miss dangerous ammonia and nitrite spikes. Aqueon and the RSPCA recommend testing every two to three days during initial establishment.",
+   "sourceUrl": "https://www.aqueon.com/articles/freshwater-aquarium-water-quality",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "african-cichlid-tanks",
+   "path": "sections.1.body",
+   "current": "\"The lakes are alkaline, though less hard than many people expect. Published measurements for Lake Malawi show pH 8.5 to 8.6, about 7 dKH of alkalinity and only 3 to 5 dGH of hardness. Tanganyika is harder, with a higher pH.\\n\\nCaptive fish do well with pH 7.8 to 8.6, KH of 8 to 15 and GH of 8 to 20. A steady value matters more than hitting a number.\\n\\nIf your tap water has a KH above about 8, you need no additives. If it is softer:\\n- Use aragonite sand or limestone rock as a slow reserve\\n- Add a rift lake buffer to new water at each change, measured by KH\\n- Avoid driftwood and aquasoil, which pull the pH down\\n\\nAt high pH, ammonia is far more dangerous. At 25 C about 0.6% of total ammonia is in the toxic form at pH 7, and about 15% at pH 8.5. So cycle fully, and never let the filter stop.\"",
+   "proposed": "\"The lakes are alkaline, though less hard than many people expect. Published measurements for Lake Malawi show pH 8.5 to 8.6, about 7 dKH of alkalinity and only 3 to 5 dGH of hardness. Tanganyika is harder, with a higher pH.\\n\\nCaptive fish do well with pH 7.8 to 8.6, KH of 8 to 15 and GH of 8 to 20. A steady value matters more than hitting a number.\\n\\nIf your tap water has suitable pH, KH and GH, you need no mineral additives. If adjustment is needed:\\n- Use aragonite sand or limestone rock as a slow reserve\\n- Add a rift lake buffer to new water if KH is low, and suitable mineral salts if GH is low\\n- Avoid driftwood and aquasoil, which pull the pH down\\n\\nAt high pH, ammonia is far more dangerous. At 25 C about 0.6% of total ammonia is in the toxic form at pH 7, and about 15% at pH 8.5. So cycle fully, and never let the filter stop.\"",
+   "reason": "KH alone cannot establish whether the water has adequate calcium and magnesium. Rift lake buffers can raise KH and pH without raising GH. Mineral requirements must be assessed separately.",
+   "sourceUrl": "https://www.seachem.com/cichlid-lake-salt.php",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

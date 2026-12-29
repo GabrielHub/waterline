@@ -1,0 +1,68 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "axolotls-and-aquatic-frogs",
+  "community-tank-plans",
+  "moving-a-tank"
+ ],
+ "hashes": {
+  "axolotls-and-aquatic-frogs": "3117d7f6fe98",
+  "community-tank-plans": "b8d39232df34",
+  "moving-a-tank": "7c0f36b180ce"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "axolotls-and-aquatic-frogs",
+  "community-tank-plans",
+  "moving-a-tank"
+ ],
+ "corrections": [
+  {
+   "id": "axolotls-and-aquatic-frogs",
+   "path": "sections.2.body",
+   "current": "\"Keep axolotls without fish. Small fish are eaten, and others nip at the gills. Snails and shrimp are either swallowed or, with large snails, become a choking risk. Two adults of similar size can share a large tank with plenty of hides, but young ones bite off each other's limbs. Males and females together will breed, and hundreds of eggs need homes.\\n\\nWatch for refusal of food, floating that does not stop, white tufts on gills or skin, and shrinking gills. Check temperature and water first, then see a vet who treats amphibians. Many fish medicines are harmful to amphibians, so do not guess.\\n\\nThe law differs from place to place. California, Maine and New Jersey are regularly listed as banning axolotls, and some other US states require a permit. Lists online disagree with each other, so ask your state or national wildlife agency. Never release one.\"",
+   "proposed": "\"Keep axolotls without fish. Small fish are eaten, and others nip at the gills. Snails and shrimp are either swallowed or, with large snails, become a choking risk. Two adults of similar size can share a large tank with plenty of hides, but young ones bite off each other's limbs. Males and females together will breed, and hundreds of eggs need homes.\\n\\nWatch for refusal of food, floating that does not stop, white tufts on gills or skin, and shrinking gills. Check temperature and water first, then see a vet who treats amphibians. Many fish medicines are harmful to amphibians, so do not guess.\\n\\nThe law differs from place to place. California and New Jersey ban pet axolotls. Maine requires a permit to keep captive-bred axolotls. Some other US states also require a permit. Lists online disagree with each other, so ask your state or national wildlife agency. Never release one.\"",
+   "reason": "Maine lists captive-bred axolotls as Category 2 restricted wildlife. Qualified individuals can obtain a possession permit.",
+   "sourceUrl": "https://www.maine.gov/ifw/docs/wildlife_possession.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "community-tank-plans",
+   "path": "sections.4.body",
+   "current": "\"Hard, alkaline tap water with GH above 12 and pH above 7.4:\\n- 110 litres: 10 male guppies and two or three nerite snails, at 23 to 26 C. All males means no young. For a mixed group, use two or three females per male and have a plan for the fry.\\n- 200 litres: 10 platies and 6 bronze corydoras, at 22 to 25 C.\\n\\nUnheated tank in a room that stays between 16 and 22 C:\\n- 110 litres: 12 white cloud mountain minnows with nerite snails or cherry shrimp. The minnows prefer 14 to 22 C, and constant tropical heat shortens their lives. Some young may survive among moss.\\n\\nGoldfish are not the answer for a small unheated tank. They need two hundred litres or more.\\n\\nAn unheated tank still needs a thermometer. A room that swings between 14 C at night and 24 C in the afternoon will wear fish down. A heater set at 18 C as a safety net is cheap.\"",
+   "proposed": "\"Hard, alkaline tap water with GH above 12 and pH above 7.4:\\n- 110 litres: 10 male guppies and two or three nerite snails, at 23 to 26 C. All males means no young. For a mixed group, use two or three females per male and have a plan for the fry.\\n- 200 litres: 10 platies and 6 bronze corydoras, at 22 to 25 C.\\n\\nUnheated tank in a room that stays between 16 and 22 C:\\n- 110 litres: 12 white cloud mountain minnows with cherry shrimp. The minnows prefer 14 to 22 C, and constant tropical heat shortens their lives. Some young may survive among moss.\\n\\nGoldfish are not the answer for a small unheated tank. They need two hundred litres or more.\\n\\nAn unheated tank still needs a thermometer. A room that swings between 14 C at night and 24 C in the afternoon will wear fish down. A heater set at 18 C as a safety net is cheap.\"",
+   "reason": "Common tropical nerites are unsuitable for sustained temperatures as low as 16 C. Fluval recommends 22 to 26 C for Neritina natalensis. Cherry shrimp can tolerate the proposed range.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2022/02/Species-Spotlight_Nerite-Snail_EN.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "moving-a-tank",
+   "path": "sections.2.body",
+   "current": "\"1. Switch off the heater and let it cool in the water for at least 15 to 30 minutes. A hot heater cracks in air.\\n2. Siphon tank water into clean buckets for the fish, then more to keep.\\n3. Take out decor and plants. Wrap plants in wet paper inside plastic.\\n4. Lower the water, then net the fish. They are much easier to catch in 10 cm of water.\\n5. Pack fish one third water and two thirds air, in the dark, in an insulated box. Give spiny or aggressive fish a container each. Do not crowd them.\\n6. Drain the filter and carry the media damp, in a loosely closed bag with air in it, or in a bucket of tank water with an air stone.\\n7. Scoop out the substrate and keep it wet. If it is deep and old, rinse it in tank water, or replace part of it.\\n8. Empty the tank completely. Never lift it with water, stones or sand inside. The seams are not built for it.\"",
+   "proposed": "\"1. Unplug all aquarium equipment and let the heater cool in the water for 15 to 30 minutes. A hot heater can crack in air.\\n2. Siphon tank water into clean buckets for the fish, then more to keep.\\n3. Take out decor and plants. Wrap plants in wet paper inside plastic.\\n4. Lower the water, then net the fish. They are much easier to catch in 10 cm of water.\\n5. Pack fish one third water and two thirds air, in the dark, in an insulated box. Give spiny or aggressive fish a container each. Do not crowd them.\\n6. Drain the filter and carry the media damp, in a loosely closed bag with air in it, or in a bucket of tank water with an air stone.\\n7. Scoop out the substrate and keep it wet. If it is deep and old, rinse it in tank water, or replace part of it.\\n8. Empty the tank completely. Never lift it with water, stones or sand inside. The seams are not built for it.\"",
+   "reason": "The teardown sequence leaves other electrical equipment connected while draining the aquarium and reaching into the water. Manufacturer safety instructions require unplugging all devices first.",
+   "sourceUrl": "https://www.tetra.net/fileadmin/pictures/TH52618_9074_Tetra_HT_Heater_Instruction_Manual.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "moving-a-tank",
+   "path": "sections.3.body",
+   "current": "\"Set the stand first, level it with shims, and place the tank on a mat if the maker says so. Add substrate and hardscape, then old water poured onto a plate so that it does not stir everything up. Fill to about half, plant, and start the filter as soon as it can run. Top up with new water that is conditioned and matched in temperature.\\n\\nFloat the fish, mix in water over 30 minutes, and release them with the light off. If the journey was long, and the containers smell or the fish are gasping, match temperature and move them across promptly.\\n\\nPut the heater in, but wait 15 to 30 minutes under water before switching it on. Check for leaks over the next hour, and again before bed.\\n\\nCloudy water is likely for a day or two. It is fine particles and does not harm the fish. Fine filter floss clears it faster.\"",
+   "proposed": "\"Set the stand first, level it with shims, and place the tank on a mat if the maker says so. Add substrate and hardscape, then old water poured onto a plate so that it does not stir everything up. Fill to about half, plant, and start the filter as soon as it can run. Top up with new water that is conditioned and matched in temperature.\\n\\nFloat the fish, mix in water over 30 minutes, and release them with the light off. After a long journey in sealed bags, match temperature and transfer the fish promptly without mixing in tank water.\\n\\nPut the heater in, but wait 15 to 30 minutes under water before switching it on. Check for leaks over the next hour, and again before bed.\\n\\nCloudy water may be fine particles or a bacterial bloom. Test ammonia and nitrite and increase aeration if the water turns milky. Fine filter floss helps clear particles.\"",
+   "reason": "Bacterial blooms can consume oxygen, and cloudiness after a move can accompany ammonia or nitrite spikes. Long transport can also leave dangerous ammonia levels in sealed bags even without an obvious smell or gasping, as explained by [Practical Fishkeeping](https://www.practicalfishkeeping.co.uk/features/how-to-acclimatise-your-new-fish-or-shrimp/).",
+   "sourceUrl": "https://www.aqueon.com/articles/how-to-fix-cloudy-tank-water-for-a-new-fish-tank",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "axolotls-and-aquatic-frogs",
+   "note": "The exact survival time of an escaped dwarf frog is uncertain. Some care guides warn that fatal drying can occur within minutes. Treat any escape as urgent."
+  }
+ ]
+}

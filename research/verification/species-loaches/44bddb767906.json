@@ -1,0 +1,299 @@
+{
+ "file": "species-loaches",
+ "ids": [
+  "black-lined-loach",
+  "silver-loach",
+  "skunk-loach",
+  "redtail-botia",
+  "chinese-golden-zebra-loach",
+  "kansu-loach",
+  "honeycomb-loach",
+  "imperial-flower-loach",
+  "kuhli-loach",
+  "black-kuhli-loach",
+  "golden-kuhli-loach",
+  "giant-kuhli-loach"
+ ],
+ "hashes": {
+  "black-lined-loach": "7d4cc2f6bd7a",
+  "silver-loach": "e259e200efb1",
+  "skunk-loach": "9c521065fbc4",
+  "redtail-botia": "69def8d7904e",
+  "chinese-golden-zebra-loach": "d72f147abbf2",
+  "kansu-loach": "9729222f3ae5",
+  "honeycomb-loach": "1ab1667aaa95",
+  "imperial-flower-loach": "3d882bd29cb7",
+  "kuhli-loach": "a7c5be45a3a4",
+  "black-kuhli-loach": "a4c35158b940",
+  "golden-kuhli-loach": "6d7cbf2e9b23",
+  "giant-kuhli-loach": "7e0bebbc816e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "black-lined-loach",
+  "silver-loach",
+  "skunk-loach",
+  "redtail-botia",
+  "chinese-golden-zebra-loach",
+  "kansu-loach",
+  "honeycomb-loach",
+  "imperial-flower-loach",
+  "kuhli-loach",
+  "black-kuhli-loach",
+  "golden-kuhli-loach",
+  "giant-kuhli-loach"
+ ],
+ "corrections": [
+  {
+   "id": "black-lined-loach",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Ambastaia loaches sometimes eat soft-leaved aquarium plants.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ambastaia-nigrolineata/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "black-lined-loach",
+   "path": "flags",
+   "current": "[\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"fine-sand\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"fine-sand\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "reason": "Interpreting scaleless literally, this species has tiny embedded scales. The medication sensitivity warning remains appropriate.",
+   "sourceUrl": "https://www.aquaristatlas.com/loaches/ambastaia-nigrolineata/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "silver-loach",
+   "path": "flags",
+   "current": "[\"fin-nipper\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"plant-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"nocturnal\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"fin-nipper\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"plant-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"nocturnal\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "reason": "A published study covering this species describes small embedded scales. Retain the medication warning.",
+   "sourceUrl": "https://www.jstage.jst.go.jp/article/cytologia/79/3/79_299/_pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "skunk-loach",
+   "path": "flags",
+   "current": "[\"fin-nipper\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"nocturnal\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\"]",
+   "proposed": "[\"fin-nipper\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"nocturnal\",\"medication-sensitive\",\"high-oxygen\"]",
+   "reason": "A published study covering this species describes small embedded scales. Retain the medication warning.",
+   "sourceUrl": "https://www.jstage.jst.go.jp/article/cytologia/79/3/79_299/_pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "redtail-botia",
+   "path": "flags",
+   "current": "[\"fin-nipper\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"plant-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"nocturnal\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\"]",
+   "proposed": "[\"fin-nipper\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"plant-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"nocturnal\",\"medication-sensitive\",\"high-oxygen\"]",
+   "reason": "A published study covering this species describes small embedded scales. Retain the medication warning.",
+   "sourceUrl": "https://www.jstage.jst.go.jp/article/cytologia/79/3/79_299/_pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "chinese-golden-zebra-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"cool-water\",\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "reason": "The published diagnosis of Sinibotia describes minute body scales and scaleless cheeks.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/sinibotia-pulchra/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "kansu-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"cool-water\",\"territorial\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "reason": "The published diagnosis of Sinibotia describes minute body scales and scaleless cheeks.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/sinibotia-robusta/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "honeycomb-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"predator\",\"shrimp-eater\",\"snail-eater\",\"needs-cover\",\"jumper\",\"nocturnal\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"cool-water\",\"predator\",\"shrimp-eater\",\"snail-eater\",\"needs-cover\",\"jumper\",\"nocturnal\",\"medication-sensitive\",\"high-oxygen\",\"wild-caught\"]",
+   "reason": "A Chinese government fisheries assessment describes this species as having very small scales.",
+   "sourceUrl": "https://www.yunyang.gov.cn/bm_257/xsthjj/zwgk_62088/fdzdgknr/zdxmhjyxpj/jsxmhpspqk/202501/W020250108406934675930.pdf#page=98",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "imperial-flower-loach",
+   "path": "temperament",
+   "current": "\"semi-aggressive\"",
+   "proposed": "\"peaceful\"",
+   "reason": "Specialist accounts consistently describe peaceful behaviour towards suitably sized companions. The predator flag already captures the danger to smaller fish.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/the-imperial-flower-loach",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "imperial-flower-loach",
+   "path": "flags",
+   "current": "[\"not-recommended\",\"predator\",\"cool-water\",\"shrimp-eater\",\"snail-eater\",\"needs-cover\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\"]",
+   "proposed": "[\"not-recommended\",\"predator\",\"cool-water\",\"shrimp-eater\",\"snail-eater\",\"needs-cover\",\"jumper\",\"medication-sensitive\",\"high-oxygen\"]",
+   "reason": "FishBase explicitly describes minute scales in this species.",
+   "sourceUrl": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=156&genusname=Leptobotia&speciesname=elongata",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "kuhli-loach",
+   "path": "aliases",
+   "current": "[\"Pangio kuhlii\",\"Coolie loach\",\"Half-banded kuhli loach\",\"Striped kuhli loach\",\"Leopard eel\",\"Acanthophthalmus kuhlii\",\"Acanthophthalmus semicinctus\"]",
+   "proposed": "[\"Coolie loach\",\"Half-banded kuhli loach\",\"Striped kuhli loach\",\"Leopard eel\",\"Acanthophthalmus semicinctus\",\"Acanthophthalmus kuhlii sumatranus\"]",
+   "reason": "Pangio kuhlii and its former name Acanthophthalmus kuhlii belong to a separate species. The aquarium trade frequently misidentifies P. semicincta under those names.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pangio-semicincta/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "kuhli-loach",
+   "path": "flags",
+   "current": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"blackwater\"]",
+   "proposed": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"medication-sensitive\",\"blackwater\"]",
+   "reason": "Pangio have small scales that are easily overlooked. Medication sensitivity remains a useful warning.",
+   "sourceUrl": "https://thescientificfishkeeper.co.uk/2025/08/23/pangio-kuhli-loaches-the-eel-loach-we-overlook/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "kuhli-loach",
+   "path": "care",
+   "current": "\"Soft sand and leaf litter come first; sharp gravel damages the barbels and bare skin. They squeeze through tiny gaps, so sponge the filter intake and close every hole in the lid, and drop food in after lights out.\"",
+   "proposed": "\"Soft sand and leaf litter come first. Sharp gravel damages the barbels and delicate skin. They squeeze through tiny gaps, so sponge the filter intake and close every hole in the lid, and drop food in after lights out.\"",
+   "reason": "The skin carries tiny scales. The advice to avoid sharp gravel is sound.",
+   "sourceUrl": "https://thescientificfishkeeper.co.uk/2025/08/23/pangio-kuhli-loaches-the-eel-loach-we-overlook/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "kuhli-loach",
+   "path": "sexing",
+   "current": "\"Ripe females are thicker, sometimes with green eggs showing; males have a thickened first ray on the pectoral fins.\"",
+   "proposed": "\"Ripe females are thicker, sometimes with green eggs showing. Males have a thickened second ray on the pectoral fins.\"",
+   "reason": "Kottelat and Lim's taxonomic review identifies the second pectoral ray as enlarged in males, with the third sometimes enlarged too.",
+   "sourceUrl": "https://www.researchgate.net/publication/270508998_A_review_of_the_eel-loaches_of_the_genus_Pangio_Teleostei_Cobitidae_from_the_Malay_Peninsula_with_description_of_six_new_species",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "black-kuhli-loach",
+   "path": "flags",
+   "current": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"blackwater\"]",
+   "proposed": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"medication-sensitive\",\"blackwater\"]",
+   "reason": "Pangio have small scales that are easily overlooked. Retain the medication warning.",
+   "sourceUrl": "https://thescientificfishkeeper.co.uk/2025/08/23/pangio-kuhli-loaches-the-eel-loach-we-overlook/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "black-kuhli-loach",
+   "path": "sexing",
+   "current": "\"Females are heavier and slightly longer; males have a branched, thickened first pectoral ray.\"",
+   "proposed": "\"Females are heavier and slightly longer. Males have a thickened second pectoral ray.\"",
+   "reason": "The taxonomic review of Pangio identifies the second pectoral ray as the enlarged ray in males.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/keeping-kuhli-and-other-eel-loaches-in-the-aquarium",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "golden-kuhli-loach",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Practical Fishkeeping reports captive-bred P. doriae fry from an aquarium. The spawning was accidental and the method remains uncertain.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/keeping-kuhli-and-other-eel-loaches-in-the-aquarium",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-kuhli-loach",
+   "path": "flags",
+   "current": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"blackwater\",\"wild-caught\"]",
+   "proposed": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"medication-sensitive\",\"blackwater\",\"wild-caught\"]",
+   "reason": "This species even has scales on its cheeks, a characteristic used to distinguish it from P. bitaimac.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pangio-doriae/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "golden-kuhli-loach",
+   "path": "sexing",
+   "current": "\"Females are thicker when carrying eggs; males have longer, upturned pectoral fins with a thick first ray.\"",
+   "proposed": "\"Females are thicker when carrying eggs. Males have longer, upturned pectoral fins with a thick second ray.\"",
+   "reason": "The taxonomic review identifies the second pectoral ray as enlarged and confirms curled male pectoral fins in this species group.",
+   "sourceUrl": "https://www.researchgate.net/publication/270508998_A_review_of_the_eel-loaches_of_the_genus_Pangio_Teleostei_Cobitidae_from_the_Malay_Peninsula_with_description_of_six_new_species",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "giant-kuhli-loach",
+   "path": "breeding",
+   "current": "\"moderate\"",
+   "proposed": "\"advanced\"",
+   "reason": "Reported aquarium spawnings are accidental and cannot be reliably induced. Seriously Fish lists reproduction as unrecorded.",
+   "sourceUrl": "https://www.aquarium-ratgeber.com/fische/fischarten/prachtschmerlen/siam-dornauge/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "giant-kuhli-loach",
+   "path": "flags",
+   "current": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"blackwater\"]",
+   "proposed": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"medication-sensitive\",\"blackwater\"]",
+   "reason": "Pangio have small scales that are easily overlooked. Retain the medication warning.",
+   "sourceUrl": "https://thescientificfishkeeper.co.uk/2025/08/23/pangio-kuhli-loaches-the-eel-loach-we-overlook/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "giant-kuhli-loach",
+   "path": "sexing",
+   "current": "\"Females become visibly swollen with greenish eggs; males have thicker first pectoral rays.\"",
+   "proposed": "\"Females become visibly swollen with greenish eggs. Males have thicker second pectoral rays.\"",
+   "reason": "The taxonomic review of Pangio identifies the second pectoral ray as enlarged in males.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/keeping-kuhli-and-other-eel-loaches-in-the-aquarium",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "silver-loach",
+   "note": "Reliable species-specific captive lifespan estimates are sparse and vary considerably."
+  },
+  {
+   "id": "chinese-golden-zebra-loach",
+   "note": "The published range may extend into Vietnam. The precise captive lifespan is poorly documented."
+  },
+  {
+   "id": "kansu-loach",
+   "note": "Sources disagree about the extent of its Vietnamese distribution and its usual aggression towards other bottom fish."
+  },
+  {
+   "id": "honeycomb-loach",
+   "note": "Predation on small fish is plausible, but the exact 5 cm threshold and captive lifespan lack strong evidence."
+  },
+  {
+   "id": "imperial-flower-loach",
+   "note": "The stated minimum footprint matches Seriously Fish, which warns it may still be insufficient long term. The 15 to 25 year lifespan is poorly documented."
+  },
+  {
+   "id": "golden-kuhli-loach",
+   "note": "The reported captive breeding is credible but the spawning itself was not observed. I could not verify a specific 4 cm minimum sand depth."
+  },
+  {
+   "id": "giant-kuhli-loach",
+   "note": "Loaches Online describes spawning in floating plants, while Seriously Fish reports no recorded breeding. Verified aquarium observations are scarce."
+  }
+ ]
+}

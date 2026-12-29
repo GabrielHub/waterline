@@ -1,0 +1,6612 @@
+[
+  {
+    "aliases": [
+      "Red Cherry Shrimp",
+      "RCS",
+      "Neocaridina",
+      "Neo Shrimp",
+      "Neocaridina heteropoda",
+      "Neocaridina denticulata sinensis"
+    ],
+    "varieties": [
+      "Red Cherry",
+      "Sakura",
+      "Fire Red",
+      "Black Rose",
+      "Bloody Mary",
+      "Red Onyx",
+      "Blue Velvet",
+      "Blue Dream",
+      "Blue Jelly",
+      "Blue Diamond",
+      "Blue Rili Carbon",
+      "Rili",
+      "Red Rili",
+      "Red Blue Rili",
+      "Eggplant",
+      "Green Jade",
+      "Orange",
+      "Orange Sakura",
+      "Orange Pumpkin",
+      "Orange Sunkist",
+      "Sunshine",
+      "Yellow",
+      "Yellow Goldenback",
+      "Chocolate",
+      "Skittles (mixed colours)"
+    ],
+    "covers": [
+      "cherry-shrimp",
+      "black-rose-shrimp",
+      "bloody-mary-shrimp",
+      "blue-jelly-shrimp",
+      "blue-rili-carbon-shrimp",
+      "blue-velvet-shrimp",
+      "eggplant-shrimp",
+      "green-jade-shrimp",
+      "orange-pumpkin-shrimp",
+      "orange-sakura-shrimp",
+      "orange-shrimp",
+      "orange-sunkist-shrimp",
+      "red-blue-rili-shrimp",
+      "red-onyx-shrimp",
+      "red-rili-shrimp",
+      "rili-shrimp",
+      "skittles-shrimp",
+      "sunshine-shrimp",
+      "yellow-goldenback-shrimp",
+      "yellow-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "cherry-shrimp",
+    "popular": true,
+    "name": "Cherry Shrimp",
+    "scientific": "Neocaridina davidi",
+    "origin": "Streams and ponds in Taiwan, eastern China, Korea and Vietnam; feral in warm outflows in Europe, Japan and the US",
+    "sizeCm": 3,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      4,
+      14
+    ],
+    "groupNote": "Start with 10 or more so both sexes are present and they stay in view. A colony can reach 1 to 2 shrimp per litre in a mature tank and will limit itself to the food on offer.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm and algae",
+      "shrimp pellets",
+      "blanched spinach or courgette",
+      "leaf litter",
+      "crushed sinking fish food"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "hybridises",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      3,
+      10
+    ],
+    "compatibility": "Safe with nerite, ramshorn and mystery snails, Amano shrimp and otocinclus. Ember tetras, chili rasboras and pygmy corydoras leave adults alone but pick off many newborns. Bettas, angelfish, dwarf cichlids and other fish that can fit one in the mouth will hunt them.",
+    "care": "Copper medicine and tanks under about 6 weeks old kill more of these than anything else. Keep GH at 6 or higher so they can moult cleanly, and match the bag water slowly over an hour or more. All colours are one species, so mixed strains drift back to brown within a few generations.",
+    "sexing": "Females are larger, deeper bodied and more strongly coloured, with a yellow or green saddle of eggs behind the head. Males are slimmer, paler and have a straight underside.",
+    "look": {
+      "primary": "#C5202B",
+      "secondary": "#F0C9B8",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Red cherry shrimp tank set-up and care",
+        "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-red-cherry-shrimp/"
+      },
+      {
+        "title": "Aquarium Breeder: Red cherry shrimp guide",
+        "url": "https://aquariumbreeder.com/red-cherry-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Breeding and life cycle of red cherry shrimp",
+        "url": "https://aquariumbreeder.com/breeding-and-life-cycle-of-red-cherry-shrimp/"
+      },
+      {
+        "title": "Wikipedia: Neocaridina davidi",
+        "url": "https://en.wikipedia.org/wiki/Neocaridina_davidi"
+      },
+      {
+        "title": "The Shrimp Farm: Dwarf shrimp compatibility chart",
+        "url": "https://www.theshrimpfarm.com/articles/dwarf-shrimp-compatibility-chart.php"
+      },
+      {
+        "title": "The Shrimp Farm: Red Onyx shrimp",
+        "url": "https://www.theshrimpfarm.com/posts/red-onyx-shrimp-care-info/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      },
+      {
+        "title": "Top 5 Freshwater Shrimp, Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/top-5-freshwater-shrimp"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "White Pearl Shrimp",
+      "Snow White Shrimp",
+      "Neocaridina palmata"
+    ],
+    "varieties": [
+      "Snowball",
+      "Blue Pearl"
+    ],
+    "covers": [
+      "snowball-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "snowball-shrimp",
+    "name": "Snowball Shrimp",
+    "scientific": "Neocaridina cf. zhangjiajiensis",
+    "origin": "Line-bred from Chinese and Taiwanese Neocaridina; the species name is still debated",
+    "sizeCm": 2.8,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      4,
+      12
+    ],
+    "groupNote": "Buy 10 or more. Small groups hide, and a pair or trio often turns out to be one sex.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm and algae",
+      "shrimp pellets",
+      "Indian almond leaves",
+      "blanched vegetables"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "hybridises",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      3,
+      7
+    ],
+    "compatibility": "Keep it apart from cherry shrimp of any colour, because the two cross and give brownish young. Amano, bamboo and ghost shrimp, nerites and Japanese trapdoor snails are good company. Its white body stands out to fish, so skip barbs, gouramis and dwarf cichlids.",
+    "care": "Care matches cherry shrimp: a cycled tank, no copper, and a sponge over the filter intake for the 30 to 50 young each brood brings. A dark substrate shows off the white and keeps the shrimp calmer.",
+    "sexing": "Ripe females show round white to pale yellow eggs through the shell, the snowballs of the name. Males are smaller and more transparent.",
+    "look": {
+      "primary": "#EDEBE6",
+      "secondary": "#C9D3D8",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Snowball shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-snowball-shrimp/"
+      },
+      {
+        "title": "Aquarium Breeder: Snowball shrimp guide",
+        "url": "https://aquariumbreeder.com/snowball-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Crossbreeding different colour shrimp",
+        "url": "https://aquariumbreeder.com/crossbreeding-can-you-mix-different-color-shrimp/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Crystal Red Shrimp",
+      "CRS",
+      "Crystal Black Shrimp",
+      "CBS",
+      "Bee Shrimp",
+      "Taiwan Bee",
+      "Caridina cf. cantonensis",
+      "Caridina cantonensis"
+    ],
+    "varieties": [
+      "Crystal Red",
+      "Black Crystal Bee",
+      "Golden Bee",
+      "Black King Kong",
+      "Panda",
+      "Wine Red",
+      "Blue Bolt"
+    ],
+    "covers": [
+      "red-crystal-shrimp",
+      "black-crystal-bee-shrimp",
+      "black-king-kong-shrimp",
+      "blue-bolt-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "red-crystal-shrimp",
+    "popular": true,
+    "name": "Crystal Bee Shrimp",
+    "scientific": "Caridina logemanni",
+    "origin": "Soft hill streams of Hong Kong and Guangdong, China; coloured forms were bred in Japan and Taiwan",
+    "sizeCm": 2.8,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      20,
+      24
+    ],
+    "ph": [
+      5.8,
+      6.9
+    ],
+    "gh": [
+      3,
+      6
+    ],
+    "groupNote": "Begin with 10 to 15 from one source. A larger group settles faster and keeps the line from narrowing.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm",
+      "bee shrimp pellets",
+      "mulberry or oak leaves",
+      "blanched spinach",
+      "powdered shrimplet food"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "hybridises",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      8,
+      30
+    ],
+    "compatibility": "Best in a shrimp-only tank, with ramshorn snails or otocinclus at most. Tiger shrimp and tangerine tigers cross with it, while cherry shrimp do not. Even tiny fish eat the young, which costs more here because broods are smaller.",
+    "care": "Use an active soil that holds pH below 7, plus RO water remineralised to GH 4 to 6 with KH near 0 and TDS 100 to 160. Above 26 C losses climb fast. King Kong and Blue Bolt forms are weaker than Crystal Reds and suit keepers who have already bred a colony.",
+    "sexing": "Females are larger with a rounded belly and longer side plates to hold eggs. Males are smaller and narrow towards the tail.",
+    "look": {
+      "primary": "#C9252C",
+      "secondary": "#F6F3EE",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Crystal red shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/crystal-red-shrimp-care/"
+      },
+      {
+        "title": "Aquarium Breeder: Crystal red shrimp guide",
+        "url": "https://aquariumbreeder.com/crystal-red-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Black crystal bee shrimp",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/black-crystal-bee-shrimp"
+      },
+      {
+        "title": "The Shrimp Farm: Blue Bolt shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-blue-bolt-shrimp/"
+      },
+      {
+        "title": "Aquarium Breeder: Blue Bolt shrimp guide",
+        "url": "https://aquariumbreeder.com/blue-bolt-shrimp-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: How to set up a Caridina shrimp tank",
+        "url": "https://aquariumbreeder.com/how-to-set-up-a-caridina-shrimp-tank/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      },
+      {
+        "title": "Top 5 Freshwater Shrimp, Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/top-5-freshwater-shrimp"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Pinto Shrimp",
+      "Galaxy Pinto",
+      "Fishbone Shrimp",
+      "Taitibee"
+    ],
+    "varieties": [
+      "Red Galaxy",
+      "Black Galaxy",
+      "King Galaxy Tiger",
+      "Galaxy Fishbone"
+    ],
+    "covers": [
+      "red-galaxy-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "red-galaxy-shrimp",
+    "name": "Galaxy Shrimp",
+    "scientific": "Caridina logemanni x mariae",
+    "origin": "Tank-bred in Taiwan by crossing Taiwan bee and tiger shrimp",
+    "sizeCm": 2.8,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      20,
+      24
+    ],
+    "ph": [
+      5.5,
+      6.8
+    ],
+    "gh": [
+      3,
+      6
+    ],
+    "groupNote": "Ten is a sensible start. At this price many keepers prove the tank with Crystal Reds for a few months first.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm",
+      "bee shrimp pellets",
+      "leaf litter",
+      "powdered shrimplet food"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "hybridises",
+      "hybrid",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      13,
+      45
+    ],
+    "compatibility": "Give it a tank of its own if you care about the pattern, because it breeds with bee, Taiwan bee and tiger shrimp. Cherry shrimp do not cross with it but want harder water. Leave fish out.",
+    "care": "Hold pH 5.5 to 6.8 with active soil, KH 0 to 1 and TDS 80 to 150, and change water in small amounts. Swings in TDS after a big water change commonly trigger failed moults.",
+    "sexing": "Females are bigger and deeper through the belly. The spotted head and striped flanks look the same in both sexes.",
+    "look": {
+      "primary": "#B3202A",
+      "secondary": "#F4EFEA",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Galaxy shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/galaxy-shrimp-care-info-diet-more/"
+      },
+      {
+        "title": "The Shrimp Farm: Crystal red shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/crystal-red-shrimp-care/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 3",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/3/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Caridina cf. cantonensis 'Tiger'",
+      "OEBT",
+      "Orange Eyed Blue Tiger"
+    ],
+    "varieties": [
+      "Tiger",
+      "Red Tiger",
+      "Super Tiger",
+      "Blue Tiger",
+      "Orange Eyed Blue Tiger",
+      "Black Tiger",
+      "Blonde Tiger"
+    ],
+    "covers": [
+      "tiger-shrimp",
+      "blue-tiger-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "tiger-shrimp",
+    "name": "Tiger Shrimp",
+    "scientific": "Caridina mariae",
+    "origin": "Clear streams in Guangdong, southern China",
+    "sizeCm": 2.8,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      19,
+      24
+    ],
+    "ph": [
+      6.2,
+      7.5
+    ],
+    "gh": [
+      4,
+      9
+    ],
+    "groupNote": "Eight is workable and 10 or more is better. Blue strains throw blonde and wild-striped young, so a bigger group gives you choice.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm and soft algae",
+      "shrimp pellets",
+      "blanched courgette",
+      "leaf litter"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "hybridises",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      5,
+      20
+    ],
+    "compatibility": "Mixes with Amano shrimp and with nerite or ramshorn snails. Crystal bee, tangerine tiger and bumblebee shrimp will cross with it. Pygmy corydoras and otocinclus are the only fish worth risking near a breeding group.",
+    "care": "Unheated rooms suit it: aim for 20 to 23 C with KH 1 to 4 and TDS 150 to 220. Wild-striped tigers accept near-neutral tap water better than bee shrimp do, but the blue orange-eyed strain is inbred and less forgiving.",
+    "sexing": "Females have a curved underside and often a dark saddle behind the head. Males are slimmer and straighter below.",
+    "look": {
+      "primary": "#C9BFA6",
+      "secondary": "#2A2622",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Blue tiger shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-blue-tiger-shrimp/"
+      },
+      {
+        "title": "Aquarium Breeder: Blue tiger shrimp guide",
+        "url": "https://aquariumbreeder.com/blue-tiger-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Orange Tiger Shrimp",
+      "TT Shrimp"
+    ],
+    "varieties": [
+      "Aura Blue"
+    ],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "tangerine-tiger-shrimp",
+    "name": "Tangerine Tiger Shrimp",
+    "scientific": "Caridina serrata",
+    "origin": "Soft hill streams of southern China and Hong Kong",
+    "sizeCm": 2.8,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      20,
+      24
+    ],
+    "ph": [
+      6,
+      7.4
+    ],
+    "gh": [
+      4,
+      8
+    ],
+    "groupNote": "A group of 10 shows natural behaviour. They graze in the open once numbers build.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm",
+      "shrimp pellets",
+      "almond leaves",
+      "blanched spinach"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "hybridises",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "The usual partner is a cherry or snowball colony, since those cannot breed with it. Bee and tiger shrimp can. Avoid African dwarf frogs, crayfish and crabs, which catch freshly moulted shrimp.",
+    "care": "Soft water with KH 0 to 2 and TDS 100 to 200 gives the best hatch rates. It is the easiest of the soft-water Caridina, so it makes a good first step from cherry shrimp to active soil.",
+    "sexing": "Females reach about 3 cm and carry 30 to 40 eggs under the tail for 4 to 5 weeks. Males stay visibly smaller.",
+    "look": {
+      "primary": "#D9772B",
+      "secondary": "#5B2F1C",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Tangerine tiger shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/tangerine-tiger-shrimp-care/"
+      },
+      {
+        "title": "Aquarium Breeder: Tangerine tiger shrimp guide",
+        "url": "https://aquariumbreeder.com/tangerine-tiger-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Bumble Bee Shrimp",
+      "Caridina venusta",
+      "Caridina tumida",
+      "Wild Bee Shrimp"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "bumblebee-shrimp",
+    "name": "Bumblebee Shrimp",
+    "scientific": "Caridina cf. breviata",
+    "origin": "Streams of southern China",
+    "sizeCm": 2.5,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      19,
+      24
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      3,
+      8
+    ],
+    "groupNote": "Sold as wild-type mixes, so take 10 or more from one batch to get a breeding group of the same form.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm",
+      "shrimp pellets",
+      "leaf litter",
+      "fine powdered food"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "hybridises",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Otocinclus, Boraras rasboras and small nerites fit well. It can cross with crystal bee and tiger shrimp, so keep only one soft-water Caridina per tank.",
+    "care": "Holds up in water that is slightly acidic, KH 0 to 3, and under 24 C. It breeds more slowly than cherry shrimp, so do not count on a colony outpacing fish.",
+    "sexing": "Females are larger and carry eggs for about 30 days. Banding is the same in both.",
+    "look": {
+      "primary": "#EDE7DA",
+      "secondary": "#1F1B19",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Bumblebee shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/bumblebee-shrimp-care/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Babaulti Shrimp",
+      "Green Shrimp",
+      "Indian Green Shrimp"
+    ],
+    "varieties": [
+      "Green",
+      "Zebra",
+      "Stripes",
+      "Malaya"
+    ],
+    "covers": [
+      "green-babaulti-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "green-babaulti-shrimp",
+    "name": "Green Babaulti Shrimp",
+    "scientific": "Caridina cf. babaulti",
+    "origin": "Plant-filled waters of India; similar forms come from the Malay Peninsula",
+    "sizeCm": 3.5,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      4,
+      14
+    ],
+    "groupNote": "Shy in small numbers. With 10 or more and thick moss they feed in the open.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm and algae",
+      "shrimp pellets",
+      "blanched vegetables",
+      "Indian almond leaves"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      5,
+      9
+    ],
+    "compatibility": "Lives alongside cherry shrimp without crossing, and with Amano shrimp and ramshorn or nerite snails. Fish of any size take the young, so give moss if chili rasboras or pygmy corydoras share the tank.",
+    "care": "Likes it warmer than most dwarf shrimp, around 24 to 26 C. Colour shifts from green to brown or red within minutes when it is startled or on a pale floor, which is normal. The Malaya form has a larval stage and rarely breeds at home.",
+    "sexing": "Females are up to 1 cm longer and carry 40 to 60 small green eggs. Males stay slim.",
+    "look": {
+      "primary": "#4E8A3A",
+      "secondary": "#D8C98A",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Babaulti shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/caridina-babaulti-shrimp-care/"
+      },
+      {
+        "title": "Aquarium Breeder: Caridina cf. babaulti guide",
+        "url": "https://aquariumbreeder.com/caridina-cf-babaulti-shrimp-detailed-guide-care-diet-and-breeding/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Mandarin Shrimp",
+      "Sunkist Orange Shrimp",
+      "Borneo Orange Shrimp",
+      "Tangerine Shrimp",
+      "Caridina cf. propinqua"
+    ],
+    "varieties": [],
+    "covers": [
+      "sunkist-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "sunkist-shrimp",
+    "name": "Sunkist Shrimp",
+    "scientific": "Caridina thambipillai",
+    "origin": "Forest streams and estuaries of Sarawak, Peninsular Malaysia and Myanmar",
+    "sizeCm": 3,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      21,
+      25
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      14
+    ],
+    "groupNote": "Keep 10 or more. The group will not replace itself in fresh water, so plan to buy again as they age.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "algae and biofilm",
+      "shrimp pellets",
+      "blanched spinach",
+      "baby brine shrimp"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Mixes safely with any Neocaridina or bee shrimp because it does not cross with them. Choose fish no bigger than ember tetras or pygmy corydoras.",
+    "care": "It reacts badly to nitrate, so keep it under 20 ppm with regular small water changes. Eggs hatch into larvae that need about SG 1.008 for 3 to 4 weeks, which is why berried females never lead to young in a normal tank.",
+    "sexing": "Females grow larger and often carry eggs. The orange comes from inside the body, with fine red dashes on the shell, unlike the solid shell colour of an orange cherry shrimp.",
+    "look": {
+      "primary": "#E8822E",
+      "secondary": "#9E2F1E",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Sunkist shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/sunkist-shrimp/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Sunkist orange shrimp",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/sunkist-orange-shrimp"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Japonica Shrimp",
+      "Yamato Shrimp",
+      "Caridina japonica",
+      "Algae Shrimp"
+    ],
+    "varieties": [],
+    "covers": [
+      "amano-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 5,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "amano-shrimp",
+    "popular": true,
+    "name": "Amano Shrimp",
+    "scientific": "Caridina multidentata",
+    "origin": "Streams running to the sea in Japan and Taiwan",
+    "sizeCm": 5,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      5,
+      15
+    ],
+    "groupNote": "Five or more makes them bolder by day. For algae, one per 8 L is a common starting point.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "hair and soft algae",
+      "algae wafers",
+      "leftover fish food",
+      "blanched vegetables",
+      "frozen bloodworm"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "escape-artist",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Big enough for neon tetras, corydoras, kuhli loaches and honey gouramis. It pushes cherry shrimp off food, so feed in two places. Cichlids, large catfish and puffers will eat even full-grown adults.",
+    "care": "The best shrimp for hair algae, but only if you feed lightly; well-fed Amanos stop grazing. Cover gaps around pipes, since they climb out, most often in the first week. Larvae need brackish to marine water, so expect no young.",
+    "sexing": "On females the lowest row of side markings is a line of dashes; on males it is evenly spaced round dots. Females reach 5 cm and males about 3.5 cm.",
+    "look": {
+      "primary": "#B9B29A",
+      "secondary": "#6E3B2A",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Amano shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/amano-shrimp-care-sheet/"
+      },
+      {
+        "title": "Aquarium Breeder: Amano shrimp guide",
+        "url": "https://aquariumbreeder.com/amano-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Amano shrimp",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/amano-shrimp"
+      },
+      {
+        "title": "Wikipedia: Caridina multidentata",
+        "url": "https://en.wikipedia.org/wiki/Caridina_multidentata"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      },
+      {
+        "title": "Top 5 Freshwater Shrimp, Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/top-5-freshwater-shrimp"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Pinocchio Shrimp",
+      "Rhino Shrimp",
+      "Rudolph Shrimp"
+    ],
+    "varieties": [],
+    "covers": [
+      "red-nose-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 6,
+    "levels": [
+      "mid",
+      "bottom",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "red-nose-shrimp",
+    "name": "Red Nose Shrimp",
+    "scientific": "Caridina gracilirostris",
+    "origin": "River mouths and lower rivers from Madagascar through Indonesia to Japan and Fiji",
+    "sizeCm": 4,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6.8,
+      8
+    ],
+    "gh": [
+      5,
+      15
+    ],
+    "groupNote": "Hovers in loose groups, so six or more look and act better than a pair.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "soft algae",
+      "spirulina wafers",
+      "biofilm",
+      "blanched spinach",
+      "fine frozen foods"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "jumper",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Peaceful with cherry, Amano and bamboo shrimp, nerites, otocinclus and pygmy corydoras. It swims in open water, where barbs, danios and gouramis will chase it.",
+    "care": "Many arrive starved, so choose ones with a full gut and offer algae from day one. It lives in fresh water but comes from brackish edges and needs about 15 g/L of salt for its larvae. Fit a lid because it jumps.",
+    "sexing": "Females are deeper bodied and may carry hundreds of tiny green eggs. Both sexes have the long red snout.",
+    "look": {
+      "primary": "#D6D8C8",
+      "secondary": "#C1272D",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Red nose shrimp guide",
+        "url": "https://aquariumbreeder.com/red-nose-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Caridina gracilirostris",
+        "url": "https://en.wikipedia.org/wiki/Caridina_gracilirostris"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Glass Shrimp",
+      "Grass Shrimp",
+      "American Glass Shrimp",
+      "Feeder Shrimp",
+      "Palaemonetes paludosus"
+    ],
+    "varieties": [],
+    "covers": [
+      "ghost-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 6,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "ghost-shrimp",
+    "popular": true,
+    "name": "Ghost Shrimp",
+    "scientific": "Palaemon paludosus",
+    "origin": "Lakes and slow rivers of the southeastern United States",
+    "sizeCm": 4,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      6.8,
+      8
+    ],
+    "gh": [
+      4,
+      14
+    ],
+    "groupNote": "Six or more spread out any squabbles. Buy a few extra, as feeder stock is often stressed and some die in the first week.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "sinking pellets",
+      "frozen mosquito larvae",
+      "leftover fish food",
+      "biofilm"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      0.5,
+      2
+    ],
+    "compatibility": "Fine with neon tetras, corydoras, Amano and cherry shrimp. Goldfish, bettas, angelfish and cichlids treat it as food, which is why shops sell it as a feeder.",
+    "care": "Check what you are buying: whisker shrimp are sold under the same name but have long clawed arms, grow to 6 cm and attack tankmates. Quarantine feeder batches, which arrive crowded and often sick. The larvae float and need fine food, so few survive in a community tank.",
+    "sexing": "Females reach 5 cm with a green saddle and a deeper tail. Males stay under 4 cm and are slimmer.",
+    "look": {
+      "primary": "#D9DEDD",
+      "secondary": "#C96A3A",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Ghost shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/shrimp-caresheet-ghost-shrimp-palaemonetes-sp/"
+      },
+      {
+        "title": "Aquarium Breeder: Ghost shrimp guide",
+        "url": "https://aquariumbreeder.com/ghost-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Palaemon paludosus",
+        "url": "https://en.wikipedia.org/wiki/Palaemon_paludosus"
+      },
+      {
+        "title": "Top 5 Freshwater Shrimp, Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/top-5-freshwater-shrimp"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Wood Shrimp",
+      "Singapore Shrimp",
+      "Asian Filter Shrimp",
+      "Flower Shrimp",
+      "Fan Shrimp",
+      "Atyopsis spinipes"
+    ],
+    "varieties": [],
+    "covers": [
+      "bamboo-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 2,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "bamboo-shrimp",
+    "popular": true,
+    "name": "Bamboo Shrimp",
+    "scientific": "Atyopsis moluccensis",
+    "origin": "Fast, rocky streams of Southeast Asia",
+    "sizeCm": 8,
+    "minTankL": 75,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.5,
+      7.6
+    ],
+    "gh": [
+      5,
+      14
+    ],
+    "groupNote": "One can live alone, but two to four settle better. They sit side by side in the best patch of current without fighting.",
+    "breeding": "not-in-aquaria",
+    "diet": "filter-feeder",
+    "foods": [
+      "spirulina powder",
+      "powdered fry food",
+      "finely crushed flake",
+      "baby shrimp powder",
+      "infusoria"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "high-oxygen",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      2,
+      6
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "Harmless even to newborn shrimp. Good with corydoras, small rasboras, kuhli loaches, Amano shrimp and snails. Avoid cichlids, crabs, crayfish and fin-pickers, which damage the feeding fans.",
+    "care": "It strains food from moving water, so it needs a strong current past a perch and powdered food released upstream several times a week. If it picks at the gravel with its fans, it is starving. A tank should be at least 3 months old before you add one.",
+    "sexing": "Males are larger and have a much thicker first pair of walking legs. Females are smaller with slim front legs.",
+    "look": {
+      "primary": "#9A5B34",
+      "secondary": "#E3C79A",
+      "pattern": "lateral-stripe",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Bamboo shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/bamboo-shrimp-care/"
+      },
+      {
+        "title": "Aquarium Breeder: Bamboo shrimp guide",
+        "url": "https://aquariumbreeder.com/bamboo-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Shrimp lifespan chart",
+        "url": "https://aquariumbreeder.com/how-long-do-dwarf-shrimp-live/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      },
+      {
+        "title": "Top 5 Freshwater Shrimp, Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/top-5-freshwater-shrimp"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "African Fan Shrimp",
+      "Giant Fan Shrimp",
+      "Cameroon Fan Shrimp",
+      "Gabon Shrimp",
+      "Blue Rhino Shrimp",
+      "Giant Blue Wood Shrimp"
+    ],
+    "varieties": [],
+    "covers": [
+      "vampire-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 2,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "vampire-shrimp",
+    "name": "Vampire Shrimp",
+    "scientific": "Atya gabonensis",
+    "origin": "Rivers of West Africa, from Senegal to the Congo",
+    "sizeCm": 11,
+    "minTankL": 75,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      6,
+      18
+    ],
+    "groupNote": "Sociable and shy. Two or three share one cave; a single animal may stay hidden for weeks.",
+    "breeding": "not-in-aquaria",
+    "diet": "filter-feeder",
+    "foods": [
+      "spirulina powder",
+      "green water",
+      "powdered fry food",
+      "baby brine shrimp",
+      "crushed flake"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "high-oxygen",
+      "nocturnal",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      10
+    ],
+    "priceUsd": [
+      18,
+      35
+    ],
+    "compatibility": "Despite the name it has no claws and cannot hurt cherry shrimp or small tetras. Keep it away from puffers, large barbs, botia loaches, crayfish and most cichlids, which attack it after a moult.",
+    "care": "Provide a cave in the path of the current and spot-feed powder after lights out. It can live 8 years or more, but most losses are slow starvation in tanks that are too clean. Colour changes from cream to blue with water and moults.",
+    "sexing": "From about 6 cm, males have heavier front legs and grow larger. Females have a rounder shell and wider plates under the tail.",
+    "look": {
+      "primary": "#6F8595",
+      "secondary": "#C9B79C",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Vampire shrimp guide",
+        "url": "https://aquariumbreeder.com/vampire-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Giant fan shrimp",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/giant-fan-shrimp"
+      },
+      {
+        "title": "Wikipedia: Atya gabonensis",
+        "url": "https://en.wikipedia.org/wiki/Atya_gabonensis"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Green Lace Filter Shrimp",
+      "Lace Shrimp",
+      "Atyopsis pilipes"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 2,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.8,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "green-lace-shrimp",
+    "name": "Green Lace Shrimp",
+    "scientific": "Atyoida pilipes",
+    "origin": "Fast coastal streams on Indo-Pacific islands",
+    "sizeCm": 6,
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      6,
+      14
+    ],
+    "groupNote": "Two or more share a feeding spot peacefully. There is no need for a set ratio of males to females.",
+    "breeding": "not-in-aquaria",
+    "diet": "filter-feeder",
+    "foods": [
+      "baby shrimp powder",
+      "spirulina powder",
+      "crushed flake",
+      "biofilm"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "high-oxygen",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      10,
+      18
+    ],
+    "compatibility": "Suits a hillstream-style tank with white cloud minnows, small rasboras, cherry shrimp and nerites. Cichlids and other big-mouthed fish will take it.",
+    "care": "A small powerhead or strong filter outlet over rock is not optional: this shrimp feeds only where water moves. Dose fine powder at least a few times a week, more in a new tank.",
+    "sexing": "Hard to tell without a female carrying eggs. Nobody has reported raising the larvae at home, as they need seawater.",
+    "look": {
+      "primary": "#5F7F52",
+      "secondary": "#C4CDA6",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Green lace shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/green-lace-filter-shrimp-care-info/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 3",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/3/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Macrobrachium palaemonoides"
+    ],
+    "varieties": [],
+    "covers": [
+      "gold-spotted-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 6,
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "gold-spotted-shrimp",
+    "name": "Gold Spotted Shrimp",
+    "scientific": "Tenuipedium palaemonoides",
+    "origin": "Simeulue Island, off northwest Sumatra, Indonesia",
+    "sizeCm": 6,
+    "minTankL": 75,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.8,
+      7.8
+    ],
+    "gh": [
+      5,
+      20
+    ],
+    "groupNote": "Lives in colonies and hovers in midwater, so keep at least 6 and preferably 10.",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "sinking pellets",
+      "algae wafers",
+      "frozen bloodworm",
+      "enriched brine shrimp"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "snail-eater",
+      "wild-caught",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      1,
+      3
+    ],
+    "priceUsd": [
+      6,
+      14
+    ],
+    "compatibility": "Goes with peaceful fish such as rummy-nose tetras and small rainbowfish. Its little claws are enough to catch fry, newborn cherry shrimp and baby snails, so do not add it to a breeding tank.",
+    "care": "Give plants to perch on in the middle of the tank and gentle filtration. Feed it as a scavenger that needs its own meals: it will not live on algae. Little is recorded about its lifespan in tanks.",
+    "sexing": "Females are larger and carry hundreds of small green eggs. The larvae have not been raised in captivity and may need brackish water.",
+    "look": {
+      "primary": "#CFC7A8",
+      "secondary": "#D9A32E",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Gold spotted shrimp",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/gold-spotted-shrimp"
+      },
+      {
+        "title": "The Shrimp Farm: Indian whisker shrimp care (related palaemonid)",
+        "url": "https://www.theshrimpfarm.com/posts/indian-whisker-shrimp-care/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Hawaiian Red Shrimp",
+      "Hawaiian Volcano Shrimp",
+      "Anchialine Shrimp",
+      "Ecosphere Shrimp"
+    ],
+    "varieties": [],
+    "covers": [
+      "opae-ula"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.5,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "opae-ula",
+    "name": "Opae Ula",
+    "scientific": "Halocaridina rubra",
+    "origin": "Brackish pools in lava and limestone near the coast of Hawaii",
+    "sizeCm": 1.3,
+    "minTankL": 10,
+    "minTankLengthCm": 25,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      7.8,
+      8.5
+    ],
+    "gh": [
+      10,
+      30
+    ],
+    "groupNote": "Ten or more in a tank of 10 L or larger. About one or two per litre is a safe ceiling.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "algae film",
+      "biofilm",
+      "a pinch of spirulina powder once or twice a month"
+    ],
+    "flags": [
+      "brackish",
+      "species-only",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      8,
+      20
+    ],
+    "priceUsd": [
+      1,
+      4
+    ],
+    "compatibility": "Keep it alone. Any fish will eat it, and freshwater shrimp cannot live at its salinity. Malaysian trumpet snails and a few brackish nerites are the only usual companions.",
+    "care": "Mix marine salt to SG 1.010 to 1.013 and top up with pure water, never salt water. Overfeeding is the usual cause of failure; a tank in good light needs almost no food and no filter. Hardness comes from the salt mix, so test SG instead of GH.",
+    "sexing": "Not possible by eye until a female carries her cluster of 14 to 18 dark red eggs. Larvae drift for about a month without needing food.",
+    "look": {
+      "primary": "#C2342E",
+      "secondary": "#F0B7A2",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Opae ula shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/opae-ula-shrimp-care/"
+      },
+      {
+        "title": "Aquarium Breeder: Opae ula shrimp guide",
+        "url": "https://aquariumbreeder.com/opae-ula-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Halocaridina rubra",
+        "url": "https://en.wikipedia.org/wiki/Halocaridina_rubra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Sulawesi Shrimp",
+      "White Glove Shrimp",
+      "Matano Blue Dot Shrimp",
+      "White Spot Shrimp"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 15,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "wasteFactor": 0.7,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "cardinal-shrimp",
+    "name": "Cardinal Shrimp",
+    "scientific": "Caridina dennerli",
+    "origin": "Lake Matano, Sulawesi; not seen in the wild since 2013",
+    "sizeCm": 2,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      27,
+      30
+    ],
+    "ph": [
+      7.8,
+      8.5
+    ],
+    "gh": [
+      5,
+      8
+    ],
+    "groupNote": "Start with 15 to 25. They have small broods of 20 to 30 eggs, and thin groups fade out.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm on rocks",
+      "powdered shrimp food",
+      "spirulina powder",
+      "leaf litter"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "needs-cover",
+      "high-oxygen"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      6,
+      14
+    ],
+    "compatibility": "Rabbit snails and other Sulawesi shrimp are the right company. Cherry and bee shrimp want cooler water, and even small fish keep it in hiding.",
+    "care": "Heat to 27 to 30 C at pH near 8, using RO water with a Sulawesi mineral salt and GH 6 to 8. Let the tank grow algae and biofilm on rocks for 2 to 4 months first. Buy captive-bred animals only: the wild population may be gone.",
+    "sexing": "Females are larger with a deeper body. Both sexes have white front legs and white spots on red.",
+    "look": {
+      "primary": "#8E1B22",
+      "secondary": "#F5F3F0",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Cardinal shrimp guide",
+        "url": "https://aquariumbreeder.com/cardinal-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Sulawesi shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/sulawesi-shrimp-care/"
+      },
+      {
+        "title": "Wikipedia: Caridina dennerli",
+        "url": "https://en.wikipedia.org/wiki/Caridina_dennerli"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Blue Poso",
+      "Blue Leg Shrimp",
+      "Sulawesi Blue Leg"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.7,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "blue-leg-poso-shrimp",
+    "name": "Blue Leg Poso Shrimp",
+    "scientific": "Caridina caerulea",
+    "origin": "Lake Poso, Sulawesi",
+    "sizeCm": 2.5,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      25,
+      28
+    ],
+    "ph": [
+      7.5,
+      8.5
+    ],
+    "gh": [
+      4,
+      8
+    ],
+    "groupNote": "Ten or more. They forage in the open once they feel safe.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm",
+      "powdered shrimp food",
+      "algae wafers",
+      "leaf litter"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "needs-cover",
+      "high-oxygen"
+    ],
+    "lifespanYears": [
+      1,
+      3
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Pair it with one or two rabbit snails. Neocaridina and bee shrimp are a poor match because they need water several degrees cooler.",
+    "care": "The most forgiving of the Sulawesi lake shrimp, but it still needs steady heat, pH above 7.5 and a mature tank. Remineralise RO water to KH 3 to 5 and make changes slowly.",
+    "sexing": "Look for berried females, which are common once the tank is stable. Young hatch fully formed.",
+    "look": {
+      "primary": "#B8C2C4",
+      "secondary": "#2C5FB3",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Blue leg Poso shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/caridina-caerulea-care/"
+      },
+      {
+        "title": "The Shrimp Farm: Sulawesi shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/sulawesi-shrimp-care/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Matano Red Line Shrimp",
+      "Red Line Bee Shrimp"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 10,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "wasteFactor": 0.7,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "red-line-shrimp",
+    "name": "Sulawesi Red Line Shrimp",
+    "scientific": "Caridina striata",
+    "origin": "Lake Matano and nearby lakes, Sulawesi",
+    "sizeCm": 2.5,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      27,
+      29
+    ],
+    "ph": [
+      7.8,
+      8.5
+    ],
+    "gh": [
+      5,
+      8
+    ],
+    "groupNote": "Six is the least that works and 10 or more is far better.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm",
+      "algae wafers",
+      "crushed green flake",
+      "powdered shrimp food"
+    ],
+    "flags": [
+      "medication-sensitive",
+      "needs-cover",
+      "high-oxygen",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      6,
+      14
+    ],
+    "compatibility": "Rabbit snails share its hot, alkaline water. Fish of any sort, including medium-sized gobies, will hunt it.",
+    "care": "It does poorly below 27 C, so a reliable heater matters. Use aragonite or coral sand to hold pH above 7.8, remineralised RO water, and small daily feeds with little protein.",
+    "sexing": "Females carry up to 30 eggs that hatch as miniature adults. Without eggs, go by the female's larger size.",
+    "look": {
+      "primary": "#B5282C",
+      "secondary": "#F1E6DA",
+      "pattern": "lateral-stripe",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Sulawesi red line shrimp",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/sulawesi-red-line-shrimp"
+      },
+      {
+        "title": "The Shrimp Farm: Sulawesi shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/sulawesi-shrimp-care/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Indian Whisker Shrimp",
+      "Long-arm Shrimp",
+      "Riceland Prawn",
+      "Macrobrachium lamarrei"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "whisker-shrimp",
+    "name": "Whisker Shrimp",
+    "scientific": "Macrobrachium lanchesteri",
+    "origin": "Still and slow fresh water in South and Southeast Asia",
+    "sizeCm": 6,
+    "minTankL": 40,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      3,
+      14
+    ],
+    "groupNote": "One alone, or one male with one or two females. Two males fight over the floor space.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "frozen bloodworm",
+      "chopped prawn",
+      "blanched vegetables",
+      "algae wafers"
+    ],
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "territorial",
+      "conspecific-aggression",
+      "nocturnal",
+      "species-only",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      0.5,
+      5
+    ],
+    "compatibility": "Do not put it in a community tank. It catches cherry and Amano shrimp, small snails, neon tetras and sleeping corydoras, mostly at night.",
+    "care": "Usually bought by mistake as a ghost shrimp. If the front legs are longer than the body and end in claws, move it to its own tank. Kept alone and fed pellets it is hardy and can live 4 to 5 years.",
+    "sexing": "Males have longer, heavier claw arms. Females have a deeper tail and carry eggs for 3 to 4 weeks.",
+    "look": {
+      "primary": "#BFC4B4",
+      "secondary": "#4A3B2C",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Whisker shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/whisker-shrimp-care/"
+      },
+      {
+        "title": "Aquarium Breeder: Whisker shrimp guide",
+        "url": "https://aquariumbreeder.com/whisker-shrimp-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Indian whisker shrimp care",
+        "url": "https://www.theshrimpfarm.com/posts/indian-whisker-shrimp-care/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Triops",
+      "Shield Shrimp",
+      "Dinosaur Shrimp",
+      "Triops cancriformis"
+    ],
+    "varieties": [],
+    "covers": [
+      "tadpole-shrimp"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.5,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "shrimp",
+    "group": "shrimp",
+    "id": "tadpole-shrimp",
+    "name": "Tadpole Shrimp",
+    "scientific": "Triops longicaudatus",
+    "origin": "Temporary rain pools in the Americas, Japan, Korea and Pacific islands; T. cancriformis is European",
+    "sizeCm": 5,
+    "minTankL": 10,
+    "minTankLengthCm": 30,
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      7,
+      9
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "groupNote": "One or two adults per 10 L. Hatchmates eat each other as soon as sizes differ or food runs short.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "shrimp pellets",
+      "crushed flake",
+      "grated carrot",
+      "dried shrimp",
+      "daphnia"
+    ],
+    "flags": [
+      "digger",
+      "plant-eater",
+      "species-only",
+      "conspecific-aggression",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      0.1,
+      0.25
+    ],
+    "priceUsd": [
+      2,
+      10
+    ],
+    "compatibility": "Raise it by itself. Fish eat it, and it eats fairy shrimp, fry and tadpoles. It also digs up and shreds soft plants.",
+    "care": "Sold as dry eggs: hatch them in spring or distilled water at 22 to 25 C under bright light, then move survivors to dechlorinated water as they grow. Adults live 6 to 12 weeks. To get another generation, dry the sand fully for some weeks and wet it again.",
+    "sexing": "Egg-bearing animals have round brood pouches on the eleventh pair of legs. Many populations are all female or hermaphrodite, so one animal can leave eggs.",
+    "look": {
+      "primary": "#7A6A45",
+      "secondary": "#B98B5A",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Animal Diversity Web: Triops longicaudatus",
+        "url": "https://animaldiversity.org/accounts/Triops_longicaudatus/"
+      },
+      {
+        "title": "Wikipedia: Triops longicaudatus",
+        "url": "https://en.wikipedia.org/wiki/Triops_longicaudatus"
+      },
+      {
+        "title": "Wikipedia: Triops",
+        "url": "https://en.wikipedia.org/wiki/Triops"
+      },
+      {
+        "title": "Wikipedia: Triops cancriformis",
+        "url": "https://en.wikipedia.org/wiki/Triops_cancriformis"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Apple Snail",
+      "Spike-topped Apple Snail",
+      "Pomacea bridgesii"
+    ],
+    "varieties": [
+      "Gold",
+      "Ivory",
+      "Blue",
+      "Purple",
+      "Black",
+      "Magenta",
+      "Jade",
+      "Chestnut"
+    ],
+    "covers": [
+      "mystery-snail",
+      "ivory-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1.4,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "mystery-snail",
+    "popular": true,
+    "name": "Mystery Snail",
+    "scientific": "Pomacea diffusa",
+    "origin": "Amazon basin, first described from Bolivia; feral in Florida, Alabama and Cuba",
+    "sizeCm": 5,
+    "minTankL": 40,
+    "minTankLengthCm": 40,
+    "tempC": [
+      20,
+      27
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      8,
+      18
+    ],
+    "groupNote": "One is fine. Allow about 20 L each, and expect eggs if you keep several, since females store sperm.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "blanched courgette",
+      "sinking pellets",
+      "calcium-rich snail food",
+      "dying leaves"
+    ],
+    "flags": [
+      "air-breather",
+      "escape-artist",
+      "medication-sensitive",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      1,
+      3
+    ],
+    "priceUsd": [
+      3,
+      8
+    ],
+    "compatibility": "Peaceful with tetras, corydoras, cherry shrimp and other snails. Loaches, puffers, crayfish, goldfish and many cichlids bite its long tentacles or eat it, and assassin snails can kill young ones.",
+    "care": "Leave 5 to 10 cm of air under a tight lid, because it breathes through a siphon and lays pink egg clusters above the water. Shells pit and thin in soft or acidic water. The EU bans sale of the whole genus, while the US allows only this species to cross state lines without a permit.",
+    "sexing": "Look inside the shell opening when the snail hangs loose: males show a pinkish sheath on the right side. Size and shell shape are not reliable.",
+    "look": {
+      "primary": "#D9A93A",
+      "secondary": "#4A3322",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Mystery snail guide",
+        "url": "https://aquariumbreeder.com/mystery-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Applesnail.net: Pomacea diffusa",
+        "url": "http://www.applesnail.net/content/species/pomacea_diffusa.htm"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Apple snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/apple-snail"
+      },
+      {
+        "title": "The Shrimp Farm: Mystery snail colours",
+        "url": "https://www.theshrimpfarm.com/posts/mystery-snail-colors/"
+      },
+      {
+        "title": "USDA APHIS: Snails and slugs import and interstate rules",
+        "url": "https://www.aphis.usda.gov/organism-soil-imports/snails-slugs"
+      },
+      {
+        "title": "Top 7 Helpful Snails, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-7-freshwater-snails"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Zebra Nerite",
+      "Tiger Nerite",
+      "Neritina natalensis",
+      "Vittina semiconica",
+      "Vittina waigiensis",
+      "Neritina reclivata"
+    ],
+    "varieties": [
+      "Zebra",
+      "Tiger",
+      "Olive",
+      "Red Racer",
+      "Red Onion",
+      "Batik",
+      "Sun",
+      "Tracked"
+    ],
+    "covers": [
+      "nerite-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "nerite-snail",
+    "popular": true,
+    "name": "Nerite Snail",
+    "scientific": "Vittina natalensis",
+    "origin": "Coastal streams, mangroves and estuaries: East Africa for the zebra form, the Indo-Pacific and Caribbean for others",
+    "sizeCm": 2.5,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      7,
+      8.2
+    ],
+    "gh": [
+      7,
+      20
+    ],
+    "groupNote": "One per 20 L is about what the algae in a normal tank can feed. They ignore each other.",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "film and spot algae",
+      "diatoms",
+      "algae wafers",
+      "blanched courgette",
+      "nori"
+    ],
+    "flags": [
+      "escape-artist",
+      "medication-sensitive",
+      "hard-water",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      4
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Suits almost any peaceful tank, including cherry shrimp, bettas, guppies and small rainbowfish. Loaches, puffers, larger cichlids, crayfish and assassin snails will kill it.",
+    "care": "It eats green spot and film algae that other snails leave, then starves once the glass is clean, so add wafers. It cannot turn itself over easily: set it down foot first. White sesame-like eggs dot the hardscape but do not hatch in fresh water.",
+    "sexing": "There is no outward sign. An animal leaving white egg capsules is female.",
+    "look": {
+      "primary": "#C99A3B",
+      "secondary": "#1E1A16",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Nerite snail guide",
+        "url": "https://aquariumbreeder.com/nerite-snails-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Zebra nerite snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/zebra-snail"
+      },
+      {
+        "title": "The Shrimp Farm: Red racer nerite snail care",
+        "url": "https://www.theshrimpfarm.com/posts/red-racer-nerite-snail-care/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Ruby onion snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/ruby-onion-snail"
+      },
+      {
+        "title": "Wikipedia: Vittina natalensis",
+        "url": "https://en.wikipedia.org/wiki/Vittina_natalensis"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      },
+      {
+        "title": "Top 7 Helpful Snails, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-7-freshwater-snails"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Black Helmet Snail",
+      "Black Military Helmet Nerite",
+      "Dusky Nerite",
+      "Baseball Cap Nerite",
+      "Red Lipped Nerite"
+    ],
+    "varieties": [
+      "Black Helmet",
+      "White Helmet"
+    ],
+    "covers": [
+      "military-helmet-snail",
+      "black-helmet-snail",
+      "white-helmet-nerite-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "military-helmet-snail",
+    "name": "Military Helmet Snail",
+    "scientific": "Neritina pulligera",
+    "origin": "Fast coastal rivers from East Africa across the Indo-Pacific",
+    "sizeCm": 3,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      8,
+      20
+    ],
+    "groupNote": "Two or three per 40 L is plenty. More than that run out of algae.",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "film algae",
+      "biofilm",
+      "algae wafers",
+      "blanched vegetables",
+      "nori"
+    ],
+    "flags": [
+      "escape-artist",
+      "medication-sensitive",
+      "hard-water",
+      "high-oxygen",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "A calm companion for shrimp, hillstream loaches, small tetras and other nerites. Clown loaches, puffers and crabs can prise it off the glass.",
+    "care": "It comes from fast, clean rivers, so it likes good flow and oxygen as well as hard water. The low shell grips the glass like suction: slide it sideways, never pull, or you may tear the foot. White-shelled animals sold as white helmet or beluga get the same care.",
+    "sexing": "No outward difference. Eggs laid on stones will not hatch without brackish water.",
+    "look": {
+      "primary": "#22201E",
+      "secondary": "#C98A3C",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Neritina pulligera guide",
+        "url": "https://aquariumbreeder.com/neritina-pulligera-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      },
+      {
+        "title": "Aquarium Breeder: Nerite snail guide",
+        "url": "https://aquariumbreeder.com/nerite-snails-detailed-guide-care-diet-and-breeding/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Horned Nerite",
+      "Bumblebee Nerite",
+      "Antler Snail",
+      "Thorn Snail",
+      "Clithon diadema"
+    ],
+    "varieties": [],
+    "covers": [
+      "bumblebee-horn-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.7,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "bumblebee-horn-snail",
+    "name": "Bumblebee Horn Snail",
+    "scientific": "Clithon corona",
+    "origin": "Coastal streams in the Philippines, Guam and the wider western Pacific",
+    "sizeCm": 2,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      7.2,
+      8.2
+    ],
+    "gh": [
+      7,
+      20
+    ],
+    "groupNote": "One per 20 L. Small groups are fine if there is enough algae.",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "diatoms",
+      "soft green algae",
+      "algae wafers",
+      "blanched carrot or spinach"
+    ],
+    "flags": [
+      "escape-artist",
+      "medication-sensitive",
+      "hard-water",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      5
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "The spines put off many nippy fish, though not puffers or loaches. Good with cherry and Amano shrimp, otocinclus and rabbit snails. Assassin snails still eat it.",
+    "care": "Small enough to clean narrow leaves that larger nerites cannot reach. The black spines are sharp and can prick skin, so lift it gently. Fine sand slows it down, so give it wood, glass and stone to graze.",
+    "sexing": "Sexes look the same. It lays hard white egg spots that stay unhatched in fresh water.",
+    "look": {
+      "primary": "#E0B23A",
+      "secondary": "#1C1916",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Bumblebee horn snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/bumblebee-horn-snail-"
+      },
+      {
+        "title": "Aquarium Breeder: Horned nerite snail guide",
+        "url": "https://aquariumbreeder.com/horned-nerite-snail-detailed-guide-care/"
+      },
+      {
+        "title": "The Shrimp Farm: Horned nerite snail care",
+        "url": "https://www.theshrimpfarm.com/posts/horned-nerite-snail-care/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 3",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/3/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Pink Lady Snail",
+      "Three Colour Nerite",
+      "Clithon sowerbyana",
+      "Clithon sowerbyanum"
+    ],
+    "varieties": [
+      "Pink Lady",
+      "Three Colour"
+    ],
+    "covers": [
+      "clithon-sowerianum-var-pink-lady"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.7,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "clithon-sowerianum-var-pink-lady",
+    "name": "Pink Lady Nerite",
+    "scientific": "Clithon sowerianum",
+    "origin": "Coastal streams of the Indo-West Pacific",
+    "sizeCm": 1.5,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      7.2,
+      8.2
+    ],
+    "gh": [
+      7,
+      18
+    ],
+    "groupNote": "Three or four in 40 L make a visible group without running short of algae.",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "film algae",
+      "diatoms",
+      "algae wafers",
+      "blanched courgette"
+    ],
+    "flags": [
+      "escape-artist",
+      "medication-sensitive",
+      "hard-water",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      4
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Tiny and unarmed, so house it with shrimp, otocinclus and small rasboras. Dwarf puffers and assassin snails pick these off first.",
+    "care": "Little is published on this species, so treat it like the horned nerites it is related to: hard, alkaline water and an established tank with film algae. Check the shell tip for white erosion, the first sign of water that is too soft.",
+    "sexing": "Not possible by eye.",
+    "look": {
+      "primary": "#D98C93",
+      "secondary": "#3A2A2A",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 3",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/3/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Bumblebee horn snail (same genus, used for care)",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/bumblebee-horn-snail-"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "aliases": [
+      "Seminole Ramshorn",
+      "Pest Ramshorn",
+      "Planorbarius corneus",
+      "Great Ramshorn"
+    ],
+    "varieties": [
+      "Red",
+      "Blue",
+      "Pink",
+      "Brown Leopard",
+      "Blue Leopard"
+    ],
+    "covers": [
+      "ramshorn-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "ramshorn-snail",
+    "popular": true,
+    "name": "Ramshorn Snail",
+    "scientific": "Planorbella duryi",
+    "origin": "Florida for P. duryi; Europe and western Asia for the great ramshorn, Planorbarius corneus",
+    "sizeCm": 2,
+    "minTankL": 10,
+    "minTankLengthCm": 20,
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      6,
+      16
+    ],
+    "groupNote": "One can found a population. Numbers follow how much you feed, not how many you bought.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "soft algae",
+      "dead leaves",
+      "leftover fish food",
+      "blanched lettuce"
+    ],
+    "flags": [
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      0.5,
+      4
+    ],
+    "compatibility": "Safe with every shrimp and calm community fish. Assassin snails, loaches, puffers and goldfish eat them, which is useful if you have too many.",
+    "care": "Clear jelly discs of eggs on leaves hatch in about 2 to 3 weeks. If they multiply, cut feeding by a third and lift them out on a slice of courgette overnight. Hungry ones make holes in soft stem plants but leave Anubias alone.",
+    "sexing": "Every adult is both male and female.",
+    "look": {
+      "primary": "#B5432E",
+      "secondary": "#6B4A2F",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Ramshorn snail guide",
+        "url": "https://aquariumbreeder.com/ramshorn-snails-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Planorbella duryi",
+        "url": "https://en.wikipedia.org/wiki/Planorbella_duryi"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: live foods and cleaner crew price list",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/live-foods-cleaner-crew-livestock/"
+      },
+      {
+        "title": "Top 7 Helpful Snails, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-7-freshwater-snails"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Giant Ramshorn",
+      "Marisa Snail",
+      "Colombian Ramshorn Apple Snail"
+    ],
+    "varieties": [],
+    "covers": [
+      "colombian-giant-ramshorn-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1.6,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "colombian-giant-ramshorn-snail",
+    "name": "Colombian Giant Ramshorn Snail",
+    "scientific": "Marisa cornuarietis",
+    "origin": "Weedy lakes and rivers in northern South America and southern Central America",
+    "sizeCm": 5,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      20,
+      27
+    ],
+    "ph": [
+      7.2,
+      8
+    ],
+    "gh": [
+      8,
+      20
+    ],
+    "groupNote": "One is enough. Five or six will breed and can produce clutches of 80 to 200 eggs under water.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "lettuce and spinach",
+      "courgette",
+      "algae wafers",
+      "sinking pellets",
+      "frozen foods"
+    ],
+    "flags": [
+      "plant-eater",
+      "snail-eater",
+      "air-breather",
+      "escape-artist",
+      "medication-sensitive",
+      "hard-water",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      2,
+      3
+    ],
+    "priceUsd": [
+      3,
+      8
+    ],
+    "compatibility": "Works with rainbowfish, corydoras and adult shrimp in tanks without live plants. It eats snail eggs and small snails, so keep nerites, ramshorns and mystery snails elsewhere.",
+    "care": "It strips floating and stem plants in days, which rules out planted tanks. Leave an air gap and keep pH above 7.2, as the flat shell erodes quickly. The EU listed it as an invasive species of concern in 2025 and several US states restrict it, so check before buying.",
+    "sexing": "Males have a rounder shell opening and a thicker, smaller shell. Females have an oval opening. The difference is slight.",
+    "look": {
+      "primary": "#C79A4B",
+      "secondary": "#4B2F1C",
+      "pattern": "lateral-stripe",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Marisa cornuarietis guide",
+        "url": "https://aquariumbreeder.com/marisa-cornuarietis-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Colombian giant ramshorn snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/colombian-giant-ramshorn-snail-"
+      },
+      {
+        "title": "The Shrimp Farm: Giant ramshorn snail care",
+        "url": "https://www.theshrimpfarm.com/posts/giant-ramshorn-snail-care/"
+      },
+      {
+        "title": "Applesnail.net: Marisa cornuarietis",
+        "url": "http://www.applesnail.net/content/species/marisa_cornuarietis.htm"
+      },
+      {
+        "title": "Wikipedia: List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Spixi Snail",
+      "Spixi Apple Snail",
+      "Asolene spixi"
+    ],
+    "varieties": [],
+    "covers": [
+      "zebra-apple-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1.2,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "zebra-apple-snail",
+    "name": "Zebra Apple Snail",
+    "scientific": "Asolene spixii",
+    "origin": "Brazil, Uruguay and Argentina",
+    "sizeCm": 3,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      5,
+      15
+    ],
+    "groupNote": "One does well alone. Keep five or six if you want both sexes.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "algae wafers",
+      "blanched vegetables",
+      "frozen bloodworm",
+      "hydra"
+    ],
+    "flags": [
+      "snail-eater",
+      "air-breather",
+      "nocturnal",
+      "medication-sensitive",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Good with cherry and Amano shrimp, otocinclus and pygmy corydoras. It eats hydra and the eggs and young of other snails, but it is a weak pest controller next to an assassin snail.",
+    "care": "Active at night and often buried by day, so do not assume it has died. Feed it well: hungry ones graze Cryptocoryne and frogbit. US federal rules restrict moving apple snails other than Pomacea diffusa between states, so buy from a seller who can explain the paperwork.",
+    "sexing": "Sexes look alike. Eggs are laid under water in clear jelly, mostly above 26 C.",
+    "look": {
+      "primary": "#D8B45A",
+      "secondary": "#3A2A1E",
+      "pattern": "lateral-stripe",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Spixi snail guide",
+        "url": "https://aquariumbreeder.com/spixi-snail-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Asolene spixii",
+        "url": "https://en.wikipedia.org/wiki/Asolene_spixii"
+      },
+      {
+        "title": "USDA APHIS: Snails and slugs import and interstate rules",
+        "url": "https://www.aphis.usda.gov/organism-soil-imports/snails-slugs"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Physa acuta",
+      "Tadpole Snail",
+      "Pouch Snail",
+      "Pest Snail"
+    ],
+    "varieties": [],
+    "covers": [
+      "bladder-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "bladder-snail",
+    "name": "Bladder Snail",
+    "scientific": "Physella acuta",
+    "origin": "North America; now found in fresh water worldwide",
+    "sizeCm": 1.2,
+    "minTankL": 5,
+    "minTankLengthCm": 20,
+    "tempC": [
+      15,
+      28
+    ],
+    "ph": [
+      6.5,
+      8.5
+    ],
+    "gh": [
+      3,
+      25
+    ],
+    "groupNote": "Usually arrives uninvited on plants. A single snail can fertilise itself and start a colony.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "film algae",
+      "dead leaves",
+      "leftover food",
+      "biofilm"
+    ],
+    "flags": [
+      "air-breather"
+    ],
+    "lifespanYears": [
+      0.3,
+      1
+    ],
+    "priceUsd": [
+      0,
+      1
+    ],
+    "compatibility": "Harms nothing. Dwarf puffers, assassin snails, loaches and bettas use it as live food.",
+    "care": "A sudden bloom means too much food, not a bad snail. Feed less and siphon the glass, and avoid copper snail killers, which kill shrimp and leave rotting bodies. They clear uneaten food well in shrimp and puffer grow-out tanks.",
+    "sexing": "Each snail is both sexes. The shell coils to the left, unlike a young pond snail, which coils to the right.",
+    "look": {
+      "primary": "#8A6B3F",
+      "secondary": "#D9B65C",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Bladder snail guide",
+        "url": "https://aquariumbreeder.com/bladder-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Physella acuta",
+        "url": "https://en.wikipedia.org/wiki/Physella_acuta"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: live foods and cleaner crew price list",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/live-foods-cleaner-crew-livestock/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Pond Snail",
+      "Giant Pond Snail"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1.2,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "great-pond-snail",
+    "name": "Great Pond Snail",
+    "scientific": "Lymnaea stagnalis",
+    "origin": "Ponds and slow rivers across Europe, northern Asia and North America",
+    "sizeCm": 5,
+    "minTankL": 20,
+    "minTankLengthCm": 40,
+    "tempC": [
+      10,
+      24
+    ],
+    "ph": [
+      6.8,
+      8.2
+    ],
+    "gh": [
+      5,
+      20
+    ],
+    "groupNote": "One or two suit a coldwater tank or pond. A single adult can lay fertile eggs.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "lettuce",
+      "cucumber",
+      "algae",
+      "fallen oak or maple leaves",
+      "fish food"
+    ],
+    "flags": [
+      "plant-eater",
+      "cool-water",
+      "air-breather",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      1,
+      3
+    ],
+    "priceUsd": [
+      1,
+      4
+    ],
+    "compatibility": "Belongs in an unheated tank with white cloud minnows or in a garden pond. It will eat hydra and the eggs of other snails, and large ones sometimes take small snails.",
+    "care": "It chews holes through soft leaves, so use it only where plants are cheap or absent. Do not collect it from the wild for a fish tank, as wild pond snails carry flukes.",
+    "sexing": "Each adult is both sexes. Egg jellies are sausage shaped with 50 to 100 eggs.",
+    "look": {
+      "primary": "#B08B57",
+      "secondary": "#5E4A32",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Pond snail guide",
+        "url": "https://aquariumbreeder.com/pond-snails-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Lymnaea stagnalis",
+        "url": "https://en.wikipedia.org/wiki/Lymnaea_stagnalis"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Clea helena",
+      "Bumblebee Snail",
+      "Snail-eating Snail"
+    ],
+    "varieties": [],
+    "covers": [
+      "assassin-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "kind": "snail",
+    "group": "snail",
+    "id": "assassin-snail",
+    "popular": true,
+    "name": "Assassin Snail",
+    "scientific": "Anentome helena",
+    "origin": "Streams and lakes in Thailand, Malaysia and Sumatra",
+    "sizeCm": 2.2,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      7,
+      20
+    ],
+    "groupNote": "Three to five clear a 75 L tank of pest snails over some weeks. Mixed sexes will breed, but slowly.",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "ramshorn and bladder snails",
+      "frozen bloodworm",
+      "carnivore pellets",
+      "brine shrimp",
+      "mysis"
+    ],
+    "flags": [
+      "snail-eater",
+      "burrower",
+      "fine-sand",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "It will hunt any snail it can overpower, nerites included, so do not mix it with snails you value. Healthy cherry shrimp usually get away, though weak or moulting ones may be taken. Puffers, clown loaches and crayfish eat it.",
+    "care": "Give 3 cm or more of fine sand, where it lies in wait with only its siphon showing. Once the pest snails run out, feed frozen meaty food twice a week. Its young stay buried for 2 to 3 months, so a population can appear from nowhere.",
+    "sexing": "Cannot be told apart by eye. A pair stays locked together for hours when mating.",
+    "look": {
+      "primary": "#D9A441",
+      "secondary": "#2E2118",
+      "pattern": "vertical-bars",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Assassin snail guide",
+        "url": "https://aquariumbreeder.com/assassin-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Assassin snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/assassin-snail-snail-eating-snail-"
+      },
+      {
+        "title": "The Shrimp Farm: Assassin snail care",
+        "url": "https://www.theshrimpfarm.com/posts/assassin-snail-care/"
+      },
+      {
+        "title": "Wikipedia: Anentome helena",
+        "url": "https://en.wikipedia.org/wiki/Anentome_helena"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 1",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/"
+      },
+      {
+        "title": "Top 7 Helpful Snails, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-7-freshwater-snails"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "MTS",
+      "Red-rimmed Melania",
+      "Trumpet Snail"
+    ],
+    "varieties": [],
+    "covers": [
+      "malaysian-trumpet-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "malaysian-trumpet-snail",
+    "popular": true,
+    "name": "Malaysian Trumpet Snail",
+    "scientific": "Melanoides tuberculata",
+    "origin": "Northern Africa and southern Asia; introduced through most of the tropics",
+    "sizeCm": 2.5,
+    "minTankL": 10,
+    "minTankLengthCm": 20,
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6.8,
+      8.2
+    ],
+    "gh": [
+      5,
+      20
+    ],
+    "groupNote": "One female can fill a tank with clones of herself. Start with fewer than you think you want.",
+    "breeding": "easy",
+    "diet": "detritivore",
+    "foods": [
+      "leftover fish food",
+      "detritus",
+      "soft algae",
+      "decaying leaves"
+    ],
+    "flags": [
+      "burrower",
+      "nocturnal"
+    ],
+    "lifespanYears": [
+      1,
+      3
+    ],
+    "priceUsd": [
+      0.25,
+      1.5
+    ],
+    "compatibility": "Mixes with shrimp, corydoras and other peaceful snails. Loaches, puffers and assassin snails keep numbers down.",
+    "care": "It spends the day in the substrate and turns the top layer of sand over. If dozens climb the glass in daylight, test for ammonia or low oxygen. It bears live young, so you cannot scrape off eggs; control it by feeding less.",
+    "sexing": "Nearly all are females that breed without males.",
+    "look": {
+      "primary": "#8C7350",
+      "secondary": "#6B2F22",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Malaysian trumpet snail guide",
+        "url": "https://aquariumbreeder.com/malaysian-trumpet-snail-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Melanoides tuberculata",
+        "url": "https://en.wikipedia.org/wiki/Melanoides_tuberculata"
+      },
+      {
+        "title": "The Shrimp Farm: Malaysian trumpet snails, good or bad?",
+        "url": "https://www.theshrimpfarm.com/articles/malaysian-trumpet-snails.php"
+      },
+      {
+        "title": "Top 7 Helpful Snails, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-7-freshwater-snails"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Trapdoor Snail",
+      "Chinese Mystery Snail",
+      "Heterogen japonica",
+      "Cipangopaludina chinensis",
+      "Viviparus malleattus",
+      "Black Snail"
+    ],
+    "varieties": [],
+    "covers": [
+      "japanese-trapdoor-snail",
+      "trap-door-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1.2,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "japanese-trapdoor-snail",
+    "name": "Japanese Trapdoor Snail",
+    "scientific": "Cipangopaludina japonica",
+    "origin": "Ponds, rice fields and slow rivers in Japan, China and Korea",
+    "sizeCm": 5,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      15,
+      25
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      6,
+      18
+    ],
+    "groupNote": "About one adult per 40 L indoors. In ponds a handful is enough.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "algae film",
+      "detritus",
+      "sinking pellets",
+      "blanched spinach or kale",
+      "calcium-rich snail food"
+    ],
+    "flags": [
+      "cool-water",
+      "medication-sensitive",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      3,
+      6
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "One of the few large snails for unheated tanks with white cloud minnows, medaka or dojo loaches. It leaves shrimp and plants alone. Goldfish and cichlids nip it, and assassin snails attack smaller ones.",
+    "care": "Best below 25 C; long spells of tropical heat shorten its life. It needs real food as well as algae. The related Chinese form joined the EU invasive list in 2025 and some US states ban both, so never put them in open water.",
+    "sexing": "In males the right tentacle is shorter and curled. Females have two straight ones and bear live, fully shelled young.",
+    "look": {
+      "primary": "#4A4128",
+      "secondary": "#7C6A3C",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Japanese trapdoor snail guide",
+        "url": "https://aquariumbreeder.com/japanese-trapdoor-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Chinese mystery snail",
+        "url": "https://en.wikipedia.org/wiki/Chinese_mystery_snail"
+      },
+      {
+        "title": "Wikipedia: List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Sulawesi Snail",
+      "Elephant Snail",
+      "Tylomelania gemmifera",
+      "Tylomelania sarasinorum",
+      "Tylomelania zemis"
+    ],
+    "varieties": [
+      "Orange",
+      "Golden",
+      "Yellow",
+      "Chocolate",
+      "Blue",
+      "Volcano",
+      "Yellow Antenna",
+      "White Spotted Towuti"
+    ],
+    "covers": [
+      "rabbit-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1.2,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "rabbit-snail",
+    "popular": true,
+    "name": "Rabbit Snail",
+    "scientific": "Tylomelania spp.",
+    "origin": "Lake Poso and the Malili lakes, Sulawesi",
+    "sizeCm": 7.5,
+    "minTankL": 75,
+    "minTankLengthCm": 60,
+    "tempC": [
+      26,
+      29
+    ],
+    "ph": [
+      7.5,
+      8.5
+    ],
+    "gh": [
+      4,
+      10
+    ],
+    "groupNote": "One is content. Four or more give you a fair chance of young.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "sinking pellets",
+      "blanched courgette",
+      "leaf litter",
+      "spirulina tablets"
+    ],
+    "flags": [
+      "fine-sand",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      3
+    ],
+    "priceUsd": [
+      9,
+      15
+    ],
+    "compatibility": "The classic partner for cardinal and blue leg Poso shrimp, and fine with nerites and warm-water rasboras. Avoid loaches, puffers, goldfish, cichlids and assassin snails.",
+    "care": "Heat is the point most keepers miss: it slows and fades below about 25 C. Use open sand, pH above 7.5, and food two or three times a week. It rasps Java fern but usually leaves Anubias alone.",
+    "sexing": "No visible difference. Females release one young at a time, already 1 to 2 cm long, in a white egg case that dissolves.",
+    "look": {
+      "primary": "#3B2C24",
+      "secondary": "#E08A2E",
+      "pattern": "two-tone",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Rabbit snail guide",
+        "url": "https://aquariumbreeder.com/rabbit-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Sulawesi snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/sulawesi-snail"
+      },
+      {
+        "title": "The Shrimp Farm: Chocolate rabbit snail care",
+        "url": "https://www.theshrimpfarm.com/posts/chocolate-rabbit-snail-care/"
+      },
+      {
+        "title": "Wikipedia: Tylomelania",
+        "url": "https://en.wikipedia.org/wiki/Tylomelania"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 3",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/3/"
+      },
+      {
+        "title": "Top 7 Helpful Snails, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-7-freshwater-snails"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Long-nosed Snail",
+      "Melanoides torulosus",
+      "Thiara torulosa"
+    ],
+    "varieties": [],
+    "covers": [
+      "chopstick-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "chopstick-snail",
+    "name": "Chopstick Snail",
+    "scientific": "Stenomelania torulosa",
+    "origin": "Lower rivers and estuaries of South and Southeast Asia",
+    "sizeCm": 6,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      5,
+      14
+    ],
+    "groupNote": "Two or three in 60 L keep a sand bed stirred. They will not multiply.",
+    "breeding": "not-in-aquaria",
+    "diet": "detritivore",
+    "foods": [
+      "detritus",
+      "biofilm",
+      "sinking shrimp pellets",
+      "algae wafers",
+      "blanched vegetables"
+    ],
+    "flags": [
+      "burrower",
+      "fine-sand",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Gentle enough for dwarf shrimp and pygmy corydoras. Botia loaches, crayfish, crabs and assassin snails are the main threats.",
+    "care": "Give 5 cm of soft sand so the long shell can plough through it, and expect new cuttings to be pushed over. It is not an algae eater, so feed sinking food once or twice a week. Pick live-looking ones, since dead shells are easy to miss when buried.",
+    "sexing": "Sexes are separate but look the same. Larvae need brackish water.",
+    "look": {
+      "primary": "#5C4630",
+      "secondary": "#A88A5B",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Chopstick snail care",
+        "url": "https://www.theshrimpfarm.com/posts/chopstick-snail-care/"
+      },
+      {
+        "title": "Aquarium Breeder: Chopstick snail guide",
+        "url": "https://aquariumbreeder.com/chopstick-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Horned Armour Snail",
+      "Brotia Pagodula Snail"
+    ],
+    "varieties": [],
+    "covers": [
+      "brotia-pagodula-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.9,
+    "flow": "high",
+    "plantSafe": "caution",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "brotia-pagodula-snail",
+    "name": "Pagoda Snail",
+    "scientific": "Brotia pagodula",
+    "origin": "Fast rocky rivers on the border of Thailand and Myanmar",
+    "sizeCm": 4.5,
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      6,
+      18
+    ],
+    "groupNote": "One in 60 L, plus about 20 L for each extra. Four or five are needed for a realistic chance of young.",
+    "breeding": "advanced",
+    "diet": "herbivore",
+    "foods": [
+      "algae on rocks",
+      "algae wafers",
+      "blanched courgette",
+      "spirulina tablets",
+      "biofilm"
+    ],
+    "flags": [
+      "not-recommended",
+      "high-oxygen",
+      "medication-sensitive",
+      "wild-caught",
+      "hard-water"
+    ],
+    "lifespanYears": [
+      1,
+      4
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Suits a river tank with hillstream loaches, danios, and Amano or bamboo shrimp. Assassin snails, crabs and crayfish crack or bore into it.",
+    "care": "Most starve within a year or two in slow, clean tanks. Point a pump over smooth stones that grow algae and feed daily. If it sits closed for days, check oxygen first.",
+    "sexing": "Not visible from outside. Females brood 1 to 3 young at a time and release them fully formed.",
+    "look": {
+      "primary": "#6A5233",
+      "secondary": "#B08D55",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Brotia pagodula guide",
+        "url": "https://aquariumbreeder.com/brotia-pagodula-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Pagoda snail care",
+        "url": "https://www.theshrimpfarm.com/posts/pagoda-snail-care/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 3",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/3/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Black Devil Snail",
+      "Black Devil Spike Snail",
+      "Black Spike Snail",
+      "Faunus sp. 'Magma'"
+    ],
+    "varieties": [],
+    "covers": [
+      "lava-snail"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 1.2,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "yes",
+    "kind": "snail",
+    "group": "snail",
+    "id": "lava-snail",
+    "name": "Lava Snail",
+    "scientific": "Faunus ater",
+    "origin": "Tidal rivers and estuaries from India and Sri Lanka to northern Australia and the Pacific",
+    "sizeCm": 7,
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      7.2,
+      8.2
+    ],
+    "gh": [
+      8,
+      20
+    ],
+    "groupNote": "Keeps to itself. Two or three need a floor at least 60 cm long.",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "sinking catfish pellets",
+      "algae wafers",
+      "blanched courgette",
+      "leaf litter",
+      "frozen foods"
+    ],
+    "flags": [
+      "fine-sand",
+      "burrower",
+      "hard-water",
+      "medication-sensitive",
+      "nocturnal",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      6
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Peaceful with shrimp, small tetras and most snails. Fast feeders such as barbs leave it nothing, and loaches, puffers and crabs injure it.",
+    "care": "Most shops keep it in fresh water, though in nature it lives where rivers turn brackish. Hard water stops the long black shell from pitting. It is most active at dusk, so drop food after the lights dim, and use sand with only low, smooth stones.",
+    "sexing": "Males and females look the same. Young have not been raised reliably at home.",
+    "look": {
+      "primary": "#17150F",
+      "secondary": "#C96A2B",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Lava snail",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/lava-snail"
+      },
+      {
+        "title": "Aquarium Breeder: Black devil snail guide",
+        "url": "https://aquariumbreeder.com/black-devil-snail-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Faunus ater",
+        "url": "https://en.wikipedia.org/wiki/Faunus_ater"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 2",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/2/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Thai Micro Spider Crab",
+      "Pill-box Crab",
+      "False Spider Crab"
+    ],
+    "varieties": [],
+    "covers": [
+      "thai-micro-crab"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 5,
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.7,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "crab",
+    "group": "crab",
+    "id": "thai-micro-crab",
+    "name": "Thai Micro Crab",
+    "scientific": "Limnopilos naiyanetri",
+    "origin": "Tha Chin River, Thailand, among water hyacinth roots",
+    "sizeCm": 1,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      4,
+      12
+    ],
+    "groupNote": "Keep five or more. Alone they stay wedged in moss and are hardly ever seen.",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "biofilm",
+      "powdered shrimp food",
+      "crushed flake",
+      "baby brine shrimp",
+      "algae wafers"
+    ],
+    "flags": [
+      "needs-cover",
+      "nocturnal",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      1.5
+    ],
+    "priceUsd": [
+      5,
+      12
+    ],
+    "compatibility": "A true community crab for cherry shrimp, Amano shrimp, nerites and Boraras rasboras. It has no way to defend itself, so avoid other crabs, crayfish, bettas and any cichlid.",
+    "care": "Fill the tank with java moss or floating plant roots, where it clings and combs food from the water. It cannot cross open ground quickly, so feed fine food right beside it at night. Arrivals are fragile: use a tank that has run for 3 months or more.",
+    "sexing": "Turn it over: the female has a wide round flap under the body, and the male a narrow one. The body is only 1 cm across, with a leg span near 2.5 cm.",
+    "look": {
+      "primary": "#A99A7C",
+      "secondary": "#6D6150",
+      "pattern": "translucent",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Thai micro crab guide",
+        "url": "https://aquariumbreeder.com/thai-micro-crab-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Thai micro spider crab care",
+        "url": "https://www.theshrimpfarm.com/posts/thai-micro-spider-crab-care/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Thai micro spider crab",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/thai-micro-spider-crab"
+      },
+      {
+        "title": "Wikipedia: Limnopilos naiyanetri",
+        "url": "https://en.wikipedia.org/wiki/Limnopilos_naiyanetri"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: shrimp and invertebrates price list, page 3",
+        "url": "https://www.wetspottropicalfish.com/product-category/livestock/shrimp-invertebrates/page/3/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "False Spider Crab",
+      "Lake Crab",
+      "Halicarcinus lacustris"
+    ],
+    "varieties": [],
+    "covers": [
+      "freshwater-spider-crab"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 4,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "wasteFactor": 0.7,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "crab",
+    "group": "crab",
+    "id": "freshwater-spider-crab",
+    "name": "Freshwater Spider Crab",
+    "scientific": "Amarinus lacustris",
+    "origin": "Lakes and rivers of southeast Australia, New Zealand, and Lord Howe and Norfolk Islands",
+    "sizeCm": 1,
+    "minTankL": 20,
+    "minTankLengthCm": 30,
+    "tempC": [
+      14,
+      23
+    ],
+    "ph": [
+      7,
+      8.2
+    ],
+    "gh": [
+      6,
+      20
+    ],
+    "groupNote": "Four or more is an estimate based on how densely it lives in the wild.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "detritus",
+      "soft algae",
+      "crushed sinking pellets",
+      "small worms",
+      "baby brine shrimp"
+    ],
+    "flags": [
+      "needs-cover",
+      "cool-water",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      5,
+      15
+    ],
+    "compatibility": "Too small and slow for a fish tank. Trout, eels and crayfish eat it in nature; at home, stick to small snails and cool-tolerant shrimp.",
+    "care": "Rare in shops, and little has been written on keeping it, so these ranges are estimates from its cool, often slightly salty home lakes. Shops also use this name for the Thai micro crab, which needs 22 C or more. Ask for the scientific name before you buy.",
+    "sexing": "Females have a broad, rounded underside flap that holds the eggs; young hatch as tiny crabs with no free larval stage.",
+    "look": {
+      "primary": "#7D6E55",
+      "secondary": "#4A4234",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Amarinus lacustris",
+        "url": "https://en.wikipedia.org/wiki/Amarinus_lacustris"
+      },
+      {
+        "title": "Wikipedia: Hymenosomatidae",
+        "url": "https://en.wikipedia.org/wiki/Hymenosomatidae"
+      },
+      {
+        "title": "The Shrimp Farm: Thai micro spider crab care (related species)",
+        "url": "https://www.theshrimpfarm.com/posts/thai-micro-spider-crab-care/"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "aliases": [
+      "Freshwater Pom Pom Crab",
+      "Hairy Claw Crab"
+    ],
+    "varieties": [],
+    "covers": [
+      "pom-pom-crab"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "kind": "crab",
+    "group": "crab",
+    "id": "pom-pom-crab",
+    "name": "Pom Pom Crab",
+    "scientific": "Ptychognathus barbatus",
+    "origin": "Coastal streams of the western Pacific",
+    "sizeCm": 2,
+    "minTankL": 20,
+    "minTankLengthCm": 40,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.8,
+      7.8
+    ],
+    "gh": [
+      6,
+      15
+    ],
+    "groupNote": "Does well alone or in a group. Allow about 10 L each and a hide for every crab.",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "sinking shrimp pellets",
+      "biofilm",
+      "blanched spinach",
+      "frozen bloodworm",
+      "algae wafers"
+    ],
+    "flags": [
+      "nocturnal",
+      "burrower",
+      "needs-cover",
+      "medication-sensitive",
+      "escape-artist",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      8,
+      15
+    ],
+    "compatibility": "Lives with adult cherry shrimp, small tetras and rasboras, and mystery snails. It may take shrimplets and very small snails. Dwarf crayfish are a bad match because both want the same caves.",
+    "care": "One of the few crabs that never needs land. Provide fine sand, small stone gaps and night feeding. Expect a small burrow and an empty shell now and then, which is a moult and should be left in the tank for calcium.",
+    "sexing": "Only males have the fluffy tufts on the claws. Females have small bare claws and a wide belly flap.",
+    "look": {
+      "primary": "#8A7B5E",
+      "secondary": "#D8CDB0",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Pom pom crab guide",
+        "url": "https://aquariumbreeder.com/pom-pom-crab-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Seven freshwater crabs for the tank",
+        "url": "https://aquariumbreeder.com/7-freshwater-crabs-for-the-tank/"
+      },
+      {
+        "title": "Aquarium Breeder: Aquarium crabs and tankmates",
+        "url": "https://aquariumbreeder.com/aquarium-crabs-and-tankmates-possible-or-not/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Freshwater Watermelon Crab"
+    ],
+    "varieties": [],
+    "covers": [
+      "watermelon-crab"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "kind": "crab",
+    "group": "crab",
+    "id": "watermelon-crab",
+    "name": "Watermelon Crab",
+    "scientific": "Ptychognathus sp.",
+    "origin": "Not documented; probably coastal streams in Southeast Asia",
+    "sizeCm": 2,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      7,
+      7.8
+    ],
+    "gh": [
+      6,
+      15
+    ],
+    "groupNote": "Start with one, or a small group in 60 L or more with plenty of hides.",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "algae wafers",
+      "blanched vegetables",
+      "frozen bloodworm"
+    ],
+    "flags": [
+      "needs-cover",
+      "nocturnal",
+      "escape-artist",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "Until you have watched yours for a few weeks, treat it as a risk to shrimplets, small snails and bottom fish that sleep on the sand, such as pygmy corydoras.",
+    "care": "Watermelon crab is a shop name with no confirmed species behind it. The figures here are borrowed from the pom pom crab. Ask the seller for the scientific name and whether it needs land or salt, and offer an emergent rock until you know.",
+    "sexing": "As in other crabs, a narrow pointed belly flap means male and a wide round one means female.",
+    "look": {
+      "primary": "#5C7D3E",
+      "secondary": "#C6504A",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Pom pom crab guide (used as nearest match)",
+        "url": "https://aquariumbreeder.com/pom-pom-crab-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Seven freshwater crabs for the tank",
+        "url": "https://aquariumbreeder.com/7-freshwater-crabs-for-the-tank/"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "aliases": [
+      "Red-clawed Crab",
+      "Mini Crab",
+      "Sesarma bidens",
+      "Pseudosesarma moeshi"
+    ],
+    "varieties": [],
+    "covers": [
+      "red-claw-crab"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "wasteFactor": 1.3,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "crab",
+    "group": "crab",
+    "id": "red-claw-crab",
+    "name": "Red Claw Crab",
+    "scientific": "Perisesarma bidens",
+    "origin": "Mangrove shores of the Indo-West Pacific",
+    "sizeCm": 4,
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      7.5,
+      8.5
+    ],
+    "gh": [
+      10,
+      25
+    ],
+    "groupNote": "One crab, or one male with two females in 75 L or more. Two males will maim each other.",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "chopped fish or prawn",
+      "bloodworm",
+      "blanched vegetables",
+      "leaf litter"
+    ],
+    "flags": [
+      "semi-aquatic",
+      "brackish",
+      "escape-artist",
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "territorial",
+      "conspecific-aggression",
+      "one-male",
+      "digger",
+      "species-only",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1.5,
+      2.5
+    ],
+    "priceUsd": [
+      4,
+      10
+    ],
+    "compatibility": "Often sold for community tanks, where it grabs corydoras, loaches and sleeping tetras by night. House it alone with its own kind.",
+    "care": "It must be able to leave the water: give a dry ledge or beach under a sealed lid. Add marine salt to about SG 1.005, because plain fresh water shortens its life. It climbs filter pipes and airlines to get out.",
+    "sexing": "Males have big red claws and a narrow pointed belly flap. Females have smaller, duller claws and a broad flap.",
+    "look": {
+      "primary": "#4A3A30",
+      "secondary": "#B8322A",
+      "pattern": "two-tone",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Red claw crab guide",
+        "url": "https://aquariumbreeder.com/red-claw-crabs-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Red-clawed crab",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/brackish-water-fish/red-clawed-crab"
+      },
+      {
+        "title": "Wikipedia: Perisesarma bidens",
+        "url": "https://en.wikipedia.org/wiki/Perisesarma_bidens"
+      },
+      {
+        "title": "Aquarium Breeder: Aquarium crabs and tankmates",
+        "url": "https://aquariumbreeder.com/aquarium-crabs-and-tankmates-possible-or-not/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Purple Vampire Crab",
+      "Red Devil Crab",
+      "Geosesarma hagen",
+      "Carnival Crab"
+    ],
+    "varieties": [
+      "Purple Vampire",
+      "Red Devil (G. hagen)",
+      "Orange",
+      "Tangerine Head"
+    ],
+    "covers": [
+      "vampire-crab"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 3,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "kind": "crab",
+    "group": "crab",
+    "id": "vampire-crab",
+    "name": "Vampire Crab",
+    "scientific": "Geosesarma dennerle",
+    "origin": "Forest stream banks on Java, Indonesia",
+    "sizeCm": 2,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      5,
+      16
+    ],
+    "groupNote": "One male with two or more females in 40 L. Add males only in a much larger tank with broken sight lines.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "small crickets",
+      "frozen bloodworm",
+      "sinking pellets",
+      "leaf litter",
+      "blanched vegetables"
+    ],
+    "flags": [
+      "semi-aquatic",
+      "escape-artist",
+      "burrower",
+      "needs-cover",
+      "one-male",
+      "conspecific-aggression",
+      "nocturnal",
+      "species-only",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      3
+    ],
+    "priceUsd": [
+      12,
+      25
+    ],
+    "compatibility": "Build the tank for the crabs and nothing else. They pick off small fish and shrimp in shallow water, and frogs or larger crabs will hurt them.",
+    "care": "This is a land crab: about two thirds damp soil with moss, bark and burrows, one third fresh water about 10 cm deep with an easy way out. Hold humidity above 75 percent with a tight lid. Many are taken from a small wild range, so ask for captive-bred stock.",
+    "sexing": "Check the underside: narrow triangle for males, wide oval for females. Females carry 20 to 80 eggs that hatch as tiny crabs after about a month.",
+    "look": {
+      "primary": "#4B2F6B",
+      "secondary": "#E4C23A",
+      "pattern": "two-tone",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Vampire crab guide",
+        "url": "https://aquariumbreeder.com/vampire-crab-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Vampire crab",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/vampire-crab"
+      },
+      {
+        "title": "Wikipedia: Geosesarma",
+        "url": "https://en.wikipedia.org/wiki/Geosesarma"
+      },
+      {
+        "title": "Aquarium Breeder: Aquarium crabs and tankmates",
+        "url": "https://aquariumbreeder.com/aquarium-crabs-and-tankmates-possible-or-not/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Leopard Crab",
+      "Sulawesi Panther Crab"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "wasteFactor": 1.4,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "crab",
+    "group": "crab",
+    "id": "panther-crab",
+    "name": "Panther Crab",
+    "scientific": "Parathelphusa pantherina",
+    "origin": "Lake Matano, Sulawesi",
+    "sizeCm": 6,
+    "minTankL": 100,
+    "minTankLengthCm": 80,
+    "tempC": [
+      26,
+      29
+    ],
+    "ph": [
+      7.5,
+      8.5
+    ],
+    "gh": [
+      5,
+      15
+    ],
+    "groupNote": "Keep it singly. A male with one or two females needs well over 150 L and several caves.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "mussel and prawn",
+      "snails",
+      "leaf litter",
+      "blanched vegetables"
+    ],
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "territorial",
+      "conspecific-aggression",
+      "escape-artist",
+      "digger",
+      "species-only",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      20,
+      40
+    ],
+    "compatibility": "Strong enough to crush rabbit snails and catch fish resting near the floor. Do not house it with Sulawesi shrimp, even though they share a lake.",
+    "care": "Fully aquatic, so no land area is needed, but it climbs out through any gap. Hardscape should sit on the glass base because it undermines rocks. Leave the shed shell in place for it to eat after a moult.",
+    "sexing": "Males have a slim belly flap and larger claws. Females have a wide, rounded flap.",
+    "look": {
+      "primary": "#D8A44A",
+      "secondary": "#2B211A",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Panther crab guide",
+        "url": "https://aquariumbreeder.com/panther-crab-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Panther crab",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/crustaceans/panther-crab"
+      },
+      {
+        "title": "Aquarium Breeder: Seven freshwater crabs for the tank",
+        "url": "https://aquariumbreeder.com/7-freshwater-crabs-for-the-tank/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Blue Matano Crab",
+      "Purple Matano Crab"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "wasteFactor": 1.3,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "kind": "crab",
+    "group": "crab",
+    "id": "matano-crab",
+    "name": "Matano Crab",
+    "scientific": "Syntripsa matannensis",
+    "origin": "Lake Matano and nearby Malili lakes, Sulawesi",
+    "sizeCm": 5,
+    "minTankL": 100,
+    "minTankLengthCm": 80,
+    "tempC": [
+      26,
+      29
+    ],
+    "ph": [
+      7.5,
+      8.5
+    ],
+    "gh": [
+      5,
+      12
+    ],
+    "groupNote": "A single crab is safest. Males fight over caves.",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "snails",
+      "sinking pellets",
+      "chopped prawn",
+      "leaf litter",
+      "blanched courgette"
+    ],
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "territorial",
+      "conspecific-aggression",
+      "escape-artist",
+      "nocturnal",
+      "species-only",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      3
+    ],
+    "priceUsd": [
+      25,
+      45
+    ],
+    "compatibility": "Snails are its natural prey, so nerites and rabbit snails will not last. Midwater fish may survive, but slow or bottom fish will be caught.",
+    "care": "Give it warm, alkaline water, rock caves and a weighted lid. It hides for days around each moult, when the shell is soft and any tankmate is a danger to it.",
+    "sexing": "The belly flap is narrow in males and broad and rounded in females.",
+    "look": {
+      "primary": "#5A3A78",
+      "secondary": "#E8DDD0",
+      "pattern": "two-tone",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Matano crab guide",
+        "url": "https://aquariumbreeder.com/matano-crab-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Seven freshwater crabs for the tank",
+        "url": "https://aquariumbreeder.com/7-freshwater-crabs-for-the-tank/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Mud Fiddler Crab",
+      "Uca pugnax",
+      "Gold Fiddler Crab",
+      "Uca spp."
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 3,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "caution",
+    "kind": "crab",
+    "group": "crab",
+    "id": "fiddler-crab",
+    "name": "Fiddler Crab",
+    "scientific": "Minuca pugnax",
+    "origin": "Salt marshes and mudflats; the common US trade species come from the Atlantic and Gulf coasts",
+    "sizeCm": 2.2,
+    "minTankL": 45,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      7.8,
+      8.4
+    ],
+    "gh": [
+      10,
+      30
+    ],
+    "groupNote": "One male with two or three females in 45 L. More males need more beach, not more water.",
+    "breeding": "not-in-aquaria",
+    "diet": "detritivore",
+    "foods": [
+      "sinking pellets",
+      "algae wafers",
+      "frozen brine shrimp",
+      "blanched vegetables",
+      "detritus in sand"
+    ],
+    "flags": [
+      "semi-aquatic",
+      "brackish",
+      "escape-artist",
+      "burrower",
+      "digger",
+      "one-male",
+      "species-only",
+      "medication-sensitive",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      1.5,
+      3
+    ],
+    "priceUsd": [
+      4,
+      10
+    ],
+    "compatibility": "Needs a beach tank of its own. Water deep enough for fish leaves too little sand for the crabs, and mollies or bumblebee gobies may be grabbed or may nip back.",
+    "care": "Shops often hold it in fresh water, which is fatal if it goes on. Use marine salt at SG 1.005 to 1.010, sloping sand 10 cm deep or more above the waterline, and a tight lid. Hardness comes with the salt mix.",
+    "sexing": "Males have one huge claw that they wave. Females have two small feeding claws.",
+    "look": {
+      "primary": "#7A6347",
+      "secondary": "#E3C98C",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Fiddler crab guide",
+        "url": "https://aquariumbreeder.com/fiddler-crab-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Seven freshwater crabs for the tank",
+        "url": "https://aquariumbreeder.com/7-freshwater-crabs-for-the-tank/"
+      },
+      {
+        "title": "Aquarium Breeder: Aquarium crabs and tankmates",
+        "url": "https://aquariumbreeder.com/aquarium-crabs-and-tankmates-possible-or-not/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Florida Blue Crayfish",
+      "Blue Lobster",
+      "Everglades Crayfish",
+      "Sapphire Crayfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "electric-blue-crayfish"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.6,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "crayfish",
+    "group": "crayfish",
+    "id": "electric-blue-crayfish",
+    "name": "Electric Blue Crayfish",
+    "scientific": "Procambarus alleni",
+    "origin": "Marshes, ditches and slow streams in Florida, east of the St. Johns River",
+    "sizeCm": 11,
+    "minTankL": 90,
+    "minTankLengthCm": 75,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      6,
+      15
+    ],
+    "groupNote": "One crayfish to a tank. Pairs should meet only to breed, in 150 L or more.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "blanched courgette and peas",
+      "leaf litter",
+      "chopped prawn",
+      "snails"
+    ],
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "territorial",
+      "conspecific-aggression",
+      "escape-artist",
+      "digger",
+      "nocturnal",
+      "species-only",
+      "medication-sensitive",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      15,
+      30
+    ],
+    "compatibility": "Best alone. It grips corydoras, plecos and fancy goldfish as they rest and eats shrimp and snails outright. Fast surface fish such as giant danios survive longest, and large cichlids will kill it after a moult.",
+    "care": "Needs a pipe or cave a little longer than its body and a clipped-down lid. Leave the old shell in the tank for two days or so, because it eats it to harden the new one. It uproots rooted plants, and some states restrict crayfish, so check the law first.",
+    "sexing": "Males have a pair of hardened, L-shaped claspers lying forward between the back legs. Females have a small round plate there instead.",
+    "look": {
+      "primary": "#1F5FC4",
+      "secondary": "#0E2A5C",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Blue crayfish guide",
+        "url": "https://aquariumbreeder.com/blue-crayfish-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Florida crayfish, Procambarus alleni",
+        "url": "https://www.theshrimpfarm.com/posts/florida-crayfish-procambarus-alleni/"
+      },
+      {
+        "title": "Wikipedia: Procambarus alleni",
+        "url": "https://en.wikipedia.org/wiki/Procambarus_alleni"
+      },
+      {
+        "title": "Aquarium Breeder: How to sex a crayfish",
+        "url": "https://aquariumbreeder.com/how-to-tell-if-a-crayfish-is-male-or-female/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Red Swamp Crayfish",
+      "Louisiana Crawfish",
+      "Mudbug",
+      "Ghost Crayfish"
+    ],
+    "varieties": [
+      "Red",
+      "Ghost",
+      "White Specter",
+      "Bright Orange",
+      "Blue",
+      "Snow White"
+    ],
+    "covers": [
+      "lousiana-crayfish",
+      "ghost-crayfish"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.7,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "crayfish",
+    "group": "crayfish",
+    "id": "lousiana-crayfish",
+    "name": "Louisiana Crayfish",
+    "scientific": "Procambarus clarkii",
+    "origin": "Swamps and slow water from northern Mexico along the Gulf coast to Florida, and up the Mississippi",
+    "sizeCm": 12,
+    "minTankL": 90,
+    "minTankLengthCm": 80,
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      6.8,
+      8
+    ],
+    "gh": [
+      6,
+      16
+    ],
+    "groupNote": "House singly. Even tank-raised siblings start removing each other's claws once they pass 4 to 5 cm.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "leafy greens",
+      "leaf litter",
+      "earthworms",
+      "chopped fish"
+    ],
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "territorial",
+      "conspecific-aggression",
+      "escape-artist",
+      "burrower",
+      "digger",
+      "nocturnal",
+      "species-only",
+      "medication-sensitive",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      8,
+      30
+    ],
+    "compatibility": "Treat it as a single-pet animal. It snatches guppies and tetras at night, clips the fins of angelfish, and empties a tank of snails.",
+    "care": "Illegal to keep or sell in the EU and in many US states, because it breeds fast and wrecks wetlands; look up your state's rule before buying. Never release one. In a legal tank it is hardy, given a cave, a locked lid and 25 percent weekly water changes for its heavy waste.",
+    "sexing": "Look between the last walking legs of an adult: stiff white-tipped claspers mark a male. Females are smooth there with one round receptacle.",
+    "look": {
+      "primary": "#8E1F1B",
+      "secondary": "#2A1614",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Procambarus clarkii guide",
+        "url": "https://aquariumbreeder.com/procambarus-clarkii-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Ghost crayfish",
+        "url": "https://www.theshrimpfarm.com/posts/ghost-crayfish/"
+      },
+      {
+        "title": "Wikipedia: Procambarus clarkii",
+        "url": "https://en.wikipedia.org/wiki/Procambarus_clarkii"
+      },
+      {
+        "title": "Wikipedia: List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Marmorkrebs",
+      "Self-cloning Crayfish",
+      "Virgin Crayfish"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.5,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "crayfish",
+    "group": "crayfish",
+    "id": "marbled-crayfish",
+    "name": "Marbled Crayfish",
+    "scientific": "Procambarus virginalis",
+    "origin": "First seen in the German aquarium trade in the 1990s; no wild home range is known",
+    "sizeCm": 10,
+    "minTankL": 90,
+    "minTankLengthCm": 75,
+    "tempC": [
+      18,
+      25
+    ],
+    "ph": [
+      6.8,
+      8
+    ],
+    "gh": [
+      5,
+      16
+    ],
+    "groupNote": "One animal becomes hundreds with no mate.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "blanched vegetables",
+      "leaf litter",
+      "snails"
+    ],
+    "flags": [
+      "not-recommended",
+      "invasive-regulated",
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "escape-artist",
+      "digger",
+      "nocturnal",
+      "species-only",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      2,
+      3
+    ],
+    "priceUsd": [
+      5,
+      20
+    ],
+    "compatibility": "Eats plants, snails, shrimp and small fish. The larger concern is the surplus: no tankmate will keep up with the number of young.",
+    "care": "Do not buy this one. Every animal is a female that clones itself, often several hundred eggs at a time, and one escapee can start a wild population. It is banned across the EU and in several US states and Canadian provinces.",
+    "sexing": "All are female.",
+    "look": {
+      "primary": "#6B5A3E",
+      "secondary": "#C9B78C",
+      "pattern": "marbled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: Marbled crayfish",
+        "url": "https://en.wikipedia.org/wiki/Marbled_crayfish"
+      },
+      {
+        "title": "Aquarium Breeder: Marmorkrebs guide",
+        "url": "https://aquariumbreeder.com/marmorkrebs-crayfish-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Marmorkrebs care sheet",
+        "url": "https://www.theshrimpfarm.com/posts/caresheet-marmorkrebs-self-cloning-crayfish/"
+      },
+      {
+        "title": "Wikipedia: List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "CPO",
+      "Dwarf Orange Crayfish",
+      "Patzcuaro Crayfish",
+      "Orange Dwarf Crayfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "mexican-dwarf-orange-crayfish"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "kind": "crayfish",
+    "group": "crayfish",
+    "id": "mexican-dwarf-orange-crayfish",
+    "name": "Mexican Dwarf Orange Crayfish",
+    "scientific": "Cambarellus patzcuarensis",
+    "origin": "Lake Patzcuaro and nearby springs, Michoacan, Mexico",
+    "sizeCm": 4.5,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      18,
+      25
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      6,
+      18
+    ],
+    "groupNote": "One or a pair in 40 L; one male with two or three females from 75 L. Add a hide per animal plus one spare.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "sinking shrimp pellets",
+      "algae wafers",
+      "leaf litter",
+      "frozen bloodworm",
+      "blanched vegetables"
+    ],
+    "flags": [
+      "needs-cover",
+      "territorial",
+      "conspecific-aggression",
+      "escape-artist",
+      "snail-eater",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      1.5,
+      2
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "The one crayfish that fits a peaceful planted tank, with ember tetras, rasboras, Amano shrimp or white clouds. Cherry shrimp mostly cope, but it takes shrimplets and freshly moulted adults. Skip pygmy corydoras, which rest on the floor it patrols.",
+    "care": "Short lengths of 2 cm pipe, small caves and leaf litter cut down on fights. Keep GH above 6 for clean moults. Many adults die soon after their second year, so raise some young if you want to keep the group going.",
+    "sexing": "The male's claspers show as a pale V between the rear legs from about 2 cm long. Females are wider in the tail and carry 20 to 60 eggs.",
+    "look": {
+      "primary": "#D9661F",
+      "secondary": "#8C3A14",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Dwarf Mexican crayfish guide",
+        "url": "https://aquariumbreeder.com/dwarf-mexican-crayfish-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "The Shrimp Farm: Dwarf orange crayfish care",
+        "url": "https://www.theshrimpfarm.com/posts/caresheet-dwarf-orange-crayfish/"
+      },
+      {
+        "title": "Wikipedia: Cambarellus patzcuarensis",
+        "url": "https://en.wikipedia.org/wiki/Cambarellus_patzcuarensis"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Swamp Dwarf Crayfish",
+      "Dwarf Crayfish"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "kind": "crayfish",
+    "group": "crayfish",
+    "id": "cajun-dwarf-crayfish",
+    "name": "Cajun Dwarf Crayfish",
+    "scientific": "Cambarellus shufeldtii",
+    "origin": "Swamps and ditches of the lower Mississippi and Gulf coast, USA",
+    "sizeCm": 3.2,
+    "minTankL": 20,
+    "minTankLengthCm": 40,
+    "tempC": [
+      18,
+      24
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      5,
+      16
+    ],
+    "groupNote": "One or two in 20 L. In 40 L with plenty of cover a group of five will settle and breed.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "leaf litter",
+      "sinking pellets",
+      "algae",
+      "frozen bloodworm"
+    ],
+    "flags": [
+      "needs-cover",
+      "nocturnal",
+      "conspecific-aggression",
+      "medication-sensitive"
+    ],
+    "lifespanYears": [
+      1,
+      2
+    ],
+    "priceUsd": [
+      6,
+      14
+    ],
+    "compatibility": "Small enough to live with adult cherry shrimp, least killifish and small tetras. It is prey for sunfish, cichlids and full-size crayfish.",
+    "care": "Grey-brown and shy, so it suits a leaf-littered native tank better than a display. No heater is needed in a normal room. Offer pellets after dark, when it comes out to feed.",
+    "sexing": "Males have extra swimmerets that form a small triangle behind the walking legs. Females are slightly larger with a wider tail.",
+    "look": {
+      "primary": "#7A6A52",
+      "secondary": "#4A3524",
+      "pattern": "lateral-stripe",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Cambarellus shufeldtii guide",
+        "url": "https://aquariumbreeder.com/cambarellus-shufeldtii-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Aquarium Breeder: Brazos dwarf crayfish guide (same genus)",
+        "url": "https://aquariumbreeder.com/brazos-dwarf-crayfish-guide/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Redclaw",
+      "Blue Lobster",
+      "Tropical Blue Crayfish"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.8,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "crayfish",
+    "group": "crayfish",
+    "id": "red-claw-crayfish",
+    "name": "Australian Red Claw Crayfish",
+    "scientific": "Cherax quadricarinatus",
+    "origin": "Rivers and billabongs of northern Australia and southern New Guinea",
+    "sizeCm": 20,
+    "minTankL": 200,
+    "minTankLengthCm": 100,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      7,
+      8.2
+    ],
+    "gh": [
+      8,
+      20
+    ],
+    "groupNote": "One in 200 L. It tolerates its own kind better than Procambarus does, but a trio needs 400 L.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "leaf litter",
+      "blanched vegetables",
+      "chopped mussel",
+      "potato"
+    ],
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "territorial",
+      "conspecific-aggression",
+      "escape-artist",
+      "digger",
+      "nocturnal",
+      "species-only",
+      "medication-sensitive",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      4,
+      5
+    ],
+    "priceUsd": [
+      15,
+      40
+    ],
+    "compatibility": "Fast rainbowfish and larger barbs in the upper water usually stay clear. Plecos, loaches and anything that sleeps on the bottom get hurt.",
+    "care": "The young blue one in the shop is 5 cm; an adult is 20 cm and can lift a glass lid. It needs heat year round. In England and Wales it is the only crayfish legal to keep without a licence, while some US states ban it.",
+    "sexing": "Mature males have a soft red patch on the outer edge of each claw. For younger ones, check for openings at the base of the last legs (male) or the third pair (female).",
+    "look": {
+      "primary": "#2E5E7E",
+      "secondary": "#B53A2E",
+      "pattern": "two-tone",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Red claw crayfish guide",
+        "url": "https://aquariumbreeder.com/red-claw-crayfish-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Red clawed crayfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/red-clawed-crayfish"
+      },
+      {
+        "title": "Wikipedia: Cherax quadricarinatus",
+        "url": "https://en.wikipedia.org/wiki/Cherax_quadricarinatus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Yabby",
+      "Blue Yabby",
+      "Electric Blue Yabby"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.7,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "crayfish",
+    "group": "crayfish",
+    "id": "common-yabby",
+    "name": "Common Yabby",
+    "scientific": "Cherax destructor",
+    "origin": "Creeks, dams and swamps of inland and southeast Australia",
+    "sizeCm": 15,
+    "minTankL": 150,
+    "minTankLengthCm": 90,
+    "tempC": [
+      16,
+      27
+    ],
+    "ph": [
+      7,
+      8.2
+    ],
+    "gh": [
+      8,
+      20
+    ],
+    "groupNote": "House it singly. Two in the same tank usually ends with one eaten after a moult.",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "leaf litter",
+      "blanched vegetables",
+      "earthworms"
+    ],
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "territorial",
+      "conspecific-aggression",
+      "escape-artist",
+      "burrower",
+      "digger",
+      "species-only",
+      "medication-sensitive",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      3,
+      6
+    ],
+    "priceUsd": [
+      15,
+      40
+    ],
+    "compatibility": "Keep it without fish. Goldfish, its usual coldwater companion, are slow enough to be caught and stripped of fins.",
+    "care": "Copes with an unheated room but grows fastest at 25 C or so. It digs hard, so set rocks on the base glass before adding sand. The EU added it to its invasive list in 2025, the US lists it as injurious wildlife, and most of the UK requires a licence.",
+    "sexing": "Males have small projections at the base of the last pair of legs. Females have round openings at the base of the third pair from the front.",
+    "look": {
+      "primary": "#3C5F86",
+      "secondary": "#6B6A4A",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Cherax destructor guide",
+        "url": "https://aquariumbreeder.com/cherax-destructor-crayfish-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Wikipedia: Cherax quadricarinatus (UK licence rule)",
+        "url": "https://en.wikipedia.org/wiki/Cherax_quadricarinatus"
+      },
+      {
+        "title": "Wikipedia: List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Golden Clam",
+      "Prosperity Clam",
+      "Good Luck Clam",
+      "Freshwater Clam",
+      "Asiatic Clam"
+    ],
+    "varieties": [],
+    "covers": [
+      "asian-clam"
+    ],
+    "bodyShape": "invert",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "kind": "clam",
+    "group": "clam",
+    "id": "asian-clam",
+    "name": "Asian Clam",
+    "scientific": "Corbicula fluminea",
+    "origin": "Rivers and lakes of East Asia; invasive in the Americas and Europe",
+    "sizeCm": 3,
+    "minTankL": 75,
+    "minTankLengthCm": 60,
+    "tempC": [
+      16,
+      25
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      7,
+      20
+    ],
+    "groupNote": "Start with one or two in 75 L. Each one competes for the same suspended food.",
+    "breeding": "moderate",
+    "diet": "filter-feeder",
+    "foods": [
+      "green water",
+      "spirulina powder",
+      "live phytoplankton",
+      "powdered fry food"
+    ],
+    "flags": [
+      "not-recommended",
+      "burrower",
+      "fine-sand",
+      "medication-sensitive",
+      "high-oxygen",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      1,
+      4
+    ],
+    "priceUsd": [
+      2,
+      6
+    ],
+    "compatibility": "Harmless to fish and shrimp. Loaches, puffers, crayfish and digging cichlids open or uproot it.",
+    "care": "Most die unseen within months, because a filtered tank holds too little food. Blow spirulina powder or green water over the siphons several times a week. Mark where each one buries and check it weekly: a dead clam rots fast and can cause an ammonia spike.",
+    "sexing": "Usually both sexes in one animal, and able to fertilise itself. Tiny larvae are shed into the water and need no fish host.",
+    "look": {
+      "primary": "#B89A4E",
+      "secondary": "#5E4B22",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: Freshwater clams care",
+        "url": "https://aquariumbreeder.com/freshwater-clams-care/"
+      },
+      {
+        "title": "Wikipedia: Corbicula fluminea",
+        "url": "https://en.wikipedia.org/wiki/Corbicula_fluminea"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "ADF",
+      "Dwarf Clawed Frog",
+      "Congo Dwarf Frog",
+      "Hymenochirus curtipes"
+    ],
+    "varieties": [],
+    "covers": [
+      "african-dwarf-frog"
+    ],
+    "bodyShape": "stocky",
+    "minGroup": 3,
+    "levels": [
+      "bottom",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "wasteFactor": 1.1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "kind": "amphibian",
+    "group": "amphibian",
+    "id": "african-dwarf-frog",
+    "notWith": ["betta"],
+    "name": "African Dwarf Frog",
+    "scientific": "Hymenochirus boettgeri",
+    "origin": "Shallow forest pools and slow streams from Nigeria and Cameroon through the Congo basin",
+    "sizeCm": 4,
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      5,
+      18
+    ],
+    "groupNote": "Three or more; allow about 10 L each. A single frog is quiet and hides.",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "frozen bloodworm",
+      "brine shrimp",
+      "daphnia",
+      "sinking frog pellets",
+      "chopped earthworm"
+    ],
+    "flags": [
+      "air-breather",
+      "slow-eater",
+      "escape-artist",
+      "scaleless",
+      "medication-sensitive",
+      "needs-cover",
+      "nocturnal"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Works with calm fish such as neon tetras, harlequin rasboras and corydoras. It hunts cherry shrimp, fry and fish under 2.5 cm, though adult Amanos are usually too big. Bettas steal its food and may bite, and it must never share a tank with African clawed frogs.",
+    "care": "It sees poorly and finds food by smell, so squirt thawed food beside it with a pipette or it starves among fast fish. Keep water no deeper than about 30 cm, with a slow filter and a lid. Shops mix up baby clawed frogs with this species: dwarf frogs have webbed front feet, clawed frogs have bare fingers.",
+    "sexing": "Females are up to 40 percent larger and pear shaped. Males are slimmer, with a small pale gland behind each front leg, and hum at night.",
+    "look": {
+      "primary": "#8A7A5C",
+      "secondary": "#3E372B",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: African dwarf frog guide",
+        "url": "https://aquariumbreeder.com/african-dwarf-frogs-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): African dwarf frog",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/african-dwarf-frog"
+      },
+      {
+        "title": "Wikipedia: Hymenochirus",
+        "url": "https://en.wikipedia.org/wiki/Hymenochirus"
+      },
+      {
+        "title": "Aquarium Breeder: African frogs and shrimp",
+        "url": "https://aquariumbreeder.com/are-african-frogs-and-shrimp-compatible/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Clawed Frog",
+      "Platanna",
+      "Albino Clawed Frog"
+    ],
+    "varieties": [
+      "Wild type",
+      "Albino"
+    ],
+    "covers": [
+      "african-clawed-frog"
+    ],
+    "bodyShape": "stocky",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.7,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "kind": "amphibian",
+    "group": "amphibian",
+    "id": "african-clawed-frog",
+    "name": "African Clawed Frog",
+    "scientific": "Xenopus laevis",
+    "origin": "Ponds and slow water of southern and eastern Africa; feral in the US, Chile and Europe",
+    "sizeCm": 11,
+    "minTankL": 100,
+    "minTankLengthCm": 75,
+    "tempC": [
+      18,
+      24
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      8,
+      20
+    ],
+    "groupNote": "One is fine; add 40 L for each extra. House only frogs of like size together, since big ones eat small ones.",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "earthworms",
+      "frog or turtle pellets",
+      "chopped prawn",
+      "bloodworm",
+      "strips of white fish"
+    ],
+    "flags": [
+      "predator",
+      "species-only",
+      "shrimp-eater",
+      "snail-eater",
+      "air-breather",
+      "jumper",
+      "escape-artist",
+      "scaleless",
+      "medication-sensitive",
+      "digger",
+      "cool-water",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      15,
+      25
+    ],
+    "priceUsd": [
+      5,
+      20
+    ],
+    "compatibility": "Anything that fits in its mouth gets stuffed in with both hands: guppies, tetras, shrimp and dwarf frogs. Larger fish nip its skin, and the two carry diseases across. Keep it only with its own kind.",
+    "care": "It can live 15 years or more, uproots plants, pushes loose lids off, and does best in cool, slow water. It is on the EU invasive list and needs a permit or is banned in about a dozen US states. Wash hands after contact because frogs can carry Salmonella.",
+    "sexing": "Females are nearly twice the size, with small skin flaps at the vent. Males are slimmer and grow dark pads on the inner arms when ready to breed.",
+    "look": {
+      "primary": "#7C7A55",
+      "secondary": "#D9D2B0",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Breeder: African clawed frog guide",
+        "url": "https://aquariumbreeder.com/african-clawed-frog-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): African clawed frog",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/african-clawed-frog"
+      },
+      {
+        "title": "Animal Diversity Web: Xenopus laevis",
+        "url": "https://animaldiversity.org/accounts/Xenopus_laevis/"
+      },
+      {
+        "title": "Wikipedia: African clawed frog",
+        "url": "https://en.wikipedia.org/wiki/African_clawed_frog"
+      },
+      {
+        "title": "Wikipedia: List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      },
+      {
+        "title": "CDC Healthy Pets: Reptiles and amphibians",
+        "url": "https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Mexican Walking Fish",
+      "Mexican Salamander"
+    ],
+    "varieties": [
+      "Wild type",
+      "Leucistic",
+      "Albino",
+      "Golden Albino",
+      "Melanoid",
+      "Axanthic",
+      "Copper",
+      "GFP"
+    ],
+    "covers": [
+      "axolotl"
+    ],
+    "bodyShape": "standard",
+    "minGroup": 1,
+    "levels": [
+      "bottom"
+    ],
+    "activity": 1,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "wasteFactor": 1.8,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "kind": "amphibian",
+    "group": "amphibian",
+    "id": "axolotl",
+    "name": "Axolotl",
+    "scientific": "Ambystoma mexicanum",
+    "origin": "Canals of Lake Xochimilco, Mexico City; critically endangered in the wild",
+    "sizeCm": 24,
+    "minTankL": 150,
+    "minTankLengthCm": 90,
+    "tempC": [
+      14,
+      19
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      7,
+      14
+    ],
+    "groupNote": "One is content alone. Pairs should be adults of equal size and the same sex, with 50 to 75 L more for the second.",
+    "breeding": "easy",
+    "diet": "carnivore",
+    "foods": [
+      "earthworms",
+      "axolotl or salmon pellets",
+      "frozen bloodworm for young",
+      "strips of lean fish"
+    ],
+    "flags": [
+      "predator",
+      "species-only",
+      "cool-water",
+      "scaleless",
+      "medication-sensitive",
+      "shrimp-eater",
+      "snail-eater",
+      "nocturnal",
+      "needs-cover",
+      "fine-sand",
+      "jumper",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      10,
+      15
+    ],
+    "priceUsd": [
+      30,
+      80
+    ],
+    "compatibility": "Keep it with other axolotls only. Fish peck its feathery gills, and it swallows small fish, shrimp and snails, whose shells can block the gut. Goldfish and plecos are common mistakes.",
+    "care": "Heat is the main killer: hold 16 to 18 C, and plan on a chiller or fan if your room passes 20 C in summer. Use bare glass or sand finer than 1 mm, as swallowed gravel causes blockages, and baffle the filter outlet, since strong current stresses it. Some US states ban it or require a permit.",
+    "sexing": "From about 12 to 18 months, males have a clearly swollen vent and longer tail. Females are rounder with a small vent.",
+    "look": {
+      "primary": "#F0D5CE",
+      "secondary": "#C24F63",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Axolotl.org: Requirements and water conditions",
+        "url": "https://www.axolotl.org/requirements.htm"
+      },
+      {
+        "title": "Axolotl.org: Housing",
+        "url": "https://www.axolotl.org/housing.htm"
+      },
+      {
+        "title": "Caudata Culture: Ambystoma mexicanum",
+        "url": "https://www.caudata.org/cc/species/Ambystoma/A_mexicanum.shtml"
+      },
+      {
+        "title": "Wikipedia: Axolotl",
+        "url": "https://en.wikipedia.org/wiki/Axolotl"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Axolotl",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/axolotl"
+      },
+      {
+        "title": "Aquarium Breeder: Axolotl guide",
+        "url": "https://aquariumbreeder.com/axolotl-guide-care-diet-and-breeding/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Fire Belly Newt",
+      "Oriental Fire-bellied Newt",
+      "Dwarf Fire Belly Newt"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "slender",
+    "minGroup": 2,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "wasteFactor": 1.1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "kind": "amphibian",
+    "group": "amphibian",
+    "id": "chinese-fire-belly-newt",
+    "name": "Chinese Fire Belly Newt",
+    "scientific": "Cynops orientalis",
+    "origin": "Ponds and rice fields in hilly central and eastern China",
+    "sizeCm": 8,
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      14,
+      20
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      5,
+      15
+    ],
+    "groupNote": "Two to four in 60 L. Mixed groups are fine outside the breeding season.",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "chopped earthworm",
+      "live or frozen bloodworm",
+      "daphnia",
+      "blackworms"
+    ],
+    "flags": [
+      "cool-water",
+      "species-only",
+      "escape-artist",
+      "scaleless",
+      "medication-sensitive",
+      "semi-aquatic",
+      "slow-eater",
+      "shrimp-eater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      7,
+      15
+    ],
+    "priceUsd": [
+      15,
+      40
+    ],
+    "compatibility": "Its skin holds a toxin that can kill fish and frogs that bite it, so give it a tank of its own. It also eats fry, snail eggs and small shrimp.",
+    "care": "Needs a cool planted tank below 21 C with a cork raft or rock at the surface. Fit a tight lid because it climbs wet glass, and wash your hands after touching it. The US has limited imports of many salamander genera since 2016 over a skin fungus, so look for captive-bred animals.",
+    "sexing": "Males are smaller and leaner, with a swollen vent and a shorter, deeper tail. Females are rounder with a long tail.",
+    "look": {
+      "primary": "#1E1C1B",
+      "secondary": "#D8481F",
+      "pattern": "two-tone",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Caudata Culture: Cynops orientalis",
+        "url": "https://www.caudata.org/cc/species/Cynops/C_orientalis.shtml"
+      },
+      {
+        "title": "Wikipedia: Chinese fire belly newt",
+        "url": "https://en.wikipedia.org/wiki/Chinese_fire_belly_newt"
+      },
+      {
+        "title": "Wikipedia: Batrachochytrium salamandrivorans",
+        "url": "https://en.wikipedia.org/wiki/Batrachochytrium_salamandrivorans"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Iberian Ribbed Newt",
+      "Sharp-ribbed Newt",
+      "Pleurodele"
+    ],
+    "varieties": [
+      "Wild type",
+      "Leucistic"
+    ],
+    "covers": [],
+    "bodyShape": "slender",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "wasteFactor": 1.5,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "kind": "amphibian",
+    "group": "amphibian",
+    "id": "spanish-ribbed-newt",
+    "name": "Spanish Ribbed Newt",
+    "scientific": "Pleurodeles waltl",
+    "origin": "Ponds, cisterns and slow water in Spain, Portugal and Morocco",
+    "sizeCm": 18,
+    "minTankL": 100,
+    "minTankLengthCm": 80,
+    "tempC": [
+      14,
+      21
+    ],
+    "ph": [
+      6.8,
+      8
+    ],
+    "gh": [
+      6,
+      18
+    ],
+    "groupNote": "One or a pair in 100 L; allow about 40 L for each extra adult. Keep sizes matched.",
+    "breeding": "easy",
+    "diet": "carnivore",
+    "foods": [
+      "earthworms",
+      "sinking newt or turtle pellets",
+      "bloodworm",
+      "chopped prawn"
+    ],
+    "flags": [
+      "predator",
+      "species-only",
+      "cool-water",
+      "scaleless",
+      "medication-sensitive",
+      "shrimp-eater",
+      "snail-eater",
+      "escape-artist",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      8,
+      15
+    ],
+    "priceUsd": [
+      30,
+      70
+    ],
+    "compatibility": "A strong feeder that takes small fish, shrimp, snails and smaller newts. Do not mix it with axolotls, whose gills and toes it will bite.",
+    "care": "The hardiest aquatic newt, and it readily takes pellets. It lives in water all year with only a small floating perch. When grabbed it can push its rib tips out through the skin, so move it with a tub and not a net or hand.",
+    "sexing": "Males are slimmer, have a longer tail and grow dark rough pads on the arms in season. Females are heavier in the belly.",
+    "look": {
+      "primary": "#6A6B4A",
+      "secondary": "#C98A3A",
+      "pattern": "spots",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Caudata Culture: Pleurodeles waltl",
+        "url": "https://www.caudata.org/cc/species/Pleurodeles/P_waltl.shtml"
+      },
+      {
+        "title": "Wikipedia: Iberian ribbed newt",
+        "url": "https://en.wikipedia.org/wiki/Iberian_ribbed_newt"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Stinkpot",
+      "Eastern Musk Turtle",
+      "Musk Turtle"
+    ],
+    "varieties": [],
+    "covers": [
+      "musk-turtle"
+    ],
+    "bodyShape": "stocky",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "wasteFactor": 2,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "kind": "turtle",
+    "group": "turtle",
+    "id": "musk-turtle",
+    "name": "Common Musk Turtle",
+    "scientific": "Sternotherus odoratus",
+    "origin": "Lakes, ponds and slow rivers of the eastern US and southern Canada",
+    "sizeCm": 11,
+    "minTankL": 150,
+    "minTankLengthCm": 90,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      6,
+      20
+    ],
+    "groupNote": "One turtle to a tank. Males bite each other and wear females down.",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "turtle pellets",
+      "earthworms",
+      "snails",
+      "chopped mussel or prawn",
+      "some leafy greens"
+    ],
+    "flags": [
+      "predator",
+      "species-only",
+      "semi-aquatic",
+      "air-breather",
+      "shrimp-eater",
+      "snail-eater",
+      "conspecific-aggression",
+      "territorial",
+      "escape-artist",
+      "needs-cover",
+      "nocturnal"
+    ],
+    "lifespanYears": [
+      30,
+      50
+    ],
+    "priceUsd": [
+      40,
+      100
+    ],
+    "compatibility": "Fish are food or a target: it walks the bottom at night and bites sleeping plecos and goldfish. Snails and shrimp are eaten at once.",
+    "care": "The best-sized turtle for a home, but still a 30 to 50 year commitment. It is a weak swimmer, so give wood it can climb to the surface, a dry basking spot at 30 to 32 C and a UVB lamp. It bites and releases a foul scent when held, so handle it only when you must.",
+    "sexing": "Males have a thicker, longer tail with a hard tip and more bare skin between the lower shell plates. Females have a short thin tail.",
+    "look": {
+      "primary": "#3B3428",
+      "secondary": "#D9C77A",
+      "pattern": "lateral-stripe",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Austin's Turtle Page: Common musk turtle",
+        "url": "https://www.austinsturtlepage.com/Care/caresheet-stinkpot.htm"
+      },
+      {
+        "title": "The Turtle Source: Mud and musk turtle care",
+        "url": "https://theturtlesource.com/mud-and-musk-turtle-care-sheet/"
+      },
+      {
+        "title": "Animal Diversity Web: Sternotherus odoratus",
+        "url": "https://animaldiversity.org/accounts/Sternotherus_odoratus/"
+      },
+      {
+        "title": "Wikipedia: Sternotherus odoratus",
+        "url": "https://en.wikipedia.org/wiki/Sternotherus_odoratus"
+      },
+      {
+        "title": "Reptile Centre: Musk turtle care",
+        "url": "https://www.reptilecentre.com/pages/info-musk-turtle-care-sheet"
+      },
+      {
+        "title": "CDC Healthy Pets: Reptiles and amphibians",
+        "url": "https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Razor-backed Musk Turtle"
+    ],
+    "varieties": [],
+    "covers": [],
+    "bodyShape": "stocky",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "wasteFactor": 2,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "kind": "turtle",
+    "group": "turtle",
+    "id": "razorback-musk-turtle",
+    "name": "Razorback Musk Turtle",
+    "scientific": "Sternotherus carinatus",
+    "origin": "Rivers and swamps from eastern Texas and Oklahoma to southwestern Alabama",
+    "sizeCm": 14,
+    "minTankL": 200,
+    "minTankLengthCm": 100,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      6,
+      20
+    ],
+    "groupNote": "Best kept singly. A pair needs twice the floor and may still have to be parted.",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "turtle pellets",
+      "snails",
+      "chopped mussel",
+      "earthworms",
+      "crayfish"
+    ],
+    "flags": [
+      "predator",
+      "species-only",
+      "semi-aquatic",
+      "air-breather",
+      "shrimp-eater",
+      "snail-eater",
+      "conspecific-aggression",
+      "escape-artist",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      20,
+      50
+    ],
+    "priceUsd": [
+      60,
+      150
+    ],
+    "compatibility": "Built for cracking clams and crayfish, so no invertebrate is safe. Quick danios may last for a while, but expect to lose them.",
+    "care": "Basks more than the common musk turtle, so the dry platform, heat lamp and UVB tube are required, not optional. Give 30 cm or more of filtered water with branches to rest on. The steep keeled shell flattens a little with age.",
+    "sexing": "Males grow a long, thick tail and a larger head. Females keep a small stub of a tail.",
+    "look": {
+      "primary": "#8A6B45",
+      "secondary": "#2E2419",
+      "pattern": "mottled",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Austin's Turtle Page: Razorback musk turtle",
+        "url": "https://www.austinsturtlepage.com/Care/cs-razrbk.htm"
+      },
+      {
+        "title": "Wikipedia: Sternotherus carinatus",
+        "url": "https://en.wikipedia.org/wiki/Sternotherus_carinatus"
+      },
+      {
+        "title": "The Turtle Source: Mud and musk turtle care",
+        "url": "https://theturtlesource.com/mud-and-musk-turtle-care-sheet/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "African Sideneck",
+      "West African Mud Turtle",
+      "East African Black Mud Turtle",
+      "Pelusios subniger",
+      "African Helmeted Turtle",
+      "Pelomedusa subrufa"
+    ],
+    "varieties": [],
+    "covers": [
+      "african-side-neck-turtle"
+    ],
+    "bodyShape": "stocky",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "advanced",
+    "wasteFactor": 2.2,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "turtle",
+    "group": "turtle",
+    "id": "african-side-neck-turtle",
+    "name": "African Side-necked Turtle",
+    "scientific": "Pelusios castaneus",
+    "origin": "Marshes, lakes and slow rivers in West and Central Africa; P. subniger is from the east and southeast",
+    "sizeCm": 24,
+    "minTankL": 450,
+    "minTankLengthCm": 150,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      5,
+      20
+    ],
+    "groupNote": "One in 450 L. Each extra adult needs about 200 L more and its own basking spot.",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "turtle pellets",
+      "earthworms",
+      "whole small fish",
+      "snails",
+      "dark leafy greens"
+    ],
+    "flags": [
+      "predator",
+      "species-only",
+      "semi-aquatic",
+      "air-breather",
+      "shrimp-eater",
+      "snail-eater",
+      "plant-eater",
+      "escape-artist",
+      "digger",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      25,
+      50
+    ],
+    "priceUsd": [
+      40,
+      160
+    ],
+    "compatibility": "A strike hunter that takes fish as well as snails. Nothing smaller than itself should share the water, and other turtle species bring disease and fights.",
+    "care": "Sold at 5 cm but reaches 20 to 30 cm, more than a normal aquarium holds, and can pass 50 years. Adults need a stock tank or indoor pond, a dry basking area at 31 to 33 C, UVB and heavy filtration. Several species share this name, and one, Pelusios sinuatus, can reach 55 cm, so get the scientific name.",
+    "sexing": "Males have a longer, thicker tail with the vent nearer the tip. Females have a short tail.",
+    "look": {
+      "primary": "#4A3A2A",
+      "secondary": "#B79A5B",
+      "pattern": "plain",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Wikipedia: West African mud turtle",
+        "url": "https://en.wikipedia.org/wiki/West_African_mud_turtle"
+      },
+      {
+        "title": "Wikipedia: East African black mud turtle",
+        "url": "https://en.wikipedia.org/wiki/East_African_black_mud_turtle"
+      },
+      {
+        "title": "Wikipedia: Pelusios",
+        "url": "https://en.wikipedia.org/wiki/Pelusios"
+      },
+      {
+        "title": "Wikipedia: Pelusios sinuatus",
+        "url": "https://en.wikipedia.org/wiki/Pelusios_sinuatus"
+      },
+      {
+        "title": "Merck Veterinary Manual: Management and husbandry of reptiles",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/reptiles/management-and-husbandry-of-reptiles"
+      },
+      {
+        "title": "Tortoise Trust: Aquatic turtle care",
+        "url": "https://www.tortoisetrust.org/articles/aquatic.html"
+      },
+      {
+        "title": "The Turtle Source: price list",
+        "url": "https://www.theturtlesource.com/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Pig-nosed Turtle",
+      "Pitted-shelled Turtle",
+      "Warradjan"
+    ],
+    "varieties": [],
+    "covers": [
+      "fly-river-turtle"
+    ],
+    "bodyShape": "stocky",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "aggressive",
+    "difficulty": "advanced",
+    "wasteFactor": 2.3,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "turtle",
+    "group": "turtle",
+    "id": "fly-river-turtle",
+    "name": "Fly River Turtle",
+    "scientific": "Carettochelys insculpta",
+    "origin": "Rivers and lagoons of northern Australia and southern New Guinea",
+    "sizeCm": 50,
+    "minTankL": 2000,
+    "minTankLengthCm": 300,
+    "tempC": [
+      26,
+      30
+    ],
+    "ph": [
+      7,
+      8
+    ],
+    "gh": [
+      6,
+      18
+    ],
+    "groupNote": "Strictly one. They attack each other at any age, often at the soft edges of the shell.",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "figs and other fruit",
+      "leafy greens",
+      "aquatic plants",
+      "turtle pellets",
+      "snails and mussels"
+    ],
+    "flags": [
+      "not-recommended",
+      "predator",
+      "species-only",
+      "air-breather",
+      "plant-eater",
+      "snail-eater",
+      "shrimp-eater",
+      "conspecific-aggression",
+      "territorial",
+      "fine-sand",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      20,
+      40
+    ],
+    "priceUsd": [
+      500,
+      2000
+    ],
+    "compatibility": "It eats fish, shrimp and snails, and has badly injured turtles of other species kept with it. No tankmate is a safe choice.",
+    "care": "Grows to about 50 cm and 20 kg, never leaves the water except to nest, and swims all day, so it needs an indoor pool of thousands of litres at 28 C. Poached heavily and listed under CITES Appendix II, so legal papers are essential. Leave this one to zoos.",
+    "sexing": "The male's tail is longer and extends past the shell edge. There is no reliable sign in young ones.",
+    "look": {
+      "primary": "#6E7670",
+      "secondary": "#E6E1D3",
+      "pattern": "two-tone",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Austin's Turtle Page: Fly River turtle",
+        "url": "https://www.austinsturtlepage.com/Care/caresheet-fly_river_turtle.htm"
+      },
+      {
+        "title": "Animal Diversity Web: Carettochelys insculpta",
+        "url": "https://animaldiversity.org/accounts/Carettochelys_insculpta/"
+      },
+      {
+        "title": "Wikipedia: Pig-nosed turtle",
+        "url": "https://en.wikipedia.org/wiki/Pig-nosed_turtle"
+      },
+      {
+        "title": "All Turtles: Pig-nosed turtle",
+        "url": "https://www.allturtles.com/pig-nosed-turtle/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Red-eared Terrapin",
+      "RES",
+      "Slider Turtle",
+      "Yellow-bellied Slider",
+      "Cumberland Slider"
+    ],
+    "varieties": [
+      "Wild type",
+      "Albino",
+      "Pastel",
+      "Hypo"
+    ],
+    "covers": [],
+    "bodyShape": "stocky",
+    "minGroup": 1,
+    "levels": [
+      "bottom",
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "aggressive",
+    "difficulty": "advanced",
+    "wasteFactor": 2.3,
+    "flow": "low",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "kind": "turtle",
+    "group": "turtle",
+    "id": "red-eared-slider",
+    "name": "Red-eared Slider",
+    "scientific": "Trachemys scripta elegans",
+    "origin": "Mississippi basin and northern Mexico; feral on every continent except Antarctica",
+    "sizeCm": 25,
+    "minTankL": 475,
+    "minTankLengthCm": 150,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      6,
+      20
+    ],
+    "groupNote": "One. A male needs about 285 L and a grown female 475 L or more.",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "turtle pellets",
+      "dark leafy greens",
+      "aquatic plants",
+      "earthworms",
+      "snails"
+    ],
+    "flags": [
+      "not-recommended",
+      "invasive-regulated",
+      "predator",
+      "species-only",
+      "semi-aquatic",
+      "air-breather",
+      "plant-eater",
+      "snail-eater",
+      "shrimp-eater",
+      "conspecific-aggression",
+      "escape-artist"
+    ],
+    "lifespanYears": [
+      20,
+      40
+    ],
+    "priceUsd": [
+      15,
+      60
+    ],
+    "compatibility": "Chases and eats fish from guppies to goldfish and shreds every plant. Two sliders crowd and bite each other over the basking spot.",
+    "care": "A coin-sized hatchling becomes a 20 to 30 cm adult that needs a pond-sized tank, a hot dry platform and UVB for decades. Sale is banned in the EU and Australia, restricted in Florida and Japan, and US law bars selling any turtle under 4 inches as a pet. If you want one, adopt an adult from a rescue.",
+    "sexing": "Adult males are smaller with very long front claws and a thick tail. Females are larger with short claws.",
+    "look": {
+      "primary": "#4F6136",
+      "secondary": "#C4302B",
+      "pattern": "lateral-stripe",
+      "fins": "none"
+    },
+    "sources": [
+      {
+        "title": "Austin's Turtle Page: Red-eared slider",
+        "url": "https://www.austinsturtlepage.com/Care/caresheet-red_ear_slider.htm"
+      },
+      {
+        "title": "The Turtle Source: Slider and cooter care",
+        "url": "https://theturtlesource.com/slider-and-cooter-care-sheet/"
+      },
+      {
+        "title": "Wikipedia: Red-eared slider",
+        "url": "https://en.wikipedia.org/wiki/Red-eared_slider"
+      },
+      {
+        "title": "Wikipedia: List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      },
+      {
+        "title": "CDC Healthy Pets: Reptiles and amphibians",
+        "url": "https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html"
+      }
+    ],
+    "confidence": "high"
+  }
+]

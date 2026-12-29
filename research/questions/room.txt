@@ -1,0 +1,5106 @@
+# Questions as people type them, one a line. "node scripts/train-ear.ts" learns from this folder.
+# == id starts a meaning of src/advisor/meanings.ts. What it is, and is not, stands below it.
+# Write real names and numbers, or {animal} {fish} {shrimp} {snail} {plant} {material} {illness} {number}.
+# Marks go first: [planned] [cycling] [running] [toxic] for the tank, [after id] for a follow-up, [toxic; after id] for both.
+
+== tank-big-enough
+# Is this tank big enough for the animals in it, or for one that is meant for it. About numbers it is overstocked. The size a kind needs in general is tank-size-for.
+is his tank too small
+is this too small for them
+is the tank big enough for two goldfish
+is 28 litres enough for my betta
+[planned] will this be big enough for a {fish}
+is his home big enough
+is this too tiny for a betta
+i think the tank might be too small for her
+does he have enough space to swim
+does my betta have enough room in there
+is the tank ok for him size wise
+is it cruel to keep him in this size
+is 20 litres too small for one betta
+my tank is 30 litres and i have one goldfish is that alright
+is 5 gallons enough for him
+is 54 litres enough for two goldfish
+is a 60 cm tank long enough for danios
+will they be happy in a tank this size
+are they cramped in there
+the lady at the shop said this tank is too small for goldfish is she right
+my friend says my tank is too small is that true
+someone on facebook told me my tank is too small
+does he need something bigger
+should he be in a bigger tank
+do i have to get him a bigger tank
+does my betta need a bigger tank than this
+is my aquarium large enough for these fish
+is my tank the right size for {fish}
+is my tank big enough for my {fish}
+is this tank good enough for angelfish size wise
+is it tall enough for angelfish
+is the tank high enough for them
+not sure the tank is long enough for my loaches
+is my tank wide enough for a pleco
+too small
+is it too small in here
+is it big enough
+tank size ok
+tank too small for goldfish or not
+is my tank to small for him
+is the tank size ok for my fish
+is 100 litre big enough for an oscar
+would this tank be enough for a pair of angelfish
+can my fish turn around properly in this tank
+hes grown a bit is the tank still ok for him
+does this tank meet the minimum for {fish}
+is my tank under the minimum size
+can he stay in this tank for his whole life
+can they stay in here forever or do they need more space
+is this tank fine for a fully grown {fish}
+does my tank have enough litres for a {fish}
+is there enough water in here for a goldfish
+will my tank be big enough when they are adults
+my son has a betta in a 10 litre box is this ok
+we got a small tank from my sister is it big enough for the fish
+this tank small or good for my fish
+my tank is good size for this fish yes or no
+i feel bad for him is that tank way too small
+poor thing looks squashed in there is the tank big enough
+fish tank only holds 15 litres is that enough for him
+are 40 litres ok for shrimp
+is this big enough for shrimp
+is a tank this size alright for ten cherry shrimp
+do shrimp have enough space in here
+is the tank roomy enough for a mystery snail
+is 10 gallon enough for {fish}
+i have a 10 gallon and want {fish} is the tank big enough
+would a {fish} fit in this tank
+is my tank suitable for {fish} from the size
+[planned] is the tank i picked big enough
+[planned] is this going to be too small for goldfish
+[planned] would a {fish} have enough room in this
+[planned] im planning 60 litres for a pair of {fish} is that enough
+[planned] will the tank be large enough for what i want to put in
+[planned] do i need to go bigger for {fish}
+[planned] should i plan a bigger one for them
+[planned] is 80 cm long enough for {fish}
+[after tank-size-for] so is mine big enough
+[after tank-size-for] is mine ok then
+[after tank-size-for] mine is smaller than that is it bad
+[after tank-size-for] and is this one enough
+[after tank-size-for] i have less than that
+[after about] is my tank ok for him
+[after about] is my tank big enough for that
+[after adult-size] will he still fit in here
+[after adult-size] so is the tank big enough
+[after adult-size] does he have enough room for that here
+[after happy] is it because the tank is too small
+[after pacing-glass] is his tank too small
+[after pacing-glass] could the tank be too small for him
+could he be unhappy because its too small
+he keeps bumping into the glass is it too small
+is the size of my tank a problem for {fish}
+does size matter is mine ok for one fish
+tank seems really small for a fish his size
+how small is too small for him is this ok
+am i being mean keeping him in here its only 12 litres
+hey so i got my betta in like a really small tank and i dunno if its big enough for him
+hi there we bought a tank for my sons goldfish and now im reading its too small is that right
+um my fish tank is kind of small is he ok in there
+ive had him two years in this tank and now everyone online says it is too small
+quick question is my tank ok for one betta or do i have to buy a new one
+im 11 and i have a betta is my tank a good size for him
+the tank came with the fish from my aunt and it looks tiny is it alright for them
+the box says suitable for goldfish but im not so sure its only small
+is it a decent size for him
+is it mean that he lives in such a small tank
+i want to be sure that he has enough place to swim
+has he got enough place in my aquarium
+is my aquarium size good for this fish or too little
+do they fit in there long term
+he can only swim about two body lengths is that enough
+would you say this tank is big enough for a {fish}
+can i leave him in this one or does he need more litres
+does he need more gallons than i have
+i measured it its 40 by 25 is this ok for him
+is 40 x 25 x 25 cm ok for a betta
+is 60 by 30 by 30 enough for goldfish
+is a 3 foot tank enough for an oscar
+size of my tank for {fish} good or not
+my tank and {fish} is the size right
+the tank is only 35 cm long is that a problem for him
+people online say my tank is too small for my {fish}
+is my tank a good size for the {fish} i have
+is this the right size for my {fish}
+does he have space to swim in there
+is this just a prison for him
+looks a bit poky for a fish that size
+feels tiny when i look at him in it
+would he be better off in something bigger
+do they need more room than ive given them
+am i being mean keeping him in this
+is 30 litres mean for a betta
+are my goldfish squashed
+my mum says the tank is too small for these fish
+can {fish} live their whole life in this one
+is this a proper home for {fish} or too little
+the tank came with the fish, is it the right size for it
+should i be looking for a bigger home for them
+could it be too cramped for two of them
+do i have to upgrade the tank
+i want to do it right, is the space ok for {animal}
+is the footprint long enough for {fish}
+its only 40cm long, will they manage
+someone on a forum shouted at me about my tank size
+is my nano ok for {fish}
+[planned] will the tank i picked do for {fish}
+[planned] big enough for {fish} or go one size up
+[planned] is my plan roomy enough
+[after adult-size] will they still fit in mine then
+[after tank-size-for] so is mine alright
+[after tank-big-enough] and if i take the biggest one out
+[after tank-big-enough] is that really too small
+[after tank-size-for] mine is smaller than that
+[after about] is mine large enough then
+[after about] would my tank do
+i think he wants out of there, its so small
+he can barely turn round
+they need more swimming room dont they
+honest opinion on my tank size for these guys
+friend says my tank is animal cruelty, is she right
+got the tank from the kids section, fine for {fish}?
+can they stay in this forever or do i need a larger one
+is this enough water for three {fish}
+its only 60 cm long and i want {fish} in it
+bought {fish} before i read about tank sizes, how bad is my tank
+feel guilty about the small tank
+do my fish have enough elbow room
+will this do for a grown {fish}
+is that too tight for a {fish}
+[planned] can {fish} be happy in the size i chose
+[planned] im planning 80 cm, is that ok for {fish}
+my friend says it is too small for him
+people online say my tank is too small
+will they still fit when they are grown
+does he have enough room to turn
+is what i planned big enough for them
+is this size right for {animal}
+would {animal} be happy in this size
+is it cramped in there for {animal}
+enough swimming space for {fish}?
+[after tank-big-enough] but the tank is so small
+[after tank-size-for] mine is much smaller
+[after tank-size-for] but mine is only half that
+[after tank-size-for] and mine is so little
+[after tank-size-for] so is mine too small
+[after tank-size-for] is that a problem with my tank
+[after tank-size-for] he only has a little bowl
+[after company] in such a small tank
+[after outgrown] its not big at all
+[after outgrown] but he only has this little one
+
+== tank-size-for
+# The smallest tank a named kind needs, also whether it can live in a bowl, vase or jar. Whether this tank will do is tank-big-enough.
+what size tank does a {fish} need
+smallest tank for {fish}
+how many litres for a betta
+can a goldfish live in a bowl
+how big a tank do i need for {fish}
+what is the minimum tank size for {fish}
+minimum litres for {fish}
+min tank size {fish}
+how small a tank can a betta live in
+how much water does a goldfish need
+how many gallons does a betta need
+how many litres per goldfish
+how much space do {fish} need
+how much room does a {fish} need to swim
+how big does the tank have to be for {fish}
+how large should a tank be for {fish}
+what tank do i need if i want {fish}
+what size would i need for a group of {fish}
+i want an oscar how big a tank are we talking
+if i got discus what size tank
+tank size for two fancy goldfish
+{fish} tank size
+goldfish tank size please
+whats the smallest tank i can keep {fish} in
+smallest possible tank for a betta fish
+the least litres for a pair of angelfish
+could a betta live in a vase
+can you keep a betta in a jar
+is a bowl ok for a betta
+is it true bettas can live in tiny bowls
+why cant goldfish live in bowls
+grandma always had goldfish in a bowl is that really bad
+the pet shop sells bowls for bettas is that ok
+can {fish} live in a 20 litre tank
+can you put {fish} in a 10 gallon
+can {shrimp} live in a jar
+is a one gallon tank ok for a betta
+are nano tanks ok for {fish}
+could {shrimp} live in a glass vase with a plant
+can a snail live in a bowl
+how big a bowl does a goldfish need
+i won a goldfish at the fair what tank does it need
+my kid won a goldfish how big a tank do we have to get
+do {fish} need a big tank
+do {fish} need a lot of space
+do bettas need much space
+is a long tank better than a tall one for {fish}
+do {fish} need a tall tank
+how tall should a tank be for angelfish
+how long should the tank be for {fish}
+do danios need a long tank
+what footprint do corydoras need
+how many litres for 6 {fish}
+how many litres for each {fish}
+how much does each {fish} need in litres
+what size aquarium for a pleco
+which tank size is right for {fish}
+size of tank needed for {fish} please
+i would like to know the tank size for keeping {fish}
+tell me the smallest size for {fish}
+from how many litres can i keep {fish}
+from what size on can you keep {fish}
+starting at which size are {fish} ok
+{fish} need how much litre
+what is minimum aquarium for this fish
+do shrimp need a big tank
+how small can a shrimp tank be
+minimum tank for cherry shrimp
+how much space does one snail need
+how big should the tank be if i want {fish} one day
+are {fish} suitable for small tanks
+is it ok to keep {fish} in a small tank
+what do they need tank size wise
+how big a tank do they need
+what size tank does he need
+how much room does he need really
+how many gallons for them
+[after about] what size tank
+[after about] how big a tank do they need for that
+[after about] how many litres
+[after about] and the tank
+[after adult-size] what tank do they need then
+[after adult-size] so how big does the tank need to be
+[after tank-big-enough] what size does he need then
+[after tank-big-enough] how big should it be
+[after tank-big-enough] how much bigger
+[after tank-big-enough] what would be the right size
+[after tank-size-for] and for two of them
+[after tank-size-for] and for {fish}
+[after tank-size-for] what about in a bowl
+[after what-next] how big a tank do those need
+[after add-these] what size tank would they need
+[after saltwater] how big a tank
+how large of a tank for 2 goldfish long term
+do they really need that much space
+why do goldfish need such big tanks
+hey can you tell me how big a tank a betta needs because im getting one for my birthday
+my daughter wants a goldfish so what size tank do we need to get
+before i buy {fish} i want to know how big the tank must be
+um what is the smallest size you can keep a {fish} in without being cruel
+im thinking of getting {fish} someday how large a tank would that take
+is it ok to put a betta in one of those little cubes from the pet shop
+is it animal cruelty to keep a goldfish in a bowl
+they sell bettas in cups so why cant they live in a small bowl
+the internet says 20 the shop says 5 how many litres does a betta really need
+how many litres does he need
+how many litres do they need as adults
+how much litres for one goldfish minimum
+which aquarium size need {fish}
+what length of tank do {fish} need
+is 60 cm the minimum length for {fish}
+is there a minimum size for keeping {shrimp}
+what volume do {fish} need
+do {fish} do well in nano tanks
+could a {fish} live in something like a bucket or a tub
+can you keep {fish} in a small tank if you only have one
+how big would the tank need to be for {number} {fish}
+what would {number} goldfish need in gallons
+so for {fish} what tank size are we talking about
+tank dimensions for {fish}
+recommended litres for {fish}
+long tank or tall tank for {fish}
+do {fish} need a long tank
+smallest tank you would put {fish} in
+people say {fish} need 200 litres rubbish or true
+can one {fish} live in 20 litres somewhere
+whats the least a pair of {fish} can live in
+gallons for {fish}
+is it true {fish} need a four foot tank
+{fish} in a vase on my desk doable
+my nan kept {fish} in a bowl for years was that wrong
+goldfish in a bowl like in the cartoons
+why cant goldfish live in bowls everybody does it
+how much room does a {fish} want
+what would {fish} need as a home
+if i ever get {fish} how big must the tank be
+are bowls really that bad for {fish}
+would {fish} be alright in a big jar
+got told {fish} need a huge aquarium
+rule of thumb for litres per {fish}
+[after about] and the tank for that, how large
+[after add-these] ok so how large would it have to be
+[after adult-size] then what tank is that
+[after tank-size-for] and for a pair
+[after tank-size-for] and for a {fish}
+[after tank-size-for] who says that
+[after easy-fish] how big a tank do those need
+[after what-next] how much space do they need
+[after live-together] how big does the tank have to be for both
+where does a {fish} live comfortably, how many litres
+the shop said 30 litres is plenty for {fish}, i doubt it
+how small can you go with {fish}
+internet says 150 litres for one {fish}, really that much
+would {fish} do ok in a cube
+the fair gave us a goldfish in a bag, what does he need to live in
+is a 10 gallon too tiny for {fish}
+why do {fish} need such a big tank theyre tiny
+size of home for a pair of {fish}
+can i keep {fish} in a plastic box
+do two {fish} need double the space
+my son wants {fish} on his desk, what size
+{fish}, minimum length of the tank
+people used to keep {fish} in bowls for years
+my nan had a {fish} in a bowl and it lived forever
+my uncle keeps {fish} in a bowl, why not me
+why do they say {fish} cant live in a bowl
+is it nonsense that a {fish} needs 200 litres
+somebody says {fish} need {number} litres, true or rubbish
+what tank does a single {fish} need
+whats the right tank for {fish} and how big
+[after tank-size-for] and for only one of them
+[after tank-size-for] and if i get just a single one
+[after tank-size-for] what if its only one
+[after tank-size-for] and for two
+[after tank-size-for] thats huge, really?
+[after tank-size-for] does a tall one count
+is it cruel to keep a {fish} in a small tank
+is a small tank cruel for a {fish}
+is it mean to keep {fish} in something that small
+is it unfair to {fish} to live in a small tank
+what size tank would they need then
+[after tank-big-enough] how big does it have to be
+[after tank-big-enough] what size then
+[after tank-big-enough] what size do they need
+[after tank-big-enough] what do i need then
+[after tank-big-enough] how many litres then
+[after outgrown] how big does the new tank have to be
+[after outgrown] what size do i need
+[after outgrown] how big then
+[after outgrown] how many litres should i get
+[after overstocked] how big a tank do i need for all of them
+[after overstocked] what size would be right
+[after happy] how big should their tank be
+[after happy] what size would be better
+[after company] how big a tank would i need for two
+[after upgrade] so how big then
+[after upgrade] what size would be enough
+how big a tank do i need for the fish i have
+what size tank would be big enough for all my fish
+how many litres would all my animals need
+what tank should i move them to
+[after tank-size-for] and for {number} of them
+[after overstocked] how big
+[after overstocked] how big should it be
+[after overstocked] what size do i need
+[after overstocked] how many litres then
+[after overstocked] how much bigger
+[after outgrown] how big does the tank have to be
+[after outgrown] what size would he need
+[after outgrown] how big
+[after tank-big-enough] how much bigger should it be
+[after tank-big-enough] how big
+[after tank-big-enough] so what would be big enough
+[after tank-big-enough] how many litres do they need
+[after upgrade] how big would be enough
+
+== tank-to-buy
+# Which size or shape of tank a beginner should buy, with no animal named.
+whats a good size tank for a beginner
+how big should my first tank be
+best tank size to start with
+is a small tank easier
+what size should i start with
+is a bigger tank easier
+is a small tank good for beginners
+what size tank should i buy
+which tank should i get
+what tank is best for beginners
+what aquarium do you recommend for a beginner
+im new to this what tank should i buy
+total newbie what size do i get
+never had fish before how big a tank should i get
+is 60 litres a good start
+is 20 gallons a good first tank
+is 30 litres too small to start with
+is 100 litres too big for a beginner
+is a 10 gallon ok for a first tank
+is a nano tank a good idea for a beginner
+are small tanks harder to look after
+are bigger tanks easier to keep
+why do people say big tanks are easier
+is a small aquarium less work
+thinking about getting a tank what size
+i want to buy a fish tank which one
+want to buy my first aquarium help
+which size is easiest to look after
+ideal size for a first aquarium
+recommended starter tank
+starter tank size
+good beginner aquarium size
+small or large tank for beginner
+big tank or small tank
+should i go for the bigger or the smaller tank
+is it worth getting a bigger one straight away
+60 or 100 litres
+20 gallon long or high
+should i get a long tank or a tall one
+does the shape of the tank matter
+is a cube tank any good
+are round tanks bad
+are tall narrow tanks ok
+cube or rectangle
+are bowls a bad idea in general
+is a curved front tank ok
+is it better to have a low wide tank
+are the all in one kits any good
+should i buy a starter kit or separate things
+are aquarium sets with everything included good
+what brand of tank should i get
+is a tank from aldi any good
+rimless tank or with frame
+how big can i go
+whats the smallest tank you would recommend for someone new
+my daughter wants fish what tank should we buy
+i want a tank for my desk what size makes sense
+got space for about 80 cm which tank would you get
+only have a small flat which tank size
+what size tank for a kid
+what tank for a 7 year old
+what is good dimension for first aquarium
+which aquarium i should buy for start
+i am beginner which size is good
+how many litres should i start with
+how many gallons for a beginner
+what would you buy
+i found a 40 litre and a 70 litre at the same price which is better
+is it silly to start with a big tank
+does a bigger tank mean less work
+do small tanks go wrong faster
+is under 50 litres hard
+i want something little and easy what tank size
+bigger is better right
+tank recommendations
+what tank do you suggest for me
+best shape for a tank
+best tank for living room size wise
+is a 3 foot tank a good first tank
+[planned] is this a good size to start with
+[planned] did i pick a good size
+[planned] should i go bigger
+[planned] would a different shape be better
+[planned] is this tank shape ok
+[planned] is it a good tank for a beginner
+[planned] should i start with something smaller
+[after cost-start] what size should i go for
+[after cost-start] would a smaller tank be better
+[after shopping-list] and what size tank
+[after easy-fish] what tank should i buy for that
+[after tiny-tank] should i get a bigger tank then
+[after tiny-tank] what size would be better then
+[after tank-to-buy] and what shape
+[after tank-to-buy] is 60 litres ok
+[after tank-to-buy] is that hard for a beginner
+hey were thinking about getting a fish tank for the kids what size would you go for
+um im totally new and i dont know if i should get a small tank or a big one
+i have about 100 euros and want a first tank what size is sensible
+we have a corner in the living room and want an aquarium how big should it be
+my mum says small tanks are easier but i read the opposite
+everyone says start big but i only have room for a small one
+i dont want to make a mistake with the size what do beginners buy
+which size of aquarium makes the least trouble
+is the 54 litre standard tank a good choice for beginners
+is a 45 cm cube good to start with
+what size is most stable for a beginner
+does a bigger tank stay more stable
+are tanks under 40 litres a bad idea for a newbie
+i cant choose between a cube and a long tank
+is long and shallow better than deep and narrow
+which form of aquarium is the best for start
+is a corner tank a good idea
+is a hexagon tank ok
+do you have a tip for a first tank size
+which tank do you recommend for the first time
+should my first tank be 60 or 80 cm
+what is a sensible size to begin with
+i want to start an aquarium what size is good
+if you were starting out what size would you pick
+one big tank or two small ones
+starter set or buy everything on its own
+is a kit with everything a good buy
+small flat which aquarium would you buy
+which shape should i buy
+which tank would you get as a first one
+tall one or long one for a newbie
+is bigger really easier
+im torn between 60 and 120 litres
+column tank yes or no
+are those all in one sets from the shop any good
+what do people usually start with, litres wise
+whats a sensible first tank
+does the shape matter
+rimless looks nice but is it sensible for a beginner
+thinking about a corner tank
+is 54l a decent start
+round tank or rectangular
+small tank first and upgrade later or go big straight away
+no clue which aquarium to pick
+starter set recommendations size wise
+which dimensions should i look for
+budget for one tank only so which size makes sense
+[after set-up] which one do i buy first
+[after tiny-tank] ok what size would you go for then
+standing in the shop right now, 60 or 100 litres
+what would you buy if you started over
+is it true that little tanks are harder
+the 30 litre one is so cute but everyone says go bigger
+half price on a 200 litre, too big for a beginner?
+cube or classic shape
+got 80 cm of space, which tank
+what size is easiest to look after
+my flat is small, which size makes sense
+does a taller tank have disadvantages
+want an aquarium for the living room, any size recommendations
+do i regret it if i buy a small one
+long low tank or high narrow one
+first ever tank, how many gallons
+plastic tank or a real glass one
+acrylic, better or worse than glass
+perspex aquarium any good
+is an acrylic tank worth it
+does the material of the tank matter
+what is the largest i could go for
+which size for a small flat
+how big a tank for my first one
+is a kit with everything in it ok or do i buy parts
+is a tall narrow tank a good shape
+is a cube a good shape for fish
+never kept fish, what tank do i get
+long or high tank, which is better
+which brand of tank
+
+== tiny-tank
+# What can live in a very small tank, a bowl or a jar, with no animal named.
+what can live in a 10 litre tank
+what fish can go in a bowl
+anything that can live in a vase
+i only have a tiny tank what can i put in it
+what can i keep in 10 litres
+what can go in a 5 gallon tank
+what lives in a 20 litre tank
+which animals can live in a really small tank
+what fish are ok in a small tank
+any fish for a very small aquarium
+any pets for a 2 gallon tank
+fish for a nano tank
+fish for nano
+nano tank ideas what can live in there
+what can i put in a fish bowl
+what could i keep in a goldfish bowl instead of a goldfish
+what can i keep in a jar
+what can live in a jar on my desk
+what animals survive in a jam jar
+could anything live in a big glass vase
+something alive for a vase
+is there any fish that can live in a bowl
+is there a fish for a bowl
+are there fish that do ok in tiny tanks
+fish that stay small enough for 12 litres
+what is small enough for a 15 litre cube
+i have an old 10 litre tank what can i do with it
+my tank only holds 8 litres what can go in
+my tank is tiny what can live in it
+got given a little tank 12 litres what works in there
+got a mini tank for christmas what fish can i get for it
+the tank is only the size of a shoebox what fits
+only got room for a tiny tank what are my options
+whats best for a small desk tank
+desktop aquarium what goes in it
+can fish live in a small tank at all
+can any fish live in 5 litres
+is a 10 litre tank any good for fish
+is a bowl good for any fish at all
+is there anything that would be happy in a bowl
+is it cruel to keep fish in a bowl
+are bowls cruel
+are fish bowls bad
+why are fish bowls bad
+can i use a fish bowl
+i have a bowl can i put a fish in it
+i bought a bowl what now can live in it
+kids want a fish in a bowl what is possible
+a pet for a really tiny aquarium
+only 1 gallon what can i have
+is 3 gallons enough for anything
+what do i put in a 6 litre cube
+small tank no fish what else can live there
+does anything live without filter in a small jar
+what can live in a small tank without a filter
+what can live in a walstad jar
+sealed jar with animals does it work
+can i make an ecosystem in a bottle
+eco jar what animals can go in
+which fish for very little water
+what fish needs the least space
+which fish needs the smallest tank
+fish that doesnt need much space
+whats the smallest fish for a mini aquarium
+i have not much space only 10 liter what fish possible
+in 12 liter what can live
+animals for 20l
+20l stocking ideas
+5 gallon stocking
+stocking for a tiny cube
+what works in a pico tank
+shrimp or fish for 10 litres
+would shrimp be better in a small tank
+tiny tank tiny fish which ones
+can i keep fish in a big glass
+can i keep a fish in a bucket
+can fish live in a plastic box
+could i use a cookie jar as a tank
+what lives happily in a small bowl
+[planned] its only 10 litres what can i have
+[planned] is there anything that fits in this tiny thing
+[planned] i know its small but what could live there
+[after tank-size-for] what can live in a bowl then
+[after tank-size-for] is there anything for a bowl
+[after tank-size-for] so what fits in a small tank
+[after tank-to-buy] what could i keep in a small one
+[after tank-to-buy] and if its really small
+[after tiny-tank] any fish at all
+[after tiny-tank] and in a bowl
+[after tiny-tank] and in 5 litres
+[after tiny-tank] nothing else
+hey i got this little 5 litre tank from my grandma what can i put in it
+my daughter won a tiny tank at school what animals can go in there
+i only have space for something really small on my shelf what could live in it
+um so its a very small tank like a shoe box can anything live in there
+we bought one of those mini aquariums and now they say no fish so what can we keep
+im not allowed a bigger tank than 10 litres what can i keep
+is there any animal at all that is happy in 5 litres
+if a goldfish cant live in a bowl then what can
+what do people keep in those tiny cube tanks
+got an empty fish bowl from the attic what can live in there
+what could i keep in a pickle jar
+which living things fit in a mini tank
+my tank is really little any animals for that
+is 10 litres enough for any fish
+is 4 gallons too small for everything
+is there life for a 3 litre vase
+could something small live in 7 litres
+do any fish like tiny tanks
+best inhabitants for a very small aquarium
+small animals for a small tank
+what tiny creatures can i keep in a glass
+nano cube 20 litre who can live there
+what is allowed in a tank under 20 litres
+i have only little water what fish is possible
+nothing bigger fits on my desk so what lives in 8 litres
+can a fish live in a bucket for good
+what could live in a really small desk tank
+only a few litres of water what can live there
+ive got a 10 litre cube what goes in
+what can i put in a goldfish bowl if not goldfish
+anything that likes living in a jar
+animals for a desk tank
+i only have space for 15 litres
+living things for a tiny aquarium
+is there any fish at all for 12 litres
+whats happy in a nano cube
+i have an old sweet jar can something live in it
+smallest possible setup with an animal
+what goes in a 5 gallon
+pico tank stocking
+creatures for a mini tank on the windowsill
+does anything survive in a vase
+anything besides shrimp for a tiny cube
+ive got a jar and i want something moving in it
+what can be happy in 8 litres
+got gifted a mini aquarium, what fits
+which creature suits a nano
+is 20 litres enough for anything alive
+micro aquarium for the office, whats possible
+i want just one tiny animal for a tiny tank
+the little cube from the supermarket, what lives in there
+betta or shrimp for such a mini thing
+no room for a big tank, what can i keep in a small one
+my tank only holds 10 litres, what may live in it
+five litre jar, any animal at all
+
+== overstocked
+# Are there too many animals in here now: too many, too full, crowded. Whether more would fit is room-for-more. Where the surplus can go is rehome.
+is a bigger tank the only way
+do i need a bigger tank
+do i have to get a bigger tank
+should i upgrade my tank
+do i have too many fish
+are there too many fish in my tank
+are my fish too crowded
+is it too crowded
+are there too many in there
+is my tank too full
+do my fish have enough room
+do they have enough space
+have i got too many
+is it too many
+is that too many fish
+too many fish
+too many fish?
+are they too many
+is this too much for the tank
+do i have to many fish in here
+did i put too many in
+have i overdone it with the fish
+is my tank overcrowded
+am i overstocked
+im i overstocked
+is it overstocked
+overstocked or not
+is my stocking ok
+how is my stocking
+how bad is my stocking
+hows my stocking level
+is my stocking level fine
+does my stocking look alright
+is the tank crowded
+it looks crowded is it
+it looks really busy in there is that ok
+feels a bit full to me is it
+its packed in there is that a problem
+my mum says there are too many fish in there
+the shop guy said im overstocked is he right
+someone told me i have too many fish for this tank
+is {number} {fish} too many for my tank
+are {number} {fish} too much in here
+i have {number} {fish} is that too many
+i have 15 {fish} and 3 {fish} is it too full
+i bought {number} {fish} did i buy too many
+is it ok to have this many fish
+can the tank handle this many
+can my tank cope with all these fish
+can my filter and tank handle all of them
+are all of these too much for 60 litres
+am i over the limit
+how full is my tank
+how full is it
+what percent full is my tank
+is my tank at capacity
+have i reached the max
+do i have more fish than i should
+am i keeping more than i should
+are there more fish than is healthy
+is my bioload too high
+is the bioload ok
+whats my bioload like
+do i need to get rid of some fish
+do i have to reduce the number of fish
+should i have fewer fish
+would it be better with fewer fish
+are my fish squashed in there
+are the fish packed in too tight
+do they all have enough space
+is there enough space for all of them
+they bump into each other are there too many
+too crowded in there
+way too many i think
+is there to much fish for this aquarium
+my aquarium have too many fishes or is ok
+how much overstocked am i
+how do i know if my tank is overstocked
+how can i tell if there are too many fish
+signs of an overstocked tank
+what happens if a tank is overstocked
+is overstocking really that bad
+does it matter if im a little overstocked
+is it bad if there are a few too many
+my shrimp are everywhere is that too many
+can you have too many shrimp
+are there too many shrimp in here now
+are 5 goldfish in this tank too many
+two goldfish in here is it too many
+we ended up with 30 guppies is that too many for it
+they had babies and now its really full is it too much
+is one fish too many for this
+can i keep all of these in here
+can they all stay
+can all my fish stay in this tank
+will the tank be ok with everyone in it
+do i need a larger tank for all these fish
+do i need a second tank for all these fish
+[planned] will that be too many
+[planned] is my list too long
+[planned] have i planned too many fish
+[planned] would this be overstocked
+[planned] is this too much fish for the size
+[planned] is my stocking plan ok
+[planned] does this stocking work
+[after add-these] would that be too many
+[after add-these] is it too full then
+[after add-these] am i overstocked then
+[after water-ok] is it because of too many fish
+[after why-high] do i have too many fish
+[after why-high] is it because there are too many
+[after all-well] and the number of fish
+[after overstocked] even though they are small
+[after overstocked] how much too many
+[after overstocked] by how much
+[after overstocked] is it really that bad
+hey i think we have way too many fish in our tank can you check
+my kids kept asking for more fish and now i think its too many
+um how do i know if theres too many fish in here
+i counted 22 fish in the tank is this normal or too many
+i kept buying fish and now im worried its too full
+the water gets dirty so fast do i have too many fish
+i got carried away at the pet shop is my tank too full now
+they dont have much room to swim anymore too many fish i guess
+my tank is quite full of fish is this a problem
+is that a lot of fish for this size
+is my tank stuffed
+is it a bit much what i have in there
+does it hold that many fish
+is it still ok or already too many
+are we over
+over 100 percent is that bad
+am i pushing it with this many fish
+how overstocked is my tank
+too many animals for one tank or ok
+does my tank have to many fishes
+is the number of fish ok
+is the number of animals fine
+have i got a good number of fish in there
+is the amount of fish in my tank alright
+should i worry about how many fish are in there
+nothing died so far so its not too many right
+is my tank too full of shrimp
+my {fish} bred and bred is it too many by now
+do i have too many should some go
+is my stocking too high
+think i went overboard with fish
+is it a party or a crowd in there
+got a bit carried away in the shop, is it too much
+they multiplied and now its rammed
+i feel like theres no space left to swim
+do i have more fish than the tank can take
+the guy says im way over the limit
+where am i on stocking
+percentage wise how full am i
+could the problem be that i have too many
+how many is too many for this
+did i overdo it with the fish
+are there more animals in there than there should be
+i started with six and now i lost count
+am i pushing it with this many
+it was fine but then they had babies, too full now?
+[planned] is my wish list too long
+[planned] is the list i made too much for that tank
+[after filter-clean] or is it just too many fish
+[after overstocked] is that very bad
+[after overstocked] but they all look fine
+[after overstocked] how much too many is it
+[after add-these] or is it getting too full then
+[after water-change] is it because there are too many fish
+[after lower-value] do i have too many fish then
+[after messiest] so is it too many
+now there are a hundred of them, is that bad
+my {shrimp} went from ten to a hundred, too many?
+they keep multiplying, is there a limit
+colony exploded, do i have to worry
+my tank looks like rush hour
+can hardly see the plants for fish
+wife says no more, she thinks its packed
+its like sardines
+where i bought them they had twice as many in there, so mine is fine right
+is this a healthy number of fish
+too many mouths in my tank?
+got 40 fish in there, hmm
+whats my stocking level
+i keep adding and adding, when did i pass the limit
+[toxic] is the ammonia because its too full
+inherited a tank full of fish, is that normal or too many
+bit crowded or still ok
+is my tank overstocked
+
+== room-for-more
+# How many fish fit, or is there room for more, with no kind named. For one kind it is how-many-of. Which kinds is what-next.
+how many fish can i have
+is there room for more
+can i fit any more in
+am i full or can i add some
+how many more fish could go in here
+how many fish can i add
+how many more can i get
+how many more can i add
+can i add more fish
+can i have more fish
+can i get more fish
+can i get another fish
+could i squeeze in a few more
+is there space for another one
+is there any space left
+is there room for one more fish
+any room left
+room for more
+space for more fish?
+how much room do i have left
+how much space is left in the tank
+how much more can i stock
+can the tank take more
+can my tank handle more fish
+can it take a few more
+is my tank full
+is the tank full yet
+is it full now
+am i done stocking
+am i at the limit or can i get more
+how close am i to full
+how many fish can go in my tank
+how many fish fit in here
+how many fish does this hold
+how many fish will this tank hold
+how many fish are allowed in my tank
+how many fish for 60 litres
+how many fish in a 20 gallon tank
+how many small fish can live in 54 l
+how many fish can you have in 100 litres
+how many fish per litre
+one inch per gallon is that right
+is the inch per gallon rule true
+1 cm fish per litre does it work
+whats the rule for how many fish
+how do you work out how many fish
+how do i calculate the number of fish
+max fish for this tank
+maximum number of fish
+whats the most fish i can have in here
+how many animals can i keep in total
+how many fishes i can put in my aquarium
+how many fishes can be in this tank please
+i would like more fish is there place
+want more fish can i
+i really want more fish but is there space
+my kid wants another fish is there room
+we would like to get a couple more fish does that work
+thinking about adding some more is that ok
+can i put extra fish in
+can i stock it more
+could i add anything else without overcrowding
+would a few more be too many
+can i still add something
+can i still get more
+can i keep adding fish
+when is it full
+at what point is my tank full
+do i still have some capacity
+what is the limit for my tank
+hows my space
+is it finished or can more go in
+tank looks empty can i add more
+it looks a bit empty can i add some
+only three fish in there can i add more
+how many should i put in altogether
+how many fish total
+number of fish for my tank
+[planned] how many fish could i have in this
+[planned] how many can go in
+[planned] how many fish should i get
+[planned] how many fish will fit when its ready
+[planned] how many fish can i buy for it
+[cycling] how many fish can i have when its done
+[running] is there still space
+[after overstocked] so i can add more
+[after overstocked] how many more then
+[after overstocked] can i still add some
+[after overstocked] can i get more then
+[after what-next] how many can i get
+[after what-next] is there room for all of those
+[after all-well] can i add more fish then
+[after tank-volume] how many fish is that
+[after tank-volume] so how many fish
+[after room-for-more] and small ones
+[after room-for-more] and if i want big ones
+[after room-for-more] what about two more
+[after tank-to-buy] how many fish can i have in that
+hey can i get a few more fish or is it full already
+my son wants more fish is there still space in the tank
+um i was wondering how many fish you can put in a tank like mine
+its my first tank how many fish am i allowed to put in
+we have a few fish already and would love more is there enough space
+i dont want to overdo it how many more could i have
+so how many fish does a tank like this take
+is there any capacity left for another group
+can i get some new fish or is that too much
+would it be ok to add a few small ones or is it full
+have i got room for another shoal
+have i got room for anything else
+may i put more fish in my tank
+may i buy more fishes or is it finish
+how many fish can live in here together
+how many fish is right for this size
+what number of fish is good for 80 litres
+what is the maximum amount of fish for this tank
+how many inches of fish can i have
+how many little fish and how many big ones can i have
+how much stocking is left
+whats my limit
+could you tell me when to stop buying fish
+is this the end or can i still get a couple
+am i allowed one more
+only one more fish then i stop is that ok
+i still see so much free space in the tank can more fish go in
+am i finished with adding fish
+is there any space left in here
+what is the inch per gallon rule and does it fit here
+is my tank already full or not
+got any space left for a few extra
+could it take a couple more
+am i at the limit yet
+how many can i still get
+is there capacity left
+any wiggle room for more animals
+is it full or can i still go shopping
+total number of fish this holds
+how much life can i put in here
+can the tank handle more
+number of small fish for 100 litres
+how close to full are we
+i want more but dont want to overdo it, how many
+[planned] how many fish does a tank like that take
+[after add-these] what if i want even more after that
+[after clean-up-crew] have i got space for those
+[after room-for-more] even small ones
+[after room-for-more] and if they are tiny
+[after overstocked] so nothing more goes in
+[after fish-now] and how many in total
+can i squeeze in something else
+theres still loads of empty water, fill it up?
+have i reached the end
+could i get another handful of fish
+how many inches of fish do i have left
+one more little shoal, is there space
+maximum number of animals for this size
+50 litres, how many tiny fish roughly
+i dont want to overdo it, whats the ceiling
+looks empty, how many more can go in
+does my tank have reserves for more fish
+how many would you put in at most
+[after how-many-of] and with a few {snail} as well
+[after how-many-of] and if i also get {fish}
+[after overstocked] so how many more can i have
+[after how-many-of] does that include the ones i have
+could i have more fish
+could i have a few more fish in here
+am i allowed more fish
+i want more fish, is there space
+can there be more fish in here
+could the tank take more fish
+can i get more fish or is it full
+is it ok to buy more fish
+more fish, yes or no
+
+== how-many-of
+# The most of one kind that fits: how many of them can I have in here. The least they need for company is company.
+how many can i have in here
+how many {fish} can i keep
+max number of {shrimp} for my tank
+how many neons fit in this
+[after what-next] how many of those could i have
+how many of them can i have
+how many of them can i keep in here
+how many of these could i have
+how many of these fit
+how many of those can i get
+how many could live in here
+how many can live in this tank
+how many shrimp can i have in here
+how many shrimp can live in my tank
+how many shrimp per litre
+how many shrimp is too many
+how many {fish} fit in my tank
+how many {fish} can i add
+how many {fish} can go in 60 litres
+how many {fish} in a 10 gallon
+how many {fish} could i get for this tank
+how many {fish} would work in here
+how many more {fish} can i add
+how many more of them could i get
+how many more shrimp can i put in
+how many {snail} can i keep in here
+how many snails can i have
+how many snails for a tank like this
+how many bettas can i keep
+how many goldfish can i have
+how many goldfish can live in 100 litres
+how many corys can i get for this tank
+how many guppies will this hold
+how many tetras max
+max {fish} for my tank
+max shrimp
+maximum {fish} for 54 l
+the most {fish} i can have
+whats the highest number of {fish} for this size
+whats the most i can have of these
+whats the limit for {fish} in here
+biggest group of {fish} that fits
+how big can my group of {fish} be
+how big can the shoal get in this tank
+could i have {number} {fish} max or more
+can i go up to {number} {fish}
+is {number} the most {fish} i can have
+i love my {fish} how many can i have
+i only want {fish} how many can i get
+if i only keep {fish} how many
+just {fish} nothing else how many can i have
+a tank just with {fish} how many would fit
+how many {fish} if thats the only fish
+want as many {fish} as possible how many is that
+how much {fish} can i put in this aquarium
+how much shrimps can i have
+how many shrimps is possible in this tank
+i wish to keep {fish} how many is good for my aquarium
+number of {fish} for this tank
+{fish} how many
+shrimp how many
+they are multiplying how many can the tank take
+my shrimp colony keeps growing how many can i have in here
+how many can stay in here once they breed
+could i keep more of them in here
+can i have more of them and how many
+got {number} {fish} now how high can i go
+from the size how many {fish} are ok
+my tank is 80 litres how many {fish} would that be
+[planned] how many {fish} should i plan
+[planned] how many {fish} would fit in this
+[planned] if i go for {fish} how many can i have
+[after company] how many can i have at most
+[after company] whats the most
+[after company] how many would fit in here
+[after company] how many can my tank take
+[after add-these] how many can i add
+[after add-these] how many of them
+[after add-these] how many would be ok
+[after add-these] how many then
+[after add-these] what is the max
+[after what-next] how many of them would fit
+[after what-next] how many of each
+[after what-next] how many would i get
+[after easy-fish] how many can i have
+[after easy-fish] and how many of them
+[after mates] how many of those
+[after mates] how many can i put in
+[after about] how many can i have in my tank
+[after about] how many fit in my tank
+[after about] and how many in this tank
+[after clean-up-crew] how many do i need
+[after clean-up-crew] how many of those should i get
+[after swap] and how many of them could i have
+[after how-many-of] and {fish}
+[after how-many-of] what about shrimp
+[after breed] how many can the tank hold
+hey how many shrimps can i put in my little tank
+my kids want neons how many could we get for this tank
+im getting {fish} next week how many should i ask for
+um i like {fish} so whats the most i can put in here
+if i buy {fish} how many would be too many
+i would like a big shoal of {fish} how big can i go
+a really big group of {fish} how many is possible here
+how many {fish} could live in this one without problems
+how many {fish} could this tank take in total
+how many corydoras would you put in this tank
+how many {snail} would be too much for this tank
+how many of these guys could i keep in here
+so how many of them max
+what number of {fish} is right for my tank
+what is the maximum of {shrimp} in 30 litres
+up to how many {fish} can i keep
+from {number} {fish} to how many can i go
+we have {number} guppies now up to how many is ok
+can this tank hold {number} {fish} or more
+i want to have the most {fish} possible
+i want to fill it with {fish} how many
+is there a limit on {fish} in this tank
+is there an upper limit for shrimp
+whats a full tank of {fish}
+how big a shrimp colony can this tank hold
+could i double my {fish}
+whats the biggest group of {fish} i can have
+{number} {fish} or could i go higher
+how large can my shoal of {fish} be
+{animal} limit for this tank
+could i have {number} {animal} or is that pushing it
+i want as many {fish} as possible
+upper limit on {animal}
+how many {shrimp} to begin with
+if i only had {fish} how many
+a big school of {fish}, whats the max
+would {number} {fish} fit
+enough space for {number} {fish}?
+what number of {fish} should i go for
+how far can i take the {fish} group
+[after add-these] how many of those at the most
+[after add-these] and how many
+[after what-next] how many of the first one
+[after about] whats a good number of them for my tank
+[after how-many-of] and not one more
+[after company] how many can i have at the most
+[after live-together] how many of them then
+i like {fish} a lot, how many can live here
+is {number} {fish} the limit or can i add more of them
+planning a shoal of {fish}, whats a good size
+only {fish}, nothing else, how many then
+would a swarm of {number} {fish} be ok
+how many {shrimp} fit in here
+max {snail} for my tank
+{number} or {number} {fish}
+whats a sensible group of {fish} for this tank
+how big can i let my {shrimp} colony get
+how many can i keep in here
+how many can live in here
+how many could i have in this tank
+[after about] how many can i have
+[after lifespan] how many can i keep
+[after live-together] how many can i have
+[after live-together] how many of them
+[after add-these] how many at most
+[after what-next] how many would you take
+[after what-next] how many of those
+[after what-next] how many of them then
+[after compare] how many of those would you put in
+[after compare] and how many of them
+[after compare] how many should i get
+[after mates] how many of them
+[after mates] how many could i take
+[after live-together] how many of those
+[after live-together] and how many can i put in
+[after live-together] how many are ok
+
+== company
+# Is the animal lonely, should I get him a friend, how many should live together at least. Which other kinds suit it is mates. The most that fit is how-many-of.
+does my betta need a mate
+is my betta lonely
+i only have 2 left of a group
+only one tetra left what should i do
+last one of the school is alone
+what do i do with the last one left
+half my shoal has died should i get more
+[after one-died] do i need to replace it
+[after one-died] should i replace him
+[after one-died] should i replace the one that died
+[after one-died] should i get another one
+[after one-died] do i buy another one
+what size group for fish
+how big a group do fish need
+minimum group size
+how many should i keep together
+how many do they need to be happy
+smallest group for fish
+my goldfish died and the other one is alone
+is my goldfish lonely
+does my goldfish need a friend
+do goldfish need company
+can a goldfish live alone
+should i get my goldfish a friend
+should i get him a friend
+is he lonely on his own
+do {fish} need to be in a group
+is one {fish} ok by itself
+does he need a friend
+does she need a friend
+does my fish need a friend
+would he like a friend
+should i buy him a buddy
+should i get her a mate
+should i get him a companion
+should i get my betta a friend
+should i get another one so hes not alone
+is he bored on his own
+is she sad because shes alone
+he looks lonely
+my fish looks lonely
+he seems so lonely in there
+hes all by himself is that ok
+hes the only one in there does he mind
+is it ok if he lives alone
+is it ok to keep just one
+can i keep only one
+is one enough
+can he live by himself
+can they live alone
+can {fish} live alone
+can i have just one {fish}
+can you keep a single {fish}
+are {fish} ok on their own
+is it mean to keep one fish on its own
+is it cruel to have only one {fish}
+do fish get lonely
+do bettas get lonely
+do goldfish get lonely
+do goldfish need a friend
+do goldfish have to be in pairs
+do snails get lonely
+does my snail need a friend
+can a snail live alone
+is one shrimp ok or does it need others
+do shrimp need company
+can i keep one shrimp
+do {fish} need friends
+do {fish} need others of their own kind
+do {fish} like company
+do they need company
+do they have to be in a group
+do they like being in groups
+are they group fish
+is it a schooling fish
+are {fish} schooling fish
+are {fish} shoaling fish
+do {fish} live in pairs or groups
+should {fish} be kept in pairs
+are two enough
+are {number} {fish} enough
+is {number} {fish} enough of a group
+is {number} a big enough group
+i have {number} {fish} do they need more
+i only have {number} {fish} is that too few
+i bought {number} {fish} should i get more so they feel safe
+are my {fish} too few
+do i need more {fish} so they school properly
+why do {fish} need to be in groups
+how many {fish} do i need at least
+how many {fish} should i get at minimum
+whats the least number of {fish}
+minimum number of {fish}
+min group {fish}
+how many {fish} should be together
+how many {fish} make a school
+how many corys should be together
+how many goldfish should live together
+how big should a group of {fish} be
+smallest number i can keep
+how many should i get so they are not stressed
+do they need to be six
+is it really necessary to buy 6 of them
+the shop says i must buy at least 6 is that true
+can i get just 2 or do they need more
+i only want two is that ok for them
+can i get only 3 {fish}
+want to get one {fish} only is it ok or does it need friends
+my fish is alone in tank it is problem
+fish alone is sad or not
+one fish alone ok
+he is alone since the other one died
+his friend died does he need a new one
+her tank mate died will she be lonely
+lost all but one of my {fish} should i get more
+the last {fish} is all alone now
+only {number} left from the group what now
+is he depressed because he has no friends
+he just sits there i think he misses his friend
+could i put another betta in with him so he has a friend
+can two bettas live together
+can i get a second betta
+do {fish} need a partner
+one boy and two girls is that right for {fish}
+[after about] do they need company
+[after about] can i have just one
+[after about] how many should i get
+[after about] how many together
+[after about] do they need friends
+[after about] is one enough
+[after add-these] do they need a group
+[after add-these] is one ok or do i need more
+[after add-these] how many do they need
+[after what-next] how many do i have to get at least
+[after what-next] can i get just one
+[after easy-fish] can i have just one of them
+[after easy-fish] do they need friends
+[after lifespan] will the other one be sad
+[after hiding] is it because he is alone
+[after hiding] would a friend help
+[after happy] does he need a friend
+[after happy] is he lonely
+[after happy] would another one make him happier
+[after flaring] does he want a friend
+[after not-eating] is he sad because hes alone
+[after company] and two
+[after company] and with other fish
+[after company] is three enough
+[after company] what if i only have room for one
+[after company] will they fight
+[after swap] how many do they need
+hey i have one betta and i think he wants a friend is that a good idea
+my sons goldfish is alone since the other one passed away should we get another
+um does a betta get sad when hes alone all day
+i feel sorry for him being alone all the time
+i work all day and he is alone does he mind
+he is my only fish is he bored without others
+he swims alone does he want somebody
+is it healthy for a fish to be alone
+are they happier with more of them
+are they happier in a bigger group
+does it stress them to be only {number}
+do they school better if there are more
+the shop only had {number} left is this enough for {fish}
+i was sold just two {fish} is that wrong
+he only sold me one and said its fine is it
+is it ok to start with three {fish} or must it be more
+what is the smallest amount of {fish} i should buy
+what is the least i can get of them
+from how many on are {fish} happy
+from how many {fish} is it a real group
+can i keep two {fish} or do they need six
+can i keep a pair or do i need a group
+can i keep only two corys
+can i keep more than one betta
+can more bettas live in one tank
+two males of {fish} in one tank ok
+goldfish alone in the tank
+one goldfish or two
+one betta alone is it ok
+single {fish}
+{fish} alone ok?
+only one {fish} is it sad
+{fish} group size
+size of the group for {fish}
+how large should the group be
+group of three or six
+company for my goldfish
+does he need company
+does my snail want another snail
+does my shrimp feel lonely by itself
+does my pleco need a second pleco
+should i buy a second goldfish for him
+should i buy more so they are a proper group
+should i top up my {fish} to six
+the group got smaller and smaller do i fill it up again
+two died and now there are only three should i buy new ones
+since his brother died he is on his own is that bad for him
+his mate died yesterday will he get lonely
+how do i know if my fish is lonely
+how can i tell if hes lonely
+signs that a fish is lonely
+fish lonely
+lonely betta
+how about a pair
+does he want friends of his own sort
+is two enough or do they need a gang
+his buddy died and now he is by himself
+only one left of the group is he sad
+should there be more of the same sort
+he just sits there all by himself, poor thing
+is it cruel to keep only one
+does he miss having a mate
+would she like a companion
+is one on its own ok
+do {fish} have to be in a group
+whats the minimum shoal
+only two left from my group, top it up?
+last one of the shoal now what
+my {fish} lost his partner, should i buy another
+are {number} {fish} too few
+do they need a gang
+are {fish} loners or social
+how many friends does a {fish} need
+is a trio enough or do they want more
+two males or one, whats better for {fish}
+will he pine away alone
+are they ok as a pair or do they need a crowd
+does he get sad without other fish
+his buddy died does he need a new one
+is it alright having just the one {fish}
+[after one-died] his brother is alone now, is that ok
+[after about] do they mind being single
+[after company] and if i only have space for two
+[after add-these] do they need friends
+[after how-many-of] whats the least
+[after hiding] is he lonely
+[after happy] or does he need a friend
+poor lonely thing swims alone
+is a goldfish happy alone
+got just the one, feels wrong
+two enough or should there be more of them
+how many do they have to be to feel safe
+is it mean that hes on his own
+bought one {fish}, the shop never said they need friends
+she lost her mate last week
+is a pair ok or do they want a crowd
+do {fish} pine for each other
+five left of my shoal, is that still ok
+my {fish} is a widower now
+do {shrimp} mind being alone
+is solitary confinement ok for a {fish}
+minimum numbers for {fish}
+[after about] can he live alone
+[after lifespan] does he get lonely
+[after tank-size-for] and is one alone ok
+is my {fish} lonely
+do {fish} need a group
+i only have two {fish} left
+only one {fish} left, what now
+theres just three of them left
+two {fish} left out of eight, should i get more
+[after about] how many should i keep together
+does he want a friend
+will he be ok as the only one
+is two enough or do they need more
+do i have to buy six of them
+i only want one, is that fair
+do {fish} need their own kind
+only {number} left of the group, do i buy more
+is a pair ok
+he lost his mate, does he need a new one
+can i get him a friend
+can i buy him a buddy
+can he have a friend please
+i want to give him a friend
+should i get my {fish} a mate so hes not alone
+he needs a friend can i get one
+can i get one more so he isnt alone
+is he sad on his own should i get another
+i want to buy a second {fish} so he has company
+shall i get my goldfish a pal
+can i give him a friend
+can he have a buddy
+could he get a friend
+my kid wants a second one so this one isnt lonely
+should there be a second goldfish
+can we buy a friend for him
+i feel bad that hes on his own, can he get a friend
+does he want another one to play with
+can he have a brother or sister
+is a second one better for him
+one goldfish alone, should i get a second
+
+== add-these
+# May I add a named kind, with or without a number, also one more of the kind that lives here. Without a name it is what-next or fish-now.
+can i add {number} {fish}
+i want to get a {fish} is that ok
+thinking about getting some {fish}
+can i put {snail} in with them
+one more {fish} ok or not
+can i add {fish}
+can i add a {fish} to my tank
+can i get {fish}
+can i have {fish} in my tank
+can i put a {fish} in here
+can i put {number} {fish} in here
+could i add {number} more {fish}
+could i get {number} {fish} for this tank
+could a {fish} go in here
+would a {fish} work in here
+would {fish} be ok in my tank
+would {fish} fit in with what ive got
+would {number} {fish} be ok
+is it ok to add {fish}
+is it ok if i get {number} {fish}
+is it fine to add a {snail}
+is a {fish} ok for my tank
+are {fish} ok for this tank
+are {fish} suitable for my aquarium
+do {fish} fit in my tank
+do {fish} suit my tank
+i want {fish}
+i want to add {fish}
+i want {number} {fish}
+i want some {shrimp} in there
+i would love to have {fish} in there
+i really want a {fish} please say yes
+i saw {fish} at the shop can i get some
+i saw a gorgeous {fish} today could it go in
+just saw {fish} on sale should i get them
+my daughter wants a {fish} can we
+my son wants an angelfish for the tank does it work
+thinking of adding a couple of {fish}
+thinking of {number} {fish} what do you think
+planning to buy {number} {fish} tomorrow
+buying {fish} this weekend good idea
+going to the shop for {fish} anything against it
+what about {fish}
+what about {number} {fish}
+what about a {snail}
+how about {fish}
+how about a {fish} in there
+and {fish}
+{fish} ok?
+{number} {fish}
+{number} {fish} yes or no
+{fish} in my tank
+adding {fish} good idea or bad
+should i get {fish}
+should i add {number} {fish}
+should i get a {snail}
+can i have a pleco
+can i add shrimp
+can i put shrimp in my tank
+can i have shrimps in this aquarium
+can i add a snail
+can i get a betta
+can i add a betta to this
+could i have a betta in this tank
+can i get goldfish for this
+can i put goldfish in there
+can i add {number} corys
+can i get a few more {fish}
+can i add more {fish}
+can i add more of them
+can i add another one of these
+can i get another {fish}
+can i get two more
+can i add a second {fish}
+one more shrimp ok
+a couple more guppies would that be fine
+i have {number} {fish} can i add {number} more
+i have {number} {fish} and i want {number} {fish} too
+i already have {fish} can i also get {fish}
+is there room for a {fish}
+is there room for {number} {fish}
+is there space for {number} more {fish}
+will {fish} do well in my water
+will {fish} be happy in my tank
+will a {fish} survive in here
+will {fish} work with my setup
+is my tank right for {fish}
+is my tank good for {fish}
+i like to put {fish} in my aquarium is possible
+is possible to add {number} {fish}
+please can i have {fish} in this one
+mum said i can get a {fish} is it ok for my tank
+got offered {number} {fish} for free should i take them
+a friend wants to give me his {fish} can i put them in
+my neighbour is giving away a pleco can i take it
+bought {fish} today can they go in
+i just bought {number} {fish} was that ok
+[planned] can i have {fish} in this tank
+[planned] would {fish} be good for it
+[planned] i want to keep {fish} in it
+[planned] could it be a {fish} tank
+[planned] im thinking {number} {fish} and a {snail}
+[cycling] can i put {fish} in already
+[cycling] can {fish} go in now
+[cycling] can {number} {fish} go in while it cycles
+[cycling] when can i add my {fish}
+[cycling] can i add a {snail} now
+[after what-next] what about {fish}
+[after what-next] could i have {fish} instead
+[after what-next] i was thinking of {fish}
+[after what-next] can i add those
+[after what-next] ok can i add {number} {fish}
+[after easy-fish] can i put {fish} in my tank
+[after easy-fish] what about {fish}
+[after mates] can i add {fish}
+[after mates] what about {fish}
+[after mates] and {fish}
+[after room-for-more] can i add {number} {fish} then
+[after room-for-more] what about a {fish}
+[after add-these] and {fish}
+[after add-these] and {number} {fish}
+[after add-these] ok what about {number}
+[after add-these] and only {number} of them
+[after add-these] and if i get just {number}
+[after add-these] and one
+[after add-these] could i do {number} instead
+[after about] can i have one
+[after about] can i add them to my tank
+[after about] would they work in my tank
+[after clean-up-crew] can i add {number} of them
+hey can i put a pleco in my tank or is that a bad idea
+my daughter saw {fish} at the pet shop and wants some can we have them
+um id like to get some {fish} would they be ok in here
+we were given {number} {fish} by a friend can they go into our tank
+im at the shop right now can i buy {fish}
+im standing in the shop and they have {fish} should i take them
+they have {fish} on offer {number} for the price of {number} can i take them
+quick question {number} {fish} ok for my tank
+my boyfriend bought {fish} without asking are they ok in there
+so what do you think about {fish} for my tank
+what do you think of {number} {fish}
+would it be possible to have {fish} here
+would it be too much if i add {number} {fish}
+would you add {fish}
+would you put a {snail} in there
+is it a good idea to get {fish}
+is it a bad idea to add a {fish}
+is it alright to get another {number} {fish}
+is a pleco ok for a tank this size
+are {number} more {fish} ok
+are {number} {fish} and a {snail} ok for this tank
+may i add {fish}
+may i put {number} {shrimp} in my aquarium
+i consider to buy {fish} is good or not
+i plan to get {number} {fish}
+i need {fish} in my life can i have them
+i already have {number} {fish} and would like {number} more
+i already have {fish} and now i also want {fish} is that ok
+id like to add {number} {fish} to my tank
+lets add {fish}
+lets say i buy {number} {fish}
+put {number} {fish} in
+add {number} {fish}
+could i keep {fish} in here
+could i keep {fish} too
+could i keep one {fish} in here
+does a {fish} fit in here
+does a {snail} work in my tank
+do you think {fish} would like it in here
+{fish} would they work
+{fish} are they ok for me
+{shrimp} possible?
+some {fish} maybe
+maybe a {fish}
+or {fish}
+[after what-next] or {fish}
+[after what-next] the {fish} sound nice can i have them
+[after what-next] ill take the {fish}
+[after what-next] i like the {fish}
+[after easy-fish] ok {fish} then
+[after add-these] or {fish}
+[after add-these] or maybe {fish}
+[after add-these] and also {fish}
+i got {number} {fish} as a present can they go in
+the shop has {fish} on offer can i have some
+would it be good to add {fish}
+is adding {fish} a bad idea
+i like {fish} can i have them in here
+can i keep an axolotl
+i want to keep an axolotl
+can i keep a turtle in my fish tank
+can i keep a newt
+can i keep mussels in my tank
+are freshwater clams a good idea
+can i keep fiddler crabs
+can i keep a turtle in this tank
+can i keep a frog with an aquarium filter
+can i keep a crayfish
+can i keep crabs
+can i keep a frog
+mussels in the tank yes or no
+fancy some {fish}, would that work
+was thinking of getting {number} {fish}
+my kid wants a {fish} for this tank
+the shop has {fish} on offer, yes or no
+id like {fish} in here
+{number} more {fish}, ok?
+would {fish} go in here
+good or bad idea, {fish}
+{fish}, yay or nay
+thinking {number} {shrimp} to go with what i have
+could {animal} move in
+is this a tank for {fish}
+do {fish} suit my setup
+tempted by {fish}
+i saw a gorgeous {fish} today, could i
+ive set my heart on {fish}, honest opinion please
+do you think {fish} would do well with me
+can i get him a {snail}
+would a {snail} be alright in here
+is my tank any good for {animal}
+the plan is {number} {fish} and {number} {shrimp}
+[planned] id really like {fish} in it
+[planned] im set on {fish}, realistic?
+[toxic] is it alright to put in the {fish} i got today
+[after what-next] the second one, can i get that
+[after room-for-more] so {number} {fish} would be fine
+[after about] could i have one
+[after add-these] or a {snail}
+[after add-these] ok and {shrimp}
+[after add-these] fine, {fish} then?
+[after live-together] then {number} {fish} instead
+[after tank-size-for] so can i have them
+[after easy-fish] would the first one go in mine
+[after easy-fish] can i add those
+[after snail-plague] can i put a {fish} in against them
+[after add-these] why isnt that ok
+[after add-these] even just one
+[after add-these] and only two
+[after add-these] and if i wait a month
+[after mates] ok can i get {number} of those
+saw {fish} at the shop today and fell in love
+girlfriend wants {fish} in there
+would a couple of {fish} be happy in my water
+{fish} in my tank, go or no go
+can {number} {fish} join the gang
+do i dare to add {fish}
+would you let me have a {fish}
+thinking about a {fish} as the boss of the tank
+{shrimp} for my tank, thumbs up or down
+could {fish} be next
+my dream is {fish}, does that work here
+ill take {number} {fish}, ok with you?
+a {fish} would look great in there, possible?
+is there a place for {fish} in my tank
+what do you say to {number} {fish}
+im about to buy {fish}, stop me if thats stupid
+neighbour offers me his {fish}, take them?
+{fish}? please say yes
+just one {fish}, whats the harm
+room for {fish} in there or not
+[planned] do {fish} go into my new tank
+[toxic] {fish} are waiting in the bag, can they go in
+[after what-next] would {fish} go too
+[after how-many-of] can {snail} come in as well
+[after room-for-more] what about {fish}
+can a turtle move in
+could a frog live there as well
+crab for my tank?
+i want a crayfish in there
+could i get a pair of {fish}
+could i have two {fish}
+red {shrimp}
+some {fish} please
+a pair of {fish}
+i want {number} {fish} in my tank
+could i buy {number} {fish}
+get {number} more {fish}
+{fish} next
+i have {number} {fish} and want {number} {fish} as well
+can i add painted {fish}
+is it ok to buy dyed {fish}
+would a {fish} fit
+can i keep just {number} {fish}
+and {fish}?
+what about a {fish}
+one more of those ok?
+already bought {number} {fish}, was that a mistake
+a friend gave me {number} {fish}, can they go in
+would {number} {fish} work
+i fancy a {fish}
+room for a {fish}?
+could {fish} go in too
+i was thinking of getting {fish}
+[after more-same] ok can i add {number} more
+can i throw in a few {fish} to help the cycle
+can i put some {fish} in to start the cycle
+can i pop {number} {fish} in to get the bacteria going
+some {fish} to kick off the cycle ok?
+[after live-together] and what about {shrimp}
+
+== live-together
+# Can two kinds live together, will one eat, chase or hurt the other. One of them may be the one that lives here.
+can i mix peacocks with mbuna
+can blue peacocks live with mbuna
+can i keep haps with mbuna
+do peacocks and mbuna mix
+can mbuna and peacocks live together
+can i have shrimp and fish together
+can shrimp live with fish
+can i keep fish and shrimp together
+will fish eat shrimp
+do fish eat shrimp
+what fish wont eat shrimp
+are shrimp safe with fish
+can {fish} live with {fish}
+will a betta kill my shrimp
+do {fish} get on with {fish}
+will my {fish} eat the {shrimp}
+can {fish} and {fish} live together
+can {fish} and {fish} be in the same tank
+can i keep {fish} with {fish}
+can i mix {fish} and {fish}
+can i put {fish} and {fish} in one tank
+can you have {fish} with {fish}
+can you put {fish} in with {fish}
+are {fish} and {fish} ok together
+are {fish} compatible with {fish}
+{fish} and {fish} compatible
+{fish} and {fish} together?
+{fish} with {fish} yes or no
+{fish} + {shrimp} safe
+is it safe to put {shrimp} with a {fish}
+is it safe to keep {fish} and {fish} in the same aquarium
+is a {fish} ok with {fish}
+is a betta ok with {fish}
+is a betta safe with snails
+is my betta going to eat the snail
+is my betta gonna kill the other fish
+will my betta attack {fish}
+will he attack {fish}
+will he eat the shrimp
+will he eat the snail
+will he eat them if i put {shrimp} in
+would he kill a {fish}
+would my {fish} eat a {snail}
+would {fish} eat baby {fish}
+would the {fish} bother my {fish}
+would a pleco hurt my goldfish
+will the angelfish eat my neons
+will the {fish} chase the {fish}
+will {fish} nip my bettas fins
+will {fish} nip angelfish
+will {fish} and {fish} fight
+will they fight if i put {fish} with my {fish}
+will they leave the {shrimp} alone
+will my {fish} leave shrimp alone
+will {fish} get along with {fish}
+will {fish} get on with my {fish}
+will {fish} be friends with {fish}
+do {fish} and {fish} get along
+do {fish} and {fish} like each other
+do {fish} and {fish} go together
+do {fish} eat {shrimp}
+do {fish} eat smaller fish like {fish}
+do {fish} attack {fish}
+do bettas and goldfish get along
+do goldfish and tropical fish go together
+can goldfish live with tropical fish
+can a goldfish live with a betta
+can i put a betta with my goldfish
+can i put my betta in with {fish}
+can a betta go in a tank with other fish
+can bettas live with other fish
+can my betta share with {number} {fish}
+can {fish} be kept with other fish
+can {fish} live with any other fish
+can angelfish and {fish} share a tank
+can {snail} live with {fish}
+can my snails live with my {fish}
+can shrimp and snails live together
+can i keep different shrimp together
+can cherry shrimp and amano shrimp live together
+can two kinds of shrimp share a tank
+would {fish} and {fish} work together
+would it work to have {fish} and {fish} in one tank
+is there a problem mixing {fish} and {fish}
+is mixing {fish} and {fish} a bad idea
+i want {fish} and {fish} together is that ok
+i want to put {fish} with my {fish}
+i have a {fish} and want {fish} will that go wrong
+i have {fish} can {fish} live with them
+i have shrimp and i want fish will they get eaten
+i have an angelfish will it eat {fish}
+my son wants {fish} and {fish} in the same tank
+im worried my {fish} will eat the {shrimp}
+im scared the {fish} will eat my {fish}
+heard {fish} eat {shrimp} is that right
+my friend said {fish} kill {fish} true
+{fish} is danger for {fish}?
+{fish} and {fish} can stay in same aquarium
+{fish} can live with {fish} or no
+which is stronger will the {fish} hurt the {fish}
+are {fish} too big to live with {fish}
+are my {fish} big enough not to be eaten by the {fish}
+are {shrimp} just expensive food for {fish}
+are my shrimp in danger from {fish}
+are snails safe with {fish}
+is my snail safe with {fish}
+is the {fish} a threat to my shrimp
+do i have to separate {fish} and {fish}
+should i keep {fish} away from {fish}
+[planned] could {fish} and {fish} both go in
+[planned] i want both {fish} and {fish} does that work
+[after add-these] will they eat my shrimp
+[after add-these] will they fight with my {fish}
+[after add-these] would they get on with the {fish}
+[after add-these] would they eat the {snail}
+[after add-these] are they ok with my {fish}
+[after add-these] do they go with {fish}
+[after what-next] would they get on with my {fish}
+[after what-next] would they eat my shrimp
+[after mates] would he eat them
+[after mates] wont he attack them
+[after mates] will they nip him
+[after live-together] and {fish}
+[after live-together] what about {snail}
+[after live-together] what if there are lots of plants
+[after live-together] would they eat the babies
+[after about] would it eat my shrimp
+[after about] do they get on with {fish}
+[after about] can it live with {fish}
+hey i have a betta and my sister wants to put {fish} in with him is that ok
+my son wants to put a {fish} in with the {fish} will that end badly
+um if i put {shrimp} in with my {fish} will they get eaten
+i read that {fish} eat {shrimp} but the shop said its fine who is right
+is it dangerous for the {shrimp} if there is a {fish} in the tank
+are {shrimp} going to survive with my {fish}
+would {shrimp} survive with {fish}
+would my {snail} be safe with a {fish}
+would a {fish} pick on my {fish}
+would a betta be mean to {fish}
+would they kill each other {fish} and {fish}
+i would like to know if {fish} can stay with {fish}
+i already have {fish} is it ok to have {fish} with them
+my {fish} is quite big will it eat {fish}
+my betta is really calm could he live with {fish}
+my {fish} are small will the {fish} swallow them
+how do {fish} and {fish} get on
+how do {fish} behave with {fish}
+how well do {fish} and {fish} go together
+how can i keep {fish} and {shrimp} together without losses
+what happens if i put {fish} with {fish}
+what happens if a betta lives with {fish}
+what if my {fish} attacks the {fish}
+can {fish} and {fish} be friends
+can {fish} be trusted with {shrimp}
+can {fish} hurt {snail}
+can {fish} swallow {fish}
+could my {fish} eat {fish}
+does a {fish} get along with a {fish}
+does a betta get along with {snail}
+does {fish} fight {fish}
+do {fish} hunt {shrimp}
+do {fish} bully {fish}
+do {fish} nip the fins of {fish}
+do {fish} and {shrimp} work together
+do {fish} kill {fish}
+betta and {fish} in one tank
+betta and {shrimp} is it possible
+goldfish and {fish} in one tank
+goldfish with a pleco good idea
+{fish} and {snail} in the same tank
+{fish} with {shrimp} risky?
+{fish} eat {fish}?
+{shrimp} safe with {fish}
+{snail} and {shrimp} together
+does the {fish} bully the {fish}
+will the {fish} pick on the {fish}
+would a {fish} chase my {shrimp}
+are {fish} mean to {fish}
+would {fish} be nasty to {fish}
+can axolotls live with fish
+can i keep frogs with fish
+can i have a crayfish with fish
+do crayfish eat fish
+can i keep an axolotl with fish
+is a turtle ok in a fish tank
+are frogs ok with fish
+is my {fish} going to snack on the {shrimp}
+{fish} next to {fish}, peace or war
+do i have to worry about the {shrimp} with a {fish}
+{fish} plus {shrimp} good or bad mix
+does a {fish} go for {snail}
+would he murder a {snail}
+will he see the {shrimp} as lunch
+{fish} and {fish} same tank
+can he be trusted with {shrimp}
+are {fish} a danger for {fish}
+would they leave a {snail} in peace
+any risk for my {shrimp} if i get a {fish}
+who wins, {fish} or {fish}, if they share a tank
+are {shrimp} food for {fish}
+{fish} with {fish} works?
+is it safe to house {fish} alongside {fish}
+[after snail-plague] do those go for {shrimp} as well
+[after mates] what about with {fish}
+[after add-these] would he hurt them
+[after add-these] will they eat my {shrimp}
+[after add-these] or will that end in blood
+[after live-together] even if there are lots of plants
+[after live-together] what if he is still small
+[after live-together] and at night
+[after live-together] who starts it
+[after live-together] and the babies
+[after company] would they fight
+[after what-next] will they leave my {shrimp} alone
+[after what-next] do they get on with a {fish}
+[after easy-fish] do those go with {shrimp}
+will there be a bloodbath with {fish} and {fish}
+does the {fish} see {shrimp} as a snack
+will he share his tank with {fish}
+does a {fish} tolerate {fish}
+are my {shrimp} safe from {fish}
+think a {fish} would leave {snail} be
+could {fish} and {fish} become friends
+{fish} in with {shrimp}, recipe for disaster?
+do {fish} hassle {fish}
+can a grumpy {fish} live next to {shrimp}
+how long until my {fish} has eaten the {shrimp}
+my {fish} is a killer, are {snail} at risk
+who eats whom, {fish} and {fish}
+would a {fish} bother my {fish}
+does it work out with {fish} and {fish} in one tank
+risk of putting {shrimp} in with {fish}
+can two male {fish} share a tank
+two males together, ok?
+how many males of {fish} can live together
+will my {fish} eat my {fish}
+is my {fish} going to eat the {shrimp}
+will {number} {fish} be ok with my {fish}
+can {fish} live with my {fish}
+[after add-these] will they eat them
+[after add-these] do they get on with the others
+[after what-next] will they fight
+{fish} with {fish}
+{fish} with {fish}?
+{fish} with {shrimp}
+{fish} plus {fish}
+{fish} and {shrimp} in one tank
+{fish} mixed with {fish}
+[after live-together] and with shrimps
+[after live-together] how about {shrimp} then
+[after live-together] and {snail}
+would he eat a {snail}
+[after add-these] would he attack it
+[after add-these] will he go after it
+[after add-these] would he hurt it
+[after add-these] will he eat them
+[after snail-plague] will they attack my shrimp as well
+[after snail-plague] do the assassins eat shrimp
+
+== get-along
+# Do the animals I have suit each other, with no kind named. A fight that is going on is fighting.
+do my fish suit each other
+is my mix of fish ok
+are these all fine together
+will everyone in my tank get on
+do my fish get along
+do they all get along
+do all my fish get along
+do all of these get on
+does everyone in there get along
+does this mix work
+does my mix work
+does my combination of fish work
+does my community work
+does anything in my tank not go together
+does anyone in my tank not belong there
+do any of my fish not go together
+do any of my fish not match
+do any of mine eat the others
+do i have fish that shouldnt be together
+have i got fish that shouldnt be in the same tank
+have i mixed the wrong fish
+did i mix the wrong ones
+did i choose fish that go together
+is my mix alright
+is this a good mix
+is it a good combination
+is my community tank ok
+is my fish combination ok
+is anyone in my tank a danger to the others
+is one of my fish going to eat another
+is any of them aggressive to the others
+is there a troublemaker in my tank
+is there any clash in my tank
+is everyone compatible
+are my fish compatible
+are they all compatible with each other
+are all my fish compatible
+are these fish ok together
+are the fish i have ok with each other
+are the ones i have a good match
+are my animals a good match
+are my tankmates ok
+are they good together
+will they get along
+will they all get along
+will these get on
+will my fish get along with each other
+will there be trouble between them
+will any of them fight
+will any of them eat each other
+will the big ones eat the small ones in my tank
+will the big ones go after the little ones
+will they be friends
+will they be ok with each other
+will it be peaceful
+can all of these live together
+can they all live together
+can all my fish live together
+can these stay together
+can everything i have in there live together
+can the ones i have stay in one tank
+check if my fish go together
+check my fish for compatibility
+compatibility check
+tell me if my fish match
+compatibility of my fish
+my fish together ok?
+all these fish together no problem?
+my fishes are good together or not
+i want to know if my animals like each other
+i put loads of different ones in is that a problem
+just threw a few kinds together is that going to work
+the shop sold me all of these do they go together
+bought a mixed bag of fish do they suit each other
+ive got all sorts in there do they get on
+do i need to split them up
+should i separate any of them
+should any of them be in another tank
+who doesnt belong with the others
+which of my fish dont get on
+which ones dont go together
+is it risky to keep these together
+[planned] will the ones i picked get along
+[planned] do the fish on my list go together
+[planned] would these all get on
+[planned] is this a good combination
+[planned] have i picked fish that work together
+[planned] will they eat each other
+[planned] does my list work together
+[after overstocked] and do they get along
+[after overstocked] but do they match
+[after all-well] do they get along though
+[after all-well] and the fish together
+[after add-these] would everyone still get along
+[after add-these] do they all go together then
+[after what-next] and they all get along
+hey can you check if all my fish go well together
+my husband bought different fish and i dont know if they fit together
+um are the fish i have in there a good mix or not
+we inherited this tank with all kinds of fish do they belong together
+i just bought what looked nice do they all suit each other
+i have five different kinds is that a good mix
+does it all go together what i have in my tank
+do my animals suit each other
+do my animals live well together
+do all the animals in my tank match
+do the ones in my tank like each other
+do these guys get on with each other
+is everybody in my tank friendly to each other
+is everybody ok with everybody
+is my mix peaceful
+is my mix risky
+is there anyone in there who eats the others
+is there a fish in my tank that shouldnt be with the rest
+is there any problem between my fish
+is anyone going to get eaten in my tank
+can they be in one tank all of them
+can all of my animals stay with each other
+are any of my fish a bad match
+are my fish suitable for each other
+are there any bad combinations in my tank
+how well do my fish fit together
+how good is my mix
+hows my community are they compatible
+what do you think of my mix of fish
+what do you think of my combination
+tell me if anyone in my tank doesnt get along
+will all the fish i have be good neighbours
+have i put the wrong animals together
+a tank with these fish does that go well
+check if my fish fit together
+does everybody in my tank match
+is it a good community in here
+is everybody friends in there
+sometimes it looks tense between them
+will these fish be ok with each other long term
+is my combination sensible
+any bad matches in my tank
+did i pick a good mix
+do these species suit one another
+is somebody in there going to eat somebody
+are they a good bunch together
+rate my stocking
+anyone who shouldnt be in there
+is my list compatible
+[planned] do the ones on my list match
+[planned] will that lot get on
+nobody in there hates each other, right
+do they make a good team
+is that a peaceful mix
+anything that could go wrong between these fish
+are they enemies in nature
+is my fish mix ok or did the shop just want to sell
+do the ones i have like the same water
+any bully in my list
+will they live in peace
+do my animals match
+is there one who doesnt fit in with the rest
+do they like each other or is there trouble
+is there tension in my tank or is it normal
+are they friends or do i imagine it
+do my fish get on with each other
+
+== mates
+# Which other animals can live with this one: tank mates. Ideas with no animal in mind are what-next.
+[after company] what sort of friends
+[after company] what kind of friends
+[after company] what friends
+[after company] like what
+[after company] such as what
+[after company] what would work instead
+[after company] what can i put with them then
+[after company] what can i add then
+what can live with them
+what fish can i put with a {fish}
+good tank mates for {fish}
+who could share the tank with him
+what fish can live with a betta
+what fish can live with a {fish}
+what can live with my {fish}
+what can live with him
+what can live with her
+what can i put in with him
+what can i put in with them
+what can i put in with my betta
+what could go in with a {fish}
+what else can live with {fish}
+what else can go in with my {fish}
+what other fish can i have with {fish}
+what other fish go with {fish}
+what other animals can live with goldfish
+what goes well with {fish}
+what gets on with {fish}
+what gets along with {fish}
+what fish get along with bettas
+what fish are safe with {shrimp}
+what fish are ok with shrimp
+what fish leave shrimp alone
+what fish can live with shrimp
+which fish can live with my shrimp
+which fish dont eat shrimp
+which fish wont nip a bettas fins
+which fish wont fight with a betta
+which fish wont get eaten by an oscar
+which fish is a good friend for {fish}
+which fish match with {fish}
+which fishes can stay with {fish}
+which snails can live with {fish}
+which fish can share a tank with goldfish
+which fish can handle living with {fish}
+who can live with him
+who can live with them
+who gets on with bettas
+who gets along with {fish}
+who would he tolerate
+who would be a good roommate for my {fish}
+roommates for my betta
+tank mates
+tankmates for {fish}
+tank mates for betta
+tankmates for my goldfish
+{fish} tank mates
+{fish} tankmates please
+betta tank mates ideas
+suitable tank mates for {fish}
+possible tank mates for a male betta
+compatible fish for {fish}
+fish compatible with {fish}
+fish that live well with {fish}
+fish that can live with {fish}
+fish to go with {fish}
+fish to put with goldfish
+friends for my betta what kind of fish
+companions for {fish}
+good companions for a {fish}
+neighbours for {fish}
+is there any fish that can live with a betta
+is there anything i can put in with my goldfish
+is there anything that can live with {fish}
+is there a fish he wont attack
+is there something that goes with them
+are there any fish that get on with {fish}
+are there other fish that would suit my {fish}
+any fish that can live with him
+any other fish that would be ok with him
+anything else i can keep with {fish}
+anything that can live with my shrimp
+can anything live with a betta
+can anything else live with him
+can he have tank mates
+can he have any tank mates
+can they have tank mates
+can my {fish} have tank mates
+can i put other fish in with him
+can i put other fish with my {fish}
+can i put other fish with goldfish
+can i put something else in with him
+can i put anything in with my {snail}
+could anything share his tank
+could he live with other fish
+could he share his tank with other fish
+is he ok with other fish
+is he allowed other fish in with him
+does he have to live alone or can other fish go in
+what kinds of fish does he tolerate
+what sort of fish could i keep alongside {fish}
+what species are good with {fish}
+what would you put with {fish}
+what would you put in with my betta
+what would work with {fish}
+what doesnt bother {fish}
+what can i keep together with {fish}
+i have a {fish} what else can go in
+i have {fish} what other fish can i get
+i have goldfish what else can i put with them
+i have a betta and want other fish which ones
+i got shrimp what fish wont eat them
+im looking for something to live with my {fish}
+im looking for tankmates that wont stress him
+want some other fish next to my {fish} which one is good
+ive got {number} {fish} and want something different in there with them
+who else could live with {fish}
+other pets for my {fish} tank
+bottom dwellers that go with {fish}
+which bottom fish can go with {fish}
+which small fish go with {fish}
+which catfish goes with goldfish
+[planned] what goes with {fish}
+[planned] what could i keep with {fish}
+[planned] i want a {fish} what else could go in with it
+[after about] what can live with them
+[after about] tank mates
+[after about] what goes with them
+[after about] and what fish can go with it
+[after about] can they live with other fish
+[after add-these] what else goes with them
+[after add-these] what fish go with those
+[after live-together] what can then
+[after live-together] what would work
+[after live-together] which fish could live with them then
+[after live-together] what is safe with them
+[after live-together] so what can i put with him
+[after aggressive] what can live with him then
+[after aggressive] can anything live with it
+[after company] can it be another kind of fish
+[after company] what about a different kind of fish
+[after company] does it have to be the same kind
+[after company] would other fish do as friends
+[after company] which fish would be good company
+[after mates] anything else
+[after mates] and snails
+[after mates] any snails
+[after mates] what about bottom fish
+[after mates] something colourful
+[after mates] which is the best one
+[after easy-fish] what goes with it
+[after flaring] what can live with him then
+hey my betta is alone in his tank what other fish could i put in there
+my kids want more fish but we have a betta what goes with him
+um what other kinds of fish could live with goldfish
+we have two goldfish and want something else in there what is possible
+ive got shrimp and would like some fish too which ones are safe
+id like some other animals with my {fish} which fit
+i want to give my {fish} some different neighbours who would work
+what could i put with a betta that he wont kill
+what could i put with goldfish that they wont eat
+what could live alongside my {fish}
+what could keep my {snail} company
+what else could go in the betta tank
+what else could live in there with him
+what else can i add that gets on with {fish}
+what other animals could share with {fish}
+what other animals are ok for a betta tank
+what other species suit {fish}
+what kind of tank mates do {fish} need
+what kind of fish can handle a betta
+what kind of snail can live with my betta
+what is compatible with {fish}
+what is peaceful enough for {shrimp}
+what small fish can live with a {fish}
+which animals can i put with my {fish}
+which animals get along with {fish}
+which animals are safe with {shrimp}
+which other fish can live with {fish}
+which other fish suits a goldfish
+which fish is allowed with {fish}
+which fish can i combine with {fish}
+which fish could i add to a {fish} tank
+which ones get on with {fish}
+which ones can live with my betta
+which tank mates for {fish}
+which roommates are good for {fish}
+who can i put in with my {fish}
+who can i put with him
+who fits with {fish}
+who could live with a betta
+any good tank mates for him
+any tank mates for {snail}
+any other animals that go with {fish}
+any fish that dont bother {fish}
+is there a fish that suits my {fish}
+is there someone who could live with him
+list of tank mates for {fish}
+{fish} compatible with which fish
+{fish} goes with what
+{fish} what can live with it
+good friends for {fish} other species i mean
+a different kind of fish to go with my {fish}
+which tank mates are ok with shrimp
+which fish go well with shrimp
+can he have friends of another kind
+any roommates for a {fish}
+who gets on with a {fish}
+buddies for my {fish} that he wont kill
+which fish wont bother a {fish}
+i want something alongside my {fish}
+what else works in a {fish} tank
+which kinds leave {shrimp} babies alone
+fish that are safe with {shrimp}
+fish that wont eat my {shrimp}
+good neighbours for {fish}
+whats peaceful enough for {fish}
+{fish} are in there, what goes well with that
+a companion of another kind for my {fish}
+anything that can live with a grumpy {fish}
+what can i put with him that he wont attack
+i only have him in there, what else would work
+something small to go with the {fish}
+[after company] which other kind then
+[after live-together] what would work instead
+[after add-these] which fish would leave the {shrimp} alone
+[after mates] any others
+[after mates] and something for the bottom
+[after live-together] who does get on with him then
+fish friends for a {fish} please
+who can stand a {fish}
+got a {fish} and want something else in there too
+what else can i put in next to my {shrimp}
+good company of a different sort for {fish}
+i only have {fish}, what would go nicely with it
+roomies for {fish}
+something that lives happily alongside {fish}
+which fish is fast enough for a {fish}
+tank mates that dont nip a {fish}
+what can share with {shrimp} without eating them
+fish that stay out of the way of {fish}
+any fish at all that {fish} accepts
+can i put another fish in with him
+could a fish live in there with him
+which fish could share with him
+could my snail have a fish for company
+can a fish go in with my snail
+can i add a fish to the snail tank
+is there any fish that could move in with him
+can the snail live with some fish
+which fish can i put with a snail
+can i put any fish in there with it
+could something swim around in there with him
+does any fish go with him
+
+== what-next
+# Which animals would suit this tank, what to add next, any ideas, also with a wish: colourful, small, calm, active, cheap, for the bottom or top, a shoal, a centrepiece, shrimp, snails, without a heater, easy to breed. Easy or first fish is easy-fish.
+whats the biggest fish i can add
+whats the biggest fish i can have
+a bigger fish to stand out
+i want one big fish
+one show fish for the middle
+what else can i put in here
+what should i get next
+any ideas for something colourful
+i want something small and peaceful
+what fish should i get
+what fish can i get
+what fish should i get next
+what fish would suit my tank
+what fish would look good in my tank
+what fish would you recommend
+what fish do you suggest
+what kind of fish should i get
+what kind of fish would work in here
+what should i add
+what should i put in my tank
+what can i add
+what can i put in my tank
+what can i have in this tank
+what else could i get
+what else would fit
+what animals fit in here
+what animals can i keep in this
+what could live in here
+what can live in my tank
+what can live in here
+what lives well at 24 degrees
+what fish like my water
+what suits my water
+what goes in a 60 litre tank
+what works in 100 litres
+what is missing in my tank
+what to add next
+what now which fish
+which fish can i add
+which fish should i buy
+which fish fit in my tank
+which fish suit my tank
+which fish go in a 54 litre tank
+which fish is good for my aquarium
+which fishes i can put in my aquarium
+which animals can live in here
+which one should i get next
+ideas please
+fish ideas
+stocking ideas
+stocking suggestions
+stocking suggestions for my tank
+suggest some fish
+suggest me fish for my tank
+recommend me some fish
+give me ideas for fish
+any suggestions
+any suggestions for more fish
+any fish you would recommend
+got any ideas for my tank
+help me choose fish
+help me pick some fish
+help me stock my tank
+i dont know what fish to get
+i cant decide which fish to get
+i want new fish but which ones
+i want something new in the tank
+i want something different
+i want something special
+i want something unusual
+i want something bright
+i want some colour in my tank
+i want colourful fish
+colourful fish for my tank
+something red
+something blue would be nice
+whats the prettiest fish for my tank
+which is the most colourful one i can have
+something small
+tiny fish for my tank
+small peaceful fish
+peaceful community fish
+calm fish for my tank
+something calm that doesnt race around
+something lively
+i want something that moves around a lot
+active fish
+my tank looks boring what can i add
+my tank looks empty what should i add
+its a bit boring in there any ideas
+something interesting to watch
+something fun for the kids to watch
+something for the bottom
+what can go on the bottom
+which fish live at the bottom
+bottom fish for my tank
+nothing is swimming at the top what can i get
+fish for the top of the tank
+something for the middle
+i want a school of fish
+which schooling fish should i get
+a nice shoal of something small
+which fish swim in a group and look nice
+i want a centrepiece fish
+centrepiece fish for my tank
+which fish would be a good centrepiece
+one special fish as eye catcher
+which shrimp should i get
+which shrimp would work in here
+which shrimp are good for my tank
+i want shrimp which kind
+which snail should i get
+which snails are nice for my tank
+i want a snail but which one
+which catfish can i have
+which fish dont need a heater
+fish without a heater
+cold water fish for my tank
+which fish can live in cold water
+fish that live at room temperature
+unheated tank what can i put in
+which fish are easy to breed
+i want fish that have babies
+something that breeds easily
+cheap fish for my tank
+which fish are cheap
+not too expensive fish
+which fish are good with plants
+which fish leave plants alone
+which fish like hard water
+which fish are good in soft water
+rare fish i could keep
+a fish with long fins for my tank
+fish that glow under blue light
+nocturnal fish for my tank
+fish i can see at night
+fish that recognise you
+which fish can you hand feed
+is there anything else that would suit this tank
+is there a cool fish that fits in here
+could i get something bigger
+could i have something other than fish
+anything besides fish i could keep
+something that isnt a fish
+got space for some more what would you pick
+still have some space what would you put in
+im going to the shop today what should i get
+going to the fish shop tomorrow what should i look for
+if this was your tank what would you put in it
+surprise me
+[planned] what fish would work in this
+[planned] what could i keep in it
+[planned] what should go in there
+[planned] which fish are right for this tank
+[planned] what are my options
+[planned] what fish do i want for this
+[planned] what would look good
+[planned] what would you stock it with
+[cycling] what fish can i get when its done
+[cycling] what should i put in after it cycles
+[after room-for-more] what should i get
+[after room-for-more] like what
+[after room-for-more] which ones
+[after room-for-more] what would you add
+[after room-for-more] which fish would be good
+[after add-these] what else could i get
+[after add-these] what would be better
+[after add-these] what else then
+[after add-these] what can i add instead
+[after add-these] what can i have then
+[after add-these] then which ones
+[after overstocked] what could i still add
+[after fish-now] what should i get first
+[after fish-now] which fish then
+[after what-next] something else
+[after what-next] what else
+[after what-next] anything else
+[after what-next] any others
+[after what-next] and smaller
+[after what-next] and something for the bottom
+[after what-next] more colourful
+[after what-next] i dont like those
+[after what-next] and shrimp
+[after swap] what else could i get instead
+[after saltwater] what looks like that but for freshwater
+[after tank-big-enough] what would fit then
+hey what other fish could i get for my tank
+my tank needs a bit more life what would you add
+um i have some space left and i dont know what to get
+we want to buy new fish on saturday which ones would suit our tank
+my kids are allowed to choose a fish what are good options for this tank
+i would like to add another kind of fish which would be good
+i would like one more species in there any idea
+im looking for something pretty for my tank
+im looking for a new fish
+im looking for a fish that stays small and is colourful
+im looking for something that stays at the bottom
+im looking for something for the upper part of the tank
+i need inspiration for my tank
+i need something that moves in there
+i like bright colours which fish could i have
+i like small fish which ones would fit
+i like yellow fish is there one for my tank
+is there something blue i could keep
+is there something really colourful that suits my water
+is there something nice for the bottom
+is there a big fish that would be ok in my tank
+is there a nice group fish for my tank
+what would be fun to have in there
+what would be a good addition
+what would go well in this tank
+what would be happy in my water
+what other fish could i keep
+what fish live near the surface
+what fish swim in the middle
+what fish could i put in a tank without heating
+what fish can i keep at 20 degrees
+what small fish would you recommend for me
+what shrimp could i keep
+what snail could i keep
+what pleco stays small enough for my tank
+what catfish would suit my tank
+which small fish are there for my tank
+which fish are really colourful
+which fish is the most beautiful for my tank
+which fish are calm
+which fish is always active
+which fish could i breed easily in here
+which fish live in a shoal and stay small
+which species would you recommend
+which new fish for my tank
+which fish are happy in warm water
+which fish dont eat my plants
+which fish wont dig up my plants
+bright fish
+small colourful fish
+shoal fish for a small tank
+show me fish that fit
+show me some options
+options for my tank
+new fish ideas
+what do i buy next
+next fish
+next purchase for the tank
+more life in the tank
+which fish stay at the top
+which fish stay in the middle
+a fish for the bottom of my tank
+a really colourful fish for my tank
+which kind would you add
+bored of looking at the same fish, whats new
+id like something special as an eye catcher
+want something a bit unusual
+give me a few names
+what would look good in here
+fill the empty middle for me
+something that swims around a lot
+something calm that glides around
+a splash of colour please
+missing a bit of life at the bottom
+any fish thats small and pretty
+fish that look great in a group
+what would you choose if this was your tank
+im looking for a star of the show
+can you make me a stocking list
+whats out there that fits my water
+fish that dont need heating
+tiny fish for a planted aquarium
+which ones would thrive with my values
+who would you invite
+what lives well at 25 degrees
+something with nice fins
+a cleaner bottom and some action would be nice
+[planned] what should live in it
+[planned] cant decide on fish, help me choose
+[planned] what are good choices for that size
+[after room-for-more] like what for example
+[after add-these] ok, something else then
+[after add-these] what would you take instead
+[after what-next] something smaller
+[after what-next] more like that
+[after what-next] anything with more colour
+[after mix-kinds] what would you combine
+[after overstocked] and once there is space, what then
+[after company] what else could i get
+[after what-next] nah, what else
+[after what-next] and for the bottom
+[after what-next] nothing with stripes please
+[after clean-up-crew] and something pretty
+[after swap] what would you put in there
+want something lively and colourful that isnt hard
+nice bright fish that move about a lot
+lots of action and colour but simple please
+tank looks a bit dead, ideas
+i want something thats fun to watch
+show me something cool
+what would make it more lively
+im after an eye catcher
+ooh what about something blue
+anything interesting for my kind of water
+what do people usually put in a tank like this
+got 50 euros for fish, what do i get
+which animals would you add to this
+something for the kids to look at
+something that swims at the top
+looking for a nice shoal
+i want schooling fish that sparkle
+what lives happily in soft water
+a fish with personality
+i like long flowing fins
+any night active animals
+what suits a planted tank
+whats new and exciting
+your top three for my tank
+which fish show themselves and dont hide all day
+[planned] inspire me, what could i put in there
+[planned] empty tank here, who should move in
+what would you get if this was your tank
+if you were me what would you put in
+your favourite for my tank
+i want a lot going on in there, and easy to keep
+lots of life and colour for a beginner
+busy tank with colourful fish, what do i get
+something that moves a lot
+what can i add for under {number} euros
+which fish are cheap and suit my tank
+fish for a small budget
+what snail is best for my tank
+best snail for me
+recommend a snail
+i have {number} {fish} and {number} {fish} in {number} litres, what else can i add
+i have {number} {fish}, what else can go in
+what else fits with {number} {fish}
+which snail is good for my tank
+what snail do i buy
+what fish can live without a heater
+fish for a tank without a heater
+what can i keep with no heater
+what snail should i buy
+which snail do you recommend
+i want a snail, which one
+any snail you would recommend
+what kind of snail is good here
+i want something colourful and lively thats easy to keep
+colourful active fish for beginners
+lots of movement and colour please
+which colourful fish would suit my tank
+what should i add next
+which bottom dwellers would suit my tank
+which {animal} would suit my tank
+which surface fish would suit my tank
+i want something colourful
+something for the bottom of the tank
+which fish leave my plants alone
+im at the shop right now, what do i take
+bored of my tank, what could i add
+[after overstocked] so what still fits
+[after room-for-more] what would you take
+whats a fun fish for this tank
+a fish that is always moving
+what lives near the surface
+something small and unusual
+[after room-for-more] which ones would you take
+[after room-for-more] what kind
+[after room-for-more] so which fish
+[after room-for-more] and which sort
+[after room-for-more] what would you pick
+[after overstocked] which ones could still go in
+[after fish-now] which ones then
+
+== easy-fish
+# The easiest, hardiest or first fish, for a beginner or a child.
+whats the easiest fish
+which fish is hard to kill
+good first fish for my son
+best fish for a total beginner
+what is the easiest fish
+what is the easiest fish to look after
+what is the easiest fish to keep alive
+whats the easiest pet fish
+whats an easy fish
+easy fish
+easy fish please
+easiest fish ever
+easiest freshwater fish
+easy fish for beginners
+easy fish for a newbie
+beginner fish
+beginner fish list
+good beginner fish
+best beginner fish for a small tank
+best starter fish
+starter fish
+first fish ideas
+first fish for a new tank
+hardy fish
+hardy fish for beginners
+hardiest fish
+most hardy fish
+what is the hardiest fish i can get
+which fish are hardy
+which fish are easy
+which fish are easy to look after
+which fish are good for beginners
+which fish are good for kids
+which fish is easy to care
+which fish is best for start
+which fish is the least work
+which fish needs the least care
+which fish survives beginner mistakes
+which fish hardly ever dies
+which fish dies the least
+which fish forgive mistakes
+which fish should i start with
+which fish should a beginner avoid
+which fish are too hard for me
+what fish should i start with
+what fish should i get as a beginner
+what fish is good for a first timer
+what fish are low maintenance
+low maintenance fish
+low effort fish
+fish that dont need much care
+fish that are hard to kill
+unkillable fish
+a fish even i cant kill
+fish for lazy people
+fish for a 5 year old
+fish for my 8 year old daughter
+fish for a kids room which is easy
+best fish for kids
+best fish for a child
+whats a good first fish
+whats a good fish for a 7 year old
+whats a good pet fish for my son
+whats the best fish to begin with
+whats the most robust fish
+whats the toughest fish
+something easy
+something easy to start with
+something that doesnt die straight away
+something that is hard to get wrong
+something simple for my kids
+something tough
+i want easy fish
+i want something thats easy to keep
+i want something that wont die on me
+im a beginner which fish is good for me
+im new what fish should i get first
+im totally new to fish what do i begin with
+never kept fish which one is easy
+ive never had fish what do you recommend to start
+my kid wants a fish what is easy
+my daughter is 6 what fish can she have
+i always kill fish which one survives
+all my fish die is there one that is easy
+i dont have much time which fish are easy
+no experience which animals are easy
+easiest shrimp for a beginner
+which shrimp are easy
+which snail is easiest to keep
+is there an easy fish for this tank
+is there a fish you cant really kill
+are there any fish that are simple to keep
+easiest thing to keep in an aquarium
+easiest animal for an aquarium
+[planned] which fish is easiest for this tank
+[planned] what fish would be easy for me
+[planned] what is good as a first fish
+[planned] what are easy ones for this size
+[after set-up] what fish should i start with
+[after set-up] which fish are easy
+[after what-next] which one is easiest
+[after what-next] which of those is easiest
+[after what-next] which are good for beginners
+[after what-next] which one is hardest to kill
+[after about] whats an easier one
+[after about] thats too hard for me what is easier
+[after easy-fish] and easy shrimp
+[after easy-fish] any other easy ones
+[after easy-fish] something more colourful but easy
+[after children] which fish then
+hey my son is 6 and he wants a pet fish which one is the easiest
+my kids want fish and i have zero clue what is easy to start with
+um i never had a fish before whats a good one to begin with
+im 10 and i want a fish that is easy to take care of
+im not good with pets which fish needs the least attention
+i travel sometimes and forget things which fish can take that
+we want fish for the classroom what is robust
+i dont want anything complicated which fish is simple
+i only want fish that are really easy to look after
+please tell me a fish that doesnt die so fast
+please suggest easy fish
+the easiest one to keep alive which is it
+whats the simplest fish to keep
+whats the least fussy fish
+whats the most forgiving fish
+whats the most difficult fish to kill
+what is a low care fish
+what is good fish for beginning
+what is a good beginner fish that is also pretty
+what fish is best for someone with no experience
+what fish needs little care
+which fish can a child look after
+which fish can a beginner keep
+which fish is best for my first aquarium
+which fish is robust
+which fish is not so sensitive
+which fish would you give to a beginner
+which is the easiest for a kid
+which beginner fish is colourful
+which kind of fish is easy for kids
+are neons good for beginners or is there something easier
+are there easy fish that dont need much
+any fish thats idiot proof
+idiot proof fish
+simple fish to keep
+robust fish
+tough little fish
+undemanding fish
+easy pet for a child aquarium
+easy fish for old people
+easiest fish for a tank like mine
+fish you basically cant kill
+i kill everything, which fish survives me
+fish for dummies
+im clueless, which ones forgive mistakes
+my daughter is 6, which fish
+something bulletproof
+never had fish before, which kind
+which one is hardest to mess up
+robust species for a rookie
+which fish forgive a lazy owner
+a good pet fish for a kid
+which ones are not fussy
+undemanding fish please
+what kind do beginners do well with
+the toughest little fish
+[planned] nothing complicated please, first tank
+[after set-up] and which fish are simple
+[after what-next] which of them is the simplest
+which one survives a clueless owner
+ive murdered plants before, which fish can i not kill
+no experience whatsoever, which kind
+something idiot proof
+fish for a busy student
+which fish take a mistake without dying
+grandma wants a fish, which is simple
+hard to kill fish
+for a school class, which fish
+something that doesnt need babysitting
+which fish are really beginner friendly and which are just sold as that
+nothing too hard please, but pretty
+colourful but easy to keep
+
+== clean-up-crew
+# Animals that eat algae or keep the tank clean. Getting rid of algae in other ways is algae. Animals that eat snails are snail-plague.
+do corydoras eat algae
+do corys clean the tank
+will corydoras clean the gravel
+do corys eat leftover food
+do corydoras eat fish waste
+can corydoras live off leftovers
+what snail is best for a small tank
+whats the best snail for algae
+what snails are good
+best snail to keep the glass clean
+what kind of snail is best
+can i add a cleaner fish
+which fish cleans the tank
+fish that cleans the tank
+is there a fish that cleans gravel
+what fish keeps the tank clean
+do i need a cleaner fish
+fish that eats waste
+what eats algae
+what fish eats algae
+what fish eat algae
+what animals eat algae
+what can i get to eat the algae
+what can i add against algae
+what cleans the glass for me
+what cleans up leftover food
+what fish eats leftover food on the bottom
+what fish eats poop
+what fish eats fish poo
+is there a fish that eats poop
+is there an animal that cleans the tank for me
+is there something that eats all the brown stuff
+is there a snail that eats algae
+algae eaters
+algae eater for a small tank
+algae eating fish
+best algae eater
+best algae eating shrimp
+algae eater for 60 litres
+which algae eater should i get
+which algae eater stays small
+which fish eats hair algae
+which fish eat algae off the glass
+which snails clean the glass
+which snails eat algae
+which shrimp eat algae
+which shrimp are best for cleaning
+which animals keep the tank clean
+which animals clean the sand
+which animals tidy up the leftovers
+which one eats brown algae
+which one is best against algae shrimp or snails
+clean up crew
+clean up crew ideas
+cleanup crew for my tank
+cleaning crew
+cleaning fish
+cleaner fish
+cleaner shrimp for my tank
+i need a clean up crew
+i need something that eats algae
+i want a fish that cleans
+i want a bottom feeder that cleans up
+i want something to clean the bottom
+i want something to keep the algae down
+i have algae which animal helps
+i have so much algae what fish can i get for that
+got loads of algae should i get a snail
+got algae would a pleco help
+bottom feeders that clean
+bottom feeder for leftover food
+bottom cleaner
+sucky fish that cleans the glass
+one of those fish that sticks to the glass and cleans
+hoover fish
+fish that hoovers the floor
+fish which clean aquarium
+fish which eat dirt
+who eats algae
+who cleans up the mess at the bottom
+who can clean my tank
+does a pleco clean the tank
+does a pleco eat algae
+will a pleco keep the glass clean
+do plecos eat poop
+do snails keep the tank clean
+do snails eat algae
+do snails eat fish poo
+do snails clean the glass
+do snails help with algae
+do shrimp eat algae
+do shrimp clean the tank
+do shrimp eat fish waste
+do amano shrimp really eat algae
+do nerite snails eat green spots
+do otocinclus eat brown algae
+do {fish} eat algae
+will shrimp clean up the algae
+will snails get rid of the algae
+will nerites eat the algae on the glass
+are snails good for cleaning
+are snails useful
+are shrimp good cleaners
+are otos good algae eaters
+can a snail keep my tank clean
+can shrimp keep the tank clean
+can i get something that eats algae
+can an animal do the cleaning so i dont have to
+how many snails do i need to clean the tank
+how many shrimp to keep algae away
+should i get a pleco to clean the tank
+should i get an algae eater
+should i get snails for the algae
+should i get corydoras to clean the bottom
+[planned] do i need algae eaters
+[planned] do i want a cleaning crew
+[after algae] would snails help
+[after green-film] what eats the green spots
+[after overfeeding] which fish eats the leftovers
+[after what-next] and to eat algae
+[after clean-up-crew] and shrimp
+[after clean-up-crew] which one is the best
+[after clean-up-crew] and which snail
+hey is there a fish that cleans up all the poop
+my tank is so dirty can i get an animal that cleans it
+um do i need one of those sucker fish that clean the glass
+we have green glass all the time is there a snail that helps
+i dont want to clean so much what animal does it for me
+im looking for something that eats the leftovers on the bottom
+i want an animal that eats algae but stays small
+i was told to get a pleco for the algae is that right
+the shop said to buy a cleaner fish for the dirt
+what can i put in to clean the bottom
+what can i put in that eats brown stuff off the glass
+what animal eats fish poop
+what animal cleans the bottom
+what animals are cleaners
+what do i get against algae shrimp or snail
+what do i put in the tank to eat the algae
+what fish clean up after the others
+what fish suck the algae
+what is the best cleaner for a small tank animal wise
+what is the best animal against algae
+which animal eats algae best
+which animal cleans up leftovers
+which animal helps with algae
+which fish cleans the gravel
+which fish cleans the glass
+which fish can clean my aquarium
+which snail eats the most algae
+which bottom dweller eats waste
+which shrimp cleans best
+will a snail keep my glass clean
+will corys clean up the mess on the sand
+will corys eat the poop
+will bottom feeders clean the gravel
+do bottom feeders clean the tank
+do catfish clean the tank
+do corys eat waste
+do cory cats eat leftovers
+do ramshorn snails clean the tank
+does a snail help keep the tank clean
+does any animal eat fish waste
+is a snail a good cleaner
+is a pleco good for cleaning
+are corys cleaners
+are shrimp or snails better for cleaning
+animal that eats algae
+animals to clean the tank
+natural cleaners for my tank
+something that eats poo
+which animal helps against algae
+who can i add to eat the algae
+good snails for cleaning
+which snails should i get to clean
+who does the cleaning in a tank
+something that hoovers up leftovers
+animals that eat fish poo
+i want helpers for the dirt
+who eats dead leaves
+who mops up the algae
+a snail or a shrimp against algae whats better
+do {snail} help with algae
+would {shrimp} clean my tank
+creature that cleans the glass for me
+do i need cleaning fish
+is a {fish} good for the dirt on the floor
+bottom feeders that tidy up
+which animal takes care of brown algae
+are window cleaner fish any use
+i need a janitor
+[after algae] do {shrimp} help
+hire me a cleaning lady for the tank
+is there an animal that does my job
+does a {fish} eat the poo
+snails as cleaners good idea?
+which critter eats leftover food
+do {shrimp} keep the plants clean
+who eats rotten leaves
+something that works on the green on the glass
+maintenance crew for 100 litres
+i dont like cleaning, which animals help
+does a {snail} really clean the glass
+who takes care of the crumbs on the ground
+which snail eats algae
+can i get a {snail} against algae
+do {shrimp} eat hair algae
+do {snail} eat algae
+which fish eats black beard algae
+do i need a cleaning crew
+is a clean up crew necessary
+do {fish} clean the tank
+something that eats algae
+who eats hair algae
+do i need a cleanup crew
+is a cleaning crew necessary
+do i have to have a clean up crew
+[after algae] would a snail help
+[after algae] what about shrimp
+which animals would eat algae here
+which animals eat algae in a tank like mine
+what eats fish poo
+is there a fish that eats poo
+something that eats the poo at the bottom
+do snails eat fish poop
+which animal cleans up after the goldfish
+get a pleco for the mess
+do corys eat poo
+can i buy something to eat all the waste
+i need a cleaner fish for the poo on the sand
+is there anything that lives off droppings
+
+== mix-kinds
+# Can different kinds of fish share a tank, in general and with no kind named.
+do different tetras school together
+will neons school with cardinals
+do different corydoras school together
+can different fish school together
+can i mix fish
+can i mix different fish
+can i mix different kinds of fish
+can i mix species
+can i have different kinds of fish in one tank
+can i have different types of fish together
+can i keep different species together
+can i keep several kinds of fish in one tank
+can i put different fish together
+can i put different breeds of fish in the same tank
+can i put any fish together
+can you mix fish
+can you mix any fish
+can you put different fish in the same aquarium
+can different fish live together
+can different species live in one tank
+can different types of fish live in the same tank
+can different kinds of shoaling fish swim together
+can fish of different kinds be friends
+can big and small fish live together
+can big fish live with small fish
+can two different schools live in one tank
+can i have two schools of different fish
+can i have more than one kind of fish
+can i have more than one species
+is it ok to mix fish
+is it ok to have more than one type of fish
+is it bad to mix different fish
+is it better to have one kind of fish or several
+is it better to stick to one species
+is mixing fish a good idea
+is one kind of fish better than many
+should i stick to one kind of fish
+should i keep only one type of fish
+should i have just one species
+should all my fish be the same kind
+do all fish get along
+do fish get along with other kinds
+do fish of different species fight
+do fish only school with their own kind
+do fish mind other fish
+do i have to keep only one kind
+do i have to have all the same fish
+do they all have to be the same type
+do they need to be all the same species
+do different fish get along
+do different fish fight each other
+do different kinds stay together
+do different species bother each other
+do fish care what species the others are
+does it matter if i mix fish
+does it matter if the fish are different kinds
+how do i know which fish can go together
+how do i know if fish are compatible
+how do i mix fish properly
+how do i choose fish that get along
+how many different kinds of fish can i have
+how many species in one tank
+how many different species is too many
+how do people have so many different fish in one tank
+what do i look at when i mix fish
+what do i need to watch out for when mixing fish
+what makes fish compatible
+which fish cant be mixed
+which kinds of fish should never be together
+rules for mixing fish
+rules for a community tank
+mixing fish
+mixing species
+mixed tank ok
+mixed fish tank yes or no
+community tank or species tank
+a tank with all kinds of fish is that possible
+all fish in one tank possible
+different fish one tank ok?
+different fishes together is good or bad
+i want lots of different fish
+i want a mixed tank
+i want a bit of everything is that ok
+i like variety can i have many kinds
+i see tanks with many different fish how does this work
+the shop has all sorts of fish in one tank can i do that
+why cant you just put any fish together
+why do some fish not go together
+will fish from different countries get along
+will fish eat other fish
+do fish eat each other
+do big fish eat small fish
+will big fish always eat little fish
+[planned] can i mix them
+[planned] can i have more than one kind in this
+[planned] should i go for one kind only
+[planned] can there be different ones
+[after what-next] can i mix those
+[after what-next] can i have several of these kinds
+[after what-next] can i combine them
+[after easy-fish] can i mix those
+[after mix-kinds] how many kinds
+[after mix-kinds] even big and small ones
+[after one-of-each] so how many kinds can i have
+hey is it ok to have lots of different fish in one tank
+my kids each like a different fish can we put them all in one tank
+um can you just put any kinds of fish together or are there rules
+we always wanted a tank with many kinds of fish does it work
+i want a colourful mix of different fish how do i choose
+i dont know anything about mixing fish what is important
+is it allowed to mix fish
+is it normal to have different kinds of fish together
+is it risky to mix fish
+is a mix of species ok
+is a mixed tank harder than one kind
+is it more peaceful with only one species
+can fish from different species live together
+can fish of different sizes live together
+can different fish share a tank
+can i combine different fish
+can i just mix them however i like
+can i keep more than one species
+can i have five different species
+can i have two kinds of fish or only one
+can you keep different kinds together
+do different kinds of fish like each other
+do fish of other kinds stress each other
+do mixed fish fight
+do fishes from different type live good together
+does every fish get on with every other
+does each kind need its own tank
+how do you know which fish go together
+how do you choose fish for a community tank
+how do i plan a mix of fish
+how do i put together a community tank
+how do i pick fish that match
+how many species is good
+what fish go together in general
+what should i think about when i combine fish
+what are the rules for putting fish together
+which fish go together
+which fish go well together
+which kinds can be mixed
+which types of fish live together peacefully
+which fish should i not mix
+which fish do not go together in general
+what combinations of fish work
+good combinations of fish
+bad combinations of fish
+one species or many
+species tank or mixed
+one species or lots
+do i have to stick to one sort
+is a colourful mix ok or should they match
+different species side by side is that a thing
+do all kinds just get on
+can small and big fish go together
+do fish mind other types of fish
+rules for mixing
+could i throw several species together
+is a community tank a good idea
+do different tetras hang out together
+[planned] can i pick fish of different types
+can i throw them all in one pot
+do {fish} only like their own kind
+want a mixed tank, what are the rules
+three different schools at once ok?
+is it better to have one big group or several kinds
+can different fish live in one tank
+community tank, how does that work
+can i combine species as i like
+
+== one-of-each
+# Is it fine to keep one or two of many kinds rather than proper groups.
+can i get one of each
+can i have one of each fish
+can i buy just one or two to see
+one of every kind
+can i have one of each
+can i have one of every kind
+can i have just one of each colour
+can i take one of each kind
+can i just buy one of each
+can i pick one of every fish i like
+can i get single fish of different kinds
+can i get two of this and two of that
+can i keep two of each
+can i keep one or two of everything
+can i have a couple of each
+can i have 1 of each type
+can i get a few different ones instead of a whole group
+can i mix single fish
+could i do two of each instead of six of one
+is one of each ok
+is one of each type fine
+is it ok to have one of each
+is it ok to have just one or two of a lot of kinds
+is it ok to buy fish one at a time of different kinds
+is it bad to have only one of each
+is it bad if i have singles of everything
+is it better to have a group of one kind or one of each
+is it wrong to have two of everything
+is a pick and mix tank ok
+are single fish of different species fine together
+are two of each enough
+do i have to get six of each
+do i have to buy a whole group of each
+do i really need groups or can i have one of each
+do i need a proper group of every kind
+do they need their own kind or is a mix of singles ok
+one of each
+one of each please is that ok
+one of each fish
+one each
+two of each
+two of each kind ok
+two of every kind like noahs ark
+1 of each good or bad
+a bit of everything one fish each
+one fish of every type
+one red one blue one yellow can i do that
+one of this one of that
+only one from each
+i like one of each
+i want one of each
+i want one of each fish in the shop
+i want one of every kind
+i want lots of kinds but only one each
+i want to have single fishes of many kinds
+i would like one from every sort
+i have one of each kind
+i have one of each is that bad
+i have two of everything in my tank
+i got one of each colour at the shop
+ive only got singles in there all different
+my tank is one of everything is that a problem
+my kids each want a different fish
+my kids want to pick one fish each
+everyone in the family picks one fish
+three kids three different fish ok
+the kids chose one of each
+i dont want big groups just one of each
+i dont want ten of the same fish
+i dont like having all the same fish
+i find groups boring can i have singles
+why cant i have just one of each
+why do people say no to one of each
+why do i need six of the same when i want variety
+will single fish school with others if there is one of each
+will one of each be lonely
+will they be ok if theres only one of each kind
+what if i only get one of each
+what happens if i keep one of each
+whats wrong with one of each
+would one of each look nice
+[planned] one of each would be nice
+[planned] can i have one of each in here
+[planned] can i plan one of every kind
+[after what-next] one of each
+[after what-next] can i have one of each of those
+[after what-next] could i get one of each
+[after what-next] two of each then
+[after mix-kinds] so one of each
+[after mix-kinds] can i have just one of each
+[after easy-fish] can i get one of each of those
+[after company] but i want one of each
+[after company] i would rather have one of each kind
+hey can i just get one of each fish i like or do they need groups
+my kids want one fish each and all different is that ok
+um at the shop i wanted one of each colour but the guy said no
+i dont have space for groups so i want just singles
+we picked five fish and all of them are different
+instead of a school id like five different single fish
+id rather have many different fish than one big group
+is it a problem that all my fish are singles
+is it a problem to have only one or two of every kind
+is it possible to keep one fish of each species
+is a tank with one of everything bad for the fish
+is it fine to buy a single one of each sort
+can you keep just one or two of each species
+can i start with one of each and add more later
+can i take a pair of every kind
+can i put two of every kind in
+can i buy a mix with one of each
+can i keep singles of schooling fish
+could i have one neon one guppy and one molly
+could i have one {fish} one {fish} and one {fish}
+one {fish} one {fish} and one {fish}
+one {fish} and one {fish} and one {snail}
+two {fish} two {fish} and two {fish}
+two of this two of that is that bad
+a couple of each kind
+a few of each or many of one
+a pair of each species
+a single one of each kind
+a sample of every fish
+just one from each kind
+just one of every fish
+only one or two per kind
+only singles in my tank
+many kinds but few of each
+many species one fish each
+lots of single fish
+several kinds with one fish each
+i have six fish and all are different kinds
+all my fish are loners one per kind
+every fish is a different kind in my tank
+everyone wants his own fish so one of each
+why do they say you need a group i want one of each
+does it matter if there is only one of every kind
+cant i just have one of every fish i like
+my kids each want their own fish, one each
+single ones of lots of species
+a noahs ark, two of everything
+i love variety so one of this one of that
+one red one blue one yellow is that ok
+six different fish one of each
+do i really need groups or can i collect singles
+i would rather have ten kinds than ten of one kind
+each one a different sort, bad?
+[planned] two of this three of that and one of those
+i want variety, one of everything please
+why cant i have six single fish of six kinds
+kids want to pick one fish each
+is a mixed bag of singles ok
+one guppy one tetra one barb, works?
+do i have to buy six of the same boring fish
+prefer lots of different ones over a school
+just one of each colour
+a colourful mix with one or two of every kind
+i dream of a rainbow tank with all sorts
+two of each please
+couple of this couple of that
+a bit of everything
+
+== swap
+# Take one named kind out and put another in, or get one instead of the other.
+can i swap the {fish} for {fish}
+get rid of the {fish} and get {fish} instead
+what if i had {fish} instead of {fish}
+can i swap my {fish} for {fish}
+can i swap my betta for {number} {fish}
+can i change the {fish} for {fish}
+can i change my {fish} to {fish}
+can i exchange {fish} for {fish}
+can i exchange my {fish} with {fish}
+can i replace the {fish} with {fish}
+can i trade my {fish} for {fish}
+can i have {fish} instead of {fish}
+can i get {fish} instead of {fish}
+can i take {fish} instead of the {fish}
+can i put {fish} in instead of the {fish}
+could i replace my {fish} with {shrimp}
+could i switch from {fish} to {fish}
+could i take the {fish} out and put {fish} in
+what if i replace the {fish} with {fish}
+what if i swap {fish} for {fish}
+what if i change the {fish} to {fish}
+what if i give away the {fish} and get {fish}
+what if i got rid of the {fish} and bought {fish}
+what if i took out the {fish} and added {number} {fish}
+what if i had {shrimp} instead of the {fish}
+what happens if i swap the {fish} for {fish}
+would it be better with {fish} instead of {fish}
+would {fish} be better than the {fish} i have now
+would {fish} work instead of {fish}
+would {fish} be a better choice than my {fish}
+would swapping the {fish} for {fish} help
+is it ok to swap {fish} with {fish}
+is it better if i swap the {fish} for {fish}
+is it smart to replace {fish} with {fish}
+i want to swap my {fish} for {fish}
+i want to replace the {fish} with {fish}
+i want to replace {number} {fish} with {number} {fish}
+i want to change {fish} for {fish}
+i want {fish} instead of the {fish}
+i want {fish} not {fish}
+i would rather have {fish} than {fish}
+i dont like the {fish} anymore can i get {fish}
+i dont want the {fish} anymore i want {fish}
+im bored of my {fish} can i have {fish} instead
+im thinking of replacing the {fish} with {fish}
+im thinking about {fish} rather than {fish}
+swap {fish} for {fish}
+swap the {fish} for {number} {fish}
+swap {fish} with {fish} possible
+swapping {fish} for {fish} good idea
+replace {fish} with {fish}
+replacing the {fish} by {fish}
+change {fish} for {fish} please
+exchange {fish} against {fish}
+switch the {fish} out for {fish}
+{fish} instead of {fish}
+{fish} instead of {fish} ok?
+{fish} out {fish} in
+{fish} out and {fish} in would that work
+rather {fish} than {fish}
+take out the {fish} and put in {fish}
+if i take out the {fish} can i have {fish}
+if i take out the {fish} could i add {number} {fish}
+if i give the {fish} away can i get {fish}
+if i sell my {fish} can i buy {fish} for the tank
+if i got rid of the {fish} could i have {fish}
+if the {fish} go could i have {fish}
+if i didnt have the {fish} could i keep {fish}
+once the {fish} are gone can i get {fish}
+when my {fish} dies can i get {fish}
+remove {fish} add {fish}
+rehome the {fish} and get {fish}
+rehoming the {fish} to make room for {fish}
+get rid of my betta and get {fish}
+make room for {fish} by giving away the {fish}
+my wife wants {fish} instead of the {fish}
+the kids would prefer {fish} to {fish}
+the shop will take my {fish} back and give me {fish} is that good for the tank
+should i swap the {fish} for something like {fish}
+should i trade in my {fish} for {fish}
+should i replace the {fish} with {fish}
+[planned] {fish} instead of the {fish}
+[planned] can i change the {fish} to {fish}
+[planned] scrap the {fish} and take {fish}
+[planned] forget the {fish} what about {fish}
+[after add-these] and if i take out the {fish}
+[after add-these] and instead of the {fish}
+[after add-these] what if the {fish} go
+[after add-these] what if i swap them for the {fish}
+[after add-these] what if i get rid of the {fish} first
+[after overstocked] what if i swap the {fish} for {fish}
+[after live-together] then i swap the {fish} for {fish}
+[after swap] and for {fish}
+[after swap] what about {fish} instead
+hey could i give my {fish} away and get {fish} instead
+my daughter is bored of the {fish} and wants {fish} now can we change them
+um what if i traded the {fish} in and got some {fish}
+my {fish} died and i want {fish} this time
+the {fish} are boring id like to have {fish} in their place
+the {fish} didnt work out can i try {fish}
+we want to change from {fish} to {fish}
+i would exchange the {fish} for {fish} good or bad
+i would take {fish} in place of the {fish}
+i think about changing the {fish} to {fish}
+instead of the {fish} could i have {fish}
+instead of {number} {fish} can i have {number} {fish}
+instead of my betta id like {fish}
+in place of the {fish} could we keep {fish}
+what about {fish} instead of the {fish}
+what about replacing the {fish} with {fish}
+how about swapping the {fish} for {fish}
+how would it be with {fish} instead of {fish}
+does it work if i put {fish} in instead of {fish}
+does it get better if i have {fish} instead of {fish}
+are {fish} better for my tank than the {fish}
+are {fish} a better fit than the {fish} i have
+{fish} for {fish} swap
+{fish} rather than {fish}
+{fish} replaced by {fish}
+{fish} go and {fish} come
+the {fish} go out and {fish} go in
+no more {fish} but {fish}
+sell the {fish} and buy {fish}
+give back the {fish} and take {fish}
+bring back the {fish} and get {fish}
+trade the {fish} for {fish}
+the {fish} have to go i want {fish}
+after the {fish} are gone i want {fish}
+then i would take out the {fish} and add {fish}
+kick out the {fish} and add {fish}
+is there room for {fish} if the {fish} go
+would there be room for {fish} without the {fish}
+trade my {fish} in for {fish}
+{fish} out, {fish} in
+fed up with the {fish}, want {fish} there
+would {fish} be better than the {fish} i have
+get rid of the {fish} and take {fish}
+{shrimp} instead of {fish}
+could {fish} take the place of my {fish}
+exchange {fish} for {fish} at the shop
+rather {fish} than {fish}, possible?
+{fish} instead of the {fish} i have now
+dont like my {fish} any more, would {fish} work instead
+want to replace the {fish} with something, maybe {fish}
+{fish} for {fish}, good trade?
+is {fish} the better choice than my {fish}
+rather have {fish} in place of the {fish}
+thinking of changing from {fish} to {fish}
+
+== who-goes
+# Which of my fish should leave. Where they can go is rehome.
+[after overstocked] which ones first
+[after overstocked] who first
+[after overstocked] which one goes first
+[after overstocked] which ones do i get rid of
+[after overstocked] which ones should go
+which fish should i get rid of
+which fish should go
+which fish should leave
+which fish should i give away
+which fish should i give up
+which fish should i rehome
+which fish should i take out
+which fish should i remove first
+which fish doesnt belong in my tank
+which fish is the wrong one for this tank
+which fish is the problem in my tank
+which of my fish should go first
+which of my fish should i rehome
+which of my fish doesnt suit this tank
+which of them has to go
+which of them has to leave
+which of them should i sell
+which of them would you give away
+which one should i get rid of
+which one should i give away
+which one should i remove
+which one should move out
+which one shouldnt be in here
+which one doesnt fit in
+which one is wrong in here
+which ones should i take back to the shop
+which ones should i return
+which ones have to go
+which ones would you take out
+which ones need a new home
+which animals should i rehome
+which animals should leave the tank
+which species should i drop
+which kind should i give up
+who has to go
+who has to leave
+who should go
+who should leave my tank
+who should i rehome
+who should i take out
+who should move out
+who doesnt fit in my tank
+who is one too many
+who would you remove
+who needs to go to make it better
+what fish do i have to get rid of
+what fish should i take out
+what fish should i remove
+what should i take out of my tank
+what should i get rid of
+if one has to go which one
+if i had to give one up which one should it be
+if i want to have fewer fish which ones should go
+if i need to reduce which ones first
+i need to get rid of some fish which ones
+i need to thin them out who goes
+i have to cut down on fish which ones
+i want to reduce my fish which kind first
+i want to give some away which should i choose
+i can take some back to the shop which ones should it be
+have too many which ones shall i give away
+too many fish which should i remove
+too crowded who should leave
+my tank is overstocked which fish do i take out
+overstocked which ones do i rehome
+tell me which fish to remove
+tell me who should leave
+pick one fish to go
+help me decide which fish to give away
+should the {fish} go or the {fish}
+do the {fish} have to go or the {fish}
+do i get rid of the {fish} or the {fish}
+[planned] which one should i drop from the list
+[planned] which one should i leave out
+[planned] which fish should i cross off
+[planned] who doesnt fit in the plan
+[after overstocked] which
+[after overstocked] who
+[after overstocked] who should go
+[after overstocked] which fish has to go
+[after overstocked] which one would you take out
+[after overstocked] who do i take out
+[after overstocked] so who has to leave
+[after overstocked] which ones do i give away
+[after get-along] which one should go
+[after get-along] who should i take out
+[after get-along] who has to leave then
+[after fighting] which one do i take out
+[after fighting] which one has to go
+[after fighting] who should i remove
+[after rehome] which ones should i give them
+[after rehome] which ones do i take
+[after filter-for-more] so which ones have to go
+[after messiest] should that one go
+[after who-goes] and after that
+[after who-goes] and who next
+hey i have too many fish but which ones should i give away
+my tank is too full and i dont know which fish to let go
+um if i have to get rid of a few which ones would be best
+the shop would take some back which ones should i bring
+i can keep only some of them which should stay
+which fish should stay and which should go
+which fish can stay
+which fish do i give away first
+which fish do i take back
+which fish is the worst fit for my tank
+which fish would be better in another tank
+which fish has to move
+which fish needs to be rehomed first
+which fish should move out first
+which fish should i let go of
+which fish takes up too much room
+which of my animals should go
+which of my animals doesnt fit here
+which of these fish should i not keep
+which kind has to leave
+which kind doesnt belong in here
+which species is the wrong one in my tank
+which species should i take out
+which group should i give away
+which one would you give away
+which one causes the most trouble should it go
+which one is too big and has to go
+which should i give up
+who gets kicked out
+who should be the first to leave
+who should be rehomed
+who doesnt belong in my tank
+who is too many in there
+who would be better off somewhere else
+who has to move out first
+whos got to go
+what species should leave
+what kind of fish should i take out first
+do the big ones have to go or the small ones
+do i give away the big one or the small ones
+do i take out the males or the females
+is it better to give away the {fish} or the {fish}
+better to lose the {fish} or the {fish}
+i cant decide who has to go
+i can only keep one kind which one
+i want fewer fish who should i give away
+which of my fish doesnt belong in here
+which fish should move to another tank
+one of them has to go but which
+if i had to part with one who should it be
+who doesnt belong in here
+who is the odd one out
+which of them is the troublemaker i should give up
+i need to thin out the stock, starting with whom
+who takes up the most space
+cant have them all, who leaves
+which one is wrong for this tank
+which species is the worst fit
+i have to cut down, who first
+pick one to go
+[after overstocked] so which ones have to leave
+[after overstocked] who should i give up
+[after get-along] who is the problem then
+somebody has to move out, any suggestions
+which fish makes the most sense to get rid of
+who is the wrong one in here
+if one kind goes which is best
+i can only keep some, which ones stay
+one species too many, but which
+who should leave the tank
+help me choose who goes
+which one do i give back
+[toxic] who has to go so the ammonia gets better
+which ones do i give up so the tank copes
+[after live-together] which one should i leave out
+[after add-these] which ones do i leave out
+[after live-together] which has to go
+[after who-goes] who next
+[after who-goes] and then who
+[after who-goes] is that enough
+[after fighting] should one of them go
+[after fighting] do i have to give one away
+[after fighting] which one should i take out
+
+== take-out
+# What changes in this tank if a named kind leaves.
+what if i take the {fish} out
+would it be better without the {fish}
+if i remove the {fish} does that help
+what if i take out the {fish}
+what if i remove the {fish}
+what if i get rid of the {fish}
+what if i give the {fish} away
+what if i give away my {fish}
+what if i sell the {fish}
+what if i didnt have the {fish}
+what if the {fish} werent there
+what if the {fish} go
+what if the {fish} move to another tank
+what if i move the {fish} to another tank
+what if i rehome the {fish}
+what if i take {number} {fish} out
+what if i take the {snail} out
+what happens if i remove the {fish}
+what happens if i take out the {fish}
+what happens if the {fish} leave
+what happens to the tank without the {fish}
+what changes if i take the {fish} out
+what changes without the {fish}
+what would change if the {fish} were gone
+what difference does it make if i take out the {fish}
+how would my tank look without the {fish}
+how full would it be without the {fish}
+how much room do i get if the {fish} go
+how much space would i gain without the {fish}
+how much better is it without the {fish}
+would it help to remove the {fish}
+would it help if i gave the {fish} away
+would it help if the {fish} left
+would it be ok without the {fish}
+would it still be overstocked without the {fish}
+would the tank be fine if i took out the {fish}
+would the others be happier without the {fish}
+would things be calmer without the {fish}
+would taking out the {fish} fix it
+would removing {number} {fish} be enough
+would i have room for more without the {fish}
+is it better without the {fish}
+is it better if i take the {fish} out
+is it enough if i take out the {fish}
+is it enough to remove {number} {fish}
+is my tank ok if the {fish} go
+is my tank still too full without the {fish}
+is there space again if i give away the {fish}
+does it help if i remove the {fish}
+does it help to take {number} {fish} out
+does it make a difference if i get rid of the {fish}
+does it get better if the {fish} go
+do i have more room without the {fish}
+do the numbers work without the {fish}
+can i take the {fish} out
+can i remove the {fish}
+can i just take out the {fish}
+can i remove {number} {fish} and be fine
+should i take the {fish} out
+should i remove the {fish}
+should i take out my {fish}
+should i get rid of the {fish}
+should i give away the {fish}
+do i have to take the {fish} out
+do i have to give away the {fish}
+if i take away the {fish} is everything ok
+if i take out the {fish} is that better
+if i take {number} {fish} out does it work
+if i removed the {fish} would that be better
+if i give away {number} {fish} is it ok then
+if the {fish} left would that solve it
+if the {fish} are gone is it good
+if there were no {fish} in it
+im thinking of taking the {fish} out
+im thinking of giving the {fish} away
+i want to take out the {fish}
+i want to remove the {fish} what does it change
+i might get rid of the {fish} would that help
+i could give the {fish} to a friend would it help the tank
+without the {fish}
+without the {fish} is it good
+without {fish} better?
+minus the {fish}
+take the {fish} out
+take out {fish}
+remove {fish}
+remove {number} {fish}
+[planned] without the {fish}
+[planned] and if i leave out the {fish}
+[planned] what if i leave the {fish} out
+[planned] what if i dont get the {fish}
+[planned] what if i skip the {fish}
+[planned] what if i drop the {fish}
+[after overstocked] what if i take the {fish} out
+[after overstocked] and without the {fish}
+[after overstocked] and if the {fish} go
+[after overstocked] would it be ok if i took out {number} {fish}
+[after overstocked] if i take {number} {fish} out
+[after who-goes] and if i take the {fish} out
+[after who-goes] what if i take out the {fish} instead
+[after who-goes] would that be enough
+[after who-goes] is it fine then
+[after get-along] so without the {fish}
+[after get-along] what if i remove the {fish}
+[after take-out] and without the {fish}
+[after take-out] and if only {number} {fish} go
+hey what would change if i gave the {fish} back to the shop
+my friend would take the {fish} would that help my tank
+um would it be enough if the {fish} went
+the {fish} are the problem i think is it better when they are gone
+if i give back the {fish} is there enough space again
+if i give back the {fish} will the rest be fine
+if i brought the {fish} back would it be ok
+if i only take out {number} {fish} is that enough
+if i put the {fish} in another tank is this one ok
+if the {fish} move out is it good then
+if we give the {fish} to my brother is the tank ok
+if i didnt keep the {fish} anymore
+does the tank work without the {fish}
+does my tank need the {fish}
+does it change anything if the {fish} are out
+does everything fit if the {fish} go
+is it a good idea to take out the {fish}
+is it necessary to remove the {fish}
+is it worth taking the {fish} out
+is the tank fine without the {fish}
+is the rest ok when the {fish} are gone
+is it alright once the {fish} are gone
+would i still be overstocked if i gave away the {fish}
+would the tank be less full without the {fish}
+would the water be better without the {fish}
+would you take the {fish} out
+would it fix the problem if i remove the {fish}
+how is it without the {fish}
+how much does it help if i take {number} {fish} out
+how does it look if the {fish} leave
+how many percent without the {fish}
+what do i gain if the {fish} go
+what does it do if i take the {fish} out
+what would it be like without the {fish}
+what about without the {fish}
+lets say the {fish} are gone
+imagine the {fish} are gone
+suppose i take the {fish} out
+suppose there were no {fish}
+so if the {fish} werent in there
+then without the {fish}
+giving away the {fish} would that be enough
+moving the {fish} out would that help
+imagine there were no {fish}
+pull out the {fish}
+if the {fish} were gone would things improve
+would it help to lose the {fish}
+does it make a difference if i take the {fish} out
+without the {fish} how full am i
+say i give up the {fish}, then what
+tank without {fish}, better?
+is it fine to just take the {fish} out
+suppose the {fish} move out
+how does it look without the {snail}
+[after who-goes] and if i really give those away
+[after overstocked] what if the {fish} leave
+do things get better without the {fish}
+would the others relax if the {fish} left
+what does it do to my numbers if the {fish} are out
+could i do without the {fish}
+if i sold the {fish} would there be room again
+minus the {fish}, how does it look
+i might give the {fish} to a friend, would that help
+take out {number} {fish}
+
+== rehome
+# Fish have to leave because there are too many or nobody wants them: a shop, a club, selling. Letting them go in a river or pond is release.
+[after overstocked] where can i take him
+[after overstocked] where can i take them
+[after overstocked] who will take them
+[after overstocked] can i give them away
+[after overstocked] can i sell them
+[after overstocked] will a shop take them
+do pet shops take fish back
+can i give my fish away
+where can i rehome my fish
+i dont want my fish anymore
+how do i get rid of my fish
+will petsmart take my fish
+can i return a fish to the shop
+where can i give my fish away
+where can i give fish away
+where can i take my fish
+where can i take fish i dont want
+where can i sell my fish
+where can i sell guppies
+where can i get rid of fish
+where can i bring my fish back
+where do i take unwanted fish
+where do i put the fish i cant keep
+where can my fish go if i cant keep them
+who takes fish
+who will take my fish
+who will take unwanted fish
+who wants my fish
+who buys guppies
+does anyone take old fish
+does anybody want free fish
+does the pet shop take fish
+does petco take fish back
+does pets at home take fish back
+does an aquarium shop buy my fish
+do fish shops buy fish
+do fish shops take fish from people
+do stores accept fish
+do pet stores take guppies
+do zoos take fish
+do public aquariums take fish
+do aquarium clubs take fish
+do schools take fish
+can i give fish back to the shop
+can i give fish to a pet shop
+can i bring fish back to the store
+can i take fish back to the shop
+can i return my betta
+can i sell my fish
+can i sell my shrimp
+can i sell baby guppies
+can i sell fish on ebay
+can i put my fish on facebook marketplace
+can i give my fish to a friend
+can i give away my fish for free
+can i donate my fish
+can i donate fish to a school
+can i post fish to someone
+is there somewhere that takes fish
+is there a rescue for fish
+is there a shelter for fish
+is there a club that takes fish
+will a pet store take my goldfish
+will the store take them back
+will the shop buy my babies
+will anyone take a goldfish
+will someone take my shrimp
+how can i give my fish away
+how can i sell my fish
+how do i rehome fish
+how do i rehome a goldfish
+how do i find a new home for my fish
+how do i find someone for my fish
+how do i sell fish online
+how much can i sell guppies for
+giving away fish
+giving fish away
+selling fish
+selling my baby fish
+rehoming fish
+rehoming my goldfish
+new home for my fish
+need to rehome my fish
+need to find a new home for my betta
+i need to get rid of my fish
+i cant keep my fish anymore
+i cant look after my fish any more
+i have to give up my fish
+i have to give up the tank what about the fish
+im moving abroad where do my fish go
+im giving up fishkeeping who takes the fish
+i want to give up my aquarium
+i want to stop with aquarium where to give fish
+i dont want fish anymore what do i do
+my son lost interest what do i do with the fish
+nobody wants to look after the fish anymore
+too many guppies where can i take them
+too many babies who will take them
+too many shrimp can i sell some
+too many fish what do i do with them
+what do i do with all the baby guppies
+what do i do with fish i dont want
+what do i do with the extra fish
+what do i do with spare fish
+what can i do with fish i cant keep
+what do people do with fish they dont want
+got more fish than i need where can they go
+we inherited fish and dont want them
+inherited a tank from grandad but cant keep the fish
+[after overstocked] where do they go
+[after overstocked] where do i bring them
+[after overstocked] what do i do with the ones i cant keep
+[after overstocked] what do i do with them
+[after who-goes] where can they go
+[after who-goes] where do i take them
+[after who-goes] who takes them
+[after who-goes] and where to
+[after outgrown] will a shop take him
+[after outgrown] where can i give him away
+[after babies] who will take them all
+[after babies] can i sell them
+[after stop-breeding] where can i give them away
+[after release] where can i take them then
+[after release] what else can i do with them
+[after release] then what do i do with them
+[after rehome] do i get money for them
+[after rehome] and if they say no
+hey we cant keep our fish any more does anyone take them
+my son is moving out and nobody wants the aquarium where do the fish go
+um i have like 40 baby guppies and no space where can they go
+we have to give up our tank what happens with the fish
+we are moving to a small flat and cant take the fish who takes them
+the guppies keep having babies and i need people to take them
+i have more shrimp than i can keep can i sell or give them away
+i have a goldfish i dont want what can i do with it
+i want to find a good home for my fish
+i want to give my fish to somebody
+i want to get rid of a few fish where do i bring them
+i need somebody who takes my pleco
+im looking for a new owner for my fish
+is there anyone who takes in fish
+is it possible to give fish back to the store
+is it allowed to give fish to a shop
+do shops take back fish they sold
+do garden centres take goldfish
+do people buy used fish
+do breeders take fish
+would a shop pay for my fish
+would a pet shop take my babies
+would a school want my fish
+could a shop take my goldfish
+could i bring my fish to the zoo
+could i put an ad online for my fish
+where can i drop off fish
+where can i leave my fish for good
+where can i hand in a goldfish
+where can i advertise my fish
+where can my extra guppies go
+where could i give my surplus fish
+where would somebody take my old fish
+where to put too many fish
+who can i give my shrimp to
+who can i give my fish to
+who accepts goldfish
+who adopts fish
+who buys baby fish
+fish adoption
+fish to give away
+fish free to a good home
+free fish to a good home where do i post that
+give away guppies
+give fish back to pet shop
+return fish to the store
+unwanted fish
+unwanted goldfish what to do
+surplus fish
+sell shrimp online
+how do i get rid of extra guppies in a nice way
+how do i advertise fish
+can i bring my {fish} back to the pet store
+are there fish rescues
+i cant look after my fish any longer who takes them
+do shops pay for fish i bring in
+i have to give up my tank who takes the fish
+who takes unwanted fish
+nobody wants my babies
+will the pet shop take them back
+i have 60 guppies too many, where do they go
+need to give up my fish because im moving abroad
+im done with the hobby, what happens to the fish
+can i sell the young ones
+how do people get rid of surplus {fish}
+free to a good home, where do i post that
+swap meets, clubs, how does that work
+wanna get rid of my {fish} responsibly
+are there people who collect fish
+[after overstocked] where can the extra ones go
+[after who-goes] and where do i bring it
+[after stop-breeding] what do i do with the ones i have
+[toxic] could the shop look after them for now
+[after outgrown] who takes him
+[after babies] what do i do with so many
+[after fighting] can i give him back
+[toxic] can the shop take my fish until the water is right
+[toxic] give them to a friend until the tank is safe
+[toxic] should i bring them back to the shop
+i want to give all my fish away
+too many babies and no place to put them
+got to get rid of some fish, how do people do that
+anybody want free guppies
+shop refuses my fish, now what
+how do i find a good home for him
+i have to give up my tank, what about the animals
+is there someone who takes old goldfish
+cant keep them any longer
+do pet shops buy fish from private people
+fish needs new owner
+we are moving far away and cant take the fish
+drop them off at an animal shelter?
+want to pass on my {shrimp}
+i want to give up the hobby
+im done with the tank, whats next for the animals
+no fun any more, want to get rid of the whole tank
+does the shop take fish back
+can i bring them back to the shop
+take them back to the store for a while?
+im thinking of quitting fishkeeping
+can the shop take them back for a while
+should the shop have them back
+[toxic] should i take them back to the shop for now
+[toxic] could the shop keep them until the water is ok
+would the shop take my {fish} back
+
+== outgrown
+# A fish has grown or will grow too big for the tank, also whether fish stay small in a small tank.
+[after add-these] a small one
+[after add-these] just a small one
+[after add-these] what if its a small one
+[after add-these] what about a small one
+[after add-these] but its only small
+[after add-these] but they are tiny
+[after add-these] its only a baby
+[after add-these] what if i get a baby one
+[after add-these] they are only babies
+my fish is getting too big for the tank
+my pleco is getting huge
+fish has outgrown the tank what do i do
+my fish got too big
+what do i do with a fish thats too big
+pleco too big for my tank
+where can i take a big fish
+who will take my pleco
+my fish is too big for the tank
+my fish is too big now
+my fish got really big
+my fish outgrew the tank
+my fish has outgrown his tank
+my fish is growing out of the tank
+my fish keeps growing and growing
+my goldfish is getting massive
+my goldfish got too big for his tank
+my goldfish outgrew his bowl
+my pleco is enormous now
+my pleco has outgrown my tank
+my angelfish are getting too big
+my {fish} is getting too big
+my {fish} is too big now what
+my {fish} has got huge what do i do
+my {fish} barely fits in the tank anymore
+my {fish} grew way more than i thought
+my {fish} doubled in size he cant turn round
+he is getting too big
+he got too big for it
+he is too big for my tank now
+he keeps growing what do i do
+hes huge now and the tank is small
+hes grown so much he cant turn around
+hes outgrown it
+theyve all got too big
+they are getting too big for the tank
+they are too large for it already
+the shop never said he would get this big
+nobody told me he would get so big
+they told me it stays small but its giant now
+the fish i bought as a baby is now huge
+what happens when a fish gets too big for the tank
+what happens when he gets too big
+what happens if my fish outgrows the tank
+what do i do when he outgrows the tank
+what do i do if they get too big
+what if he gets too big
+what if they grow too big
+what if my fish gets bigger than the tank
+what if my pleco gets too big
+when he gets too big what then
+when will my fish be too big for this tank
+when will they outgrow the tank
+how long until he is too big for the tank
+how long can a baby {fish} stay in a small tank
+how long can a small {fish} stay in here before it outgrows it
+will my fish outgrow the tank
+will he outgrow the tank
+will my {fish} outgrow this tank
+will my {fish} get too big for here
+will they get too big for my tank
+will my fish stay small
+will my goldfish stay small in a small tank
+will he stay small if the tank is small
+will he stop growing when the tank is full
+do fish grow to the size of the tank
+do fish only grow as big as their tank
+do fish stay small in a small tank
+do fish stop growing in a small tank
+do goldfish grow to fit the tank
+do goldfish stay small in a bowl
+does a small tank keep fish small
+does a small tank stunt fish
+does the tank size limit how big fish get
+is it true fish grow to the size of their tank
+is it true that goldfish only grow as big as the bowl
+is a fish stunted if the tank is small
+is stunting bad for a fish
+is he going to be too big for this tank
+can i keep a {fish} while its small
+can i keep it in a small tank while its a baby
+can i keep a baby pleco in a small tank for now
+can i keep him here until he gets bigger
+can i buy a small one and move him later
+can i start with a baby {fish} in a small tank
+could i keep him small by feeding less
+i only keep him in there until he is bigger
+i will get a bigger tank when he grows
+ill upgrade when theyre bigger is that ok
+its only small now does it matter
+its still a baby so it fits right
+if i buy a small {fish} will it stay small
+if i get a tiny one its fine isnt it
+fish too big
+fish too big for tank help
+fish too large for aquarium what to do
+fish grow too much for my tank
+giant goldfish small tank
+big pleco small tank
+pleco is 30 cm now
+huge fish tiny tank what now
+[after adult-size] thats too big for my tank
+[after adult-size] what if he gets too big for mine
+[after adult-size] but will he stay smaller in my tank
+[after adult-size] will he stay small if my tank is small
+[after adult-size] so what do i do when hes that big
+[after tank-size-for] but he is still small
+[after tank-size-for] even when its young
+[after tank-size-for] cant he stay until he is grown
+[after tank-big-enough] but hes still small
+[after tank-big-enough] hes only a baby though
+[after tank-big-enough] and when he grows
+[after tank-big-enough] what about when they are bigger
+[after add-these] but the one in the shop is small
+[after add-these] i would move it when it gets big
+[after add-these] only until it gets bigger
+hey my goldfish was tiny when i got him and now hes too big for the tank
+my sons pleco was 5 cm and is now a monster what do we do
+um the shop said it only grows to the size of the tank is that true
+we bought a cute little fish and now he fills the tank
+he was so small in the shop and now look at him hes too large for my tank
+he hits the glass when he turns because he got so big
+his tail touches both sides when he turns hes grown so much
+the {fish} grew so fast i dont have a tank for him anymore
+the {fish} is almost as long as the tank is wide
+i didnt know they get this big and now i dont have the space
+i cant buy a bigger tank and he keeps growing
+i cant get a bigger tank and my fish is too big what now
+i bought a small one because my tank is small it wont grow will it
+is my {fish} going to outgrow the tank
+is it ok to keep him while hes still young
+is it ok to have a baby {fish} in here for a year
+is it a myth that fish grow to the tank size
+is it true he stays small if i keep him in a small tank
+will a goldfish grow less in a smaller tank
+will the tank limit how big he gets
+will he stop at the size of the tank
+will it get too big for my tank one day
+will my little {fish} still fit in when its grown
+when they grow up will they still fit
+when does a goldfish get too big for a small tank
+when does he need a bigger tank because of growing
+what now my fish doesnt fit in the tank anymore
+what do people do with fish that got too big
+what do i do with a huge pleco
+what do i do with my giant goldfish
+who takes a fish that is too big
+where do big plecos go when they outgrow the tank
+does a fish stop growing if the tank is too small
+does a bowl keep goldfish small
+do fish stay little in little tanks
+do they really adjust to the tank size
+fish grows to tank size myth
+fish wont fit anymore
+fish doesnt fit in the tank anymore
+fish grew too large
+grown too big
+grew too big
+too big for his tank now
+oversized fish in my tank
+upgrade needed because he grew
+he is getting bigger and bigger what now
+they grow and grow and the tank stays the same
+i will get a bigger tank later is that all right
+he was tiny when i bought him and now hes a monster
+hes nearly as long as the tank is deep
+do fish adapt to the size of the tank
+i heard they only grow as big as the tank lets them
+will he stop once hes too big
+bumping his nose because hes so long now
+my {fish} doubled in size, uh oh
+does a small tank keep them small
+is stunting a real thing
+what if he outgrows it
+soon he wont be able to turn around
+the baby fish i got is huge now
+can i keep him till hes too large
+[after adult-size] he wont fit then, what do i do
+[after adult-size] cant he just stay little in my tank
+he used to fit in my hand and now look at him
+hes as long as my foot
+shop never told me hed get this big
+does his growth stop if the tank is small
+theyll never get big in my little tank, right
+hes outgrowing his home
+what do people do with a fish thats too big
+hes scraping the walls on both sides
+my little plec is now a giant
+is it ok till hes bigger
+they have grown so much do they need a bigger tank
+he has got huge can i keep him in this tank
+she got really big is the tank still ok
+hes twice the size now can he stay here
+my fish got too big for this
+they are getting big, new tank time?
+my goldfish have doubled in size do i have to get a bigger one
+is he too big for it now
+she barely fits anymore
+
+== filter-for-more
+# Can a bigger filter or more water changes make room for more fish.
+can i keep them if i do more water changes
+can i have more fish if i change more water
+can i overstock if i do more water changes
+will more water changes make up for too many fish
+can i keep them all if i have a bigger filter
+can i overstock with a big filter
+can i have more fish with a stronger filter
+would a second filter help with too many fish
+can a bigger filter make up for too many fish
+can i have more fish with a bigger filter
+if i get a bigger filter can i have more fish
+if i buy a stronger filter can i keep all of them
+if i put in a second filter could i add more
+if i clean more often can i have more fish
+if i change the water twice a week can i have more
+if i change water every day can i keep them all
+if i do lots of water changes is overstocking ok
+if my filter is really strong can i overstock
+if the filter is made for 200 litres can i have more fish
+would a bigger filter let me have more fish
+would a better filter let me add more
+would a stronger filter mean more fish
+would more filtration help with too many fish
+would more water changes let me have more fish
+would extra water changes be enough for this many
+would two filters be enough for this many fish
+will a bigger filter fix it if i have too many
+will a second filter let me keep more fish
+will a canister filter allow more fish
+does a bigger filter mean more fish
+does a big filter make up for overstocking
+does more filtering mean i can have more fish
+does a stronger filter allow more fish
+does an oversized filter help with stocking
+does changing more water make room for more fish
+does cleaning more often help when its overstocked
+does an air pump let me keep more fish
+does more oxygen mean more fish
+do more plants let me have more fish
+do extra filters let you keep more fish
+do i just need a better filter for all these fish
+is a bigger filter enough for this many fish
+is a better filter the answer to too many fish
+is it ok to have too many fish with a good filter
+is it ok to overstock if the filter is big
+is overstocking ok with weekly water changes
+is overstocking fine if i change water often
+is two filters the solution for a full tank
+can i just clean it more instead of giving fish away
+can i just do more water changes instead of fewer fish
+can i just change more water and keep all of them
+can i just get a stronger filter and keep them all
+can i just add another filter
+can i keep more fish if i add a filter
+can i keep more fish if i clean a lot
+can i keep this many fish if i change water every other day
+can i keep them all with two filters
+can i put more fish in when i have a second filter
+can i put more fish in with an external filter
+can more filtration make up for a small tank
+can more water changes make up for a small tank
+can water changes replace a bigger tank
+can a filter replace a bigger tank
+can you overstock with good filtration
+could i add more fish with a better filter
+could i have double the fish with double the filter
+how many more fish can i have with a bigger filter
+how many fish can i add if i upgrade the filter
+how much filter do i need to overstock
+how do people overstock with big filters
+how do people have so many fish is it the filter
+my filter is rated for 300 litres so can i have more fish
+my filter is much bigger than needed does that give me more room for fish
+i have a really strong filter so can i put more fish in
+i have a huge filter can i ignore the limit
+i do 50 percent weekly can i have more fish
+i change half the water every week does that let me keep more
+i dont want to give fish away can i add a filter instead
+i want to keep all of them can i do more water changes
+i want more fish should i buy a bigger filter
+bigger filter more fish
+bigger filter = more fish?
+more water change more fish possible
+stronger filter so more fishes ok?
+overstocked but good filter
+overstocked but i change a lot of water
+overfiltering to have more fish
+extra filter for extra fish
+[after overstocked] can i just change more water
+[after overstocked] can i just get a bigger filter
+[after overstocked] what if i get a bigger filter
+[after overstocked] what if i clean more often
+[after overstocked] what if i do more water changes
+[after overstocked] would a second filter help
+[after overstocked] would more water changes help
+[after overstocked] but my filter is really strong
+[after overstocked] but i change water twice a week
+[after overstocked] even with a big filter
+[after room-for-more] and with a bigger filter
+[after room-for-more] and if i buy a better filter
+[after room-for-more] what if i change more water
+[after how-many-of] and with a stronger filter
+[after how-many-of] what if i have a big filter
+[after add-these] what if i upgrade the filter
+[after add-these] and with more water changes
+[after tank-big-enough] what if i change water more often
+hey if i buy a really good filter can i have more fish than normal
+my dad says with a stronger filter you can have as many fish as you want
+um i do two water changes a week so more fish are ok right
+i dont mind changing water every day can i then keep more fish
+i read you can overstock if you overfilter is it true
+i would rather clean more than give fish away does it work
+i have two filters running so more fish are fine arent they
+the filter is for a tank twice as big so i can have twice the fish
+the shop said a better filter lets me add more fish
+if i double the filter can i double the fish
+if i upgrade the filter how many more fish
+if the water is always clean can i have more fish
+if the nitrate stays low can i keep more fish
+if i vacuum every week can i keep them all
+is the number of fish only about the filter
+is it only the filter that limits the fish
+is more filter the same as more space
+is a big filter as good as a big tank
+is it enough to change more water when there are too many fish
+does the limit go up with a better filter
+does a stronger filter give me more room
+does a second filter make space for more fish
+does it help to change water more often when its too full
+does frequent cleaning allow more fish
+do water changes make up for a small tank
+do two filters mean twice the fish
+do i get more capacity with a bigger filter
+do i have more room for fish with an external filter
+can good filtration replace space
+can good care make up for too many fish
+can i compensate too many fish with water changes
+can i compensate with a bigger filter
+can i have too many fish if i clean every day
+can i keep more fish by changing more water
+can i add fish if i add a filter
+can the filter make up for the small tank
+could a stronger filter solve the overstocking
+could more cleaning solve it if there are too many fish
+would a sponge filter extra let me have more fish
+would an extra filter let me keep them all
+what filter do i need to have more fish
+what if i change half the water twice a week can they all stay
+how much water do i change if i have too many fish and want to keep them
+more filter more fish
+more water changes instead of fewer fish
+strong filter many fish
+does a stronger filter make up for a small tank
+would a second filter let me have more fish
+my filter is made for a much bigger tank can i have more fish
+i do massive water changes so i can keep more, right
+stronger filter means more fish?
+if i clean every day can they all stay
+with weekly 50 percent changes am i ok with this many
+second filter so i dont have to give any away
+does a big canister make up for a small tank
+can good filtration beat overcrowding
+i could just change water more often instead of a bigger tank
+would an extra filter let me get more
+doing extra water changes to keep the goldfish, does that count
+[after overstocked] and if i upgrade the filter
+[after overstocked] what if i change more water instead
+can they stay if i change half the water each week
+i change lots of water, so its ok to have this many, right
+if i do a big water change every few days can i keep them all
+more pumps more fish, is that how it works
+im on top of my water changes, does that let me keep them all
+could i cheat with a bigger filter
+its overstocked but i clean a lot, fine?
+two filters so its ok to have more, no?
+if the water stays clean the number doesnt matter, right
+oversized filter for extra fish
+can i just get a bigger filter
+can i keep them all if i change half the water weekly
+would more water changes make up for too many fish
+i change half every week, can they all stay
+bigger water changes so i can keep more fish
+
+== messiest
+# Which of my animals makes the most waste.
+who poos the most
+which of my fish is the dirtiest
+which one makes all the mess
+which fish makes the most mess
+which fish makes the most waste
+which fish makes the most poop
+which fish poos the most
+which fish is the messiest
+which fish is the dirtiest
+which fish pollutes the water most
+which fish puts the most load on the tank
+which of my fish makes the most waste
+which of my fish makes the most dirt
+which of my fish poos the most
+which of my animals is the messiest
+which of my animals makes the most work
+which of them makes the most waste
+which of them is the messiest
+which of them causes the most dirt
+which of them eats and poos the most
+which one is the messiest
+which one is the worst for the water
+which one makes the water dirty
+which one poops the most
+which one produces the most ammonia
+which one produces the most waste
+which one has the highest bioload
+which ones are messy
+which ones produce most waste in my tank
+which animal makes the most mess in here
+which animal is the dirtiest
+which animal has the biggest bioload
+which species has the biggest bioload in my tank
+which kind makes the most dirt
+who is the messiest
+who is the messiest one in there
+who is the dirty one
+who is the biggest polluter
+who makes the most mess
+who makes the most waste in my tank
+who makes all that poo
+who makes all the mess in here
+who makes the water so dirty
+who poops the most
+who poops so much
+who is making all this dirt
+who is pooping everywhere
+who loads the filter the most
+who causes the most waste
+who is responsible for all the poo
+who is responsible for the dirt
+whos the messiest eater
+whos the biggest pooper
+whats my messiest fish
+whats the dirtiest animal i have
+whats causing most of the waste is it one of the fish
+what fish poops the most
+what fish makes the biggest mess
+what fish do i have that is messy
+what animal in my tank makes the most waste
+messiest fish in my tank
+messiest fish
+messy fish in my tank which
+dirtiest fish
+biggest polluter in my tank
+biggest bioload
+most poop which fish
+most waste who
+are my {fish} the messy ones
+are the {fish} making all the mess
+is it the {fish} that makes the most mess
+is it the {fish} or the {fish} that makes so much poo
+is the pleco making all that poo
+do the {fish} make more mess than the {fish}
+do the {fish} poo more than the others
+does one of my fish make more waste than the others
+does the big one make the most mess
+so much poo in there which fish is it
+there is so much poop who does that
+the tank is always dirty which fish is it
+my tank gets dirty fast which one is to blame
+one of them makes so much mess which one
+somebody in there is a real pig who is it
+i want to know which fish dirties the water the most
+rank my fish by mess
+order my fish by how much waste they make
+[after overstocked] which one makes the most waste
+[after overstocked] who is making the most mess
+[after overstocked] which takes up the most room
+[after why-high] which fish makes the most of it
+[after why-high] which of my fish makes the most ammonia
+[after water-change] which fish makes the most dirt
+[after substrate-clean] who makes all this
+[after messiest] and after that one
+[after messiest] and the cleanest one
+hey which one of my fish is making the tank so dirty
+my tank is always full of poo and i want to know who does it
+um who is the one that poops so much in there
+the kids want to know which fish poos the most
+i clean and two days later its full of poo again which fish is that
+i think one of my fish makes way more dirt than the rest which is it
+is my pleco the dirty one
+is my pleco the messiest of them
+is one of them dirtier than the others
+is there one that makes extra much waste
+who is the dirtiest fish in my tank
+who is the pig in my tank
+who is the worst for my water quality
+who produces the most waste
+who produces the most poop in my tank
+who makes the most work
+who messes up my tank
+who needs the most filter
+whos making the mess
+whos pooping the most
+whose poo is that all over the sand
+what fish of mine makes the most dirt
+what makes the most waste in my tank which animal
+which animal poos most
+which animal loads the water the most
+which animal is hardest on the water
+which of them poops the most
+which of them is worst for the water
+which of my animals makes the most poo
+which of my fish pollutes the most
+which fish creates the most waste in my aquarium
+which fish does the biggest poos
+which fish eats the most and makes the most dirt
+which fish is responsible for the dirt
+which fish dirties the tank fastest
+which kind of my fish is the messiest
+which species in my tank produces the most ammonia
+which one is a messy eater
+which one of them is making all that waste
+which one uses up the most of the filter
+which one counts the most for the stocking
+the biggest waste maker in my tank
+the dirtiest one in the tank
+the messiest of my fish
+most waste per fish in my tank
+top polluter
+poop machine in my tank which one
+which one of them is the pig
+whose mess is this
+who is hardest on the water
+biggest waste producer in there
+whats loading the tank the most
+are the {fish} the dirty ones
+who puts most strain on the filter
+[after why-high] which of them causes it
+[after overstocked] which one weighs in the most
+which one do i blame for the dirt
+the tank is filthy, who is it
+who makes the most poo
+biggest eater and pooper
+does the {fish} make all that mess
+one of them ruins my water, who
+who has the biggest impact on the water
+which of my fish is the most active
+
+== upgrade
+# Would another or bigger tank, mostly with its size, do for the animals that live here. The size they need is tank-size-for.
+if i get a {number} litre tank would they all fit
+would a {number} litre tank be enough for all of them
+is a {number} litre tank big enough for this lot
+im thinking of upgrading to {number} litres is that enough
+would they be ok in a 200 litre tank
+would everyone be happy in a 400l
+if i buy a bigger one is the problem solved
+does a bigger tank solve it
+i can get a used 250 litre tank would that do for them
+will a 180l be enough for everybody
+is upgrading to 240 litres enough
+what if i move them all to a {number} litre
+if i double the tank size is it fine then
+could they all live in a {number} litre tank
+would a tank twice as big be enough
+is a 75 gallon enough for all my fish
+upgrade to a 55 gallon good enough?
+bigger tank, 300l, all sorted then?
+would my fish be fine in 500 litres
+new tank is {number} litres can they all go in
+[after overstocked] would a {number} litre tank fix it
+[after overstocked] if i get a bigger tank is it ok then
+[after overstocked] would 200 litres be enough
+[after overstocked] and in a 300l
+[after who-goes] or could i get a {number} litre tank and keep all
+[after who-goes] what if i buy a bigger tank instead
+[after tank-size-for] would {number} litres be ok
+[after tank-size-for] is {number} enough
+[after tank-big-enough] would {number} litres do
+[after tank-big-enough] what about a {number} litre one
+[after rehome] or upgrade to {number} litres
+[after outgrown] would a {number} litre one do
+what if i moved everyone into {number}00 litres
+would they all fit in a tank twice this size
+if i buy a 200 litre tank can i keep them all
+is a 250 litre tank enough for what i have
+i could get a 120 cm tank, would that do for these fish
+would a bigger tank solve it
+is 180 litres enough for all of them
+would {number}0 gallons be enough for this lot
+if the new tank is 150 cm long are they fine
+im thinking of a bigger tank, how big for these
+im getting a new tank, what size for what i have now
+do they fit in a 300 litre
+can they all come along to a 400 litre tank
+[after overstocked] what if i buy a bigger tank
+[after overstocked] how big would it have to be
+[after tank-big-enough] would 100 litres do
+[after tank-big-enough] and in a 200 litre tank
+[after who-goes] or could i just buy a bigger tank
+[after outgrown] would a tank of 300 litres do
+
+== more-same
+# Would more of the same kind stop the fighting, nipping or shyness. How many a kind needs is company.
+would more {fish} stop them nipping
+should i add more {fish} so they calm down
+do i need more of them so they stop fighting
+would a bigger group stop the fighting
+does a bigger shoal make them less aggressive
+will they chill out if there are more of them
+more barbs so they leave the others alone?
+is it true that more of them means less fighting
+get more tiger barbs to spread the aggression
+would adding a few more make them less shy
+does it help to have more of the same kind
+if i buy more of them will they stop chasing
+bigger group less bullying?
+my group is small, would more help with the nipping
+would they be braver with more of them
+[after fighting] would more of them help
+[after fighting] do i just need more of them
+[after fighting] would a bigger group help
+[after fighting] should i buy more so they spread it out
+[after fighting] is my group too small
+[after fighting] what if i add more {fish}
+[after hiding] would more of them make them less shy
+[after hiding] should i get more so they feel safe
+[after aggressive] is it better with more of them
+[after sex-ratio] would more females calm him
+[after company] would more of them stop the fighting
+[after fighting] should i add more fish
+[after fighting] would more fish help
+[after fighting] should i get more of them
+[after fighting] will adding more help
+[after fighting] do i need more of them
+[after fighting] more of them maybe?
+would a bigger group behave better
+would a bigger gang of them be calmer
+do they stop nipping if there are more of them
+should i buy more of the same to calm them down
+does a larger shoal stop the bullying
+would more of them stop the chasing
+is my group too small, is that why they fight
+do they fight less in a big group
+will adding a few more of the same kind help
+would it help to have ten instead of five
+if i double the group does it get quieter
+more barbs, less nipping?
+would more cichlids spread the aggression
+[after fighting] is the group too small
+[after fighting] what if i get a few more of the same
+[after fighting] would it be calmer with more of them
+[after aggressive] are they nicer in a bigger group
+[after company] would more of them be better

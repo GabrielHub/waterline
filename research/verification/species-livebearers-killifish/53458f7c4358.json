@@ -1,0 +1,158 @@
+{
+ "file": "species-livebearers-killifish",
+ "ids": [
+  "bluefin-notho",
+  "redfin-notho",
+  "redtail-notho",
+  "schlesers-longfin-killifish",
+  "lampeye",
+  "blue-green-lampeye",
+  "banded-lampeye",
+  "jamaican-killifish",
+  "bluefin-killifish",
+  "golden-topminnow",
+  "tanganyika-killifish"
+ ],
+ "hashes": {
+  "bluefin-notho": "e422bb1cabc8",
+  "redfin-notho": "b814b99e77af",
+  "redtail-notho": "d1cee8692a4c",
+  "schlesers-longfin-killifish": "9e4693801e61",
+  "lampeye": "95dc6a5a4553",
+  "blue-green-lampeye": "28aeb32b0d16",
+  "banded-lampeye": "6db92f5a2dfa",
+  "jamaican-killifish": "37d1ba5f2651",
+  "bluefin-killifish": "06f78c702c3c",
+  "golden-topminnow": "b57cedb79801",
+  "tanganyika-killifish": "7d2555f9ecfc"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bluefin-notho",
+  "redfin-notho",
+  "redtail-notho",
+  "schlesers-longfin-killifish",
+  "lampeye",
+  "blue-green-lampeye",
+  "banded-lampeye",
+  "jamaican-killifish",
+  "bluefin-killifish",
+  "golden-topminnow",
+  "tanganyika-killifish"
+ ],
+ "corrections": [
+  {
+   "id": "bluefin-notho",
+   "path": "origin",
+   "current": "\"Seasonal floodplain pools of the lower Pungwe and Zambezi, Mozambique\"",
+   "proposed": "\"Seasonal floodplain pools of the lower Pungwe, Zambezi and Shire, Mozambique and Malawi\"",
+   "reason": "The British Killifish Association and WildNothos also document populations in the lower Shire drainage of southern Malawi.",
+   "sourceUrl": "https://wildnothos.wixsite.com/wildnothos/rachovii",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bluefin-notho",
+   "path": "sexing",
+   "current": "\"Males have alternating pale blue and orange bars and a black tail edge. Females are plain beige and smaller.\"",
+   "proposed": "\"Males have alternating pale blue and orange bars and a black tail edge. Females are smaller and grey-brown with silvery blue spots on the flanks.\"",
+   "reason": "Reflective spots on the female's flank scales are a documented diagnostic feature of this species.",
+   "sourceUrl": "https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=710&genusname=Nothobranchius&speciesname=rachovii",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "redfin-notho",
+   "path": "sexing",
+   "current": "\"Males are blue-green with red unpaired fins. Females are brownish and unmarked.\"",
+   "proposed": "\"Males have a red tail and a spotted green to bronze dorsal fin. Females have dark chevrons near the tail.\"",
+   "reason": "The male dorsal fin is patterned green to bronze. Females consistently show dark chevrons on the rear body, a distinguishing feature from N. cardinalis.",
+   "sourceUrl": "https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Nothobranchius&SpeciesName=cardinalis&pda=1&sps=",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "schlesers-longfin-killifish",
+   "path": "sizeCm",
+   "current": "8",
+   "proposed": "6",
+   "reason": "Zoopet gives 6 cm as normal adult length. Aquarium Glaser reports 4 to 5 cm, while It Rains Fishes gives 7.5 cm as the maximum.",
+   "sourceUrl": "https://www.zoopet.com/fiskar/fisk.php?NR=1617&SOK=1",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "blue-green-lampeye",
+   "path": "aliases.2",
+   "current": "\"Procatopus nototaenia\"",
+   "proposed": "\"Procatopus gracilis\"",
+   "reason": "FishBase recognizes P. nototaenia as a separate species. Its name was historically misapplied to P. aberrans. P. gracilis is a genuine synonym.",
+   "sourceUrl": "https://www.fishbase.se/Nomenclature/NominalSpeciesList.php?family=Procatopodidae",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-green-lampeye",
+   "path": "groupNote",
+   "current": "\"Eight or more of both sexes; males colour up only when females and rivals are present.\"",
+   "proposed": "\"Eight or more of both sexes. Males show stronger colours in the presence of females.\"",
+   "reason": "Male coloration is a normal sex characteristic. Females can intensify it, but the presence of both females and rivals is not required.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/blue-green-lampeye-",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "banded-lampeye",
+   "path": "flags",
+   "current": "[\"brackish\",\"hard-water\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"brackish\",\"hard-water\",\"shrimp-eater\",\"wild-caught\",\"jumper\"]",
+   "reason": "Species-specific husbandry guidance warns that this lampeye jumps and requires a tightly fitted cover.",
+   "sourceUrl": "https://www.zoopet.com/fiskar/fisk.php?NR=1497",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "bluefin-killifish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"needs-cover\",\"wild-caught\"]",
+   "proposed": "[\"cool-water\",\"needs-cover\",\"wild-caught\",\"jumper\",\"conspecific-aggression\"]",
+   "reason": "Species profiles recommend a secure lid and describe territorial males. A [2025 experimental study](https://onlinelibrary.wiley.com/doi/10.1002/ece3.71048) also documented males chasing and attacking both sexes.",
+   "sourceUrl": "https://aquadiction.world/species-spotlight/bluefin-killifish/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "tanganyika-killifish",
+   "path": "compatibility",
+   "current": "\"Choose calm lake companions such as Cyprichromis or Paracyprichromis. Tropheus, large Neolamprologus and other pushy cichlids stress it to death.\"",
+   "proposed": "\"Only in very large tanks consider calm companions such as Cyprichromis or Paracyprichromis. Avoid Tropheus, large Neolamprologus and other pushy cichlids.\"",
+   "reason": "Practical Fishkeeping and Maidenhead Aquatics both restrict even relatively peaceful cichlid companions to very spacious aquariums because these killifish tolerate sustained aggression poorly.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/tanganyika-killifish-lamprichthys-tanganicanus",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "schlesers-longfin-killifish",
+   "note": "Species-specific evidence for pH 5.5, hardness and sibling predation is limited. Published breeding accounts disagree about egg incubation time."
+  },
+  {
+   "id": "lampeye",
+   "note": "Large shoals are well supported, but inevitable wasting in groups of four or five is unverified. Adults generally coexist with shrimp, although newborn shrimp may be eaten."
+  },
+  {
+   "id": "blue-green-lampeye",
+   "note": "The specific recommendation for kribensis companions and the stated lifespan lack strong independent confirmation."
+  },
+  {
+   "id": "jamaican-killifish",
+   "note": "The exact captive lifespan and six-fish minimum are poorly documented for this rare species."
+  },
+  {
+   "id": "golden-topminnow",
+   "note": "I could not establish that adults reliably prey on least killifish or confirm the exact recommended sex ratio from specialist sources."
+  }
+ ]
+}

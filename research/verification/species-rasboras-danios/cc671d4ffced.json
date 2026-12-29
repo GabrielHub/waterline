@@ -1,0 +1,86 @@
+{
+ "file": "species-rasboras-danios",
+ "ids": [
+  "javanese-ricefish",
+  "daisys-ricefish",
+  "celebes-ricefish"
+ ],
+ "hashes": {
+  "javanese-ricefish": "e84ea0b13f8b",
+  "daisys-ricefish": "79164b6114ef",
+  "celebes-ricefish": "bd94b0fd172a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "javanese-ricefish",
+  "daisys-ricefish",
+  "celebes-ricefish"
+ ],
+ "corrections": [
+  {
+   "id": "javanese-ricefish",
+   "path": "flags",
+   "current": "[\"brackish\",\"hard-water\",\"hybridises\"]",
+   "proposed": "[\"brackish\",\"hard-water\",\"hybridises\",\"jumper\"]",
+   "reason": "Javanese ricefish can jump out of aquariums and need a secure cover. Tropical Fish Hobbyist also identifies jumping as a general ricefish hazard.",
+   "sourceUrl": "https://aquaticarts.com/products/javanese-ricefish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "javanese-ricefish",
+   "path": "care",
+   "current": "\"Hard, alkaline water is a must, and long-term acidity wears it down. If the source is unknown, 1 to 3 grams of marine salt per litre is a safe starting point.\"",
+   "proposed": "\"Neutral to alkaline water suits it, and some populations do best in freshwater. If the source is unknown, 1 to 3 grams of marine salt per litre is a safe starting point.\"",
+   "reason": "A controlled freshwater study found the lowest mortality and best reproductive performance at pH 6 to 7. Seriously Fish also accepts hardness down to 5 dGH. Hard, alkaline water is not an absolute requirement.",
+   "sourceUrl": "https://journals.tubitak.gov.tr/veterinary/vol41/iss4/4/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "daisys-ricefish",
+   "path": "origin",
+   "current": "\"A single known stream system on Muna Island, Southeast Sulawesi, Indonesia\"",
+   "proposed": "\"Several stream and spring systems on Muna Island, Southeast Sulawesi, Indonesia\"",
+   "reason": "Field surveys documented additional populations on Muna Island, including separate water systems at Sungai Waleale and Oe Balano.",
+   "sourceUrl": "https://jurnal-iktiologi.org/index.php/jii/article/download/35/16/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "daisys-ricefish",
+   "path": "compatibility",
+   "current": "\"Good with green neon rasboras, forktail rainbowfish, pygmy corydoras, otocinclus and adult shrimp. Other ricefish, including the similar Kendari form, will hybridise with it.\"",
+   "proposed": "\"Good with green neon rasboras, forktail rainbowfish, pygmy corydoras, otocinclus and adult shrimp. Avoid other ricefish, including the similar Kendari form, because of the risk of hybridisation.\"",
+   "reason": "Hybridisation is documented with some congeners. Seriously Fish and Fishkeeper describe crossing with the Kendari form as a risk, without establishing that it will occur.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/killifish/daisys-blue-ricefish",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "celebes-ricefish",
+   "path": "flags",
+   "current": "[\"hard-water\",\"hybridises\"]",
+   "proposed": "[\"hard-water\",\"hybridises\",\"jumper\"]",
+   "reason": "The species-specific profile identifies Celebes ricefish as good jumpers requiring a covered aquarium. Tropical Fish Hobbyist independently recommends covers for ricefish.",
+   "sourceUrl": "https://www.fischlexikon.eu/fischlexikon/fische-suchen.php?fisch_id=0000003188",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "javanese-ricefish",
+   "note": "Ricefish belong to Beloniformes. The group 'killifish' is defensible as a hobby category, but no alternative group vocabulary was supplied."
+  },
+  {
+   "id": "daisys-ricefish",
+   "note": "The same group vocabulary ambiguity applies. Ricefish are taxonomically distinct from true killifish."
+  },
+  {
+   "id": "celebes-ricefish",
+   "note": "The same group vocabulary ambiguity applies. Adult shrimp compatibility is supported, but safety for newly hatched shrimp remains uncertain."
+  }
+ ]
+}

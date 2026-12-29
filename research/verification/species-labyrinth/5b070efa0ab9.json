@@ -1,0 +1,139 @@
+{
+ "file": "species-labyrinth",
+ "ids": [
+  "betta-brownorum",
+  "betta-rutilans",
+  "betta-pugnax",
+  "betta-simplex",
+  "betta-unimaculata",
+  "betta-picta",
+  "dwarf-gourami",
+  "honey-gourami",
+  "thick-lipped-gourami",
+  "banded-gourami",
+  "pearl-gourami",
+  "three-spot-gourami"
+ ],
+ "hashes": {
+  "betta-brownorum": "90ae96c9beee",
+  "betta-rutilans": "48d026346e94",
+  "betta-pugnax": "b489b87d8b9d",
+  "betta-simplex": "dfd5cd9c92c4",
+  "betta-unimaculata": "9c00576abdbd",
+  "betta-picta": "9eacfb1a68fe",
+  "dwarf-gourami": "83c728ce8435",
+  "honey-gourami": "3c156253b2eb",
+  "thick-lipped-gourami": "1dfe8dcdd19b",
+  "banded-gourami": "66ec9bc6541c",
+  "pearl-gourami": "4aa8d0055613",
+  "three-spot-gourami": "d199fa5be1cd"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "betta-brownorum",
+  "betta-rutilans",
+  "betta-pugnax",
+  "betta-simplex",
+  "betta-unimaculata",
+  "betta-picta",
+  "dwarf-gourami",
+  "honey-gourami",
+  "thick-lipped-gourami",
+  "banded-gourami",
+  "pearl-gourami",
+  "three-spot-gourami"
+ ],
+ "corrections": [
+  {
+   "id": "betta-rutilans",
+   "path": "compatibility",
+   "current": "\"Leave the pair alone or add a few Sundadanio. It is Critically Endangered in the wild, so avoid mixing lines or species that could blur pure stock.\"",
+   "proposed": "\"Leave the pair alone or keep them with a full shoal of Sundadanio in a larger tank. It is Critically Endangered in the wild, so avoid mixing lines or species that could blur pure stock.\"",
+   "reason": "Sundadanio are timid schooling fish. Seriously Fish recommends at least 20 to 30 S. axelrodi, and Practical Fishkeeping also recommends keeping them in a shoal.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/sundadanio-axelrodi/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "betta-simplex",
+   "path": "sexing",
+   "current": "\"Males have a wide blue-green band on the anal and tail fins and shiny cheeks. Females lack both.\"",
+   "proposed": "\"Males have a wide blue-green band on the anal and tail fins and shiny cheeks. Females may have a faint anal fin band.\"",
+   "reason": "The International Betta Congress and published species descriptions document a faint or narrow anal fin band in some females.",
+   "sourceUrl": "https://smp.ibcbettas.org/species/simplex.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "dwarf-gourami",
+   "path": "scientific",
+   "current": "\"Trichogaster lalius\"",
+   "proposed": "\"Trichogaster fasciata\"",
+   "reason": "Knight et al. (2022) resolved the identity of T. fasciata as the dwarf gourami. Eschmeyer's Catalog of Fishes accepts this revision, although older usage persists in aquarium references.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35942535/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-gourami",
+   "path": "aliases.2",
+   "current": "\"Trichogaster fasciata (proposed name)\"",
+   "proposed": "\"Trichogaster lalius\"",
+   "reason": "The revised name has been adopted by taxonomic and aquarium references. Retain the former scientific name as an alias.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/anabantids/dwarf-gourami",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "banded-gourami",
+   "path": "scientific",
+   "current": "\"Trichogaster fasciata\"",
+   "proposed": "\"Trichogaster bejeus\"",
+   "reason": "The 2022 taxonomic revision assigns T. bejeus to the banded gourami formerly identified as T. fasciata. Eschmeyer's Catalog accepts the change, and FishBase acknowledges a pending correction.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35942535/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "banded-gourami",
+   "path": "aliases.1",
+   "current": "\"Trichogaster bejeus (proposed name)\"",
+   "proposed": "\"Trichogaster fasciata (former usage)\"",
+   "reason": "T. bejeus has been adopted as the scientific name. The former identification remains useful for searches and older aquarium literature.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/anabantids/indian-banded-gourami-striped-gourami",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "betta-brownorum",
+   "note": "I could not confirm documented hybridisation with B. rutilans or establish a reliable species-specific lifespan. Keeping the species separate remains prudent."
+  },
+  {
+   "id": "betta-rutilans",
+   "note": "Reliable documentation of interspecific hybridisation and captive longevity is limited."
+  },
+  {
+   "id": "betta-pugnax",
+   "note": "Pair and group keeping are supported, but the specific six-fish threshold in 120 L and upper lifespan estimate lack strong evidence."
+  },
+  {
+   "id": "betta-simplex",
+   "note": "The stated lifespan is plausible, but reliable species-specific longevity records are scarce."
+  },
+  {
+   "id": "betta-unimaculata",
+   "note": "The exact lifespan and tolerance of moderate current are less well established. Specialist guidance favours gentle filtration and sheltered areas."
+  },
+  {
+   "id": "betta-picta",
+   "note": "The stated lifespan is plausible, but reliable species-specific longevity records are scarce."
+  },
+  {
+   "id": "pearl-gourami",
+   "note": "Seriously Fish supports a 90 cm aquarium, while FishBase and Practical Fishkeeping recommend 120 cm. Evidence does not establish a definitive minimum for a trio."
+  }
+ ]
+}

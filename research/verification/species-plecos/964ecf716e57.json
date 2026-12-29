@@ -1,0 +1,205 @@
+{
+ "file": "species-plecos",
+ "ids": [
+  "blue-panaque-l239",
+  "blue-phantom-pleco-l128",
+  "green-phantom-pleco-l200",
+  "hi-fin-green-phantom-pleco-l200a",
+  "royal-pleco-l190",
+  "broken-line-royal-pleco-l191",
+  "blue-eyed-pleco",
+  "titanic-pleco",
+  "clown-pleco",
+  "flash-pleco-l204",
+  "blood-red-tiger-pleco-l306",
+  "alenquer-tiger-pleco-l397"
+ ],
+ "hashes": {
+  "blue-panaque-l239": "b093700facd3",
+  "blue-phantom-pleco-l128": "69c19f2a9855",
+  "green-phantom-pleco-l200": "e438bcfd8e70",
+  "hi-fin-green-phantom-pleco-l200a": "cc373b103099",
+  "royal-pleco-l190": "787671a9668b",
+  "broken-line-royal-pleco-l191": "5546068310ca",
+  "blue-eyed-pleco": "ffa90429317f",
+  "titanic-pleco": "4a2b6e952578",
+  "clown-pleco": "34a93d90de59",
+  "flash-pleco-l204": "24ffe0c6b7b2",
+  "blood-red-tiger-pleco-l306": "27215e2452ab",
+  "alenquer-tiger-pleco-l397": "62706f1b6125"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blue-panaque-l239",
+  "blue-phantom-pleco-l128",
+  "green-phantom-pleco-l200",
+  "hi-fin-green-phantom-pleco-l200a",
+  "royal-pleco-l190",
+  "broken-line-royal-pleco-l191",
+  "blue-eyed-pleco",
+  "titanic-pleco",
+  "clown-pleco",
+  "flash-pleco-l204",
+  "blood-red-tiger-pleco-l306",
+  "alenquer-tiger-pleco-l397"
+ ],
+ "corrections": [
+  {
+   "id": "blue-panaque-l239",
+   "path": "scientific",
+   "current": "\"Baryancistrus beggini\"",
+   "proposed": "\"Iriancistrus beggini\"",
+   "reason": "The 2026 taxonomic revision formally transferred this species to Iriancistrus.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/wMSLssgdQgFRt4TMmLWJnym/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-panaque-l239",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "ScotCat reports that this species eats aquarium plants. Broad leaves can be damaged during grazing.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/iriancistrus_beggini.htm",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-phantom-pleco-l128",
+   "path": "scientific",
+   "current": "\"Hemiancistrus sp. (L128)\"",
+   "proposed": "\"Iriancistrus sp. (L128)\"",
+   "reason": "Specialist references now place L128 in Iriancistrus following the genus revision. Its exact species remains unresolved.",
+   "sourceUrl": "https://www.scotcat.com/loricariidae/iriancistrus_sp_l128.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-phantom-pleco-l128",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Practical Fishkeeping reports that phantom plecos can uproot or eat plants. Catfish Codex specifically reports L128 chewing sword plants.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/keeping-phantom-plecs-at-home/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "green-phantom-pleco-l200",
+   "path": "scientific",
+   "current": "\"Hemiancistrus subviridis\"",
+   "proposed": "\"Iriancistrus subviridis\"",
+   "reason": "The 2026 taxonomic revision formally transferred this species to Iriancistrus.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/wMSLssgdQgFRt4TMmLWJnym/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hi-fin-green-phantom-pleco-l200a",
+   "path": "scientific",
+   "current": "\"Baryancistrus demantoides\"",
+   "proposed": "\"Iriancistrus demantoides\"",
+   "reason": "The 2026 taxonomic revision formally transferred this species to Iriancistrus.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/wMSLssgdQgFRt4TMmLWJnym/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hi-fin-green-phantom-pleco-l200a",
+   "path": "compatibility",
+   "current": "\"More quarrelsome than Hemiancistrus subviridis, the other fish sold as L200. Mid-sized characins above it are safe, while plecos of similar shape are not.\"",
+   "proposed": "\"More quarrelsome than Iriancistrus subviridis, the other fish sold as L200. Mid-sized characins above it are safe, while plecos of similar shape are not.\"",
+   "reason": "The comparison uses the former scientific name of the other L200 species.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/wMSLssgdQgFRt4TMmLWJnym/?lang=en",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hi-fin-green-phantom-pleco-l200a",
+   "path": "care",
+   "current": "\"Tell it from the other L200 by the skin joining the dorsal and adipose fins. Strong light on some of the rocks grows the film it scrapes, and vegetables fill the gap.\"",
+   "proposed": "\"Tell it from the other L200 by the broad membrane behind the dorsal fin, which stops short of the adipose fin. Strong light on some of the rocks grows the film it scrapes, and vegetables fill the gap.\"",
+   "reason": "The revised species diagnosis explicitly describes the membrane as attaching to the back before reaching the adipose fin, contrary to older aquarium guides.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/wMSLssgdQgFRt4TMmLWJnym/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "royal-pleco-l190",
+   "path": "aliases.1",
+   "current": "\"L330\"",
+   "proposed": "\"Panaque nigrolineatus nigrolineatus\"",
+   "reason": "L330 identifies the distinct watermelon pleco subspecies Panaque nigrolineatus laurafabianae. L190 identifies the nominate subspecies.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/panaque-from-colombia-l190-l191-l330/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-eyed-pleco",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "AMAZONAS published a successful aquarium breeding report by Hans-Georg Evers and Jeffrey Christian in 2019. The spawning occurred in September 2018.",
+   "sourceUrl": "https://www.suedamerikafans.de/en/amazonas-mai-juni-2019-wels-presseschau/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "titanic-pleco",
+   "path": "groupNote",
+   "current": "\"One only. No home tank gives two adults enough room.\"",
+   "proposed": "\"Keep one unless you have an exceptionally large tank with separate retreats for each fish.\"",
+   "reason": "The specialist catfish database describes both individual and small-group maintenance as possible. The absolute prohibition is unsupported.",
+   "sourceUrl": "https://www.suedamerikafans.de/wels-datenbank/welsart/?art=294",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "clown-pleco",
+   "path": "care",
+   "current": "\"It eats wood, not algae, so a tank without driftwood will slowly starve it. Expect to see it mostly at night, and expect fine sawdust on the sand.\"",
+   "proposed": "\"It eats wood and some algae, so provide plenty of driftwood and supplement its diet. Expect to see it mostly at night, and expect fine sawdust on the sand.\"",
+   "reason": "Aquarium Co-Op identifies clown plecos as consumers of both algae and wood. The categorical exclusion of algae is incorrect.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/cherry-shrimp-tankmates",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blood-red-tiger-pleco-l306",
+   "path": "origin",
+   "current": "\"Takutu and upper Essequibo drainage, Brazil and Guyana\"",
+   "proposed": "\"Takutu and Rio Branco drainage, Brazil and Guyana\"",
+   "reason": "The original species description documents the Takutu and Rio Branco. It explicitly identifies occurrence in the Essequibo as unconfirmed despite extensive collecting.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/vTtkXyNvHBWfScH9Wvq9Ytk/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "royal-pleco-l190",
+   "note": "Captive spawning claims exist, but I could not verify a documented successful breeding specifically for L190."
+  },
+  {
+   "id": "broken-line-royal-pleco-l191",
+   "note": "The 25-year lifespan and consistent age-related breakup of the stripes lack strong species-specific evidence."
+  },
+  {
+   "id": "blue-eyed-pleco",
+   "note": "Published adult lengths vary substantially. The stated 38 cm is plausible, but the 25-year lifespan is poorly documented."
+  },
+  {
+   "id": "titanic-pleco",
+   "note": "I could not verify the 30-year lifespan from a species-specific longevity record."
+  },
+  {
+   "id": "hi-fin-green-phantom-pleco-l200a",
+   "note": "Reliable species-specific longevity data are scarce for the proposed 8 to 15 years."
+  },
+  {
+   "id": "blood-red-tiger-pleco-l306",
+   "note": "The stated hardness ceiling and lifespan have limited species-specific documentation."
+  }
+ ]
+}

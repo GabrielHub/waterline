@@ -1,0 +1,255 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "upside-down-catfish",
+  "false-upside-down-catfish",
+  "featherfin-catfish",
+  "decorated-catfish",
+  "brichards-catfish",
+  "cuckoo-catfish",
+  "dwarf-cuckoo-catfish",
+  "synodontis-petricola",
+  "dwarf-petricola-catfish",
+  "granulosus-catfish",
+  "synodontis-waterloti",
+  "marbled-catfish"
+ ],
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "upside-down-catfish",
+  "false-upside-down-catfish",
+  "featherfin-catfish",
+  "decorated-catfish",
+  "brichards-catfish",
+  "cuckoo-catfish",
+  "dwarf-cuckoo-catfish",
+  "synodontis-petricola",
+  "dwarf-petricola-catfish",
+  "granulosus-catfish",
+  "synodontis-waterloti",
+  "marbled-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "featherfin-catfish",
+   "path": "care",
+   "current": "\"Shop fish of 4 to 6 cm look like a community species but reach over 20 cm. Provide one pipe or wood cave per catfish and feed after lights out so it does not raid sleeping tankmates.\"",
+   "proposed": "\"Shop fish of 4 to 6 cm look like a community species but reach over 20 cm. Provide one pipe or wood cave per catfish and feed after lights out. Keep small fish out of the tank.\"",
+   "reason": "Feeding after dark does not reliably prevent predation. Small tankmates remain at risk.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/featherfin-catfish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "decorated-catfish",
+   "path": "origin",
+   "current": "\"Congo River basin and coastal Cameroon\"",
+   "proposed": "\"Congo River basin, including the Dja River in Cameroon\"",
+   "reason": "FishBase locates the Cameroon population in the Dja, part of the Congo basin. Coastal Cameroon is outside the documented range.",
+   "sourceUrl": "https://fishbase.se/country/CountrySpeciesSummary.php?c_code=120&genusname=Synodontis&speciesname=decorus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "decorated-catfish",
+   "path": "care",
+   "current": "\"It bloats easily, so soak dry food, use sinking types only and skip a day each week. Many farmed fish sold under this name are hybrids; clean black stripes across the tail are the sign of a true decorus.\"",
+   "proposed": "\"It can bloat, so avoid overfeeding and limit dry food. Many farmed fish sold under this name are hybrids. Black tail stripes alone cannot confirm a true decorus.\"",
+   "reason": "Tail markings alone cannot establish hybrid status. Specialist guidance also recommends limiting dry food and avoiding overfeeding.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/hybrid-synos-and-how-to-avoid-them",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "brichards-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"high-oxygen\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"high-oxygen\"]",
+   "reason": "This species is unusually diurnal for a Synodontis when maintained in suitable flowing water.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-brichardi/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "brichards-catfish",
+   "path": "groupNote",
+   "current": "\"One is fine. A few can live together if there are more caves than fish and strong current throughout.\"",
+   "proposed": "\"One is fine. A few can live together with plenty of caves, strong current and sheltered areas of slower flow.\"",
+   "reason": "The fish naturally moves between strong and weak currents. Requiring strong current throughout removes resting areas.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-brichardi/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cuckoo-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"snail-eater\",\"shrimp-eater\",\"predator\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"snail-eater\",\"shrimp-eater\",\"predator\",\"venomous\"]",
+   "reason": "Experimental assays confirmed toxic compounds associated with the fin spines. Spine punctures warrant a handling warning.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2010.01149.x",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "dwarf-cuckoo-catfish",
+   "path": "scientific",
+   "current": "\"Synodontis grandiops\"",
+   "proposed": "\"Synodontis multipunctatus\"",
+   "reason": "The 2024 morphological and genetic revision places S. grandiops in synonymy with S. multipunctatus. This duplicates the cuckoo-catfish species record.",
+   "sourceUrl": "https://doi.org/10.1093/zoolinnean/zlae130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-cuckoo-catfish",
+   "path": "minTankLengthCm",
+   "current": "100",
+   "proposed": "120",
+   "reason": "Specialist guidance recommends at least 120 cm even for fish sold as grandiops. The accepted species also has a 120 cm minimum for a group.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-multipunctatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-cuckoo-catfish",
+   "path": "groupNote",
+   "current": "\"Treat it like the larger cuckoo catfish and buy at least 4 so chasing is spread out.\"",
+   "proposed": "\"Keep at least 4 together. Single fish are often very secretive.\"",
+   "reason": "The supposed larger and smaller cuckoo catfish are the same species. The four-fish minimum remains reasonable.",
+   "sourceUrl": "https://doi.org/10.1093/zoolinnean/zlae130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-cuckoo-catfish",
+   "path": "care",
+   "current": "\"It was only separated from Synodontis multipunctatus in 2006, so shop labels are unreliable. Look for an unusually large eye and an adult size of 11 to 12 cm. Hard, alkaline, well-aerated water is not optional.\"",
+   "proposed": "\"Fish sold as Synodontis grandiops are now classed as Synodontis multipunctatus. Eye size varies and does not identify a dwarf species. Provide hard, alkaline, well-aerated water.\"",
+   "reason": "The 2024 revision examined 136 specimens and found that relative eye size could not separate the supposed species.",
+   "sourceUrl": "https://doi.org/10.1093/zoolinnean/zlae130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-cuckoo-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"snail-eater\",\"shrimp-eater\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"snail-eater\",\"shrimp-eater\",\"venomous\"]",
+   "reason": "Fin-spine histology included specimens identified as grandiops. Toxicity was demonstrated experimentally in the accepted species, S. multipunctatus.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2010.01149.x",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "synodontis-petricola",
+   "path": "origin",
+   "current": "\"Rocky northern shores of Lake Tanganyika\"",
+   "proposed": "\"Rocky shores of northern and southern Lake Tanganyika\"",
+   "reason": "The revised species occurs in both lake basins, including southern populations previously assigned to S. lucipinnis.",
+   "sourceUrl": "https://doi.org/10.1093/zoolinnean/zlae130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "synodontis-petricola",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"shrimp-eater\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"shrimp-eater\",\"venomous\"]",
+   "reason": "Experimental assays demonstrated toxicity of fin-spine extracts from S. petricola. Spine punctures warrant a handling warning.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2010.01149.x",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "dwarf-petricola-catfish",
+   "path": "scientific",
+   "current": "\"Synodontis lucipinnis\"",
+   "proposed": "\"Synodontis petricola\"",
+   "reason": "The 2024 revision found no consistent genetic or morphological separation and placed S. lucipinnis in synonymy with S. petricola. This duplicates the synodontis-petricola species record.",
+   "sourceUrl": "https://doi.org/10.1093/zoolinnean/zlae130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-petricola-catfish",
+   "path": "origin",
+   "current": "\"Rocky coast of southern Lake Tanganyika, Zambia\"",
+   "proposed": "\"Rocky shores of northern and southern Lake Tanganyika\"",
+   "reason": "The light-finned form formerly called lucipinnis occurs in both the northern and southern lake basins.",
+   "sourceUrl": "https://doi.org/10.1093/zoolinnean/zlae130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-petricola-catfish",
+   "path": "care",
+   "current": "\"Most fish sold as petricola are actually this species; bright windows at the base of the lower fins identify it. Hard water suits it best, though settled captive stock copes with neutral pH.\"",
+   "proposed": "\"Fish sold as lucipinnis are now classed as Synodontis petricola. Pale patches at the fin bases vary within the species. Hard water suits it best, though settled captive stock copes with neutral pH.\"",
+   "reason": "The revision found substantial variation in fin pigmentation within populations. The pale patches cannot identify a distinct species.",
+   "sourceUrl": "https://doi.org/10.1093/zoolinnean/zlae130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-petricola-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"venomous\"]",
+   "reason": "Fin-spine histology included specimens identified as lucipinnis. Toxicity was demonstrated experimentally in the accepted species, S. petricola.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2010.01149.x",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "synodontis-waterloti",
+   "path": "sexing",
+   "current": "\"Not reliably described; mature females are probably heavier.\"",
+   "proposed": "\"Mature females are fuller bodied. Experienced keepers can examine the genital papilla to confirm sex.\"",
+   "reason": "Seriously Fish describes both adult body differences and genital papilla examination. ScotCat also documents a male specimen showing its breeding tube.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-waterloti/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "marbled-catfish",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Maidenhead Aquatics reports occasional accidental aquarium spawning and fry. The absolute exclusion of aquarium breeding is inaccurate.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-catfish",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "decorated-catfish",
+   "note": "Maidenhead recommends at least five and Aquarium Glaser describes wild adult shoals. Seriously Fish allows more flexibility. I could not establish a mandatory group minimum or corresponding tank volume."
+  },
+  {
+   "id": "cuckoo-catfish",
+   "note": "A 2026 anatomical study did not find distinct pectoral venom glands, despite earlier experimental evidence of spine toxicity. Human envenomation severity remains uncertain."
+  },
+  {
+   "id": "dwarf-cuckoo-catfish",
+   "note": "The smaller trade form is no longer a separate species. A distinct adult-size limit, tank volume and blanket incompatibility with Tropheus remain unverified."
+  },
+  {
+   "id": "synodontis-petricola",
+   "note": "Sources disagree on whether genital papilla examination reliably distinguishes the sexes. Recent research also questions the precise anatomy of the venom-producing structures."
+  },
+  {
+   "id": "dwarf-petricola-catfish",
+   "note": "The smaller trade form has documented captive populations, but its separate adult size and tank minimum cannot be applied reliably from the old species label alone."
+  },
+  {
+   "id": "granulosus-catfish",
+   "note": "Genuine captive-bred fish are documented alongside wild specimens and hybrids. The current proportion of wild-caught stock and the exact 15 to 25 year lifespan remain uncertain."
+  },
+  {
+   "id": "synodontis-waterloti",
+   "note": "Specialist sources generally give 23 to 25 C and 5 to 15 dGH. Evidence was insufficient to establish that the slightly wider listed limits are unsafe."
+  }
+ ]
+}

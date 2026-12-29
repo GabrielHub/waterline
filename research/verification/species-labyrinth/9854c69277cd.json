@@ -1,0 +1,201 @@
+{
+ "file": "species-labyrinth",
+ "ids": [
+  "betta-edithae",
+  "betta-foerschi",
+  "betta-hendra",
+  "betta-livida",
+  "betta-macrostoma",
+  "betta-mandor",
+  "betta-miniopinna",
+  "betta-patoti",
+  "betta-persephone",
+  "betta-rubra",
+  "betta-tussyae",
+  "betta-uberis"
+ ],
+ "hashes": {
+  "betta-edithae": "50ab60e89107",
+  "betta-foerschi": "ff8dc0d4aeff",
+  "betta-hendra": "92992030f914",
+  "betta-livida": "8b10d8ebf71a",
+  "betta-macrostoma": "ac91ed3d6197",
+  "betta-mandor": "97fa1fe3ffd7",
+  "betta-miniopinna": "36d80a1992a6",
+  "betta-patoti": "5ef63afaafe1",
+  "betta-persephone": "f3f2835e2f26",
+  "betta-rubra": "adf09693462b",
+  "betta-tussyae": "6df051c84d8f",
+  "betta-uberis": "2db34790b460"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "betta-edithae",
+  "betta-foerschi",
+  "betta-hendra",
+  "betta-livida",
+  "betta-macrostoma",
+  "betta-mandor",
+  "betta-miniopinna",
+  "betta-patoti",
+  "betta-persephone",
+  "betta-rubra",
+  "betta-tussyae",
+  "betta-uberis"
+ ],
+ "corrections": [
+  {
+   "id": "betta-foerschi",
+   "path": "care",
+   "current": "\"Dull or washed-out males usually mean the water is too hard; dark blue-black colour returns in pH 4 to 6 with almost no minerals. Spawning needs very soft water, and the brood is held for about 8 to 14 days.\"",
+   "proposed": "\"Males can be brown at rest and fade while brooding. Keep the water soft and acidic at pH 4 to 6. Spawning needs very soft water, and the brood is held for about 8 to 14 days.\"",
+   "reason": "Normal males can be brown, and brooding males naturally become pale. Colour alone is an unreliable indication of excessive hardness.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/betta/betta-foerschi/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "betta-hendra",
+   "path": "compatibility",
+   "current": "\"Quiet Boraras or a few Pangio will not disturb it. It is Critically Endangered in one swamp, so a species tank that yields young is the better use of a pair.\"",
+   "proposed": "\"Quiet Boraras or a group of at least 6 suitable Pangio can share a larger tank. It is Critically Endangered in one swamp, so a species tank that yields young is the better use of a pair.\"",
+   "reason": "Common Pangio loaches need groups of at least 5 to 6 and a tank at least 60 cm long. A few in the stated 45 cm minimum tank would be inadequate.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pangio-semicincta",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "betta-livida",
+   "path": "origin",
+   "current": "\"Remaining peat swamps of northern Selangor, Peninsular Malaysia\"",
+   "proposed": "\"Remaining peat swamps of Selangor and southern Perak, Peninsular Malaysia\"",
+   "reason": "The reported range extends beyond northern Selangor. Southern Perak is also recorded, and specialist accounts document other Selangor localities.",
+   "sourceUrl": "https://www.pierrewildlife.com/searchspecies/fishes/perchlike/labyrinthfishes/bettalivida/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "betta-livida",
+   "path": "sexing",
+   "current": "\"Males are deeper red with a green side spot. Females are brownish red with shorter fins.\"",
+   "proposed": "\"Males are deeper red with longer fins. Females are usually duller. Both sexes can have a green side spot that fades with age.\"",
+   "reason": "The taxonomic diagnosis explicitly records the green lateral spot in both sexes and its disappearance with age.",
+   "sourceUrl": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2021/01/S13_43-99.pdf#page=39",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "betta-mandor",
+   "path": "care",
+   "current": "\"Males stay black only in soft, dark water; bright light over pale gravel leaves them grey and hiding. Leave a brooding male in place, since moving him in the first week usually costs the eggs.\"",
+   "proposed": "\"Keep the water soft and acidic with plenty of shade. Males can be brown at rest and fade while brooding. Leave a brooding male undisturbed, since stress can make him lose the eggs.\"",
+   "reason": "Male colour varies with behaviour and lighting. Brooding males naturally fade and hide, and the claimed first-week egg loss rate is unsupported.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/betta/betta-mandor/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "betta-patoti",
+   "path": "groupNote",
+   "current": "\"Pair, or buy 6 or more unsexed young for a tank of 200 L, where male rivalry evens out.\"",
+   "proposed": "\"Keep a compatible pair, or start with 6 unsexed young and provide at least 300 L for the adult group. Watch for persistent fighting.\"",
+   "reason": "The International Labyrinth Fish Association recommends at least 120 × 50 × 50 cm for 3 to 6 adults and reports that competing males can die in insufficient space.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/betta/betta-patoti/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "betta-rubra",
+   "path": "shrimpSafe",
+   "current": "\"caution\"",
+   "proposed": "\"no\"",
+   "reason": "Breeders report predation on adult dwarf shrimp, including a pair consuming six crystal red shrimp within days.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/the-bold-and-beautiful-betta-rubra-full",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "betta-rubra",
+   "path": "flags.5",
+   "current": "\"slow-eater\"",
+   "proposed": "\"shrimp-eater\"",
+   "reason": "Specialist observations describe eager feeding that can leave slower tankmates without food, alongside predation on small shrimp.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/betta/betta-rubra-2/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "betta-rubra",
+   "path": "compatibility",
+   "current": "\"Small soft-water rasboras and Pangio are suitable. Shipments may contain the lookalike B. dennisyongi, so quarantine and identify fish before pairing them.\"",
+   "proposed": "\"Choose peaceful rasboras too large to swallow or suitable Pangio. Tiny Boraras and dwarf shrimp may be eaten. Shipments may contain the lookalike B. dennisyongi, so quarantine and identify fish before pairing them.\"",
+   "reason": "Specialist breeders specifically warn that very small rasboras such as Boraras can be eaten.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/betta/betta-rubra-2/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "betta-uberis",
+   "path": "groupNote",
+   "current": "\"Pair or one male with two females. Chasing is common, real wounds are not.\"",
+   "proposed": "\"Keep a compatible pair with dense cover. Groups need more space. Separate a female if the male persistently chases her, especially after spawning.\"",
+   "reason": "Breeders report torn fins and potentially fatal attacks on females during nest defence. Seriously Fish also reports sustained aggression in some groups.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/betta/betta-uberis-2/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "betta-uberis",
+   "path": "care",
+   "current": "\"It has more dorsal fin rays than the other small red bettas, which helps you confirm what you bought. Float a film canister or curled leaf at the surface and the male will usually nest in it.\"",
+   "proposed": "\"It has 14 to 17 dorsal fin rays, overlapping with B. burdigala, so check other features too. Float a film canister or curled leaf at the surface for the male to nest in.\"",
+   "reason": "B. burdigala has 14 to 15 dorsal fin rays. The overlapping counts make the claimed distinction unreliable for identifying these frequently confused species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/betta-burdigala",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "betta-edithae",
+   "note": "Pair and group housing are supported, but I could not establish the specific recommendation of 6 to 8 fish in 100 L."
+  },
+  {
+   "id": "betta-foerschi",
+   "note": "Confusion with B. mandor is documented, but I could not verify a documented hybrid between them."
+  },
+  {
+   "id": "betta-hendra",
+   "note": "The lifespan estimate is plausible, but reliable species-specific longevity data are sparse."
+  },
+  {
+   "id": "betta-livida",
+   "note": "Competition from vigorous fish is supported, but the claim that most tetras will starve it out is unverified."
+  },
+  {
+   "id": "betta-macrostoma",
+   "note": "Bacterial sensitivity is well documented. I could not establish unusual sensitivity to medications as a separate trait."
+  },
+  {
+   "id": "betta-mandor",
+   "note": "The hybridisation flag and exact captive lifespan lack strong species-specific evidence."
+  },
+  {
+   "id": "betta-miniopinna",
+   "note": "Covered group housing is supported, but the precise 60 L group recommendation and hybridisation flag are uncertain."
+  },
+  {
+   "id": "betta-persephone",
+   "note": "Specialists support groups in densely planted tanks of this size, but the exact six-fish recommendation and hybridisation flag remain uncertain."
+  },
+  {
+   "id": "betta-tussyae",
+   "note": "Published lifespan estimates vary, and I could not verify species-specific hybridisation records."
+  },
+  {
+   "id": "betta-uberis",
+   "note": "I could not verify the hybridisation flag or find strong primary evidence for the exact lifespan."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "file": "parameters",
+ "ids": [
+  "water-heat-capacity",
+  "water-density",
+  "glass-density",
+  "acrylic-density",
+  "glass-elastic-modulus",
+  "acrylic-elastic-modulus",
+  "glass-design-strength",
+  "glass-safety-factor",
+  "glass-allowable-stress",
+  "glass-bending-factor-ratio-1",
+  "glass-bending-factor-ratio-1-5",
+  "glass-bending-factor-ratio-2",
+  "glass-bending-factor-ratio-3",
+  "acrylic-allowable-stress",
+  "tannin-ph-drop-buffered",
+  "tannin-ph-drop-soft-water",
+  "blackwater-doc-strong",
+  "blackwater-absorption-440",
+  "tinted-tank-absorption-440",
+  "cdom-spectral-slope",
+  "water-absorption-red",
+  "water-absorption-green",
+  "water-absorption-blue",
+  "water-scattering-550"
+ ],
+ "hashes": {
+  "water-heat-capacity": "511980ad7e1a",
+  "water-density": "53758a13c8e4",
+  "glass-density": "4b3ff098bc54",
+  "acrylic-density": "3d864c60f26a",
+  "glass-elastic-modulus": "4fe9d36ea162",
+  "acrylic-elastic-modulus": "fc5dc224cff1",
+  "glass-design-strength": "3a1cfa7d2617",
+  "glass-safety-factor": "fd4ebde3d3e7",
+  "glass-allowable-stress": "13a074983a2e",
+  "glass-bending-factor-ratio-1": "728bd5a13623",
+  "glass-bending-factor-ratio-1-5": "27de8bbe8828",
+  "glass-bending-factor-ratio-2": "04f8413e8cd7",
+  "glass-bending-factor-ratio-3": "8fc8ca6147bb",
+  "acrylic-allowable-stress": "f73c6c9ba531",
+  "tannin-ph-drop-buffered": "97c7890419fe",
+  "tannin-ph-drop-soft-water": "2c67ebeb40f4",
+  "blackwater-doc-strong": "3ebbe2740017",
+  "blackwater-absorption-440": "1fed7c75e989",
+  "tinted-tank-absorption-440": "6c5f8d882f88",
+  "cdom-spectral-slope": "c72ff55df841",
+  "water-absorption-red": "1509d99ab208",
+  "water-absorption-green": "4f11a0d9ed52",
+  "water-absorption-blue": "ae03875f72b2",
+  "water-scattering-550": "756d2aa14680"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "water-heat-capacity",
+  "water-density",
+  "glass-density",
+  "acrylic-density",
+  "glass-elastic-modulus",
+  "acrylic-elastic-modulus",
+  "glass-design-strength",
+  "glass-safety-factor",
+  "glass-allowable-stress",
+  "glass-bending-factor-ratio-1",
+  "glass-bending-factor-ratio-1-5",
+  "glass-bending-factor-ratio-2",
+  "glass-bending-factor-ratio-3",
+  "acrylic-allowable-stress",
+  "tannin-ph-drop-buffered",
+  "tannin-ph-drop-soft-water",
+  "blackwater-doc-strong",
+  "blackwater-absorption-440",
+  "tinted-tank-absorption-440",
+  "cdom-spectral-slope",
+  "water-absorption-red",
+  "water-absorption-green",
+  "water-absorption-blue",
+  "water-scattering-550"
+ ],
+ "corrections": [
+  {
+   "id": "glass-design-strength",
+   "path": "high",
+   "current": "41",
+   "proposed": "19.2",
+   "reason": "41 MPa is the mean breaking stress. Using it as a design strength with the stated safety factor of 3.8 would allow 10.8 MPa, exceeding the glazing manual's 4 to 8 MPa range for annealed aquarium glass. The hobby formula uses 19.2 MPa.",
+   "sourceUrl": "https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf#page=65",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tannin-ph-drop-soft-water",
+   "path": "derivation",
+   "current": "\"A search summary of Betta trials reported pH falling from about 7.07 to 5.88 with rising leaf extract, and to 5.05 at the strongest dose. I could not open those papers. The size of the drop depends on KH, leaf mass and time, so test the water.\"",
+   "proposed": "\"One Betta trial reported pH falling from 7.08 to 5.88. A separate trial reported 6.14 in the control and 5.05 at the highest dose. The size of the drop depends on KH, leaf mass and time, so test the water.\"",
+   "reason": "The 5.05 result came from a separate experiment with a control pH of 6.14. Combining the two trials suggests a two-unit drop that neither measured.",
+   "sourceUrl": "https://journal.unnes.ac.id/nju/biosaintifika/article/viewFile/6519/5193#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "acrylic-allowable-stress",
+   "note": "The Madison Group confirms both lifetime estimates, but Röhm specifies 3 MPa for PLEXIGLAS GS aquarium glazing and 2.8 MPa for bonded components. The applicable limit depends on the product and construction."
+  },
+  {
+   "id": "tannin-ph-drop-buffered",
+   "note": "The reported pH measurements are accurate, but the study did not establish that its water had moderate or high KH."
+  },
+  {
+   "id": "tannin-ph-drop-soft-water",
+   "note": "Neither Betta trial establishes the proposed range specifically below 2 dKH. Both measured maximum differences of about 1.1 to 1.2 pH units."
+  },
+  {
+   "id": "tinted-tank-absorption-440",
+   "note": "The estimate is plausible, but I could not verify the default or bounds against measurements of lightly tinted freshwater aquariums."
+  }
+ ]
+}

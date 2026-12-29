@@ -1,0 +1,133 @@
+{
+ "file": "species-plecos",
+ "ids": [
+  "scarlet-cactus-pleco-l025",
+  "leopard-cactus-pleco-l114",
+  "bulldog-pleco",
+  "tiger-rubber-lip-pleco-l455",
+  "otocinclus",
+  "zebra-oto",
+  "black-otocinclus",
+  "orange-zebra-otocinclus",
+  "galaxy-otocinclus",
+  "pitbull-pleco-lda25",
+  "giant-otocinclus",
+  "twig-catfish"
+ ],
+ "hashes": {
+  "scarlet-cactus-pleco-l025": "0d8e201f3117",
+  "leopard-cactus-pleco-l114": "f3497c3b07d6",
+  "bulldog-pleco": "fd327e99c352",
+  "tiger-rubber-lip-pleco-l455": "a905f0445729",
+  "otocinclus": "ebbdceadbed4",
+  "zebra-oto": "e7a5f1457557",
+  "black-otocinclus": "3cf08d983928",
+  "orange-zebra-otocinclus": "6bef55f06946",
+  "galaxy-otocinclus": "f6c7597f18f2",
+  "pitbull-pleco-lda25": "0e85ac8001c4",
+  "giant-otocinclus": "34b70b1c06d9",
+  "twig-catfish": "a4bb57de7398"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "scarlet-cactus-pleco-l025",
+  "leopard-cactus-pleco-l114",
+  "bulldog-pleco",
+  "tiger-rubber-lip-pleco-l455",
+  "otocinclus",
+  "zebra-oto",
+  "black-otocinclus",
+  "orange-zebra-otocinclus",
+  "galaxy-otocinclus",
+  "pitbull-pleco-lda25",
+  "giant-otocinclus",
+  "twig-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "tiger-rubber-lip-pleco-l455",
+   "path": "sexing",
+   "current": "\"Not confirmed. Smaller, paler fish may be females.\"",
+   "proposed": "\"Males have a fleshy fold on the leading pelvic-fin ray and stronger white markings. Females are duller.\"",
+   "reason": "The 2024 species description explicitly documents both differences between the sexes.",
+   "sourceUrl": "https://pdfs.semanticscholar.org/e3de/657610f930deb833d52b97f6021436780b13.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-otocinclus",
+   "path": "origin",
+   "current": "\"Coastal streams of Rio de Janeiro and Espírito Santo, Brazil\"",
+   "proposed": "\"Coastal streams of Rio de Janeiro State, Brazil\"",
+   "reason": "The 2016 taxonomic redescription restricted H. notatus to Rio de Janeiro. The Espírito Santo populations belong to H. thayeri.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/mMywYYBQJY7wbFsHgYZZtkh/?format=pdf&lang=en#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "orange-zebra-otocinclus",
+   "path": "care",
+   "current": "\"An undescribed fish with thin records, so treat it like a delicate oto: aged planted tank, 24 to 27 °C and film to graze from the first hour. It has been bred once on record at 26 to 27 °C and pH 7.1.\"",
+   "proposed": "\"An undescribed fish with thin records, so give it an aged planted tank, 24 to 27 °C and film to graze from the first hour. One breeder recorded three spawnings at about 26.5 °C and pH 7.1.\"",
+   "reason": "Patrick Trabac's published breeding account documents three separate spawnings and fry from all three.",
+   "sourceUrl": "https://catfishstudygroup.org/pdf/journal/2022_3.pdf#page=6",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "orange-zebra-otocinclus",
+   "path": "sexing",
+   "current": "\"Not documented. In close relatives, females are larger and rounder.\"",
+   "proposed": "\"Difficult to sex. Mature females appear slightly rounder than males.\"",
+   "reason": "A published breeding report describes and photographs the difference in this fish itself.",
+   "sourceUrl": "https://catfishstudygroup.org/pdf/journal/2022_3.pdf#page=6",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "giant-otocinclus",
+   "path": "sexing",
+   "current": "\"No reliable outward signs are recorded.\"",
+   "proposed": "\"In H. incognitum, males have a pointed genital papilla and small patches of bristles beside it. Females lack both.\"",
+   "reason": "FishBase and the original taxonomic revision document these external sex differences in H. incognitum.",
+   "sourceUrl": "https://www.fishbase.se/physiology/Hypoptopoma_incognitum",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "scarlet-cactus-pleco-l025",
+   "note": "Reliable species-specific evidence for the 12 to 20 year lifespan is limited."
+  },
+  {
+   "id": "leopard-cactus-pleco-l114",
+   "note": "A 180 cm tank is supported for an individual, but the safety of breeding pairs at that minimum and the stated lifespan remain uncertain."
+  },
+  {
+   "id": "bulldog-pleco",
+   "note": "Fishkeeper reports nibbling of soft-leaved plants. Other sources do not establish how frequently this causes damage."
+  },
+  {
+   "id": "tiger-rubber-lip-pleco-l455",
+   "note": "Sources disagree on adult size and temperature. The stated values are plausible, but long-term captive lifespan and hardness data are sparse."
+  },
+  {
+   "id": "black-otocinclus",
+   "note": "Cooler water is supported, but I could not verify a specific chronic harm threshold above 25 °C or the lifespan."
+  },
+  {
+   "id": "orange-zebra-otocinclus",
+   "note": "Species-specific evidence for lifespan, hardness, air breathing and the claim that solitary fish waste away remains limited."
+  },
+  {
+   "id": "galaxy-otocinclus",
+   "note": "Captive breeding is documented, but reliable lifespan, hardness and minimum group-size data are sparse."
+  },
+  {
+   "id": "giant-otocinclus",
+   "note": "Several species share this trade name. Exact lifespan, minimum group size and captive breeding status cannot be established across all of them."
+  }
+ ]
+}

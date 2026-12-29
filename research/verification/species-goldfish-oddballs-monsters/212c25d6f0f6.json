@@ -1,0 +1,205 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "royal-knifefish",
+  "bronze-featherback",
+  "aba-aba-knifefish",
+  "black-ghost-knifefish",
+  "brown-ghost-knifefish",
+  "glass-knifefish",
+  "striped-knifefish",
+  "electric-eel",
+  "elephant-nose-fish",
+  "baby-whale",
+  "worm-jawed-mormyrid",
+  "senegal-bichir"
+ ],
+ "hashes": {
+  "royal-knifefish": "b3266a761c0a",
+  "bronze-featherback": "ebf336781596",
+  "aba-aba-knifefish": "177454b36111",
+  "black-ghost-knifefish": "6399399934e2",
+  "brown-ghost-knifefish": "e2e41caf437d",
+  "glass-knifefish": "6dcc56147122",
+  "striped-knifefish": "8db582c697dc",
+  "electric-eel": "c8cdfdc1c94c",
+  "elephant-nose-fish": "90e71ab715db",
+  "baby-whale": "15fc1ce24d0c",
+  "worm-jawed-mormyrid": "3312dc9baf6c",
+  "senegal-bichir": "b93b9e61920a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "royal-knifefish",
+  "bronze-featherback",
+  "aba-aba-knifefish",
+  "black-ghost-knifefish",
+  "brown-ghost-knifefish",
+  "glass-knifefish",
+  "striped-knifefish",
+  "electric-eel",
+  "elephant-nose-fish",
+  "baby-whale",
+  "worm-jawed-mormyrid",
+  "senegal-bichir"
+ ],
+ "corrections": [
+  {
+   "id": "bronze-featherback",
+   "path": "origin",
+   "current": "\"Rivers, canals and swamps from Pakistan to Indonesia\"",
+   "proposed": "\"Rivers, canals and swamps of Southeast Asia, from Myanmar to Indonesia\"",
+   "reason": "A 2020 taxonomic revision assigned South Asian populations, including those in Pakistan, to Notopterus synurus.",
+   "sourceUrl": "https://www.zobodat.at/pdf/Zoosystematics-Evolution_96_0449-0454.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bronze-featherback",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Researchers documented repeated spawning in 400 and 700 litre aquariums and raised offspring to sexual maturity.",
+   "sourceUrl": "https://zse.pensoft.net/article_preview.php?id=13341",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bronze-featherback",
+   "path": "sexing",
+   "current": "\"Not possible by eye.\"",
+   "proposed": "\"Males have a longer, narrow reddish genital papilla. Females have a shorter, broader whitish one.\"",
+   "reason": "A captive breeding study documented and illustrated these visible differences between the sexes.",
+   "sourceUrl": "https://zse.pensoft.net/article_preview.php?id=13341",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "brown-ghost-knifefish",
+   "path": "origin",
+   "current": "\"Rivers of northern South America, from Colombia to the Guianas\"",
+   "proposed": "\"Essequibo River basin in Guyana\"",
+   "reason": "The 2013 revision restricted A. leptorhynchus to the Essequibo drainage. Colombian fish sold under this name often belong to other species.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/hfyTRHSHtm555HmFXm5QPcS/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "glass-knifefish",
+   "path": "origin",
+   "current": "\"Slow rivers and floodplain lakes from the Orinoco to the La Plata\"",
+   "proposed": "\"Slow rivers and floodplain lakes of the lower Paraná and La Plata basins\"",
+   "reason": "Taxonomic revisions restrict E. virescens to the lower Paraná and La Plata. Other Eigenmannia species have been sold under this name.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/hfyTRHSHtm555HmFXm5QPcS/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "striped-knifefish",
+   "path": "origin",
+   "current": "\"Weedy, slow waters from southern Mexico to Argentina\"",
+   "proposed": "\"Weedy, slow waters from Venezuela and Trinidad to northern Argentina\"",
+   "reason": "The 2017 revision places Gymnotus carapo in South America and Trinidad. Older Central American records reflect a broader species classification.",
+   "sourceUrl": "https://stars.library.ucf.edu/scopus2015/5829/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "electric-eel",
+   "path": "aliases",
+   "current": "[\"Electrophorus voltai\",\"Electrophorus varii\",\"Poraque\"]",
+   "proposed": "[\"Poraque\"]",
+   "reason": "The 2019 revision described E. voltai and E. varii as distinct species. Neither is an alternative name for E. electricus.",
+   "sourceUrl": "https://www.nature.com/articles/s41467-019-11690-z.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "electric-eel",
+   "path": "origin",
+   "current": "\"Still, muddy waters of the Guiana Shield and Amazon basin\"",
+   "proposed": "\"Well-oxygenated rivers and streams of the Guiana Shield, including rocky rapids\"",
+   "reason": "The species revision distinguishes the Guiana Shield habitat of E. electricus from the muddy lowland Amazon habitats associated with other electric eels.",
+   "sourceUrl": "https://www.nature.com/articles/s41467-019-11690-z.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "electric-eel",
+   "path": "flags",
+   "current": "[\"electric\",\"predator\",\"air-breather\",\"scaleless\",\"nocturnal\",\"species-only\",\"medication-sensitive\",\"shrimp-eater\",\"wild-caught\",\"not-recommended\",\"invasive-regulated\"]",
+   "proposed": "[\"electric\",\"predator\",\"air-breather\",\"scaleless\",\"nocturnal\",\"species-only\",\"medication-sensitive\",\"shrimp-eater\",\"wild-caught\",\"not-recommended\",\"invasive-regulated\",\"escape-artist\",\"jumper\"]",
+   "reason": "Seriously Fish specifically warns that electric eels jump and escape through gaps. An escaped electric eel presents a serious hazard to both the animal and people.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/electrophorus-electricus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "electric-eel",
+   "path": "compatibility",
+   "current": "\"Nothing can live with it, because its shocks stun and kill tank mates.\"",
+   "proposed": "\"Keep it alone. Its shocks can stun or kill tank mates, even fish larger than itself.\"",
+   "reason": "Solitary housing is appropriate, but the absolute claim is false. Groups of electric eels can coexist in sufficiently large facilities.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/electrophorus-electricus/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "elephant-nose-fish",
+   "path": "sexing",
+   "current": "\"Not possible by eye with any certainty. Researchers sex them by their electric pulses.\"",
+   "proposed": "\"Mature males usually have an indentation at the base of the anal fin. It is less obvious outside breeding condition.\"",
+   "reason": "Research documents a visible male anal-fin indentation that varies with reproductive condition. Differences in electric pulses can disappear in captivity.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.0022-1112.2005.00608.x",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "worm-jawed-mormyrid",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Published research documents spawning by C. tamandua in captivity, and Aquarium Glaser reports commercially bred specimens from Indonesia.",
+   "sourceUrl": "https://link.springer.com/article/10.1007/s00359-020-01425-7",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "worm-jawed-mormyrid",
+   "path": "sexing",
+   "current": "\"Not possible by eye.\"",
+   "proposed": "\"Mature males have a kink at the base of the anal fin. Mature females are fuller-bodied.\"",
+   "reason": "Researchers identified mature males by the bend in the anal-fin base. Aquarium Glaser independently describes visible differences between mature sexes.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5830707/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "royal-knifefish",
+   "note": "FishBase reports breeding in Thailand, but I could not establish whether this involved aquariums or commercial ponds."
+  },
+  {
+   "id": "aba-aba-knifefish",
+   "note": "Reliable captive lifespan data are scarce. The stated range remains plausible."
+  },
+  {
+   "id": "brown-ghost-knifefish",
+   "note": "Trade misidentification makes the species-specific adult size, lifespan and 600 litre grouping threshold difficult to confirm."
+  },
+  {
+   "id": "glass-knifefish",
+   "note": "Specialist recommendations vary on group size and tank length. I could not substantiate inevitable wasting away when kept alone."
+  },
+  {
+   "id": "baby-whale",
+   "note": "Reliable species-specific evidence for captive lifespan and the exact minimum group size is limited."
+  },
+  {
+   "id": "worm-jawed-mormyrid",
+   "note": "Reported maximum size reaches 40 to 43 cm, but typical adult size and captive lifespan remain poorly documented."
+  }
+ ]
+}

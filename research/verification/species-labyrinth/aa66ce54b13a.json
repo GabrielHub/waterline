@@ -1,0 +1,131 @@
+{
+ "file": "species-labyrinth",
+ "ids": [
+  "moonlight-gourami",
+  "snakeskin-gourami",
+  "croaking-gourami",
+  "sparkling-gourami",
+  "three-striped-croaking-gourami",
+  "kissing-gourami",
+  "giant-gourami",
+  "red-tail-giant-gourami",
+  "chocolate-gourami",
+  "crossband-chocolate-gourami",
+  "samurai-gourami",
+  "licorice-gourami"
+ ],
+ "hashes": {
+  "moonlight-gourami": "d537c7fb0b58",
+  "snakeskin-gourami": "4d6cb7d23a25",
+  "croaking-gourami": "a60177c6a521",
+  "sparkling-gourami": "d6c765dbe094",
+  "three-striped-croaking-gourami": "63c8f7e7046e",
+  "kissing-gourami": "db0442f32c02",
+  "giant-gourami": "9f9c23438c68",
+  "red-tail-giant-gourami": "341ae8e4132c",
+  "chocolate-gourami": "66e3e3cbad9f",
+  "crossband-chocolate-gourami": "3af75eb66b3f",
+  "samurai-gourami": "944390fa5355",
+  "licorice-gourami": "02d0604f5ae9"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "moonlight-gourami",
+  "snakeskin-gourami",
+  "croaking-gourami",
+  "sparkling-gourami",
+  "three-striped-croaking-gourami",
+  "kissing-gourami",
+  "giant-gourami",
+  "red-tail-giant-gourami",
+  "chocolate-gourami",
+  "crossband-chocolate-gourami",
+  "samurai-gourami",
+  "licorice-gourami"
+ ],
+ "corrections": [
+  {
+   "id": "croaking-gourami",
+   "path": "minTankLengthCm",
+   "current": "60",
+   "proposed": "80",
+   "reason": "Seriously Fish gives 60 cm for a single pair and requires more space for a group. The International Labyrinth Fish Association recommends at least 80 cm because territorial fish can injure rivals unable to escape.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/trichopsis/trichopsis-vittata/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "three-striped-croaking-gourami",
+   "path": "groupNote",
+   "current": "\"Small groups interact constantly; only nesting males need space.\"",
+   "proposed": "\"Small groups interact frequently. Give breeding pairs space because females may also defend the nest area.\"",
+   "reason": "Females can actively defend the territory around the nest while males care for the brood.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/trichopsis-schalleri/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "three-striped-croaking-gourami",
+   "path": "care",
+   "current": "\"Look for the solid dark side stripe to tell it from a large sparkling gourami. Soft, warm, planted water with a tight lid gives frequent bubble nests.\"",
+   "proposed": "\"The upper stripe can fade with mood, while sparkling gouramis have a row of dark blotches above the main stripe. Soft, warm, planted water with a tight lid encourages bubble nesting.\"",
+   "reason": "Both species have a solid dark middle stripe. The pattern of the upper stripe helps distinguish them.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/trichopsis-schalleri/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-tail-giant-gourami",
+   "path": "origin",
+   "current": "\"Rivers of Peninsular Malaysia and Borneo\"",
+   "proposed": "\"Rivers of Borneo, including Sabah in Malaysian Borneo\"",
+   "reason": "The Sarawak Museum Journal reports this species only from Borneo. FishBase identifies Sabah as its known Malaysian range.",
+   "sourceUrl": "https://museum.sarawak.gov.my/web/attachment/show/?docid=aTNDZmxUMGtFZVF5d3BnMFU3Zy9Udz09Ojr5gzd9c2zQykyBuldOI8lR#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chocolate-gourami",
+   "path": "groupNote",
+   "current": "\"Six or more, so rank disputes are shared out. Pairs and trios end with one fish cornered.\"",
+   "proposed": "\"Six or more, so rank disputes are shared out. Compatible pairs can also live together.\"",
+   "reason": "Specialist keepers recommend six or more but explicitly report successful pair housing. Bullying is not inevitable in pairs.",
+   "sourceUrl": "https://www.igl-home.de/lexikon/sphaerichthys/sphaerichthys-osphromenoides-2/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chocolate-gourami",
+   "path": "sexing",
+   "current": "\"Look at the jaw: straight in males, slightly rounded in females, which hold the eggs in the mouth. Males often have a thin pale edge to the anal fin.\"",
+   "proposed": "\"External differences are unreliable. Males brood the eggs in their mouths and develop a swollen throat while carrying them.\"",
+   "reason": "A 2024 peer-reviewed study documented 32 spawning events and confirmed paternal mouthbrooding through video and gonad histology. Older accounts misidentified the sexes.",
+   "sourceUrl": "https://www.researchgate.net/publication/378854158_Paternal_mouthbrooding_in_the_chocolate_gourami_Sphaerichthys_osphromenoides_Osphronemidae",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "moonlight-gourami",
+   "note": "Specialists recommend groups or pairs, but I could not establish that a solitary individual necessarily remains nervous."
+  },
+  {
+   "id": "snakeskin-gourami",
+   "note": "Published captive lifespan estimates vary, with limited evidence for a typical lifespan approaching 10 years."
+  },
+  {
+   "id": "croaking-gourami",
+   "note": "Research supports reduced calling under predator threat, but I could not verify that larger gouramis or barbs consistently silence it."
+  },
+  {
+   "id": "sparkling-gourami",
+   "note": "Larger gouramis can outcompete it for food, but inevitable starvation alongside dwarf gouramis is unverified."
+  },
+  {
+   "id": "crossband-chocolate-gourami",
+   "note": "Specialist accounts disagree about the sexes and mouthbrooding. The claimed female throat shape remains uncertain."
+  }
+ ]
+}

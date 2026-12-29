@@ -1,0 +1,329 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "orinoco-dolphin-catfish",
+  "bottlenose-catfish",
+  "gulper-catfish",
+  "jaguar-catfish",
+  "honeycomb-driftwood-catfish",
+  "ninja-woodcat",
+  "snowflake-woodcat",
+  "zamora-woodcat",
+  "fishers-woodcat",
+  "common-woodcat",
+  "south-american-bumblebee-catfish",
+  "giant-bumblebee-catfish"
+ ],
+ "hashes": {
+  "orinoco-dolphin-catfish": "7eec0ed012f4",
+  "bottlenose-catfish": "1e227ffe77fc",
+  "gulper-catfish": "9af1211a8f5e",
+  "jaguar-catfish": "a452d27b39a2",
+  "honeycomb-driftwood-catfish": "ba08112e8c2a",
+  "ninja-woodcat": "7eae1ada0d57",
+  "snowflake-woodcat": "7ff5cd1ac331",
+  "zamora-woodcat": "a29fdc3cfa62",
+  "fishers-woodcat": "40c8c0195718",
+  "common-woodcat": "f7ef2c770200",
+  "south-american-bumblebee-catfish": "c6203f8398a6",
+  "giant-bumblebee-catfish": "8cb6345e60c3"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "orinoco-dolphin-catfish",
+  "bottlenose-catfish",
+  "gulper-catfish",
+  "jaguar-catfish",
+  "honeycomb-driftwood-catfish",
+  "ninja-woodcat",
+  "snowflake-woodcat",
+  "zamora-woodcat",
+  "fishers-woodcat",
+  "common-woodcat",
+  "south-american-bumblebee-catfish",
+  "giant-bumblebee-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "orinoco-dolphin-catfish",
+   "path": "aliases.2",
+   "current": "\"Ageneiosus vittatus (possible synonym)\"",
+   "proposed": "\"Orinoco Dolphin Cat\"",
+   "reason": "Modern taxonomic revisions recognize A. vittatus and A. magoi as separate species. The proposed replacement is an established trade name.",
+   "sourceUrl": "https://academic.oup.com/view-large/165490312",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "orinoco-dolphin-catfish",
+   "path": "origin",
+   "current": "\"Orinoco basin, Venezuela\"",
+   "proposed": "\"Orinoco basin, Colombia and Venezuela\"",
+   "reason": "The Colombian national freshwater fish checklist records this species in the Colombian Orinoco drainage as well.",
+   "sourceUrl": "https://acictios.org/listado-de-peces-de-agua-dulce-de-colombia/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "scientific",
+   "current": "\"Ageneiosus marmoratus\"",
+   "proposed": "\"Ageneiosus inermis\"",
+   "reason": "The 2017 taxonomic revision established A. marmoratus as a junior synonym of A. inermis. FishBase and ScotCat also recognize this synonymy.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28181255/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "group",
+   "current": "\"small-catfish\"",
+   "proposed": "\"large-catfish\"",
+   "reason": "The accepted species grows to around 50 cm and belongs among the large catfish.",
+   "sourceUrl": "https://www.scotcat.com/auchenipteridae/ageneiosus_inermis.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "origin",
+   "current": "\"Essequibo and Amazon basins\"",
+   "proposed": "\"Major South American river basins east of the Andes\"",
+   "reason": "The accepted species has a much wider distribution, including the Amazon, Orinoco and Paraná systems.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ageneiosus-inermis",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "sizeCm",
+   "current": "18",
+   "proposed": "50",
+   "reason": "ScotCat gives 50 cm and Seriously Fish reports 47 cm standard length. FishBase records substantially larger individuals. The old 18 cm estimate is dangerously low.",
+   "sourceUrl": "https://www.scotcat.com/auchenipteridae/ageneiosus_inermis.htm",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "minTankLengthCm",
+   "current": "150",
+   "proposed": "400",
+   "reason": "Seriously Fish recommends a footprint exceeding 400 by 120 cm for full-grown A. inermis. The current length is inadequate for this active predator.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ageneiosus-inermis",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "minTankL",
+   "current": "450",
+   "proposed": "5760",
+   "reason": "Seriously Fish gives approximately 5760 L for its recommended adult aquarium. This is a planning estimate based on the footprint, rather than a proven minimum volume.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ageneiosus-inermis",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "groupNote",
+   "current": "\"Loosely sociable. Four or more settle faster if you can offer 600 L or above.\"",
+   "proposed": "\"Do not plan to keep a group in 600 L. Even one adult needs a very large aquarium.\"",
+   "reason": "The suggested group volume is far below the space recommended for a single adult of the accepted species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ageneiosus-inermis",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "compatibility",
+   "current": "\"Placid sand sifters such as Geophagus and threadfin acara suit it, along with Myloplus and gentle plecos. Pushy cichlids stop it feeding, and small tetras are prey.\"",
+   "proposed": "\"Keep only with similarly large catfish or large open-water characins. It can swallow surprisingly large fish, including many adult cichlids.\"",
+   "reason": "The accepted species is a large predator. The original companion list was based on a much smaller adult size and puts ordinary community cichlids at risk.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ageneiosus-inermis",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "bottlenose-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"predator\",\"shrimp-eater\",\"jumper\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"predator\",\"shrimp-eater\",\"jumper\",\"wild-caught\",\"high-oxygen\"]",
+   "reason": "Seriously Fish explicitly requires high dissolved oxygen for A. inermis, which cannot breathe atmospheric air.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ageneiosus-inermis",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "gulper-catfish",
+   "path": "care",
+   "current": "\"Feed one or two modest meals a week and wait until the stomach is flat before offering more. Its skin and appetite fail quickly in high nitrate, so follow every meal with a water change.\"",
+   "proposed": "\"Feed adults one or two modest meals a week and young fish more often. Avoid overfeeding and make regular partial water changes to keep nitrate low.\"",
+   "reason": "The weekly feeding schedule applies to adults. Young gulpers need more frequent feeding. Reliable profiles recommend regular water changes without requiring one after every meal.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/gulper-catfish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "jaguar-catfish",
+   "path": "groupNote",
+   "current": "\"Seems more settled with company. A trio needs 120 cm or longer with a hollow for each.\"",
+   "proposed": "\"Keep singly or in a spacious tank with several hides per fish. Avoid keeping multiple males together, as they may seriously injure each other.\"",
+   "reason": "Practical Fishkeeping documents injuries between males despite several caves. Maidenhead Aquatics also warns of territorial behaviour and recommends keeping individuals singly in most aquariums.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/jaguar-catfish-in-the-aquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "honeycomb-driftwood-catfish",
+   "path": "scientific",
+   "current": "\"Centromochlus perugiae\"",
+   "proposed": "\"Duringlanis perugiae\"",
+   "reason": "The revised classification places this species in Duringlanis. FishBase, Seriously Fish and ScotCat use the revised combination.",
+   "sourceUrl": "https://academic.oup.com/view-large/165490312",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "honeycomb-driftwood-catfish",
+   "path": "aliases.2",
+   "current": "\"Duringlanis perugiae\"",
+   "proposed": "\"Centromochlus perugiae\"",
+   "reason": "Retain the former scientific combination as an alias after updating the accepted name.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/honeycomb-driftwood-catfish",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "ninja-woodcat",
+   "path": "scientific",
+   "current": "\"Tatia musaica\"",
+   "proposed": "\"Centromochlus musaicus\"",
+   "reason": "FishBase and the Colombian national checklist recognize Centromochlus musaicus. Tatia musaica is the original combination.",
+   "sourceUrl": "https://www.fishbase.net.br/summary/53667",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ninja-woodcat",
+   "path": "aliases.1",
+   "current": "\"Centromochlus musaicus\"",
+   "proposed": "\"Tatia musaica\"",
+   "reason": "Retain the former combination as a searchable alias after updating the accepted name.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/centromochlus_musaicus.htm",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "snowflake-woodcat",
+   "path": "aliases.1",
+   "current": "\"Galaxy Cat\"",
+   "proposed": "\"Milky Way Woodcat\"",
+   "reason": "Galaxy Wood Cat refers to the distinct Tatia galaxias, with which T. intermedia is frequently confused. Milky Way Woodcat is a documented alternative name for T. intermedia.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/starry-driftwood-catfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "zamora-woodcat",
+   "path": "diet",
+   "current": "\"omnivore\"",
+   "proposed": "\"carnivore\"",
+   "reason": "Seriously Fish describes a natural diet almost entirely of insects and their larvae. Practical Fishkeeping also identifies Auchenipterichthys as terrestrial insect specialists.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/auchenipterichthys-coracoideus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fishers-woodcat",
+   "path": "origin",
+   "current": "\"Atrato and Sucio rivers, Colombia, and nearby Panama drainages\"",
+   "proposed": "\"Atrato basin, including the Sucio and Truando rivers, Colombia\"",
+   "reason": "The Colombian national checklist identifies T. fisheri as endemic to Colombia. The catfish distribution database also places it in the Atrato drainage.",
+   "sourceUrl": "https://acictios.org/listado-de-peces-de-agua-dulce-de-colombia/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "south-american-bumblebee-catfish",
+   "path": "aliases.1",
+   "current": "\"Microglanis poecilus\"",
+   "proposed": "\"Dwarf Bumblebee Catfish\"",
+   "reason": "M. poecilus is a separate, smaller species. The Catfish Study Group documents its frequent misidentification in the trade.",
+   "sourceUrl": "https://www.catfishstudygroup.org/pdf/journal/2009_2.pdf#page=18",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "south-american-bumblebee-catfish",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "ScotCat documents two aquarium spawning reports, including one producing approximately 40 fry. Maidenhead Aquatics also reports home aquarium spawning.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/microglanis_iheringi.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "giant-bumblebee-catfish",
+   "path": "compatibility",
+   "current": "\"An ambush hunter with a huge gape. Only robust fish well over half its length, such as big Geophagus or large plecos, are sensible, and none are guaranteed safe.\"",
+   "proposed": "\"An ambush hunter with a huge gape. Choose robust fish at least its own size, preferably larger, such as big Geophagus or large plecos. None are guaranteed safe.\"",
+   "reason": "ScotCat recommends companions of equal or greater size. Tropical Fish Hobbyist recommends considerably larger companions. Fish only somewhat over half its length remain vulnerable.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/pictus-catfish-and-other-wonderful-pim-cats",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "orinoco-dolphin-catfish",
+   "note": "Reliable captive lifespan and hardness data are scarce. I could not establish a fixed deadline for weaning onto prawn."
+  },
+  {
+   "id": "bottlenose-catfish",
+   "note": "The corrections follow the accepted synonymy. Fish sold under the old name may require identification before applying species-specific advice. Captive longevity remains uncertain."
+  },
+  {
+   "id": "gulper-catfish",
+   "note": "Sources disagree about maximum prey size. The published feeding study does not establish the claim of swallowing fish nearly twice its length. Captive lifespan is poorly documented."
+  },
+  {
+   "id": "jaguar-catfish",
+   "note": "Adult size estimates conflict substantially. FishBase, ScotCat and Aquarium Glaser support the existing size, while other reputable profiles report 25 to 30 cm."
+  },
+  {
+   "id": "honeycomb-driftwood-catfish",
+   "note": "Breeding accounts generally describe egg deposition within a few days. I could not confirm whether females can retain fertile sperm for weeks in this particular species."
+  },
+  {
+   "id": "ninja-woodcat",
+   "note": "Aquarium breeding reports conflict, partly because the similar Centromochlus orca also entered the trade as Ninja Woodcat. Reliable lifespan data are scarce."
+  },
+  {
+   "id": "snowflake-woodcat",
+   "note": "The exact captive lifespan and the specific claim about locking into wood with the spines lack strong species-specific documentation."
+  },
+  {
+   "id": "zamora-woodcat",
+   "note": "I could not confirm a precise 4 cm prey cutoff or the stated captive lifespan. Sources disagree about preferred current strength."
+  },
+  {
+   "id": "fishers-woodcat",
+   "note": "The exact 10 cm tankmate cutoff and adult feeding interval are poorly documented. Published group recommendations vary."
+  },
+  {
+   "id": "common-woodcat",
+   "note": "FishBase reports a maximum recorded age of three years from field literature. That does not establish a captive lifespan limit, so I left the existing range unchanged."
+  },
+  {
+   "id": "south-american-bumblebee-catfish",
+   "note": "Colombian trade specimens may represent several Microglanis species. Shrimp safety and the precise minimum group size remain uncertain."
+  },
+  {
+   "id": "giant-bumblebee-catfish",
+   "note": "I could not verify the pointed genital papilla, the claim that food may be considered for a day, or the captive lifespan. Uneaten seafood should be removed promptly."
+  }
+ ]
+}

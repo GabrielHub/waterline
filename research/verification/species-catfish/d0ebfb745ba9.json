@@ -1,0 +1,209 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "colombian-shark-catfish",
+  "frogmouth-catfish",
+  "bankan-frogmouth-catfish",
+  "goonch-catfish",
+  "pulcher-mystus",
+  "two-spot-mystus",
+  "striped-mystus",
+  "asian-upside-down-catfish",
+  "asian-redtail-catfish",
+  "asian-stinging-catfish",
+  "walking-catfish",
+  "channel-catfish"
+ ],
+ "hashes": {
+  "colombian-shark-catfish": "0a0b877ffec8",
+  "frogmouth-catfish": "5a9d394d48a5",
+  "bankan-frogmouth-catfish": "6431fe02df35",
+  "goonch-catfish": "a80e0ce98b2c",
+  "pulcher-mystus": "d9109a7b6b06",
+  "two-spot-mystus": "d63fdff87b6a",
+  "striped-mystus": "2865eba6aa2c",
+  "asian-upside-down-catfish": "5f98bb5a550b",
+  "asian-redtail-catfish": "9bb4167975ab",
+  "asian-stinging-catfish": "59c1c2aed222",
+  "walking-catfish": "68593ed9cc1e",
+  "channel-catfish": "b53b53390bff"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "colombian-shark-catfish",
+  "frogmouth-catfish",
+  "bankan-frogmouth-catfish",
+  "goonch-catfish",
+  "pulcher-mystus",
+  "two-spot-mystus",
+  "striped-mystus",
+  "asian-upside-down-catfish",
+  "asian-redtail-catfish",
+  "asian-stinging-catfish",
+  "walking-catfish",
+  "channel-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "colombian-shark-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"brackish\",\"hard-water\",\"predator\",\"shrimp-eater\",\"venomous\",\"high-oxygen\",\"not-recommended\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"brackish\",\"hard-water\",\"predator\",\"shrimp-eater\",\"venomous\",\"high-oxygen\",\"not-recommended\",\"wild-caught\",\"jumper\"]",
+   "reason": "Fishkeeper explicitly warns that these fish jump and require a secure cover.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/brackish-water-fish/colombian-shark-catfish",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "colombian-shark-catfish",
+   "path": "care",
+   "current": "\"Sold in fresh water at 5 cm, it must move to brackish water while young and close to full marine salinity as an adult. Kept fresh, it declines over months. The fin spines deliver a painful sting, so use a tub for moving it.\"",
+   "proposed": "\"Sold in fresh water at 5 cm, it must move to brackish water while young. Adults can live in brackish or full marine water. Kept fresh, it fails to thrive. The fin spines deliver a painful sting, so use a tub for moving it.\"",
+   "reason": "Seriously Fish and Fishkeeper both accept brackish conditions for adults. Near-marine salinity is optional.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ariopsis-seemanni/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "frogmouth-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"burrower\",\"predator\",\"shrimp-eater\",\"species-only\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"burrower\",\"predator\",\"shrimp-eater\",\"species-only\",\"wild-caught\",\"venomous\"]",
+   "reason": "Wright's peer-reviewed anatomical study directly demonstrates venom glands associated with the pectoral spine of Chaca chaca in Figure 2D.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791775/pdf/#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "frogmouth-catfish",
+   "path": "care",
+   "current": "\"Many refuse dead food at first, so confirm it is feeding before you buy. Wave prawn near the mouth with long tongs once or twice a week. Watch the dorsal spine when moving it, because a jab hurts.\"",
+   "proposed": "\"Many refuse dead food at first, so confirm it is feeding before you buy. Wave prawn near the mouth with long tongs once or twice a week. Avoid the sharp dorsal spine and venomous pectoral spines when moving it.\"",
+   "reason": "The handling warning overlooks the venom-bearing pectoral spines documented in this species.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2791775/pdf/#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "frogmouth-catfish",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Fishkeeper specifically warns that burrowing can uproot plants rooted in the substrate.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/frogmouth-catfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bankan-frogmouth-catfish",
+   "path": "ph",
+   "current": "[5,7]",
+   "proposed": "[6,7]",
+   "reason": "FishBase and ScotCat give a lower limit of 6.0, as does Seriously Fish. I found no good captive husbandry source supporting 5.0.",
+   "sourceUrl": "https://www.fishbase.se/summary/Chaca-bankanensis.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bankan-frogmouth-catfish",
+   "path": "care",
+   "current": "\"It needs softer, more acidic water than the Indian frogmouth, with a deep bed of leaves over sand. It may go a week without moving, so remove uneaten food promptly.\"",
+   "proposed": "\"It prefers soft water and a bed of leaves over sand. Check pH regularly, as it can fall in small tanks. The fish may stay still for long periods, so remove uneaten food promptly.\"",
+   "reason": "Seriously Fish gives both frogmouth species the same pH range. It recommends leaf litter and warns of falling pH in confined conditions.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chaca-bankanensis/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "goonch-catfish",
+   "path": "aliases",
+   "current": "[\"Giant Devil Catfish\",\"Indian Devil Cat\",\"Goonch\",\"Bagarius yarrelli\",\"Crocodile Catfish (Bagarius suchus)\"]",
+   "proposed": "[\"Giant Devil Catfish\",\"Indian Devil Cat\",\"Goonch\",\"Bagarius yarrelli\"]",
+   "reason": "Bagarius suchus is a separate valid species. Bagarius yarrelli is correctly retained as a synonym.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/bagarius-bagarius/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "two-spot-mystus",
+   "path": "breeding",
+   "current": "\"advanced\"",
+   "proposed": "\"not-in-aquaria\"",
+   "reason": "Seriously Fish reports only commercial hormone-induced breeding. ScotCat reports no documented aquarium spawning.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/mystus-bimaculatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "asian-upside-down-catfish",
+   "path": "origin",
+   "current": "\"Irrawaddy basin, Myanmar\"",
+   "proposed": "\"Irrawaddy and Sittaung basins, Myanmar\"",
+   "reason": "The taxonomic checklist and Fishkeeper both document the Sittaung basin, which includes the type locality.",
+   "sourceUrl": "https://www.mapress.com/zootaxa/2007f/zt01418p300.pdf#page=96",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "walking-catfish",
+   "path": "origin",
+   "current": "\"Java and nearby Southeast Asia; related forms are farmed across Asia\"",
+   "proposed": "\"Java, Indonesia. Related forms are farmed across Asia.\"",
+   "reason": "The taxonomic revision restricts confirmed native Clarias batrachus to Java. FishBase also distinguishes the mainland and other Sundaland forms.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/clarias-batrachus/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "colombian-shark-catfish",
+   "note": "The exact 8 cm prey cutoff is unverified. Sources differ on whether three or five is the minimum group."
+  },
+  {
+   "id": "frogmouth-catfish",
+   "note": "Reliable captive lifespan data and the precise feeding frequency were difficult to establish."
+  },
+  {
+   "id": "bankan-frogmouth-catfish",
+   "note": "Captive lifespan, reliable sexing and species-specific venom evidence remain uncertain. Burrowing may also disturb rooted plants."
+  },
+  {
+   "id": "goonch-catfish",
+   "note": "The captive lifespan, exact minimum enclosure and lower hardness limit are poorly documented. Older reports mix several Bagarius species."
+  },
+  {
+   "id": "pulcher-mystus",
+   "note": "The precise group minimum, lifespan and 3 cm prey cutoff lack strong species-specific evidence."
+  },
+  {
+   "id": "two-spot-mystus",
+   "note": "Soft acidic water supports good colour, but the claimed lifespan reduction and exclusive colour requirement are unverified."
+  },
+  {
+   "id": "striped-mystus",
+   "note": "Historical confusion with related Mystus complicates breeding reports, adult size and captive lifespan estimates."
+  },
+  {
+   "id": "asian-upside-down-catfish",
+   "note": "Aggression towards slow fish is documented, but habitual fin-nipping and the precise lifespan remain uncertain."
+  },
+  {
+   "id": "asian-redtail-catfish",
+   "note": "A lifespan of several decades is supported. The 40-year endpoint and exact minimum enclosure remain uncertain."
+  },
+  {
+   "id": "asian-stinging-catfish",
+   "note": "Keeping one or a group is supported. The 600 L group threshold and 8 cm prey cutoff are unverified."
+  },
+  {
+   "id": "walking-catfish",
+   "note": "Published aquarium sizes and longevity reports often concern related forms historically identified as Clarias batrachus."
+  },
+  {
+   "id": "channel-catfish",
+   "note": "The exact one-third prey-size rule and minimum indoor tank volume are unverified. Published lifespan estimates vary substantially."
+  }
+ ]
+}

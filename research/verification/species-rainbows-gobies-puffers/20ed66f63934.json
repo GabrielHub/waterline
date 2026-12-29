@@ -1,0 +1,307 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "snakehead-gudgeon",
+  "marbled-sleeper",
+  "pea-pufferfish",
+  "dwarf-red-eye-puffer",
+  "amazon-puffer",
+  "figure-of-eight-puffer",
+  "green-spotted-pufferfish",
+  "fahaka-puffer",
+  "mbu-puffer",
+  "spotted-congo-puffer",
+  "bronze-puffer",
+  "fangs-puffer"
+ ],
+ "hashes": {
+  "snakehead-gudgeon": "307a2b9f943a",
+  "marbled-sleeper": "7de487c0d6f5",
+  "pea-pufferfish": "e9d80bb47fff",
+  "dwarf-red-eye-puffer": "cf07a02d65ac",
+  "amazon-puffer": "d0ee6c484242",
+  "figure-of-eight-puffer": "0d6907e7db29",
+  "green-spotted-pufferfish": "013d477ad939",
+  "fahaka-puffer": "4d1372c46bb2",
+  "mbu-puffer": "e9fc3e90ac2b",
+  "spotted-congo-puffer": "cb7c6b42cb0d",
+  "bronze-puffer": "1ff24adf7e93",
+  "fangs-puffer": "6506e20279b1"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "snakehead-gudgeon",
+  "marbled-sleeper",
+  "pea-pufferfish",
+  "dwarf-red-eye-puffer",
+  "amazon-puffer",
+  "figure-of-eight-puffer",
+  "green-spotted-pufferfish",
+  "fahaka-puffer",
+  "mbu-puffer",
+  "spotted-congo-puffer",
+  "bronze-puffer",
+  "fangs-puffer"
+ ],
+ "corrections": [
+  {
+   "id": "snakehead-gudgeon",
+   "path": "scientific",
+   "current": "\"Giuris margaritacea\"",
+   "proposed": "\"Giuris margaritaceus\"",
+   "reason": "FishBase and the taxonomic revision of Giuris use the masculine ending for the accepted species name.",
+   "sourceUrl": "https://www.fishbase.se/summary/Giuris-margaritaceus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-sleeper",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "University researchers successfully induced spawning in a 700 litre glass aquarium and collected hatched larvae. This remains specialist breeding work.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1155/2023/3948836",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-sleeper",
+   "path": "flags",
+   "current": "[\"predator\",\"nocturnal\",\"conspecific-aggression\",\"territorial\",\"fine-sand\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"nocturnal\",\"conspecific-aggression\",\"territorial\",\"fine-sand\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Queensland explicitly prohibits possession of this species as an invasive ornamental fish. New South Wales also lists it as prohibited matter.",
+   "sourceUrl": "https://www.daf.qld.gov.au/__data/assets/pdf_file/0008/1398842/prohibited-restricted-invasive-fish.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "pea-pufferfish",
+   "path": "flags",
+   "current": "[\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"territorial\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\"]",
+   "proposed": "[\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"territorial\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"jumper\",\"fine-sand\"]",
+   "reason": "Pea puffers can leap out when chased or startled. They also dive into substrate and can injure themselves on sharp gravel.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/c-travancoricus",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "pea-pufferfish",
+   "path": "compatibility",
+   "current": "\"Plan a tank for this fish alone. Some keepers get away with Otocinclus, but guppies, bettas and every kind of shrimp get bitten.\"",
+   "proposed": "\"Plan a tank for this fish alone. Some keepers get away with Otocinclus, but guppies, bettas and shrimp are at risk of being bitten.\"",
+   "reason": "Successful cohabitation with some freshwater shrimp has been documented. Shrimp remain unsafe as a general recommendation.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/carinotetraodon-travancoricus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "pea-pufferfish",
+   "path": "care",
+   "current": "\"It refuses dry food, so set up a snail culture and buy frozen food before the fish. Deworming new arrivals is routine, as many are wild caught and thin.\"",
+   "proposed": "\"It usually refuses dry food, so set up a snail culture and buy frozen food before the fish. Quarantine new arrivals and check for parasites, especially in wild-caught fish.\"",
+   "reason": "Some individuals accept dry foods. Captive breeding is increasingly common, and specialist guidance recommends checking for parasites before treatment where possible.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/pea-puffer",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-red-eye-puffer",
+   "path": "sexing",
+   "current": "\"Males have a red tail and a cream belly ridge raised in display. Females are mottled brown with no red.\"",
+   "proposed": "\"Males have red dorsal and tail fins and raise a belly ridge in display. Females are mottled with dark belly markings. Both sexes have red eyes.\"",
+   "reason": "Females also have red eyes. The male's ventral stripe is described as red, and the pale belly alone is not a reliable distinguishing feature.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/carinotetraodon-irrubesco/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-red-eye-puffer",
+   "path": "compatibility",
+   "current": "\"Shyer than a pea puffer, and one of few puffers that may live with fast danios or Otocinclus in a planted tank over 90 cm. Never house two males together.\"",
+   "proposed": "\"Shyer than a pea puffer, and one of few puffers that may live with fast danios or Otocinclus in a planted tank over 90 cm. Avoid keeping two males in small tanks.\"",
+   "reason": "Males are territorial, but Practical Fishkeeping reports successful maintenance of two pairs in 180 litres. The absolute prohibition is inaccurate.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/a-guide-to-asian-pufferfish?postId=a73f7563-9f21-4f00-92aa-c9b600f4ff3b",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "amazon-puffer",
+   "path": "scientific",
+   "current": "\"Colomesus asellus\"",
+   "proposed": "\"Sphoeroides asellus\"",
+   "reason": "Recent phylogenetic revisions transferred the Amazon puffer to Sphoeroides. FishBase and Eschmeyer's Catalog of Fishes recognize this combination.",
+   "sourceUrl": "https://www.fishbase.se/summary/Sphoeroides-asellus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "amazon-puffer",
+   "path": "aliases.2",
+   "current": "\"Sphoeroides asellus\"",
+   "proposed": "\"Colomesus asellus\"",
+   "reason": "Retain the former scientific combination as an alias after updating the accepted name.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/colomesusasellus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "amazon-puffer",
+   "path": "groupNote",
+   "current": "\"Unusually for a puffer it must have company: 6 at least, 8 to 12 if space allows. Single fish pace the glass all day.\"",
+   "proposed": "\"Keep at least 6, or 8 to 12 if space allows. Single fish may become nervous, withdrawn or prone to pacing the glass.\"",
+   "reason": "Isolation can cause several different stress behaviours. Constant glass pacing is neither universal nor specific to solitary fish.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/colomesusasellus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "figure-of-eight-puffer",
+   "path": "flags",
+   "current": "[\"brackish\",\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\"]",
+   "proposed": "[\"brackish\",\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"jumper\"]",
+   "reason": "The Puffer Library documents fatal escapes through small openings in aquarium covers.",
+   "sourceUrl": "https://www.thepufferforum.com/forum/library/puffers-in-focus/fig8/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "figure-of-eight-puffer",
+   "path": "groupNote",
+   "current": "\"Keep one, or 4 and more in a big tank. Pairs and trios end with one fish bullied.\"",
+   "proposed": "\"Keep one, or 4 or more in a big tank. Pairs and trios carry a greater risk of bullying.\"",
+   "reason": "Larger groups help distribute aggression, but successful pairs are documented. Bullying is not inevitable.",
+   "sourceUrl": "https://www.thepufferforum.com/forum/library/puffers-in-focus/fig8/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "figure-of-eight-puffer",
+   "path": "care",
+   "current": "\"Hold light brackish water, SG 1.005 to 1.008 mixed from marine salt, for life; in plain fresh water it sickens over time. Use food with shells so the teeth wear down.\"",
+   "proposed": "\"Keep in light brackish water, SG 1.005 to 1.008 mixed from marine salt, for best long-term results. Use food with shells so the teeth wear down.\"",
+   "reason": "Light brackish water is well supported. Seriously Fish also reports successful freshwater maintenance, so inevitable illness in freshwater is too absolute.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tetraodon-biocellatus/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "green-spotted-pufferfish",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Spawning in brackish aquaria has been reported, and researchers have independently documented successful induced captive spawning.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tetraodon-nigroviridis/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "green-spotted-pufferfish",
+   "path": "flags",
+   "current": "[\"brackish\",\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\"]",
+   "proposed": "[\"brackish\",\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"jumper\"]",
+   "reason": "Specialist guidance identifies green spotted puffers as known jumpers requiring a secure lid.",
+   "sourceUrl": "https://www.thepufferforum.com/forum/library/puffers-in-focus/an-introduction-to-green-spotted-puffers/amp/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "green-spotted-pufferfish",
+   "path": "groupNote",
+   "current": "\"One per tank. Juveniles that school happily at 4 cm turn on each other as they mature.\"",
+   "proposed": "\"One per tank is safest. Juveniles that tolerate each other may become aggressive as they mature.\"",
+   "reason": "Aggression often increases with maturity, but some groups coexist successfully in sufficiently large aquaria.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/green-spotted-pufferfish-care-sheet",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "green-spotted-pufferfish",
+   "path": "compatibility",
+   "current": "\"Even scats, monos and other brackish fish are bitten sooner or later. Do not combine it with figure-eight puffers, which need less salt.\"",
+   "proposed": "\"Even scats, monos and other brackish fish risk being bitten. Do not combine it with figure-eight puffers, which need less salt.\"",
+   "reason": "Successful combinations with robust brackish fish are documented. The high risk of biting does not make it inevitable.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tetraodon-nigroviridis/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fahaka-puffer",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Successful aquarium spawning and fry rearing have been reported by several specialist sources, although aggression makes breeding exceptionally difficult.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tetraodon-lineatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fahaka-puffer",
+   "path": "compatibility",
+   "current": "\"Every tankmate is eventually bitten or eaten, and keepers have been bitten too. Catfish spines can lodge in its throat, so plecos and corydoras are doubly unwise.\"",
+   "proposed": "\"Any tankmate risks being bitten or eaten, and keepers have been bitten too. Catfish spines can lodge in its throat, so plecos and corydoras are doubly unwise.\"",
+   "reason": "Some individuals have tolerated other fish. Solitary housing remains the safest recommendation because attacks can be devastating.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/top-10-pufferfish",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mbu-puffer",
+   "path": "flags",
+   "current": "[\"predator\",\"conspecific-aggression\",\"territorial\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"fine-sand\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"conspecific-aggression\",\"territorial\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"fine-sand\",\"not-recommended\",\"high-oxygen\"]",
+   "reason": "Both Fishkeeper and Pufferfish Enthusiasts Worldwide identify consistently high oxygenation as essential for this species.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/giant-freshwater-puffer-mbu-puffer-",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mbu-puffer",
+   "path": "compatibility",
+   "current": "\"Large African characins such as Alestes and adult Congo tetras are the only commonly suggested company. Stingrays, plecos, other puffers and cichlids are not safe with it.\"",
+   "proposed": "\"Peaceful midwater shoalers such as Congo tetras and smaller Alestes may work. Avoid stingrays, bottom feeders, other puffers and large territorial cichlids.\"",
+   "reason": "Specialist guidance also suggests smaller characins and cautions against large, nippy Alestes. Other experienced keepers report successful combinations beyond African characins.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/tetraodon-mbu-care-sheet",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "spotted-congo-puffer",
+   "path": "flags",
+   "current": "[\"snail-eater\",\"shrimp-eater\",\"fin-nipper\",\"predator\",\"scaleless\",\"medication-sensitive\",\"needs-cover\"]",
+   "proposed": "[\"snail-eater\",\"shrimp-eater\",\"fin-nipper\",\"predator\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"high-oxygen\",\"conspecific-aggression\"]",
+   "reason": "This species can strike the substrate headfirst when startled, needs well-oxygenated water and can persistently attack members of small groups.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/tetraodon-schoutedeni",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "spotted-congo-puffer",
+   "path": "care",
+   "current": "\"Buy captive-bred juveniles, sort them by size and hide feeding spots so weak fish get a share. Limit mussels and cockles, because their thiaminase causes vitamin B1 deficiency.\"",
+   "proposed": "\"Buy captive-bred juveniles, sort them by size and hide feeding spots so weak fish get a share. Limit mussels because too much thiaminase can cause vitamin B1 deficiency.\"",
+   "reason": "Practical Fishkeeping and Tropical Fish Hobbyist distinguish thiaminase-rich mussels from cockles, which they identify as thiaminase-free.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-predator-fish-and-thiaminase/",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "snakehead-gudgeon",
+   "note": "The recent Giuris species split complicates older husbandry records. I could not substantiate the exact 8 cm prey threshold or the categorical statement about males sharing a cave."
+  },
+  {
+   "id": "dwarf-red-eye-puffer",
+   "note": "Published collection records describe murky river margins. I could not verify the additional claim about clear streams."
+  },
+  {
+   "id": "bronze-puffer",
+   "note": "Reliable profiles describe a streamlined, laterally compressed body. The supplied records do not establish an alternative bodyShape vocabulary value."
+  },
+  {
+   "id": "fangs-puffer",
+   "note": "The size and housing guidance is supported, but reliable species-specific evidence for the exact lifespan and adult feeding interval is limited."
+  }
+ ]
+}

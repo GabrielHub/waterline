@@ -1,0 +1,5807 @@
+[
+  {
+    "id": "banded-leporinus",
+    "name": "Banded leporinus",
+    "scientific": "Leporinus fasciatus",
+    "aliases": [
+      "Black-banded leporinus",
+      "Banded leporin"
+    ],
+    "varieties": [],
+    "covers": [
+      "banded-leporinus"
+    ],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Amazon and Orinoco basins plus coastal rivers of the Guianas; rocky, fast-flowing stretches",
+    "sizeCm": 30,
+    "bodyShape": "slender",
+    "minTankL": 750,
+    "minTankLengthCm": 210,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 1,
+    "groupNote": "Keep one alone, or add eight or more together in a very large tank. Two to five fish usually end with the weakest being harassed.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "semi-aggressive",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "blanched courgette and spinach",
+      "sinking herbivore pellets",
+      "frozen mysis",
+      "frozen mosquito larvae"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "high",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "jumper",
+      "territorial",
+      "conspecific-aggression",
+      "plant-eater",
+      "predator",
+      "shrimp-eater",
+      "fin-nipper",
+      "high-oxygen",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      10,
+      20
+    ],
+    "priceUsd": [
+      12,
+      40
+    ],
+    "compatibility": "Suits robust fish of 15 cm and up such as Geophagus, large silver dollars, doradid catfish and big plecos. It eats fish and shrimp small enough to swallow, and it harasses slow, long-finned tankmates.",
+    "care": "The striped 7 cm shop fish reaches about 30 cm, so plan for a tank over 2 m long before buying. Fit a heavy, gap-free lid and strong filtration, and feed mostly greens.",
+    "sexing": "Mature females are slightly larger and fuller in the belly; young fish cannot be sexed.",
+    "look": {
+      "primary": "#E3C64A",
+      "secondary": "#1C1A17",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Leporinus fasciatus",
+        "url": "https://www.seriouslyfish.com/species/leporinus-fasciatus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Banded Leporinus",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/banded-leporinus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "beckfords-pencilfish",
+    "name": "Beckford's pencilfish",
+    "scientific": "Nannostomus beckfordi",
+    "aliases": [
+      "Golden pencilfish",
+      "Nannostomus anomalus",
+      "Nannostomus aripirangensis"
+    ],
+    "varieties": [
+      "Red Beckford's pencilfish"
+    ],
+    "covers": [
+      "beckfords-pencilfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Guianas, lower and middle Amazon and Orinoco; most fish sold are farmed",
+    "sizeCm": 6,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, with more females than males. Several males need a tank longer than 80 cm to spread out their sparring.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "baby brine shrimp",
+      "daphnia",
+      "grindal worms"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "jumper",
+      "slow-eater"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Works with ember tetras, small Corydoras, Otocinclus and Apistogramma, where it also acts as a dither fish. Skip hatchetfish in small tanks because male Beckford's bully other surface fish, and avoid boisterous barbs.",
+    "care": "The hardiest pencilfish and a sensible first one. Feed tiny foods daily, since the mouth is very small, and plant heavily so males can hold separate corners.",
+    "sexing": "Males are slimmer and redder, with a curved rear edge to the anal fin; it is straight in females.",
+    "look": {
+      "primary": "#C9A25A",
+      "secondary": "#C8322B",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus beckfordi",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-beckfordi/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Beckford's Pencilfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/golden-pencilfish-"
+      },
+      {
+        "title": "TFH Magazine: Anything but Tetras! The Joy of Keeping Pencilfish",
+        "url": "https://tfhmagazine.com/articles/freshwater/anything-but-tetras-the-joy-of-keeping-pencilfish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "black-barred-myleus",
+    "name": "Black-barred myleus",
+    "scientific": "Myloplus schomburgkii",
+    "aliases": [
+      "Myleus schomburgkii",
+      "Black-banded silver dollar",
+      "Disk tetra",
+      "Black-ear pacu"
+    ],
+    "varieties": [],
+    "covers": [
+      "black-barred-myleus"
+    ],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Middle and lower Amazon, Nanay and upper Orinoco",
+    "sizeCm": 35,
+    "bodyShape": "deep",
+    "minTankL": 680,
+    "minTankLengthCm": 180,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 5,
+    "groupNote": "Five or more. Single fish and pairs stay nervous and crash into the glass when startled.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "romaine lettuce and spinach",
+      "cucumber and courgette",
+      "spirulina pellets",
+      "algae wafers",
+      "frozen mysis as a treat"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "plant-eater",
+      "jumper",
+      "needs-cover",
+      "high-oxygen",
+      "wild-caught",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      10,
+      15
+    ],
+    "priceUsd": [
+      20,
+      40
+    ],
+    "compatibility": "House it with calm fish too large to swallow, such as big plecos, doradid catfish, Geophagus and other silver dollars. Aggressive cichlids stress it, and it strips almost any planted tank.",
+    "care": "Sources disagree on adult size: one aquarium reference gives 12 cm, while FishBase and a UK retailer report about 40 cm, so plan for the larger figure. Keep nitrate low and handle with care, because the teeth can inflict a real bite.",
+    "sexing": "Mature males grow longer dorsal rays and a two-lobed anal fin.",
+    "look": {
+      "primary": "#C9CED1",
+      "secondary": "#17181A",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Myloplus schomburgkii",
+        "url": "https://www.seriouslyfish.com/species/myloplus-schomburgkii/"
+      },
+      {
+        "title": "FishBase: Myloplus schomburgkii",
+        "url": "https://www.fishbase.se/summary/Myloplus-schomburgkii.html"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Black-barred Myleus",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/black-barred-myleus"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "black-winged-hatchetfish",
+    "name": "Black-winged hatchetfish",
+    "scientific": "Carnegiella marthae",
+    "aliases": [
+      "Blackwing hatchetfish",
+      "Marthae hatchetfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "black-winged-hatchetfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Rio Negro in Brazil and upper Orinoco in Venezuela; blackwater forest streams",
+    "sizeCm": 3.5,
+    "bodyShape": "deep",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      4.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. In smaller groups they hide in a corner and often stop feeding.",
+    "levels": [
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "floating micro pellets",
+      "crushed flake",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "jumper",
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      4,
+      7
+    ],
+    "compatibility": "Best with quiet midwater and bottom fish: green neon or ember tetras, small Corydoras, Otocinclus and Apistogramma. Avoid danios, barbs and anything that rushes the surface at feeding time.",
+    "care": "Cover every gap in the lid, including filter and heater cut-outs, because it leaps when startled at night. Give floating plants, gentle flow and food that stays on the surface.",
+    "sexing": "Not reliable; rounder fish seen from above are assumed to be females.",
+    "look": {
+      "primary": "#C8C6A6",
+      "secondary": "#2A2620",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Carnegiella marthae",
+        "url": "https://www.seriouslyfish.com/species/carnegiella-marthae/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Black-winged Hatchetfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/black-winged-hatchetfish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "coral-red-pencilfish",
+    "name": "Coral red pencilfish",
+    "scientific": "Nannostomus mortenthaleri",
+    "aliases": [
+      "Red arc pencilfish",
+      "Peruvian red pencilfish",
+      "Ruby red pencilfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "coral-red-pencilfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Nanay and Tigre river systems, Loreto, Peru",
+    "sizeCm": 3.5,
+    "bodyShape": "slender",
+    "minTankL": 80,
+    "minTankLengthCm": 90,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      4.5,
+      6.8
+    ],
+    "gh": [
+      1,
+      5
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more with females outnumbering males. A few males in a small tank can injure or kill each other.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "grindal worms",
+      "moina",
+      "micro pellets",
+      "crushed flake"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "blackwater",
+      "conspecific-aggression",
+      "needs-cover",
+      "jumper",
+      "slow-eater"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      13,
+      22
+    ],
+    "compatibility": "Keep it as the main fish, or with Boraras, small Corydoras, Otocinclus and Apistogramma. Pushy eaters such as serpae or black skirt tetras will keep it from feeding.",
+    "care": "Males fight harder than other pencilfish, so break up sightlines with dense stems and wood. Needs soft water, a mature tank and small live or frozen food most days.",
+    "sexing": "Males are solid red between the dark stripes with a white mark at the front base of the dorsal fin; females are paler and stockier.",
+    "look": {
+      "primary": "#C9211E",
+      "secondary": "#1E1613",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus mortenthaleri",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-mortenthaleri/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Coral Red Pencilfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/coral-red-pencilfish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "dwarf-pencilfish",
+    "name": "Dwarf pencilfish",
+    "scientific": "Nannostomus marginatus",
+    "aliases": [
+      "Marginatus pencilfish"
+    ],
+    "varieties": [
+      "Gold dwarf pencilfish"
+    ],
+    "covers": [
+      "dwarf-pencilfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Guyana, Suriname and the middle to lower Amazon",
+    "sizeCm": 3.2,
+    "bodyShape": "slender",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more, more females than males. Dominant males squabble but rarely do damage if there is cover.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "moina",
+      "grindal worms",
+      "powdered flake",
+      "micro pellets"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "jumper",
+      "slow-eater",
+      "blackwater"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      5,
+      15
+    ],
+    "compatibility": "Mixes well with chili rasboras, ember tetras, pygmy Corydoras and Otocinclus, and is safe with adult dwarf shrimp. Fast or large feeders make it hide and lose weight.",
+    "care": "Only add it to a tank that has run for a few months, since it reacts badly to unstable water. Use a sponge filter or baffled outflow and feed very small foods daily.",
+    "sexing": "Females are deeper-bodied; most males have thickened anal fin rays and stronger red.",
+    "look": {
+      "primary": "#D9BE7A",
+      "secondary": "#2B1D17",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus marginatus",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-marginatus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Dwarf Pencilfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/dwarf-pencilfish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hockeystick-pencilfish",
+    "name": "Hockeystick pencilfish",
+    "scientific": "Nannostomus eques",
+    "aliases": [
+      "Brown pencilfish",
+      "Brown-tailed pencilfish",
+      "Rocket pencilfish",
+      "Diptail pencilfish",
+      "Tubemouth pencilfish",
+      "Nannobrycon eques"
+    ],
+    "varieties": [],
+    "covers": [
+      "hockeystick-pencilfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Central and upper Amazon, Orinoco and rivers of Guyana",
+    "sizeCm": 4.5,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. It hangs head-up in loose groups near the surface and is bolder in numbers.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "daphnia",
+      "floating micro pellets",
+      "crushed flake",
+      "white mosquito larvae"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "jumper",
+      "slow-eater",
+      "blackwater"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "A calm partner for small tetras, Corydoras, small loricariids and Apistogramma. It stops eating around boisterous tankmates such as danios or serpae tetras.",
+    "care": "Floating plants and slow flow matter most, because it spends the day tilted upwards just under the surface. Offer food that floats or sinks slowly.",
+    "sexing": "Males are slimmer and brighter with an enlarged anal fin; females are fuller.",
+    "look": {
+      "primary": "#A98658",
+      "secondary": "#3A2417",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus eques",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-eques/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Hockeystick Pencilfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/hockeystick-pencilfish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "purple-pencilfish",
+    "name": "Purple pencilfish",
+    "scientific": "Nannostomus rubrocaudatus",
+    "aliases": [
+      "Coral red II pencilfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "purple-pencilfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Reported from the Marañón drainage in Peru",
+    "sizeCm": 3.5,
+    "bodyShape": "slender",
+    "minTankL": 80,
+    "minTankLengthCm": 90,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      6
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more, females in the majority. Males spar constantly, and a crowd spreads the pressure.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "grindal worms",
+      "moina",
+      "micro pellets",
+      "small frozen daphnia"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "blackwater",
+      "conspecific-aggression",
+      "needs-cover",
+      "jumper",
+      "slow-eater"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      15,
+      22
+    ],
+    "compatibility": "Suitable company includes kuhli loaches, small Corydoras, Boraras and Mikrogeophagus rams. Do not mix it with coral red pencilfish in a small tank, as males of both compete.",
+    "care": "Give it a long planted tank with a dark base and very soft, steady water. Daily small live or frozen food keeps the violet and red colour strong.",
+    "sexing": "Breeding males are violet-red with thickened third to sixth anal fin rays; females are fuller and duller.",
+    "look": {
+      "primary": "#8E3F6B",
+      "secondary": "#1D1418",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus rubrocaudatus",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-rubrocaudatus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Purple Pencilfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/purple-pencilfish"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Purple Pencilfish listing",
+        "url": "https://www.wetspottropicalfish.com/product/nannostomus-rubrocaudatus/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "one-lined-pencilfish",
+    "name": "One-lined pencilfish",
+    "scientific": "Nannostomus unifasciatus",
+    "aliases": [
+      "One line pencilfish",
+      "Nannobrycon unifasciatus"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Upper Amazon and Orinoco, plus Guyana",
+    "sizeCm": 5,
+    "bodyShape": "slender",
+    "minTankL": 70,
+    "minTankLengthCm": 75,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. Rival males seldom fight.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "baby brine shrimp",
+      "crushed flake",
+      "floating micro pellets"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "jumper",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "One of the gentlest pencilfish and a good dither for Apistogramma and rams. Pair it with small tetras and Corydoras, not with barbs or larger cichlids.",
+    "care": "Swims at an angle near the surface, so keep the top third planted and calm. New imports are thin; feed small frozen foods two or three times a day until they fill out.",
+    "sexing": "Males are slimmer with a larger, more colourful anal fin.",
+    "look": {
+      "primary": "#C6B58A",
+      "secondary": "#2A1B14",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus unifasciatus",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-unifasciatus/"
+      },
+      {
+        "title": "FishBase: Nannostomus unifasciatus",
+        "url": "https://www.fishbase.se/summary/Nannostomus-unifasciatus.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "three-lined-pencilfish",
+    "name": "Three-lined pencilfish",
+    "scientific": "Nannostomus trifasciatus",
+    "aliases": [
+      "Three-stripe pencilfish"
+    ],
+    "varieties": [
+      "Super red three-lined pencilfish"
+    ],
+    "covers": [],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Western Amazon in Brazil, Peru, Colombia and Bolivia, plus Guyana",
+    "sizeCm": 4.5,
+    "bodyShape": "slender",
+    "minTankL": 70,
+    "minTankLengthCm": 75,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5,
+      7.2
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more so that male aggression is shared out.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "moina",
+      "grindal worms",
+      "micro pellets"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "jumper",
+      "slow-eater",
+      "conspecific-aggression"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      12
+    ],
+    "compatibility": "Lives well with ember tetras, Otocinclus, small Corydoras and Apistogramma. Avoid hatchetfish and other slow surface fish, which territorial males push around.",
+    "care": "Less demanding than the red pencilfish, so it is a fair step up from Beckford's. Crowding males into a tank under 75 cm long leads to torn fins.",
+    "sexing": "Males show stronger red in the fins and flank; females are clearly rounder.",
+    "look": {
+      "primary": "#D8B25E",
+      "secondary": "#B5241F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus trifasciatus",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-trifasciatus/"
+      },
+      {
+        "title": "FishBase: Nannostomus trifasciatus",
+        "url": "https://www.fishbase.se/summary/Nannostomus-trifasciatus.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "barred-pencilfish",
+    "name": "Barred pencilfish",
+    "scientific": "Nannostomus espei",
+    "aliases": [
+      "Espei's pencilfish",
+      "Banded pencilfish"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Mazaruni River system, Guyana",
+    "sizeCm": 3.5,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5,
+      6.5
+    ],
+    "gh": [
+      1,
+      5
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. They nip each other's fins but seldom bother other species.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "moina",
+      "grindal worms",
+      "micro pellets"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "jumper",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      18,
+      35
+    ],
+    "compatibility": "Keep alone or with very small, quiet fish such as green neon tetras, pygmy Corydoras and Otocinclus. It loses out to any fast feeder.",
+    "care": "Needs very soft, settled water and shaded cover from leaf litter and fine-leaved plants. Buy only fish that are already eating prepared food in the shop.",
+    "sexing": "Males have darker bars and more colour in the fins, and are slimmer.",
+    "look": {
+      "primary": "#C7A35B",
+      "secondary": "#2A201A",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nannostomus espei",
+        "url": "https://www.seriouslyfish.com/species/nannostomus-espei/"
+      },
+      {
+        "title": "Aqua Imports: Tetras and Rasboras price list",
+        "url": "https://www.aqua-imports.com/product-category/freshwater/freshwater-fish/tetras-and-rasboras/page/3/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "giant-silver-hatchetfish",
+    "name": "Giant silver hatchetfish",
+    "scientific": "Thoracocharax securis",
+    "aliases": [
+      "Giant hatchetfish",
+      "Gasteropelecus securis"
+    ],
+    "varieties": [],
+    "covers": [
+      "giant-silver-hatchetfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Slow, soft waters of the Amazon basin in Brazil and Peru",
+    "sizeCm": 8,
+    "bodyShape": "deep",
+    "minTankL": 200,
+    "minTankLengthCm": 120,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Small groups stay pinned to one corner.",
+    "levels": [
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "small crickets",
+      "floating pellets",
+      "bloodworm",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "jumper",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      6
+    ],
+    "priceUsd": [
+      7,
+      15
+    ],
+    "compatibility": "Choose quiet company that leaves the surface alone, such as Corydoras, medium tetras, Geophagus and small plecos. Oscars and other predatory cichlids will eat or terrify it.",
+    "care": "The largest hatchetfish needs open surface area more than depth. A weighted, gap-free lid is essential, and nitrate should stay low because it reacts poorly to neglected water.",
+    "sexing": "Hard to tell; females look fuller when carrying eggs.",
+    "look": {
+      "primary": "#CBD3D6",
+      "secondary": "#6E7A80",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Giant Silver Hatchetfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/giant-silver-hatchetfish"
+      },
+      {
+        "title": "FishBase: Thoracocharax securis",
+        "url": "https://www.fishbase.se/summary/Thoracocharax-securis.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "silver-hatchetfish",
+    "name": "Silver hatchetfish",
+    "scientific": "Gasteropelecus sternicla",
+    "aliases": [
+      "Common hatchetfish",
+      "River hatchetfish"
+    ],
+    "varieties": [
+      "Albino silver hatchetfish"
+    ],
+    "covers": [],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Amazon, Guianas, Venezuela and the Paraguay basin",
+    "sizeCm": 6,
+    "bodyShape": "deep",
+    "minTankL": 110,
+    "minTankLengthCm": 100,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. A lone fish never settles.",
+    "levels": [
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "floating flake",
+      "bloodworm",
+      "daphnia",
+      "floating micro pellets"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "jumper",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Fits a calm South American tank with Corydoras, small plecos, neon or rummy-nose tetras and dwarf cichlids. Danios, larger barbs and gouramis crowd it off the surface.",
+    "care": "The toughest hatchetfish once settled, but new imports are delicate, so quarantine them and start with live or frozen food. Close every lid gap, as it can clear several metres.",
+    "sexing": "Females are noticeably rounder when full of eggs.",
+    "look": {
+      "primary": "#C9D0CF",
+      "secondary": "#2E3338",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Gasteropelecus sternicla",
+        "url": "https://www.seriouslyfish.com/species/gasteropelecus-sternicla/"
+      },
+      {
+        "title": "FishBase: Gasteropelecus sternicla",
+        "url": "https://www.fishbase.se/summary/Gasteropelecus-sternicla.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "platinum-hatchetfish",
+    "name": "Platinum hatchetfish",
+    "scientific": "Thoracocharax stellatus",
+    "aliases": [
+      "Spotfin hatchetfish"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Orinoco, Amazon and Paraná basins",
+    "sizeCm": 7.5,
+    "bodyShape": "deep",
+    "minTankL": 220,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more in open surface water.",
+    "levels": [
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "small crickets",
+      "floating pellets",
+      "bloodworm",
+      "daphnia"
+    ],
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "jumper",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      6
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Goes with medium tetras, Corydoras, Geophagus, Satanoperca and plecos that feed lower down. It competes badly with fast surface feeders such as rainbowfish.",
+    "care": "In the wild it lives almost entirely on land insects, so give fruit flies or small crickets regularly. Needs a long tank with a tight lid and some floating cover.",
+    "sexing": "Egg-filled females look rounder; otherwise the sexes match.",
+    "look": {
+      "primary": "#D6DDDE",
+      "secondary": "#3B4147",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Thoracocharax stellatus",
+        "url": "https://www.seriouslyfish.com/species/thoracocharax-stellatus/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Platinum Hatchetfish listing",
+        "url": "https://www.wetspottropicalfish.com/product/thoracocharax-stellatus/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "marbled-hatchetfish",
+    "name": "Marbled hatchetfish",
+    "scientific": "Carnegiella strigata",
+    "aliases": [
+      "Marble hatchetfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "marbled-hatchetfish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Amazon, Orinoco and Guiana blackwaters; mostly exported from the Rio Negro",
+    "sizeCm": 4,
+    "bodyShape": "deep",
+    "minTankL": 70,
+    "minTankLengthCm": 75,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      4.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. They hang still in a tight group just under the surface.",
+    "levels": [
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "floating micro pellets",
+      "baby brine shrimp",
+      "daphnia",
+      "crushed flake"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "jumper",
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Good above cardinal tetras, small Corydoras, Otocinclus and Apistogramma. Keep it away from territorial Beckford's or three-lined pencilfish and from any fish that rushes the surface.",
+    "care": "Nearly all are wild-caught, so quarantine new fish and watch for white spot. Soft acidic water, low nitrate and a sealed lid decide whether they last.",
+    "sexing": "Not reliable; fuller fish are assumed to be females.",
+    "look": {
+      "primary": "#BFB48B",
+      "secondary": "#33291F",
+      "pattern": "marbled",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Carnegiella strigata",
+        "url": "https://www.seriouslyfish.com/species/carnegiella-strigata/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Marbled Hatchetfish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/marbled-hatchetfish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "pygmy-hatchet-fish",
+    "name": "Pygmy hatchetfish",
+    "scientific": "Carnegiella myersi",
+    "aliases": [
+      "Myers' hatchetfish"
+    ],
+    "varieties": [],
+    "covers": [
+      "pygmy-hatchet-fish"
+    ],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Peruvian Amazon near Yurimaguas; also Bolivia",
+    "sizeCm": 2.8,
+    "bodyShape": "deep",
+    "minTankL": 45,
+    "minTankLengthCm": 50,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      6
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; six is the bare minimum.",
+    "levels": [
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "floating micro pellets",
+      "powdered flake",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "jumper",
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      5,
+      8
+    ],
+    "compatibility": "Keep with other tiny, slow fish such as pygmy Corydoras, chili rasboras and Otocinclus. It can share a tank with marbled or black-winged hatchetfish, but not with active tetras.",
+    "care": "Almost no surface movement, dim light and floating plants keep it calm. Drop food on the surface in small amounts, as it ignores anything that sinks.",
+    "sexing": "Not confirmed; females are probably wider seen from above.",
+    "look": {
+      "primary": "#D3CDB0",
+      "secondary": "#4A4336",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Carnegiella myersi",
+        "url": "https://www.seriouslyfish.com/species/carnegiella-myersi/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Pygmy Hatchetfish listing",
+        "url": "https://www.wetspottropicalfish.com/product/carnegiella-myersi/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "marbled-headstander",
+    "name": "Marbled headstander",
+    "scientific": "Abramites hypselonotus",
+    "aliases": [
+      "High-backed headstander"
+    ],
+    "varieties": [],
+    "covers": [
+      "marbled-headstander"
+    ],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Amazon, Orinoco and Paraguay-Paraná basins; weedy margins",
+    "sizeCm": 14,
+    "bodyShape": "deep",
+    "minTankL": 350,
+    "minTankLengthCm": 150,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more, ideally eight. In twos and threes the dominant fish wears the others down.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "spirulina flake",
+      "blanched courgette",
+      "frozen mysis",
+      "bloodworm"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "caution",
+    "flags": [
+      "conspecific-aggression",
+      "fin-nipper",
+      "plant-eater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      6,
+      10
+    ],
+    "priceUsd": [
+      10,
+      25
+    ],
+    "compatibility": "Suits medium barbs, rainbowfish, robust characins, loaches and catfish. Leave out angelfish, long-finned gouramis and small timid tetras, because it nips trailing fins.",
+    "care": "Swims head-down among roots, so provide upright wood and tough plants such as Anubias and Java fern. Soft-leaved plants get eaten; feed greens daily to reduce the damage.",
+    "sexing": "Mature females are deeper in the body.",
+    "look": {
+      "primary": "#B49B67",
+      "secondary": "#3B2C1C",
+      "pattern": "mottled",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Abramites hypselonotus",
+        "url": "https://www.seriouslyfish.com/species/abramites-hypselonotus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Marbled Headstander",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/marbled-headstander"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "spotted-headstander",
+    "name": "Spotted headstander",
+    "scientific": "Chilodus punctatus",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "spotted-headstander"
+    ],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Amazon, western Orinoco and coastal rivers of Guyana and Suriname",
+    "sizeCm": 9,
+    "bodyShape": "slender",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 4,
+    "groupNote": "One is workable, but a group of four to six with separate hiding places behaves more naturally. Chasing is common and rarely harmful.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "sinking micro pellets",
+      "blanched spinach",
+      "daphnia",
+      "bloodworm"
+    ],
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "slow-eater",
+      "blackwater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      9,
+      18
+    ],
+    "compatibility": "A shy fish for a quiet tank with small tetras, Corydoras, small plecos, rams and keyhole cichlids. Tiger barbs and other rowdy fish keep it hidden and underfed.",
+    "care": "Add it only to a mature tank, because it is sensitive to dissolved waste. Give wood and rocks with soft algae to graze between small daily feeds.",
+    "sexing": "Males have a slightly longer dorsal fin; mature females are rounder.",
+    "look": {
+      "primary": "#C4B58C",
+      "secondary": "#4B3724",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Chilodus punctatus",
+        "url": "https://www.seriouslyfish.com/species/chilodus-punctatus/"
+      },
+      {
+        "title": "FishBase: Chilodus punctatus",
+        "url": "https://www.fishbase.se/summary/Chilodus-punctatus.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "striped-headstander",
+    "name": "Striped headstander",
+    "scientific": "Anostomus anostomus",
+    "aliases": [
+      "Striped anostomus"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Amazon and Orinoco basins and the Guianas; rocky, flowing water",
+    "sizeCm": 16,
+    "bodyShape": "slender",
+    "minTankL": 250,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 1,
+    "groupNote": "Keep one, or seven or more in a tank of 400 L upwards. Groups of two to five fight.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "spirulina flake",
+      "blanched courgette",
+      "frozen brine shrimp",
+      "bloodworm"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "conspecific-aggression",
+      "territorial",
+      "jumper",
+      "high-oxygen",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      7,
+      12
+    ],
+    "priceUsd": [
+      12,
+      25
+    ],
+    "compatibility": "A single fish mixes with larger tetras, peaceful cichlids, doradids and plecos that accept current. Do not combine it with other headstanders in a tank under 150 cm.",
+    "care": "Narrow upright gaps between rocks or wood let each fish wedge itself out of sight, which cuts fighting. Strong flow and daily algae-based food keep it in condition.",
+    "sexing": "Mature females are slightly larger and rounder.",
+    "look": {
+      "primary": "#D9BE62",
+      "secondary": "#1D1713",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Anostomus anostomus",
+        "url": "https://www.seriouslyfish.com/species/anostomus-anostomus/"
+      },
+      {
+        "title": "FishBase: Anostomus anostomus",
+        "url": "https://www.fishbase.se/summary/Anostomus-anostomus.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "flagtail-prochilodus",
+    "name": "Flagtail prochilodus",
+    "scientific": "Semaprochilodus insignis",
+    "aliases": [
+      "Kissing prochilodus",
+      "Flagtail characin",
+      "Jaraqui"
+    ],
+    "varieties": [],
+    "covers": [
+      "flagtail-prochilodus"
+    ],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Central and western Amazon basin; a migratory river fish",
+    "sizeCm": 30,
+    "bodyShape": "standard",
+    "minTankL": 700,
+    "minTankLengthCm": 180,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 1,
+    "groupNote": "One, or six or more in a tank well above 1000 L. Small groups bully the weakest fish.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "semi-aggressive",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "algae wafers",
+      "spirulina pellets",
+      "blanched spinach",
+      "cucumber",
+      "frozen mysis"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper",
+      "conspecific-aggression",
+      "plant-eater",
+      "high-oxygen",
+      "wild-caught",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      10,
+      15
+    ],
+    "priceUsd": [
+      25,
+      90
+    ],
+    "compatibility": "Suits very large tanks with big plecos, peaceful cichlids, knifefish and characins of similar size. Avoid pairing it with other flagtails in small numbers, since they harry each other.",
+    "care": "Wild fish live on algae film and fine detritus, so a meaty diet does not suit them; offer greens and wafers several times a day. Needs a covered tank at least 180 cm long with mature filtration.",
+    "sexing": "Unknown from the outside; ripe females are probably fuller.",
+    "look": {
+      "primary": "#C6CCCB",
+      "secondary": "#D9A32B",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Flagtail Prochilodus",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/flagtail-prochilodus"
+      },
+      {
+        "title": "FishBase: Semaprochilodus insignis",
+        "url": "https://www.fishbase.se/summary/Semaprochilodus-insignis.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "silver-prochilodus",
+    "name": "Silver prochilodus",
+    "scientific": "Semaprochilodus taeniurus",
+    "aliases": [
+      "Flagtail characin",
+      "Fei Feng",
+      "Silver flagtail"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Central Amazon basin, Brazil",
+    "sizeCm": 30,
+    "bodyShape": "standard",
+    "minTankL": 700,
+    "minTankLengthCm": 180,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      18
+    ],
+    "minGroup": 1,
+    "groupNote": "One alone, or six or more in a very large tank.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "semi-aggressive",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "algae wafers",
+      "blanched courgette and spinach",
+      "spirulina pellets",
+      "small frozen foods"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper",
+      "conspecific-aggression",
+      "plant-eater",
+      "high-oxygen",
+      "wild-caught",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      10,
+      15
+    ],
+    "priceUsd": [
+      30,
+      150
+    ],
+    "compatibility": "Often used as a companion for arowana, large characins, doradids and big plecos. Other flagtails trigger chasing unless there are at least six.",
+    "care": "Grows to about 30 cm and never stops moving, so a 180 cm tank is the starting point. Keep algae foods available through the day and skip soft plants.",
+    "sexing": "Mature females are reported to be rounder in the belly.",
+    "look": {
+      "primary": "#D2D8D8",
+      "secondary": "#E0A526",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Semaprochilodus taeniurus",
+        "url": "https://www.seriouslyfish.com/species/semaprochilodus-taeniurus/"
+      },
+      {
+        "title": "FishBase: Semaprochilodus taeniurus",
+        "url": "https://www.fishbase.se/summary/Semaprochilodus-taeniurus.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "silver-dollar",
+    "name": "Silver dollar",
+    "scientific": "Metynnis argenteus",
+    "aliases": [
+      "Metynnis hypsauchen",
+      "Common silver dollar",
+      "Metynnis"
+    ],
+    "varieties": [
+      "Striped silver dollar"
+    ],
+    "covers": [
+      "silver-dollar"
+    ],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Tapajós drainage (M. argenteus); Amazon, Paraguay and Guiana rivers (M. hypsauchen)",
+    "sizeCm": 15,
+    "bodyShape": "deep",
+    "minTankL": 375,
+    "minTankLengthCm": 150,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 5,
+    "groupNote": "Five or more. A single silver dollar is skittish and hides.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "herbivore",
+    "foods": [
+      "romaine lettuce",
+      "blanched courgette and peas",
+      "spirulina flake",
+      "algae wafers",
+      "occasional bloodworm"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "caution",
+    "flags": [
+      "plant-eater",
+      "jumper",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      8,
+      12
+    ],
+    "priceUsd": [
+      6,
+      19
+    ],
+    "compatibility": "A solid schooling fish for severums, Geophagus, larger plecos and doradid catfish. Tiny tetras and fry may be eaten, and violent cichlids such as large jaguars injure it.",
+    "care": "It eats live plants fast, so use wood, rocks and dim light instead of a planted layout. Two near-identical species are sold under this name and need the same care.",
+    "sexing": "Males have a longer, redder front to the anal fin.",
+    "look": {
+      "primary": "#CDD4D6",
+      "secondary": "#B5563A",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Metynnis argenteus",
+        "url": "https://www.seriouslyfish.com/species/metynnis-argenteus/"
+      },
+      {
+        "title": "Seriously Fish: Metynnis hypsauchen",
+        "url": "https://www.seriouslyfish.com/species/metynnis-hypsauchen/"
+      },
+      {
+        "title": "FishBase: Metynnis hypsauchen",
+        "url": "https://www.fishbase.se/summary/Metynnis-hypsauchen.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "spotted-silver-dollar",
+    "name": "Spotted silver dollar",
+    "scientific": "Metynnis lippincottianus",
+    "aliases": [
+      "Spotted metynnis"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Lower and middle Amazon and the Oyapock",
+    "sizeCm": 14,
+    "bodyShape": "deep",
+    "swallowsCm": 3.5,
+    "minTankL": 300,
+    "minTankLengthCm": 150,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 5,
+    "groupNote": "Five or more to keep it from panicking.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "blanched spinach and courgette",
+      "spirulina flake",
+      "algae wafers",
+      "brine shrimp as a treat"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "caution",
+    "flags": [
+      "plant-eater",
+      "jumper",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      8,
+      12
+    ],
+    "priceUsd": [
+      10,
+      25
+    ],
+    "compatibility": "Good with plecos, doradids, medium eartheaters and other silver dollars. Neon-sized fish are at risk once it is grown.",
+    "care": "Stable soft water and shaded retreats prevent the sudden dashes that damage its eyes and scales. Give leafy greens every day.",
+    "sexing": "Males have a longer anal fin that may turn red.",
+    "look": {
+      "primary": "#C7CCC6",
+      "secondary": "#6C6F68",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Metynnis lippincottianus",
+        "url": "https://www.seriouslyfish.com/species/metynnis-lippincottianus/"
+      },
+      {
+        "title": "FishBase: Metynnis lippincottianus",
+        "url": "https://www.fishbase.se/summary/Metynnis-lippincottianus.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "redhook-silver-dollar",
+    "name": "Red hook silver dollar",
+    "scientific": "Myloplus rubripinnis",
+    "aliases": [
+      "Redhook myleus",
+      "Myleus rubripinnis",
+      "Redhook pacu"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "oddball",
+    "origin": "Amazon and Orinoco basins and Guiana Shield rivers",
+    "sizeCm": 25,
+    "bodyShape": "deep",
+    "minTankL": 600,
+    "minTankLengthCm": 180,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 5,
+    "groupNote": "Five or more; single fish stay fearful.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "romaine lettuce and spinach",
+      "courgette",
+      "soaked herbivore pellets",
+      "algae wafers"
+    ],
+    "wasteFactor": 1.5,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "plant-eater",
+      "jumper",
+      "needs-cover",
+      "high-oxygen",
+      "wild-caught",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      10,
+      15
+    ],
+    "priceUsd": [
+      18,
+      35
+    ],
+    "compatibility": "Keep with other large, calm fish such as big plecos, Geophagus and doradids. It is often sold as an ordinary silver dollar but ends up nearly twice as long.",
+    "care": "Wild fish pass 40 cm, and 25 cm is normal at home, so a 180 cm tank is the minimum for a group. Mind your fingers, as the teeth can bite hard.",
+    "sexing": "Not established; males may carry a longer anal fin.",
+    "look": {
+      "primary": "#C9CED0",
+      "secondary": "#C4261D",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Myloplus rubripinnis",
+        "url": "https://www.seriouslyfish.com/species/myloplus-rubripinnis/"
+      },
+      {
+        "title": "FishBase: Myloplus rubripinnis",
+        "url": "https://www.fishbase.se/summary/Myloplus-rubripinnis.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "pink-tail-chalceus",
+    "name": "Pink-tail chalceus",
+    "scientific": "Chalceus macrolepidotus",
+    "aliases": [
+      "Pink-tailed chalceus"
+    ],
+    "varieties": [],
+    "covers": [
+      "pink-tail-chalceus"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Oxygen-rich rivers of northern South America, including the Guianas and Venezuela",
+    "sizeCm": 25,
+    "bodyShape": "slender",
+    "minTankL": 500,
+    "minTankLengthCm": 180,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "minGroup": 1,
+    "groupNote": "One, or six or more in a tank of 750 L upwards. Small groups squabble until one fish is left.",
+    "levels": [
+      "top"
+    ],
+    "activity": 5,
+    "temperament": "semi-aggressive",
+    "difficulty": "advanced",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "floating carnivore pellets",
+      "chopped prawn",
+      "earthworms",
+      "krill",
+      "bloodworm"
+    ],
+    "wasteFactor": 1.3,
+    "flow": "high",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "predator",
+      "shrimp-eater",
+      "jumper",
+      "territorial",
+      "conspecific-aggression",
+      "high-oxygen",
+      "wild-caught",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      10,
+      15
+    ],
+    "priceUsd": [
+      13,
+      35
+    ],
+    "compatibility": "Works with Geophagus, silver dollars, Leporinus, plecos and other sturdy fish over 12 cm. It swallows neon-sized fish and drives off other large surface dwellers.",
+    "care": "A fast, nervous surface fish that hits the lid hard, so weigh the covers down. Large scales come off in transport; keep new arrivals in clean, dim, well-aerated water while they heal.",
+    "sexing": "No clear outward difference; females look fuller past about 20 cm.",
+    "look": {
+      "primary": "#C7CFD3",
+      "secondary": "#D3477A",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Chalceus macrolepidotus",
+        "url": "https://www.seriouslyfish.com/species/chalceus-macrolepidotus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Pink-tailed Chalceus",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/pink-tail-chalceus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "red-tail-hemiodus-tetra",
+    "name": "Red-tail hemiodus",
+    "scientific": "Hemiodus gracilis",
+    "aliases": [
+      "Slender hemiodus",
+      "Red-tailed hemiodus",
+      "Hemiodopsis gracilis"
+    ],
+    "varieties": [],
+    "covers": [
+      "red-tail-hemiodus-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Negro, Tapajós, Madeira and other Amazon rivers, plus the Orinoco",
+    "sizeCm": 16,
+    "bodyShape": "slender",
+    "minTankL": 350,
+    "minTankLengthCm": 150,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.8,
+      7.2
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. It is a true schooling fish and panics alone.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "small pellets",
+      "algae wafers",
+      "spirulina flake",
+      "frozen brine shrimp"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "high",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper",
+      "high-oxygen",
+      "plant-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      6,
+      10
+    ],
+    "priceUsd": [
+      12,
+      22
+    ],
+    "compatibility": "Fits a big South American tank with Geophagus, Satanoperca, severums and plecos. Its constant speed unsettles hatchetfish, dwarf cichlids and other quiet fish.",
+    "care": "Give a long open run with strong flow and a tight cover, since new fish bolt upwards. Include green foods every day.",
+    "sexing": "Not established; mature females are probably rounder.",
+    "look": {
+      "primary": "#C9D0CC",
+      "secondary": "#C5402F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hemiodus gracilis",
+        "url": "https://www.seriouslyfish.com/species/hemiodus-gracilis/"
+      },
+      {
+        "title": "FishBase: Hemiodus gracilis",
+        "url": "https://www.fishbase.se/summary/Hemiodus-gracilis.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "splash-tetra",
+    "name": "Splash tetra",
+    "scientific": "Copella arnoldi",
+    "aliases": [
+      "Splashing tetra",
+      "Jumping characin",
+      "Copeina arnoldi"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "pencilfish-hatchetfish",
+    "origin": "Lower Amazon and coastal drainages of the Guianas",
+    "sizeCm": 6,
+    "bodyShape": "slender",
+    "minTankL": 80,
+    "minTankLengthCm": 90,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with both sexes, so males have rivals to display to.",
+    "levels": [
+      "top"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "baby brine shrimp",
+      "daphnia",
+      "floating micro pellets"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "jumper",
+      "needs-cover",
+      "blackwater"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      7,
+      12
+    ],
+    "compatibility": "Peaceful with small tetras, pencilfish, Corydoras and Apistogramma. Avoid heavy surface feeders that spoil its spawning spot.",
+    "care": "Pairs leap out together and stick eggs to a leaf or lid above the water, then the male splashes them until they hatch. Leave 10 cm of covered air space with overhanging leaves.",
+    "sexing": "Males are larger, more colourful and have longer fins.",
+    "look": {
+      "primary": "#B99567",
+      "secondary": "#C6402E",
+      "pattern": "lateral-stripe",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Copella arnoldi",
+        "url": "https://www.seriouslyfish.com/species/copella-arnoldi/"
+      },
+      {
+        "title": "FishBase: Copella arnoldi",
+        "url": "https://www.fishbase.se/summary/Copella-arnoldi.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "neon-tetra",
+    "popular": true,
+    "name": "Neon tetra",
+    "scientific": "Paracheirodon innesi",
+    "aliases": [
+      "Neon"
+    ],
+    "varieties": [
+      "Albino neon tetra",
+      "Gold neon tetra",
+      "Diamond neon tetra",
+      "Longfin neon tetra",
+      "Short-bodied neon tetra"
+    ],
+    "covers": [
+      "neon-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Forest stream tributaries of the upper Amazon in Colombia, Brazil and Peru; shop fish are farmed",
+    "sizeCm": 3.5,
+    "bodyShape": "slender",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      21,
+      25
+    ],
+    "ph": [
+      5,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight at least, and fifteen or more looks and behaves far better.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "daphnia",
+      "baby brine shrimp",
+      "frozen bloodworm"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      3,
+      8
+    ],
+    "priceUsd": [
+      1.5,
+      5
+    ],
+    "compatibility": "Good with Corydoras, Otocinclus, other small tetras, harlequin rasboras and honey gouramis. Adult angelfish eat neons, and the 28 C and up that discus need is too warm for them.",
+    "care": "Choose a batch with no pale patches or loners, because neon tetra disease has no reliable cure and spreads when others eat the dead. Add them to a settled tank, not a new one, and keep it below 26 C.",
+    "sexing": "Females are rounder and slightly larger, which bends the blue stripe.",
+    "look": {
+      "primary": "#1FA9D6",
+      "secondary": "#D8232A",
+      "pattern": "neon-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Paracheirodon innesi",
+        "url": "https://www.seriouslyfish.com/species/paracheirodon-innesi/"
+      },
+      {
+        "title": "FishBase: Paracheirodon innesi",
+        "url": "https://www.fishbase.se/summary/Paracheirodon-innesi.html"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Neon Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/neon-tetra-"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rummy-nose-tetra",
+    "popular": true,
+    "name": "Rummy-nose tetra",
+    "scientific": "Petitella bleheri",
+    "aliases": [
+      "Firehead tetra",
+      "Brilliant rummynose tetra",
+      "Hemigrammus bleheri"
+    ],
+    "varieties": [
+      "Golden rummy-nose tetra",
+      "Albino rummy-nose tetra"
+    ],
+    "covers": [
+      "rummy-nose-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Rio Negro in Brazil and Rio Meta in Colombia",
+    "sizeCm": 5,
+    "bodyShape": "slender",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. It holds one of the tightest schools in the hobby, and that breaks down in small numbers.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Mixes well with cardinal tetras, Corydoras, rams, Apistogramma and discus kept at the cool end, around 27 C. Large or rowdy fish scatter the school.",
+    "care": "The red head fades within hours when water quality slips, so treat a pale nose as a prompt to test. Give 90 cm of swimming length and soft, slightly acidic water.",
+    "sexing": "Mature females are rounder than males.",
+    "look": {
+      "primary": "#C7CBB8",
+      "secondary": "#C8201E",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Petitella bleheri",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-bleheri/"
+      },
+      {
+        "title": "FishBase: Hemigrammus bleheri",
+        "url": "https://www.fishbase.se/summary/Hemigrammus-bleheri.html"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "true-rummy-nose-tetra",
+    "name": "True rummy-nose tetra",
+    "scientific": "Petitella rhodostoma",
+    "aliases": [
+      "Hemigrammus rhodostomus",
+      "Banded rummy-nose tetra"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Orinoco and lower Amazon in Venezuela and Brazil",
+    "sizeCm": 5,
+    "bodyShape": "slender",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more, kept as a single tight school.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Same companions as the common rummy-nose: small tetras, pencilfish, Corydoras and dwarf cichlids. It will school with P. bleheri, which is what most shops actually sell.",
+    "care": "Told apart by a dark blotch under the tail base and red that stops at the gill cover. Weekly partial water changes keep the red strong, and hard alkaline water washes it out.",
+    "sexing": "Females are clearly deeper-bodied when mature.",
+    "look": {
+      "primary": "#C9CCB9",
+      "secondary": "#C22A22",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Petitella rhodostoma",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-rhodostomus/"
+      },
+      {
+        "title": "FishBase: Petitella rhodostoma",
+        "url": "https://www.fishbase.se/summary/Petitella-rhodostoma.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "false-rummynose",
+    "name": "False rummy-nose tetra",
+    "scientific": "Petitella georgiae",
+    "aliases": [
+      "Peruvian rummynose tetra",
+      "False rummynose"
+    ],
+    "varieties": [],
+    "covers": [
+      "false-rummynose"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Purus, Negro and Madeira drainages in Peru and Brazil",
+    "sizeCm": 5.5,
+    "bodyShape": "slender",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more in one school.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "daphnia",
+      "white mosquito larvae"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "A steady dither fish for shy cichlids, and fine with small tetras, Corydoras, Apistogramma and small plecos. Avoid barbs and larger tetras that nip or chase.",
+    "care": "Looks washed out in bare or bright tanks, so use a dark base and plants. It resents poor water more than most tetras; small, regular changes suit it best.",
+    "sexing": "Females are more heavily built.",
+    "look": {
+      "primary": "#C5C9B4",
+      "secondary": "#B82E22",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Petitella georgiae",
+        "url": "https://www.seriouslyfish.com/species/petitella-georgiae/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: False Rummynose",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/false-rummynose"
+      },
+      {
+        "title": "FishBase: Petitella georgiae",
+        "url": "https://www.fishbase.se/summary/Petitella-georgiae.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "serpae-tetra",
+    "popular": true,
+    "name": "Serpae tetra",
+    "scientific": "Megalamphodus eques",
+    "aliases": [
+      "Hyphessobrycon eques",
+      "Red minor tetra",
+      "Jewel tetra",
+      "Callistus tetra",
+      "Blood tetra"
+    ],
+    "varieties": [
+      "Longfin serpae tetra",
+      "Super red serpae tetra",
+      "Balloon serpae tetra"
+    ],
+    "covers": [
+      "serpae-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Amazon, Guaporé and Paraguay basins; shop fish are farmed",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "minGroup": 12,
+    "groupNote": "Twelve or more in open water keeps the pecking order inside the group. Groups of four to six are the usual cause of torn fins.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "daphnia",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Pair with quick, short-finned fish such as black skirt tetras, danios, barbs and Corydoras. Never with bettas, guppies, angelfish or long-finned gouramis, whose fins it bites.",
+    "care": "Hardy and undemanding on water. Behaviour is the hard part: keep a big group, spread food over the whole surface and leave room to chase.",
+    "sexing": "Females are rounder and slightly larger; males are redder.",
+    "look": {
+      "primary": "#C2301F",
+      "secondary": "#1A1414",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus eques",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-eques/"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon eques",
+        "url": "https://www.fishbase.se/summary/Hyphessobrycon-eques.html"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "red-phantom-tetra",
+    "name": "Red phantom tetra",
+    "scientific": "Megalamphodus sweglesi",
+    "aliases": [
+      "Hyphessobrycon sweglesi",
+      "Swegles's tetra"
+    ],
+    "varieties": [
+      "Rubra red phantom tetra"
+    ],
+    "covers": [
+      "red-phantom-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Upper and middle Orinoco in Colombia and Venezuela",
+    "sizeCm": 4,
+    "bodyShape": "deep",
+    "minTankL": 72,
+    "minTankLengthCm": 80,
+    "tempC": [
+      20,
+      25
+    ],
+    "ph": [
+      5,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more of both sexes. Males square up with raised fins but do little harm.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "bloodworm",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      6
+    ],
+    "compatibility": "Good with black phantom tetras, Corydoras, pencilfish and small plecos that also like 22 to 24 C. Not a match for discus or rams, which need much warmer water.",
+    "care": "It does best a little cooler than most tetras, around 22 to 24 C. Floating plants and a mature tank bring out the red; bright bare tanks leave it pink.",
+    "sexing": "Males have a taller dorsal fin; females show red, black and white in a shorter one.",
+    "look": {
+      "primary": "#C24A36",
+      "secondary": "#241717",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus sweglesi",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-sweglesi/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Red Phantom Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/red-phantom-tetra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "yellow-phantom-tetra",
+    "name": "Yellow phantom tetra",
+    "scientific": "Hyphessobrycon roseus",
+    "aliases": [
+      "Megalamphodus roseus",
+      "Golden phantom tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "yellow-phantom-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Maroni and Oyapock basins: Suriname, French Guiana and northern Brazil",
+    "sizeCm": 2.8,
+    "bodyShape": "deep",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, mixed sexes.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "daphnia",
+      "moina",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      12
+    ],
+    "compatibility": "A tiny, gentle tetra for a planted tank with ember tetras, pygmy Corydoras, pencilfish and hatchetfish. Serpae and other pushy tetras outcompete it.",
+    "care": "Feed small live or frozen foods several times a week to hold the yellow tone. A dark base and shade stop it looking transparent.",
+    "sexing": "Mature females are deeper-bodied and slightly larger.",
+    "look": {
+      "primary": "#D8B24A",
+      "secondary": "#2B1D18",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon roseus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-roseus/"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon roseus",
+        "url": "https://www.fishbase.se/summary/Hyphessobrycon-roseus.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rosy-tetra",
+    "name": "Rosy tetra",
+    "scientific": "Megalamphodus rosaceus",
+    "aliases": [
+      "Hyphessobrycon rosaceus",
+      "Whitefin tetra",
+      "White fin tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "rosy-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Essequibo, Corantijn and Suriname rivers in Guyana and Suriname",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 68,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with several males, which fan their dorsal fins at each other.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "bloodworm",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "long-fins"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      7
+    ],
+    "compatibility": "Easygoing with Corydoras, hatchetfish, rams, Apistogramma and small plecos. Keep it from tiger barbs and serpae tetras, which shred the males' long dorsal fins.",
+    "care": "Easily frightened, so give dim light, wood and thick planting. Colour is best in soft, slightly acidic water.",
+    "sexing": "Males are slimmer with a long, sickle-shaped dorsal fin; females have a red tip on a shorter one.",
+    "look": {
+      "primary": "#D98A77",
+      "secondary": "#16110F",
+      "pattern": "plain",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus rosaceus",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-rosaceus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Rosy Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/rosy-tetra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mini-rosy-tetra",
+    "name": "Mini rosy tetra",
+    "scientific": "Hyphessobrycon dorsalis",
+    "aliases": [
+      "Hyphessobrycon minor",
+      "Minor tetra",
+      "Dwarf rosy tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "mini-rosy-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Rio Caurés, Rio Negro basin, Brazil",
+    "sizeCm": 3.5,
+    "bodyShape": "standard",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more; an importer suggests fifteen to twenty.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Looks its best in a planted tank beside cardinal tetras, pencilfish and small Corydoras. Larger rosy-type tetras such as bleeding hearts push it off food.",
+    "care": "This trade name is loosely used; it is matched here to the small rosy tetra long sold as H. minor. Confirm the species with the seller and treat it as a soft-water fish.",
+    "sexing": "Males are expected to be slimmer with a taller dorsal fin; females rounder.",
+    "look": {
+      "primary": "#D3A08B",
+      "secondary": "#1B1614",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Hyphessobrycon dorsalis",
+        "url": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/hyphessobrycon-dorsalis-2/"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon dorsalis",
+        "url": "https://www.fishbase.se/summary/Hyphessobrycon-dorsalis.html"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon minor",
+        "url": "https://www.fishbase.se/summary/Hyphessobrycon-minor.html"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "strawberry-tetra",
+    "name": "Strawberry tetra",
+    "scientific": "Megalamphodus micropterus",
+    "aliases": [
+      "Hyphessobrycon micropterus",
+      "Strawberry dwarf tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "strawberry-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "São Francisco basin, eastern Brazil",
+    "sizeCm": 3.3,
+    "bodyShape": "deep",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; wild fish in particular stay hidden in fours and fives.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "crushed flake",
+      "micro pellets",
+      "moina",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "Best with other small, calm fish such as ember tetras, Otocinclus and pygmy Corydoras. Boisterous tetras like serpaes or silvertips stress it.",
+    "care": "Mostly wild-caught, so quarantine and settle it on small frozen foods. Dark substrate and shade deepen the red.",
+    "sexing": "Females are rounder; males are slimmer and redder.",
+    "look": {
+      "primary": "#CF5440",
+      "secondary": "#1D1514",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Hyphessobrycon micropterus",
+        "url": "https://www.fishbase.se/summary/Hyphessobrycon-micropterus.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Strawberry Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-micropterus/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "pretty-tetra",
+    "name": "Pretty tetra",
+    "scientific": "Hemigrammus pulcher",
+    "aliases": [
+      "Garnet tetra",
+      "Black wedge tetra",
+      "Holopristis pulchra"
+    ],
+    "varieties": [],
+    "covers": [
+      "pretty-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Upper Amazon tributaries in Peru; many shop fish are farmed",
+    "sizeCm": 4.5,
+    "bodyShape": "deep",
+    "minTankL": 68,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more to bring it out of hiding.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Peaceful with rasboras, livebearers, Corydoras, small plecos, honey gouramis and dwarf cichlids. Large or rough fish keep it in the plants.",
+    "care": "The copper-violet sheen only shows under soft light over a dark base. It adapts to moderate water but colours best on the soft, acidic side.",
+    "sexing": "Seen through the body, the swim bladder is pointed in males and rounded in females.",
+    "look": {
+      "primary": "#B88F7E",
+      "secondary": "#1C1718",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Holopristis pulchra",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-pulcher/"
+      },
+      {
+        "title": "FishBase: Hemigrammus pulcher",
+        "url": "https://www.fishbase.se/summary/Hemigrammus-pulcher.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "red-base-tetra",
+    "name": "Red-base tetra",
+    "scientific": "Hemigrammus stictus",
+    "aliases": [
+      "Redbase tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "red-base-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Slow rivers and floodplain lakes in Venezuela, Guyana and Brazil",
+    "sizeCm": 6,
+    "bodyShape": "standard",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. If the shop has only a few, wait for a full group.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "bloodworm"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      6
+    ],
+    "compatibility": "Very peaceful with other mid-sized tetras, pencilfish, Corydoras and Apistogramma. Loud, larger fish make it lose its red.",
+    "care": "Nearly always wild-caught, so quarantine and offer frozen daphnia at first. The red at the tail base strengthens in dim, soft water.",
+    "sexing": "Males are slimmer and slightly smaller than females.",
+    "look": {
+      "primary": "#C3BCA0",
+      "secondary": "#C3251E",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hemigrammus stictus",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-stictus/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Red Base Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/hemigrammus-stictus/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "ruby-tetra",
+    "name": "Ruby tetra",
+    "scientific": "Axelrodia riesei",
+    "aliases": [
+      "Red pepper tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "ruby-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Upper Río Meta near Villavicencio, Colombia",
+    "sizeCm": 2.3,
+    "bodyShape": "slender",
+    "minTankL": 45,
+    "minTankLengthCm": 45,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      4.5,
+      6.5
+    ],
+    "gh": [
+      1,
+      6
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. Males hold tiny territories, so spread cover around.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "moina",
+      "cyclops",
+      "powdered flake",
+      "micro pellets"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "For a nano tank with chili rasboras, pygmy Corydoras, Otocinclus and small pencilfish. Neon-sized tetras and bigger get to the food first.",
+    "care": "Sensitive to swings in dissolved waste, so use a mature tank and small weekly changes. Leaf litter, dim light and live food keep it red; it often fades to pink in bright tanks.",
+    "sexing": "Males are slightly smaller and deeper red; females rounder.",
+    "look": {
+      "primary": "#C2281F",
+      "secondary": "#3A1210",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Axelrodia riesei",
+        "url": "https://www.seriouslyfish.com/species/axelrodia-riesei/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Ruby Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/ruby-tetra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "toucan-tetra",
+    "name": "Toucan tetra",
+    "scientific": "Tucanoichthys tucano",
+    "aliases": [
+      "Tucano tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "toucan-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Uaupés River, upper Rio Negro, Brazil",
+    "sizeCm": 2,
+    "bodyShape": "slender",
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      4.5,
+      6.5
+    ],
+    "gh": [
+      1,
+      6
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more, with several males to watch them display.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "moina",
+      "grindal worms",
+      "cyclops",
+      "powdered flake"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      3
+    ],
+    "priceUsd": [
+      15,
+      25
+    ],
+    "compatibility": "Give it a species tank, or add only green neon tetras, pygmy Corydoras and Otocinclus. It is too small and slow for a mixed community.",
+    "care": "Needs very soft, acidic water and an established tank. Newly hatched brine shrimp most days is what keeps it alive and coloured.",
+    "sexing": "Males have reddish dorsal, tail and anal fins; females are plainer and rounder.",
+    "look": {
+      "primary": "#C98A3E",
+      "secondary": "#1B1414",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Tucanoichthys tucano",
+        "url": "https://www.seriouslyfish.com/species/tucanoichthys-tucano/"
+      },
+      {
+        "title": "FishBase: Tucanoichthys tucano",
+        "url": "https://www.fishbase.se/summary/Tucanoichthys-tucano.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "veilfin-tetra",
+    "name": "Veilfin tetra",
+    "scientific": "Hyphessobrycon elachys",
+    "aliases": [
+      "Reed tetra"
+    ],
+    "varieties": [
+      "Platinum reed tetra"
+    ],
+    "covers": [
+      "veilfin-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Paraguay and Paraná swamps and channels in Paraguay, Brazil and Argentina",
+    "sizeCm": 2,
+    "bodyShape": "standard",
+    "minTankL": 40,
+    "minTankLengthCm": 45,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more; six is the minimum.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "powdered flake",
+      "micro pellets",
+      "cyclops",
+      "baby brine shrimp",
+      "daphnia"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "long-fins"
+    ],
+    "lifespanYears": [
+      2,
+      3
+    ],
+    "priceUsd": [
+      5,
+      8
+    ],
+    "compatibility": "Pairs naturally with Corydoras hastatus, which looks alike and swims with it in the wild. Other nano fish are fine; anything that nips will ruin the males' fins.",
+    "care": "Dense plants and calm water matter more than exact chemistry. It tolerates a cool room and does not need tropical heat above 24 C.",
+    "sexing": "Males grow long dorsal and pelvic fins and a lobed anal fin; females are fuller.",
+    "look": {
+      "primary": "#BDBFA6",
+      "secondary": "#1A1816",
+      "pattern": "spots",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Reed Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/reed-tetra"
+      },
+      {
+        "title": "Practical Fishkeeping: Hyphessobrycon elachys",
+        "url": "https://www.practicalfishkeeping.co.uk/features/hyphessobrycon-elachys/"
+      },
+      {
+        "title": "Aquarium Glaser: characin archive",
+        "url": "https://www.aquariumglaser.de/en/category/09-characoids-tetra-relationship/page/3/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "raccoon-tetra",
+    "name": "Raccoon tetra",
+    "scientific": "Hyphessobrycon procyon",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "raccoon-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Rio Aripuanã, Madeira basin, Brazil; shallow clear streams with current",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 70,
+    "minTankLengthCm": 75,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.8,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with at least two males, which display without injury.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "baby brine shrimp",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      13,
+      30
+    ],
+    "compatibility": "Very peaceful with Corydoras, rummy-nose tetras, pencilfish and dwarf cichlids. Do not mix with kitty tetras (H. heliacus), since the two look alike and may cross.",
+    "care": "Undemanding in water around pH 6 to 6.5, where the yellow and the long fins develop best. Leave an open lane for swimming and males to spar.",
+    "sexing": "Males turn warm yellow-orange with longer fins; females are plainer.",
+    "look": {
+      "primary": "#D2A94A",
+      "secondary": "#17120F",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Hyphessobrycon procyon",
+        "url": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/hyphessobrycon-procyon-2/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Raccoon Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/raccoon-tetra"
+      },
+      {
+        "title": "Aqua Imports: Raccoon Tetra",
+        "url": "https://www.aqua-imports.com/product/raccoon-tetra/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "redline-tetra",
+    "name": "Red line tetra",
+    "scientific": "Hyphessobrycon amapaensis",
+    "aliases": [
+      "Amapa tetra",
+      "Scarlet tetra",
+      "Redline tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "redline-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Savanna creeks in Amapá, northern Brazil",
+    "sizeCm": 4,
+    "bodyShape": "slender",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; ten is better.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "baby brine shrimp",
+      "daphnia"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      9,
+      15
+    ],
+    "compatibility": "Suits quiet planted tanks with Corydoras, pencilfish, dwarf cichlids and small plecos. Larger or rowdy fish intimidate it and the red line fades.",
+    "care": "Give soft water, driftwood and subdued light. European-bred stock settles faster than wild fish, so ask where it came from.",
+    "sexing": "Females grow slightly larger with a fuller belly.",
+    "look": {
+      "primary": "#B9AE8E",
+      "secondary": "#C8241D",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Scarlet Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/scarlet-tetra"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon amapaensis",
+        "url": "https://www.fishbase.se/summary/Hyphessobrycon-amapaensis.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Red Line Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-amapaensis-2/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "purple-tetra",
+    "name": "Purple tetra",
+    "scientific": "Hyphessobrycon metae",
+    "aliases": [
+      "Purple neon tetra",
+      "Rio Meta tetra"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Middle Orinoco, mainly the Río Meta, in Colombia and Venezuela",
+    "sizeCm": 4.5,
+    "bodyShape": "slender",
+    "minTankL": 72,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, and it feels safer with a second schooling species nearby.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "moina",
+      "bloodworm"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      9
+    ],
+    "compatibility": "Very peaceful with cardinal tetras, pencilfish, hatchetfish, Corydoras and rams. H. peruvianus is often sold as this fish; both can share the same tank.",
+    "care": "The violet band shows only in dim, soft, tannin-stained water. Vary the diet with frozen foods to keep it bright.",
+    "sexing": "Ripe females are a little longer and deeper than males.",
+    "look": {
+      "primary": "#6C5B8E",
+      "secondary": "#2A2333",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon metae",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-metae/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Purple Neon Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-metae/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "x-ray-tetra",
+    "name": "X-ray tetra",
+    "scientific": "Pristella maxillaris",
+    "aliases": [
+      "Pristella tetra",
+      "Goldfinch tetra",
+      "Pristella riddlei"
+    ],
+    "varieties": [
+      "Golden pristella tetra",
+      "Albino pristella tetra",
+      "GloFish pristella (Starfire Red, Electric Green, Galactic Purple)"
+    ],
+    "covers": [
+      "x-ray-tetra",
+      "glofish-pristella"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Amazon, Orinoco and coastal rivers of the Guianas; shop fish are farmed",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; six is the minimum.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      3,
+      10
+    ],
+    "compatibility": "One of the safest community tetras, fine with platies, rasboras, Corydoras, kribensis and honey gouramis. Large cichlids will eat it.",
+    "care": "It copes with harder water than most tetras, which makes it a good pick for tap water up to about 20 dGH. GloFish pristellas are a genetically modified form with the same care and cannot be legally sold in the UK or EU.",
+    "sexing": "Females are larger and stockier; the pointed swim bladder shows through in males.",
+    "look": {
+      "primary": "#D6D2A8",
+      "secondary": "#E4C33A",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pristella maxillaris",
+        "url": "https://www.seriouslyfish.com/species/pristella-maxillaris/"
+      },
+      {
+        "title": "FishBase: Pristella maxillaris",
+        "url": "https://www.fishbase.se/summary/Pristella-maxillaris.html"
+      },
+      {
+        "title": "GloFish: Pristella Tetras",
+        "url": "https://shop.glofish.com/collections/glofish-pristella-tetras"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "penguin-tetra",
+    "name": "Penguin tetra",
+    "scientific": "Thayeria boehlkei",
+    "aliases": [
+      "Blackline penguin tetra",
+      "Hockeystick tetra",
+      "False penguin tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "penguin-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Upper Amazon in Peru and the Araguaia in Brazil; shop fish are farmed",
+    "sizeCm": 5.5,
+    "bodyShape": "standard",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Short-handed groups turn nippy.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "bloodworm",
+      "brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper",
+      "jumper"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "A lively partner for black neon tetras, Corydoras, rasboras, small barbs and dwarf cichlids. Leave out bettas, guppies and longfin angelfish because it nips trailing fins when bored.",
+    "care": "It rests tail-down at an angle, which is normal and not a swim bladder problem. Leave open water in the upper half and keep nitrate low.",
+    "sexing": "Females are rounder in the belly.",
+    "look": {
+      "primary": "#C9C48E",
+      "secondary": "#17130F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Thayeria boehlkei",
+        "url": "https://www.seriouslyfish.com/species/thayeria-boehlkei/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Blackline Penguin Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/penguin-tetra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "redfin-penguin-tetra",
+    "name": "Redfin penguin tetra",
+    "scientific": "Thayeria sp. 'Teles Pires'",
+    "aliases": [
+      "Red-tailed penguin tetra",
+      "Red fin penguin tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "redfin-penguin-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Rio Teles Pires, Tapajós basin, Brazil; not yet formally described",
+    "sizeCm": 6,
+    "bodyShape": "standard",
+    "minTankL": 90,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more to spread chasing, above all in smaller tanks.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "colour flake",
+      "micro pellets",
+      "daphnia",
+      "brine shrimp",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper",
+      "jumper"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      10,
+      25
+    ],
+    "compatibility": "Keep with active, short-finned fish such as rummy-nose tetras, Corydoras and geophagine dwarf cichlids. Skip long-finned tankmates.",
+    "care": "Swims flatter than other penguin tetras and stays near the top, so fit a lid. Foods rich in carotenoids hold the red in the fins.",
+    "sexing": "Males are more colourful; mature females are fuller.",
+    "look": {
+      "primary": "#C8C08F",
+      "secondary": "#C9331F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Red-tailed Penguin Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/red-tailed-penguin-tetra"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Red Fin Penguin Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/thayeria-sp/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "oblique-penguin-tetra",
+    "name": "Oblique penguin tetra",
+    "scientific": "Thayeria obliqua",
+    "aliases": [
+      "Short-striped penguin tetra",
+      "Obliqua penguin tetra"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Central Amazon, Tocantins and Guaporé basins, Brazil",
+    "sizeCm": 8,
+    "bodyShape": "standard",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, sold by some shops in threes, so buy several lots at once.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      7,
+      14
+    ],
+    "compatibility": "Peaceful with other mid-sized tetras, Corydoras, small cichlids and larger rasboras. It outgrows the common penguin tetra, so do not house it with nano fish.",
+    "care": "The black band runs only along the lower tail, not the whole flank. Give more length than for T. boehlkei and slightly acidic water.",
+    "sexing": "Females are deeper-bellied and less strongly coloured.",
+    "look": {
+      "primary": "#CBC592",
+      "secondary": "#1A1511",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Thayeria obliqua",
+        "url": "https://www.seriouslyfish.com/species/thayeria-obliqua/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Obliqua Penguin Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/thayeria-obliqua/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "rainbow-tetra",
+    "name": "Rainbow tetra",
+    "scientific": "Nematobrycon lacortei",
+    "aliases": [
+      "Rainbow emperor tetra",
+      "Lacorte's emperor tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "rainbow-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Río Calima, San Juan system, western Colombia",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 90,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.6,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with two females per male. Males hold territories, so allow about 30 cm of tank length each.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "territorial",
+      "needs-cover",
+      "hybridises",
+      "long-fins"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      5,
+      9
+    ],
+    "compatibility": "Works with Corydoras, pencilfish, hatchetfish and tetras of a different shape. Do not mix with emperor tetras (N. palmeri), because the males fight and the two may cross.",
+    "care": "Dim light over dark substrate brings out the red and violet flank. Dense planting gives chased fish somewhere to go.",
+    "sexing": "Males have red eyes and long dorsal, anal and tail rays; females have blue-green eyes.",
+    "look": {
+      "primary": "#8E5A6A",
+      "secondary": "#23202B",
+      "pattern": "lateral-stripe",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Nematobrycon lacortei",
+        "url": "https://www.seriouslyfish.com/species/nematobrycon-lacortei/"
+      },
+      {
+        "title": "FishBase: Nematobrycon lacortei",
+        "url": "https://www.fishbase.se/summary/Nematobrycon-lacortei.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "redeye-tetra",
+    "popular": true,
+    "name": "Redeye tetra",
+    "scientific": "Bario sanctaefilomenae",
+    "aliases": [
+      "Moenkhausia sanctaefilomenae",
+      "Red-eyed tetra",
+      "Lamp eye tetra",
+      "Yellow-back moenkhausia"
+    ],
+    "varieties": [
+      "Balloon redeye tetra"
+    ],
+    "covers": [
+      "redeye-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Paraguay, southern Brazil and Argentina; all shop fish are farmed",
+    "sizeCm": 7,
+    "bodyShape": "deep",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      3,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Fin nipping usually stops once the group is large enough.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "spirulina flake",
+      "small pellets",
+      "bloodworm",
+      "daphnia"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper",
+      "jumper"
+    ],
+    "notWith": [
+      "honey-gourami"
+    ],
+    "lifespanYears": [
+      5,
+      7
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Holds its own with barbs, giant danios, rainbowfish, yo-yo loaches, Corydoras and acaras. It intimidates honey gouramis, bettas and dwarf cichlids.",
+    "care": "Hardy across a wide range of water, so space is the real limit: allow 90 cm or more. Add some green food each week.",
+    "sexing": "Females are larger and rounder.",
+    "look": {
+      "primary": "#C6CCC6",
+      "secondary": "#C92A1C",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Bario sanctaefilomenae",
+        "url": "https://www.seriouslyfish.com/species/moenkhausia-sanctaefilomenae/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Red-eyed Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/red-eyed-tetra"
+      },
+      {
+        "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "silvertip-tetra",
+    "name": "Silvertip tetra",
+    "scientific": "Hasemania nana",
+    "aliases": [
+      "Silver-tipped tetra",
+      "Copper tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "silvertip-tetra",
+      "silver-tipped-tetras"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Creeks of the São Francisco basin, Brazil; shop fish are farmed",
+    "sizeCm": 4.5,
+    "bodyShape": "slender",
+    "minTankL": 68,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      4,
+      20
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more. In small numbers the boldest fish bites its neighbours.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Good with quick community fish: danios, platies, Corydoras, cherry barbs and small plecos. Bettas, fancy guppies and angelfish tend to lose fin edges.",
+    "care": "Tough, cheap and adaptable to moderately hard water. It feeds fast, so check that slower tankmates get their share.",
+    "sexing": "Males are slim and copper-coloured; females are paler, rounder and more yellow.",
+    "look": {
+      "primary": "#C97A35",
+      "secondary": "#F4F2E6",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hasemania nana",
+        "url": "https://www.seriouslyfish.com/species/hasemania-nana/"
+      },
+      {
+        "title": "FishBase: Hasemania nana",
+        "url": "https://www.fishbase.se/summary/Hasemania-nana.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "silver-tetra",
+    "name": "Silver tetra",
+    "scientific": "Ctenobrycon spilurus",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "silver-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Orinoco basin and coastal rivers of the Guianas; calm, weedy shallows",
+    "sizeCm": 8,
+    "bodyShape": "deep",
+    "minTankL": 120,
+    "minTankLengthCm": 100,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; six is the floor.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "spirulina flake",
+      "small pellets",
+      "brine shrimp",
+      "bloodworm"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "plant-eater",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Keep with similar-sized, active fish such as redeye tetras, larger rasboras, barbs and Corydoras. It is too pushy for neons, and slow long-finned fish are a poor match.",
+    "care": "A greedy omnivore that will graze soft plants, so include vegetable food and use tougher species. The name is also used for Gymnocorymbus thayeri and African Micralestes, so check the label.",
+    "sexing": "Females are deeper-bodied; males are slimmer.",
+    "look": {
+      "primary": "#CBD2D0",
+      "secondary": "#3A3D3C",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Ctenobrycon spilurus",
+        "url": "https://www.fishbase.se/summary/Ctenobrycon-spilurus.html"
+      },
+      {
+        "title": "Wikipedia: Ctenobrycon spilurus",
+        "url": "https://en.wikipedia.org/wiki/Ctenobrycon_spilurus"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "silvery-black-tail-tetra",
+    "name": "Silvery black-tail tetra",
+    "scientific": "Moenkhausia intermedia",
+    "aliases": [
+      "Bandtail tetra",
+      "Scissortail tetra",
+      "Moenkhausia dichroura"
+    ],
+    "varieties": [],
+    "covers": [
+      "silvery-black-tail-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Amazon, Orinoco and La Plata basins",
+    "sizeCm": 8,
+    "bodyShape": "standard",
+    "minTankL": 120,
+    "minTankLengthCm": 100,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. It is a midwater schooling fish that dashes about when kept alone.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "small pellets",
+      "daphnia",
+      "brine shrimp",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "A plain, fast schooling fish for larger tanks with diamond tetras, Corydoras, Geophagus and medium plecos. It crowds out nano tetras at feeding time.",
+    "care": "The trade name is not tied to one species; it is matched here to the silver scissortail Moenkhausia with black tail lobes, so confirm the scientific name. Cover the tank, because wild fish leap to escape danger.",
+    "sexing": "Females are assumed to be rounder when ripe.",
+    "look": {
+      "primary": "#CDD3D1",
+      "secondary": "#1B1B1C",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Moenkhausia intermedia",
+        "url": "https://www.fishbase.se/summary/26474"
+      },
+      {
+        "title": "FishBase: Moenkhausia dichroura",
+        "url": "https://www.fishbase.se/summary/Moenkhausia-dichroura.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Scissortail Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/moenkhausia-cf-dichroura/"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "white-skirt-tetra",
+    "name": "White skirt tetra",
+    "scientific": "Gymnocorymbus ternetzi",
+    "aliases": [
+      "White widow tetra",
+      "White form of the black skirt tetra"
+    ],
+    "varieties": [
+      "Dyed 'colour skirt' tetra"
+    ],
+    "covers": [
+      "white-skirt-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Pale farm strain of a Paraguay and Guaporé basin species",
+    "sizeCm": 6,
+    "bodyShape": "deep",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      4,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; twelve is better at stopping fin nipping.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "daphnia"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "fin-nipper"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Fine with danios, platies, Corydoras, kribensis and other sturdy tetras. Keep away from bettas, guppies and longfin angelfish, which it nips.",
+    "care": "Same care as the black skirt tetra, and it tolerates cooler rooms well. Refuse pink, blue or green dyed fish, since the dyeing process harms them and the colour fades; GloFish are a different, inherited colour.",
+    "sexing": "Males are smaller and slimmer with a more pointed dorsal fin.",
+    "look": {
+      "primary": "#EDE9E2",
+      "secondary": "#CFC8C0",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Gymnocorymbus ternetzi",
+        "url": "https://www.seriouslyfish.com/species/gymnocorymbus-ternetzi/"
+      },
+      {
+        "title": "FishBase: Gymnocorymbus ternetzi",
+        "url": "https://www.fishbase.se/summary/Gymnocorymbus-ternetzi.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mexican-tetra",
+    "name": "Mexican tetra",
+    "scientific": "Astyanax mexicanus",
+    "aliases": [
+      "Blind cave tetra",
+      "Blind cavefish",
+      "Astyanax jordani",
+      "Anoptichthys jordani"
+    ],
+    "varieties": [
+      "Blind cave form",
+      "Eyed surface form"
+    ],
+    "covers": [
+      "mexican-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Texas and Mexico; the blind form comes from limestone caves in San Luis Potosí and Tamaulipas",
+    "sizeCm": 9,
+    "bodyShape": "standard",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      20,
+      25
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      5,
+      25
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. It becomes snappier with age, and more so in small groups.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "small pellets",
+      "brine shrimp",
+      "mysis",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "fin-nipper",
+      "shrimp-eater",
+      "hard-water",
+      "jumper",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      5,
+      12
+    ],
+    "priceUsd": [
+      4,
+      9
+    ],
+    "compatibility": "Best as a species tank, or with tough, quick fish such as larger danios, barbs and rainbowfish. Slow, shy or long-finned fish get bumped, nipped and beaten to the food.",
+    "care": "Likes hard, neutral to alkaline water and does well in the low twenties. It is established outside its native range in the US, so never release it, and check state rules because California restricts a close relative, the banded tetra.",
+    "sexing": "Females are larger and fuller; the anal fin edge is slightly curved in males and straight in females.",
+    "look": {
+      "primary": "#E8C3B4",
+      "secondary": "#D9D5CC",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Astyanax mexicanus",
+        "url": "https://www.seriouslyfish.com/species/astyanax-mexicanus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Blind Cavefish",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blind-cavefish"
+      },
+      {
+        "title": "USGS Nonindigenous Aquatic Species: fish list",
+        "url": "https://nas.er.usgs.gov/queries/SpeciesList.aspx?group=Fish"
+      },
+      {
+        "title": "Animal Legal and Historical Center: California 14 CCR 671",
+        "url": "https://www.animallaw.info/administrative/california-exotic-pets-%C2%A7-671-importation-transportation-and-possession-live"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "moenkhausia-rubra",
+    "name": "Blue sapphire tetra",
+    "scientific": "Moenkhausia rubra",
+    "aliases": [
+      "Rubra tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "moenkhausia-rubra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Juruena and Juína rivers, upper Tapajós, Brazil",
+    "sizeCm": 6,
+    "bodyShape": "standard",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more is the target; the price makes a full school a real cost to plan for.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "small pellets",
+      "flake",
+      "brine shrimp",
+      "daphnia",
+      "bloodworm"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "jumper"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      18,
+      40
+    ],
+    "compatibility": "Goes with other mid-sized South American fish such as diamond tetras, rummy-noses, Corydoras and Apistogramma. Avoid delicate nano fish, which it outpaces.",
+    "care": "Recent wild import with little written about long-term care, so follow general soft-water Moenkhausia practice. Quarantine it and keep oxygen high.",
+    "sexing": "Not documented for the hobby; ripe females are probably deeper.",
+    "look": {
+      "primary": "#7F8FB5",
+      "secondary": "#B5402F",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Moenkhausia rubra",
+        "url": "https://www.fishbase.se/summary/Moenkhausia-rubra.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Blue Sapphire Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/moenkhausia-rubra/"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "piaba-tetra",
+    "name": "Piaba tetra",
+    "scientific": "Moenkhausia phaeonota",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "piaba-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Upper Tapajós basin, Mato Grosso, Brazil",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      5,
+      6.5
+    ],
+    "gh": [
+      1,
+      5
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more so that males can display among themselves.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "micro pellets",
+      "flake",
+      "daphnia",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      12,
+      20
+    ],
+    "compatibility": "Peaceful with cardinal and rummy-nose tetras, pencilfish, Corydoras and Apistogramma from similar soft water. It should not share a tank with rough barbs or large cichlids.",
+    "care": "Wild water is very soft, about 1 dGH, and below pH 6, so remineralised RO water is the practical route. Piaba is a general Brazilian word for small characins, so check the scientific name when buying.",
+    "sexing": "Not documented; look for rounder females.",
+    "look": {
+      "primary": "#C2A777",
+      "secondary": "#1C1A1B",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Moenkhausia phaeonota",
+        "url": "https://www.fishbase.se/summary/Moenkhausia-phaeonota.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Piaba Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/moenkhausia-phaeonota/"
+      },
+      {
+        "title": "Aquarium Glaser: Moenkhausia phaeonota",
+        "url": "https://www.aquariumglaser.de/en/fish-archives/moenkhausia-phaeonota-4"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "xingu-black-neon-tetra",
+    "name": "Xingu black neon tetra",
+    "scientific": "Moenkhausia heikoi",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "xingu-black-neon-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Rapids of the middle Rio Xingu, Brazil",
+    "sizeCm": 7,
+    "bodyShape": "slender",
+    "minTankL": 150,
+    "minTankLengthCm": 100,
+    "tempC": [
+      26,
+      29
+    ],
+    "ph": [
+      5.8,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more; they form loose schools in current.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "small pellets",
+      "flake",
+      "brine shrimp",
+      "mysis",
+      "bloodworm"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "high-oxygen",
+      "jumper",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      25,
+      40
+    ],
+    "compatibility": "A natural match for Xingu plecos, small Geophagus and other warm-water river fish. Quiet still-water species such as hatchetfish, pencilfish and bettas do not suit its flow.",
+    "care": "Needs warmth together with strong current and extra aeration, as warm water holds less oxygen. Shops sell it small, but published adult length reaches 8.7 cm, much larger than a true black neon.",
+    "sexing": "Not documented for the hobby.",
+    "look": {
+      "primary": "#C9B45E",
+      "secondary": "#141416",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Moenkhausia heikoi",
+        "url": "https://www.fishbase.se/summary/Moenkhausia-heikoi.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Xingu Black Neon Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/moenkhausia-heikoi/"
+      },
+      {
+        "title": "Aqua Imports: Xingu Black Neon Tetra",
+        "url": "https://www.aqua-imports.com/product-tag/xingu-black-neon-tetra-for-sale/"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "nego-dagua-tetra",
+    "name": "Nego d'água tetra",
+    "scientific": "Hyphessobrycon negodagua",
+    "aliases": [
+      "Butterfly tetra",
+      "Blacken king tetra",
+      "Butterfly dwarf tetra"
+    ],
+    "varieties": [],
+    "covers": [
+      "nego-dagua-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Paraguaçu basin, Chapada Diamantina, Bahia, Brazil",
+    "sizeCm": 3.5,
+    "bodyShape": "standard",
+    "minTankL": 60,
+    "minTankLengthCm": 60,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten or more with several males, which only turn black when they have rivals and females to court.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "micro pellets",
+      "crushed flake",
+      "baby brine shrimp",
+      "daphnia"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      15,
+      30
+    ],
+    "compatibility": "Suits small calm fish such as ember tetras, pygmy Corydoras, Otocinclus and pencilfish. Boisterous tankmates stop the fluttering display that makes it worth keeping.",
+    "care": "New arrivals are plain silver and need weeks of settling before males darken. Floating plants and a planted border speed that up, and it does not need high heat.",
+    "sexing": "Courting males go near-black with white fin edges; females stay silvery.",
+    "look": {
+      "primary": "#2B2A2E",
+      "secondary": "#ECEAE2",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Hyphessobrycon negodagua",
+        "url": "https://www.aquariumglaser.de/en/fisharchive/hyphessobrycon-negodagua-4/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Butterfly Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-negodagua/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "non-red-devil-tetra",
+    "name": "Non-red devil tetra",
+    "scientific": "Hyphessobrycon piranga",
+    "aliases": [
+      "Red devil tetra",
+      "Hyphessobrycon sp. 'Non Red Devil'"
+    ],
+    "varieties": [],
+    "covers": [
+      "non-red-devil-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Upper Tapajós basin, Mato Grosso, Brazil",
+    "sizeCm": 3.2,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5.8,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten or more, with several males for colour.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "micro pellets",
+      "crushed flake",
+      "baby brine shrimp",
+      "daphnia"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      15,
+      35
+    ],
+    "compatibility": "Lively but gentle with ember tetras, black neons, small Corydoras and Apistogramma. Avoid larger tetras that dominate feeding, such as serpaes.",
+    "care": "Named in 2018 after being sold as the non-red devil, and shops still mix it up with H. notidanos. A little current and small varied foods suit it well.",
+    "sexing": "Males have red fins; females look much like black neon tetras.",
+    "look": {
+      "primary": "#B7A48A",
+      "secondary": "#C0271F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Hyphessobrycon piranga",
+        "url": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/hyphessobrycon-piranga-2/"
+      },
+      {
+        "title": "Garnelio: Red Devil, Hyphessobrycon piranga",
+        "url": "https://www.garnelio.de/en/red-devil-hyphessobrycon-piranga-dnz"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Red Devil Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-piranga/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "super-red-devil-tetra",
+    "name": "Super red devil tetra",
+    "scientific": "Hyphessobrycon notidanos",
+    "aliases": [
+      "Red devil tetra",
+      "Notidanos tetra"
+    ],
+    "varieties": [
+      "Yellow devil tetra"
+    ],
+    "covers": [
+      "super-red-devil-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Rio Doze de Outubro, upper Tapajós basin, Brazil",
+    "sizeCm": 4,
+    "bodyShape": "deep",
+    "minTankL": 75,
+    "minTankLengthCm": 75,
+    "tempC": [
+      24,
+      27
+    ],
+    "ph": [
+      5.8,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with a few males to compare fins.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "micro pellets",
+      "flake",
+      "daphnia",
+      "baby brine shrimp",
+      "bloodworm"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "long-fins"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      28,
+      45
+    ],
+    "compatibility": "Peaceful and safe with plants; house with Corydoras, pencilfish, rummy-nose tetras or rams. Keep fin nippers such as serpae and penguin tetras away from the males' tall dorsal fins.",
+    "care": "Comes from clear water at around 26 C, so aim for clean, soft water. Care is no harder than for blue emperor tetras; the high price is the main barrier.",
+    "sexing": "Males have a long pointed dorsal fin reaching almost to the adipose fin.",
+    "look": {
+      "primary": "#C1301F",
+      "secondary": "#5B7FB5",
+      "pattern": "plain",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Aquarium Glaser: Hyphessobrycon notidanos 'Red Devil'",
+        "url": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/hyphessobrycon-notidanos-red-devil-2/"
+      },
+      {
+        "title": "FishBase: Hyphessobrycon notidanos",
+        "url": "https://www.fishbase.se/summary/Hyphessobrycon-notidanos.html"
+      },
+      {
+        "title": "Aqua Imports: Super Red Devil Tetra",
+        "url": "https://www.aqua-imports.com/product/super-red-devil-tetra/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "red-back-moon-tetra",
+    "name": "Red-back moon tetra",
+    "scientific": "Bathyaethiops flammeus",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "red-back-moon-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Ruki and Bakéré drainages, middle Congo basin, DR Congo",
+    "sizeCm": 5,
+    "bodyShape": "deep",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Pairs and trios just hide.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "wild-caught",
+      "fin-nipper"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      20,
+      30
+    ],
+    "compatibility": "Best with other African fish such as Congo tetras, kribensis and Synodontis nigriventris. Moon tetras can be a little nippy, so skip long-finned fish.",
+    "care": "Imports arrive sensitive, so buy fish the shop has held for a week or more and that are eating. Provide wood, Anubias or Bolbitis and soft, tea-stained water.",
+    "sexing": "Males are deeper-bodied and show the red patch in front of the dorsal fin most strongly.",
+    "look": {
+      "primary": "#B9C0C0",
+      "secondary": "#CF3A20",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Bathyaethiops flammeus",
+        "url": "https://www.fishbase.se/summary/Bathyaethiops-flammeus.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Red Back Moon Tetra listing",
+        "url": "https://www.wetspottropicalfish.com/product/bathyaethiops-flammeus/"
+      },
+      {
+        "title": "Practical Fishkeeping: Breuseghem's tetra",
+        "url": "https://www.practicalfishkeeping.co.uk/features/breuseghems-tetra-bathyaethiops-breuseghemi/"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "sailfin-tetra",
+    "name": "Sailfin tetra",
+    "scientific": "Crenuchus spilurus",
+    "aliases": [
+      "Sailfin characin"
+    ],
+    "varieties": [],
+    "covers": [
+      "sailfin-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Amazon, Orinoco and coastal rivers of the Guianas; leaf-littered blackwater",
+    "sizeCm": 7,
+    "bodyShape": "standard",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      4.5,
+      6.5
+    ],
+    "gh": [
+      1,
+      5
+    ],
+    "minGroup": 2,
+    "groupNote": "A male with one or two females suits 80 cm. Two males need a tank over 100 cm with separate caves.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 1,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "live or frozen brine shrimp",
+      "daphnia",
+      "bloodworm",
+      "blackworms",
+      "micro pellets once trained"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "long-fins",
+      "territorial",
+      "shrimp-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      10,
+      18
+    ],
+    "compatibility": "More like a shy dwarf cichlid than a schooling tetra. House with pencilfish, small tetras and Corydoras, and not with Apistogramma, which want the same caves, or with fin nippers.",
+    "care": "Often arrives thin and may refuse dry food, so have live or frozen food ready. Leaf litter, caves and soft acidic water give males a site to guard eggs.",
+    "sexing": "Males are larger with huge patterned dorsal and anal fins; females are plain and short-finned.",
+    "look": {
+      "primary": "#8C6A45",
+      "secondary": "#C8622E",
+      "pattern": "mottled",
+      "fins": "flowing"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Crenuchus spilurus",
+        "url": "https://www.seriouslyfish.com/species/crenuchus-spilurus/"
+      },
+      {
+        "title": "Maidenhead Aquatics Fishkeeper: Sailfin Tetra",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/characins/sailfin-tetra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "savage-tetra",
+    "name": "Savage tetra",
+    "scientific": "Hyphessobrycon savagei",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "savage-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Pacific lowland creeks of Costa Rica",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, judged from related Hyphessobrycon.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "micro pellets",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "wild-caught",
+      "not-recommended"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      10,
+      25
+    ],
+    "compatibility": "The name honours the herpetologist Jay Savage and says nothing about temper. Little is recorded about tankmates, so treat it like other small tetras and pair it only with peaceful fish of its size.",
+    "care": "Listed as Vulnerable, and rarely if ever in shops. Leave wild fish alone and choose a farmed tetra unless a documented captive line turns up.",
+    "sexing": "Females are less strongly coloured than males.",
+    "look": {
+      "primary": "#CBD0CB",
+      "secondary": "#D65A2A",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Hyphessobrycon savagei",
+        "url": "https://fishbase.se/summary/50984"
+      },
+      {
+        "title": "Plazi: Hyphessobrycon savagei treatment",
+        "url": "https://treatment.plazi.org/GgServer/html/0E5A8790FFCBFFF33F91F28AFAD23FA8"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "semaphore-tetra",
+    "name": "Semaphore tetra",
+    "scientific": "Pterobrycon myrnae",
+    "aliases": [],
+    "varieties": [],
+    "covers": [
+      "semaphore-tetra"
+    ],
+    "kind": "fish",
+    "group": "tetra",
+    "origin": "Creeks of the Osa Peninsula and nearby Pacific rivers, southern Costa Rica",
+    "sizeCm": 5,
+    "bodyShape": "slender",
+    "minTankL": 80,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with both sexes, going by related schooling tetras.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "wingless fruit flies",
+      "daphnia",
+      "mosquito larvae",
+      "baby brine shrimp"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "high-oxygen",
+      "wild-caught",
+      "not-recommended",
+      "long-fins"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      15,
+      40
+    ],
+    "compatibility": "If ever kept, it belongs in a species tank, because nippers would tear the males' long flank scales.",
+    "care": "Listed as Endangered in a tiny range, so it should not be bought as a wild fish. It is included for reference; swordtail characins offer a similar courtship display from farmed stock.",
+    "sexing": "Males carry one or two long paddle-tipped scales on each flank that they wave at females.",
+    "look": {
+      "primary": "#C4BE94",
+      "secondary": "#3A3A35",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Pterobrycon myrnae",
+        "url": "https://fishbase.se/summary/53350"
+      },
+      {
+        "title": "Bussing 1974, Revista de Biología Tropical",
+        "url": "https://revistas.ucr.ac.cr/index.php/rbt/article/view/26087"
+      }
+    ],
+    "confidence": "low"
+  }
+]

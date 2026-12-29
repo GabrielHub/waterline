@@ -1,0 +1,265 @@
+{
+ "file": "species-malawi",
+ "ids": [
+  "blue-orchid-peacock",
+  "midnight-peacock",
+  "greenface-peacock",
+  "ruby-red-peacock",
+  "dragon-blood-peacock",
+  "ob-peacock-cichlid",
+  "sunshine-peacock",
+  "blue-regal-peacock",
+  "blue-gold-peacock",
+  "sulfurhead-peacock",
+  "chitande-peacock",
+  "lwanda-peacock"
+ ],
+ "hashes": {
+  "blue-orchid-peacock": "4b464928c43b",
+  "midnight-peacock": "d4031293ba03",
+  "greenface-peacock": "33a92f205c61",
+  "ruby-red-peacock": "a1493d985846",
+  "dragon-blood-peacock": "9592b2b0277d",
+  "ob-peacock-cichlid": "cdfdf45236ba",
+  "sunshine-peacock": "12d7bc3e8a1a",
+  "blue-regal-peacock": "22bf956edf15",
+  "blue-gold-peacock": "137da2b38334",
+  "sulfurhead-peacock": "ef5a1d248af5",
+  "chitande-peacock": "f4808f89a6ab",
+  "lwanda-peacock": "4cc0ebc65de5"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blue-orchid-peacock",
+  "midnight-peacock",
+  "greenface-peacock",
+  "ruby-red-peacock",
+  "dragon-blood-peacock",
+  "ob-peacock-cichlid",
+  "sunshine-peacock",
+  "blue-regal-peacock",
+  "blue-gold-peacock",
+  "sulfurhead-peacock",
+  "chitande-peacock",
+  "lwanda-peacock"
+ ],
+ "corrections": [
+  {
+   "id": "blue-orchid-peacock",
+   "path": "care",
+   "current": "\"Critically endangered, with its natural range limited to one small island, so avoid mixing it with other peacocks. It stays dark and hidden in a boisterous tank, but the blue and orange-edged male glows in a quiet one.\"",
+   "proposed": "\"Critically endangered, with its natural range limited to one small island, so avoid mixing it with other peacocks. It stays dark and hidden in a boisterous tank, but the blue male with a white blaze glows in a quiet one.\"",
+   "reason": "The Kande Island form has a pale blue to white dorsal blaze. Orange edging is incorrect.",
+   "sourceUrl": "https://aquainfo.nl/en/article/aulonocara-kandeense-blue-orchid-peacock/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-orchid-peacock",
+   "path": "sexing",
+   "current": "\"Males are deep blue-black with a blue head and an orange-yellow dorsal edge. Females are grey.\"",
+   "proposed": "\"Males are deep blue-black with a pale blue to white blaze from the snout along the dorsal fin. Females are silvery grey.\"",
+   "reason": "The whitish stripe distinguishes Kande Island males from yellow-striped sulfurhead males.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/aulonocara-maylandi-maylandi",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "greenface-peacock",
+   "path": "temperament",
+   "current": "\"semi-aggressive\"",
+   "proposed": "\"peaceful\"",
+   "reason": "Species-specific accounts describe low aggression and poor tolerance of aggressive companions.",
+   "sourceUrl": "https://malawi.si/Malawi/Aulonocara/Aulonocara%20saulosi/slides/Aulonocara%20saulosi.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "greenface-peacock",
+   "path": "groupNote",
+   "current": "\"Keep 1 male to 4 females; expect the male to patrol a cave entrance.\"",
+   "proposed": "\"Keep 1 male to 4 females. Breeding males usually roam rather than holding a permanent territory.\"",
+   "reason": "Field accounts distinguish this species from cave-defending peacocks in the same area.",
+   "sourceUrl": "https://malawi.si/Malawi/Aulonocara/Aulonocara%20saulosi/slides/Aulonocara%20saulosi.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "greenface-peacock",
+   "path": "compatibility",
+   "current": "\"Suits Placidochromis, Lethrinops and Otopharynx tetrastigma. Dark blue rivals such as the blue neon peacock are the ones it fights.\"",
+   "proposed": "\"Choose peaceful Placidochromis, Lethrinops and Otopharynx tetrastigma. Avoid aggressive tankmates and other peacocks that may hybridise.\"",
+   "reason": "This is a relatively unassertive species. Specialist accounts describe sensitivity to aggressive companions rather than a particular tendency to fight dark blue males.",
+   "sourceUrl": "https://malawi.si/Malawi/Aulonocara/Aulonocara%20saulosi/slides/Aulonocara%20saulosi.html",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "greenface-peacock",
+   "path": "sexing",
+   "current": "\"Males are dark blue with a metallic green-blue face. Females are plain silver-grey.\"",
+   "proposed": "\"Males are dark blue with a green or blue face depending on locality. Females are brownish with faint dark bars.\"",
+   "reason": "The species is unusual among peacocks in having dark brown females with poorly contrasting bars. Male facial colour varies geographically.",
+   "sourceUrl": "https://malawi.si/Malawi/Aulonocara/Aulonocara%20saulosi/slides/Aulonocara%20saulosi.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ruby-red-peacock",
+   "path": "origin",
+   "current": "\"Aquarium strain, selectively bred from red forms of Lake Malawi peacocks; not found in the wild\"",
+   "proposed": "\"Aquarium strain selected for red colour from the orange Maleri peacock at Chidunga Rocks, Lake Malawi\"",
+   "reason": "The original Rubescens strain was selected from the Chidunga Rocks population of the Maleri peacock. Its wild ancestors were orange rather than ruby red.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/25-perchlike-fishes/aulonocara-rubescens-2/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dragon-blood-peacock",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Strain-specific feeding profiles classify Dragon Blood peacocks as omnivores and recommend vegetable matter alongside animal foods.",
+   "sourceUrl": "https://imperialtropicals.com/products/dragon-blood-peacock-aulonocara-sp",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "ob-peacock-cichlid",
+   "path": "scientific",
+   "current": "\"Aulonocara sp. x Maylandia sp. (hybrid)\"",
+   "proposed": "\"Aulonocara sp. (OB hybrid)\"",
+   "reason": "The precise ancestry of commercial OB peacocks is uncertain. Specialist sources support orange-blotched mbuna ancestry without establishing Maylandia as the parent genus for every strain.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/calico-peacock",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ob-peacock-cichlid",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Hybrid peacock feeding guides explicitly recommend both vegetable matter and small animal foods. The existing care text also describes an omnivorous diet.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/calico-peacock",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sunshine-peacock",
+   "path": "compatibility",
+   "current": "\"Good with red or blue haps such as Red Empress and fryeri in a 150 cm tank. New yellow regals and yellow labs are the wrong colour to share with it.\"",
+   "proposed": "\"Good with red or blue haps such as Red Empress and fryeri in a 150 cm tank. Avoid new yellow regals, but peaceful yellow labs can work.\"",
+   "reason": "Seriously Fish specifically identifies yellow labs as possible companions for this species. Similar-looking male peacocks pose a greater concern.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/aulonocara-sp-stuartgranti-maleri",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-regal-peacock",
+   "path": "sexing",
+   "current": "\"Males have a royal blue body with yellow in the belly and shoulder. Females are grey-brown.\"",
+   "proposed": "\"Males are royal blue with some yellow on the lower flanks and tail. Females are grey-brown with dark bars.\"",
+   "reason": "The species description places the yellow markings on the lower flanks and tail. A yellow shoulder is not characteristic of A. koningsi.",
+   "sourceUrl": "https://www.fishbase.se/physiology/MorphDataList.php?GenusName=Aulonocara&ID=62427&SpeciesName=koningsi",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-regal-peacock",
+   "path": "compatibility",
+   "current": "\"Try utaka, Lethrinops and Protomelas Taiwan Reef. It should be the only blue and yellow fish present, so leave out A. korneliae and Copadichromis azureus.\"",
+   "proposed": "\"Try peaceful utaka and Lethrinops. Avoid similarly coloured male peacocks such as A. korneliae and watch for aggression from other blue males.\"",
+   "reason": "The recommendation contradicts its own colour restriction. Male Taiwan Reef haps have conspicuous blue and yellow colouring. Similar appearance is a risk factor, not a universal exclusion rule.",
+   "sourceUrl": "https://imperialtropicals.com/products/protomelas-taiwanee-reef-cichlid",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "chitande-peacock",
+   "path": "sexing",
+   "current": "\"Males are grey-blue with chocolate-brown bars and yellowish fins. Females are smaller and uniform grey.\"",
+   "proposed": "\"Males have chocolate-brown bars and blue to violet fins. Females are smaller and grey-brown with darker bars.\"",
+   "reason": "The original species description and specialist profiles describe blue or violet male fins and darker markings in females.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/aulonocara-ethelwynnae",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chitande-peacock",
+   "path": "care",
+   "current": "\"Accepts slightly cooler water than most of the group, so 24 to 25 C is plenty. Buy named location stock, because several unrelated peacocks are sold as Chitande types.\"",
+   "proposed": "\"Accepts slightly cooler water than most of the group, so 24 to 25 C is plenty. Buy named location stock, because several similar peacocks are sold as Chitande types.\"",
+   "reason": "Chitande-type peacocks are closely similar members of Aulonocara. Describing them as unrelated is misleading.",
+   "sourceUrl": "https://www.nvcweb.nl/visbeschrijvingen/malawi/aulonocara-ethelwynnae-meyer-riehl-zetzsche-1987",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "lwanda-peacock",
+   "path": "origin",
+   "current": "\"Hai Reef and the Lwanda area, Tanzanian shore of Lake Malawi\"",
+   "proposed": "\"Hai Reef in Tanzania and the coast near Chiwindi in Mozambique, Lake Malawi\"",
+   "reason": "Ad Konings and other specialist accounts identify two populations in different countries.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/cichlids-with-a-sixth-sense/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lwanda-peacock",
+   "path": "compatibility",
+   "current": "\"Keep with yellow or plain blue species such as yellow regals (males only) and deepwater haps. Red shoulder and Eureka males are its natural rivals.\"",
+   "proposed": "\"Keep with yellow or plain blue species such as yellow regals (males only) and deepwater haps. Red shoulder and Eureka males may compete with it in aquaria.\"",
+   "reason": "Eureka is a selectively bred aquarium strain originating from Otter Point stock. It cannot be a natural rival of Lwanda in the lake.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/cichlids-with-a-sixth-sense/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lwanda-peacock",
+   "path": "care",
+   "current": "\"Undescribed, with little species-specific advice, so run it like a red shoulder peacock. Bright orange-red fin edges are the sign of a settled dominant male.\"",
+   "proposed": "\"An undescribed cave-dwelling peacock. Provide fine sand and plenty of rocky caves and hiding places. Settled males show yellow to orange-red fin edges.\"",
+   "reason": "Species-specific field and breeding accounts identify Lwanda as a cave dweller in the jacobfreibergi group. Females need shelter from persistent males, and yellow fin margins are also common.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/328-aulonocara-lawanda.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lwanda-peacock",
+   "path": "flags",
+   "current": "[\"hard-water\",\"territorial\",\"conspecific-aggression\",\"fine-sand\",\"shrimp-eater\",\"hybridises\",\"one-male\"]",
+   "proposed": "[\"hard-water\",\"territorial\",\"conspecific-aggression\",\"fine-sand\",\"needs-cover\",\"shrimp-eater\",\"hybridises\",\"one-male\"]",
+   "reason": "This cave-dwelling peacock needs substantial shelter, particularly for females exposed to male aggression.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/328-aulonocara-lawanda.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "midnight-peacock",
+   "note": "FishBase and Practical Fishkeeping support the wider distribution, while some specialist accounts restrict the species to Likoma Island."
+  },
+  {
+   "id": "greenface-peacock",
+   "note": "Sources differ on breeding territoriality and minimum aquarium size. Several specialist profiles recommend 300 L, while others accept smaller tanks."
+  },
+  {
+   "id": "dragon-blood-peacock",
+   "note": "I could not establish that long fins are characteristic of every Dragon Blood strain or that all listed trade names are interchangeable."
+  },
+  {
+   "id": "blue-gold-peacock",
+   "note": "Published captive male sizes range from about 10 to 14 cm. I could not verify that limited breeding explains the price."
+  },
+  {
+   "id": "chitande-peacock",
+   "note": "I found no reliable species-specific evidence for the absolute 15 cm tankmate cutoff. Recommendations on peaceful mbuna also differ."
+  },
+  {
+   "id": "lwanda-peacock",
+   "note": "Adult size and fin colour vary between accounts and populations. Reports range from 10 to 15 cm, with yellow, orange or reddish fin margins."
+  }
+ ]
+}

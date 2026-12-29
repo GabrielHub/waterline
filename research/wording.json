@@ -1,0 +1,583 @@
+[
+ {
+  "kind": "problems",
+  "id": "ammonia-poisoning",
+  "field": "firstSteps",
+  "was": [
+   "Change about 50% of the water now, unless pH is below 7 and ammonia is above 5 mg/L.",
+   "Match the temperature. Use water without ammonia, and a conditioner that removes chlorine and any chloramine.",
+   "Add an airstone. Dose an ammonia binder as directed, but never with Cupramine or another incompatible medicine."
+  ],
+  "now": [
+   "If pH is below 7 and ammonia above 5 mg/L, move fish to clean water matched for pH and temperature.",
+   "Otherwise, change about 50% of the water now.",
+   "Match the temperature. Use ammonia-free water, and a conditioner that removes chlorine and any chloramine.",
+   "Add an air stone.",
+   "Dose an ammonia binder as directed, unless the water contains Cupramine or another incompatible medicine."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "ammonia-poisoning",
+  "field": "cautions",
+  "was": [
+   "Never combine reducing conditioners or ammonia binders with Cupramine."
+  ],
+  "now": [
+   "Never use Cupramine with ammonia binders or reducing conditioners such as Prime."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "anchor-worm",
+  "field": "firstSteps",
+  "was": [
+   "Have a vet or experienced keeper remove large ones with fine forceps, close to the skin.",
+   "Keep the fish sedated or in a wet net while this is done."
+  ],
+  "now": [
+   "Ask a vet who treats fish to remove large ones with fine forceps, close to the skin.",
+   "Leave sedating or holding the fish to the vet."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "copper-poisoning",
+  "field": "firstSteps",
+  "was": [
+   "Stop dosing and check the label for any form of copper.",
+   "Do not mix Cupramine with reducing water conditioners such as Prime.",
+   "Change 30 to 50% of the water with safe, dechlorinated water.",
+   "Put a copper-removing resin in the filter. Activated carbon may help with some forms, but not reliably with chelated copper."
+  ],
+  "now": [
+   "Stop dosing. Check the label for any form of copper.",
+   "Never combine Cupramine with reducing water conditioners such as Prime.",
+   "Change 30% to 50% of the water with safe, dechlorinated water.",
+   "Put a copper-removing resin in the filter. Activated carbon is unreliable for chelated copper."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "dropsy",
+  "field": "firstSteps",
+  "was": [
+   "Look from above. Raised scales mean fluid. A round belly with flat scales suggests eggs, food or a growth."
+  ],
+  "now": [
+   "Look from above. Raised scales suggest fluid. A round belly with flat scales may be eggs, food or a growth."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "erratic-swimming",
+  "field": "firstSteps",
+  "was": [
+   "Switch off power before touching the water, at the circuit breaker if a plug or socket is wet."
+  ],
+  "now": [
+   "If a plug or socket is wet, switch off at the circuit breaker before you touch the water.",
+   "Otherwise, unplug the equipment before you touch the water."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "erratic-swimming",
+  "field": "firstSteps",
+  "was": [
+   "Change about 50% of the water with clean, dechlorinated water, matched for pH and temperature.",
+   "If pH is below 7 and total ammonia is very high, move fish to clean, matched water instead."
+  ],
+  "now": [
+   "If pH is below 7 and ammonia is very high, move fish to clean water matched for pH and temperature.",
+   "Otherwise, change about 50% of the water with dechlorinated water, matched for pH and temperature."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "malaysian-trumpet-snails",
+  "field": "firstSteps",
+  "was": [
+   "Then test ammonia and nitrite. If you find either, change 50% of the water with conditioned, temperature-matched water."
+  ],
+  "now": [
+   "Then test for ammonia and nitrite. If you find either, change 50% with conditioned water at the same temperature."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "medication-reaction",
+  "field": "firstSteps",
+  "was": [
+   "Change about 50% of the water with safe, dechlorinated water at the same temperature.",
+   "If Cupramine is present, avoid water with active reducing conditioners such as Prime."
+  ],
+  "now": [
+   "If the tank was treated with Cupramine, do not use a reducing conditioner such as Prime.",
+   "Change about 50% of the water with safe, dechlorinated water at the same temperature."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "microbubble-haze",
+  "field": "firstSteps",
+  "was": [
+   "Check when it started. After a water change, watch for up to 24 hours if fish behave normally.",
+   "If fish show distress or bubbles under the skin, aerate vigorously at once."
+  ],
+  "now": [
+   "If fish show distress or have bubbles under the skin, increase aeration at once.",
+   "Check when it started. After a water change, watch for up to 24 hours if fish behave normally."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "neon-tetra-disease",
+  "field": "firstSteps",
+  "was": [
+   "For certainty, send a freshly dead fish to a fish vet or lab. Bacterial infections can look the same."
+  ],
+  "now": [
+   "Ask a fish vet or lab to examine a freshly dead fish. Bacterial infections can look the same."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "ph-crash",
+  "field": "firstSteps",
+  "was": [
+   "Bind detectable ammonia before raising pH.",
+   "If pH is below 7 and total ammonia nitrogen exceeds 5 mg/L, move fish to clean, pH- and temperature-matched water.",
+   "If KH is low, change 10 to 15% with dechlorinated water containing some KH."
+  ],
+  "now": [
+   "If pH is below 7 and ammonia above 5 mg/L, move fish to clean water matched for pH and temperature.",
+   "Bind any ammonia you detect before you raise pH.",
+   "If KH is low, change 10% to 15% of the water with dechlorinated water that contains some KH."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "popeye",
+  "field": "firstSteps",
+  "was": [
+   "If you suspect gas bubble disease, aerate vigorously at once and check pumps and plumbing for faults."
+  ],
+  "now": [
+   "If you suspect gas bubble disease, increase aeration at once. Then check the pumps and plumbing for faults."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "power-cut",
+  "field": "firstSteps",
+  "was": [
+   "Run a battery or USB air pump.",
+   "Without one, if fish are gasping, repeatedly scoop tank water into a jug and pour it back from a height."
+  ],
+  "now": [
+   "Run a battery or USB air pump.",
+   "If you have no pump and fish are gasping, pour jugs of tank water back in from a height."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "shrimp-vorticella",
+  "field": "firstSteps",
+  "was": [
+   "Improve the water first: remove leftover food, clean the sponge in tank water and change about 10 to 20%."
+  ],
+  "now": [
+   "Remove leftover food, rinse the sponge in tank water and change about 10% to 20% of the water."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "skin-and-gill-flukes",
+  "field": "firstSteps",
+  "was": [
+   "Ask a vet or aquatic shop with a microscope for a skin scrape or gill sample."
+  ],
+  "now": [
+   "Ask a fish vet, or a shop with a microscope, to examine a skin scrape or gill sample."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "sudden-mass-death",
+  "field": "firstSteps",
+  "was": [
+   "Disconnect all equipment before touching the water. If a plug or socket is wet, switch off the circuit breaker first."
+  ],
+  "now": [
+   "If a plug or socket is wet, switch off at the circuit breaker before you touch the water.",
+   "Otherwise, unplug the equipment before you touch the water."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "sudden-mass-death",
+  "field": "firstSteps",
+  "was": [
+   "Remove the dead. If pH is below 7 and total ammonia exceeds 5 mg/L, move survivors to clean, matched water.",
+   "Otherwise, unless pH is very low, change about 50% with dechlorinated water matched for pH and temperature."
+  ],
+  "now": [
+   "Remove dead animals.",
+   "If pH is below 7 and ammonia above 5 mg/L, move survivors to clean water matched for pH and temperature.",
+   "Otherwise, unless pH is very low, change about 50% with dechlorinated water matched for pH and temperature."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "stunted-tips",
+  "field": "firstSteps",
+  "was": [
+   "Check that CO2 is on, the cylinder is not empty and the level is steady when lights come on."
+  ],
+  "now": [
+   "Check that CO2 is on, the cylinder still holds gas and the level is steady at lights on."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "liquid-carbon-plant-melt",
+  "field": "firstSteps",
+  "was": [
+   "If you overdosed or animals look unwell, change at least 50% of the water now. Use conditioned, temperature-matched water."
+  ],
+  "now": [
+   "If the dose was too high or animals look unwell, change at least 50% with conditioned water at tank temperature."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "java-fern-black-spots",
+  "field": "firstSteps",
+  "was": [
+   "If you find ammonia or nitrite, immediately change 50% of the water with conditioned, temperature-matched water."
+  ],
+  "now": [
+   "If you find ammonia or nitrite, immediately change 50% of the water with conditioned water at the same temperature."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "filter-stopped",
+  "field": "firstSteps",
+  "was": [
+   "If it was off more than about 4 hours, open it and rinse the media in tank water before restarting."
+  ],
+  "now": [
+   "If it was off for more than about 4 hours, rinse the filter material in tank water before restarting."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "black-substrate-gas",
+  "field": "firstSteps",
+  "was": [
+   "If it smells of rotten eggs or fish are distressed, change water immediately without stirring the bed."
+  ],
+  "now": [
+   "If you smell rotten eggs or fish show distress, change water immediately without stirring the substrate."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "green-dust-algae",
+  "field": "firstSteps",
+  "was": [
+   "Look for a change in light, CO2, dosing or plant mass in recent weeks. Undo it if you can."
+  ],
+  "now": [
+   "Look for recent changes in light, CO2, dosing or the amount of plants. Undo them if you can."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "nitrate-stress",
+  "field": "firstSteps",
+  "was": [
+   "Lower it in steps with water changes of about 20 to 25%, a day or more apart."
+  ],
+  "now": [
+   "Lower it gradually with water changes of about 20% to 25%, at least a day apart."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "fish-tuberculosis",
+  "field": "treatment",
+  "was": [
+   "Clean everything first, then disinfect with 70% alcohol or a phenolic product where suitable, because bleach alone is not dependable against these bacteria."
+  ],
+  "now": [
+   "Clean everything first. Then disinfect with 70% alcohol or a suitable phenolic product. Bleach alone is unreliable against these bacteria."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "koi-herpesvirus",
+  "field": "cause",
+  "was": [
+   "Outbreaks can occur at about 16 to 28 C and deaths can reach 80 to 100%."
+  ],
+  "now": [
+   "Outbreaks can occur at about 16 to 28 C, and 80% to 100% of affected fish can die."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "dwarf-gourami-iridovirus",
+  "field": "cause",
+  "was": [
+   "Outbreaks are reported at about 20 to 32 C, and deaths can reach 100% in a group."
+  ],
+  "now": [
+   "Outbreaks are reported at about 20 to 32 C, and a whole group can die."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "heat-stress",
+  "field": "treatment",
+  "was": [
+   "If you must change water, change no more than 20%, and only a few degrees cooler than the tank."
+  ],
+  "now": [
+   "If you must change water, replace no more than 20%, with water only a few degrees cooler than the tank."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "shrimp-failed-molt",
+  "field": "prevention",
+  "was": [
+   "Change about 10% of the water weekly, add it slowly and match temperature, GH and KH."
+  ],
+  "now": [
+   "Change about 10% of the water weekly. Match its temperature, GH and KH, and add it slowly."
+  ]
+ },
+ {
+  "kind": "articles",
+  "id": "fish-in-cycling",
+  "field": "sections.2.body",
+  "was": [
+   "It can still harm shrimp, snails, loaches, catfish, elephantnose fish, wild Amazon fish and some plants. For these, rely on water changes. Dissolve the salt first, and replace only what you remove in water changes."
+  ],
+  "now": [
+   "Salt can still harm shrimp, snails, loaches, catfish, elephantnose fish, wild Amazon fish and some plants. For these, rely on water changes. If you do use salt, dissolve it first, and replace only what you remove in water changes."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "fin-nipping",
+  "field": "cause",
+  "was": [
+   "Some schooling fish, such as"
+  ],
+  "now": [
+   "Some fish that live in groups, such as"
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "fin-nipping",
+  "field": "firstSteps",
+  "was": [
+   "Count the group. Schooling fish need company of their own kind."
+  ],
+  "now": [
+   "Count the group. Fish that live in groups need company of their own kind."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "fin-nipping",
+  "field": "treatment",
+  "was": [
+   "a nipping schooling species"
+  ],
+  "now": [
+   "a nipping species"
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "hiding",
+  "field": "firstSteps",
+  "was": [
+   "Check whether a schooling fish is kept in a proper group."
+  ],
+  "now": [
+   "If it lives in groups, check that it has enough of its own kind."
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "hiding",
+  "field": "treatment",
+  "was": [
+   "schooling fish"
+  ],
+  "now": [
+   "shoaling fish"
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "planaria",
+  "field": "cause",
+  "was": [
+   "wood or livestock"
+  ],
+  "now": [
+   "wood or new animals"
+  ]
+ },
+ {
+  "kind": "equipment",
+  "id": "tank-glass-38",
+  "field": "drawbacks",
+  "was": [
+   "active schooling fish"
+  ],
+  "now": [
+   "active shoaling fish"
+  ]
+ },
+ {
+  "kind": "equipment",
+  "id": "tank-rimless-mid",
+  "field": "bestFor",
+  "was": [
+   "small schooling fish"
+  ],
+  "now": [
+   "small shoaling fish"
+  ]
+ },
+ {
+  "kind": "articles",
+  "id": "nano-tanks",
+  "field": "keyFacts.0.label",
+  "was": [
+   "Smallest tank for schooling fish"
+  ],
+  "now": [
+   "Smallest tank for shoaling fish"
+  ]
+ },
+ {
+  "kind": "articles",
+  "id": "dirted-tank",
+  "field": "sections.3.body",
+  "was": [
+   "with livestock present"
+  ],
+  "now": [
+   "while animals live in the tank"
+  ]
+ },
+ {
+  "kind": "species",
+  "id": "mbu-puffer",
+  "field": "groupNote",
+  "was": [
+   "A single specimen in"
+  ],
+  "now": [
+   "One fish alone in"
+  ]
+ },
+ {
+  "kind": "species",
+  "id": "black-tail-jelly-catfish",
+  "field": "compatibility",
+  "was": [
+   "Best treated as a single-specimen fish."
+  ],
+  "now": [
+   "Best kept as a single fish."
+  ]
+ },
+ {
+  "kind": "species",
+  "id": "polystigma-hap",
+  "field": "compatibility",
+  "was": [
+   "single specimens"
+  ],
+  "now": [
+   "single fish"
+  ]
+ },
+ {
+  "kind": "species",
+  "id": "star-sapphire-hap",
+  "field": "groupNote",
+  "was": [
+   "a sole specimen"
+  ],
+  "now": [
+   "a single male"
+  ]
+ },
+ {
+  "kind": "glossary",
+  "id": "cycling",
+  "field": "definition",
+  "was": [
+   "It often takes three to eight weeks"
+  ],
+  "now": [
+   "It often takes four to eight weeks"
+  ]
+ },
+ {
+  "kind": "articles",
+  "id": "what-a-tank-really-costs",
+  "field": "sections.4.body",
+  "was": [
+   "often takes four to six weeks"
+  ],
+  "now": [
+   "often takes four to eight weeks"
+  ]
+ },
+ {
+  "kind": "problems",
+  "id": "new-tank-syndrome",
+  "field": "cause",
+  "was": [
+   "The process usually takes about 6 weeks and sometimes 8 or more."
+  ],
+  "now": [
+   "The process usually takes 4 to 8 weeks and sometimes longer."
+  ]
+ },
+ {
+  "kind": "equipment",
+  "id": "test-kit-liquid-master",
+  "field": "bestFor",
+  "was": [
+   "during the first 6 to 8 weeks"
+  ],
+  "now": [
+   "during the first 4 to 8 weeks"
+  ]
+ },
+ {
+  "kind": "materials",
+  "id": "ada-aqua-soil-amazonia",
+  "field": "prep",
+  "was": [
+   "often 3 to 6 weeks"
+  ],
+  "now": [
+   "often 4 to 8 weeks"
+  ]
+ }
+]

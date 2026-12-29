@@ -1,0 +1,73 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "aquascaping-styles",
+  "composition-and-focal-points",
+  "decorating-with-antiques-marble-and-wood"
+ ],
+ "hashes": {
+  "aquascaping-styles": "236407fcb42a",
+  "composition-and-focal-points": "381333f3d7f9",
+  "decorating-with-antiques-marble-and-wood": "e921583f9b89"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "aquascaping-styles",
+  "composition-and-focal-points",
+  "decorating-with-antiques-marble-and-wood"
+ ],
+ "corrections": [
+  {
+   "id": "aquascaping-styles",
+   "path": "sections.1.body",
+   "current": "\"An iwagumi is a composition of stones. The basic form, sanzon iwagumi, has three core rocks: the oyaishi, which is the main stone and sets the direction of the whole layout, the fukuishi, which supports it, and the soeishi, the third. Smaller stones fill in around them. Use one rock type, keep to an odd number, and lean the stones as if a current had shaped them.\\n\\nThe planting is sparse, often a single carpet such as Eleocharis or Monte Carlo with a little hairgrass behind.\\n\\nIt looks simple and is not. Carpets need strong light and CO2, and there is little plant mass early on to compete with algae. Help it along with dense planting on the first day, temporary floating plants, short light hours and frequent water changes. Choose a single school of small, calm fish. Good stones in balance matter more here than in any other style.\"",
+   "proposed": "\"An iwagumi is a composition of stones. The basic form, sanzon iwagumi, has three core rocks: the oyaishi, which is the main stone and sets the direction of the whole layout, the fukuishi, which supports it, and the soeishi, the third. Smaller stones fill in around them. Use one rock type, keep to an odd number, and lean the stones as if a current had shaped them.\\n\\nThe planting is sparse, often a single carpet such as Eleocharis or Monte Carlo with a little hairgrass behind.\\n\\nIt looks simple and is not. Many carpets grow best with strong light and added CO2, and there is little plant mass early on to compete with algae. Help it along with dense planting on the first day, temporary floating plants, short light hours and frequent water changes. Choose a single school of small, calm fish. Good stones in balance matter more here than in any other style.\"",
+   "reason": "Monte Carlo and dwarf hairgrass can both form carpets without injected CO2. Their lighting requirements also vary.",
+   "sourceUrl": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/carpeting-plants",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aquascaping-styles",
+   "path": "sections.2.body",
+   "current": "\"The Dutch style began in the Netherlands in the 1930s and is about plants, arranged like a formal border. Stone and wood are used sparingly or left out. Groups differ sharply in leaf shape, colour and height, and each group has a clean edge.\\n\\nGuidance adapted for beginners by the Aquatic Gardeners Association includes:\\n- About one species per 10 cm of tank length, so nine in a 90 cm tank\\n- A finger's width or more of open space between groups\\n- No more than about a quarter of the species in red or orange\\n- Each species in one place only\\n- At least one plant with really large leaves\\n- A row of low plants that narrows as it goes back, called a street, that leads the eye toward the back\\n- A focal plant about a third of the way across\\n\\nIt needs strong light, CO2, steady feeding and weekly trimming. Fish are kept in proper schools of at least 12. Choose it if you enjoy growing plants for their own sake.\"",
+   "proposed": "\"The Dutch style began in the Netherlands in the 1930s and is about plants, arranged like a formal border. Stone and wood are used sparingly or left out. Groups differ sharply in leaf shape, colour and height, and each group has a clean edge.\\n\\nGuidance adapted for beginners by the Aquatic Gardeners Association includes:\\n- About one species per 10 cm of tank length, so nine in a 90 cm tank\\n- A finger's width or more of open space between groups\\n- No more than about a quarter of the species in red or orange\\n- Each species in one place only\\n- At least one plant with really large leaves\\n- A row of low plants that narrows as it goes back, called a street, that leads the eye toward the back\\n- A focal plant about a third of the way across\\n\\nIt usually uses moderate to strong light, CO2, steady feeding and weekly trimming. Fish are kept in proper schools of at least 12. Choose it if you enjoy growing plants for their own sake.\"",
+   "reason": "The AGA beginner guide explicitly recommends moderate lighting and CO2. Strong lighting is optional and can make growth harder to manage.",
+   "sourceUrl": "https://www.aquatic-gardeners.org/Articles/Vin-Dutch/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "decorating-with-antiques-marble-and-wood",
+   "path": "keyFacts.1.value",
+   "current": "\"Pure carbonate: raises KH, GH and pH\"",
+   "proposed": "\"Mostly carbonate minerals: can raise KH, GH and pH\"",
+   "reason": "Marble commonly contains other minerals and may be dolomitic. Its effect on water depends on how much dissolves.",
+   "sourceUrl": "https://geology.com/rocks/marble.shtml",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "decorating-with-antiques-marble-and-wood",
+   "path": "sections.1.body",
+   "current": "\"Do not submerge copper, brass, bronze, lead, pewter, zinc, galvanised steel, tin plate, silver plate or gilded objects. Coins are out as well. The Merck Veterinary Manual lists dissolved copper above 0.2 mg/L as a hazard for fish, and links zinc poisoning to coins and to acidic water in contact with stainless steel. Invertebrates suffer at much lower levels.\\n\\nSoft, acidic water makes everything worse. It dissolves metal faster, and low alkalinity makes dissolved copper more toxic. A brass object that seemed harmless in hard water can kill in a blackwater tank.\\n\\n- Marine grade 316 stainless screws are widely used in small amounts, in neutral or hard water\\n- Iron rusts and stains. It is less poisonous than copper but ugly.\\n- Titanium is inert\\n\\nIf metal has already been in the tank, take it out, change half the water, run fresh activated carbon and use a copper test.\"",
+   "proposed": "\"Do not submerge copper, brass, bronze, lead, pewter, zinc, galvanised steel, tin plate, silver plate or gilded objects. Coins are out as well. The Merck Veterinary Manual lists free copper ions above 0.2 mg/L as a hazard for fish, and links zinc poisoning to coins and to acidic water in contact with stainless steel. Invertebrates suffer at much lower levels.\\n\\nSoft, acidic water makes everything worse. It dissolves metal faster, and low alkalinity makes dissolved copper more toxic. A brass object that seemed harmless in hard water can kill in a blackwater tank.\\n\\n- Marine grade 316 stainless screws are widely used in small amounts, in neutral or hard water\\n- Iron rusts and stains. It is less poisonous than copper but ugly.\\n- Titanium is inert\\n\\nIf metal has already been in the tank, take it out, change half the water, run fresh activated carbon and use a copper test.\"",
+   "reason": "Merck specifies free Cu²⁺ ions. Total dissolved copper also includes bound forms with different toxicity.",
+   "sourceUrl": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "decorating-with-antiques-marble-and-wood",
+   "path": "sections.2.body",
+   "current": "\"Marble is calcium carbonate, the same mineral as limestone. In water it slowly dissolves and raises hardness and pH. That stops by itself in ordinary hard water, with pH settling around 7.6 to 8. Soft, acidic or CO2-injected water dissolves it faster and for longer.\\n\\n- Good match: rift lake cichlids, livebearers, goldfish, many snails\\n- Poor match: discus, wild tetras, Caridina shrimp, blackwater and aquasoil tanks\\n\\nPolished marble loses its shine under water in months and turns matt. Old marble may carry wax, oil or a resin filler, so scrub it and give it a two-week soak test. Tiles are often sealed or backed with mesh and adhesive, so avoid them.\\n\\nPlaster, alabaster and gypsum dissolve quickly and push up hardness, so never submerge them. For a marble look in soft water, use white quartz, pale granite or a resin piece made for aquariums.\"",
+   "proposed": "\"Marble is mostly calcite or dolomite. As it dissolves it can raise hardness and pH. Dissolution slows as the water approaches saturation. The final pH depends on water chemistry and dissolved CO2. Soft, acidic or CO2-injected water generally dissolves it faster and for longer.\\n\\n- Good match: rift lake cichlids, livebearers, goldfish, many snails\\n- Poor match: discus, wild tetras, soft-water Caridina shrimp, blackwater and aquasoil tanks\\n\\nPolished marble can lose its shine in acidic water. Old marble may carry wax, oil or a resin filler, so use only known untreated pieces and give them a two-week soak test. Tiles are often sealed or backed with mesh and adhesive, so avoid them.\\n\\nPlaster, alabaster and gypsum dissolve quickly and push up hardness, so never submerge them. For a marble look in soft water, use white quartz, pale granite or a resin piece made for aquariums.\"",
+   "reason": "Carbonate dissolution depends on saturation, alkalinity and CO2. Hardness alone does not establish a fixed pH endpoint or a polishing-loss timetable. Some Caridina species also require alkaline water.",
+   "sourceUrl": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/SRAC-Publication-No.-0464-%E2%80%93-Interactions-of-pH-Carbon-Dioxide-Alkalinity-and-Hardness-in-Fish-Ponds.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": []
+}

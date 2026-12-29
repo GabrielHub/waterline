@@ -1,0 +1,239 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "humpback-puffer",
+  "hairy-puffer",
+  "red-eye-puffer",
+  "zebra-puffer",
+  "congo-puffer",
+  "arrowhead-puffer",
+  "ocellated-puffer",
+  "topaz-puffer",
+  "peacock-fugu",
+  "indian-glass-fish",
+  "humphead-glassfish",
+  "everglades-pygmy-sunfish"
+ ],
+ "hashes": {
+  "humpback-puffer": "8a8f77109ecd",
+  "hairy-puffer": "7d3bf0508ef5",
+  "red-eye-puffer": "4a8a3280a30f",
+  "zebra-puffer": "00c19d765795",
+  "congo-puffer": "93b0d43de373",
+  "arrowhead-puffer": "a9a2e5fd9723",
+  "ocellated-puffer": "e4d56d7336d9",
+  "topaz-puffer": "7bdf86af33e4",
+  "peacock-fugu": "c38739a0aec5",
+  "indian-glass-fish": "d191ba383787",
+  "humphead-glassfish": "b961563288d1",
+  "everglades-pygmy-sunfish": "111d2f7d1985"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "humpback-puffer",
+  "hairy-puffer",
+  "red-eye-puffer",
+  "zebra-puffer",
+  "congo-puffer",
+  "arrowhead-puffer",
+  "ocellated-puffer",
+  "topaz-puffer",
+  "peacock-fugu",
+  "indian-glass-fish",
+  "humphead-glassfish",
+  "everglades-pygmy-sunfish"
+ ],
+ "corrections": [
+  {
+   "id": "humpback-puffer",
+   "path": "flags",
+   "current": "[\"species-only\",\"predator\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\"]",
+   "proposed": "[\"species-only\",\"predator\",\"conspecific-aggression\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"territorial\",\"wild-caught\"]",
+   "reason": "Adults defend territories, and Aquarium Co-Op reports that most specimens in the trade are wild-caught.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/top-10-pufferfish",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "hairy-puffer",
+   "path": "flags",
+   "current": "[\"species-only\",\"predator\",\"conspecific-aggression\",\"territorial\",\"high-oxygen\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"wild-caught\"]",
+   "proposed": "[\"species-only\",\"predator\",\"conspecific-aggression\",\"territorial\",\"high-oxygen\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"wild-caught\",\"burrower\",\"fine-sand\"]",
+   "reason": "This species buries itself in fine sand. Coarse substrates can prevent this behaviour and injure the fish.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/pao-baileyi-care-sheet",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hairy-puffer",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Burrowing can uproot plants. Aquarium Co-Op recommends floating plants and plants attached to hardscape.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/top-10-pufferfish",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "hairy-puffer",
+   "path": "groupNote",
+   "current": "\"One per tank, because grown fish fight on sight.\"",
+   "proposed": "\"One per tank. Adults can seriously injure each other, even in a breeding pair.\"",
+   "reason": "Compatible adults have been maintained together and bred. A published breeding trial documented aggression after spawning, contradicting the claim that adults invariably fight on sight.",
+   "sourceUrl": "https://thesiamsociety.org/wp-content/uploads/2024/12/nhbss_066_1e_Doi.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "zebra-puffer",
+   "path": "flow",
+   "current": "\"low\"",
+   "proposed": "\"moderate\"",
+   "reason": "This species favours flowing streams, including relatively fast riffles. Moderate circulation with sheltered areas is appropriate in captivity.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/carinotetraodon-salivator/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "congo-puffer",
+   "path": "flags",
+   "current": "[\"species-only\",\"predator\",\"burrower\",\"fine-sand\",\"conspecific-aggression\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"species-only\",\"predator\",\"burrower\",\"fine-sand\",\"conspecific-aggression\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\",\"territorial\",\"snail-eater\",\"jumper\"]",
+   "reason": "The species defends hunting territories and takes snails opportunistically. A reported aquarium escape also warrants a secure lid.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/tetraodon-miurus",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "arrowhead-puffer",
+   "path": "flow",
+   "current": "\"low\"",
+   "proposed": "\"moderate\"",
+   "reason": "Specialist care guidance recommends steady moderate circulation with calm resting areas near the sand. Aquarium Co-Op also recommends river-like water movement.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/pao-suvattii-care-sheet",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ocellated-puffer",
+   "path": "flags",
+   "current": "[\"species-only\",\"predator\",\"conspecific-aggression\",\"territorial\",\"fin-nipper\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\"]",
+   "proposed": "[\"species-only\",\"predator\",\"conspecific-aggression\",\"territorial\",\"fin-nipper\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"jumper\"]",
+   "reason": "This puffer can jump out when startled. Its specialist care sheet explicitly recommends a tight-fitting lid with all gaps sealed.",
+   "sourceUrl": "https://www.pufferfishenthusiastsworldwide.com/post/leiodon-cutcutia-care-sheet",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "topaz-puffer",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Seriously Fish and Fishkeeper report rare aquarium spawning. A peer-reviewed study also documents successful captive reproduction and larval development.",
+   "sourceUrl": "https://www.jstage.jst.go.jp/article/aquaculturesci/71/1/71_49/_article/-char/en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "peacock-fugu",
+   "path": "flags",
+   "current": "[\"brackish\",\"cool-water\",\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"burrower\",\"fine-sand\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\",\"not-recommended\"]",
+   "proposed": "[\"brackish\",\"cool-water\",\"species-only\",\"fin-nipper\",\"predator\",\"conspecific-aggression\",\"burrower\",\"fine-sand\",\"snail-eater\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\",\"not-recommended\",\"jumper\"]",
+   "reason": "Startled specimens can launch themselves out of the aquarium. Specialist keeping experience identifies a secure lid as essential.",
+   "sourceUrl": "https://www.thepufferforum.com/forum/library/puffers-in-focus/takifuguocellatus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "peacock-fugu",
+   "path": "tempC",
+   "current": "[16,21]",
+   "proposed": "[16,20]",
+   "reason": "Fishkeeper recommends 15–20 °C and specialist long-term keeping guidance explicitly warns against exceeding 20 °C. The existing care text also specifies 20 °C as the upper limit.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/brackish-water-fish/peacock-fugu-puffer",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "indian-glass-fish",
+   "path": "scientific",
+   "current": "\"Parambassis ranga\"",
+   "proposed": "\"Chanda ranga\"",
+   "reason": "Recent taxonomic work places this species in Chanda. Seriously Fish and the 2026 ETYFish catalogue use the revised combination.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chanda-ranga/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "indian-glass-fish",
+   "path": "aliases",
+   "current": "[\"Glass fish\",\"Indian glassy fish\",\"Indian glass perch\",\"Chanda ranga\"]",
+   "proposed": "[\"Glass fish\",\"Indian glassy fish\",\"Indian glass perch\",\"Parambassis ranga\"]",
+   "reason": "Retain the former scientific combination as an alias after updating the accepted name.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chanda-ranga/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "humphead-glassfish",
+   "path": "scientific",
+   "current": "\"Parambassis pulcinella\"",
+   "proposed": "\"Chanda pulcinella\"",
+   "reason": "Recent taxonomic work places this species in Chanda. Seriously Fish and the 2026 ETYFish catalogue use the revised combination.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chanda-pulcinella/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "humphead-glassfish",
+   "path": "care",
+   "current": "\"It comes from riffles, so give strong flow, high oxygen and spotless water rather than the still planted tank that suits P. ranga. Start with frozen foods and wean later.\"",
+   "proposed": "\"It comes from riffles, so give strong flow, high oxygen and spotless water rather than the still planted tank that suits C. ranga. Start with frozen foods and wean later.\"",
+   "reason": "The comparison species is now classified as Chanda ranga.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chanda-ranga/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "humphead-glassfish",
+   "path": "groupNote",
+   "current": "\"Buy eight at the start. With fewer, one dominant fish drives the rest into corners.\"",
+   "proposed": "\"Buy eight at the start. Smaller groups can face more territorial chasing by dominant males.\"",
+   "reason": "Dominance and occasional chasing are documented, but groups of six to eight are also recommended successfully. Severe bullying below eight is not inevitable.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/parambassis-pulcinella-buckelkopf-glasbarsch/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "hairy-puffer",
+   "note": "I could verify ambush camouflage but not the specific claim that tankmates are fooled into resting beside it."
+  },
+  {
+   "id": "zebra-puffer",
+   "note": "Published hobby estimates of lifespan differ substantially. Reliable captive longevity records are scarce."
+  },
+  {
+   "id": "congo-puffer",
+   "note": "Sources confirm attacks on large fish but do not establish that it routinely swallows fish nearly its own length."
+  },
+  {
+   "id": "ocellated-puffer",
+   "note": "Specialist sources disagree about lifespan and whether incidental plant consumption warrants an omnivore classification."
+  },
+  {
+   "id": "topaz-puffer",
+   "note": "Juvenile tolerance and adult aggression are documented, but I could not verify a specific 6 cm separation threshold."
+  },
+  {
+   "id": "peacock-fugu",
+   "note": "The stated freshwater GH range cannot describe adult marine water. I found no suitable replacement GH range. Captive lifespan is also poorly documented."
+  },
+  {
+   "id": "indian-glass-fish",
+   "note": "Bumblebee goby compatibility depends on the goby species and salinity. Some commonly traded species tolerate freshwater."
+  }
+ ]
+}

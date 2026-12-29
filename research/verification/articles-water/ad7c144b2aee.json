@@ -1,0 +1,82 @@
+{
+ "file": "articles-water",
+ "ids": [
+  "nitrite-and-chloride",
+  "nitrate-targets",
+  "ph-and-stability"
+ ],
+ "hashes": {
+  "nitrite-and-chloride": "e1e642718bcc",
+  "nitrate-targets": "0c5879ae7625",
+  "ph-and-stability": "13af294ea442"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "nitrite-and-chloride",
+  "nitrate-targets",
+  "ph-and-stability"
+ ],
+ "corrections": [
+  {
+   "id": "nitrite-and-chloride",
+   "path": "keyFacts.1.value",
+   "current": "\"About 0.1 mg/L nitrite-nitrogen (0.33 mg/L nitrite)\"",
+   "proposed": "\"About 0.1 mg/L nitrite (0.03 mg/L nitrite-nitrogen)\"",
+   "reason": "Merck lists the hazard at 0.1 mg/L of nitrite itself. Treating that figure as nitrite-nitrogen overstates the threshold by a factor of 3.3.",
+   "sourceUrl": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nitrite-and-chloride",
+   "path": "sections.1.body",
+   "current": "\"Tolerance varies hugely between species. In 96-hour tests, the level that killed half the fish was under 1 mg/L nitrite-nitrogen for some trout and about 140 for largemouth bass. Catfish are among the sensitive ones. Few ornamental species have been tested, so assume yours are sensitive.\\n\\n- 0: normal for a working filter.\\n- 0.25 mg/L: feed less, test daily, change 25 to 50% of the water.\\n- 0.5 to 1 mg/L: change 50% today and add salt.\\n- Above 1 mg/L: change 50%, add salt, add air, and repeat the next day.\\n\\nVeterinary tables list trouble from 0.1 mg/L measured as nitrogen, which is about 0.33 mg/L on a kit that reads nitrite. Warm water makes nitrite worse because it holds less oxygen while fish need more. Low chloride makes it worse too, so soft-water tanks are at the greatest risk.\"",
+   "proposed": "\"Tolerance varies hugely between species. In 96-hour tests, the level that killed half the fish was under 1 mg/L nitrite-nitrogen for some trout and about 140 for largemouth bass. Catfish are among the sensitive ones. Few ornamental species have been tested, so assume yours are sensitive.\\n\\n- 0: normal for a working filter.\\n- Detectable but below 0.5 mg/L: feed less, test daily, change 25 to 50% of the water.\\n- 0.5 to 1 mg/L: change 50% today and add salt.\\n- Above 1 mg/L: change 50%, add salt, add air, and repeat the next day.\\n\\nVeterinary tables list trouble above 0.1 mg/L nitrite, which is about 0.03 mg/L measured as nitrogen. Warm water makes nitrite worse because it holds less oxygen while fish need more. Low chloride makes it worse too, so soft-water tanks are at the greatest risk.\"",
+   "reason": "The veterinary threshold is expressed as nitrite, not nitrite-nitrogen. Sensitive fish can be affected below the first action level given here.",
+   "sourceUrl": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nitrite-and-chloride",
+   "path": "sections.3.body",
+   "current": "\"Salt shields the fish. It does not remove nitrite. Do these as well:\\n\\n- Change 50% of the water, then test again. Repeat daily until nitrite is under 0.25 mg/L.\\n- Cut feeding to a small amount every second day.\\n- Add an air stone. Fish with damaged blood need as much oxygen as they can get.\\n- Leave the filter media alone and keep it running.\\n- Check KH and pH. The microbes that clear nitrite stall when KH is used up.\\n- Add mature media from a healthy tank if you can get it.\\n\\nDo not add fish, and do not medicate for a disease you have not confirmed. Gasping in a tank that is a few weeks old is nitrite or ammonia until a test says otherwise. When nitrite has stayed at zero for two weeks, let normal water changes carry the salt out.\"",
+   "proposed": "\"Salt shields the fish. It does not remove nitrite. Do these as well:\\n\\n- Change 50% of the water, then test again. Test daily and repeat water changes as needed until nitrite reads zero.\\n- Cut feeding to a small amount every second day.\\n- Add an air stone. Fish with damaged blood need as much oxygen as they can get.\\n- Leave the filter media alone and keep it running.\\n- Check KH and pH. The microbes that clear nitrite stall when KH is used up.\\n- Add mature media from a healthy tank if you can get it.\\n\\nDo not add fish, and do not medicate for a disease you have not confirmed. Gasping in a tank that is a few weeks old is nitrite or ammonia until a test says otherwise. When nitrite has stayed at zero for two weeks, let normal water changes carry the salt out.\"",
+   "reason": "Stopping corrective water changes below 0.25 mg/L can leave sensitive fish exposed to harmful nitrite concentrations. Practical Fishkeeping recommends zero and considers readings above 0.1 mg/L unacceptable.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/frequently-asked-questions-on-nitrite",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nitrate-targets",
+   "path": "sections.1.body",
+   "current": "\"Nitrate rises with every meal. That makes it a useful stand-in for everything else that builds up between water changes and that you cannot test for easily, such as dissolved organic waste.\\n\\nTwo readings tell you most of what you need. Test just before a water change, then again just before the next one. The difference, after allowing for the change itself, is your weekly rise.\\n\\n- A rise of 5 mg/L a week: light stocking or many plants.\\n- 10 to 20 mg/L a week: a typical community tank.\\n- 30 mg/L or more: heavy stocking, heavy feeding, or dirt trapped in the filter and gravel.\\n\\nA very low reading in a tank with fish can mean strong plant growth. It can also mean the test was not shaken enough, which is a common mistake.\"",
+   "proposed": "\"Nitrate rises with every meal. That makes it a useful stand-in for everything else that builds up between water changes and that you cannot test for easily, such as dissolved organic waste.\\n\\nTwo readings tell you most of what you need. Test just after a water change once the water has mixed, then again just before the next one. Divide the rise by the number of days between tests and multiply by 7 for the average weekly rise.\\n\\n- A rise of 5 mg/L a week: light stocking or many plants.\\n- 10 to 20 mg/L a week: a typical community tank.\\n- 30 mg/L or more: heavy stocking, heavy feeding, or dirt trapped in the filter and gravel.\\n\\nA very low reading in a tank with fish can mean strong plant growth. It can also mean the test was not shaken enough, which is a common mistake.\"",
+   "reason": "The original calculation gives the rise over the water-change interval. It gives a weekly rise only when that interval is seven days. Testing after mixing also accounts for nitrate in the replacement water.",
+   "sourceUrl": "https://tankmathlab.com/guides/water-change-math/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ph-and-stability",
+   "path": "sections.3.body",
+   "current": "\"To raise it and keep it up:\\n\\n- Add crushed coral or aragonite to the filter or substrate. It dissolves slowly and lifts KH, GH and pH together.\\n- Use sodium bicarbonate for a measured increase. About 3 g per 100 L adds 1 dKH. Dissolve it first and add no more than 1 to 2 dKH a day.\\n- Increase surface movement if carbon dioxide is high.\\n\\nTo lower it:\\n\\n- Reduce KH by mixing in reverse osmosis water. Without this step, little else works for long.\\n- Then use wood, peat or leaf litter for a gentle drop.\\n\\nNever raise pH while ammonia is present. The toxic share grows about tenfold for each full step. Test ammonia first, and if it is above zero, fix that before touching pH.\"",
+   "proposed": "\"To raise it and keep it up:\\n\\n- Add crushed coral or aragonite to the filter or substrate. It dissolves slowly and lifts KH, GH and pH together.\\n- Use sodium bicarbonate for a measured increase. About 3 g per 100 L adds 1 dKH. Dissolve it first and add no more than 1 to 2 dKH a day.\\n- Increase surface movement if carbon dioxide is high.\\n\\nTo lower it:\\n\\n- Reduce KH by mixing in reverse osmosis water. Without this step, little else works for long.\\n- Then use wood, peat or leaf litter for a gentle drop.\\n\\nNever raise pH while ammonia is present. Near neutral pH, the toxic share grows about tenfold for each full step. The multiplier is smaller at higher pH. Test ammonia first, and if it is above zero, fix that before touching pH.\"",
+   "reason": "The tenfold approximation breaks down in alkaline water. At 24 °C, the toxic ammonia fraction rises from 5% at pH 8 to 34.4% at pH 9 and 84% at pH 10.",
+   "sourceUrl": "https://www.dpird.nsw.gov.au/dpi/fishing/aquaculture/resources/publications/water-quality/monitoring-ammonia",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "nitrite-and-chloride",
+   "note": "The salt dose and 10:1 ratio are supported, but I could not verify several weeks of tolerance across all the listed groups, particularly ornamental shrimp and loaches."
+  },
+  {
+   "id": "nitrate-targets",
+   "note": "The specific weekly nitrate-rise bands for light, typical and heavy stocking lack strong published support. They appear to be hobby rules of thumb."
+  }
+ ]
+}

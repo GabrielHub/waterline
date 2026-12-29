@@ -1,0 +1,159 @@
+{
+ "file": "species-tetras-1",
+ "ids": [
+  "bentosi-tetra",
+  "black-darter-tetra",
+  "black-neon-tetra",
+  "black-phantom-tetra",
+  "black-skirt-tetra",
+  "blackline-tetra",
+  "bleeding-blue-tetra",
+  "bleeding-heart-tetra",
+  "flameback-bleeding-heart-tetra",
+  "bloodfin-tetra",
+  "glass-bloodfin-tetra",
+  "green-fire-tetra"
+ ],
+ "hashes": {
+  "bentosi-tetra": "1a10ec4c59ab",
+  "black-darter-tetra": "2be3dfcab67b",
+  "black-neon-tetra": "11b5e2e0976f",
+  "black-phantom-tetra": "48d2ca34284c",
+  "black-skirt-tetra": "984c10160b93",
+  "blackline-tetra": "b1bce093c0e1",
+  "bleeding-blue-tetra": "0b9a3d9cefcc",
+  "bleeding-heart-tetra": "6e426194cda6",
+  "flameback-bleeding-heart-tetra": "6cbb07517d54",
+  "bloodfin-tetra": "51c639c99cfd",
+  "glass-bloodfin-tetra": "d831d256295c",
+  "green-fire-tetra": "fd9d9103acad"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bentosi-tetra",
+  "black-darter-tetra",
+  "black-neon-tetra",
+  "black-phantom-tetra",
+  "black-skirt-tetra",
+  "blackline-tetra",
+  "bleeding-blue-tetra",
+  "bleeding-heart-tetra",
+  "flameback-bleeding-heart-tetra",
+  "bloodfin-tetra",
+  "glass-bloodfin-tetra",
+  "green-fire-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "black-darter-tetra",
+   "path": "flags",
+   "current": "[\"blackwater\",\"territorial\",\"conspecific-aggression\",\"long-fins\",\"needs-cover\",\"slow-eater\",\"wild-caught\",\"fine-sand\"]",
+   "proposed": "[\"blackwater\",\"territorial\",\"conspecific-aggression\",\"long-fins\",\"needs-cover\",\"slow-eater\",\"wild-caught\",\"fine-sand\",\"jumper\",\"predator\"]",
+   "reason": "A breeder documents fatal jumping and predation on smaller fish. Seriously Fish also identifies this species as a micropredator.",
+   "sourceUrl": "https://www.foraquarist.com/en/news/387-poecilocharax-weitzmani-the-secrets-of-breeding",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-darter-tetra",
+   "path": "care",
+   "current": "\"Rarely accepts dry food, so have live or frozen food ready every day and never buy one with a hollow belly. It needs very soft, acidic, leaf-littered water in a settled tank.\"",
+   "proposed": "\"Have live food ready daily, especially for new arrivals. Some accept frozen food but rarely dry food. Avoid fish with hollow bellies. Use a settled tank with very soft, acidic water and leaf litter.\"",
+   "reason": "New imports often require live food to recover. Some individuals consistently refuse frozen food, making reliance on frozen food alone risky.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/poecilocharax-weitzmani/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-neon-tetra",
+   "path": "flags",
+   "current": "[]",
+   "proposed": "[\"jumper\"]",
+   "reason": "Species-specific care guides document jumping and recommend a covered aquarium.",
+   "sourceUrl": "https://aquaristik-welt.com/fischarten/salmler/schwarzer-neon-haltung-zucht/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-skirt-tetra",
+   "path": "care",
+   "current": "\"A bigger group cures most nipping. GloFish are genetically modified skirt tetras with the same needs, and keeping them is banned in the EU. Refuse dyed or injected fish.\"",
+   "proposed": "\"A bigger group cures most nipping. GloFish skirt tetras are genetically modified and have the same needs. Keeping them in private aquariums is banned in the EU. Refuse dyed or injected fish.\"",
+   "reason": "GloFish is a brand covering multiple species, including danios, barbs and several different tetras. The shared care requirements apply specifically to its skirt tetras.",
+   "sourceUrl": "https://shop.glofish.com/pages/glofish-faq",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blackline-tetra",
+   "path": "origin",
+   "current": "\"Lower Amazon basin, Brazil\"",
+   "proposed": "\"Caribbean coastal rivers and the Portuguesa River drainage in northern Venezuela\"",
+   "reason": "A 2025 taxonomic revision found the historical Brazilian locality erroneous and identified the Venezuelan populations previously called H. fernandezi as H. scholzei. The Catalog of Fishes now follows this revision.",
+   "sourceUrl": "https://www.mapress.com/zt/article/view/zootaxa.5594.1.2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blackline-tetra",
+   "path": "compatibility",
+   "current": "\"A sturdy dither fish for apistos, rams and other dwarf cichlids. It can swallow slim fish such as young neon tetras and any fry it finds.\"",
+   "proposed": "\"A sturdy dither fish for apistos, rams and other dwarf cichlids. Its deep body makes it harder for larger fish to swallow than slimmer tetras. It may eat tiny fry.\"",
+   "reason": "The cited profile describes slimmer tetras as potential prey of the larger tankmates. The record reverses that relationship. FishBase reports a diet of worms, small crustaceans and plant matter.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/characins/blackline-tetra",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flameback-bleeding-heart-tetra",
+   "path": "scientific",
+   "current": "\"Megalamphodus pyrrhonotus\"",
+   "proposed": "\"Hyphessobrycon pyrrhonotus\"",
+   "reason": "FishBase and the Catalog of Fishes retain Hyphessobrycon pyrrhonotus. The 2024 revision restoring Megalamphodus did not transfer this species.",
+   "sourceUrl": "https://www.fishbase.se/summary/Hyphessobrycon-pyrrhonotus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flameback-bleeding-heart-tetra",
+   "path": "aliases.0",
+   "current": "\"Hyphessobrycon pyrrhonotus\"",
+   "proposed": "\"Megalamphodus pyrrhonotus\"",
+   "reason": "The accepted scientific name belongs in the scientific field. Megalamphodus pyrrhonotus is used in aquarium publications and can remain searchable as an alias.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/characins/red-back-bleeding-heart-tetra-",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "flameback-bleeding-heart-tetra",
+   "path": "flags",
+   "current": "[\"long-fins\",\"blackwater\",\"wild-caught\",\"needs-cover\",\"conspecific-aggression\"]",
+   "proposed": "[\"long-fins\",\"blackwater\",\"wild-caught\",\"needs-cover\",\"conspecific-aggression\",\"fin-nipper\"]",
+   "reason": "Maidenhead Aquatics specifically warns against keeping this species with fancy long-finned fish because it may nip their fins.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/characins/red-back-bleeding-heart-tetra-",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "green-fire-tetra",
+   "path": "flags",
+   "current": "[\"fin-nipper\",\"needs-cover\"]",
+   "proposed": "[\"fin-nipper\",\"needs-cover\",\"jumper\"]",
+   "reason": "Species-specific husbandry guidance identifies Green Fire Tetras as capable jumpers and recommends a tightly fitted lid.",
+   "sourceUrl": "https://aquariumstoredepot.com/blogs/news/green-fire-tetra",
+   "confidence": "medium",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "bentosi-tetra",
+   "note": "Pink to red coloration is documented, but I could not establish that dark furnishings and dim lighting reliably turn pale pink individuals red."
+  },
+  {
+   "id": "black-phantom-tetra",
+   "note": "Sources confirm black male fins and stronger display coloration, but I could not verify that shade and dark substrate reliably produce an entirely black body."
+  }
+ ]
+}

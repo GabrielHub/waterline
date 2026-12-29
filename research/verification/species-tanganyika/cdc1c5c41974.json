@@ -1,0 +1,165 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "daffodil-cichlid",
+  "dickfelds-julie",
+  "duboiss-tropheus",
+  "fairy-cichlid",
+  "five-bar-cichlid",
+  "frontosa-cichlid",
+  "gibberosa-frontosa",
+  "furcifer-featherfin-cichlid",
+  "giant-tanganyika-cichlid",
+  "gold-six-bar-cichlid",
+  "hap-ch44",
+  "hap-nubilus"
+ ],
+ "hashes": {
+  "daffodil-cichlid": "a79f3903b649",
+  "dickfelds-julie": "908756eee530",
+  "duboiss-tropheus": "f220d30d31c1",
+  "fairy-cichlid": "112a9eba1793",
+  "five-bar-cichlid": "3c925e39d4c4",
+  "frontosa-cichlid": "d106bd59b4d1",
+  "gibberosa-frontosa": "ebd18fb5f334",
+  "furcifer-featherfin-cichlid": "361d49de6568",
+  "giant-tanganyika-cichlid": "05e63bb795ea",
+  "gold-six-bar-cichlid": "3258ed29f14a",
+  "hap-ch44": "84da71e27eed",
+  "hap-nubilus": "fe73623293b4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "daffodil-cichlid",
+  "dickfelds-julie",
+  "duboiss-tropheus",
+  "fairy-cichlid",
+  "five-bar-cichlid",
+  "frontosa-cichlid",
+  "gibberosa-frontosa",
+  "furcifer-featherfin-cichlid",
+  "giant-tanganyika-cichlid",
+  "gold-six-bar-cichlid",
+  "hap-ch44",
+  "hap-nubilus"
+ ],
+ "corrections": [
+  {
+   "id": "frontosa-cichlid",
+   "path": "flags",
+   "current": "[\"predator\",\"hard-water\",\"needs-cover\",\"slow-eater\"]",
+   "proposed": "[\"predator\",\"hard-water\",\"needs-cover\",\"slow-eater\",\"hybridises\"]",
+   "reason": "Genetic research supports hybridisation between C. frontosa and C. gibberosa. The warning applies to both species.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/9/12/481",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "furcifer-featherfin-cichlid",
+   "path": "groupNote",
+   "current": "\"One or two males with at least four females. A lone male beside one female harasses her.\"",
+   "proposed": "\"Keep one male with five or more females in 500 L. Two territorial males need a much larger tank. A lone male beside one female harasses her.\"",
+   "reason": "The stated minimum tank is suitable for one territorial male. Specialist guidance recommends substantially more space for multiple territorial males.",
+   "sourceUrl": "https://www.tanganyika.si/Tanganjika/Cyathopharynx/Cyathopharynx%20furcifer/slides/Cyathopharynx%20furcifer%20%27Mbita%20Island%27.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "furcifer-featherfin-cichlid",
+   "path": "diet",
+   "current": "\"omnivore\"",
+   "proposed": "\"herbivore\"",
+   "reason": "Its natural diet consists mainly of diatoms and other microscopic algae. Specialist care guides recommend a predominantly vegetable diet with animal foods only occasionally.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/furcifer-featherfin-cichlid",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "giant-tanganyika-cichlid",
+   "path": "minTankL",
+   "current": "2500",
+   "proposed": "5000",
+   "reason": "Ad Konings and the Nordic Cichlid Association both recommend at least 5000 L for this exceptionally large, active predator.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/when-childcare-proves-fatal/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "giant-tanganyika-cichlid",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Successful aquarium breeding has been documented, although it is exceptionally rare and requires specialist facilities.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/boulengerochromis-microlepis",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "giant-tanganyika-cichlid",
+   "path": "care",
+   "current": "\"Do not buy the small, pretty juveniles sold for about 30 dollars, because they can pass 60 cm. No home tank gives it the swimming length or filtration it needs. Both parents guard the brood for weeks, and some are thought to die from the effort.\"",
+   "proposed": "\"Do not buy the small, pretty juveniles sold for about 30 dollars, because they can pass 60 cm. Only public aquariums and the largest private tanks have enough space. Both parents can guard the brood for nine months or more, and some are thought to die from the effort.\"",
+   "reason": "Field observations document parental care lasting at least nine months. Exceptional private installations can accommodate the species.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4430823/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gold-six-bar-cichlid",
+   "path": "flags",
+   "current": "[\"territorial\",\"conspecific-aggression\",\"predator\",\"hard-water\"]",
+   "proposed": "[\"territorial\",\"conspecific-aggression\",\"predator\",\"hard-water\",\"snail-eater\"]",
+   "reason": "Snails are documented natural prey and are also readily eaten in aquaria.",
+   "sourceUrl": "https://aquainfo.nl/en/article/neolamprologus-sexfasciatus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hap-nubilus",
+   "path": "flags",
+   "current": "[\"territorial\",\"one-male\",\"hybridises\",\"conspecific-aggression\"]",
+   "proposed": "[\"territorial\",\"one-male\",\"hybridises\",\"conspecific-aggression\",\"jumper\"]",
+   "reason": "An aquarium breeding account documents a male jumping over a divider to pursue a female. A secure cover is advisable.",
+   "sourceUrl": "https://aquainfo.nl/en/breeding-haplochromis-nubilus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "hap-nubilus",
+   "path": "sexing",
+   "current": "\"The dominant male is jet black with a red tail and red edges on the dorsal and anal fins. Females are silvery all over.\"",
+   "proposed": "\"The dominant male is jet black with a red tail and red edges on the dorsal and anal fins. Females are silvery to olive brown and may show a dark stripe along the side.\"",
+   "reason": "Females can have olive or brown colouring and a distinct horizontal stripe, so uniform silver is not a reliable identification feature.",
+   "sourceUrl": "https://aquainfo.nl/en/article/haplochromis-nubilus-blue-victoria-mouthbrooder/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "daffodil-cichlid",
+   "note": "The taxonomic status of the olivaceous form remains disputed. Some specialists recognise it as a separate species."
+  },
+  {
+   "id": "dickfelds-julie",
+   "note": "Avoiding mixed Julidochromis species is supported, but I could not confirm both named hybrid combinations independently."
+  },
+  {
+   "id": "duboiss-tropheus",
+   "note": "Hybridisation between geographical forms is established. I could not verify the specific claim of crossing with T. moorii."
+  },
+  {
+   "id": "gibberosa-frontosa",
+   "note": "The group note permits four or five fish despite minGroup being six. Published recommendations vary, with Seriously Fish accepting five."
+  },
+  {
+   "id": "giant-tanganyika-cichlid",
+   "note": "Captive lifespan is poorly documented. Published estimates conflict, and commercial farm breeding makes the wild-caught flag uncertain."
+  },
+  {
+   "id": "hap-ch44",
+   "note": "The species remains informally named in the sources checked. Reliable species-specific longevity data are scarce."
+  }
+ ]
+}

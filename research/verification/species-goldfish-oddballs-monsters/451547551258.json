@@ -1,0 +1,245 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "chinese-high-fin-banded-shark",
+  "diamond-sturgeon",
+  "sterlet",
+  "silver-arowana",
+  "black-arowana",
+  "asian-arowana",
+  "australian-arowana",
+  "african-arowana",
+  "arapaima",
+  "african-butterfly-fish",
+  "african-knifefish",
+  "clown-knifefish"
+ ],
+ "hashes": {
+  "chinese-high-fin-banded-shark": "66359ee37eab",
+  "diamond-sturgeon": "018edf8165b2",
+  "sterlet": "a62279368f18",
+  "silver-arowana": "35cdb875a852",
+  "black-arowana": "cfe7ee692fe0",
+  "asian-arowana": "fb391d4ae7aa",
+  "australian-arowana": "7796415ca07d",
+  "african-arowana": "5b05eb4935bf",
+  "arapaima": "91274bbca240",
+  "african-butterfly-fish": "7a39c602f404",
+  "african-knifefish": "15ee90b86915",
+  "clown-knifefish": "d243327b5b17"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "chinese-high-fin-banded-shark",
+  "diamond-sturgeon",
+  "sterlet",
+  "silver-arowana",
+  "black-arowana",
+  "asian-arowana",
+  "australian-arowana",
+  "african-arowana",
+  "arapaima",
+  "african-butterfly-fish",
+  "african-knifefish",
+  "clown-knifefish"
+ ],
+ "corrections": [
+  {
+   "id": "chinese-high-fin-banded-shark",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"slow-eater\",\"not-recommended\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"slow-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Wisconsin explicitly lists this species as restricted. Keeping and release are also regulated in Britain.",
+   "sourceUrl": "https://dnr.wisconsin.gov/sites/default/files/topic/Invasives/nr40lists.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "diamond-sturgeon",
+   "path": "minTankL",
+   "current": "10000",
+   "proposed": "27000",
+   "reason": "Specialist sturgeon guidance says adults quickly outgrow ponds of 9,000 to 13,500 litres and recommends at least 27,000 litres for maturity.",
+   "sourceUrl": "https://www.sturgeon-web.co.uk/diamond-sturgeon-acipenser-gueldenstaedtii",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "diamond-sturgeon",
+   "path": "groupNote",
+   "current": "\"One can live alone. Each adult needs about 10,000 litres and an open bottom to cruise.\"",
+   "proposed": "\"One can live alone. An adult needs a pond of at least 27,000 litres and an open bottom to cruise.\"",
+   "reason": "The stated adult pond volume is substantially below the species-specific recommendation for mature fish.",
+   "sourceUrl": "https://www.sturgeon-web.co.uk/diamond-sturgeon-acipenser-gueldenstaedtii",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "diamond-sturgeon",
+   "path": "care",
+   "current": "\"Feed sinking sturgeon pellets every day of the year, including winter, because it cannot live on koi food. Give it a pond at least 1.2 m deep with strong aeration and no string algae or netting, since it cannot swim backwards out of a tangle.\"",
+   "proposed": "\"Feed sinking sturgeon pellets year round, reducing the amount and frequency in winter and feeding only when active. Give it a pond at least 1.2 m deep with strong aeration and no string algae or netting, since it cannot swim backwards out of a tangle.\"",
+   "reason": "Winter feeding should follow activity and appetite. Unconditional daily feeding can leave uneaten food and degrade water quality.",
+   "sourceUrl": "https://www.sturgeon-web.co.uk/faq-and-info",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "diamond-sturgeon",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"medication-sensitive\",\"slow-eater\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"medication-sensitive\",\"slow-eater\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Alabama prohibits possession and sale of nonnative sturgeon species, including Russian sturgeon.",
+   "sourceUrl": "https://admincode.legislature.state.al.us/api/filing/6a1f2fe8776e8249f1a67981/filing#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sterlet",
+   "path": "care",
+   "current": "\"Blanketweed is a real killer, because the bony plates snag and the fish drowns in the tangle. It cannot digest the plant protein in ordinary pond food, so buy fish-based sturgeon sticks and feed at dusk.\"",
+   "proposed": "\"Blanketweed is a real killer, because the bony plates snag and the fish drowns in the tangle. Ordinary pond food does not meet its nutritional needs, so buy fish-based sturgeon sticks and feed at dusk.\"",
+   "reason": "Controlled feeding trials demonstrate that sterlets digest soy protein. Ordinary pond food can still be nutritionally unsuitable.",
+   "sourceUrl": "https://ija.scholasticahq.com/article/20442.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sterlet",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"medication-sensitive\",\"slow-eater\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"medication-sensitive\",\"slow-eater\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Wisconsin explicitly lists sterlets as restricted, and Alabama prohibits nonnative sturgeons.",
+   "sourceUrl": "https://dnr.wisconsin.gov/sites/default/files/topic/Invasives/nr40lists.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "silver-arowana",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"shrimp-eater\",\"conspecific-aggression\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"jumper\",\"shrimp-eater\",\"conspecific-aggression\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Oklahoma prohibits importation and possession of Osteoglossum species. Mississippi also regulates the family.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/oklahoma/OAC-800-20-1-2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-arowana",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"blackwater\",\"wild-caught\",\"shrimp-eater\",\"conspecific-aggression\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"jumper\",\"blackwater\",\"wild-caught\",\"shrimp-eater\",\"conspecific-aggression\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Florida lists all osteoglossid arowanas except the silver arowana as conditional nonnative species.",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/nonnatives/conditional-species-list/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "asian-arowana",
+   "path": "care",
+   "current": "\"It is illegal to import, buy or sell in the United States under the Endangered Species Act, and elsewhere each fish needs a CITES certificate and usually a microchip. The price shown applies only to countries where farmed fish are legal. Use a weighted lid, because it is a powerful jumper.\"",
+   "proposed": "\"US law generally bans imports and interstate sales. International trade requires CITES paperwork, and local rules may require a microchip. The price shown applies only to countries where farmed fish are legal. Use a weighted lid, because it is a powerful jumper.\"",
+   "reason": "The Endangered Species Act restricts interstate and foreign sales without categorically banning every intrastate transaction. CITES governs international trade, while domestic documentation rules vary.",
+   "sourceUrl": "https://www.law.cornell.edu/uscode/text/16/1538",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "australian-arowana",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"shrimp-eater\",\"territorial\",\"conspecific-aggression\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"jumper\",\"shrimp-eater\",\"territorial\",\"conspecific-aggression\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Florida's conditional nonnative species list covers this member of Osteoglossidae.",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/nonnatives/conditional-species-list/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-arowana",
+   "path": "diet",
+   "current": "\"filter-feeder\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Gut-content studies show an opportunistic omnivore that eats aquatic invertebrates, seeds and detritus, with diet changing as it grows.",
+   "sourceUrl": "https://aquaticecology.tamu.edu/wp-content/uploads/sites/3/2012/07/AditeW-EBF05.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-arowana",
+   "path": "care",
+   "current": "\"It strains tiny food from water and mud, so it needs many small meals of fine food and often wastes away on big pellets. It grows fast to 80 cm or more and gulps air, so leave a gap under the lid.\"",
+   "proposed": "\"Offer small aquatic invertebrates to juveniles and a varied omnivorous diet as they grow. It grows fast to 80 cm or more and gulps air, so leave a gap under the lid.\"",
+   "reason": "The feeding advice assumes lifelong dependence on fine particles. Adults consume a much wider variety of foods, including seeds, insects and crustaceans.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/jwas.70009",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-arowana",
+   "path": "flags",
+   "current": "[\"air-breather\",\"jumper\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"air-breather\",\"jumper\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Florida explicitly includes all Heterotis species on its conditional nonnative species list.",
+   "sourceUrl": "https://myfwc.com/wildlifehabitats/nonnatives/conditional-species-list/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-knifefish",
+   "path": "care",
+   "current": "\"Give it a dark tube or cave and feed after lights out until it learns to come out by day. It reacts badly to salt and copper, so use half doses of medicine and watch closely.\"",
+   "proposed": "\"Give it a dark tube or cave and feed after lights out until it learns to come out by day. Avoid salt and copper. Use medicines suitable for sensitive fish and follow the product's dosing instructions.\"",
+   "reason": "A blanket half-dose rule can leave infections undertreated. Manufacturers specify different dosing procedures for sensitive fish, including gradual increases to the full dose.",
+   "sourceUrl": "https://www.seachem.com/paraguard.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "clown-knifefish",
+   "path": "aliases.2",
+   "current": "\"Notopterus chitala\"",
+   "proposed": "\"Notopterus ornatus\"",
+   "reason": "Notopterus ornatus is the original scientific name of Chitala ornata. Notopterus chitala belongs to the distinct Indian featherback, whose name has often been misapplied in the trade.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chitala-ornata/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "clown-knifefish",
+   "path": "flags",
+   "current": "[\"predator\",\"nocturnal\",\"air-breather\",\"needs-cover\",\"shrimp-eater\",\"medication-sensitive\",\"conspecific-aggression\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"nocturnal\",\"air-breather\",\"needs-cover\",\"shrimp-eater\",\"medication-sensitive\",\"conspecific-aggression\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "The US Fish and Wildlife Service identifies Hawaii and New Mexico as jurisdictions regulating this species.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/2026-01/ecological-risk-screening-summary-clown-knifefish-jan-2026.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "chinese-high-fin-banded-shark",
+   "note": "Shoaling is documented, but I could not substantiate the claim that solitary juveniles often stop feeding."
+  },
+  {
+   "id": "silver-arowana",
+   "note": "Jumping is well documented, but I found no reliable evidence that it accounts for most sudden deaths."
+  },
+  {
+   "id": "black-arowana",
+   "note": "The precise age-related colour threshold and greater nitrate sensitivity compared with silver arowanas remain unverified."
+  },
+  {
+   "id": "african-arowana",
+   "note": "Reliable captive lifespan data and the proposed minimum enclosure size are sparse."
+  },
+  {
+   "id": "arapaima",
+   "note": "I could not establish an authoritative minimum enclosure volume or length for a single adult."
+  },
+  {
+   "id": "clown-knifefish",
+   "note": "Aqueon recommends substantially more space and reports a longer lifespan than some hobby guides. Exact adult minimums remain unsettled."
+  }
+ ]
+}

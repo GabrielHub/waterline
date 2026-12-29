@@ -1,0 +1,132 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "high-tech-planted-tank",
+  "dirted-tank",
+  "hardscape-safety-tests"
+ ],
+ "hashes": {
+  "high-tech-planted-tank": "49648cdf14a5",
+  "dirted-tank": "eb104a4be444",
+  "hardscape-safety-tests": "588875e29d14"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "high-tech-planted-tank",
+  "dirted-tank",
+  "hardscape-safety-tests"
+ ],
+ "corrections": [
+  {
+   "id": "high-tech-planted-tank",
+   "path": "keyFacts.0.value",
+   "current": "\"60 to 120 umol PAR\"",
+   "proposed": "\"60 to 120 µmol/m²/s PAR\"",
+   "reason": "A PAR meter measures photon flux per unit area per second. The numerical range is reasonable, but the unit is incomplete.",
+   "sourceUrl": "https://www.apogeeinstruments.com/full-spectrum-quantum-sensor-support/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "high-tech-planted-tank",
+   "path": "sections.0.body",
+   "current": "\"With strong light and injected CO2, plants can grow several times faster than in a low-tech tank. That opens up dense carpets, red stems and layouts that fill in within two or three months. It also means trimming every week or two, regular dosing, and trouble that develops in days when one part falls behind.\\n\\nIt suits people who enjoy the gardening. If you travel often or want a tank that copes on its own, choose low-tech.\\n\\nThink of light as the accelerator. CO2, nutrients and flow have to match it. The most reliable approach is to have more CO2 and nutrients than the light can use, then raise the light only as far as your schedule allows. A tank at 60 umol with steady gas looks better than one at 150 with gaps in the supply.\"",
+   "proposed": "\"With strong light and injected CO2, plants can grow several times faster than in a low-tech tank. That opens up dense carpets, red stems and layouts that fill in within two or three months. It also means trimming every week or two, regular dosing, and trouble that develops in days when one part falls behind.\\n\\nIt suits people who enjoy the gardening. If you travel often or want a tank that copes on its own, choose low-tech.\\n\\nThink of light as the accelerator. CO2, nutrients and flow have to match it. The most reliable approach is to have more CO2 and nutrients than the light can use, then raise the light only as far as your schedule allows. A tank at 60 µmol/m²/s with steady gas looks better than one at 150 with gaps in the supply.\"",
+   "reason": "The light measurement needs the area and time components of the photon flux density unit.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-par/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "high-tech-planted-tank",
+   "path": "sections.1.body",
+   "current": "\"- Tank with a wide footprint. A depth of 40 to 45 cm front to back gives room for a layout, and a height of 35 to 45 cm keeps light strong at the bottom.\\n- Dimmable LED able to give 60 to 120 umol at the substrate\\n- Pressurised CO2 with a dual-stage regulator, solenoid, needle valve and check valve\\n- In-line diffuser or glass diffuser, plus a drop checker\\n- Canister filter rated near 10 times the volume, with only part of the space filled so flow stays high\\n- Aquasoil, 5 cm in front and 8 cm or more behind\\n- Complete fertiliser or dry salts with a trace mix\\n- Two timers, tweezers, curved scissors, a pH pen or test kit\\n\\nPut money into the regulator and the light first. A cheap regulator that drifts is a danger to fish. Hardscape and plants can start modestly and be improved later.\"",
+   "proposed": "\"- Tank with a wide footprint. A depth of 40 to 45 cm front to back gives room for a layout, and a height of 35 to 45 cm keeps light strong at the bottom.\\n- Dimmable LED able to give 60 to 120 µmol/m²/s at the substrate\\n- Pressurised CO2 with a dual-stage regulator, solenoid, needle valve and check valve\\n- In-line diffuser or glass diffuser, plus a drop checker\\n- Canister filter rated near 10 times the volume, with only part of the space filled so flow stays high\\n- Aquasoil, 5 cm in front and 8 cm or more behind\\n- Complete fertiliser or dry salts with a trace mix\\n- Two timers, tweezers, curved scissors, a pH pen or test kit\\n\\nPut money into the regulator and the light first. A cheap regulator that drifts is a danger to fish. Hardscape and plants can start modestly and be improved later.\"",
+   "reason": "Substrate light intensity is measured in micromoles per square metre per second.",
+   "sourceUrl": "https://www.apogeeinstruments.com/full-spectrum-quantum-sensor-support/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "high-tech-planted-tank",
+   "path": "sections.4.body",
+   "current": "\"Fish live well in these tanks if you respect the gas. Choose small species that suit soft, slightly acidic water, such as tetras, rasboras, dwarf cichlids and Otocinclus. Avoid diggers, plant eaters and hard-water fish.\\n\\nDuring the day plants release oxygen, sometimes so much that bubbles form on the leaves. This is called pearling. It means the water is saturated with oxygen, and it is also common straight after a water change, when tap water gives up dissolved gas. It is pleasant to see, but a tank can be healthy without it.\\n\\nAt night plants and bacteria both use oxygen, so dense tanks reach their lowest point before dawn. If fish breathe fast in the early morning, run an airstone overnight on the reverse timer of the lights. That costs nothing in plant growth because CO2 is off then anyway. The hottest weeks of summer are the riskiest, since warm water holds less oxygen.\"",
+   "proposed": "\"Fish live well in these tanks if you respect the gas. Choose small species that suit soft, slightly acidic water, such as tetras, rasboras, dwarf cichlids and Otocinclus. Avoid diggers, plant eaters and hard-water fish.\\n\\nDuring the day plants release oxygen, sometimes so much that bubbles form on the leaves. This is called pearling. It can mean the water near the leaves is saturated with oxygen. Bubbles are also common straight after a water change, when tap water gives up dissolved gas. It is pleasant to see, but a tank can be healthy without it.\\n\\nAt night plants and bacteria both use oxygen, so dense tanks reach their lowest point before dawn. If fish breathe fast in the early morning, increase aeration immediately and check CO2, ammonia and nitrite. Run an airstone overnight on the reverse timer of the lights to prevent low oxygen. The hottest weeks of summer are the riskiest, since warm water holds less oxygen.\"",
+   "reason": "Pearling reflects local gas saturation and cannot confirm oxygen levels throughout the tank. Rapid breathing also warrants immediate checks for excess CO2 and toxic nitrogen compounds.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "dirted-tank",
+   "path": "keyFacts.3.value",
+   "current": "\"At least 2 weeks and until ammonia is zero\"",
+   "proposed": "\"At least 2 weeks and until ammonia and nitrite stay at zero\"",
+   "reason": "Nitrite can remain toxic after ammonia reaches zero. Both must be checked before stocking fish or shrimp.",
+   "sourceUrl": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-invertebrates/how-to-look-after-freshwater-shrimp-and-snails/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "dirted-tank",
+   "path": "sections.3.body",
+   "current": "\"Soil that has just been flooded goes through a burst of chemical and biological change. It releases ammonia and nutrients, and its bacteria pull oxygen from the water. Plants are not yet growing fast enough to cope.\\n\\nSo wait at least two weeks before adding shrimp or fish, and longer if ammonia still shows. During this time:\\n- Test ammonia and nitrite every two or three days\\n- Change 30 to 50% whenever ammonia passes 0.5 mg/L\\n- Run a small filter or airstone for circulation\\n- Remove melting leaves\\n\\nTea-coloured water is normal. Activated carbon clears it if you mind the look. Small gas bubbles rising from the bed are normal too. A strong rotten-egg smell means the bed is short of oxygen. Poke it gently with a thin stick in a few places and change water.\"",
+   "proposed": "\"Soil that has just been flooded goes through a burst of chemical and biological change. It releases ammonia and nutrients, and its bacteria pull oxygen from the water. Plants are not yet growing fast enough to cope.\\n\\nSo wait at least two weeks before adding shrimp or fish, and until ammonia and nitrite stay at zero. During this time:\\n- Test ammonia and nitrite every two or three days\\n- Change 30 to 50% whenever ammonia passes 0.5 mg/L\\n- Run a small filter or airstone for circulation\\n- Remove melting leaves\\n\\nTea-coloured water is normal. Activated carbon clears it if you mind the look. Small gas bubbles rising from the bed are normal too. A strong rotten-egg smell can mean toxic hydrogen sulfide is present. Increase aeration and change water. Do not disturb the bed with livestock present.\"",
+   "reason": "Nitrite is toxic independently of ammonia. Disturbing oxygen-depleted sediment that smells of hydrogen sulfide can release enough gas to kill livestock.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hardscape-safety-tests",
+   "path": "keyFacts.1.value",
+   "current": "\"Contains carbonate, will raise KH and pH\"",
+   "proposed": "\"Contains carbonate, may raise KH and pH\"",
+   "reason": "Carbonate dissolution depends on existing water chemistry. Limestone may dissolve very little in alkaline water.",
+   "sourceUrl": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/SRAC-Publication-No.-4100-Liming-Ponds-for-Aquaculture.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hardscape-safety-tests",
+   "path": "sections.0.body",
+   "current": "\"Begin with your eyes and a stiff brush. No kit is needed.\\n\\n- Scrub the stone hard under water. If it powders, flakes or crumbles, leave it out.\\n- Look for metallic glitter, rust stains, and bright green or blue patches. Malachite and azurite are copper minerals and are the ones to refuse outright. Pyrite can acidify water.\\n- Drip water on it. If the water beads up, the stone may have been oiled for display. Wash it with detergent, rinse for a long time and test again, or return it.\\n- Feel for sharp edges where fish will squeeze through, and file them down.\\n- Ask where it came from. Refuse rock from mine spoil, roadsides, farm ditches or a lifeless stream.\\n\\nGranite, basalt, lava rock, quartz, slate and dragon stone are normally inert. Limestone, marble, tufa, coral rock and most Seiryu-type stone contain carbonate.\"",
+   "proposed": "\"Begin with your eyes and a stiff brush. No kit is needed.\\n\\n- Scrub the stone hard under water. If it powders, flakes or crumbles, leave it out.\\n- Look for metallic glitter, rust stains, and bright green or blue patches. Malachite and azurite are copper minerals and are the ones to refuse outright. Pyrite can acidify water.\\n- Drip water on it. If the water beads up, the stone may have been oiled for display. Return suspected oily stone. Do not use detergent.\\n- Feel for sharp edges where fish will squeeze through, and file them down.\\n- Ask where it came from. Refuse rock from mine spoil, roadsides, farm ditches or a lifeless stream.\\n\\nGranite, basalt, lava rock, quartz, slate and dragon stone are normally inert. Limestone, marble, tufa, coral rock and most Seiryu-type stone contain carbonate.\"",
+   "reason": "Household detergents can leave residues on aquarium decorations that harm fish. Manufacturer guidance explicitly warns against their use.",
+   "sourceUrl": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/instruction-manuals/aq78482e_tstemkagmanual.pdf#page=7",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hardscape-safety-tests",
+   "path": "sections.1.body",
+   "current": "\"Acid makes calcium carbonate fizz and give off CO2. That tells you whether a rock will harden the water. It does not tell you whether the rock is safe, because it says nothing about metals, oils or pesticides.\\n\\nVinegar is weak. A drop on limestone may show almost nothing, and air leaving a porous dry stone can look like a fizz. To get more from it, scratch the surface to expose fresh stone, wet it first, then put a small chip into a glass of vinegar and watch closely with a torch for five minutes. A steady stream of tiny bubbles means carbonate.\\n\\nHydrochloric acid gives a clear answer and is hazardous. Use it only outdoors, with gloves and goggles, a few drops at a time, never near bleach, and rinse the rock thoroughly afterwards. For most people the soak test below is a better use of effort.\"",
+   "proposed": "\"Acid makes calcium carbonate fizz and give off CO2. That tells you a rock contains carbonate and may harden the water. It does not tell you whether the rock is safe, because it says nothing about metals, oils or pesticides.\\n\\nVinegar is weak. A drop on limestone may show almost nothing, and air leaving a porous dry stone can look like a fizz. To get more from it, scratch the surface to expose fresh stone, wet it first, then put a small chip into a glass of vinegar and watch closely with a torch for five minutes. A steady stream of tiny bubbles means carbonate.\\n\\nDilute hydrochloric acid (5 to 10%) gives a stronger reaction but some carbonates barely fizz. It is hazardous. Use it only outdoors, with gloves and goggles, a few drops at a time, never near bleach, and rinse the rock thoroughly afterwards. For most people the soak test below is a better use of effort.\"",
+   "reason": "The acid test detects carbonate minerals. It cannot predict how much will dissolve in aquarium water. Some minerals, including dolomite, react weakly even with dilute hydrochloric acid.",
+   "sourceUrl": "https://geology.com/minerals/acid-test.shtml",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hardscape-safety-tests",
+   "path": "sections.4.body",
+   "current": "\"Do not boil or bake whole rocks. Layered and river-worn stones can hold water that turns to steam and splits them. Scrub them, pour hot water over the outside, and if they came from a pond or another tank soak them for a day in one part plain bleach to twenty parts water. Rinse, then stand them in water with a double dose of dechlorinator until there is no smell. Do not bleach very porous rock or wood unless you can soak it for weeks afterwards.\\n\\nStability protects fish and glass.\\n- Set heavy stones on the bottom before the substrate goes in, on a thin plastic grid or foam pad if the base is uneven. Diggers cannot undermine them.\\n- Give each stone three points of contact and push it from every side. It should not rock.\\n- Fix tall piles with aquarium-safe silicone, epoxy or cyanoacrylate gel.\\n- Leave a hand's width between rock and glass for cleaning.\"",
+   "proposed": "\"Do not boil or bake whole rocks. Layered and river-worn stones can hold water that turns to steam and splits them. Scrub them and pour hot water over the outside. For general disinfection of non-porous rocks from a pond or another tank, use plain unscented bleach diluted to 200 to 500 mg/L of available chlorine for 10 to 60 minutes. Rinse thoroughly, neutralise with dechlorinator and test the soak water for zero residual chlorine before use. Avoid bleaching very porous rock or wood.\\n\\nStability protects fish and glass.\\n- Set heavy stones on the bottom before the substrate goes in, on a thin plastic grid or foam pad if the base is uneven. Diggers cannot undermine them.\\n- Give each stone three points of contact and push it from every side. It should not rock.\\n- Fix tall piles with aquarium-safe silicone, epoxy or cyanoacrylate gel.\\n- Leave a hand's width between rock and glass for cleaning.\"",
+   "reason": "Bleach strength varies. The stated dilution and day-long exposure substantially exceed standard general disinfection guidance. A double dose of dechlorinator and absence of smell cannot establish that residual chlorine is safe.",
+   "sourceUrl": "https://extension.msstate.edu/sites/default/files/topic-files/diseases/diseases-landing-page/SRAC_4707.pdf#page=5",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "dirted-tank",
+   "note": "Walstad supports low-nitrogen soil, but I could not establish that excess nitrogen is the most common cause of failure."
+  },
+  {
+   "id": "hardscape-safety-tests",
+   "note": "I could not verify the one-degree hardness cutoff over two weeks as a reliable general threshold. Sources also disagree about the risk of rocks splitting during boiling."
+  }
+ ]
+}

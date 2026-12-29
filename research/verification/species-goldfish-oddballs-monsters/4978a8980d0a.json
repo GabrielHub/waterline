@@ -1,0 +1,201 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "indonesian-tiger-fish",
+  "siamese-tiger-fish",
+  "archerfish",
+  "spotted-archerfish",
+  "clouded-archerfish",
+  "smallscale-archerfish",
+  "red-scat",
+  "silver-scat",
+  "mono",
+  "african-moony",
+  "red-bellied-piranha",
+  "black-piranha"
+ ],
+ "hashes": {
+  "indonesian-tiger-fish": "dc5f53465817",
+  "siamese-tiger-fish": "4bc147c9aba2",
+  "archerfish": "8f0b5cd3f8bf",
+  "spotted-archerfish": "238018f0d6b7",
+  "clouded-archerfish": "f8482dbab25b",
+  "smallscale-archerfish": "6502dd1f37d0",
+  "red-scat": "b85be23900d2",
+  "silver-scat": "1f550ce70a8d",
+  "mono": "a8262b9835d1",
+  "african-moony": "5eadb9231d93",
+  "red-bellied-piranha": "b7ab96f0b698",
+  "black-piranha": "515abf1449d8"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "indonesian-tiger-fish",
+  "siamese-tiger-fish",
+  "archerfish",
+  "spotted-archerfish",
+  "clouded-archerfish",
+  "smallscale-archerfish",
+  "red-scat",
+  "silver-scat",
+  "mono",
+  "african-moony",
+  "red-bellied-piranha",
+  "black-piranha"
+ ],
+ "corrections": [
+  {
+   "id": "clouded-archerfish",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"conspecific-aggression\",\"shrimp-eater\"]",
+   "proposed": "[\"predator\",\"jumper\",\"conspecific-aggression\",\"shrimp-eater\",\"wild-caught\"]",
+   "reason": "Most aquarium specimens are collected from the wild in Myanmar. Commercial suppliers also identify their stock as wild-caught.",
+   "sourceUrl": "https://aquaticarts.com/products/burmese-cloud-archerfish-toxotes-blythii",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "clouded-archerfish",
+   "path": "compatibility",
+   "current": "\"Suits a river tank with medium barbs, larger loaches and peaceful catfish. It eats surface fish and anything under about 4 cm.\"",
+   "proposed": "\"Suits a river tank with larger barbs, loaches and peaceful catfish of similar size. It can swallow fish up to about half its own length.\"",
+   "reason": "The 4 cm threshold understates the predation risk. Practical Fishkeeping reports prey up to half the archerfish's length, and Maidenhead Aquatics recommends substantially larger companions.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/clouded-archerfish-toxotes-blythii/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "smallscale-archerfish",
+   "path": "origin",
+   "current": "\"Mekong and Chao Phraya basins, the Malay Peninsula, Sumatra and Borneo\"",
+   "proposed": "\"Thailand, exact locality uncertain\"",
+   "reason": "The 2018 taxonomic revision found that the broad distribution combined several species. Only the original reference specimen from Thailand could reliably be assigned to T. microlepis.",
+   "sourceUrl": "https://www.pfeil-verlag.de/wp-content/uploads/2018/05/IEF-952-www.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "smallscale-archerfish",
+   "path": "care",
+   "current": "\"It lives in fresh rivers as well as weakly brackish ones, so hard fresh water is fine. Check the species before you buy, because shops mix it with the banded archerfish, which needs salt. Float dry food and add insects for exercise.\"",
+   "proposed": "\"Several freshwater archerfish have been sold under this name. Check the species and its salinity needs before buying, because the natural habitat of true Toxotes microlepis is uncertain. Float dry food and add insects for exercise.\"",
+   "reason": "The species revision explicitly questions whether true T. microlepis inhabits freshwater. The existing advice assumes a salinity tolerance established for other species.",
+   "sourceUrl": "https://www.pfeil-verlag.de/wp-content/uploads/2018/05/IEF-952-www.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-scat",
+   "path": "flags",
+   "current": "[\"brackish\",\"hard-water\",\"venomous\",\"plant-eater\",\"shrimp-eater\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"brackish\",\"hard-water\",\"venomous\",\"plant-eater\",\"shrimp-eater\",\"high-oxygen\",\"wild-caught\",\"jumper\",\"conspecific-aggression\"]",
+   "reason": "Spotted scats can jump from uncovered tanks and direct aggression at weaker shoal members. Maidenhead Aquatics specifically warns about both risks.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/brackish-water-fish/spotted-scat",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "silver-scat",
+   "path": "aliases.3",
+   "current": "\"Scatophagus tetracanthus\"",
+   "proposed": "\"Scatophagus multifasciatus\"",
+   "reason": "Scatophagus tetracanthus is a separate species, the African banded scat. Scatophagus multifasciatus is the original scientific name of the silver scat.",
+   "sourceUrl": "https://fishesofaustralia.net.au/Home/species/2213",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "silver-scat",
+   "path": "flags",
+   "current": "[\"brackish\",\"hard-water\",\"venomous\",\"plant-eater\",\"shrimp-eater\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"brackish\",\"hard-water\",\"venomous\",\"plant-eater\",\"shrimp-eater\",\"high-oxygen\",\"wild-caught\",\"jumper\",\"conspecific-aggression\"]",
+   "reason": "Silver scats are capable jumpers and can repeatedly target individual shoal members. Both risks warrant warnings.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/brackish-water-fish/silver-scat-",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mono",
+   "path": "flags",
+   "current": "[\"brackish\",\"hard-water\",\"jumper\",\"high-oxygen\",\"plant-eater\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"brackish\",\"hard-water\",\"jumper\",\"high-oxygen\",\"plant-eater\",\"shrimp-eater\",\"wild-caught\",\"conspecific-aggression\"]",
+   "reason": "Several husbandry sources document aggression within the shoal, particularly among juveniles and in small groups. The existing group note also describes this behavior.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/25-perchlike-fishes/monodactylus-argenteus-3/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mono",
+   "path": "compatibility",
+   "current": "\"Shares brackish or marine tanks with scats, archerfish and silver tiger perch. It is too fast for slow fish, and it eats those under about 4 cm.\"",
+   "proposed": "\"Shares brackish tanks with scats, brackish archerfish and silver tiger perch. Scats can also join it in marine water. It is too fast for slow fish, and it eats those under about 4 cm.\"",
+   "reason": "The original implies all listed companions are suitable for full marine conditions. Silver tiger perch are freshwater and brackish fish, and common aquarium archerfish are generally maintained at lower salinities.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/datnioides-polota/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "african-moony",
+   "path": "flags",
+   "current": "[\"brackish\",\"hard-water\",\"jumper\",\"high-oxygen\",\"long-fins\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"brackish\",\"hard-water\",\"jumper\",\"high-oxygen\",\"long-fins\",\"shrimp-eater\"]",
+   "reason": "Aquarium Glaser reports longstanding captive production in Southeast Asia. AMAZONAS also documents commercial captive breeding in Florida. Wild collection is no longer the standard source for this species.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/25-perchlike-fishes/monodactylus-sebae-2/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-bellied-piranha",
+   "path": "care",
+   "current": "\"It is a nervous scavenger rather than a killer, and it bites when cornered, so give the group cover, dim light and room, and use a long net with care. Messy meals call for an oversized filter. It is illegal in Texas, California, Washington and several other US states.\"",
+   "proposed": "\"It is a nervous predator and scavenger that bites when cornered, so give the group cover, dim light and room, and use a long net with care. Messy meals call for an oversized filter. It is illegal in Texas, California, Washington and several other US states.\"",
+   "reason": "Red-bellied piranhas actively ambush, pursue and kill live prey as well as scavenging. The original description dismisses documented hunting behavior.",
+   "sourceUrl": "https://animaldiversity.org/accounts/Pygocentrus_nattereri/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "indonesian-tiger-fish",
+   "note": "The precise one-third prey-length limit and captive lifespan range lack strong species-specific evidence."
+  },
+  {
+   "id": "siamese-tiger-fish",
+   "note": "The conservation decline is supported, but the exact captive lifespan and duration of post-import food refusal remain poorly documented."
+  },
+  {
+   "id": "archerfish",
+   "note": "The 6 cm prey threshold is uncertain. Published aquarium longevity includes individuals reaching 20 years, but typical lifespan is unclear."
+  },
+  {
+   "id": "spotted-archerfish",
+   "note": "The 8 cm prey limit and captive lifespan could not be established reliably."
+  },
+  {
+   "id": "clouded-archerfish",
+   "note": "Reliable accounts of successful home breeding are scarce, and published flow recommendations differ."
+  },
+  {
+   "id": "smallscale-archerfish",
+   "note": "The taxonomic revision leaves adult size, water parameters, lifespan and compatibility uncertain for true T. microlepis. The traded fish need identification before these values can be verified."
+  },
+  {
+   "id": "red-scat",
+   "note": "OATA and Maidenhead recommend six or more, while Tropical Fish Hobbyist supports smaller groups. Four is within published advice."
+  },
+  {
+   "id": "silver-scat",
+   "note": "Sources differ on minimum group and tank length. Maidenhead recommends six fish and about 240 cm, while other specialist guidance allows smaller groups."
+  },
+  {
+   "id": "mono",
+   "note": "The precise 4 cm prey threshold and one-year salinity transition are poorly documented. Published captive breeding used hormonal induction."
+  },
+  {
+   "id": "black-piranha",
+   "note": "The exact lifespan range and claims about biting through glass guards are poorly documented. External heaters and solitary housing are supported."
+  }
+ ]
+}

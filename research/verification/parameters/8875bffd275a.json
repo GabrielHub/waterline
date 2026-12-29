@@ -1,0 +1,173 @@
+{
+ "file": "parameters",
+ "ids": [
+  "length-weight-b-flat",
+  "standard-oxygen-use-at-1g",
+  "oxygen-use-mass-exponent",
+  "oxygen-use-q10",
+  "activity-factor-low",
+  "activity-factor-moderate",
+  "activity-factor-high",
+  "oxygen-use-per-kg-feed",
+  "co2-released-per-oxygen-used",
+  "oxygen-saturation-20c",
+  "oxygen-saturation-25c",
+  "oxygen-saturation-30c",
+  "oxygen-safe-minimum",
+  "oxygen-critical-minimum",
+  "gas-transfer-velocity-still",
+  "gas-transfer-velocity-gentle",
+  "gas-transfer-velocity-rippled",
+  "gas-transfer-velocity-agitated",
+  "gas-transfer-velocity-bubbles",
+  "gas-transfer-temperature-coefficient",
+  "nitrification-oxygen-demand",
+  "nitrification-alkalinity-use",
+  "aob-yield",
+  "nob-yield"
+ ],
+ "hashes": {
+  "length-weight-b-flat": "633dd18cb4d0",
+  "standard-oxygen-use-at-1g": "cb76e91ff752",
+  "oxygen-use-mass-exponent": "7f03d3699c99",
+  "oxygen-use-q10": "111563c4d629",
+  "activity-factor-low": "8c05a230f3e2",
+  "activity-factor-moderate": "117e799d473b",
+  "activity-factor-high": "7cf96804671c",
+  "oxygen-use-per-kg-feed": "4d5290e76e6f",
+  "co2-released-per-oxygen-used": "28aa1a5a9519",
+  "oxygen-saturation-20c": "fea5ce9d2bb6",
+  "oxygen-saturation-25c": "8359a7e1ad28",
+  "oxygen-saturation-30c": "228cc38350bb",
+  "oxygen-safe-minimum": "73c591b84f5e",
+  "oxygen-critical-minimum": "f3f5e1cfa9c4",
+  "gas-transfer-velocity-still": "b64cddfc4f9b",
+  "gas-transfer-velocity-gentle": "aa9389693bf4",
+  "gas-transfer-velocity-rippled": "ab307a24c228",
+  "gas-transfer-velocity-agitated": "15deaedc4856",
+  "gas-transfer-velocity-bubbles": "c4e8f0f8c457",
+  "gas-transfer-temperature-coefficient": "b60d560c5d93",
+  "nitrification-oxygen-demand": "2426bdd4f85d",
+  "nitrification-alkalinity-use": "1428dcbef316",
+  "aob-yield": "0a69b5653c36",
+  "nob-yield": "ceaca9bba37e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "length-weight-b-flat",
+  "standard-oxygen-use-at-1g",
+  "oxygen-use-mass-exponent",
+  "oxygen-use-q10",
+  "activity-factor-low",
+  "activity-factor-moderate",
+  "activity-factor-high",
+  "oxygen-use-per-kg-feed",
+  "co2-released-per-oxygen-used",
+  "oxygen-saturation-20c",
+  "oxygen-saturation-25c",
+  "oxygen-saturation-30c",
+  "oxygen-safe-minimum",
+  "oxygen-critical-minimum",
+  "gas-transfer-velocity-still",
+  "gas-transfer-velocity-gentle",
+  "gas-transfer-velocity-rippled",
+  "gas-transfer-velocity-agitated",
+  "gas-transfer-velocity-bubbles",
+  "gas-transfer-temperature-coefficient",
+  "nitrification-oxygen-demand",
+  "nitrification-alkalinity-use",
+  "aob-yield",
+  "nob-yield"
+ ],
+ "corrections": [
+  {
+   "id": "oxygen-use-q10",
+   "path": "derivation",
+   "current": "\"Clarke 2025 reports 2.01 across fish species. The 1999 study reports 1.83 between species and a median of 2.40 within a species. Within-species values in the later work are 2.21 to 2.65. A user changing the heater setting is a within-species case, so the upper half of the range can apply.\"",
+   "proposed": "\"Clarke 2025 reports 2.01 across fish species. The 1999 study reports 1.83 between species and a median of 2.40 within a species. The later review gives 2.21 to 2.65 across several animal groups, including fish. A user changing the heater setting is a within-species case, so the upper half of the range can apply.\"",
+   "reason": "The cited range covers fish, reptiles, echinoderms, insects and crustaceans collectively. It is not a fish-specific range.",
+   "sourceUrl": "https://nora.nerc.ac.uk/id/eprint/540181/1/Ecological%20Monographs%20-%202025%20-%20Clarke%20-%20The%20contribution%20of%20metabolic%20theory%20to%20ecology.pdf#page=11",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "oxygen-saturation-20c",
+   "path": "usedFor",
+   "current": "\"Upper limit for dissolved oxygen and the driving force for gas exchange at the surface.\"",
+   "proposed": "\"Equilibrium oxygen concentration used to calculate gas exchange at the surface. Photosynthesis can raise oxygen above saturation.\"",
+   "reason": "Dissolved oxygen can exceed 100% saturation. Above saturation, surface exchange removes oxygen from the water.",
+   "sourceUrl": "https://pubs.usgs.gov/tm/09/a6.2/tm9a6.2.pdf#page=25",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "oxygen-saturation-25c",
+   "path": "usedFor",
+   "current": "\"Upper limit for dissolved oxygen and the driving force for gas exchange at the surface.\"",
+   "proposed": "\"Equilibrium oxygen concentration used to calculate gas exchange at the surface. Photosynthesis can raise oxygen above saturation.\"",
+   "reason": "Dissolved oxygen can exceed 100% saturation. Above saturation, surface exchange removes oxygen from the water.",
+   "sourceUrl": "https://pubs.usgs.gov/tm/09/a6.2/tm9a6.2.pdf#page=25",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "oxygen-saturation-30c",
+   "path": "usedFor",
+   "current": "\"Upper limit for dissolved oxygen and the driving force for gas exchange at the surface.\"",
+   "proposed": "\"Equilibrium oxygen concentration used to calculate gas exchange at the surface. Photosynthesis can raise oxygen above saturation.\"",
+   "reason": "Dissolved oxygen can exceed 100% saturation. Above saturation, surface exchange removes oxygen from the water.",
+   "sourceUrl": "https://pubs.usgs.gov/tm/09/a6.2/tm9a6.2.pdf#page=25",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nitrification-alkalinity-use",
+   "path": "sources.0.title",
+   "current": "\"Chesapeake Water Environment Association: How alkalinity affects nitrification\"",
+   "proposed": "\"California Water Environment Association: How alkalinity affects nitrification\"",
+   "reason": "The linked article is hosted by the California Water Environment Association. Its attribution is also confirmed in the cited paper's references.",
+   "sourceUrl": "https://www.aquast.org/uploads/pdf_663.pdf#page=9",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "activity-factor-low",
+   "note": "The estimate is plausible, but the zebrafish study does not establish a routine multiplier for sedentary aquarium fish."
+  },
+  {
+   "id": "activity-factor-moderate",
+   "note": "The arithmetic and maintenance feeding comparison check out. The exact activity multiplier remains an estimate."
+  },
+  {
+   "id": "activity-factor-high",
+   "note": "The cited zebrafish ratio is correct at 1 g, but a sustained daily multiplier of 2.5 is unverified."
+  },
+  {
+   "id": "gas-transfer-velocity-still",
+   "note": "The lake-model intercepts are plausible, although 0.2 cm/h requires extrapolation below the stated wind range. The original aquarium table was unavailable."
+  },
+  {
+   "id": "gas-transfer-velocity-gentle",
+   "note": "The formula and units check out. I could not verify the original 1 to 5 cm/h table entry."
+  },
+  {
+   "id": "gas-transfer-velocity-rippled",
+   "note": "I could not verify the original table's division between slight disturbance and regular vortices."
+  },
+  {
+   "id": "gas-transfer-velocity-agitated",
+   "note": "I could not verify the original stirring ranges or the whole-surface estimate for aquarium equipment."
+  },
+  {
+   "id": "gas-transfer-velocity-bubbles",
+   "note": "Independent mass-transfer data support the order of magnitude. The original measurements and relative surface contribution remain unverified."
+  },
+  {
+   "id": "gas-transfer-temperature-coefficient",
+   "note": "Published reaeration coefficients support the approximate magnitude. I could not confirm the specific linear relationship over 0 to 35 C."
+  }
+ ]
+}

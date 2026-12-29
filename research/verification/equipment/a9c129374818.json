@@ -1,0 +1,103 @@
+{
+ "file": "equipment",
+ "ids": [
+  "food-betta-pellets",
+  "food-goldfish-cichlid-pellets",
+  "food-frozen",
+  "food-gel",
+  "food-baby-brine-shrimp",
+  "food-live-daphnia",
+  "food-shrimp",
+  "gravel-vacuum-small",
+  "gravel-vacuum-large",
+  "water-change-hose",
+  "water-change-pump",
+  "magnet-cleaner-small",
+  "magnet-cleaner-large",
+  "aquascaping-tool-set"
+ ],
+ "hashes": {
+  "food-betta-pellets": "550472ad95d6",
+  "food-goldfish-cichlid-pellets": "b8e25b73e3fb",
+  "food-frozen": "072bc342ee11",
+  "food-gel": "48dd418bbc38",
+  "food-baby-brine-shrimp": "0976d6cc3984",
+  "food-live-daphnia": "f6b70644db25",
+  "food-shrimp": "38df26220af8",
+  "gravel-vacuum-small": "1832fa2ad4d6",
+  "gravel-vacuum-large": "00075deed062",
+  "water-change-hose": "7b32d2d65bd7",
+  "water-change-pump": "5f814ad33379",
+  "magnet-cleaner-small": "7d9f352d07bb",
+  "magnet-cleaner-large": "65cfe9f1327e",
+  "aquascaping-tool-set": "5a9be2a0a512"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "food-betta-pellets",
+  "food-goldfish-cichlid-pellets",
+  "food-frozen",
+  "food-gel",
+  "food-baby-brine-shrimp",
+  "food-live-daphnia",
+  "food-shrimp",
+  "gravel-vacuum-small",
+  "gravel-vacuum-large",
+  "water-change-hose",
+  "water-change-pump",
+  "magnet-cleaner-small",
+  "magnet-cleaner-large",
+  "aquascaping-tool-set"
+ ],
+ "corrections": [
+  {
+   "id": "water-change-hose",
+   "path": "maintenance",
+   "current": "\"Add dechlorinator for the full tank volume before refilling. Match the water within about 1 to 2 degrees C by hand and thermometer, and replace worn washers.\"",
+   "proposed": "\"Add dechlorinator before refilling, following the label for direct dosing. Match the water within about 1 to 2 degrees C by hand and thermometer, and replace worn washers.\"",
+   "reason": "Direct dosing instructions vary. Seachem Prime uses the full tank volume, while Tetra AquaSafe uses the volume of new water. The current rule gives four times the AquaSafe label dose during a 25 percent water change. Excess dechlorinator can reduce dissolved oxygen.",
+   "sourceUrl": "https://www.tetra.net/en-eu/products/tetra-aquasafe",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "magnet-cleaner-large",
+   "path": "sizing",
+   "current": "\"Large models work up to about 16 mm and the biggest up to about 20 mm. Measure the glass and do not use a stronger magnet than needed.\"",
+   "proposed": "\"Large models work up to about 16 mm and Large Plus models up to about 19 mm. Bigger models are available for thicker glass. Measure the glass and do not use a stronger magnet than needed.\"",
+   "reason": "Mag-Float rates its Large and Large Plus models for approximately 16 and 19 mm respectively. Its Extra Large model handles approximately 32 mm and its Professional model handles up to 51 mm.",
+   "sourceUrl": "https://www.magfloat.com/magfloatglass",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aquascaping-tool-set",
+   "path": "sizing",
+   "current": "\"The tools should be about 5 to 10 cm longer than the water depth. A set of 27 cm suits tanks up to about 40 cm deep.\"",
+   "proposed": "\"Choose tools long enough to reach the substrate comfortably. A 27 cm tool in 40 cm of water requires putting your hand underwater.\"",
+   "reason": "The example contradicts the stated sizing rule. A 27 cm tool falls 13 cm short of a 40 cm water depth. Aquasabi recommends selecting tool length according to tank dimensions and reach.",
+   "sourceUrl": "https://www.aquasabi.com/aquascaping-wiki_tools_aquascaping-tools",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "food-betta-pellets",
+   "note": "The $5 annual replacement minimum is difficult to reconcile with buying $4 to $9 packs every one to three months."
+  },
+  {
+   "id": "food-frozen",
+   "note": "I could not verify the estimate of 15 to 25 small tetras per cube. Cube weights and food types vary considerably."
+  },
+  {
+   "id": "food-gel",
+   "note": "Repashy confirms the mixing and storage instructions, but I could not verify a fish-head-sized serving across the listed species."
+  },
+  {
+   "id": "food-baby-brine-shrimp",
+   "note": "The 2 to 4 W range fits powered hatcheries, but the cited Bulk Reef Supply hatchery requires no electricity."
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "file": "parameters",
+ "ids": [
+  "protein-nitrogen-fraction",
+  "tan-per-kg-protein",
+  "tan-per-kg-feed",
+  "dry-feed-protein-fraction",
+  "feed-nitrogen-excreted-as-tan-fraction",
+  "feed-nitrogen-retained-by-fish-fraction",
+  "feces-and-waste-solids-per-kg-feed",
+  "feeding-rate-fry",
+  "feeding-rate-under-1g",
+  "feeding-rate-1-to-10g",
+  "feeding-rate-10-to-100g",
+  "feeding-rate-over-100g",
+  "feeding-days-per-week",
+  "length-weight-a-slender",
+  "length-weight-b-slender",
+  "length-weight-a-standard",
+  "length-weight-b-standard",
+  "length-weight-a-deep",
+  "length-weight-b-deep",
+  "length-weight-a-stocky",
+  "length-weight-b-stocky",
+  "length-weight-a-eel",
+  "length-weight-b-eel",
+  "length-weight-a-flat"
+ ],
+ "hashes": {
+  "protein-nitrogen-fraction": "ebfab111827c",
+  "tan-per-kg-protein": "0f1fa8c2092b",
+  "tan-per-kg-feed": "95b20f0044cf",
+  "dry-feed-protein-fraction": "2c5719114e24",
+  "feed-nitrogen-excreted-as-tan-fraction": "eb64e9b4332d",
+  "feed-nitrogen-retained-by-fish-fraction": "d009f1337017",
+  "feces-and-waste-solids-per-kg-feed": "d4f11e82ddfe",
+  "feeding-rate-fry": "5f623a0b1c7c",
+  "feeding-rate-under-1g": "cfdf30b6ab87",
+  "feeding-rate-1-to-10g": "894dbc2b403b",
+  "feeding-rate-10-to-100g": "f80f1d256d67",
+  "feeding-rate-over-100g": "10bf782d8864",
+  "feeding-days-per-week": "a303b4abfc2a",
+  "length-weight-a-slender": "e2989b817994",
+  "length-weight-b-slender": "3f1c72150cf0",
+  "length-weight-a-standard": "133e3de0d9c1",
+  "length-weight-b-standard": "b2ff705cefc1",
+  "length-weight-a-deep": "b3a1911f6c6e",
+  "length-weight-b-deep": "63c5dc2bc600",
+  "length-weight-a-stocky": "880ba710c203",
+  "length-weight-b-stocky": "92308dfc3aa0",
+  "length-weight-a-eel": "b9c0a8303dd2",
+  "length-weight-b-eel": "a4eed015731a",
+  "length-weight-a-flat": "3f8548684a8f"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "protein-nitrogen-fraction",
+  "tan-per-kg-protein",
+  "tan-per-kg-feed",
+  "dry-feed-protein-fraction",
+  "feed-nitrogen-excreted-as-tan-fraction",
+  "feed-nitrogen-retained-by-fish-fraction",
+  "feces-and-waste-solids-per-kg-feed",
+  "feeding-rate-fry",
+  "feeding-rate-under-1g",
+  "feeding-rate-1-to-10g",
+  "feeding-rate-10-to-100g",
+  "feeding-rate-over-100g",
+  "feeding-days-per-week",
+  "length-weight-a-slender",
+  "length-weight-b-slender",
+  "length-weight-a-standard",
+  "length-weight-b-standard",
+  "length-weight-a-deep",
+  "length-weight-b-deep",
+  "length-weight-a-stocky",
+  "length-weight-b-stocky",
+  "length-weight-a-eel",
+  "length-weight-b-eel",
+  "length-weight-a-flat"
+ ],
+ "corrections": [
+  {
+   "id": "tan-per-kg-feed",
+   "path": "derivation",
+   "current": "\"0.40 x 92 = 36.8 g per kg. A second design method gives 3 to 5% of feed weight for feeds of 30 to 55% protein. Measured values run from 23 g per kg in one Virginia Tech system to 29 to 69 g per kg across four species in another. The highest results came from fish that kept little nitrogen for growth.\"",
+   "proposed": "\"0.40 x 92 = 36.8 g per kg. A second design method gives 3 to 5% of feed weight for feeds of 30 to 55% protein. One regression gives 23 g per kg. A four-species study calculated 29 to 69 g per kg from feed protein and protein retention. The highest estimates came from fish that kept little nitrogen for growth.\"",
+   "reason": "The four-species study explicitly identifies TAN production as calculated from net protein utilization and feed protein content in equation 5 and table 6. Calling these values measured misrepresents the evidence.",
+   "sourceUrl": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/07098f58-2931-4998-bfc5-55ffeb7fa821/content#page=12",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "feeding-rate-under-1g",
+   "path": "derivation",
+   "current": "\"Checked against energy use: standard oxygen demand at 25 C, doubled for routine activity and divided by 0.4 kg O2 per kg feed, a 0.5 g fish needs about 3.2% per day. The general UF/IFAS maintenance range of 0.5 to 1% is written for larger fish and would underfeed fish this small.\"",
+   "proposed": "\"The oxygen estimate at 25 C, allowing twice the standard demand for routine activity and 0.4 kg O2 per kg feed, gives about 3.2% per day for a 0.5 g fish. UF/IFAS gives 0.5 to 1% for maintenance without a size cutoff. Some small fish need more.\"",
+   "reason": "UF/IFAS gives general maintenance guidance without restricting it to larger fish. The claim that its entire range would underfeed every fish in this size class is too broad.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA096/pdf",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "tan-per-kg-protein",
+   "note": "The 92 g default is supported. I could not retrieve Singh's dissertation to verify the 23.34 g regression and 44% feed protein."
+  },
+  {
+   "id": "tan-per-kg-feed",
+   "note": "The 37 g default checks out. The original source for the 23 g lower estimate was inaccessible."
+  },
+  {
+   "id": "feed-nitrogen-excreted-as-tan-fraction",
+   "note": "The default and arithmetic check out. The regression underlying the 33% lower bound remains unverified."
+  },
+  {
+   "id": "feeding-rate-fry",
+   "note": "The 10% default is reasonable. I could not verify Singh's 20% feeding example or the exact 5% maintenance estimate."
+  },
+  {
+   "id": "feeding-rate-under-1g",
+   "note": "The range is reasonable. The cited Lucas study uses a different metabolic exponent from the one implied by the oxygen estimates."
+  },
+  {
+   "id": "feeding-rate-1-to-10g",
+   "note": "The feeding range is reasonable, but the cited studies do not establish the exact oxygen-based estimate for a 5 g fish."
+  },
+  {
+   "id": "feeding-rate-10-to-100g",
+   "note": "The feeding range is reasonable, but the cited studies do not establish the exact oxygen-based estimate for a 30 g fish."
+  },
+  {
+   "id": "feeding-rate-over-100g",
+   "note": "UF/IFAS supports the maintenance range. The separate oxygen-based estimate for a 300 g fish could not be independently verified."
+  }
+ ]
+}

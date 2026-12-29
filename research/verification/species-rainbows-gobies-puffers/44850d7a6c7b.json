@@ -1,0 +1,85 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "longear-sunfish",
+  "pumpkinseed-sunfish",
+  "bluegill",
+  "blackbanded-sunfish",
+  "bluespotted-sunfish",
+  "three-spined-stickleback"
+ ],
+ "hashes": {
+  "longear-sunfish": "6b07d19b47a8",
+  "pumpkinseed-sunfish": "95bc48123777",
+  "bluegill": "e2e791bbb460",
+  "blackbanded-sunfish": "8b0e30ca317f",
+  "bluespotted-sunfish": "9454c4c1079b",
+  "three-spined-stickleback": "29fc04041860"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "longear-sunfish",
+  "pumpkinseed-sunfish",
+  "bluegill",
+  "blackbanded-sunfish",
+  "bluespotted-sunfish",
+  "three-spined-stickleback"
+ ],
+ "corrections": [
+  {
+   "id": "longear-sunfish",
+   "path": "origin",
+   "current": "\"Clear streams of central and eastern North America, from the Great Lakes to north-eastern Mexico\"",
+   "proposed": "\"Clear streams of the central and eastern USA, mainly in the Ohio and lower Mississippi river basins\"",
+   "reason": "The original range covers the older species complex. Recent taxonomic revisions assign the Mexican populations to Lepomis aquilensis and northern populations to Lepomis peltastes.",
+   "sourceUrl": "https://www.koaw.org/longear-sunfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "pumpkinseed-sunfish",
+   "path": "care",
+   "current": "\"Keeping, selling, breeding or releasing it is banned across the EU, where it has been a listed invasive species since 2019. Where legal, run it unheated below 24 C with heavy filtration.\"",
+   "proposed": "\"EU rules have banned keeping, selling, breeding or releasing it since 2019. Existing pets acquired before listing may be kept if escape and breeding are prevented. Where legal, run it unheated below 24 C with heavy filtration.\"",
+   "reason": "Article 31 of EU Regulation 1143/2014 expressly allows non-commercial owners to retain pets kept before listing under secure conditions for their natural lifespan.",
+   "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R1143",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bluegill",
+   "path": "compatibility",
+   "current": "\"Try only bullheads, bass or other big sunfish in a tank of 180 cm or an outdoor pond. Everything bite-sized is eaten.\"",
+   "proposed": "\"Keep alone in a home aquarium. In large ponds, bass prey on smaller bluegill. Bluegill also eat small fish and invertebrates.\"",
+   "reason": "Recommending bass as aquarium companions creates a predation risk. Bluegill are a primary food source for largemouth bass, which typically reach 30 to 60 cm.",
+   "sourceUrl": "https://content.ces.ncsu.edu/pond-management-guide",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "blackbanded-sunfish",
+   "path": "sexing",
+   "current": "\"Males are larger with longer, brighter fins. Females fill out with eggs in spring.\"",
+   "proposed": "\"The sexes are hard to tell apart. Females fill out with eggs in spring, and males guard the nest.\"",
+   "reason": "The scientific species account reports no enlargement of dorsal or caudal fins in breeding males and documents populations with similar-sized sexes or larger females. Captive breeding research also found no obvious external sex differences.",
+   "sourceUrl": "https://research.fs.usda.gov/download/treesearch/33889.pdf#page=21",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "blackbanded-sunfish",
+   "note": "Sensitivity to water changes and poor water quality is documented, but I could not confirm unusual medication sensitivity."
+  },
+  {
+   "id": "bluespotted-sunfish",
+   "note": "The exact winter temperature needed to trigger spawning is uncertain. Aquarium Glaser recommends 4 to 10 C, while populations vary geographically."
+  },
+  {
+   "id": "three-spined-stickleback",
+   "note": "A single breeding male is a sound precaution, but I could not establish a fixed requirement of one metre of bottom per additional male."
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "file": "species-american-cichlids",
+ "ids": [
+  "blue-acara",
+  "electric-blue-acara",
+  "blue-flash-cichlid",
+  "bocourti-cichlid",
+  "carpintis-cichlid",
+  "chocolate-cichlid",
+  "compressiceps-dwarf-pike-cichlid",
+  "convict-cichlid",
+  "cuban-cichlid",
+  "cupid-cichlid",
+  "cutters-blue-eye-cichlid",
+  "ellioti-cichlid"
+ ],
+ "hashes": {
+  "blue-acara": "6fe0d123ac30",
+  "electric-blue-acara": "7ce0332ad0e0",
+  "blue-flash-cichlid": "e4ded7b1e96b",
+  "bocourti-cichlid": "8dcb5042a2b9",
+  "carpintis-cichlid": "682e77faedaa",
+  "chocolate-cichlid": "5b250f1ec63a",
+  "compressiceps-dwarf-pike-cichlid": "56de045e244b",
+  "convict-cichlid": "3c80a82d5d11",
+  "cuban-cichlid": "47bf7eeb41b5",
+  "cupid-cichlid": "72566a1eb81f",
+  "cutters-blue-eye-cichlid": "9bfdcb570f41",
+  "ellioti-cichlid": "e23884772985"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blue-acara",
+  "electric-blue-acara",
+  "blue-flash-cichlid",
+  "bocourti-cichlid",
+  "carpintis-cichlid",
+  "chocolate-cichlid",
+  "compressiceps-dwarf-pike-cichlid",
+  "convict-cichlid",
+  "cuban-cichlid",
+  "cupid-cichlid",
+  "cutters-blue-eye-cichlid",
+  "ellioti-cichlid"
+ ],
+ "corrections": [
+  {
+   "id": "blue-acara",
+   "path": "compatibility",
+   "current": "\"One of the calmer 15 cm cichlids: good with Corydoras, bristlenose plecos, Congo-sized tetras, severums and firemouths. Fish under 4 cm are at risk, and the pair clears the floor around it when it has eggs.\"",
+   "proposed": "\"One of the calmer 15 cm cichlids. Good with bristlenose plecos and Congo-sized tetras. Allow 180 cm or more with severums or firemouths. Small fish are at risk, and breeding pairs may attack Corydoras.\"",
+   "reason": "The recommended minimum tank is too short for the suggested cichlid combinations. Small Corydoras are particularly vulnerable when acaras guard fry.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/blue-acara",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "electric-blue-acara",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Electric Blue Acaras regularly dig and can uproot rooted plants. Plants attached to wood or rocks are safer.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/electric-blue-acara",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "electric-blue-acara",
+   "path": "flags",
+   "current": "[\"territorial\"]",
+   "proposed": "[\"territorial\",\"digger\"]",
+   "reason": "Several care guides describe active substrate digging, including outside spawning.",
+   "sourceUrl": "https://www.aquariumsource.com/electric-blue-acara/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "electric-blue-acara",
+   "path": "compatibility",
+   "current": "\"Among the easiest medium cichlids for a planted community with rainbowfish, larger tetras, Corydoras, angelfish or keyhole cichlids. Avoid convicts and Jack Dempseys, and do not trust it with neon tetras or shrimp.\"",
+   "proposed": "\"Generally peaceful with rainbowfish and larger tetras. Allow plenty of space with angelfish or keyhole cichlids. Breeding pairs may attack Corydoras. Avoid convicts, Jack Dempseys, neon tetras and shrimp.\"",
+   "reason": "The unconditional recommendation of Corydoras overlooks the danger to small bottom dwellers during brood defence.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/electric-blue-acara",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "compressiceps-dwarf-pike-cichlid",
+   "path": "scientific",
+   "current": "\"Crenicichla compressiceps\"",
+   "proposed": "\"Wallaciia compressiceps\"",
+   "reason": "FishBase and Eschmeyer's Catalog of Fishes accept the revised genus Wallaciia following the 2023 taxonomic revision.",
+   "sourceUrl": "https://fishbase.se/Nomenclature/46840",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "compressiceps-dwarf-pike-cichlid",
+   "path": "aliases",
+   "current": "[\"Wallaciia compressiceps\",\"Tocantins dwarf pike\"]",
+   "proposed": "[\"Crenicichla compressiceps\",\"Tocantins dwarf pike\"]",
+   "reason": "Retain the original scientific combination as an alias after updating the accepted name.",
+   "sourceUrl": "https://fishbase.se/Nomenclature/46840",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "compressiceps-dwarf-pike-cichlid",
+   "path": "groupNote",
+   "current": "\"One fish or a single pair per tank unless there are caves and broken sight lines for more.\"",
+   "proposed": "\"Keep one fish or a bonded pair. Multiple males need at least 120 cm of tank length, plenty of caves and broken sight lines.\"",
+   "reason": "Cover alone cannot compensate for insufficient territory. Aggressive pursuit can kill tankmates, particularly females.",
+   "sourceUrl": "https://aquainfo.nl/en/article/crenicichla-compressiceps-compressiceps-dwarf-pike-cichlid/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "compressiceps-dwarf-pike-cichlid",
+   "path": "compatibility",
+   "current": "\"Swallows fish up to about half its own length, so choose deep-bodied tetras or pencilfish well over 5 cm. Dwarf Apistogramma and Corydoras lose the fight for floor space.\"",
+   "proposed": "\"Fish up to half its length are potential prey. Choose robust, larger tankmates such as deep-bodied tetras. Avoid slender pencilfish and timid bottom dwellers.\"",
+   "reason": "Specialist guidance recommends larger, robust companions. Slender, timid pencilfish remain vulnerable even when longer than 5 cm.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/wallaciia-compressiceps",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ellioti-cichlid",
+   "path": "minTankLengthCm",
+   "current": "120",
+   "proposed": "150",
+   "reason": "Sources distinguishing pairs from groups recommend 150 cm for a small group, including four adults. The shorter recommendation applies to a pair.",
+   "sourceUrl": "https://aquainfo.nl/en/article/thorichthys-maculipinnis/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ellioti-cichlid",
+   "path": "groupNote",
+   "current": "\"A small colony suits it better than a pair; allow a 150 cm tank for more than four adults.\"",
+   "proposed": "\"A small colony suits it better than a pair. Allow a 150 cm tank for four adults or more.\"",
+   "reason": "The group-specific recommendation of 150 cm already applies to three to five fish.",
+   "sourceUrl": "https://www.garnelio.de/en/products/elliots-buntbarsch-dnz-thorichthys-maculipinnis-ellioti",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "electric-blue-acara",
+   "note": "The precise ancestry remains disputed. Both selective breeding and hybrid origins appear in specialist sources."
+  },
+  {
+   "id": "blue-flash-cichlid",
+   "note": "Published group tank recommendations vary considerably. A breeder reports successful small groups below the stated minimum."
+  },
+  {
+   "id": "compressiceps-dwarf-pike-cichlid",
+   "note": "Australian restrictions name the former genus Crenicichla. Their application following the genus revision needs jurisdiction-specific confirmation."
+  },
+  {
+   "id": "cuban-cichlid",
+   "note": "FishBase and Practical Fishkeeping document primarily animal prey, while some captive guides classify it as omnivorous."
+  },
+  {
+   "id": "cutters-blue-eye-cichlid",
+   "note": "Reliable species-specific lifespan evidence and support for the exact 100 cm separation from bottom dwellers were limited."
+  }
+ ]
+}

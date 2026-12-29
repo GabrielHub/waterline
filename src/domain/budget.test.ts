@@ -1,0 +1,258 @@
+import { describe, expect, test } from "vite-plus/test";
+import { BUDGET_COPY } from "../copy/budget";
+import { createKb, emptyKbData } from "../data/kb";
+import { budget, equipmentFor, heaterAverageWatts } from "./budget";
+import type { BudgetLine, BudgetOptions, BudgetResult } from "./budget";
+import { heaterSize } from "./calculators";
+import { fixtureKb, runningTank } from "./planning.fixtures";
+import type { TankDesign } from "./types";
+
+const kb = fixtureKb();
+const cost = (over: Partial<TankDesign> = {}, options: BudgetOptions = {}): BudgetResult =>
+  budget(runningTank(over), kb, options);
+const line = (lines: BudgetLine[], id: string): BudgetLine => {
+  const found = lines.find((l) => l.id === id);
+  if (!found) throw new Error(`No line ${id}`);
+  return found;
+};
+const goals = (budgetUsd: number, monthlyUsd = 30): Partial<TankDesign> => ({
+  goals: { ...runningTank().goals, budgetUsd, monthlyUsd },
+});
+
+describe("one-off cost", () => {
+  test("covers tank, equipment, scape, plants, animals and care, low to high", () => {
+    const { oneOff, setup } = cost();
+    const ids = oneOff.map((l) => l.id);
+    for (const id of ["tank", "stand", "filter", "heater", "light", "substrate", "plants"])
+      expect(ids).toContain(id);
+    expect(ids).toContain("animal-cardinal-tetra");
+    for (const l of [...oneOff, ...cost().monthly]) {
+      expect(l.low).toBeGreaterThanOrEqual(0);
+      expect(l.high).toBeGreaterThanOrEqual(l.low);
+      expect(l.label).not.toMatch(/undefined|NaN/);
+    }
+    expect(setup.low).toBeCloseTo(
+      oneOff.reduce((a, l) => a + l.low, 0),
+      5,
+    );
+    expect(setup.mid).toBeGreaterThan(setup.low);
+    expect(setup.mid).toBeLessThan(setup.high);
+  });
+
+  test("prices animals from the library, times their number", () => {
+    const species = kb.speciesById.get("cardinal-tetra");
+    const row = line(cost().oneOff, "animal-cardinal-tetra");
+    expect(row.low).toBeCloseTo((species?.priceUsd[0] ?? 0) * 20, 5);
+    expect(row.basis).toBe("listed");
+  });
+
+  test("counts the heaters that the heater tool asks for", () => {
+    const { tank, water } = runningTank();
+    for (const roomTempC of [12, 18, 22]) {
+      const size = heaterSize({ ...tank, targetC: water.tempC, roomC: roomTempC });
+      const row = line(cost({}, { roomTempC }).oneOff, "heater");
+      expect(row.label).toBe(BUDGET_COPY.lines.heater(size?.count ?? 0, size?.eachW ?? 0));
+    }
+  });
+
+  test("leaves out what the user owns", () => {
+    const all = cost();
+    const kept = cost({}, { owned: ["tank", "stand"] });
+    const saved = line(all.oneOff, "tank").low + line(all.oneOff, "stand").low;
+    expect(all.setup.low - kept.setup.low).toBeCloseTo(saved, 5);
+    expect(line(kept.oneOff, "tank").owned).toBe(true);
+  });
+
+  test("still gives an estimate when the library is empty", () => {
+    const { setup, running, oneOff } = budget(runningTank(), createKb(emptyKbData()));
+    expect(setup.mid).toBeGreaterThan(200);
+    expect(running.mid).toBeGreaterThan(3);
+    expect(line(oneOff, "tank").basis).toBe("estimate");
+  });
+
+  test("spreads the animals over the weeks they are added", () => {
+    const { stages, oneOff } = cost();
+    const animals = oneOff.filter((l) => l.group === "animals");
+    expect(stages.reduce((a, s) => a + s.low, 0)).toBeCloseTo(
+      animals.reduce((a, l) => a + l.low, 0),
+      5,
+    );
+    expect(stages.length).toBeGreaterThan(1);
+  });
+});
+
+describe("monthly cost", () => {
+  test("electricity follows the price per kWh, 0.186 unless told otherwise", () => {
+    const at = (pricePerKwh?: number): BudgetLine =>
+      line(cost({}, pricePerKwh === undefined ? {} : { pricePerKwh }).monthly, "electricity");
+    expect(at(0.372).high).toBeCloseTo(at().high * 2, 5);
+    expect(at(0.186).low).toBeCloseTo(at().low, 5);
+    expect(at().detail).toMatch(/ at \$0\.186 per kWh/);
+    expect(at(0.2).detail).toMatch(/ at \$0\.20 per kWh/);
+  });
+
+  test("is the same figure with the costs that Plan starts from as without any", () => {
+    const { running } = cost({ costs: { owned: [], roomTempC: 18, pricePerKwh: 0.186 } });
+    expect(running.mid).toBeCloseTo(cost().running.mid, 5);
+  });
+
+  test("a 90 cm heated tank uses a plausible amount of power", () => {
+    const { kwhPerMonth } = cost();
+    expect(kwhPerMonth).toBeGreaterThan(15);
+    expect(kwhPerMonth).toBeLessThan(110);
+  });
+
+  test("the water line gives the size of each change and the month's total", () => {
+    expect(line(cost().monthly, "water").detail).toMatch(
+      /^Changing \d+% of the water \(\d+ L\) (every|twice) .* uses about \d+ L a month\.$/,
+    );
+  });
+
+  test("heating follows the room, the lid and the thermostat", () => {
+    const open = runningTank({ tank: { ...runningTank().tank, lid: false } });
+    const shut = runningTank({ tank: { ...runningTank().tank, lid: true } });
+    expect(heaterAverageWatts(open, 18)).toBeGreaterThan(heaterAverageWatts(open, 22));
+    expect(heaterAverageWatts(shut)).toBeLessThan(heaterAverageWatts(open));
+    expect(heaterAverageWatts(open, 30)).toBe(0);
+    const { equipment } = open;
+    expect(heaterAverageWatts({ ...open, equipment: { ...equipment, heater: false } }, 15)).toBe(0);
+  });
+});
+
+describe("over budget", () => {
+  test("a design within its limit has nothing to flag", () => {
+    const { setup, drivers } = cost(goals(5000));
+    expect(setup.over).toBe(0);
+    expect(drivers).toEqual([]);
+  });
+
+  test("names what drives the cost and offers swaps that save what they say", () => {
+    const { setup, drivers, swaps, oneOff } = cost(goals(400));
+    expect(setup.over).toBeCloseTo(setup.mid - 400, 5);
+    expect(drivers).toHaveLength(3);
+    const dearest = [...oneOff].sort((a, b) => b.low + b.high - a.low - a.high)[0];
+    expect(drivers[0].id).toBe(dearest.id);
+    expect(swaps.length).toBeGreaterThan(0);
+    for (const swap of swaps) {
+      const after = budget({ ...runningTank(goals(400)), ...swap.patch }, kb);
+      expect(setup.mid - after.setup.mid).toBeCloseTo(swap.saves, -1);
+    }
+  });
+
+  test("puts the smallest swap that closes the gap first", () => {
+    const { setup } = cost(goals(5000));
+    const { swaps } = cost(goals(setup.mid - 20));
+    expect(swaps[0].saves).toBeGreaterThanOrEqual(20);
+    for (const s of swaps.filter((x) => x.saves >= 20))
+      expect(s.saves).toBeGreaterThanOrEqual(swaps[0].saves);
+  });
+
+  test("a plain steel stand costs less than a cabinet, and is offered once", () => {
+    const framed = { ...goals(400), tank: { ...runningTank().tank, frame: "black" as const } };
+    const { swaps, oneOff } = cost(framed);
+    const plain = swaps.find((s) => s.id === "stand");
+    const { low, high } = oneOff.find((l) => l.id === "stand") ?? { low: 0, high: 0 };
+    expect(plain?.saves).toBeCloseTo((high - low) / 4, -1);
+    const after = cost({ ...framed, ...plain?.patch });
+    expect(after.oneOff.find((l) => l.id === "stand")).toMatchObject({ low });
+    expect(after.swaps.some((s) => s.id === "stand")).toBe(false);
+    expect(cost(goals(400)).swaps.some((s) => s.id === "stand")).toBe(false);
+  });
+
+  test("half of the plants can wait, but never all of them", () => {
+    const [{ id }, { id: other }] = kb.plants;
+    const plants = [
+      { plantId: id, count: 6 },
+      { plantId: other, count: 4 },
+    ];
+    const start = cost({ ...goals(400), plants }).swaps.find((s) => s.id === "fewer-plants");
+    expect(start?.title).toBe("Start with 5 plants");
+    expect(start?.patch.plants?.reduce((n, p) => n + p.count, 0)).toBe(5);
+    const few = [{ plantId: id, count: 3 }];
+    expect(cost({ ...goals(400), plants: few }).swaps.map((s) => s.id)).not.toContain(
+      "fewer-plants",
+    );
+  });
+
+  describe("a smaller filter", () => {
+    const swap = (over: Partial<TankDesign>) =>
+      cost({ ...goals(400), ...over }).swaps.find((s) => s.id === "filter");
+    const { equipment } = runningTank();
+    const canister = { equipment: { ...equipment, filterType: "canister" as const } };
+
+    test("is offered while the animals keep a margin, as the plain version of its type", () => {
+      const found = swap({ ...canister, livestock: [{ speciesId: "cardinal-tetra", count: 10 }] });
+      expect(found?.patch.equipment).toMatchObject({
+        filterType: "hob",
+        filterStrength: "standard",
+      });
+    });
+
+    test("is not offered when the waste load needs the larger one", () => {
+      expect(
+        swap({ ...canister, livestock: [{ speciesId: "cardinal-tetra", count: 110 }] }),
+      ).toBeUndefined();
+    });
+  });
+
+  test("does not talk about plants in a tank without any", () => {
+    const { equipment } = runningTank();
+    const words = (over: Partial<TankDesign>) =>
+      cost({
+        ...goals(400),
+        equipment: { ...equipment, co2: "injected", lightLevel: "high" },
+        ...over,
+      }).swaps;
+    const bare = words({ plantLevel: "none", plants: [] });
+    expect(bare.find((s) => s.id === "no-co2")?.why).toBe("Your tank has no plants to use it.");
+    // Planted, but nobody has said with what.
+    expect(
+      words({ plantLevel: "heavy", plants: [] }).find((s) => s.id === "no-co2"),
+    ).toBeUndefined();
+    const light = cost({
+      ...goals(400),
+      plantLevel: "none",
+      plants: [],
+      equipment: { ...equipment, co2: "none", lightLevel: "high" },
+    }).swaps.find((s) => s.id === "light");
+    expect(light?.why).toMatch(/^Without plants/);
+  });
+
+  test("mentions root tabs only for plants that feed through their roots", () => {
+    const natural = kb.materialsById.get("natural-sand");
+    if (!natural) throw new Error("no sand");
+    const sandy = {
+      ...kb,
+      materialsById: new Map([
+        ...kb.materialsById,
+        ["pool-filter-sand", { ...natural, id: "pool-filter-sand", priceUsdPerKg: [0.6, 1.4] }],
+      ]) as typeof kb.materialsById,
+    };
+    const title = (plants: TankDesign["plants"], plantLevel: TankDesign["plantLevel"]) =>
+      budget(
+        runningTank({ ...goals(400), substrateId: "aqua-soil", plants, plantLevel }),
+        sandy,
+      ).swaps.find((s) => s.id === "sand")?.title;
+    expect(title([], "none")).toBe("Use pool filter sand");
+    expect(title([{ plantId: "java-fern", count: 3 }], "light")).toBe("Use pool filter sand");
+    expect(title([{ plantId: "amazon-sword", count: 3 }], "light")).toMatch(/root tabs/);
+  });
+
+  test("a smaller group says what it is compared with", () => {
+    const fewer = cost(goals(400)).swaps.find((s) => s.id === "fewer");
+    expect(fewer?.why).toMatch(/^Of the groups that can start smaller.* is still a full group/);
+  });
+
+  test("a rimless tank can become a framed one", () => {
+    const framed = cost(goals(400)).swaps.find((s) => s.id === "framed");
+    expect(framed?.patch.tank).toMatchObject({ frame: "black", lengthCm: 90 });
+  });
+});
+
+describe("choosing equipment", () => {
+  test("takes the row whose range holds the tank, and none when all are far off", () => {
+    expect(equipmentFor(kb, "tank", 180, /glass/)?.id).toBe("tank-glass-150-210");
+    expect(equipmentFor(kb, "tank", 90, /glass/)?.id).toBe("tank-glass-76-110");
+    expect(equipmentFor(kb, "tank", 2000, /glass/)).toBeUndefined();
+  });
+});

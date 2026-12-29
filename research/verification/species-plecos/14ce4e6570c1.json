@@ -1,0 +1,177 @@
+{
+ "file": "species-plecos",
+ "ids": [
+  "royal-whiptail-catfish",
+  "filament-whiptail",
+  "llanero-whiptail",
+  "antenna-pleco",
+  "red-lizard-whiptail",
+  "chocolate-whiptail-catfish",
+  "common-whiptail-catfish",
+  "marbled-whiptail",
+  "crying-whiptail",
+  "chameleon-whiptail",
+  "giant-whiptail-catfish",
+  "pinecone-pleco"
+ ],
+ "hashes": {
+  "royal-whiptail-catfish": "6702880918c2",
+  "filament-whiptail": "f19be1e3021b",
+  "llanero-whiptail": "93bb539e7354",
+  "antenna-pleco": "f5da537440e4",
+  "red-lizard-whiptail": "76f7aadedeb4",
+  "chocolate-whiptail-catfish": "b28250ee2450",
+  "common-whiptail-catfish": "c8e6a65e60e0",
+  "marbled-whiptail": "e8ee9c46bba0",
+  "crying-whiptail": "ed0ec76b5f66",
+  "chameleon-whiptail": "22c3938e4454",
+  "giant-whiptail-catfish": "a1d3a12cc1fa",
+  "pinecone-pleco": "e27b6e53369b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "royal-whiptail-catfish",
+  "filament-whiptail",
+  "llanero-whiptail",
+  "antenna-pleco",
+  "red-lizard-whiptail",
+  "chocolate-whiptail-catfish",
+  "common-whiptail-catfish",
+  "marbled-whiptail",
+  "crying-whiptail",
+  "chameleon-whiptail",
+  "giant-whiptail-catfish",
+  "pinecone-pleco"
+ ],
+ "corrections": [
+  {
+   "id": "royal-whiptail-catfish",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "FishBase reports feeding on plants and roots, and Maidenhead Aquatics warns that rooted plants may be dug up.",
+   "sourceUrl": "https://www.fishbase.se/summary/Sturisomatichthys-aureum.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "royal-whiptail-catfish",
+   "path": "groupNote",
+   "current": "\"Two or more get along well. One male with a few females is a good breeding group.\"",
+   "proposed": "\"Keep a pair or small group. Adult males may quarrel, so one male with a few females works well.\"",
+   "reason": "Aquarium Glaser specifically reports that adult males do not get along well together.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/sturisomatichthys-aureus-2/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "filament-whiptail",
+   "path": "compatibility",
+   "current": "\"Keep it with mid-water characins that ignore algae. Any other grazer, including other whiptails, can starve it.\"",
+   "proposed": "\"Keep it with peaceful mid-water characins. Avoid competing grazers and check that every fish gets enough food.\"",
+   "reason": "Competition varies by species. Welsfans reports that this fish actually displaces Pterosturisoma microps from feeding sites.",
+   "sourceUrl": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=700",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "crying-whiptail",
+   "path": "origin",
+   "current": "\"Upper Amazon and Atabapo waters of Colombia, Peru and Brazil\"",
+   "proposed": "\"Upper Amazon basin, Colombia, including the Orteguaza, Putumayo and Amazon rivers\"",
+   "reason": "The original description documents Colombian Amazon localities. Rio Atabapo is a historical trade label outside the documented range. The Colombian freshwater fish checklist also lists the species as endemic to Colombia.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/YwLyrDKGWTRS7dRpZgffH9g/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "crying-whiptail",
+   "path": "sexing",
+   "current": "\"Males have larger mouths with more branched barbels.\"",
+   "proposed": "\"Males have thicker pectoral fin spines. Differences in lips and barbels are unconfirmed.\"",
+   "reason": "The species description explicitly reports thickened male pectoral spines and no observed differences in lip or barbel structure.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/YwLyrDKGWTRS7dRpZgffH9g/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chameleon-whiptail",
+   "path": "aliases.0",
+   "current": "\"Pseudohemiodon sp. aff. apithanos\"",
+   "proposed": "\"Pseudohemiodon sp. aff. apithanos (similar form)\"",
+   "reason": "Specialist breeders distinguish the traditional aquarium form from fish identified as true P. apithanos. Treating them as interchangeable obscures that distinction.",
+   "sourceUrl": "https://www.suedamerikafans.de/en/erst-nachzucht-von-pseudohemiodon-apithanos-real/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chameleon-whiptail",
+   "path": "sizeCm",
+   "current": "20",
+   "proposed": "25",
+   "reason": "A documented breeding group of true P. apithanos measured 20 to 25 cm, and several specialist profiles report 30 cm. The smaller similar form is commonly listed at 20 cm.",
+   "sourceUrl": "https://www.suedamerikafans.de/en/erst-nachzucht-von-pseudohemiodon-apithanos-real/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chameleon-whiptail",
+   "path": "compatibility",
+   "current": "\"Peaceful mid-water fish such as hatchetfish and tetras are the only sensible company. Loaches and larger cichlids harass it in the sand.\"",
+   "proposed": "\"Peaceful surface and mid-water fish such as hatchetfish and tetras are good companions. Avoid aggressive or competing bottom feeders.\"",
+   "reason": "Hatchetfish are surface dwellers. Suitable companions also include peaceful bottom fish and small cichlids, so the exclusive restriction is inaccurate.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/pseudohemiodon-apithanos-chamaeleon-flunderharnischwels/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "pinecone-pleco",
+   "path": "origin",
+   "current": "\"Upper Amazon basin; the similar L152 comes from the Orinoco\"",
+   "proposed": "\"Amazon and Orinoco basins. The Orinoco form is traded as L152.\"",
+   "reason": "The Colombian freshwater fish checklist records P. genibarbis in both basins. Aquarium Glaser also distinguishes L152 as the Orinoco trade form of the currently recognized species.",
+   "sourceUrl": "https://acictios.org/listado-de-peces-de-agua-dulce-de-colombia/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "filament-whiptail",
+   "note": "Reliable species-specific lifespan evidence is scarce. Published hobby estimates include 8 to 10 years."
+  },
+  {
+   "id": "llanero-whiptail",
+   "note": "I could not substantiate the 4 to 8 year lifespan with a reliable species-specific source."
+  },
+  {
+   "id": "antenna-pleco",
+   "note": "The proposed lifespan and safety around juvenile shrimp lack strong species-specific evidence."
+  },
+  {
+   "id": "red-lizard-whiptail",
+   "note": "Hybrid ancestry is documented for many captive lines, but the origin of the original red form remains disputed."
+  },
+  {
+   "id": "marbled-whiptail",
+   "note": "Seriously Fish cautions that several distinct species may be sold under this scientific name."
+  },
+  {
+   "id": "crying-whiptail",
+   "note": "Species-specific captive lifespan and minimum tank length remain poorly documented. Welsfans recommends 150 cm."
+  },
+  {
+   "id": "chameleon-whiptail",
+   "note": "The Colombian locality and minimum tank volume remain uncertain because sources differ over which geographical forms belong to this species."
+  },
+  {
+   "id": "giant-whiptail-catfish",
+   "note": "The proposed lifespan and reliable external sex differences are poorly documented."
+  },
+  {
+   "id": "pinecone-pleco",
+   "note": "FishBase reports 35.6 cm standard length, while specialist profiles give 50 cm or more total length. Typical adult size varies across the trade forms."
+  }
+ ]
+}

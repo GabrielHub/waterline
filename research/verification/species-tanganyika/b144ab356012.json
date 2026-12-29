@@ -1,0 +1,16 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "spotted-tilapia"
+ ],
+ "hashes": {
+  "spotted-tilapia": "4e58d1d71467"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "spotted-tilapia"
+ ],
+ "corrections": [],
+ "unsure": []
+}

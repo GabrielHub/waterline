@@ -1,0 +1,203 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "dragon-goby",
+  "peacock-goby",
+  "empire-gudgeon",
+  "crazy-fish",
+  "jade-sleeper-goby",
+  "mangrove-sleeper-goby",
+  "mudskipper",
+  "desert-goby",
+  "scarlet-goby",
+  "red-spotted-river-goby",
+  "threadfin-funky-goby",
+  "purple-spotted-gudgeon"
+ ],
+ "hashes": {
+  "dragon-goby": "429d01d37e87",
+  "peacock-goby": "c4ee445db23b",
+  "empire-gudgeon": "59db243ae347",
+  "crazy-fish": "2576fbdb3723",
+  "jade-sleeper-goby": "8e426eb81463",
+  "mangrove-sleeper-goby": "6329fd504ac8",
+  "mudskipper": "7ce514df22d1",
+  "desert-goby": "baecb12dccdb",
+  "scarlet-goby": "c8bd873c674b",
+  "red-spotted-river-goby": "2c01644f832e",
+  "threadfin-funky-goby": "bca677adc623",
+  "purple-spotted-gudgeon": "4df715bae1a6"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "dragon-goby",
+  "peacock-goby",
+  "empire-gudgeon",
+  "crazy-fish",
+  "jade-sleeper-goby",
+  "mangrove-sleeper-goby",
+  "mudskipper",
+  "desert-goby",
+  "scarlet-goby",
+  "red-spotted-river-goby",
+  "threadfin-funky-goby",
+  "purple-spotted-gudgeon"
+ ],
+ "corrections": [
+  {
+   "id": "dragon-goby",
+   "path": "sexing",
+   "current": "\"No reliable external difference is known.\"",
+   "proposed": "\"The genital papilla is thin and pointed in males, short, blunt and yellow in females.\"",
+   "reason": "A published study of 65 specimens identified this external difference between the sexes.",
+   "sourceUrl": "https://aquila.usm.edu/gcr/vol16/iss1/15/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dragon-goby",
+   "path": "flags",
+   "current": "[\"brackish\",\"burrower\",\"fine-sand\",\"digger\",\"slow-eater\",\"nocturnal\",\"conspecific-aggression\",\"wild-caught\",\"not-recommended\"]",
+   "proposed": "[\"brackish\",\"burrower\",\"fine-sand\",\"digger\",\"slow-eater\",\"nocturnal\",\"conspecific-aggression\",\"wild-caught\",\"not-recommended\",\"air-breather\"]",
+   "reason": "Violet gobies can breathe air while sheltering in exposed mud burrows at low tide.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/8-fun-gobies-for-aquariums-of-all-sizes-full-article",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "peacock-goby",
+   "path": "minGroup",
+   "current": "4",
+   "proposed": "2",
+   "reason": "An established pair is a suitable permanent arrangement, as the existing group note also acknowledges.",
+   "sourceUrl": "https://aquariumindustries.com.au/wp-content/uploads/2015/03/Peacock-Gudgeon.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "peacock-goby",
+   "path": "care",
+   "current": "\"Place several narrow tubes or coconut caves: the male glues eggs to the roof and guards them for about a week. Fit a cover, because startled fish leap.\"",
+   "proposed": "\"Place several narrow tubes or coconut caves. The female attaches eggs to the roof and the male guards them for about a week. Fit a cover, because startled fish leap.\"",
+   "reason": "The female deposits the adhesive eggs. The male fertilises, guards and fans them.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tateurndina-ocellicauda/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mudskipper",
+   "path": "aliases",
+   "current": "[\"Atlantic mudskipper\",\"African mudskipper\",\"Indian mudskipper (P. novemradiatus)\",\"Periophthalmus spp.\"]",
+   "proposed": "[\"Atlantic mudskipper\",\"African mudskipper\",\"West African mudskipper\",\"Periophthalmus papilio\"]",
+   "reason": "P. novemradiatus is a separate, much smaller Asian species with different social requirements. Periophthalmus spp. covers the entire genus.",
+   "sourceUrl": "https://brackishfaq.blogspot.com/2016/08/mudskippers.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "scarlet-goby",
+   "path": "care",
+   "current": "\"Summer heat is the main danger: plan a fan or cool room that holds it under 24 C. It lays 30 to 70 large eggs under a stone and the fry take brine shrimp at once, so home breeding is realistic.\"",
+   "proposed": "\"Summer heat is the main danger. Plan a fan or cool room that holds it under 24 C. It lays 30 to 70 large eggs under a stone. Offer newly hatched brine shrimp from day 2 or 3 after hatching.\"",
+   "reason": "Newly hatched fry have large yolk sacs and remain largely immobile initially. Feeding starts after the first couple of days.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/rhinogobius-zhoui/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-spotted-river-goby",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "4",
+   "reason": "Species-specific husbandry sources recommend a social group with at least two males and as many females. Smaller groups may become inactive.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/rhinogobius-rubromaculatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-spotted-river-goby",
+   "path": "groupNote",
+   "current": "\"One pair, or a group of 5 or 6 in a tank 90 cm or longer.\"",
+   "proposed": "\"Keep at least 2 males and 2 females with plenty of cover, or 5 or 6 in a tank 90 cm or longer.\"",
+   "reason": "A mixed-sex group supports normal social behaviour. A well-structured 60 cm aquarium can accommodate a small group.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/rhinogobius-rubromaculatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "threadfin-funky-goby",
+   "path": "care",
+   "current": "\"Large appetite plus an algae-only diet means bright light, spare stones to rotate and several feeds of gel food a day. Suction-cup climbing is normal, so mesh over all lid gaps.\"",
+   "proposed": "\"Give bright light, spare algae-covered stones to rotate and supplementary gel food. It grazes algae and also eats aquatic insects. Suction-cup climbing is normal, so mesh over all lid gaps.\"",
+   "reason": "Taiwan's fish database explicitly records aquatic insects alongside algae in this species' diet.",
+   "sourceUrl": "https://fishdb.sinica.edu.tw/taxon/395736-fishdb",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "purple-spotted-gudgeon",
+   "path": "aliases",
+   "current": "[\"Southern purple-spotted gudgeon\",\"Mogurnda mogurnda (northern relative)\"]",
+   "proposed": "[\"Southern purple-spotted gudgeon\",\"Chequered gudgeon\"]",
+   "reason": "Mogurnda mogurnda is a distinct species. Chequered gudgeon is a documented alternative name for M. adspersa.",
+   "sourceUrl": "https://fishesofaustralia.net.au/home/species/4148",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "purple-spotted-gudgeon",
+   "path": "temperament",
+   "current": "\"aggressive\"",
+   "proposed": "\"semi-aggressive\"",
+   "reason": "Seriously Fish and Practical Fishkeeping describe territorial behaviour and predation on small fish, with successful community keeping alongside suitable companions.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/mogurnda-adspersa/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "purple-spotted-gudgeon",
+   "path": "compatibility",
+   "current": "\"Famous as a poor community fish. Adult rainbowfish over 8 cm usually manage, while anything smaller, plus shrimp and yabby young, is swallowed.\"",
+   "proposed": "\"Can live with rainbowfish and other robust, peaceful fish. It eats shrimp, young yabbies and fish small enough to fit in its mouth.\"",
+   "reason": "The blanket 8 cm prey threshold is unsupported. Specialist accounts describe successful community keeping and predation limited by mouth size.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/mogurnda-adspersa/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "dragon-goby",
+   "note": "Captive spawning reports conflict. I could not confirm successful rearing or the claim that starvation accounts for most deaths."
+  },
+  {
+   "id": "crazy-fish",
+   "note": "The lifespan range is poorly documented. Sources also differ on keeping groups, although solitary housing is supported."
+  },
+  {
+   "id": "jade-sleeper-goby",
+   "note": "Adult size varies substantially between populations. Reliable captive lifespan and exact pair-space requirements remain unclear."
+  },
+  {
+   "id": "mangrove-sleeper-goby",
+   "note": "Natural habitat and feeding are documented, but reliable captive water ranges, tank minimums, social behaviour and lifespan are scarce."
+  },
+  {
+   "id": "mudskipper",
+   "note": "Reports of captive breeding conflict, and I could not establish successful rearing of P. barbarus in home aquaria."
+  },
+  {
+   "id": "scarlet-goby",
+   "note": "Sources differ on pair versus group housing. Hybridisation with other Rhinogobius remains unconfirmed."
+  },
+  {
+   "id": "red-spotted-river-goby",
+   "note": "Hybridisation with other Rhinogobius remains unconfirmed. Avoiding mixed species is a reasonable precaution."
+  },
+  {
+   "id": "threadfin-funky-goby",
+   "note": "The exact stocking ratio, lifespan and displacement of Stiphodon lack strong species-specific evidence."
+  }
+ ]
+}

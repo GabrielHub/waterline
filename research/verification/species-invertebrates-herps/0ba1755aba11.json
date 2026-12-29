@@ -1,0 +1,183 @@
+{
+ "file": "species-invertebrates-herps",
+ "ids": [
+  "electric-blue-crayfish",
+  "lousiana-crayfish",
+  "marbled-crayfish",
+  "mexican-dwarf-orange-crayfish",
+  "cajun-dwarf-crayfish",
+  "red-claw-crayfish",
+  "common-yabby",
+  "asian-clam",
+  "african-dwarf-frog",
+  "african-clawed-frog",
+  "axolotl",
+  "chinese-fire-belly-newt"
+ ],
+ "hashes": {
+  "electric-blue-crayfish": "8d7b07e83297",
+  "lousiana-crayfish": "469b91fd7bb9",
+  "marbled-crayfish": "7ab5a32b06be",
+  "mexican-dwarf-orange-crayfish": "0ce6b0d3d438",
+  "cajun-dwarf-crayfish": "40b4839ca526",
+  "red-claw-crayfish": "47425053455c",
+  "common-yabby": "9d827c00f8c8",
+  "asian-clam": "1d0f5854d10f",
+  "african-dwarf-frog": "09a67d90aeb8",
+  "african-clawed-frog": "9c722a79717d",
+  "axolotl": "941fe053142c",
+  "chinese-fire-belly-newt": "6e2f2231b7d8"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "electric-blue-crayfish",
+  "lousiana-crayfish",
+  "marbled-crayfish",
+  "mexican-dwarf-orange-crayfish",
+  "cajun-dwarf-crayfish",
+  "red-claw-crayfish",
+  "common-yabby",
+  "asian-clam",
+  "african-dwarf-frog",
+  "african-clawed-frog",
+  "axolotl",
+  "chinese-fire-belly-newt"
+ ],
+ "corrections": [
+  {
+   "id": "electric-blue-crayfish",
+   "path": "origin",
+   "current": "\"Marshes, ditches and slow streams in Florida, east of the St. Johns River\"",
+   "proposed": "\"Marshes, ditches and slow streams in Florida, east of the St. Johns River and throughout much of the southern peninsula\"",
+   "reason": "Its native range also extends across peninsular Florida from Levy and Marion counties southwards, including areas west of the river.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Florida-Crayfish.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "electric-blue-crayfish",
+   "path": "flags",
+   "current": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"escape-artist\",\"digger\",\"nocturnal\",\"species-only\",\"medication-sensitive\",\"invasive-regulated\"]",
+   "proposed": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"escape-artist\",\"burrower\",\"digger\",\"nocturnal\",\"species-only\",\"medication-sensitive\",\"invasive-regulated\"]",
+   "reason": "This species is a documented secondary burrower and also burrows in aquarium substrate.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Florida-Crayfish.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "marbled-crayfish",
+   "path": "flags",
+   "current": "[\"not-recommended\",\"invasive-regulated\",\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"escape-artist\",\"digger\",\"nocturnal\",\"species-only\",\"medication-sensitive\"]",
+   "proposed": "[\"not-recommended\",\"invasive-regulated\",\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"escape-artist\",\"burrower\",\"digger\",\"nocturnal\",\"species-only\",\"medication-sensitive\"]",
+   "reason": "Marbled crayfish burrow, defend territory and can fight other marbled crayfish, including their own offspring.",
+   "sourceUrl": "https://aquariumbreeder.com/marmorkrebs-crayfish-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mexican-dwarf-orange-crayfish",
+   "path": "compatibility",
+   "current": "\"The one crayfish that fits a peaceful planted tank, with ember tetras, rasboras, Amano shrimp or white clouds. Cherry shrimp mostly cope, but it takes shrimplets and freshly moulted adults. Skip pygmy corydoras, which rest on the floor it patrols.\"",
+   "proposed": "\"One of the crayfish that can fit a peaceful planted tank, with ember tetras, rasboras, Amano shrimp or white clouds. Cherry shrimp mostly cope, but it takes shrimplets and freshly moulted adults. Skip pygmy corydoras, which rest on the floor it patrols.\"",
+   "reason": "Other dwarf crayfish, including Cambarellus shufeldtii, also live successfully in peaceful planted aquariums.",
+   "sourceUrl": "https://www.nanfa.org/ac/keeping-dwarf-crayfish-Cambarellus-shufeldtii.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cajun-dwarf-crayfish",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"nocturnal\",\"conspecific-aggression\",\"medication-sensitive\"]",
+   "proposed": "[\"needs-cover\",\"nocturnal\",\"conspecific-aggression\",\"territorial\",\"escape-artist\",\"medication-sensitive\"]",
+   "reason": "These crayfish can climb out of aquariums and require a secure lid. Males also defend territory despite their generally peaceful temperament.",
+   "sourceUrl": "https://aquariumbreeder.com/cambarellus-shufeldtii-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-claw-crayfish",
+   "path": "care",
+   "current": "\"The young blue one in the shop is 5 cm; an adult is 20 cm and can lift a glass lid. It needs heat year round. In England and Wales it is the only crayfish legal to keep without a licence, while some US states ban it.\"",
+   "proposed": "\"The young blue one in the shop is 5 cm and an adult is 20 cm and can lift a glass lid. It needs heat year round. In England and Wales it needs no licence for ornamental indoor aquariums. Some US states ban it.\"",
+   "reason": "The licence exemption specifically covers ornamental indoor aquariums. Government guidance also exempts native white-clawed crayfish from the keeping licence.",
+   "sourceUrl": "https://www.gov.uk/guidance/introduce-or-keep-non-native-fish-lobsters-and-crayfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "common-yabby",
+   "path": "flags",
+   "current": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"escape-artist\",\"burrower\",\"digger\",\"species-only\",\"medication-sensitive\",\"invasive-regulated\"]",
+   "proposed": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"escape-artist\",\"burrower\",\"digger\",\"nocturnal\",\"species-only\",\"medication-sensitive\",\"invasive-regulated\"]",
+   "reason": "The common yabby is predominantly nocturnal, with activity peaks around dusk and dawn.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Yabby_0.pdf#page=10",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "african-dwarf-frog",
+   "path": "aliases.3",
+   "current": "\"Hymenochirus curtipes\"",
+   "proposed": "\"Boettger's Dwarf Clawed Frog\"",
+   "reason": "Hymenochirus curtipes is a separate recognized species. Boettger's Dwarf Clawed Frog is a documented common name for H. boettgeri.",
+   "sourceUrl": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Pipidae/Dactylethrinae/Hymenochirus/Hymenochirus-boettgeri",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-dwarf-frog",
+   "path": "flags",
+   "current": "[\"air-breather\",\"slow-eater\",\"escape-artist\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"nocturnal\"]",
+   "proposed": "[\"predator\",\"shrimp-eater\",\"air-breather\",\"slow-eater\",\"escape-artist\",\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"nocturnal\"]",
+   "reason": "African dwarf frogs prey on small fish, fry and dwarf shrimp. Both risks are already described in the compatibility text but missing from the flags.",
+   "sourceUrl": "https://aquariumbreeder.com/african-dwarf-frogs-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chinese-fire-belly-newt",
+   "path": "scientific",
+   "current": "\"Cynops orientalis\"",
+   "proposed": "\"Hypselotriton orientalis\"",
+   "reason": "Amphibian Species of the World places this species in Hypselotriton. Cynops orientalis is an older scientific combination still used in husbandry literature.",
+   "sourceUrl": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Pleurodelinae/Hypselotriton/Hypselotriton-orientalis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "chinese-fire-belly-newt",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "1",
+   "reason": "Chinese fire belly newts can live alone and have no established requirement for a companion.",
+   "sourceUrl": "https://www.caudata.org/cc/faq/FAQhea.shtml",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chinese-fire-belly-newt",
+   "path": "groupNote",
+   "current": "\"Two to four in 60 L. Mixed groups are fine outside the breeding season.\"",
+   "proposed": "\"One to four in 60 L. Mixed groups are fine outside the breeding season.\"",
+   "reason": "A single newt is a suitable stocking option.",
+   "sourceUrl": "https://www.caudata.org/threads/cynops-orientalis-social-or-solitary.68155/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "lousiana-crayfish",
+   "note": "Aggression and cannibalism are documented, but I could not verify a specific 4 to 5 cm threshold for siblings removing each other's claws."
+  },
+  {
+   "id": "asian-clam",
+   "note": "Starvation in filtered aquariums is well established, but I could not verify that most specimens die within months."
+  },
+  {
+   "id": "red-claw-crayfish",
+   "note": "Adult redclaws are comparatively tolerant of each other in aquaculture, but aquarium sources also document territorial fighting. The aggressive classification is debatable."
+  }
+ ]
+}

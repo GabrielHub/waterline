@@ -1,0 +1,145 @@
+{
+ "file": "species-plecos",
+ "ids": [
+  "bristlenose-pleco",
+  "peppermint-bristlenose-l181",
+  "starlight-bristlenose-l183",
+  "medusa-pleco-l034",
+  "common-pleco",
+  "leopard-sailfin-pleco",
+  "gold-spot-sailfin-pleco-l001",
+  "alligator-pleco",
+  "adonis-pleco",
+  "bluefin-thresher-pleco",
+  "honeycomb-pleco-l037",
+  "rusty-pleco"
+ ],
+ "hashes": {
+  "bristlenose-pleco": "5548542fd2d8",
+  "peppermint-bristlenose-l181": "13d4ee05ffe9",
+  "starlight-bristlenose-l183": "6bceb1edc48b",
+  "medusa-pleco-l034": "3f4435038147",
+  "common-pleco": "669f95c51334",
+  "leopard-sailfin-pleco": "5e7ad38b116f",
+  "gold-spot-sailfin-pleco-l001": "cfba0ba356c3",
+  "alligator-pleco": "6e12c468b0a7",
+  "adonis-pleco": "c2d65a738c3e",
+  "bluefin-thresher-pleco": "9dff2c8c212b",
+  "honeycomb-pleco-l037": "dbbfcc10cbce",
+  "rusty-pleco": "3cc799fc0157"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bristlenose-pleco",
+  "peppermint-bristlenose-l181",
+  "starlight-bristlenose-l183",
+  "medusa-pleco-l034",
+  "common-pleco",
+  "leopard-sailfin-pleco",
+  "gold-spot-sailfin-pleco-l001",
+  "alligator-pleco",
+  "adonis-pleco",
+  "bluefin-thresher-pleco",
+  "honeycomb-pleco-l037",
+  "rusty-pleco"
+ ],
+ "corrections": [
+  {
+   "id": "bristlenose-pleco",
+   "path": "origin",
+   "current": "\"Aquarium-bred; the wild ancestor is an unidentified Ancistrus from the Paraguay and Paraná region of South America\"",
+   "proposed": "\"Aquarium-bred from South American Ancistrus of uncertain origin. Some strains may be hybrids.\"",
+   "reason": "The ancestry of domestic bristlenoses remains unresolved. Genetic evidence casts doubt on the presumed relationship with the Paraná species A. cirrhosus.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/ancistrus-cf-cirrhosus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bristlenose-pleco",
+   "path": "care",
+   "current": "\"It needs a cave, a piece of wood and daily vegetable food, because one fish strips the algae from a tank within weeks and then goes hungry. A hollow belly means it is underfed. Hungry adults may rasp holes in sword plants.\"",
+   "proposed": "\"It needs a cave, a piece of wood and daily vegetable food, because aquarium algae alone may not provide enough food. A hollow belly is a warning sign of poor nutrition. Hungry adults may rasp holes in sword plants.\"",
+   "reason": "Algae production varies considerably between aquariums. There is no reliable timeframe for one fish to exhaust it. A hollow belly indicates poor condition without establishing the cause.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/bristlenose-catfish-the-hardworking-ancistrus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "peppermint-bristlenose-l181",
+   "path": "origin",
+   "current": "\"Lower Amazon tributaries in Amazonas and Pará, Brazil\"",
+   "proposed": "\"Middle and lower Amazon tributaries in Amazonas and Pará, Brazil\"",
+   "reason": "Documented localities include the Tefé and Manacapuru rivers in the middle Amazon system as well as lower Amazon tributaries.",
+   "sourceUrl": "https://www.scotcat.com/loricariidae/ancistrus_sp_l71.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "adonis-pleco",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Captive spawning has been documented, including successful hatching at Shedd Aquarium. Seriously Fish and Maidenhead Aquatics also report rare aquarium breeding.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/acanthicus-adonis/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "honeycomb-pleco-l037",
+   "path": "diet",
+   "current": "\"herbivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Maidenhead Aquatics, ScotCat and L-Welse classify this species as omnivorous. Vegetable foods should still form a substantial part of its diet.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/honeycomb-pleco-l037",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "honeycomb-pleco-l037",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"nocturnal\",\"wood-eater\",\"air-breather\",\"conspecific-aggression\",\"territorial\"]",
+   "proposed": "[\"needs-cover\",\"nocturnal\",\"air-breather\",\"conspecific-aggression\",\"territorial\"]",
+   "reason": "H. faveolus falls outside the wood-eating H. cochliodon group. Wood provides useful shelter but is not a dietary requirement.",
+   "sourceUrl": "https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/the-real-hypostomus-r4/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "honeycomb-pleco-l037",
+   "path": "foods",
+   "current": "[\"algae wafers\",\"courgette\",\"dried leaves\",\"sweet potato\",\"soft wood\",\"frozen shrimp\"]",
+   "proposed": "[\"algae wafers\",\"courgette\",\"dried leaves\",\"sweet potato\",\"sinking pellets\",\"frozen shrimp\"]",
+   "reason": "Soft wood is inappropriate as a listed food for this species. Sinking pellets are a documented alternative.",
+   "sourceUrl": "https://www.l-welse.com/reviewpost/showproduct.php/product/48",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "peppermint-bristlenose-l181",
+   "note": "Specialists report lengths of 20 to 30 cm, but captive fish often remain considerably smaller. The typical captive adult size is uncertain."
+  },
+  {
+   "id": "medusa-pleco-l034",
+   "note": "I could not verify documented hybridisation involving this particular Ancistrus species."
+  },
+  {
+   "id": "alligator-pleco",
+   "note": "Published aquarium lifespan estimates vary, and I could not substantiate the 20-year upper endpoint from a strong species-specific source."
+  },
+  {
+   "id": "adonis-pleco",
+   "note": "Seriously Fish recommends a footprint exceeding 600 × 200 cm, while Welsfans recommends 300 cm length. The precise minimum volume and length remain unsettled."
+  },
+  {
+   "id": "bluefin-thresher-pleco",
+   "note": "Reliable species-specific GH and lifespan figures were unavailable. Maidenhead reports carbonate hardness, which cannot establish general hardness."
+  },
+  {
+   "id": "rusty-pleco",
+   "note": "L310 is associated with H. cochliodon in some references, while other specialist databases treat it as a separate unidentified fish from Bahia."
+  }
+ ]
+}

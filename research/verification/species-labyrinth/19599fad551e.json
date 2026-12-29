@@ -1,0 +1,148 @@
+{
+ "file": "species-labyrinth",
+ "ids": [
+  "andrao-snakehead",
+  "fire-ice-snakehead",
+  "burmese-spotted-snakehead",
+  "peacock-snakehead",
+  "assamese-snakehead",
+  "golden-cobra-snakehead",
+  "emperor-snakehead",
+  "giant-snakehead",
+  "ocellated-snakehead"
+ ],
+ "hashes": {
+  "andrao-snakehead": "528c3bfaaccb",
+  "fire-ice-snakehead": "23ff61af9df7",
+  "burmese-spotted-snakehead": "832cc228adf2",
+  "peacock-snakehead": "40d93d380361",
+  "assamese-snakehead": "4eb35d088451",
+  "golden-cobra-snakehead": "685bad1cf72f",
+  "emperor-snakehead": "0c2ea500c057",
+  "giant-snakehead": "8b5c7e73244f",
+  "ocellated-snakehead": "014c0bf5b104"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "andrao-snakehead",
+  "fire-ice-snakehead",
+  "burmese-spotted-snakehead",
+  "peacock-snakehead",
+  "assamese-snakehead",
+  "golden-cobra-snakehead",
+  "emperor-snakehead",
+  "giant-snakehead",
+  "ocellated-snakehead"
+ ],
+ "corrections": [
+  {
+   "id": "andrao-snakehead",
+   "path": "care",
+   "current": "\"Its size makes a 100 L planted tank realistic, yet it needs the same tight lid, cool winter and legal check as its bigger relatives. Limit fatty foods such as mussel to once a week.\"",
+   "proposed": "\"Its size makes a 100 L planted tank realistic, yet it needs the same tight lid, cool winter and legal check as its bigger relatives. Limit fatty foods to once a week.\"",
+   "reason": "Mussel meat is relatively low in fat. Seriously Fish recommends limiting fatty foods but does not classify mussels as fatty.",
+   "sourceUrl": "https://www.fisheries.noaa.gov/species/blue-mussel",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "peacock-snakehead",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "This species digs extensive caves under decorations and can uproot plants. Experienced keepers recommend planting in pots.",
+   "sourceUrl": "https://niemeierdominik.jimdofree.com/english/keeping-and-breeding/aquarium-setup/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "assamese-snakehead",
+   "path": "groupNote",
+   "current": "\"Alone or as a pair that chose each other. Any third fish will be killed.\"",
+   "proposed": "\"Alone or as a pair that chose each other. Remove other snakeheads once a pair forms, as they may be attacked or killed.\"",
+   "reason": "Established pairs are likely to attack other members of their species. Death is not inevitable for every additional fish.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/channa-stewartii/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "golden-cobra-snakehead",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Golden cobra snakeheads dig extensively and regularly uproot plants. Several specialist sources recommend protecting plant roots.",
+   "sourceUrl": "https://wharfaquatics.co.uk/blogs/species-profiles/channa-aurantimaculata-the-golden-cobra-snakehead",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "emperor-snakehead",
+   "path": "care",
+   "current": "\"A 12 cm import heads for 60 cm or more and swims in open water, so a tank under 2 m long is not acceptable. Keepers without that space, a locking lid and a legal permit should choose a dwarf species.\"",
+   "proposed": "\"A 12 cm import heads for 60 cm or more and swims in open water, so a tank under 2 m long is not acceptable. Use a locking lid and check local laws. Restrictions may also cover dwarf snakeheads.\"",
+   "reason": "Recommending dwarf snakeheads to someone lacking legal permission is misleading. US federal restrictions cover all Channa species, and some states prohibit possession of the entire family.",
+   "sourceUrl": "https://www.law.cornell.edu/cfr/text/50/16.13",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "emperor-snakehead",
+   "path": "sexing",
+   "current": "\"Not documented.\"",
+   "proposed": "\"A field study found slimmer males with longer oval heads and rounder females with flatter heads. These differences may be difficult to judge.\"",
+   "reason": "A 2024 peer-reviewed study documents external differences between male and female Channa marulioides in Table 1.",
+   "sourceUrl": "https://e-journal.unair.ac.id/JAFH/article/download/49252/28017#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "giant-snakehead",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Practical Fishkeeping explicitly reports tank-bred Channa micropeltes. Seriously Fish also confirms captive breeding, although enormous facilities are required.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/channa-diplogramma/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ocellated-snakehead",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Fishkeeper warns that plants may be destroyed. Specialist keeper Dominik Niemeier also documents damage to vegetation during nest building.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/anabantids/ocellated-snakehead",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ocellated-snakehead",
+   "path": "care",
+   "current": "\"Cruises in open water and eats heavily, so length, strong filtration and big weekly changes come before decor. Unlike the Himalayan dwarfs it needs steady warmth all year.\"",
+   "proposed": "\"Cruises in open water and eats heavily, so provide swimming space, strong filtration and regular partial water changes. Young fish are particularly sensitive to large changes. It needs steady warmth all year.\"",
+   "reason": "Seriously Fish specifically warns that juveniles are extremely sensitive to water changes. Routine large changes could expose them to harmful shifts in water chemistry.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/channa-pleurophthalma/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fire-ice-snakehead",
+   "note": "Published aquarium sizes range from 15 to 25 cm. A 90 cm tank is plausible for a smaller solitary adult, but larger specimens may need 120 cm."
+  },
+  {
+   "id": "burmese-spotted-snakehead",
+   "note": "Specialists differ on the upper temperature limit. One importer reports increased aggression above 20 °C, especially relevant to pairs."
+  },
+  {
+   "id": "emperor-snakehead",
+   "note": "Several specialist references recommend at least 2,000 L. Evidence for a firm minimum of 1,500 L for a solitary adult is limited."
+  },
+  {
+   "id": "giant-snakehead",
+   "note": "Sources disagree on whether aggression begins at 15 to 20 cm or closer to sexual maturity. The earlier threshold has direct importer support."
+  }
+ ]
+}

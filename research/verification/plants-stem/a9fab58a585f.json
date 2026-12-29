@@ -1,0 +1,115 @@
+{
+ "file": "plants-stem",
+ "ids": [
+  "rotala-rotundifolia",
+  "rotala-hra",
+  "rotala-green",
+  "rotala-macrandra",
+  "rotala-wallichii",
+  "rotala-indica-bonsai",
+  "rotala-nanjenshan",
+  "ludwigia-repens",
+  "ludwigia-super-red",
+  "ludwigia-palustris",
+  "ludwigia-arcuata",
+  "ludwigia-glandulosa"
+ ],
+ "hashes": {
+  "rotala-rotundifolia": "d378358f6657",
+  "rotala-hra": "fbb52a69114a",
+  "rotala-green": "1fdd45b19785",
+  "rotala-macrandra": "df2dcce55517",
+  "rotala-wallichii": "a180b81bb0ab",
+  "rotala-indica-bonsai": "63011ea3d8ea",
+  "rotala-nanjenshan": "36cae4cd1ee2",
+  "ludwigia-repens": "72d83a0417b1",
+  "ludwigia-super-red": "97941717f61e",
+  "ludwigia-palustris": "97965763eba4",
+  "ludwigia-arcuata": "a679a0deeb5a",
+  "ludwigia-glandulosa": "029546c6adda"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "rotala-rotundifolia",
+  "rotala-hra",
+  "rotala-green",
+  "rotala-macrandra",
+  "rotala-wallichii",
+  "rotala-indica-bonsai",
+  "rotala-nanjenshan",
+  "ludwigia-repens",
+  "ludwigia-super-red",
+  "ludwigia-palustris",
+  "ludwigia-arcuata",
+  "ludwigia-glandulosa"
+ ],
+ "corrections": [
+  {
+   "id": "rotala-rotundifolia",
+   "path": "problems",
+   "current": "\"Bare lower stems mean the group is too dense or the light too weak. It has escaped into waterways in southern Florida, so never dump trimmings outdoors.\"",
+   "proposed": "\"Bare lower stems mean the group is too dense or the light too weak. It has escaped into waterways in southern Florida. Louisiana requires a permit to bring it into the state. Never dump trimmings outdoors.\"",
+   "reason": "Louisiana lists this species as a prohibited invasive aquatic plant and requires a permit for importation.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-76-SS-VII-1101",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rotala-hra",
+   "path": "problems",
+   "current": "\"Weak light gives green, upright, widely spaced leaves. After several hard trims the old bases weaken, so replant fresh tops.\"",
+   "proposed": "\"Weak light gives green, upright, widely spaced leaves. After several hard trims the old bases weaken, so replant fresh tops. Louisiana requires a permit to bring this invasive species into the state. Never dump trimmings outdoors.\"",
+   "reason": "H'Ra is a form of Rotala rotundifolia, which Louisiana regulates as an invasive aquatic plant. The regulation lists the species without a cultivar exemption.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-76-SS-VII-1101",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rotala-green",
+   "path": "problems",
+   "current": "\"Grows fast enough to shade its own base, which then goes bare. Thin the group before the lower stems yellow.\"",
+   "proposed": "\"Grows fast enough to shade its own base, which then goes bare. Thin the group before the lower stems yellow. Louisiana requires a permit to bring this invasive species into the state. Never dump trimmings outdoors.\"",
+   "reason": "The green form belongs to Rotala rotundifolia, which Louisiana regulates as an invasive aquatic plant without a cultivar exemption.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/louisiana/La-Admin-Code-tit-76-SS-VII-1101",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ludwigia-repens",
+   "path": "care",
+   "current": "\"One of the most forgiving reddish stem plants, happy in ordinary tap water without CO2. The leaves are olive on top and red beneath, and colour deepens with stronger light and iron. The darker Rubin form wants the same care.\"",
+   "proposed": "\"One of the most forgiving reddish stem plants, happy in ordinary tap water without CO2. The leaves are olive on top and red beneath, and colour deepens with stronger light and iron. The darker Ludwigia 'Rubin' needs similar care but is probably a hybrid.\"",
+   "reason": "Flowgrow identifies Rubin as a probable hybrid related to Ludwigia glandulosa. Its familiar trade name does not establish it as a form of Ludwigia repens.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/ludwigia-rubin",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "ludwigia-repens",
+   "path": "problems",
+   "current": "\"Lower leaves fall when light is short. White new growth points to a lack of iron.\"",
+   "proposed": "\"Lower leaves fall when light is short. White new growth points to a lack of iron. Western Sydney, Australia, lists this species as a priority weed for prevention. Never dump trimmings outdoors.\"",
+   "reason": "The Western Sydney Weeds Authority lists Ludwigia repens as a priority aquatic weed with a prevention objective.",
+   "sourceUrl": "https://wswa.nsw.gov.au/wordpress/wp-content/uploads/2026/09/WSWA-Priority-Weeds-List-2026.pdf#page=12",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ludwigia-super-red",
+   "path": "care",
+   "current": "\"The easiest plant for a strong red accent because it colours in moderate light. Small leaves suit nano tanks. Iron, steady nutrients and CO2 deepen the red but are not needed to keep it alive.\"",
+   "proposed": "\"The easiest plant for a strong red accent because it colours in moderate light. Small leaves suit nano tanks. It needs iron and other nutrients. Stronger light deepens the red, and added CO2 helps growth but is optional.\"",
+   "reason": "Iron and other essential nutrients are necessary for survival. Extra iron beyond adequate levels does not deepen the red. Injected CO2 is optional.",
+   "sourceUrl": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-ludwigia-sp-red",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "rotala-wallichii",
+   "note": "Good sources support steady CO2 and balanced nutrients, but I could not verify blackened tips as a reliable indicator of those specific problems."
+  }
+ ]
+}

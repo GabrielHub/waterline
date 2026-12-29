@@ -1,0 +1,121 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "diatoms-brown-algae",
+  "green-dust-algae",
+  "green-spot-algae",
+  "green-film-algae",
+  "hair-algae",
+  "fuzz-algae",
+  "green-thread-algae",
+  "spirogyra",
+  "rhizoclonium"
+ ],
+ "hashes": {
+  "diatoms-brown-algae": "7d904b9c54bf",
+  "green-dust-algae": "0ad178426ccb",
+  "green-spot-algae": "cf649d0033e6",
+  "green-film-algae": "4203b2ebe3a4",
+  "hair-algae": "e6588ed9ccd8",
+  "fuzz-algae": "5ecdb709bddf",
+  "green-thread-algae": "ab876b063863",
+  "spirogyra": "6e5da9608bd2",
+  "rhizoclonium": "2d96d6d5d154"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "diatoms-brown-algae",
+  "green-dust-algae",
+  "green-spot-algae",
+  "green-film-algae",
+  "hair-algae",
+  "fuzz-algae",
+  "green-thread-algae",
+  "spirogyra",
+  "rhizoclonium"
+ ],
+ "corrections": [
+  {
+   "id": "diatoms-brown-algae",
+   "path": "cautions.1",
+   "current": "\"Silicate-removing media and reverse osmosis water also strip phosphate, which plants need.\"",
+   "proposed": "\"Silicate-removing media and reverse osmosis water also strip phosphate, which plants need. For water changes, remineralise reverse osmosis water or mix it with conditioned tap water to match the tank's hardness.\"",
+   "reason": "Pure reverse osmosis water lacks minerals and buffering capacity. Using it for routine water changes without adjustment can cause dangerous changes in water chemistry.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-reverse-osmosis",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "green-spot-algae",
+   "path": "cautions.1",
+   "current": "\"Nerite snails lay hard white eggs on glass and wood. The eggs do not hatch in fresh water.\"",
+   "proposed": "\"Nerite snails lay hard white egg capsules on glass and wood. Some hatch in fresh water, but most aquarium nerite larvae need brackish or salt water to develop.\"",
+   "reason": "Freshwater hatching is documented in several Neritina species. The requirement for salt water depends on species and developmental stage.",
+   "sourceUrl": "https://micronesica.org/sites/default/files/119-128_bebler_371.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hair-algae",
+   "path": "cautions.1",
+   "current": "\"Hydrogen peroxide damages Riccia, Riccardia and some mosses. Do not let it touch animals.\"",
+   "proposed": "\"Hydrogen peroxide can damage Riccia, Riccardia and some mosses. Keep it off animals and plants. Avoid it in tanks with sensitive fish such as blue gouramis and common plecos.\"",
+   "reason": "The stated dose gives an initial concentration of about 5 mg/L. Blue gouramis suffered mortality during prolonged exposure at comparable concentrations, and common plecos were also sensitive in short exposure tests. Avoiding direct contact alone does not eliminate the risk.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA157/pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hair-algae",
+   "path": "cautions.2",
+   "current": "\"Large die-offs use up oxygen, so run an air stone during treatment.\"",
+   "proposed": "\"Large die-offs use up oxygen, so run an air stone during treatment. Turn off CO2 injection during a blackout and change about half the water afterwards.\"",
+   "reason": "Plants stop photosynthesising in darkness. Continued CO2 injection can endanger fish, and decaying algae can pollute the water after the blackout.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_algae_black-out-treatment",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fuzz-algae",
+   "path": "cautions.0",
+   "current": "\"Liquid carbon harms Vallisneria, Egeria and some mosses at higher doses and lowers oxygen.\"",
+   "proposed": "\"Liquid carbon can harm Vallisneria, Egeria and some mosses and can lower oxygen. Keep the tank well aerated. Egeria may need less frequent dosing even at the usual dose.\"",
+   "reason": "Seachem specifically recommends dosing Flourish Excel every other day with Egeria rather than using its usual daily schedule. Sensitivity is not confined to overdosing.",
+   "sourceUrl": "https://seachem.com/flourish-excel.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "spirogyra",
+   "path": "treatment",
+   "current": "\"Hand removal alone rarely ends it. Follow it with a blackout of three to four days: lights off, tank covered, CO2 off, strong aeration, very light feeding. Then change about half the water and remove the dead strands. Repeat removal weekly until none returns. If patches persist, spot-treat with 3% hydrogen peroxide at no more than 5 ml per 30 L per day.\"",
+   "proposed": "\"Hand removal alone rarely ends it. Follow it with a blackout of three to four days with lights off, tank covered, CO2 off, strong aeration and very light feeding. Then change about half the water and remove the dead strands. Repeat removal weekly until none returns. If patches persist, spot-treat with 3% hydrogen peroxide at no more than 5 ml per 30 L per day for three to four days. Keep it off animals and plants and never mix it with liquid carbon.\"",
+   "reason": "The spot-treatment dose is supported, but the instructions omit the treatment duration and precautions against direct chemical injury and mixing products.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_algae_local-algae-control",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "spirogyra",
+   "path": "cautions.0",
+   "current": "\"A mass die-off can crash oxygen and raise ammonia. Aerate during and after a blackout.\"",
+   "proposed": "\"A mass die-off can crash oxygen and raise ammonia. Aerate during and after a blackout. Avoid peroxide in tanks with sensitive fish such as blue gouramis and common plecos.\"",
+   "reason": "Peroxide tolerance varies considerably between fish species. The recommended amount can initially reach 5 mg/L, within the range that harmed blue gouramis during prolonged exposure tests.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA157/pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "rhizoclonium",
+   "path": "treatment",
+   "current": "\"Remove it weekly, change about half the water and vacuum loose waste. It usually fades as plants fill in. Amano shrimp clear light growth. Use a short blackout or hydrogen peroxide spot treatment only if it keeps coming back.\"",
+   "proposed": "\"Remove it weekly, change about half the water and vacuum loose waste. It usually fades as plants fill in. Amano shrimp clear light growth. If it keeps returning, try a short blackout with CO2 off and strong aeration, then change about half the water.\"",
+   "reason": "The blackout recommendation omits essential aeration and CO2 precautions. The alternative peroxide recommendation gives no concentration, dose, duration or livestock precautions, so it is safest to omit it here.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_algae_black-out-treatment",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

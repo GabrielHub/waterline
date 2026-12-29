@@ -1,0 +1,133 @@
+{
+ "file": "equipment",
+ "ids": [
+  "canister-filter-medium",
+  "canister-filter-large",
+  "canister-filter-extra-large",
+  "canister-filter-heated",
+  "canister-filter-budget",
+  "undergravel-filter-small",
+  "undergravel-filter-large",
+  "sump-kit-diy",
+  "sump-ready-made",
+  "chemical-media-purigen",
+  "heater-10-25w",
+  "heater-50w",
+  "heater-75-100w",
+  "heater-150w"
+ ],
+ "hashes": {
+  "canister-filter-medium": "817c7b94dee8",
+  "canister-filter-large": "b017a9437207",
+  "canister-filter-extra-large": "8c79787713e2",
+  "canister-filter-heated": "a2be68709013",
+  "canister-filter-budget": "fa17a8ea5a68",
+  "undergravel-filter-small": "f3ee2a700f54",
+  "undergravel-filter-large": "8f293e3ffec6",
+  "sump-kit-diy": "5daceb512ed6",
+  "sump-ready-made": "0f53330364b2",
+  "chemical-media-purigen": "0c29a76ca550",
+  "heater-10-25w": "6c3080414835",
+  "heater-50w": "35a45da4481b",
+  "heater-75-100w": "3739edcd21d6",
+  "heater-150w": "0bc077b4f59d"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "canister-filter-medium",
+  "canister-filter-large",
+  "canister-filter-extra-large",
+  "canister-filter-heated",
+  "canister-filter-budget",
+  "undergravel-filter-small",
+  "undergravel-filter-large",
+  "sump-kit-diy",
+  "sump-ready-made",
+  "chemical-media-purigen",
+  "heater-10-25w",
+  "heater-50w",
+  "heater-75-100w",
+  "heater-150w"
+ ],
+ "corrections": [
+  {
+   "id": "canister-filter-medium",
+   "path": "maintenance",
+   "current": "\"Rinse the foam every 1 to 3 months in old tank water. Replace fine pads when they no longer rinse clean, and change the seal every 2 to 3 years.\"",
+   "proposed": "\"Rinse the foam every 1 to 3 months in old tank water. Replace fine pads when they no longer rinse clean. On Fluval 307 and 407 filters, change the motor head seal yearly.\"",
+   "reason": "Fluval requires annual replacement of the motor head gasket to prevent leaks. Waiting 2 to 3 years increases the risk of water loss.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2019/02/07-SERIES-Manual_5L_WEB.pdf#page=6",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "canister-filter-budget",
+   "path": "summary",
+   "current": "\"Low cost canisters with simple media baskets. Some include a small UV lamp, which explains the higher power use of the bigger models.\"",
+   "proposed": "\"Low cost canisters with simple media baskets. The watt range is for the pump only. Some include a UV lamp that adds 5 to 9 W.\"",
+   "reason": "SunSun specifies the same 55 W pump for the HW-304A and HW-304B. The latter has a separately rated UV lamp. The larger pump accounts for the higher base power use.",
+   "sourceUrl": "https://www.sunsun-china.com/template/en/images/PDF.pdf#page=50",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "undergravel-filter-large",
+   "path": "drawbacks",
+   "current": "\"Fixing a problem means taking the tank apart. It is a poor match for rooted plants, sand and earth eating cichlids.\"",
+   "proposed": "\"Fixing a badly blocked plate may mean taking the tank apart. It is a poor match for rooted plants, sand and earth eating cichlids.\"",
+   "reason": "Practical Fishkeeping describes clearing blockages through the lift tubes by siphoning. Dismantling the tank is a last resort.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-undergravel-filtration/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "chemical-media-purigen",
+   "path": "maintenance",
+   "current": "\"When the beads turn dark brown, renew them with bleach exactly as the label says, then rinse and soak in dechlorinator until there is no chlorine smell. Test the soak water for chlorine before use.\"",
+   "proposed": "\"When the beads turn dark brown, follow the label's bleach instructions. Rinse, soak in dechlorinator for 8 hours, rinse again and soak in freshwater buffer for 4 hours. Do not reuse if chlorine is detected by smell or test.\"",
+   "reason": "Seachem specifies an 8-hour dechlorination soak and a further 4-hour buffer soak for freshwater. Loss of chlorine smell alone is not the prescribed endpoint.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/115001547033-Info-Seachem-Purigen-Regeneration-Instructions",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "heater-10-25w",
+   "path": "bestFor",
+   "current": "\"Betta and shrimp tanks of 4 to 25 L in rooms that stay fairly warm.\"",
+   "proposed": "\"Small shrimp tanks and betta tanks of 20 to 25 L in rooms that stay fairly warm.\"",
+   "reason": "The existing recommendation includes 4 L betta tanks. The RSPCA identifies 10 L as an absolute minimum and recommends at least 20 L for normal activity.",
+   "sourceUrl": "https://kb.rspca.org.au/categories/companion-animals/fish/how-should-i-care-for-my-siamese-fighting-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "heater-50w",
+   "path": "maintenance",
+   "current": "\"Unplug it before water changes and let it cool for 20 to 30 minutes before it leaves the water. Check it against a thermometer weekly. Plan to replace it every 3 to 5 years.\"",
+   "proposed": "\"Unplug it before water changes and let it cool in the water for at least 30 minutes before removal. Check it against a thermometer weekly. Plan to replace it every 3 to 5 years.\"",
+   "reason": "Aqueon, Fluval and Eheim specify at least 30 minutes of cooling in water before removal. The stated minimum of 20 minutes falls short of their safety instructions.",
+   "sourceUrl": "https://www.aqueon.com/articles/fish-tank-heater-tips-for-cold-weather",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "canister-filter-large",
+   "note": "Fluval lists the FX2 at both 175 US gallons and 750 L. The former converts to about 662 L, supporting the record despite the inconsistent manufacturer figures."
+  },
+  {
+   "id": "heater-50w",
+   "note": "The 3 to 5 year replacement interval is a plausible planning estimate, but manufacturers and hobby sources differ on heater lifespan."
+  },
+  {
+   "id": "heater-75-100w",
+   "note": "No consistent manufacturer recommendation establishes a universal 3 to 5 year replacement interval."
+  },
+  {
+   "id": "heater-150w",
+   "note": "No consistent manufacturer recommendation establishes a universal 3 to 5 year replacement interval."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+[
+  { "from": "species-tetras-2/neon-tetra", "into": "species-tetras-1/neon-tetra" },
+  { "from": "species-tetras-2/serpae-tetra", "into": "species-tetras-1/serpae-tetra" },
+  { "from": "species-tetras-2/white-skirt-tetra", "into": "species-tetras-1/black-skirt-tetra" },
+  { "from": "species-tanganyika/red-empress-senga-bay", "into": "species-malawi/red-empress-cichlid" }
+]

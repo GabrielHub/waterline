@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#C9D8C5" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#12211E" />
+    <meta
+      name="description"
+      content="Plan a freshwater aquarium, check what you can add to it, look up how to care for it, and explore it in 3D."
+    />
+    <title>Waterline</title>
+    <script>
+      // Applied before first paint so a manual theme never flashes the other one.
+      try {
+        var saved = JSON.parse(localStorage.getItem("waterline-ui") || "{}");
+        var theme = saved.state && saved.state.theme;
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch (e) {
+        // Damaged or blocked storage. The theme of the device stays, and the app overwrites what is damaged.
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

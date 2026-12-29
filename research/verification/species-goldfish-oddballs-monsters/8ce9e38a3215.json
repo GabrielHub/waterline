@@ -1,0 +1,249 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "indian-dwarf-spineless-eel",
+  "freshwater-moray-eel",
+  "indian-mud-moray-eel",
+  "freshwater-frogfish",
+  "grunting-toadfish",
+  "hogchoker",
+  "african-freshwater-pipefish",
+  "motoro-stingray",
+  "black-diamond-stingray",
+  "cururu-stingray",
+  "teacup-stingray",
+  "four-banded-tiger-fish"
+ ],
+ "hashes": {
+  "indian-dwarf-spineless-eel": "ae95736a9eaa",
+  "freshwater-moray-eel": "8dc422b97d9a",
+  "indian-mud-moray-eel": "bdb063999eb1",
+  "freshwater-frogfish": "ccb9b7fa0813",
+  "grunting-toadfish": "d5f8d1621664",
+  "hogchoker": "9e4766bec0fa",
+  "african-freshwater-pipefish": "18d16303dc8b",
+  "motoro-stingray": "c6ab268f82d9",
+  "black-diamond-stingray": "ae5421036e46",
+  "cururu-stingray": "21e1785a7362",
+  "teacup-stingray": "2d877009503f",
+  "four-banded-tiger-fish": "a987b5eff6fe"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "indian-dwarf-spineless-eel",
+  "freshwater-moray-eel",
+  "indian-mud-moray-eel",
+  "freshwater-frogfish",
+  "grunting-toadfish",
+  "hogchoker",
+  "african-freshwater-pipefish",
+  "motoro-stingray",
+  "black-diamond-stingray",
+  "cururu-stingray",
+  "teacup-stingray",
+  "four-banded-tiger-fish"
+ ],
+ "corrections": [
+  {
+   "id": "indian-dwarf-spineless-eel",
+   "path": "aliases",
+   "current": "[\"Hillstream spineless eel\",\"Garo spineless eel\",\"Garo khajuriai\",\"Earthworm eel\"]",
+   "proposed": "[\"Hillstream spineless eel\",\"Earthworm eel\"]",
+   "reason": "The Zoological Survey of India recognizes Garo khajuriai and Pillaia indica as separate species. The Garo spineless eel is the former.",
+   "sourceUrl": "https://zsi.gov.in/public/uploads/documents/importantLinks/hindi/117_Pisces_V2_2025_full_PR2.pdf#page=52",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "freshwater-moray-eel",
+   "path": "care",
+   "current": "\"Despite the name, long-term life in pure fresh water is doubtful, so keep it in brackish water at about SG 1.005 to 1.010. Most moray deaths come from refusing food or crawling out, so use a weighted, gap-free lid and scented food offered on tongs.\"",
+   "proposed": "\"This moray can live and grow in fresh water and also tolerates brackish water. Use a weighted, gap-free lid and offer scented food on long tongs.\"",
+   "reason": "A captive study documented substantial growth in four freshwater specimens over a year. Field and otolith studies also support prolonged freshwater residence. The claim about most deaths lacks supporting evidence.",
+   "sourceUrl": "https://sfi-cybium.fr/sites/default/files/pdfs-cybium/2-Ebner%25202%2520%2520%255BCybium%25202017%252C%2520412%255D93-99.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "freshwater-moray-eel",
+   "path": "temperament",
+   "current": "\"aggressive\"",
+   "proposed": "\"semi-aggressive\"",
+   "reason": "Specialist keepers describe a generally timid predator that can live with suitably large peaceful fish. Occasional aggression between individuals is documented.",
+   "sourceUrl": "https://www.qualitymarine.com/news/gymnothorax-polyuranodon-commonly-called-the-freshwater-moray/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "indian-mud-moray-eel",
+   "path": "aliases",
+   "current": "[\"Freshwater snowflake eel\",\"Gold dust moray\",\"Freshwater moray\",\"Echidna rhodochilus\"]",
+   "proposed": "[\"Freshwater snowflake eel\",\"Gold dust moray\",\"Freshwater moray\"]",
+   "reason": "Echidna rhodochilus is a separate valid moray species.",
+   "sourceUrl": "https://etyfish.org/muraenidae/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "freshwater-frogfish",
+   "path": "care",
+   "current": "\"Despite the name it visits fresh water rather than living there, so keep it brackish at about SG 1.010 or above. There is little published care data, so the tank figures are estimates. Feed small prey two or three times a week and never lift it into air, which it can gulp and trap.\"",
+   "proposed": "\"This frogfish inhabits brackish and sometimes fully fresh water. Brackish water is a reasonable choice, but its long-term salinity needs are poorly documented. Tank figures are estimates. Feed small prey two or three times a week and never lift it into air, which it can gulp and trap.\"",
+   "reason": "Published species accounts describe occupation of fully freshwater habitats. An obligatory minimum salinity of SG 1.010 is unsupported.",
+   "sourceUrl": "https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2022_022_009.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "freshwater-frogfish",
+   "path": "flags",
+   "current": "[\"predator\",\"brackish\",\"species-only\",\"scaleless\",\"medication-sensitive\",\"conspecific-aggression\",\"shrimp-eater\",\"wild-caught\",\"slow-eater\"]",
+   "proposed": "[\"predator\",\"brackish\",\"species-only\",\"medication-sensitive\",\"conspecific-aggression\",\"shrimp-eater\",\"wild-caught\",\"slow-eater\"]",
+   "reason": "Antennarius has modified scales bearing dermal spinules. The medication warning can remain independently.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/definitive-guide-to-frogfishes/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "grunting-toadfish",
+   "path": "flags",
+   "current": "[\"predator\",\"brackish\",\"venomous\",\"scaleless\",\"nocturnal\",\"needs-cover\",\"medication-sensitive\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"predator\",\"brackish\",\"scaleless\",\"nocturnal\",\"needs-cover\",\"medication-sensitive\",\"shrimp-eater\",\"wild-caught\"]",
+   "reason": "The zoological description of Allenbatrachus identifies dorsal spines without venom glands. Species-specific references also distinguish puncture injuries from envenomation.",
+   "sourceUrl": "https://saiab.ac.za/wp-content/uploads/2022/11/1._wiof_volume_2_text.pdf#page=279",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "grunting-toadfish",
+   "path": "care",
+   "current": "\"Sold as a freshwater lionfish, but it needs brackish water at about SG 1.005 to 1.010. Handle it with a container, not bare hands, because its spines are listed as venomous.\"",
+   "proposed": "\"Sold as a freshwater lionfish, but it needs brackish water at about SG 1.005 to 1.010. Handle it with a container, not bare hands. Its nonvenomous spines can puncture skin.\"",
+   "reason": "The dorsal and gill-cover spines can inflict painful punctures, but the species lacks venomous spines.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/allenbatrachus-grunniens",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-freshwater-pipefish",
+   "path": "foods",
+   "current": "[\"live baby brine shrimp\",\"live daphnia\",\"live cyclops\",\"live mosquito larvae\"]",
+   "proposed": "[\"live baby brine shrimp\",\"live daphnia\",\"live cyclops\"]",
+   "reason": "Aquarium Glaser specifically cautions that commonly offered mosquito larvae are poorly suited to this short-snouted pipefish and recommends tiny crustaceans instead.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/21-seahorses-and-pipefish/enneacampus-ansorgii-3/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "motoro-stingray",
+   "path": "flags",
+   "current": "[\"venomous\",\"scaleless\",\"predator\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"snail-eater\",\"invasive-regulated\",\"not-recommended\"]",
+   "proposed": "[\"venomous\",\"predator\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"snail-eater\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "Published examination of P. motoro documents dermal denticles, which are placoid scales. Medication sensitivity remains a separate precaution.",
+   "sourceUrl": "https://www.nature.com/articles/s41598-023-34356-9.pdf#page=3",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "black-diamond-stingray",
+   "path": "flags",
+   "current": "[\"venomous\",\"scaleless\",\"predator\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"snail-eater\",\"invasive-regulated\",\"not-recommended\"]",
+   "proposed": "[\"venomous\",\"predator\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"snail-eater\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "The disc is covered with dermal denticles, a form of placoid scale.",
+   "sourceUrl": "https://www.sharksandrays.com/xingu-river-stingray/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "black-diamond-stingray",
+   "path": "compatibility",
+   "current": "\"Keep with calm upper-level giants such as arowana, large geophagus and big characins. Leave out sucking plecos, biting cichlids and anything small.\"",
+   "proposed": "\"Keep with calm upper-level giants such as arowana and big characins. Large peaceful geophagus can also work but feed on the bottom. Leave out sucking plecos, biting cichlids and anything small.\"",
+   "reason": "Geophagus are substrate-sifting bottom feeders. Seriously Fish considers them possible ray companions, but they are incorrectly described as upper-level fish.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/geophagus-altifrons",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cururu-stingray",
+   "path": "flags",
+   "current": "[\"venomous\",\"scaleless\",\"blackwater\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"shrimp-eater\",\"snail-eater\",\"wild-caught\",\"invasive-regulated\",\"not-recommended\"]",
+   "proposed": "[\"venomous\",\"predator\",\"blackwater\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"shrimp-eater\",\"snail-eater\",\"wild-caught\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "The species has dermal denticles and preys on small fishes as well as invertebrates. Its peaceful temperament does not remove the predation risk.",
+   "sourceUrl": "https://www.sharksandrays.com/cururu-stingray/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cururu-stingray",
+   "path": "compatibility",
+   "current": "\"Suited to a quiet soft-water tank with discus-sized cichlids, larger tetras and hatchetfish above it. Plecos, other rays and nippy fish stress or injure it.\"",
+   "proposed": "\"Suited to a quiet soft-water tank with peaceful cichlids and characins too large to swallow. Small hatchetfish may be eaten. Avoid sucking plecos and nippy fish.\"",
+   "reason": "Adult cururu rays eat small fish. Recommending hatchetfish without a size qualification puts smaller species at risk.",
+   "sourceUrl": "https://www.sheddaquarium.org/animals/rio-negro-river-stingray",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "teacup-stingray",
+   "path": "flags",
+   "current": "[\"venomous\",\"scaleless\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"snail-eater\",\"wild-caught\",\"invasive-regulated\",\"not-recommended\"]",
+   "proposed": "[\"venomous\",\"predator\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"digger\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"snail-eater\",\"wild-caught\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "P. orbignyi has dermal denticles and consumes small fish. Its smooth appearance does not mean it lacks placoid scales.",
+   "sourceUrl": "https://www.sharksandrays.com/smooth-back-river-stingray/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "indian-dwarf-spineless-eel",
+   "note": "Published natural history supports the habitat and diet, but reliable captive ranges, group size, lifespan and community compatibility remain unverified."
+  },
+  {
+   "id": "freshwater-moray-eel",
+   "note": "The listed hardness is much higher than in successful freshwater research. The precise optimal range and captive lifespan remain uncertain."
+  },
+  {
+   "id": "indian-mud-moray-eel",
+   "note": "The brackish recommendation is well supported. I could not verify the full 10 to 30 year lifespan or inevitable food refusal in freshwater."
+  },
+  {
+   "id": "freshwater-frogfish",
+   "note": "Species-specific evidence for long-term captive water chemistry, lifespan and minimum aquarium dimensions is sparse."
+  },
+  {
+   "id": "grunting-toadfish",
+   "note": "Published aquarium minimums vary widely. The stated lifespan and exact half-length prey threshold are poorly established."
+  },
+  {
+   "id": "hogchoker",
+   "note": "Sources disagree on whether its southern range ends in Panama or Venezuela. The exact safe tank-mate size and captive freshwater survival claims remain uncertain."
+  },
+  {
+   "id": "african-freshwater-pipefish",
+   "note": "Published tank recommendations and lifespan estimates vary. I could not establish a requirement for two of each sex or exclusion of large snails."
+  },
+  {
+   "id": "motoro-stingray",
+   "note": "The individual tank dimensions are supported. The precise 2,500 litre minimum for a breeding trio is unverified."
+  },
+  {
+   "id": "black-diamond-stingray",
+   "note": "Large females can exceed 60 cm disc width. The stated typical size is plausible, but captive lifespan data are limited."
+  },
+  {
+   "id": "cururu-stingray",
+   "note": "A specialist breeder reports lifespans exceeding 30 years. Evidence is insufficient to establish a typical range or the exact minimum for a pair."
+  },
+  {
+   "id": "teacup-stingray",
+   "note": "Most reach the stated disc width, but some Amazonian females mature at about 44 cm across and may require considerably more space."
+  },
+  {
+   "id": "four-banded-tiger-fish",
+   "note": "FishBase and Eschmeyer's Catalog include New Guinea, while Seriously Fish assigns those records to D. campbelli. Sources also disagree on whether added salt is essential."
+  }
+ ]
+}

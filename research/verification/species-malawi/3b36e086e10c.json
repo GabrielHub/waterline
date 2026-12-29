@@ -1,0 +1,141 @@
+{
+ "file": "species-malawi",
+ "ids": [
+  "ice-blue-zebra",
+  "red-top-zebra",
+  "msobo-cichlid",
+  "afra-cichlid",
+  "hongi-cichlid",
+  "perlmutt-cichlid",
+  "fuelleborni-cichlid",
+  "trewavasae-cichlid",
+  "blue-peacock",
+  "yellow-regal-peacock",
+  "red-shoulder-peacock",
+  "freibergs-peacock"
+ ],
+ "hashes": {
+  "ice-blue-zebra": "b008b73faf5b",
+  "red-top-zebra": "24e0f21296c9",
+  "msobo-cichlid": "77fd355dd900",
+  "afra-cichlid": "a0d0c8d1b7c4",
+  "hongi-cichlid": "33aea401ed4e",
+  "perlmutt-cichlid": "6c6d30c4ac3b",
+  "fuelleborni-cichlid": "3cef0bc7e58d",
+  "trewavasae-cichlid": "02d1148dabd2",
+  "blue-peacock": "3309bcd1dc33",
+  "yellow-regal-peacock": "4caa565a73ca",
+  "red-shoulder-peacock": "ce31e6b6b48b",
+  "freibergs-peacock": "1f4b04cab265"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "ice-blue-zebra",
+  "red-top-zebra",
+  "msobo-cichlid",
+  "afra-cichlid",
+  "hongi-cichlid",
+  "perlmutt-cichlid",
+  "fuelleborni-cichlid",
+  "trewavasae-cichlid",
+  "blue-peacock",
+  "yellow-regal-peacock",
+  "red-shoulder-peacock",
+  "freibergs-peacock"
+ ],
+ "corrections": [
+  {
+   "id": "red-top-zebra",
+   "path": "sexing",
+   "current": "\"Males are pale blue with dark bars and a red-orange dorsal fin. Females are brownish and lack the red.\"",
+   "proposed": "\"Males are pale blue with dark bars and a red-orange dorsal fin. Females are blue-grey with faint bars, sometimes almost black.\"",
+   "reason": "The original species description identifies females as blue-grey to nearly black. The brown coloration refers to the dorsal fin.",
+   "sourceUrl": "https://ecosystems.psu.edu/research/labs/stauffer/publications/1990s/a-revision-of-the-blue-black-pseudotropheus-zebra-teleostei-cichlidae-complex-from-lake-malawi-africa-with-a-description-of-new-genus-and-ten-new-species/%40%40download/file/Stauffer_etal_1997.pdf#page=19",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "msobo-cichlid",
+   "path": "scientific",
+   "current": "\"Maylandia sp. 'msobo'\"",
+   "proposed": "\"Maylandia staufferi\"",
+   "reason": "Ad Konings formally described Msobo in July 2026 as Metriaclima staufferi. Maylandia staufferi is the corresponding name under the genus convention used in these records.",
+   "sourceUrl": "https://aquainfo.nl/en/lake-malawis-popular-msobo-gets-a-scientific-name-metriaclima-staufferi/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "msobo-cichlid",
+   "path": "origin",
+   "current": "\"Tanzanian shore of Lake Malawi around Magunga and Lundo Island\"",
+   "proposed": "\"Tanzanian shore of Lake Malawi from Cape Kaiser to Lundu, including Magunga Reef\"",
+   "reason": "Lundu and Lundo Island are different localities. Lundo Island is home to the distinct form known as msobo heteropictus.",
+   "sourceUrl": "https://aquainfo.nl/en/lake-malawis-popular-msobo-gets-a-scientific-name-metriaclima-staufferi/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "msobo-cichlid",
+   "path": "groupNote",
+   "current": "\"Six or more, with 1 or 2 males; the orange females are half the appeal.\"",
+   "proposed": "\"Six or more, with one male in a 300 L tank. Keep multiple males only in a larger tank with plenty of rock cover.\"",
+   "reason": "Species-specific guidance recommends one male with several females at the stated minimum volume. Two territorial males can concentrate aggression on each other.",
+   "sourceUrl": "https://www.aquapages.fr/maylandia-staufferi/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "afra-cichlid",
+   "path": "aliases.0",
+   "current": "\"Cynotilapia afra\"",
+   "proposed": "\"Cynotilapia afra (trade misnomer)\"",
+   "reason": "Reexamination of the type specimens established that the fish historically sold as Cynotilapia afra belongs to a different species from true C. afra.",
+   "sourceUrl": "https://sfi-cybium.fr/sites/default/files/pdfs-cybium/08-Tawil%2520714.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fuelleborni-cichlid",
+   "path": "sexing",
+   "current": "\"Males are blue, often with orange sides, and larger. Females are commonly orange-blotched (the marmalade cat form) or brown.\"",
+   "proposed": "\"Males are larger and usually blue, often with orange sides. Females are commonly orange-blotched or brown. Rare blotched males are called marmalade cats.\"",
+   "reason": "Marmalade cat is the name for the rare blotched male, rather than the common orange-blotched female.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/labeotropheus-fuelleborni",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "trewavasae-cichlid",
+   "path": "sexing",
+   "current": "\"Males have distinct egg spots and usually a red or orange dorsal. Females show faint or no egg spots and are often blotched.\"",
+   "proposed": "\"Males have distinct egg spots and a dorsal fin that varies in colour by location. Females show faint or no egg spots and are often blotched.\"",
+   "reason": "The red-orange dorsal fin characterizes certain southern populations. Male dorsal coloration varies considerably across the species, including entirely blue forms.",
+   "sourceUrl": "https://malawicichlids.com/mw09000d.htm",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "afra-cichlid",
+   "note": "The specific claim that eight females and young calm a male lacks clear support. Specialist sources recommend one male with several females."
+  },
+  {
+   "id": "blue-peacock",
+   "note": "Aulonocara steveni is recognized separately by FishBase, although some specialists consider it a synonym of A. stuartgranti."
+  },
+  {
+   "id": "yellow-regal-peacock",
+   "note": "FishBase and Seriously Fish support the listed localities, while other specialists restrict the species to Nkhomo Reef. Sources also differ on whether three or four females are necessary."
+  },
+  {
+   "id": "red-shoulder-peacock",
+   "note": "Cobue is a documented trade label for red shoulders, but geographic references assign that population to A. stuartgranti. The precise 180 cm threshold for two males is unverified."
+  },
+  {
+   "id": "freibergs-peacock",
+   "note": "Weekly water changes are supported. I could not verify that fin condition and colour are specifically the first signs of rising nitrate."
+  }
+ ]
+}

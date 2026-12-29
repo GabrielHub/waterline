@@ -1,0 +1,47 @@
+/* The plan on paper. src/index.css leaves out what is around the page. */
+@media print {
+  .plan-sheet {
+    color: black;
+    font-size: 10pt;
+    line-height: 1.35;
+
+    header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10mm;
+    }
+    header p {
+      white-space: nowrap;
+    }
+    h1 {
+      font-size: 20pt;
+      color: black;
+    }
+    h2 {
+      margin-top: 7mm;
+      font-size: 12pt;
+      color: black;
+      break-after: avoid;
+    }
+    table {
+      width: 100%;
+      margin-top: 1.5mm;
+      border-collapse: collapse;
+    }
+    th,
+    td {
+      padding: 1.2mm 3mm 1.2mm 0;
+      border-bottom: 0.25pt solid gray;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      font-weight: 600;
+    }
+    tr {
+      height: 6mm;
+      break-inside: avoid;
+    }
+  }
+}

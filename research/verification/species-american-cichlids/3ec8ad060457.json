@@ -1,0 +1,195 @@
+{
+ "file": "species-american-cichlids",
+ "ids": [
+  "redheaded-cichlid",
+  "redside-cichlid",
+  "rosemary-pike-cichlid",
+  "royal-acara",
+  "salvins-cichlid",
+  "t-bar-cichlid",
+  "uaru",
+  "whitespot-eartheater",
+  "midas-cichlid",
+  "wolf-cichlid",
+  "texas-cichlid",
+  "rotkeil-severum"
+ ],
+ "hashes": {
+  "redheaded-cichlid": "f0bb49efbc47",
+  "redside-cichlid": "9e4d8dcb6a22",
+  "rosemary-pike-cichlid": "5b08c7a25934",
+  "royal-acara": "a13952ba6712",
+  "salvins-cichlid": "131ceaaccddf",
+  "t-bar-cichlid": "c689fd0d6d26",
+  "uaru": "f6d38441afbf",
+  "whitespot-eartheater": "9b89897913fe",
+  "midas-cichlid": "3873d22ec9af",
+  "wolf-cichlid": "4dc353998b7e",
+  "texas-cichlid": "1a1ed8485b5e",
+  "rotkeil-severum": "a2f6590afb1a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "redheaded-cichlid",
+  "redside-cichlid",
+  "rosemary-pike-cichlid",
+  "royal-acara",
+  "salvins-cichlid",
+  "t-bar-cichlid",
+  "uaru",
+  "whitespot-eartheater",
+  "midas-cichlid",
+  "wolf-cichlid",
+  "texas-cichlid",
+  "rotkeil-severum"
+ ],
+ "corrections": [
+  {
+   "id": "redheaded-cichlid",
+   "path": "scientific",
+   "current": "\"Vieja melanura\"",
+   "proposed": "\"Vieja melanurus\"",
+   "reason": "FishBase and Eschmeyer's Catalog accept Vieja melanurus. The original specific name remains unchanged regardless of the genus's grammatical gender.",
+   "sourceUrl": "https://www.fishbase.se/Nomenclature/12322",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "redheaded-cichlid",
+   "path": "origin",
+   "current": "\"Usumacinta basin of Mexico, Guatemala and Belize\"",
+   "proposed": "\"Grijalva-Usumacinta basin and nearby drainages of Mexico, Guatemala and Belize\"",
+   "reason": "Field research documents populations in separate Belizean drainages and the Petén lakes as well as the Grijalva-Usumacinta system.",
+   "sourceUrl": "https://archivo.revistas.ucr.ac.cr/index.php/rbt/article/download/25500/28868?inline=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "redside-cichlid",
+   "path": "flags",
+   "current": "[\"territorial\",\"digger\",\"predator\",\"conspecific-aggression\"]",
+   "proposed": "[\"territorial\",\"digger\",\"predator\",\"conspecific-aggression\",\"hybridises\"]",
+   "reason": "Aquarium hybridisation with Amphilophus trimaculatus has been reported, and specialist guidance advises against housing them together.",
+   "sourceUrl": "https://aquainfo.nl/en/article/amphilophus-istlanus/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "redside-cichlid",
+   "path": "care",
+   "current": "\"Comes from alkaline Pacific rivers, so buffer soft tap water. It grows slowly and stays shy until about 15 cm, then the temper arrives; males swell a very heavy hump when breeding.\"",
+   "proposed": "\"Comes from alkaline Pacific rivers, so buffer soft tap water. It grows slowly and may stay shy until about 15 cm, but even juveniles can attack other fish. Breeding males develop a large hump.\"",
+   "reason": "The cited keeper account explicitly describes young fish killing tankmates while still shy. The stated aggression threshold could encourage unsafe mixing.",
+   "sourceUrl": "https://www.monsterfishkeepers.com/forums/threads/amphilophus-istlanus-red.731903/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "rosemary-pike-cichlid",
+   "path": "scientific",
+   "current": "\"Crenicichla rosemariae\"",
+   "proposed": "\"Lugubria rosemariae\"",
+   "reason": "The 2023 revision of pike cichlids transferred this species to Lugubria. FishBase accepts the revised combination.",
+   "sourceUrl": "https://www.fishbase.se/summary/46476",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rosemary-pike-cichlid",
+   "path": "aliases",
+   "current": "[\"Lugubria rosemariae\"]",
+   "proposed": "[\"Crenicichla rosemariae\"]",
+   "reason": "Retain the original scientific combination as the searchable alias after correcting the accepted name.",
+   "sourceUrl": "https://www.fishbase.se/summary/Crenicichla-rosemariae",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "rosemary-pike-cichlid",
+   "path": "compatibility",
+   "current": "\"Think of deep-bodied fish longer than the pike's own mouth can manage, such as large silver dollars, uaru or big Geophagus. Other pikes are attacked on sight unless raised together.\"",
+   "proposed": "\"Choose robust, deep-bodied fish at least as large as the pike. Other pikes may be attacked even when raised together, especially as they mature.\"",
+   "reason": "The related Xingu pike profile recommends companions at least its own size. Raising pikes together reduces aggression risk but cannot prevent potentially lethal fighting.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/xingu-orange-pike-cichlid",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "royal-acara",
+   "path": "origin",
+   "current": "\"Upper Rio Negro and Orinoco basins, Colombia, Venezuela, Brazil and Peru\"",
+   "proposed": "\"Amazon and Orinoco basins in Colombia, Venezuela, Brazil and Peru\"",
+   "reason": "The Peruvian records are from the wider Amazon basin, outside the upper Negro and Orinoco drainages.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/south-american-cichlids/royal-acara",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "salvins-cichlid",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Both aquarium care references describe an omnivorous feeding regime. Published stomach analyses also found shrimp, smaller invertebrates, detritus and plant material.",
+   "sourceUrl": "https://aquaticecology.tamu.edu/wp-content/uploads/sites/3/2018/11/243_Pease-et-al-2018-Feeding-ecology-cichlids-large-Mesoamerican-river-delta-EBF.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "uaru",
+   "path": "origin",
+   "current": "\"Central Amazon basin in northern Brazil, and Guyana\"",
+   "proposed": "\"Amazon-Solimões and middle to lower Rio Negro basins in Brazil\"",
+   "reason": "FishBase explicitly marks the Guyana occurrence as questionable and outside the confirmed distribution. The established range follows the Amazon-Solimões and Rio Negro.",
+   "sourceUrl": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=328&id=11187",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "midas-cichlid",
+   "path": "flags",
+   "current": "[\"species-only\",\"territorial\",\"conspecific-aggression\",\"digger\",\"predator\",\"hybridises\"]",
+   "proposed": "[\"species-only\",\"territorial\",\"conspecific-aggression\",\"digger\",\"predator\",\"hybridises\",\"jumper\",\"invasive-regulated\"]",
+   "reason": "Fishkeeper specifically warns that Midas cichlids are expert jumpers requiring a weighted hood. Indonesia's fisheries ministry also explicitly lists this species under its invasive fish restrictions.",
+   "sourceUrl": "https://ppid.kkp.go.id/media/uploads/document_information_public/Informasi_jenis_ikan_invasif_yang_mengancam_keberada_9LETVuA.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "midas-cichlid",
+   "path": "groupNote",
+   "current": "\"One adult, or one pair raised from juveniles in 180 cm.\"",
+   "proposed": "\"One adult, or an established pair raised from juveniles in 180 cm. Keep a divider ready, as the male may kill the female.\"",
+   "reason": "Even naturally formed pairs can turn violent when the female is unreceptive. Both Seriously Fish and Fishkeeper recommend keeping a divider available.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/midas-cichlid",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "redside-cichlid",
+   "note": "Published temperature recommendations differ substantially, and reliable captive lifespan evidence is scarce."
+  },
+  {
+   "id": "rosemary-pike-cichlid",
+   "note": "Species-specific captive water requirements, lifespan and social behaviour remain poorly documented. Most husbandry guidance is extrapolated from relatives."
+  },
+  {
+   "id": "royal-acara",
+   "note": "Twin Spot Flag Cichlid usually refers to Aequidens metae, but the supplied retailer also uses it for A. diadema. Some Peruvian forms may represent distinct species."
+  },
+  {
+   "id": "whitespot-eartheater",
+   "note": "Seriously Fish reports a wider range than FishBase and Eschmeyer's Catalog. The identity of some Brazilian populations remains disputed."
+  },
+  {
+   "id": "texas-cichlid",
+   "note": "A 2021 study identified sampled Louisiana populations as H. carpintis, although it could not exclude H. cyanoguttatus elsewhere around New Orleans."
+  },
+  {
+   "id": "rotkeil-severum",
+   "note": "The claimed price multiple and stricter water requirements for wild specimens could not be independently established."
+  }
+ ]
+}

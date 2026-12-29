@@ -1,0 +1,137 @@
+{
+ "file": "equipment",
+ "ids": [
+  "heater-200w",
+  "heater-300w",
+  "heater-titanium-large",
+  "heater-inline",
+  "temperature-controller",
+  "light-led-hood",
+  "light-clip-on-budget",
+  "light-led-budget",
+  "light-nano-planted",
+  "light-planted-mid",
+  "light-planted-high-60",
+  "light-planted-high-large",
+  "air-pump-small",
+  "air-pump-medium"
+ ],
+ "hashes": {
+  "heater-200w": "723f7a97f866",
+  "heater-300w": "6ae9c6b619ef",
+  "heater-titanium-large": "ca811e9b178e",
+  "heater-inline": "6f6e6ac6e426",
+  "temperature-controller": "2971c7cd9a23",
+  "light-led-hood": "47d6638de169",
+  "light-clip-on-budget": "e21a691df222",
+  "light-led-budget": "40e6561eebe8",
+  "light-nano-planted": "b6362c407a7b",
+  "light-planted-mid": "f3f5a0cc520a",
+  "light-planted-high-60": "fb9f8965cfb1",
+  "light-planted-high-large": "cc836a9242a3",
+  "air-pump-small": "26a587c12864",
+  "air-pump-medium": "fe7664de1ef5"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "heater-200w",
+  "heater-300w",
+  "heater-titanium-large",
+  "heater-inline",
+  "temperature-controller",
+  "light-led-hood",
+  "light-clip-on-budget",
+  "light-led-budget",
+  "light-nano-planted",
+  "light-planted-mid",
+  "light-planted-high-60",
+  "light-planted-high-large",
+  "air-pump-small",
+  "air-pump-medium"
+ ],
+ "corrections": [
+  {
+   "id": "heater-200w",
+   "path": "maintenance",
+   "current": "\"Place it near the filter outlet so warm water is carried away. Check with a thermometer weekly and replace every 3 to 5 years.\"",
+   "proposed": "\"Place it near the filter outlet so warm water is carried away. Check with a thermometer daily and replace every 3 to 5 years.\"",
+   "reason": "Fluval and Aqueon recommend daily temperature checks. A weekly check can miss a heater failure long enough to harm fish.",
+   "sourceUrl": "https://fluvalaquatics.com/us/blog/top-5-tips-for-buying-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "temperature-controller",
+   "path": "sizing",
+   "current": "\"Add up the watts of everything plugged into it and stay below its rated load. Set the heater itself about 1 degree C above the controller target so the controller does the switching.\"",
+   "proposed": "\"Stay below the total load limit and each outlet's rating. Check the separate limit for chillers, which draw extra power at startup. Set the heater itself about 1 degree C above the controller target so the controller does the switching.\"",
+   "reason": "Adding running watts alone can overload a controller. D-D specifies a 1,600 W heater limit but only 600 W for a compressor chiller because of starting current.",
+   "sourceUrl": "https://www.theaquariumsolution.com/sites/default/files/downloads/D_D%20Dual%20Heating%20%26%20Cooling%20Controller%20Manual%20V9%20125x178mm.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "light-led-hood",
+   "path": "drawbacks",
+   "current": "\"The light is weak and makers rarely publish its output. It will not support a planted tank, and hood sizes do not always fit other brands of tank.\"",
+   "proposed": "\"The light is weak and makers rarely publish its output. It can support low light plants, and hood sizes do not always fit other brands of tank.\"",
+   "reason": "Aqueon confirms that Anubias, Java moss, Java fern and hornwort grow under its standard LED hood.",
+   "sourceUrl": "https://www.petco.com/product/aqueon-led-deluxe-full-hood",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "light-led-hood",
+   "path": "sizing",
+   "current": "\"Match the hood to the outside length and width of the tank. Check the frame measurements first, since tanks of the same volume differ in shape.\"",
+   "proposed": "\"Match the hood to the tank frame. Check whether it fits inside the rim or over the outside edges, since tanks of the same volume differ in shape.\"",
+   "reason": "Aqueon's Deluxe LED hood sits on the inner lip of the frame. Matching its physical dimensions to the outside of the aquarium can lead to buying the wrong hood.",
+   "sourceUrl": "https://www.aqueon.com/products/lighting/led-deluxe-full-hoods",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "light-led-budget",
+   "path": "drawbacks",
+   "current": "\"It is too weak for carpets and most red plants in tanks of normal depth. Cheap power bricks can fail.\"",
+   "proposed": "\"It may be too weak for demanding carpets and most red plants in tanks of normal depth. Cheap power bricks can fail.\"",
+   "reason": "Some carpeting plants thrive in low light. Aquarium Co-Op recommends only 10 to 20 PAR for Cryptocoryne parva, which forms a carpet.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/cryptocoryne-parva",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "air-pump-small",
+   "path": "maintenance",
+   "current": "\"Fit a check valve if the pump sits below the water line. Clean or change the air filter pad yearly and replace a hardened diaphragm when the airflow drops.\"",
+   "proposed": "\"Fit a check valve if the pump sits below the water line. Check the air filter pad regularly and clean or change it when dirty. Replace a hardened diaphragm when the airflow drops.\"",
+   "reason": "Aqua One specifies regular cleaning or replacement as needed. Some aquarium pump pads require replacement every three months, so waiting a year can restrict airflow.",
+   "sourceUrl": "https://www.aquaone.com.au/manual/2011078_A1_Air%20Pump_Stellar_23072014.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "heater-200w",
+   "note": "Published replacement schedules vary substantially. I could not establish a universal 3 to 5 year service life."
+  },
+  {
+   "id": "heater-300w",
+   "note": "The listed 250 to 300 W range is plausible for these tank sizes, although both configurations described total exactly 300 W."
+  },
+  {
+   "id": "heater-titanium-large",
+   "note": "The annual replacement allowance depends heavily on controller lifespan and whether elements are replaced separately."
+  },
+  {
+   "id": "light-clip-on-budget",
+   "note": "The cited hygger lumen figures match a bar with extendable brackets. I verified the lower output for a clip-on model but could not confirm the full range for freshwater clip-ons at these prices."
+  },
+  {
+   "id": "light-planted-high-60",
+   "note": "The cited 60 cm model's specifications match, but US prices vary and the lowest advertised series price applies to a smaller fixture."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "file": "species-malawi",
+ "ids": [
+  "tetrastigma-hap",
+  "livingstoni-cichlid",
+  "venustus-cichlid",
+  "polystigma-hap",
+  "fuscotaeniatus-hap",
+  "linni-hap",
+  "malawi-eye-biter",
+  "sunset-hap",
+  "malawi-hawk",
+  "malawi-trout",
+  "malawi-gar",
+  "malawi-sand-diver"
+ ],
+ "hashes": {
+  "tetrastigma-hap": "db8e7924d705",
+  "livingstoni-cichlid": "7aa320507b10",
+  "venustus-cichlid": "398df21e72df",
+  "polystigma-hap": "a949dea72377",
+  "fuscotaeniatus-hap": "a527b260ef71",
+  "linni-hap": "b96344cf9fd0",
+  "malawi-eye-biter": "76f92d7ee01d",
+  "sunset-hap": "88a9a5b1df67",
+  "malawi-hawk": "dee89349b837",
+  "malawi-trout": "f626f7bad407",
+  "malawi-gar": "2c64b3c8bfc2",
+  "malawi-sand-diver": "cd878c627317"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "tetrastigma-hap",
+  "livingstoni-cichlid",
+  "venustus-cichlid",
+  "polystigma-hap",
+  "fuscotaeniatus-hap",
+  "linni-hap",
+  "malawi-eye-biter",
+  "sunset-hap",
+  "malawi-hawk",
+  "malawi-trout",
+  "malawi-gar",
+  "malawi-sand-diver"
+ ],
+ "corrections": [
+  {
+   "id": "linni-hap",
+   "path": "sexing",
+   "current": "\"Males gain blue and orange tones with a red-marked anal fin. Females stay mottled brown and cream.\"",
+   "proposed": "\"Breeding males turn dark blue with a red anal fin. Breeding females lose their mottling and turn grey-brown.\"",
+   "reason": "Both sexes can lose their mottled pattern during breeding. Females can become grey-brown.",
+   "sourceUrl": "https://animaldiversity.org/accounts/Nimbochromis_linni/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "sunset-hap",
+   "path": "bodyShape",
+   "current": "\"slender\"",
+   "proposed": "\"standard\"",
+   "reason": "Adults develop a distinctly deep body. The slender appearance is characteristic of smaller juveniles.",
+   "sourceUrl": "https://ecoevorxiv.org/repository/object/10901/download/20021/#page=96",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "sunset-hap",
+   "path": "compatibility",
+   "current": "\"House with Malawi eye-biters of a different size, venustus and blue dolphins. It hunts young utaka in the wild, so small Copadichromis are food.\"",
+   "proposed": "\"House with similarly sized Malawi eye-biters, venustus and blue dolphins. It hunts young utaka in the wild, so small Copadichromis are food.\"",
+   "reason": "Both Dimidiochromis species are piscivores. Recommending a size difference risks the smaller fish being eaten.",
+   "sourceUrl": "https://www.malawi.si/MalawiByLocations/Kambiri%20Point/slides/Dimidiochromis%20strigatus%20%27Kambiri%20Point%27.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "sunset-hap",
+   "path": "sexing",
+   "current": "\"Males turn orange-red below and green-blue above when mature. Females are silver with a dark diagonal stripe and a little smaller.\"",
+   "proposed": "\"Males turn green-blue with a red patch behind the gills and a red anal fin. Females are smaller and silver with a dark horizontal stripe.\"",
+   "reason": "The female stripe runs horizontally along the flank. Mature males have characteristic red markings behind the gill cover and on the anal fin.",
+   "sourceUrl": "https://www.ciklid.org/artregister/art.php?id=610",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "malawi-sand-diver",
+   "path": "groupNote",
+   "current": "\"Shoals in the lake: keep 1 male with 3 or more females. Only one male will colour up.\"",
+   "proposed": "\"Shoals in the lake. Keep 1 male with 3 or more females. A second male can colour up and provoke fighting.\"",
+   "reason": "A Greater Chicago Cichlid Association breeder documented a subordinate male colouring up and subsequently being killed by the dominant male.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/62-fossorochromis-rostratus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "tetrastigma-hap",
+   "note": "The precise 18 cm venustus cutoff and juvenile grouping recommendation could not be independently verified."
+  },
+  {
+   "id": "venustus-cichlid",
+   "note": "Male aggression is well documented, but 240 cm is not an established threshold for keeping two males safely."
+  },
+  {
+   "id": "fuscotaeniatus-hap",
+   "note": "The precise 18 cm colour transition and alternate-day feeding schedule lack strong species-specific evidence."
+  },
+  {
+   "id": "malawi-trout",
+   "note": "Sources identify Malawi sardines as the main natural prey. I could not confirm that utaka, peacocks and mbuna are all documented natural prey."
+  },
+  {
+   "id": "malawi-gar",
+   "note": "Specialist sources differ on minimum tank dimensions. The precise 8 cm prey cutoff and species-specific lifespan remain uncertain."
+  }
+ ]
+}

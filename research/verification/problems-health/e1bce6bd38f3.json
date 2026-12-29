@@ -1,0 +1,141 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "black-spot-and-eye-grubs",
+  "tumours-and-growths",
+  "egg-retention",
+  "overfeeding-and-constipation",
+  "physical-injury",
+  "bent-spine",
+  "wasting",
+  "ammonia-poisoning",
+  "nitrite-poisoning"
+ ],
+ "hashes": {
+  "black-spot-and-eye-grubs": "aef7d00487dd",
+  "tumours-and-growths": "3210f8ecc8e3",
+  "egg-retention": "053be1aac46b",
+  "overfeeding-and-constipation": "9b560206afb5",
+  "physical-injury": "0361afde1608",
+  "bent-spine": "b6d3f2f4b0db",
+  "wasting": "8db2fdc1bde9",
+  "ammonia-poisoning": "ab55960d0a8a",
+  "nitrite-poisoning": "8efc16d0746b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "black-spot-and-eye-grubs",
+  "tumours-and-growths",
+  "egg-retention",
+  "overfeeding-and-constipation",
+  "physical-injury",
+  "bent-spine",
+  "wasting",
+  "ammonia-poisoning",
+  "nitrite-poisoning"
+ ],
+ "corrections": [
+  {
+   "id": "black-spot-and-eye-grubs",
+   "path": "cause",
+   "current": "\"Larvae of flatworms rest inside the fish. The worms need a snail, a fish and a fish-eating bird to complete their life cycle, so the infection comes from ponds or the wild and cannot spread in an indoor tank.\"",
+   "proposed": "\"Larvae of flatworms rest inside the fish. The worms need a snail, a fish and a fish-eating bird to complete their life cycle. They cannot spread directly between fish, but an infected snail can release larvae in an indoor tank.\"",
+   "reason": "An infected snail can release larvae that infect aquarium fish without a bird being present. Birds are needed to complete the cycle.",
+   "sourceUrl": "https://www.quebec.ca/en/agriculture-environment-and-natural-resources/animal-health/animal-diseases/list-animal-diseases/black-spot-disease-fish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-spot-and-eye-grubs",
+   "path": "treatment",
+   "current": "\"Light infections need no treatment, and the dots may fade with time. There is no cure for cataracts caused by eye flukes. Ask a vet if the fish has many grubs or loses condition.\"",
+   "proposed": "\"Light infections need no treatment, and the dots may fade with time. Medicines cannot reverse cataracts caused by eye flukes, but surgery is sometimes possible. Ask a vet if the fish has many grubs or loses condition.\"",
+   "reason": "Veterinary literature documents surgical removal of cataracts caused by Diplostomum. The lens damage is irreversible with medication alone.",
+   "sourceUrl": "https://webpublishing.oit.ncsu.edu/emc/wp-content/uploads/sites/309/2014/12/Adamovicz-fish-cataract-surgery_et_al-2015.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "physical-injury",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "The record includes ongoing attacks, equipment injuries and exposed muscle. Delaying removal of the cause or assessment of serious trauma risks further injury.",
+   "sourceUrl": "https://www.petmd.com/fish/emergency/common-emergencies/e_fi_emergencies",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "bent-spine",
+   "path": "treatment",
+   "current": "\"A bent spine does not straighten again. A fish that eats and swims can live well with calm water and easy access to food. Get a vet's opinion if the fish is thin, has sores or can no longer feed.\"",
+   "proposed": "\"Many spinal bends are permanent, but some improve as young fish grow. A fish that eats and swims can live well with calm water and easy access to food. Get a vet's opinion if the fish is thin, has sores or can no longer feed.\"",
+   "reason": "Research in guppies documents some spinal curves returning to normal or nearly normal before maturity.",
+   "sourceUrl": "https://www.sfu.ca/people/breden/breden-lab/research/the-guppy-curveback-and-medaka-wavy-.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bent-spine",
+   "path": "cautions.1",
+   "current": "\"Unplug equipment before you put your hands in the water if you suspect a fault.\"",
+   "proposed": "\"Disconnect power before touching the water if you suspect a fault. If a plug or socket is wet, switch off the circuit breaker before touching it.\"",
+   "reason": "Aquarium equipment manufacturers explicitly warn against unplugging a wet plug or socket while the circuit is live because of electric shock risk.",
+   "sourceUrl": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/instruction-manuals/aq78482e_tstemkagmanual.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "wasting",
+   "path": "treatment",
+   "current": "\"If the fish gains weight when fed alone, competition was the cause. If it does not within 1 to 2 weeks, have droppings checked by a vet and treat what is found. Blind courses of dewormers and antibiotics can hide the real problem.\"",
+   "proposed": "\"Weight gain when fed alone suggests competition but does not rule out parasites. If the fish keeps losing weight, shows other illness or fails to improve within 1 to 2 weeks, see a vet for tests. Blind courses of dewormers and antibiotics can hide the real problem.\"",
+   "reason": "Individually fed fish with experimental tapeworm infections gained weight despite infection. Improvement alone cannot establish the cause, and continued deterioration warrants earlier investigation.",
+   "sourceUrl": "https://fsbi.org.uk/wp-content/uploads/2018/01/smallresearchgrant-report-barber.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ammonia-poisoning",
+   "path": "firstSteps.1",
+   "current": "\"Unless pH is below 7 and ammonia is above 5 mg/L, change about 50 percent of the water now with dechlorinated water at the same temperature.\"",
+   "proposed": "\"Change about 50% of the water now, unless pH is below 7 and ammonia is above 5 mg/L.\"",
+   "reason": "Replacement water can contain ammonia. Removing chlorine from chloramine can also release ammonia, making repeated water changes dangerous when the biofilter is impaired.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ammonia-poisoning",
+   "path": "firstSteps.3",
+   "current": "\"Dose a conditioner that binds ammonia, and add an airstone.\"",
+   "proposed": "\"Add an airstone. Dose an ammonia binder as directed, but never with Cupramine or another incompatible medicine.\"",
+   "reason": "Seachem warns that reducing agents can convert the copper in Cupramine to a much more toxic form. Its instructions prohibit combining the treatment with these conditioners and binders.",
+   "sourceUrl": "https://www.seachem.com/cupramine.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ammonia-poisoning",
+   "path": "firstSteps.4",
+   "current": "\"Stop feeding until the reading is back to 0.\"",
+   "proposed": "\"Stop or greatly reduce feeding for 1 to 3 days. Give fry small, frequent meals instead.\"",
+   "reason": "UF/IFAS recommends a short feeding reduction or pause and explicitly excludes fry from the assurance that fasting is safe. Ammonia readings can remain elevated for longer.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA031/pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nitrite-poisoning",
+   "path": "firstSteps.3",
+   "current": "\"Stop or greatly reduce feeding.\"",
+   "proposed": "\"Stop or greatly reduce feeding temporarily for adults. Give fry small, frequent meals instead of fasting them.\"",
+   "reason": "Free-swimming fry that have exhausted their yolk sacs need frequent meals and are particularly vulnerable to starvation during a prolonged water-quality problem.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/raise-baby-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

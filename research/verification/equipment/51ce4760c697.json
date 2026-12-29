@@ -1,0 +1,135 @@
+{
+ "file": "equipment",
+ "ids": [
+  "lid-mesh-screen",
+  "test-kit-liquid-master",
+  "test-kit-gh-kh",
+  "test-strips-5-in-1",
+  "test-ammonia-alert",
+  "test-kit-copper",
+  "test-kit-phosphate",
+  "test-tds-meter",
+  "test-ph-meter",
+  "test-thermometer",
+  "conditioner-basic",
+  "conditioner-ammonia-binding",
+  "conditioner-dry-dechlorinator",
+  "conditioner-bottled-bacteria"
+ ],
+ "hashes": {
+  "lid-mesh-screen": "53c1f5f3df2a",
+  "test-kit-liquid-master": "19ece4407d22",
+  "test-kit-gh-kh": "32cc2e78a73c",
+  "test-strips-5-in-1": "eb8054f49662",
+  "test-ammonia-alert": "ac1662fda3a1",
+  "test-kit-copper": "8f0cb5b1d64d",
+  "test-kit-phosphate": "7e740e75d558",
+  "test-tds-meter": "a6fa687a2f40",
+  "test-ph-meter": "7518205d562d",
+  "test-thermometer": "354491ba50d3",
+  "conditioner-basic": "6ba21fc17b53",
+  "conditioner-ammonia-binding": "fbea067e0865",
+  "conditioner-dry-dechlorinator": "38c6aa23c69c",
+  "conditioner-bottled-bacteria": "fccd509433e4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "lid-mesh-screen",
+  "test-kit-liquid-master",
+  "test-kit-gh-kh",
+  "test-strips-5-in-1",
+  "test-ammonia-alert",
+  "test-kit-copper",
+  "test-kit-phosphate",
+  "test-tds-meter",
+  "test-ph-meter",
+  "test-thermometer",
+  "conditioner-basic",
+  "conditioner-ammonia-binding",
+  "conditioner-dry-dechlorinator",
+  "conditioner-bottled-bacteria"
+ ],
+ "corrections": [
+  {
+   "id": "test-kit-liquid-master",
+   "path": "summary",
+   "current": "\"Bottles of reagent and glass tubes for pH, high range pH, ammonia, nitrite and nitrate. One kit gives about 800 tests.\"",
+   "proposed": "\"Bottles of reagent and test tubes for pH, high range pH, ammonia, nitrite and nitrate. One kit gives about 800 tests.\"",
+   "reason": "Recent API kits include plastic tubes. Older kits included glass tubes.",
+   "sourceUrl": "https://www.petco.com/product/api-freshwater-master-test-kit",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "test-ammonia-alert",
+   "path": "bestFor",
+   "current": "\"New tanks and quarantine tanks, as an early warning between liquid tests.\"",
+   "proposed": "\"New tanks and quarantine tanks at pH 7 or above, as an early warning between liquid tests.\"",
+   "reason": "Seachem explicitly advises against using this sensor at acidic pH, where substantial total ammonia can go undetected.",
+   "sourceUrl": "https://www.seachem.com/ammonia-alert.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "test-kit-copper",
+   "path": "bestFor",
+   "current": "\"Shrimp and snail keepers with copper pipes, and anyone dosing a copper treatment.\"",
+   "proposed": "\"Anyone dosing a copper treatment. For shrimp and snails, choose a test that measures trace levels of copper.\"",
+   "reason": "The cited API kit's first nonzero colour mark is 0.25 mg/L. Published tests found lethal effects in some freshwater shrimp at 0.0035 mg/L. A zero reading cannot establish that the water is safe.",
+   "sourceUrl": "https://www.dcceew.gov.au/sites/default/files/documents/ssr127-web.pdf#page=55",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "test-tds-meter",
+   "path": "sizing",
+   "current": "\"One meter per home. For an RO filter, compare the water before and after the membrane. A steady rise after it means the membrane or resin is wearing out.\"",
+   "proposed": "\"One meter per home. Compare TDS before and after the RO membrane to check its rejection rate. Check water pressure too. Test after the DI resin separately if fitted.\"",
+   "reason": "Rising source TDS or falling pressure can increase output TDS without membrane failure. A measurement before the DI resin cannot establish resin exhaustion.",
+   "sourceUrl": "https://www.bulkreefsupply.com/content/post/changing-your-reverse-osmosis-membrane",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "test-ph-meter",
+   "path": "drawbacks",
+   "current": "\"It is only as good as its last calibration. The glass probe wears out in 1 to 2 years and dies if it dries out.\"",
+   "proposed": "\"It is only as good as its last calibration. The glass probe wears out in 1 to 2 years. Drying can damage it, but soaking in storage solution may restore it.\"",
+   "reason": "Both Hanna and Bluelab provide procedures for rehydrating dried electrodes. Drying does not always cause permanent failure.",
+   "sourceUrl": "https://support.bluelab.com/ph-probe-care-maintenance",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "conditioner-basic",
+   "path": "sizing",
+   "current": "\"For a common concentrate, use 1 mL per 76 L for chlorine and 1 mL per 19 L for chloramine. Always check the label, since strengths differ between brands.\"",
+   "proposed": "\"API Tap Water Conditioner currently specifies 1 mL per 38 L for chlorine and 5 mL per 114 L for chloramine. Always follow the label on your bottle.\"",
+   "reason": "API's current US instructions differ from the cited Petco listing. The existing chlorine dose is half the current manufacturer's recommended amount.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-tap-water-conditioner-aquarium-water-conditioner",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "conditioner-dry-dechlorinator",
+   "path": "sizing",
+   "current": "\"The label dose is about 1.25 g per 1,135 L, or 0.11 g per 100 L. Use a scale that reads to 0.01 g and mix it in water first.\"",
+   "proposed": "\"The metric label dose is 1.25 g per 1,250 L, or 0.10 g per 100 L. Use a scale that reads to 0.01 g and mix it in water first.\"",
+   "reason": "Seachem's metric directions for both package sizes give 1 mg/L. Its rounded US gallon equivalent produces the discrepancy in the record.",
+   "sourceUrl": "https://www.seachem.com/safe.php",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "conditioner-ammonia-binding",
+   "note": "Seachem claims up to 48 hours of ammonia binding, but I could not establish independent confirmation of that protection for Prime specifically."
+  },
+  {
+   "id": "conditioner-bottled-bacteria",
+   "note": "SafeStart bottle capacities vary across listings and label versions. I could not confirm both example doses for the same formulation."
+  }
+ ]
+}

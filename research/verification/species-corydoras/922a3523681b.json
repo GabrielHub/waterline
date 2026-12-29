@@ -1,0 +1,127 @@
+{
+ "file": "species-corydoras",
+ "ids": [
+  "sands-cory",
+  "schwartz-cory",
+  "seuss-cory",
+  "skunk-corydoras",
+  "smudge-spot-violet-cory",
+  "vulcan-cory",
+  "xingu-corydoras",
+  "spotted-cory-ambiacus",
+  "two-saddle-corydoras",
+  "slate-corydoras",
+  "pretty-corydoras",
+  "tail-spot-corydoras"
+ ],
+ "hashes": {
+  "sands-cory": "2223e6b02d24",
+  "schwartz-cory": "7356b91be624",
+  "seuss-cory": "0dad9d31d9f6",
+  "skunk-corydoras": "efd0c26cf6be",
+  "smudge-spot-violet-cory": "f2456abeeed3",
+  "vulcan-cory": "b48ef8902ed8",
+  "xingu-corydoras": "51acb5bb0ecb",
+  "spotted-cory-ambiacus": "49eba893e15e",
+  "two-saddle-corydoras": "73e1dc6af0d3",
+  "slate-corydoras": "e11685915b6f",
+  "pretty-corydoras": "19cc287453f7",
+  "tail-spot-corydoras": "682be018481e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "sands-cory",
+  "schwartz-cory",
+  "seuss-cory",
+  "skunk-corydoras",
+  "smudge-spot-violet-cory",
+  "vulcan-cory",
+  "xingu-corydoras",
+  "spotted-cory-ambiacus",
+  "two-saddle-corydoras",
+  "slate-corydoras",
+  "pretty-corydoras",
+  "tail-spot-corydoras"
+ ],
+ "corrections": [
+  {
+   "id": "vulcan-cory",
+   "path": "origin",
+   "current": "\"Reported from the Rio Negro basin, Brazil\"",
+   "proposed": "\"Reported from the Rio Curua, Rio Xingu basin, Brazil\"",
+   "reason": "The published field investigation identifies the Rio Curua as the reported locality. Its survey did not conclusively confirm the species there.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/gtyPtXN33gQKP6MvG5hyLkJ/?format=html&lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vulcan-cory",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"blackwater\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"high-oxygen\"]",
+   "reason": "CW111 is reported from clear, oxygen-rich streams. The blackwater description appears to come from a listing that confuses it with an orange laser cory.",
+   "sourceUrl": "https://www.interaquaristik.de/Vulcan-Panzerwels-Hoplisoma-sp.-CW111/SW13043",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "vulcan-cory",
+   "path": "compatibility",
+   "current": "\"Keep it as the featured bottom fish with cardinal or rummynose tetras, small rasboras and Apistogramma. Do not mix it with other laser-type corys if breeding is the aim.\"",
+   "proposed": "\"Keep it as the featured bottom fish with cardinal or rummynose tetras, small rasboras and Apistogramma. Use a species tank for breeding.\"",
+   "reason": "The Vulcan cory is Hoplisoma CW111. The familiar green and gold laser corys are Osteogaster CW009 and CW010. Calling CW111 another laser cory is incorrect.",
+   "sourceUrl": "https://www.sgnetwork.co.uk/downloads/Corydoras%20Reclassification.pdf#page=11",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "slate-corydoras",
+   "path": "compatibility",
+   "current": "\"Blends well with rams, small tetras, pencilfish and hatchetfish. Fin nippers spoil the tall dorsal fins of the males.\"",
+   "proposed": "\"Blends well with small tetras, pencilfish, hatchetfish and Bolivian rams at 24 to 26 C. Fin nippers spoil the tall dorsal fins of the males.\"",
+   "reason": "An unqualified recommendation for rams risks keeping German blue rams below their safe temperature. Bolivian rams have a suitable temperature overlap and are compatible with peaceful corys.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/mikrogeophagus-altispinosus",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "pretty-corydoras",
+   "path": "scientific",
+   "current": "\"Brochis pulcher\"",
+   "proposed": "\"Brochis pulchra\"",
+   "reason": "Brochis is feminine. The corrected scientific combination is Brochis pulchra, as recognised by Eschmeyer's Catalog, ScotCat and the ETYFish Project.",
+   "sourceUrl": "https://www.scotcat.com/callichthyidae/brochis_pulchra.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "pretty-corydoras",
+   "path": "aliases.1",
+   "current": "\"Brochis pulchra\"",
+   "proposed": "\"Brochis pulcher\"",
+   "reason": "Retain the older spelling as a searchable alias after correcting the accepted scientific name.",
+   "sourceUrl": "https://www.scotcat.com/callichthyidae/brochis_pulchra.htm",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "seuss-cory",
+   "note": "Seriously Fish and Fishkeeper lack confirmed captive breeding reports, while Aquarium Glaser describes breeding as achievable. I could not verify a documented successful spawning."
+  },
+  {
+   "id": "smudge-spot-violet-cory",
+   "note": "Aquarists report hybrids involving this species, but I found no independently verified breeding study confirming the crosses."
+  },
+  {
+   "id": "vulcan-cory",
+   "note": "The precise collection locality remains unconfirmed. Species-specific evidence for hardness limits, lifespan and nitrate tolerance is limited."
+  },
+  {
+   "id": "xingu-corydoras",
+   "note": "Seriously Fish warns that adults eat eggs, while a ScotCat breeder observed eggs and fry surviving alongside adults. Separating eggs remains a reasonable precaution."
+  }
+ ]
+}

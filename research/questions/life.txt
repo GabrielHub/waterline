@@ -1,0 +1,5001 @@
+# Questions as people type them, one a line. "node scripts/train-ear.ts" learns from this folder.
+# == id starts a meaning of src/advisor/meanings.ts. What it is, and is not, stands below it.
+# Write real names and numbers, or {animal} {fish} {shrimp} {snail} {plant} {material} {illness} {number}.
+# Marks go first: [planned] [cycling] [running] [toxic] for the tank, [after id] for a follow-up, [toxic; after id] for both.
+
+== about
+# Tell me about this animal, how do I look after it, is it easy or hard to keep. Easy kinds in general are easy-fish.
+tell me about {fish}
+how do i look after a {fish}
+{fish} care
+what do i need to know about {snail}
+are {fish} hardy
+are {fish} easy to keep
+are {fish} hard to keep
+are {fish} good for beginners
+are {fish} difficult
+are {fish} good to start with
+tell me something about them
+tell me more about {animal}
+tell me about my fish
+info on {fish}
+information about {shrimp}
+{shrimp} care
+{animal} care sheet
+care guide for {fish}
+got any tips for keeping {fish}
+tips for bettas
+basics of keeping {fish}
+how to take care of a betta
+how do you take care of {fish}
+how do i take care of him
+how do i look after him properly
+how do i keep him healthy
+how do i keep {shrimp} alive
+whats the secret to keeping {fish}
+what do {fish} need
+what does a {fish} need
+what does he need from me
+what do they need to live
+i just got a betta what do i need to know
+my daughter won a goldfish at the fair how do we look after it
+i was given a {fish} and i know nothing about it
+inherited some {fish} from my uncle now what
+first time keeping {shrimp} what should i know
+never had {snail} before anything i should know
+what should i know before getting {fish}
+i want to get {fish} what are they like
+what are {fish} like
+whats special about {fish}
+whats a {fish}
+what kind of fish is a {fish}
+what is a {snail}
+facts about {fish}
+everything about {animal}
+tell me all about corys
+explain {fish} to me
+describe {fish}
+{fish}
+{snail}
+{shrimp}
+{fish} info
+{fish} yes or no for a newbie
+is a {fish} right for a beginner
+is a betta a good first fish
+is a betta easy to look after
+is a goldfish easy or not
+is it true bettas are easy
+are goldfish really beginner fish
+are bettas high maintenance
+are {fish} high maintenance
+are {fish} a lot of work
+are discus as hard as people say
+is a discus too much for a beginner
+how hard is it to keep {fish}
+how difficult are {shrimp}
+are {shrimp} sensitive
+are {shrimp} hard to keep alive
+are {fish} delicate
+are {fish} tough
+are they hardy
+are they easy
+are these easy to keep
+is he hard to look after
+is it a difficult fish
+are they fussy
+do {fish} die easily
+are {fish} forgiving
+can a complete beginner keep {fish}
+could i manage {fish} as a newbie
+i have no experience are {fish} ok for me
+the shop recommends {fish} are they any good
+are {snail} any good
+are {fish} worth keeping
+should i get {fish} or are they too tricky
+do {fish} need special care
+do {snail} need any care
+do snails need looking after
+what level are {fish}
+beginner level fish or expert {fish}
+{fish} difficulty
+common mistakes with {fish}
+what do people get wrong with bettas
+what am i doing wrong with my {fish} in general
+[planned] what should i know about {fish}
+[after add-these] tell me about them
+[after add-these] are they easy
+[after add-these] are they hard to keep
+[after add-these] what do they need
+[after easy-fish] tell me more about the first one
+[after easy-fish] what do they need
+[after what-next] tell me about them
+[after what-next] are they easy to keep
+[after what-next] whats that
+[after what-next] what are they like
+[after mates] are those easy to look after
+[after lifespan] are they easy
+[after adult-size] and how do i look after them
+[after about] and {fish}
+[after about] what else should i know
+[after about] is that hard for a beginner
+[after price-of] are they hard to keep
+care needs
+my nephew left me his betta while he moves house and ive never had a fish
+i know nothing about shrimp, start from zero please
+give me the short version of how to keep {fish}
+could you explain how to care for my goldfish
+is he a tricky pet
+is this a hard fish
+do they need much looking after
+whats a cory and what does it need
+whats the deal with otos everyone says they die
+are otos hard
+i heard discus are divas true or not
+would you give a {fish} to somebody who never kept fish
+can i mess up with guppies
+low maintenance fish or not {fish}
+are nerites easy to care for
+what are amano shrimp good for
+how to look after my snail
+goldfish care for dummies
+are {shrimp} sensitive animals
+is a {fish} sturdy
+is a {fish} robust
+are {fish} good fish
+are bettas good pets
+is a goldfish a good pet
+are {fish} any good for a first tank
+the shop guy suggested {fish} what do you think of them
+what do you think of {fish}
+what can you tell me about {fish}
+and what about {fish}
+{animal} for beginners
+{animal} hard or easy
+is a {fish} a tough fish
+are {fish} tough little things
+shop says {fish} are good, are they
+how tricky are {fish}
+do axolotls need cold water
+are african dwarf frogs easy
+how do i look after a dwarf frog
+how do i keep a crayfish
+are axolotls easy
+clams
+crayfish
+axolotl
+aquarium frogs
+turtle tank
+whats a {fish} like to keep
+are {fish} a lot of trouble
+give me the basics on {fish}
+{animal} care
+the lowdown on {fish}
+everything i should know about {fish}
+i was given a {fish}, how do i look after it
+how do i keep him alive
+what do i need to know about my {fish}
+is a {fish} too much for a newbie
+are {fish} fussy
+{fish} for a total beginner, honest answer
+never kept fish, could i manage {fish}
+how demanding are {fish}
+profile of the {fish}
+{animal} in a nutshell
+just inherited a {fish} no idea about it
+teach me about {fish}
+why does everyone say {fish} are difficult
+i dream of having {fish} but im new, realistic?
+[after add-these] tell me more about it first
+[after what-next] tell me about the first one
+[after what-next] are those hard to look after
+[after about] is it hard
+[after about] anything special about them
+i love {fish} but i am a total beginner, honestly
+would you advise me against {fish}, ive never had fish
+{fish} are my dream but this is my first tank
+never owned a fish, am i ready for {fish}
+is a {fish} a good choice for me
+what do i let myself in for with {fish}
+quick summary of {fish}
+{fish}, good or bad fish to own
+my son won a {fish}, help, what does it need
+never heard of {fish}, tell me
+are {fish} divas
+do {fish} need special attention
+what makes {fish} special
+whats it like to have a {fish}
+i know nothing about {fish}
+can a newbie handle a {fish}
+fact sheet {fish}
+how much work is a {fish}
+whats the catch with {fish}
+care guide for {animal}
+how active are {fish}
+are {fish} lively or calm
+are {fish} active fish
+
+== lifespan
+# How long they live, how old they get. Whether a sick one will live is recover.
+how long do they live
+how old do {fish} get
+how long will my betta live
+whats the life span of a {fish}
+how long do {fish} live
+how long does a {snail} live
+how long do {shrimp} last
+how long will he live
+how long will she be around
+how long does he have
+how long have they got
+how many years do they live
+how many years will a goldfish live
+how many years does a betta get
+how old can they get
+how old can a goldfish get
+how old does it get
+life expectancy
+life expectancy of a {fish}
+lifespan
+{fish} lifespan
+{shrimp} life span
+average age of a betta
+whats the average life of a {fish}
+whats the oldest a {fish} can get
+oldest goldfish ever
+do goldfish really live 20 years
+is it true goldfish can live 30 years
+can a betta live 5 years
+can a betta make it to 5
+do bettas only live 2 years
+do {fish} live long
+do they live long
+do shrimp live long
+are {fish} short lived
+why do bettas live so short
+why do they live such a short time
+is 3 old for a betta
+is my betta old
+is my fish old
+my betta is 4 is that old
+hes nearly three years old how much longer
+she is 6 years old how much time does she have left
+i have had him for 2 years how much longer will he live
+had my neons for 5 years is that good
+how old is my fish
+how can i tell how old my fish is
+how do i know the age of my betta
+how old are fish when you buy them
+how old was he when i got him from the shop
+how old are shop bettas
+can you see the age of a fish
+signs of old age in a betta
+does he look old
+my fish is getting old
+old fish what to expect
+is he dying of old age
+could it just be old age
+do fish die of old age
+what age do they die
+when do {fish} usually die
+when will he die
+at what age do {shrimp} die
+do they live longer in a bigger tank
+do they live longer if its cooler
+how can i make him live longer
+how do i make my fish live as long as possible
+what makes fish live longer
+do males live longer than females
+do {snail} live more than a year
+how long do cherry shrimp live a year or two
+how many months do shrimp live
+does a {snail} outlive a fish
+which of my fish lives the longest
+which one will die first
+do big fish live longer than small ones
+will this fish outlive my dog
+is this a commitment for 10 years
+im 70 will the fish outlive me
+how long am i committed if i buy a {fish}
+i dont want a pet that dies after a year how long do {fish} live
+my kid will be sad when it dies how long do they live
+[after about] how long do they live
+[after about] how old do they get
+[after about] and how long will it live
+[after add-these] how long do they live
+[after adult-size] and how old
+[after adult-size] how long till they die
+[after adult-size] how long do they live
+[after one-died] was he just old
+[after one-died] how long do they normally live
+[after one-died] could it be age
+[after lifespan] and {snail}
+[after lifespan] is 4 years good then
+[after lifespan] in a small tank too
+[after lifespan] how can i tell his age
+[after what-next] how long do these live
+[after easy-fish] how long do they live
+[after price-of] and how long does it live
+promised my daughter he would be around for a long time, how long is that for a betta
+hes been with us since 2022 so is he an old man now
+how much time do i have with him
+do they reach ten
+do snails get old
+do shrimp only live a year
+will he make it to christmas next year hes 3
+my gran had a goldfish for 15 years is that normal
+years
+age of a betta
+how old is too old for a betta
+how old do you think he is
+whats a good age for a guppy
+short lived or long lived
+when do fish get old
+do small fish die younger
+how long can one expect a cory to live
+do little fish die sooner than big ones
+do smaller fish live shorter
+what can i expect from an old goldfish
+how do i get him to live long
+long life for my betta how
+live longer
+get old
+is he old for a {fish}
+could he have died of old age
+time left
+what age is old for {fish}
+how long can i keep him alive
+what do i do so he gets really old
+what to expect when a fish gets old
+will he still be here when my son goes to school
+is 4 old for a {fish}
+hes five years old now is that a lot
+how many years do we have with him
+max age for {fish}
+when do {fish} die of old age
+is he an old man already
+how long do i have him for
+mine is two, how much longer
+whats a good age for {fish}
+average life of a {fish}
+had her for three years, thats normal?
+how many birthdays does a {fish} get
+will he outlive my cat
+do {shrimp} only live a year
+[after about] and how old does it get
+[after lifespan] mine is already older than that
+[after recover] or is he simply old
+[after lost-colour] is that old age
+[after thin] is he getting old
+hes getting on a bit, how old do they get
+got him in 2021, is he ancient
+is 3 a ripe old age for a {fish}
+do {fish} make it to ten
+how much time does he have left at his age
+he is four already
+she must be six by now, thats old right
+when is a {fish} a senior
+do big fish live longer
+she died at two, was that early
+does he live long enough to be worth it
+the shop said 15 years, no way
+i got him in {number}, how much longer
+[after one-died] was she old
+[after one-died] do they only live that long
+what happens when a fish gets old
+how do i help him get old
+how old can he get if i do everything right
+two years, is that a good age
+
+== adult-size
+# How big the animal gets and how fast it grows. Too big for the tank is outgrown.
+how big do they get
+how big will my {fish} grow
+are they full grown yet
+do {fish} get big
+[after add-these] how large does it get
+how big does he get
+how big does a {fish} get
+how big will he be
+how big will they get in the end
+how large do {fish} grow
+how long do {fish} grow
+how many cm does a {fish} get
+how many inches is a full grown {fish}
+how tall do angelfish get
+whats the full size of a {fish}
+full grown size
+adult size
+maximum size
+max size of a {fish}
+{fish} size
+{snail} size
+how small are {shrimp}
+how small do {fish} stay
+do {fish} stay small
+do they stay small
+do {snail} stay small
+which of these stays the smallest
+is a {fish} a big fish
+is it a small fish
+will they grow
+will he grow more
+will he get any bigger
+is he going to get bigger
+is she still growing
+is he done growing
+are mine adult
+is my betta fully grown
+is my {fish} full size yet
+hes 4 cm now how big will he be
+she is 2 inches is that full size
+mine is only 3 cm is it a baby
+they were tiny in the shop how big do they get
+the ones in the shop are babies right how big will they be
+how fast do they grow
+how fast do {fish} grow
+how quickly do goldfish grow
+how long until they are full grown
+how long does it take a {fish} to reach full size
+when are they fully grown
+when do they stop growing
+at what age are they adult
+growth rate
+how much does he grow in a month
+do goldfish grow forever
+do fish keep growing all their life
+how do i make my fish grow faster
+what makes fish grow
+my goldfish isnt growing
+why is my {fish} not growing
+why are my fish so small
+one is much smaller than the rest is that normal
+one grows faster than the others
+my {fish} hasnt grown in a year
+is my fish stunted
+are males bigger than females
+do females get bigger
+who gets bigger the male or the female
+do common plecos really get half a metre
+does a pleco get as big as they say
+do oscars get huge
+does an oscar really get 30 cm
+the shop said it stays at 5 cm is that true
+my friend says goldfish grow as big as your hand
+will it get bigger than my hand
+size of a grown up {fish}
+how heavy does a goldfish get
+do {shrimp} get bigger than 3 cm
+how big does a {snail} shell get
+[after add-these] how big do they get
+[after add-these] do they stay that size
+[after add-these] do they get big
+[after about] how big do they get
+[after about] do they get big
+[after about] what size are they
+[after lifespan] and how big
+[after lifespan] how big do they get
+[after what-next] how big are those
+[after what-next] do they stay small
+[after easy-fish] how big do they get
+[after mates] do they get bigger than him
+[after babies] how fast do they grow
+[after babies] how long till they are big
+[after babies] when are they full size
+[after fry-food] how fast will they grow
+[after adult-size] and the females
+[after adult-size] how long does that take
+[after adult-size] in how many months
+[after price-of] and how big will it be
+theyre cute now but what will they turn into
+the plecos in the shop are 4 cm, i heard thats not the end
+so tiny, do they stay like that
+how big will this one get
+will she outgrow my hand
+final size
+size when grown
+how large is an adult oscar
+length of a grown betta
+how long is a full grown kuhli loach
+hows it possible one neon is twice the size of the other
+do shrimp keep growing
+how much bigger will they get
+when is a betta fully grown
+do they stop growing at some point
+do they get bigger than a finger
+growing speed of angelfish
+is a {fish} small or big
+is it a big one or a small one
+stunted growth
+stunted
+is he too small for his age
+too small for his age
+how many months until they are big
+months till full grown
+and how big will he be
+and how large
+how big does this get
+how big will the plecos be in a year
+growth of baby shrimp
+are they small fish
+is it a big fish
+is it a tiny fish
+and how large will it be later
+how many months does growing take
+is he fully grown
+how much bigger will he get
+will he stay this small
+final size of {fish}
+how many cm is a grown up {fish}
+hes 3 cm now, how fast does he grow
+do {fish} get huge
+does this one stay tiny
+when are {fish} full size
+length of {fish}
+grown up size?
+how long till hes an adult
+they look small in the shop but later
+are {fish} big fish
+is mine small for his age
+[after about] and the size
+[after what-next] do they stay little
+[after add-these] how large will it end up
+[after tank-size-for] why, how big do they get
+[after overstocked] do they still grow
+is that it or will he grow more
+theyre babies now arent they
+how long does a {fish} get nose to tail
+is a finger long normal for a {fish}
+will they still be tiny next year
+full grown {fish} in cm
+biggest a {fish} can get
+is my {fish} tiny or normal
+do the females get bigger
+is he going to be a big boy
+[after lifespan] and how big do they get
+[after lifespan] what size do they get
+is that a small kind of fish
+[after adult-size] when are they that big
+[after adult-size] how long does it take
+[after babies] how quick do they get big
+why is he still so small
+final size of a {fish}
+how many cm is a grown {fish}
+do they stay little
+will {fish} get huge
+
+== habitat
+# What the animal wants in its tank: caves, plants, places to hide or rest, sand, a gentle flow. Water values are right-water.
+do african cichlids need rocks
+do mbuna need rocks
+how many rocks for cichlids
+how much rock in a cichlid tank
+do cichlids need caves
+[after habitat] how many hiding places
+[after habitat] how many caves do i need
+[after habitat] do they need hiding places
+[after habitat] how many rocks do i need
+[after habitat] do i need caves
+what do they like in the tank
+what does he like in his tank
+what does a betta like to have in his tank
+what should i put in the tank for my {fish}
+what should a {fish} tank look like
+how should i set up a tank for {fish}
+ideal setup for {shrimp}
+perfect tank for a betta
+best tank setup for corys
+how do i make the tank nice for him
+what would he like in there
+does he need a hiding place
+do they need places to hide
+do fish need somewhere to hide
+do shrimp need hiding spots
+do bettas need a cave
+does my betta need a hide
+do plecos need wood
+do plecos need driftwood
+does my pleco need a cave
+do loaches need tunnels
+do {fish} need caves
+do {fish} need wood
+do {fish} like plants
+do {shrimp} like moss
+do {shrimp} like plants or wood more
+do bettas like plants
+do goldfish like plants
+do they need plants to feel safe
+do they like lots of plants or open space
+do {fish} need open swimming space
+do {fish} like to swim in the open
+do they like it dark or bright
+do they like shade
+do they like floating plants
+do bettas like floating plants
+do corys need sand
+do corydoras have to have sand
+do kuhli loaches need sand to dig in
+do {fish} like gravel or sand
+do they like a current
+do {fish} like flow
+do {fish} like still water
+do danios like current
+do bettas need calm water
+does he need something to rest on
+leaf hammock for betta
+is a betta hammock worth it
+floating log for a betta good
+do they need a log or something
+do they use caves
+will they use a cave
+will he sleep in a cave
+how many hiding spots per fish
+how many caves for 4 plecos
+how many places to hide
+is one cave enough
+is one coconut hut enough for shrimp
+not enough hiding places in my tank i think
+are there enough hiding places in here
+does my tank suit {fish}
+is my tank set up right for corys
+is the tank right for him or missing something
+whats missing for my {fish}
+what do {snail} need in the tank
+do snails need something to climb on
+do {snail} need plants
+does a {fish} need decorations
+do fish care about decorations
+do fish need decor
+do they need stuff in the tank
+is an empty tank bad for fish
+is it mean to keep them without hiding places
+my tank is quite bare do they mind
+only gravel and a filter in there is that boring for them
+do angelfish need tall plants
+do dwarf cichlids need caves
+stones or wood for {fish}
+does he need rocks
+do discus like wood
+do they need leaves on the bottom
+do {shrimp} need leaf litter
+where do {fish} like to stay top or bottom
+where in the tank do they swim
+are they bottom fish or top fish
+do they swim at the top or the middle
+[planned] what goes in a tank for {fish}
+[planned] what should be in there for a betta
+[planned] how do i set it up for shrimp
+[after add-these] do they need hiding places
+[after add-these] what do they need in the tank
+[after add-these] do they need plants
+[after about] do they need caves
+[after about] do they need hiding places
+[after about] what should i put in the tank for them
+[after hiding] does he need more places to hide
+[after hiding] should i add caves
+[after fighting] would more hiding places help
+[after fighting] should i add more plants and caves
+[after happy] what can i put in for him
+[after happy] would a cave help
+[after habitat] and wood
+[after habitat] do they need plants too
+[after habitat] is one enough
+[after habitat] and flow
+im putting the tank together this weekend for a betta, what should be in there so he likes it
+my corys have gravel only and look lost, whats missing for them
+does he want plants or is an open tank nicer for him
+do they need a roof over their head
+somewhere to hide needed
+hideouts for shrimp
+do they need shade from above
+bare tank with one plant is that enough for a betta
+do they like to rest on leaves
+do discus want wood or plants
+do they prefer sand
+what do kuhlis need to be comfy
+what furniture does a fish need lol
+do snails like wood
+do guppies want plants
+are caves important for loaches
+what makes a good home for shrimp
+does he need cover
+how do i make it cosy for him
+what makes the tank nice for a betta
+does a {fish} like calm water or a current
+still water or flowing water for {fish}
+do {fish} like a strong current
+do they go in caves
+do they use hiding places
+does he need a cave to feel safe
+would he like a cave
+my tank is empty except sand is that ok for shrimp
+furnish the tank for corys
+furniture for the fish
+does he like it full of plants
+what does a goldfish want in the tank
+do {fish} want still water
+do {fish} prefer calm water
+does {fish} like strong or weak flow
+does he like to sit in caves
+which do they like more sand or gravel
+do corys prefer sand
+do {fish} like tall plants
+do they want tall plants
+do they like a dark ground
+is he missing something in his tank
+what makes a {fish} feel at home
+does he want hiding places
+furnishing a tank for {fish}
+does he like plants or open space
+do {fish} want caves
+should i give him something to rest on
+does he need a leaf to lie on
+do {fish} like a current
+what do i put in the tank for {shrimp} to hide in
+is he ok without any decoration
+do {fish} hang around at the top or bottom
+bare tank with nothing in it, does he mind
+does she want a cave
+do {fish} like it dark
+do {fish} need sand to dig in
+right surroundings for {fish}
+which part of the tank do {fish} use
+[after about] how should the tank look for them
+[after new-fish-hides] should i give him more places to hide
+[after habitat] do they need all that
+[after company] and what do they need in the tank
+what would he put in his tank if he could choose
+does he want a cave or a leaf
+does he like it cosy or open
+how do i set the tank up so {fish} like it
+do {fish} need branches
+is a bare tank horrible for {fish}
+does a {fish} hide a lot, what does he need for that
+what kind of scenery do {fish} like
+do {fish} like calm water
+sand or stones for {fish}, what are they used to
+gifts for my fish tank that he would enjoy
+would he use a little house
+does {animal} want sand or gravel
+do they want caves
+the tank is almost empty of decor, is that bad for them
+how do i set the tank up so {animal} are happy
+do {animal} like it open or full of plants
+are hideouts needed for {animal}
+[after fighting] would more caves help
+[after fighting] shall i put more hiding places in
+what kind of tank do {animal} like
+
+== origin
+# Where the animal comes from in the wild.
+where do {fish} come from
+what country are {fish} from
+where do they live in the wild
+are {fish} from the amazon
+where are {fish} from
+where are they from
+where do bettas come from
+where do they come from originally
+where does he come from
+where does this fish come from
+where did this species come from
+where do {shrimp} come from
+where do {snail} come from
+where are goldfish from originally
+where in the world do they live
+where in the world are {fish} from
+where in nature do you find {fish}
+which country do they come from
+which country does the betta come from
+what country is he from
+what continent are they from
+what part of the world
+which river are {fish} from
+what river do neons come from
+do they live in rivers or lakes
+do {fish} live in the amazon
+are bettas from thailand
+do bettas really live in rice paddies
+do bettas live in puddles in the wild
+are these from asia
+are they south american
+are {fish} african or american
+are they african
+is it a lake malawi fish
+is this fish from lake tanganyika
+is a goldfish a natural fish or bred by people
+do goldfish exist in the wild
+are there wild goldfish
+is there a wild version of {fish}
+do {fish} exist in nature
+do {fish} exist in the wild
+are cherry shrimp found in nature
+what do wild bettas look like
+whats their natural habitat
+natural habitat
+natural habitat of {fish}
+what is their habitat like in the wild
+whats their home like in nature
+how do {fish} live in the wild
+how do they live in nature
+how do bettas live in nature
+how does he live in the wild
+native to where
+native range
+where are {fish} native to
+origin
+origin of the {fish}
+{fish} origin
+geography of my fish
+biotope of {fish}
+i want fish from the same region where are {fish} from
+want a south american tank do {fish} fit
+are these from the same place
+do {fish} and {fish} come from the same place
+do any of my fish come from the same river
+do my fish come from the same part of the world
+do they ever meet in the wild
+my kid asks where the {fish} lives in real life
+school project where do {fish} come from
+what does the river look like where they live
+are {fish} from warm countries
+are they tropical fish
+are they from cold water
+[after about] where do they come from
+[after about] where are they from
+[after about] and in the wild
+[after about] what country
+[after add-these] where are they from
+[after habitat] what is it like in the wild
+[after habitat] where do they come from
+[after origin] and the {fish}
+[after origin] which river exactly
+[after origin] do they still live there
+[after right-water] is it like that in the wild
+[after what-next] where do those come from
+[after adult-size] and where are they from
+what continent
+what country do these come from
+my son has to give a talk about our fish, where do they live in the wild
+do these really swim in the amazon
+where would i see them if i went on holiday
+from africa or from south america
+asian or american fish
+which lake are they from
+is it a river fish
+is it from the sea originally
+where do they live naturally
+where did goldfish first come from
+china or japan the goldfish
+where are cherry shrimp from
+home country of the {fish}
+wild home of my fish
+{fish} in the wild
+what is their home river
+which jungle do neons live in
+do neons really come from the amazon
+do they really live in the amazon river
+from the sea or from a river
+did they come from the sea
+where do they swim in nature
+do wild ones live in ponds
+rice fields bettas
+are they asian
+are they from asia
+are they from australia
+which part of africa are they from
+which part of asia
+do they really come from the amazon
+are they really from thailand
+where do they swim in the wild
+from the sea or fresh water originally
+which waters do they live in in nature
+which country are {fish} from
+where would he live in nature
+natural home of {fish}
+in which rivers do {fish} live
+wild {fish}, where do you find those
+is my {fish} from asia or america
+who discovered {fish}
+are {fish} tropical fish
+where was my {fish} born
+do they come from rice fields
+[after about] and where are they from
+where on earth do {fish} come from
+do {fish} live in rivers or lakes
+is my fish african
+what does the river of {fish} look like
+were {fish} always aquarium fish
+native country of {fish}
+do {fish} come from the sea
+where did {fish} live before aquariums
+whats his homeland
+what family are {fish}
+is a {fish} a kind of carp
+what are {fish} related to
+
+== male-or-female
+# How to tell male from female, is it a boy or a girl.
+is it a boy or a girl
+how can i tell if my {fish} is male
+is my betta a girl
+which one is the female
+male or female
+boy or girl
+is he a he
+is he actually a she
+is she a girl
+is it a male
+is it a female
+is this a female betta
+is my {fish} male or female
+is my {fish} a boy
+what gender is my {fish}
+what sex is my fish
+which gender
+gender of my shrimp
+how do i sex {fish}
+how to sex {shrimp}
+sexing {fish}
+sexing corys
+how do i tell them apart male and female
+how do you tell male from female
+how can you tell the sex
+how can i see if its a male
+how can i see if my {shrimp} is a girl
+how do i know if my betta is a boy
+how do i know if i have males or females
+how do i know which one is male
+which is the male
+which one is the boy
+which ones are females
+who is the male here
+difference between male and female {fish}
+male vs female {fish}
+whats the difference between male and female guppies
+what do female {fish} look like
+what do female bettas look like
+what does a male {fish} look like
+do females have short fins
+do female bettas flare too or only the males
+do female {fish} have colour
+are the colourful ones the males
+are the bigger ones females
+the round ones are they the girls
+has a saddle does that mean female
+what is the saddle on a shrimp
+does the pointed fin mean its a male
+what is a gonopodium
+white dots on the gills of my goldfish does that mean male
+does breeding stars mean its a boy
+egg spot on a betta is it a girl
+my betta has a white spot under the belly is it female
+the shop said its a female but it has long fins
+sold as a female but i think its a male
+they told me both were girls are they
+bought two females and one has a pointy fin
+i have 3 guppies how do i know what they are
+can a snail be male or female
+are snails both male and female
+are {snail} male and female in one
+do {snail} have a gender
+at what age can you tell the sex
+when can you tell if a guppy is male
+too young to tell if its a male or not
+can you tell the sex of baby guppies
+can {fish} change sex
+do my guppies turn from female to male
+is it possible to tell with {fish}
+is it even possible to see if a neon is a boy
+can the shop tell me if its male
+i want only males how do i pick them
+how do i pick a pair in the shop
+i need a female how do i recognise one
+do i have a pair
+do i have a male and a female
+is it a couple
+are my two {fish} a pair
+all of mine look the same which are the males
+[after breed] how do i know which is which
+[after breed] how do i tell them apart
+[after breed] how do i know i have a male
+[after stop-breeding] how do i tell the males
+[after stop-breeding] how do i sort them
+[after pregnant] is it even a female
+[after pregnant] how do i know shes a girl
+[after about] how do i tell the males
+[after add-these] how do i pick females
+[after fighting] are they both male
+[after fighting] how do i know if they are males
+[after flaring] is it a male then
+[after bubble-nest] so is it a male
+[after male-or-female] and when they are young
+[after male-or-female] and with {shrimp}
+[after more-colour] are the pale ones females
+we called him george but now i wonder if george is a girl
+im hoping for babies so i need to know who is who
+two of them are fat and one is thin, are the fat ones girls
+is george a boy
+is this a boy guppy
+shop didnt know if its a boy
+do i have boys or girls
+all girls or mixed
+girl or boy fish
+which sex is he
+how to tell the gender of a cory
+how can one tell a male shrimp
+do female guppies look plain
+is the one with the long fins the male
+which of the two is the lady
+can you tell if hes male from the fins
+do i have two males
+are female {fish} less colourful
+do the girls have colour too
+how do the girls look
+how do the boys look
+female or male shrimp
+do both sexes look alike
+can you see it on the fins if its a boy
+which are the boys and which are the girls
+only males or do i have a female too
+how do i spot the male
+how do i spot a female
+do the females have colour as well
+are plain ones female
+is a pecking order only between males
+is he a she
+i named him bob but is he a boy
+how can i tell the sex
+long fins means male?
+are mine all girls
+the fat one is the female right
+how do you know its a male
+do males have brighter colours
+mr or mrs
+cant tell my {fish} apart, who is who
+did i get two males
+i think hes a girl
+is the bigger one the lady
+who is the father
+{shrimp} male and female difference
+want only girls, what do i look for
+[after pregnant] can i even tell if its a female
+[after breed] how do i know i have a pair
+[after eggs] which one is the father
+[after eggs] who is the mum
+[after babies] which one is the dad
+[after babies] how do i know which are the boys
+[after fighting] are those males
+[after aggressive] is it only the males
+is that a dude
+did they sell me two boys
+need to know if its a female before i name her
+does the long tail mean hes male
+which of the two is the woman
+who wears the trousers, i mean which is male
+is bob a bob or a bobette
+the colourful one is the boy right
+can i see it by the belly
+which sex is mine
+all males or is there a girl
+do females have that fin
+[after eggs] and which one is the father
+[after eggs] who fathered them
+[after breed] how do i know who is the girl
+[after pregnant] so she is a she then
+[after about] is mine a boy or a girl
+long fins so its a boy?
+hes a male right
+which one is the dad
+who is the mum and who is the dad
+is it a he, he has big fins
+how can you tell the girls from the boys
+have i got males or females
+which one of them is the female
+are they too small to see the sex
+do females have the same colours
+bigger one is the lady, right?
+is that a female or a young male
+
+== breed
+# How to get a kind to breed. Once there are eggs it is eggs, and once there are young it is babies.
+how do i breed {fish}
+how do i get my {fish} to lay eggs
+i want baby {shrimp}
+can i breed {fish} in here
+how do i breed bettas
+how to breed {shrimp}
+how do {fish} breed
+how do {fish} mate
+how do {fish} reproduce
+how do fish have babies
+how do they make babies
+how do they breed
+how do {snail} breed
+breeding {fish}
+breeding corys
+breeding setup for {fish}
+breeding tank
+can they breed
+can they have babies in this tank
+can {fish} breed in a community tank
+can my {fish} breed in here
+can they breed on their own
+do they breed by themselves
+do {shrimp} breed on their own
+do i need to do anything for the shrimp to breed
+do {fish} breed easily
+are {fish} easy to breed
+is it hard to breed {fish}
+is it hard to get babies from {fish}
+how easy is it to breed discus
+want to breed my {fish}
+i would like my {fish} to have babies
+i want babies
+i want fry
+i want more {shrimp} without buying them
+id love some baby corys
+trying to breed my {fish} any advice
+trying to get my {fish} to spawn
+how do i get them to spawn
+how do i trigger spawning
+what triggers spawning
+does a cool water change make corys spawn
+spawning trigger for {fish}
+how do i get my shrimp to breed
+how do i get my shrimp to have babies
+my shrimp arent breeding
+why arent my shrimp breeding
+why dont my {fish} breed
+my {fish} never lay eggs why
+no babies after 6 months whats wrong
+they wont breed
+what do {fish} need to breed
+what temperature do {fish} breed at
+what water for breeding {fish}
+how old do they have to be to breed
+at what age can {fish} breed
+how many females for one male to breed
+how many do i need to start breeding {shrimp}
+how many {shrimp} to start a colony
+do i need a male and a female
+do i need two to get babies
+can one {snail} make babies alone
+can {shrimp} breed without a male
+i only have one {fish} can it have babies
+will two {fish} have babies
+will they have babies
+will my {fish} multiply
+will the shrimp multiply
+do {shrimp} multiply fast
+how fast do {shrimp} breed
+how often do {fish} breed
+how often do they spawn
+do i need a separate tank to breed
+do i need a breeding tank for {fish}
+spawning mop how do i use it
+how do i condition fish for breeding
+conditioning bettas for breeding
+can i put a male and female betta together to breed
+is breeding bettas a bad idea for a beginner
+are they mating
+are my {fish} mating
+is that a mating dance
+my {fish} are dancing around each other are they breeding
+my shrimp are swimming like crazy all over is it mating
+the male chases the female all day is he trying to mate
+corys chase each other and press on the glass is that spawning
+[planned] i want fish that i can breed how do i breed {fish}
+[after male-or-female] how do i get babies from them
+[after male-or-female] so can they breed
+[after male-or-female] i have both will they breed
+[after about] can i breed them
+[after about] are they easy to breed
+[after bubble-nest] should i get him a female then
+[after bubble-nest] does he want to breed
+[after breed] what do i need for that
+[after breed] in this tank
+[after breed] how long does it take
+[after breed] do i need a second tank
+[after babies] how do i get more
+my son would love to see baby fish, how do we make that happen
+got a male and three females and nothing happens
+what do i change so my corys lay eggs
+how do you get discus to pair up
+want little ones
+get them in the mood lol
+do they need privacy to breed
+will they breed in my tank just like that
+will the neons ever breed in there
+how do goldfish make babies
+making babies
+start a breeding project with {fish}
+how many shrimp to start with if i want a colony
+do bettas breed easily
+no eggs ever from my angelfish pair
+shrimp wont breed
+spawn
+spawning
+how do you make baby fish
+how does breeding work
+how does it work with babies in fish
+where do baby fish come from
+how do discus form a pair
+getting a pair of {fish} to breed
+forming a pair
+i want to breed shrimp
+start breeding shrimp
+raising my own {fish}
+corys pressing on the glass together are they spawning
+is this spawning behaviour
+they are spawning
+are they spawning
+at what age do they breed
+how old to breed
+how old must {fish} be to have babies
+how do {fish} pair up
+how do i get a pair
+raising shrimp at home how do i start
+is it spawning when they chase each other and lay on the glass
+i want little {fish}
+how do i get babies from my {fish}
+what do i need to do so they lay eggs
+theyre circling each other, is that love
+is that mating what they are doing
+conditions for spawning
+do they breed on their own
+three males chasing one female after her moult
+my {shrimp} wont have babies
+no young ones after a year, what am i missing
+would {fish} breed in my tank
+he keeps chasing her, is that courtship
+do i need a pair for babies
+when are {fish} old enough to breed
+setting up a breeding tank for {fish}
+[after babies] how do i get more of them
+[after male-or-female] ok i have both, now how do i breed them
+[after birth] and how do i get more babies
+the {fish} are flirting i think
+want to see baby {fish} one day
+how do they do it
+how do i get them in the mood
+nothing happens although i have a pair
+can i breed {fish} as a beginner
+she wont lay eggs
+do i change something so they breed
+romance in the tank, whats going on
+fishkeeping next level, i want to breed
+do {shrimp} breed all year
+the males all race about like mad since a female shed her skin
+my {shrimp} swim around frantically after a moult, mating?
+why wont my {shrimp} have young
+no babies in half a year, whats wrong
+they just dont multiply
+how come there are no babies yet
+all my {shrimp} are swimming about like crazy after one moulted
+how do i trigger corydoras to spawn
+corydoras breeding tips
+what gets corys to lay eggs
+my corys never lay eggs what can i do
+how do i make my {fish} breed
+conditioning {fish} for breeding how
+what makes {fish} spawn
+cold water change for corys to spawn
+
+== stop-breeding
+# They breed too much and the person wants no more young.
+how do i stop them having babies
+my guppies wont stop breeding
+i dont want any more fry
+too many babies every month
+how do i stop my fish breeding
+how do i stop them breeding
+how do i stop my shrimp breeding
+how to stop guppies from breeding
+stop them from having so many babies
+i want them to stop breeding
+make them stop breeding
+they breed like rabbits
+my guppies breed like crazy
+my mollies are breeding out of control
+platies breeding too much
+breeding too much
+too many babies
+too many fry what now
+too many guppies because they keep breeding
+way too many baby shrimp
+the shrimp keep multiplying
+overrun with guppies
+overrun with baby platies
+im drowning in fry
+fry everywhere every few weeks
+another batch of babies i cant keep them all
+she has babies every 4 weeks and i cant keep up
+babies again
+new babies every month make it stop
+population explosion
+started with 3 guppies now i have 60
+bought 5 platies and now there are 40
+i started with 10 shrimp now its hundreds
+my tank is filling up with babies
+i dont want babies
+i dont want them to breed
+i dont want any babies how do i avoid that
+i dont want fry can i keep only males
+is it better to keep only males so there are no babies
+all male guppy tank to avoid fry
+only females so no babies right
+can i keep just females
+bought only females and there are still babies
+why does she still have babies without a male
+i took the male out and she is still having babies
+females without a male still having fry
+how long do they store sperm
+how long can a guppy have babies after the male is gone
+if i separate the males will it stop
+separate males and females to stop breeding
+do i have to split the males and females
+which should i take out the males or the females
+how do i keep the numbers down
+how do i control the population
+population control in a livebearer tank
+birth control for fish
+birth control for guppies lol
+can you neuter a fish
+what fish can i add to eat the fry
+which fish eats guppy fry
+something to eat the extra babies
+is it ok to let the other fish eat the fry
+should i just let them eat the babies
+do i have to save all the babies
+do i need to rescue every baby or can i let nature do it
+i feel bad but i dont want to save the fry
+is it cruel to let the babies be eaten
+does lower temperature stop breeding
+does feeding less stop them breeding
+will they stop breeding on their own
+do they stop when the tank is full
+when do they stop having babies
+do guppies ever stop breeding
+how do i keep my cichlids from breeding
+my convicts keep breeding what can i do
+do i take the eggs out to stop them
+can i remove eggs so they dont hatch
+can i throw the eggs away
+how do i get rid of the eggs i dont want them
+freeze the eggs i dont want ok
+inbreeding because they keep breeding with each other
+brother and sister guppies keep breeding is that bad
+prevent breeding
+prevent pregnancy
+no more babies please
+no more fry
+[planned] i want guppies but no babies
+[planned] livebearers without breeding possible
+[after babies] i dont want any more
+[after babies] how do i stop this
+[after babies] how do i stop it happening again
+[after babies] there are too many
+[after babies] i cant keep them all
+[after birth] how do i stop her
+[after birth] every month really how do i stop that
+[after pregnant] i dont want babies
+[after pregnant] can i stop it
+[after pregnant] how do i prevent that
+[after eggs] i dont want them to hatch
+[after breed] how do i prevent it
+[after breed] what if i dont want that
+[after male-or-female] if i only keep males is there no breeding
+[after stop-breeding] only males then
+[after stop-breeding] and the ones i already have
+[after stop-breeding] what if i only keep females
+[after overstocked] its because they keep breeding
+the kids named every guppy and now there are ninety names, how do i end this
+three platies turned into thirty five in four months
+i cant give away any more guppies, my friends all have some
+they just wont stop making babies
+every month another load of fry
+please no more guppies
+the girls are always pregnant how do i stop that
+stop having babies
+keep having babies
+is there a way to have mollies without fry
+no fry wanted
+should i only keep one sex
+one sex tank against fry
+endless babies
+cant cope with all the babies
+endlessly breeding shrimp
+it never ends with these guppies babies all the time
+my guppies keep having babies
+my platies keep breeding how do i stop it
+guppies breed and breed
+the shrimp are multiplying too fast
+too many shrimp because they breed so fast
+i dont want them breeding
+i dont want them to have babies
+i dont want my guppies to breed
+keep only girls or only boys against babies
+would only females stop the babies
+only females to avoid babies
+livebearers but no fry
+guppies without babies possible
+stop reproduction
+reduce the number of babies
+they breed like crazy how do i stop it
+breeding like mad and i have no room
+shrimp multiply and multiply
+no room for all these babies
+how do i stop her having more
+i dont want fry
+no babies wanted
+fry are not wanted
+too many babies again
+how do i keep them from having young
+i dont want any babies
+if i buy just males do i avoid the baby flood
+fish contraception lol
+the guppies wont stop
+population is out of control
+only females so nothing happens?
+i cant deal with more fry
+birth control for {fish}
+separate boys and girls?
+can i avoid them reproducing
+how do people stop {shrimp} multiplying
+[after babies] and how do i prevent the next lot
+[after add-these] but i dont want them to have babies
+baby alarm, how do i stop it
+it was cute at first, now i have 80
+the platys are at it again
+no more fry please
+do i have to separate them to stop the babies
+is there a way to have guppies without babies
+they wont stop having kids
+i want pets not a fish farm
+[after add-these] only males so they dont breed
+[after add-these] if i only get boys will they have babies
+[after add-these] all boys then no babies?
+way too many babies how do i stop them coming
+fry all over the tank i cant cope how do i slow it down
+babies everywhere how do i put an end to it
+the guppies multiply like mad how do i slow that down
+how do i keep the numbers of young down
+i cant keep up with all the fry
+too many platy babies again
+
+== pregnant
+# Is she pregnant, does the round belly mean babies. When they come is birth.
+is my fish pregnant
+is she having babies or just fat
+how do i know if a guppy is pregnant
+my platy looks really round is she expecting
+is my goldfish pregnant
+is my betta pregnant
+is my discus pregnant
+can goldfish get pregnant
+are my corys pregnant
+are my neons pregnant
+is my tetra pregnant
+my corydoras looks pregnant
+is my danio pregnant
+do neon tetras have live babies
+do tetras get pregnant
+is my barb pregnant
+is she pregnant
+is it pregnant
+pregnant or fat
+pregnant or bloated
+pregnant or just overfed
+is she preggers
+is she carrying babies
+is she with babies
+is she expecting
+is she full of eggs
+is she full of babies
+i think shes pregnant
+i think my guppy is pregnant
+i think my molly is pregnant how can i be sure
+might be pregnant
+looks pregnant
+she looks pregnant to me
+my guppy looks like she swallowed a marble is it babies
+she is huge must be babies right
+her belly is square
+her tummy is getting bigger every day is she having fry
+belly got really round is that babies
+big belly on my guppy babies or something else
+round tummy on the female is it fry
+fat female platy pregnant or not
+my swordtail is really fat behind is she pregnant
+what is the dark spot on her belly
+dark spot near her tail does that mean pregnant
+black spot at the back of the belly of my guppy
+what is a gravid spot
+gravid spot
+her gravid spot is getting darker
+i can see little eyes in her belly
+can you see the babies inside a guppy
+what does a pregnant guppy look like
+what does a pregnant molly look like
+signs of pregnancy in guppies
+how do you tell if a molly is pregnant
+how can i tell if shes pregnant
+how can i see if my platy is pregnant
+how do i know if my fish is having babies
+how do i know its a pregnancy and not dropsy
+pregnant or dropsy
+is there a pregnancy test for fish lol
+can she be pregnant without a male
+she was alone and now she looks pregnant
+can a guppy be pregnant from the shop
+bought her yesterday and she looks pregnant already
+did i buy a pregnant fish
+the shop sold me a pregnant guppy i think
+can a betta get pregnant
+do bettas get pregnant or lay eggs
+do goldfish get pregnant or lay eggs
+do goldfish have live young
+which of my fish can get pregnant
+which fish give birth to live babies
+do any of my fish have live babies
+do {fish} lay eggs or have live babies
+do {fish} give birth
+eggs or live young with {fish}
+are guppies livebearers
+are {fish} livebearers
+is a molly a livebearer
+can snails be pregnant
+my snail looks pregnant
+my danio has a fat belly could it be eggs
+my cory is so wide is she full of eggs
+my angelfish is fat is she carrying eggs
+fat neon tetra is it eggs
+is my gourami pregnant or sick
+do i need to do something special for a pregnant fish
+what do i feed a pregnant guppy
+is it stressful for a pregnant guppy with the male around
+pregnant fish hiding is that normal
+can a pregnant fish go in a new tank
+can i move a pregnant guppy
+[after swollen] or is she pregnant
+[after swollen] could it be babies
+[after swollen] maybe shes pregnant
+[after male-or-female] shes fat is she pregnant
+[after male-or-female] so could she be pregnant
+[after breed] how do i know if it worked
+[after breed] how can i tell if shes pregnant
+[after stop-breeding] is she pregnant again
+[after pregnant] and mollies
+[after pregnant] how can i be sure
+[after pregnant] what if its not that
+[after about] do they lay eggs or have live babies
+shes been getting rounder for a week and hides more, are we having babies
+my son swears the fish is pregnant, i think she just eats a lot
+is that belly babies or food
+knocked up
+is she up the duff
+could she be with fry
+she has a dark patch at the back
+belly is dark at the bottom is that fry
+guppy with a square tummy
+i only have one fish, how can she be pregnant
+fat platy
+can my fish be having babies in there
+expecting or just chubby
+do corys get pregnant
+is my swordtail carrying fry
+are my mollies pregnant all the time
+does a fat belly always mean babies
+can my fish be pregnant
+could my fish be having babies soon
+could there be babies inside her
+is there a baby in her
+is she fat or having babies
+betta fat or pregnant
+guppy belly fat is it babies
+does she have babies in her belly
+fish belly babies
+will there be babies she is so round
+can a pregnant guppy eat normal food
+what does a pregnant fish need
+shes huge, are there babies in there
+is that a baby bump
+dark spot near the tail and really round
+she looks like shes about to pop
+could my {fish} be expecting
+fat belly or babies
+round tummy since a week and still eating well
+is my molly expecting
+does the black patch mean babies
+shes getting wider every day
+how can you tell a fish is pregnant
+is she carrying
+bun in the oven?
+[after male-or-female] its a girl, is she pregnant
+i think im going to be a grandma, she is so round
+is she preggo
+big belly, boyfriend in the tank, you know what i mean
+shes fat but only at the back
+square belly on my guppy
+is she full of eggs or just fat
+could she be up the duff
+belly dropped down
+{fish} is as wide as she is long, babies?
+is the fat {fish} expecting
+she looks like a balloon
+she is as round as a ball
+shes got so fat, is she expecting
+is she fat or are there babies in there
+my {fish} is getting rounder and rounder
+the female has got really wide
+her tummy gets bigger every day
+she looks like she swallowed a marble
+there is a dark spot near her tail and she is round
+her tummy is square now
+is my guppy having babies soon
+the girls are all so round
+
+== birth
+# When she will give birth, and how many young come at once.
+when will she give birth
+how many babies will she have
+how long are guppies pregnant for
+is she about to have the babies
+when will she have the babies
+when will she drop
+when will she drop her fry
+when is she due
+when are the babies coming
+when do the babies come out
+when does a guppy give birth
+how long till she gives birth
+how long till the babies come
+how much longer until she has them
+how many days until birth
+how long is a molly pregnant
+how long is a platy pregnant for
+how long does a guppy carry her babies
+how long are fish pregnant
+gestation period for guppies
+gestation of a swordtail
+pregnancy length guppy
+how many weeks does it take
+is she close to giving birth
+is she about to pop
+shes about to pop
+looks like she could burst any day
+how do i know when shes going to give birth
+how can i tell when she is ready to drop
+signs a guppy is about to give birth
+signs of labour
+is my guppy in labour
+is she in labor right now
+she is hiding in a corner and shaking is she giving birth
+shes breathing fast and hanging by the heater is it time
+her belly dropped what does that mean
+she has been huge for weeks and no babies
+overdue guppy
+shes been pregnant for 6 weeks is that too long
+why hasnt she had the babies yet
+shes giving birth right now what do i do
+my molly is giving birth
+giving birth now help
+she just had one baby will there be more
+one baby came out and then nothing
+how long does the birth take
+how long does it take to have all the babies
+how many hours does labour last
+do they come all at once or over days
+how many babies does a guppy have
+how many babies do mollies have at a time
+how many fry per drop
+how many fry can i expect
+how many young at once
+how many babies the first time
+how many babies did she have is 12 normal
+only 5 babies is that normal
+60 fry from one molly is that normal
+biggest litter a guppy can have
+litter size
+how big is a brood
+brood size of a platy
+how often do guppies give birth
+how often does she have babies
+every how many weeks do they have babies
+when will the next batch come
+can she have babies again without mating
+when do i take the mother out after the birth
+what do i do to help her give birth
+does she need help giving birth
+can a fish die giving birth
+do they give birth at night
+do guppies give birth in the morning or at night
+is it the full moon that makes them drop
+what does a guppy birth look like
+does she stop eating before birth
+[after pregnant] how long
+[after pregnant] when will she have them
+[after pregnant] how many will there be
+[after pregnant] when is it going to happen
+[after pregnant] how many babies
+[after pregnant] how much longer
+[after pregnant] how long does it last
+[after pregnant] what happens now
+[after birth] and how many
+[after birth] how long will it take
+[after birth] will she have more
+[after birth] whats normal
+[after babies] will she have more
+[after babies] when is the next lot
+[after breed] how long are they pregnant
+shes so fat she can hardly swim, any day now or what
+its been four weeks since i saw the dark spot, when does it happen
+my molly started dropping little ones while we had dinner
+is it soon
+any day now
+how long do they carry
+how many weeks is a guppy pregnant
+due date for my guppy
+how will i know its time
+do they have five or fifty
+number of fry per birth
+first time mum how many babies
+shes having them right now
+birth is taking hours is that normal
+how often will she have fry
+once a month babies is that right
+she had some babies but is still fat, more to come
+when is she ready to give birth
+how do i know shes ready to have the babies
+only one baby so far where are the others
+one baby and then no more
+most babies a guppy has had
+most fry at once
+number of babies
+how many babies in one go
+fry every month normal
+she drops fry once a month
+does moonlight or a water change start the birth
+what starts the birth
+waiting for the babies to come
+how many babies are in one brood
+how many in a brood
+largest number of fry a molly had
+how many babies at most
+every month babies is that usual
+only one baby was born is that it
+she had one and stopped
+when do the babies come
+how long is a guppy pregnant for
+is she about to drop
+signs that its about to happen
+shes been pregnant forever
+how many will there be
+how many fry does a molly have
+can she have babies more than once without a male
+how long does labour take
+due date for a pregnant platy
+she looks ready any day now
+[after pregnant] and when will it be
+[after pregnant] how many can i expect
+any minute now i think
+she is hiding and breathing fast, is it starting
+how many babies do i have to expect
+do they come all at once
+does she lay eggs or give birth
+been four weeks and nothing
+how will i know when it starts
+she had five babies, are more coming
+how many young in one go
+how many babies does a {fish} have at once
+she had two and now nothing comes
+how do i see that its about to happen
+does the moon make them give birth
+first baby is out, where are the rest
+how long does giving birth take
+how big is a litter
+how many babies does a {fish} have
+how many fry in one go
+how many will she have
+how many are in a litter
+[after babies] how many can i expect
+[after babies] how many do they have at a time
+[after babies] are there more to come
+[after babies] how many more
+[after pregnant] how many will come
+[after birth] how many
+how many could there be
+how many do they have at once
+how many babies per birth
+how many babies should i expect
+[after babies] how many could there be
+[after babies] how many are there usually
+[after babies] how many more will come
+[after babies] do they have a lot at once
+[after pregnant] how many will she have
+[after pregnant] how many babies are in there
+[after eggs] how many will hatch
+[after birth] and how many at a time
+
+== eggs
+# There are eggs in the tank, on a shrimp, from a snail or in a fish's mouth: what are they, what to do, when do they hatch.
+my shrimp has eggs
+my shrimp is pregnant
+shrimp carrying eggs under her tail
+berried shrimp what do i do
+how long do shrimp carry eggs
+when will the shrimp eggs hatch
+how long till shrimp eggs hatch
+shrimp eggs what now
+[after eggs] how long till they hatch
+[after eggs] when will they hatch
+[after eggs] how long does it take
+[after eggs] what do i do with them
+[after eggs] how long do they take to hatch
+[after eggs] when do they hatch
+how long do fish eggs take to hatch
+when do fish eggs hatch
+how many days for fish eggs to hatch
+[after eggs] what do i do with her
+[after eggs] will she eat
+are snail eggs on the glass bad
+white dots on the glass that wont come off
+hard white spots on the wood
+white eggs on the glass
+are snail eggs harmful
+snail laid eggs everywhere
+i found eggs
+i found eggs in my tank
+there are eggs in the tank
+eggs in the tank what do i do
+whose eggs are these
+what kind of eggs are these
+which fish laid these eggs
+are these fish eggs or snail eggs
+is this eggs
+is it eggs or poop
+tiny clear balls on the glass
+little clear balls on the leaf
+jelly blob on the glass
+clear jelly with dots in it on a leaf
+clump of white balls under a leaf
+a row of eggs on the filter
+sticky eggs on the glass near the filter
+yellow eggs above the water line
+pink egg clutch on the lid
+my mystery snail laid a pink thing above the water
+my corys laid eggs
+corydoras eggs on the glass what now
+my angelfish laid eggs
+angelfish eggs on the heater
+the discus laid eggs on the cone
+my goldfish laid eggs
+goldfish eggs on the plants
+my betta laid eggs without a male
+she dropped eggs and there is no male
+eggs on the bottom without a male
+are the eggs fertilised
+how do i know if the eggs are fertile
+how can i tell if fish eggs are good
+eggs turned white
+the eggs are going white and fluffy
+fungus on the eggs
+fuzzy eggs
+do i take the white eggs out
+methylene blue for eggs
+will the eggs get eaten
+who is eating the eggs
+my fish eat their own eggs
+fish keep eating the eggs
+do fish eat eggs
+should i move the eggs to another tank
+how do i move eggs off the glass
+how do i save the eggs
+can i hatch the eggs in a box
+how do i hatch fish eggs
+how do i look after fish eggs
+do eggs need an air stone
+do eggs need light or dark
+do the parents look after the eggs
+is the father guarding the eggs
+she guards the eggs and attacks everyone
+how long until cory eggs hatch
+cory eggs day 4 nothing yet
+eggs havent hatched after a week
+eggs disappeared overnight
+the eggs are gone did they hatch
+they have eyes now the eggs when do they come out
+shrimp has something green under her tail
+my shrimp has little yellow balls under the belly
+eggs under the shrimp
+my first berried shrimp im so happy what now
+shrimp lost her eggs
+my shrimp dropped her eggs
+shrimp dropped the eggs can i save them
+can a berried shrimp be moved
+can i do a water change with a berried shrimp
+berried
+is berried the same as pregnant
+do amano shrimp eggs hatch in freshwater
+my cichlid wont eat and has a full mouth
+my cichlid has eggs in her mouth
+how long does a cichlid hold the eggs in her mouth
+snail eggs
+snail eggs on the plants
+how do i get rid of snail eggs
+do i scrape off the snail eggs
+are the white dots on my wood nerite eggs
+nerite eggs everywhere how do i get them off
+do nerite eggs hatch
+will the snail eggs hatch
+how long do snail eggs take
+should i let the snail eggs hatch
+[after breed] they laid eggs
+[after breed] there are eggs now
+[after breed] what do i do with the eggs
+[after breed] how long do the eggs take
+[after bubble-nest] there are eggs in it
+[after male-or-female] she laid eggs
+[after pregnant] when will they hatch
+[after eggs] and with snails
+[after eggs] some are white
+[after eggs] will they get eaten
+[after eggs] are they fertile
+[after eggs] should i take them out
+i noticed a patch of little dots on the glass and mum fish wont leave it
+woke up to a hundred eggs on the anubias leaf
+my shrimp mum is fanning something under her belly
+she carries a bunch of little balls under her tail
+what are the tiny white sesame seeds all over my wood
+sesame seed things stuck on the rocks
+eggs
+eggs what now
+fish eggs on the filter
+do i leave the eggs where they are
+do i remove the eggs or leave them
+are these eggs from my corys
+how do you keep eggs from getting mouldy
+how many days till they come out of the eggs
+hatching time
+will these eggs ever hatch without a male
+she ate her eggs
+slimy clump on the glass is that snails
+berried shrimp what now
+my shrimp is berried
+mama shrimp with eggs
+do i leave the berried shrimp in the tank
+hard little white dots stuck on the glass
+hard white dots i cant scrape off
+white dots stuck on rocks and wood from my snail
+tiny white bumps on the glass from the nerite
+little green balls under her belly shrimp
+green eggs under the shrimp
+white dots on the glass are they snail eggs
+hard white dots on the glass from my nerite
+do the white dots on the glass come from snails
+green thing under the tail of my shrimp
+what is the green stuff my shrimp carries
+berried shrimp what do i need to do
+berried cherry shrimp help
+tiny clear balls on the leaf
+found a cluster on the glass
+she is carrying little green eggs under her tail
+theres jelly blobs with dots in the tank
+white dots stuck on the wood that wont come off
+what do i do with the eggs
+the eggs went white
+do i take the eggs out
+the parents eat the eggs every time
+my {shrimp} dropped her eggs
+eggs on the filter inlet
+how long until they hatch
+are those eggs or poo
+my {fish} laid eggs without a male
+keep fungus off the eggs
+pink clump above the waterline
+a {snail} laid eggs everywhere
+eggs disappeared over night
+she keeps the eggs in her mouth and wont eat
+[after breed] and once there are eggs
+[after eggs] will something come out of them
+[after eggs] they are gone this morning
+[after eggs] he ate them all
+[after eggs] the parents eat them every time
+[after eggs] do i have to do something
+[after eggs] they turned white
+[after eggs] do i leave them in there
+{snail} leaves little white dots on the wood and glass
+white specks from the {snail} all over the stones
+hard white dots my {snail} put on the glass
+what are those little pearls on the plant
+i think they laid something
+eggs everywhere and no idea what to do
+she is fanning something under her
+the eggs have got fluffy
+how do i save the eggs from the others
+will anything hatch from that
+there is a sticky patch of dots on the filter
+white caviar on the glass
+snail babies in jelly
+transparent sacks on the leaves, are they eggs
+where did the eggs go
+is it normal that he guards them so fiercely
+her eggs fell off
+the snail glued white dots on everything
+hard white dots on the stones from the snail
+sesame seeds all over the wood
+white dots on my {snail} shell
+[after eggs] they have eaten them
+[after eggs] gone again the next morning
+[after eggs] why do they eat their own eggs
+[after eggs] do i take them out
+[after eggs] what about the light at night
+she has eggs in the mouth and wont eat
+my {fish} has eggs in his mouth, is that why he doesnt eat
+female with a full mouth of eggs not eating
+pink bubbly clump stuck to the lid
+pink blob on the glass over the water
+there is a pink cluster near the top of the tank
+what is the pink lump stuck above the waterline
+weird pink sac on the rim
+something pink that looks like a raspberry stuck to the glass
+pink honeycomb thing under the lid
+my mystery snail left a pink thing on the glass
+a white cluster above the water from my snail
+the apple snail climbed out and left something pink
+there is a rosy lump stuck to the lid
+a pink clump sits on the glass above the water
+what is the pink stuff on the lid
+there is a pink bubblegum looking thing at the top of the tank
+pinkish cluster above the water line
+something pink and bumpy is glued to the rim
+theres a pink grape like thing over the water
+a pink blob under the hood
+my snail left something pink up on the glass
+a pale lump that looks like foam is stuck above the water
+my snail climbed out and left a pink lump
+[running] pink bumps in a row at the top of the glass
+what is this white jelly on the glass, are those eggs
+
+== babies
+# There are baby fish or baby shrimp: will they be eaten, how can they be kept safe. Their food is fry-food.
+[after eggs] will the fish eat the babies
+[after eggs] will they eat the babies
+[after eggs] will my fish eat the babies
+[after eggs] do fish eat baby shrimp
+[after eggs] will the babies survive
+[after eggs] what about the babies
+will my fish eat baby shrimp
+whats eating my baby shrimp
+something is eating my shrimplets
+what is eating the baby shrimp
+do fish eat baby shrimp
+how do i keep baby shrimp alive
+why do i never see baby shrimp
+will baby shrimp survive with fish
+[after babies] will the other fish eat them
+[after babies] will they get eaten
+[after babies] will the fish eat them
+[after babies] do the parents eat them
+[after babies] will she eat them
+[after babies] are they safe in there
+[after babies] do i need to move them
+[after babies] should i separate them
+will my fish eat the babies
+do fish eat their babies
+will the parents eat the babies
+do fish eat their own fry
+i have baby fish
+there are baby fish in my tank
+found baby fish what do i do
+i just found a tiny fish in my tank
+theres a tiny fish i didnt buy
+where did this baby fish come from
+surprise babies
+my guppy had babies
+my molly had babies last night what now
+my platy just gave birth what do i do with the babies
+she had them
+the eggs hatched
+the eggs have hatched now what
+the fry hatched
+my corys hatched
+fry in the tank
+i see little fry swimming around
+theres like 20 babies in there
+one baby survived
+only one fry left out of 30
+the babies are disappearing
+every day there are fewer babies
+baby shrimp vanish
+where are my baby shrimp
+i saw a baby shrimp yesterday and now nothing
+first baby shrimp yay how do i keep them safe
+how do i save the fry
+how do i save the babies
+how do i protect the babies
+how do i keep the fry alive
+raising fry
+raising baby guppies
+looking after baby fish
+care of newborn fish
+do i need to take the fry out
+do i put the babies in a separate tank
+can fry stay with the adults
+can the babies stay in the big tank
+how big before fry are safe with the adults
+how old must the fry be to live with the big ones
+breeding box too small for the fry when do i let them out
+breeding net for the babies good idea
+where do i put the babies
+where do baby fish hide
+do fry need plants to hide in
+what plants help fry survive
+moss for the babies
+hiding places for fry
+will the mother eat her babies
+will mum eat them
+do guppies eat their babies
+do mollies eat their fry
+my guppies are eating the babies
+she ate them all
+he ate all the babies
+who ate the babies
+do {fish} eat fry
+will {fish} eat my fry
+will {fish} eat baby shrimp
+do {snail} eat baby fish
+will the adult shrimp eat the shrimplets
+do shrimp eat their babies
+do shrimp eat baby fish
+can baby shrimp live with a betta
+is anything in here going to eat the babies
+which of my fish will eat the babies
+how many of the babies will survive
+how many fry usually make it
+what are the chances for the fry
+do fry need a heater
+do baby fish need a filter
+water changes with fry how
+how do i change the water with babies in there
+how do i vacuum with fry in the tank
+can fry handle water changes
+do baby shrimp need anything special
+do fry need light at night
+baby snails everywhere are they ok
+newborn
+fry care
+[after birth] what do i do with the babies
+[after birth] where do i put them
+[after birth] will she eat them
+[after birth] do i take the babies out
+[after eggs] they hatched
+[after eggs] they hatched what now
+[after breed] will the babies be safe in here
+[after breed] will the others eat the babies
+[after babies] how many will make it
+[after babies] is a breeding box ok
+[after babies] in the same tank
+[after pregnant] will the others eat them when they are born
+[after fry-food] and are they safe with the big ones
+came home and there are little eyes with tails everywhere, what do i do first
+i counted eleven yesterday and today only four
+do i need to scoop them out or leave them with the big ones
+i dont have a second tank for the little ones
+can they stay with the parents
+where do the little ones hide
+i have fry what now
+fry
+baby guppies
+baby shrimp
+tiny shrimp everywhere how do i keep them alive
+shrimplets with tetras good idea or snack
+is the betta going to eat the shrimplets
+a net box for the little ones needed
+safe place for the babies
+my fry survived the first week when can i let them go
+how do i stop the big fish eating the small ones just born
+are the babies ok with this filter and these fish
+can the fry stay with their parents
+leave the babies with the parents or not
+should the young be kept apart
+separate the babies from the adults
+keep the babies apart from the big ones
+how do i do water changes with babies
+changing water with fry in the tank
+do babies need a night light
+do the little ones need the heater
+do the big ones hurt the babies
+small fry in the tank everywhere
+little ones swimming around
+do the babies stay with the parents
+may the young stay with the adults
+can the little ones stay with mum and dad
+is the light at night ok for the fry
+theres a mini fish swimming about
+omg there are babies
+surprise fry this morning
+saw a tiny {shrimp} today
+do the parents eat their young
+will the babies make it
+how do i protect the little ones
+do i have to separate the fry
+baby {shrimp} keep vanishing
+do {fish} eat baby {shrimp}
+will my {fish} go after the baby {shrimp}
+can the fry stay in the big tank
+ten little dots with eyes at the surface
+only three fry left from thirty
+breeding box needed?
+[after birth] will the others leave them alone
+[after pregnant] do i need to move her before the babies come
+[after mates] and the baby {shrimp}
+[after eggs] what do i do when they hatch
+[after eggs] will the others eat the little ones
+[after babies] how many will survive
+[after babies] can they stay in there
+tiny things with eyes in the moss
+i spotted a baby
+woke up to thirty babies
+are the grown ups a danger to the kids
+will dad eat them
+do i move the little ones to another tank
+a surprise in the filter, baby {shrimp}
+no idea where to put all the fry
+do they need their mum
+the fry hide in the plants, leave them there?
+theyve got babies and i wasnt ready
+last week she carried eggs and today there are no little ones
+the eggs are gone but i see no babies
+where did all the young ones go
+her belly is empty now but where are the babies
+no baby {shrimp} to be seen although she had eggs
+[after babies] are they going to be eaten
+[after babies] do i take them out
+[after babies] and when are they grown up
+where did all the babies go
+the babies are gone
+there were babies last week and now i cant see any
+the eggs are gone and no babies anywhere
+[after fry-food] do the others eat them
+[after fry-food] will they be eaten
+[after fry-food] are they safe with the other fish
+[after fry-food] would the big fish eat them
+[after fry-food] will my other fish eat them
+[after fry-food] do the parents eat them
+[after babies] will my other fish eat them
+[after babies] do the others eat them
+[after babies] are the other fish going to eat them
+{fish} had babies
+my {fish} had babies
+the {fish} have babies
+my {fish} got babies
+our {fish} has babies now
+theres babies from the {fish}
+{fish} had fry
+{fish} gave birth
+one of my {fish} just had babies
+do the babies need the light off at night
+water change with tiny fry in there, how
+can i do a water change while there are fry
+who in my tank would eat the fry
+there is a tiny fish in there that i never bought
+a mini version of my fish turned up
+do i take the mum out before she gives birth
+should she have her own tank for the birth
+are the fry ok with the adults
+do i leave the fry in the big tank
+will the {fish} eat the babies
+do the tetras eat the fry
+will the other fish eat the fry
+are the babies going to be eaten by the {fish}
+would the corys eat the young
+is anyone going to eat the fry
+how do i keep the fry from being eaten
+how can i stop the adults eating the babies
+the big ones keep eating the fry how do i save them
+the babies vanish one by one how do i protect them
+they eat their own babies how can i prevent that
+what can i do so the fry dont get eaten
+my shrimp have eggs all the time but no baby shrimp
+no shrimplets ever even though she carries eggs
+i never find baby shrimp
+where are all the baby shrimp
+shrimp lose the babies, i dont see a single one
+eggs hatch but there are no shrimplets
+the baby shrimp just disappear
+why do no baby shrimp survive
+[after eggs] will the others eat the babies
+[after eggs] do the fish in there eat the fry
+[after eggs] are the fry safe from the {fish}
+they carry eggs all the time but there are never any young
+my shrimp have eggs again and again but no babies show up
+where do all the baby shrimp go
+the eggs are gone but i see no young shrimp
+do baby shrimp hide
+she dropped the eggs weeks ago and i still see no babies
+i never find any shrimplets
+the females have been pregnant for months and still no little ones
+[after eggs] would the tetras eat the fry
+[after eggs] will my other fish leave the young alone
+[after eggs] do the rest go after the little ones
+[after eggs] are the babies safe from the other fish
+[after eggs] would they gobble them up
+
+== fry-food
+# What and how often to feed baby fish.
+[after babies] what do i feed them
+[after babies] what do they eat
+[after babies] how do i feed them
+[after babies] what do i give them
+[after babies] how often do i feed them
+what do i feed fry
+what do i feed baby guppies
+what do baby fish eat
+what do newborn guppies eat
+what do i feed newborn mollies
+what do baby corys eat
+what do i give baby bettas to eat
+what do betta fry eat
+what do baby shrimp eat
+do baby shrimp need special food
+food for shrimplets
+powder food for baby shrimp
+food for fry
+fry food
+baby fish food
+first food for fry
+best food for fry
+what food for tiny fry
+how do i feed fry
+how often do i feed fry
+how often should baby fish eat
+how many times a day do fry eat
+how many times a day do i feed baby guppies
+do fry need food every few hours
+do i have to feed the babies 5 times a day
+can i feed the babies twice a day i work
+do babies eat at night
+when do i start feeding the babies
+when do i start feeding fry after they hatch
+do fry eat on the first day
+do newborns need food right away
+do they live off the yolk sac at first
+yolk sac gone what now
+how much do i feed fry
+how much food for 20 baby fish
+can baby fish eat flakes
+can fry eat normal flakes
+can fry eat crushed flakes
+do i crush the flakes for the babies
+how small do i crush the food
+can fry eat pellets
+is the food too big for the babies
+their mouths are so tiny what fits
+how do i make food small enough for them
+can i feed fry egg yolk
+is boiled egg yolk good for fry
+egg yolk for baby fish how much
+do i need brine shrimp for fry
+baby brine shrimp
+hatching artemia for my fry
+microworms for fry
+vinegar eels for fry
+infusoria
+is infusoria needed for guppy fry
+liquid fry food any good
+do i have to buy special fry food
+special baby food or normal food
+do the babies find food on their own
+do fry eat algae
+can fry live off moss
+is there enough food in the tank for baby shrimp
+the fry arent eating
+baby fish wont eat
+how do i know if the fry are eating
+fry have tiny orange bellies is that good
+how do i feed the fry without the big ones getting it
+the big fish eat all the food before the babies get any
+do i feed the fry separately
+when can fry eat adult food
+when can they eat what the others eat
+until when do they need fry food
+how do i make fry grow faster with food
+what food makes fry grow fast
+who feeds the babies when im at work
+going away for the weekend what about feeding the fry
+feeding babies
+feeding fry
+[after birth] what do the babies eat
+[after birth] what do i feed the babies
+[after eggs] what do i feed them when they hatch
+[after eggs] what do the babies eat
+[after eggs] what will they eat once they hatch
+[after breed] what do i feed the young
+[after babies] and food
+[after babies] do they need special food
+[after babies] can they eat flakes
+[after babies] how many times a day
+[after babies] do they eat the same as the big ones
+[after fry-food] how often
+[after fry-food] how much
+[after fry-food] can i use egg
+[after fry-food] until when
+[after fry-food] what if i dont have that
+the babies are three days old and as big as an eyelash, what fits in their mouth
+i only have normal flakes at home, will that do for the babies
+do the little ones need something special to eat
+what do you give the tiny ones
+baby fish hungry what now
+what do shrimplets live on
+powdered flakes for fry
+ground up flakes for the little ones
+food for baby bettas
+food for baby corys
+feeding the little ones how often
+hard boiled egg for the fry
+newly hatched fry food
+do i feed the little ones at night too
+do they need live food when small
+when do fry start eating
+baby food for guppies
+vinegar eels or microworms for tiny fry
+microworms for baby bettas
+live food for fry
+do i need live food for the babies
+what can such tiny fish eat
+what do such small fish eat
+dust fine food for fry
+crumble the flakes for the little ones
+fry food how often a day
+fry only eat tiny things right
+vinegar eels
+microworms
+food for fry vinegar eels or egg
+what do newborn {fish} eat
+food for fish that are 3 mm long
+do i crush flakes for the babies
+baby fish wont eat normal flakes i think
+how many times a day do the little ones eat
+egg yolk for fry?
+first food
+powder food for babies
+do baby {shrimp} need special food
+tiny mouths, what fits in
+[after babies] and what do they eat
+[after feed-what] and for the tiny ones
+[after eggs] what do they eat once they hatch
+how do i feed something that small
+babies are here, what do i give them to eat
+do they eat right after birth
+can i grind up the pellets
+do the tiny ones need live food
+what do {shrimp} babies eat
+how often do i feed the kids
+egg yolk or powder
+do baby fish drink milk lol
+how much do i feed {fish} fry
+how much do baby {fish} eat
+[after feed-how-often] what about the young ones
+[after feed-how-much] and the small ones
+[after babies] what food for them
+[after babies] can they have flakes
+[after birth] what do i feed the little ones
+[after babies] what should i feed them
+[after babies] what do i feed the babies
+[after babies] and what do i feed them
+[after babies] what do they need to eat
+[after babies] food?
+[after birth] what do i feed them
+[after birth] what do they eat
+[after pregnant] what do i feed them
+do shrimplets need special food
+what do i feed the little shrimp
+how do i feed baby shrimp
+[after eggs] what will the little ones eat
+[after eggs] what do they eat when they hatch
+[after eggs] do i have to feed the babies
+what do you give newborn shrimp
+what do shrimplets eat
+do baby shrimp need powder food
+what do i feed the tiny ones
+[after feed-how-often] and the babies
+[after feed-how-often] what about the little ones
+[after feed-how-often] and how often the fry
+[after feed-how-often] do the young ones get more
+[after feed-what] and the babies
+[after feed-what] and what for the young ones
+
+== sleep
+# Do fish sleep, when and how, are they awake at night. Whether a still one is alive is asleep-or-dead.
+betta sleeping on a leaf is that normal
+my betta sleeps on a leaf
+my betta lies on the plants
+betta resting on a leaf near the top
+why does my betta sit on leaves
+do bettas sleep on leaves
+do fish sleep
+do fish sleep at night
+do fish ever sleep
+does my fish sleep
+does he sleep
+do they sleep
+do they ever sleep
+do fish need sleep
+do bettas sleep
+do goldfish sleep
+do shrimp sleep
+do snails sleep
+does a {snail} sleep
+do {fish} sleep
+how do fish sleep
+how do they sleep with no eyelids
+do fish close their eyes
+do fish sleep with their eyes open
+can fish close their eyes
+where do fish sleep
+where does he sleep
+where do {fish} sleep at night
+when do fish sleep
+what time do fish go to sleep
+how long do fish sleep
+how many hours do fish sleep
+how many hours does a betta sleep
+how long do snails sleep
+can a snail sleep for days
+do fish sleep during the day
+do they nap
+my betta naps a lot
+betta sleeping all afternoon
+is he taking a nap
+is he sleeping
+i think he sleeps on his side is that normal
+my betta sleeps on his side
+my loach sleeps upside down
+my loach lies on its side to sleep
+do loaches sleep on their side
+betta sleeps in a cave
+betta sleeps in his log
+my goldfish sleep near the bottom at night
+fish hover in one spot at night
+fish just float still in the dark
+my fish are all still when i turn the light on in the morning
+in the morning they are all quiet at the bottom
+fish are slow when the light comes on
+they go to the bottom when the light goes off
+they stop moving when the light goes out
+fish sleep position
+sleeping position of a betta
+sleeping fish
+is my betta sleeping too much
+do bettas sleep a lot
+how much sleep does a betta need
+is it bad to wake a fish
+did i wake them up
+i woke him up by accident
+do they get tired
+do fish dream
+do fish sleep in the light
+do fish go to bed when its dark
+are fish awake at night
+are they up at night
+are {fish} active at night
+are {fish} nocturnal
+which of my fish are nocturnal
+are corys night fish
+is my pleco awake at night
+is a pleco nocturnal
+do plecos sleep in the day
+my pleco only comes out at night
+i only see my kuhli loaches in the dark
+what do fish do at night
+what do my fish do all night
+what do shrimp do at night
+do fish sleep together
+do {fish} sleep in a group
+do fish have a day and night rhythm
+does a fish know when its night
+can fish sleep with the filter running
+[after light-night] do they actually sleep
+[after light-night] when do they sleep
+[after light-hours] when do they sleep then
+[after about] do they sleep
+[after about] are they active at night
+[after sleep] how long
+[after sleep] with open eyes
+[after sleep] on the ground
+[after sleep] and shrimp
+[after sleep] every night
+[after asleep-or-dead] so he was just sleeping
+[after asleep-or-dead] do they always sleep like that
+[after habitat] where do they sleep
+i got up for a glass of water and they were all hanging there like statues, is that sleep
+at night he wedges himself between the heater and the glass, is that how he sleeps
+does he take naps in the day
+is it normal that they rest at night
+why do they all lie down when i turn the lamp off
+do they shut down at night
+resting on the leaves at night
+my corys sleep in a pile
+asleep on the sand at night
+how do you know a fish is asleep
+sleep
+bedtime for fish
+do snails rest
+are loaches night animals
+do my fish wake up when the light goes on
+why is he so sleepy in the morning
+does he sleep on the bottom
+do fish go to sleep when its dark
+fish go to sleep when the lamp goes off
+my pleco sleeps all day and is awake at night
+only active at night my pleco
+is it normal that my cory is awake at night
+my kuhlis come out after dark
+does a loach lie on its back when it sleeps
+loach sleeping belly up
+weird sleeping positions
+sleepy fish
+do they rest
+resting at night
+is my pleco only awake at night
+my pleco comes out after dark is he a night fish
+are catfish nocturnal
+are they night active
+sleeps in the cave all day and comes out at night, pleco normal
+where do they go at night
+does he shut his eyes
+do fish ever rest
+he lies on a leaf at night, sleeping?
+do they need a bedtime
+when i turn the light on he looks groggy
+do {fish} sleep in the daytime
+is he napping
+how many hours does a fish sleep
+do {snail} sleep
+what are they doing when its dark
+do {fish} come out at night
+do i wake them when i switch on the light
+[after lies-on-bottom] or is he only asleep
+do they ever stop swimming
+is he dreaming
+how do i know when hes asleep
+he turns pale and sits still when its dark
+lights go out and he drops to the bottom
+when does a {fish} go to bed
+does my fish sleep with his eyes open
+are they awake at night
+he looks half asleep in the morning
+can i use the hoover while they sleep
+does he sleep a lot or is he lazy
+
+== asleep-or-dead
+# The animal does not move: is it alive, asleep or dead. For shrimp also: is this a dead one or an empty shell.
+are the shrimp dead
+shrimp not moving is it dead
+are they dead
+is it dead
+how can i tell if its dead
+is my shrimp dead or moulting
+is my shrimp dead or molting
+how do i know if a shrimp is dead
+is that a dead shrimp
+is my fish dead
+is my fish dead or sleeping
+is he dead or asleep
+is he asleep or dead
+is he alive
+is he still alive
+is she gone
+is he gone
+did he die
+is he dying or sleeping
+i think my betta is dead
+i think hes dead but im not sure
+not sure if my fish is dead
+my fish looks dead
+fish looks dead but moves when i touch it
+looked dead then swam off
+he looked dead this morning and now hes fine
+not moving
+fish is not moving
+fish not moving but breathing
+betta not moving
+betta isnt moving is he dead
+he hasnt moved in hours
+hasnt moved all day
+fish lying on its side not moving
+fish on its side at the bottom is it over
+floating at the top not moving is he dead
+he floats and doesnt react
+doesnt react when i tap
+no reaction when i poke him
+do i poke it to see if its alive
+can i touch him to check if hes alive
+how do i check if a fish is dead
+how can you tell if a fish is dead
+how do i know if my betta is dead
+how do i know if my fish is alive
+what does a dead fish look like
+do dead fish float or sink
+do dead fish sink first
+do dead fish close their gills
+eyes are cloudy and hes stiff is he dead
+gills arent moving
+his gills still move but nothing else
+barely breathing is he dead
+is he playing dead
+do fish play dead
+does my loach play dead
+my kuhli loach looks dead every day
+could he be in a coma
+could it be hibernating
+do fish hibernate
+is my snail dead
+is my snail dead or asleep
+snail hasnt moved in 3 days
+snail not moving
+my snail hasnt moved since yesterday
+snail is closed up is it dead
+snail fell off the glass and just lies there
+snail floating is it dead
+my {snail} is floating
+snail lying upside down is it dead
+how do i know if a snail is dead
+how can i tell if my {snail} is alive
+smell test for a dead snail
+does a dead snail smell
+the snails door is open and its hanging out
+empty snail shell
+snail trap door is shut tight
+found a shrimp lying on its side
+shrimp lying on its back
+shrimp upside down kicking its legs
+my shrimp turned pink is it dead
+orange shrimp on the bottom
+white shrimp body on the gravel
+dead shrimp or just a shell
+is it a shell or a dead shrimp
+is this a molt or a dead shrimp
+see through shrimp on the floor of the tank
+empty shrimp skin
+shrimp skin in the tank
+found a shrimp shell
+theres a clear shrimp shell floating around
+ghost of a shrimp lying there is it a skin
+looks like a dead shrimp but its hollow
+the shell is empty
+do i take the shrimp shell out
+do i leave the molt in the tank
+do shrimp eat their old shell
+did my shrimp moult
+[after moult-trouble] is it dead now
+[after moult-trouble] or is that just the shell
+[after sleep] how do i know hes not dead
+[after sleep] and if he doesnt move at all
+[after sleep] so hes not dead
+[after lies-on-bottom] is he dead
+[after lies-on-bottom] he doesnt move at all now
+[after one-died] how can i be sure its dead
+[after one-died] or is it only asleep
+[after asleep-or-dead] and snails
+[after asleep-or-dead] how can i be sure
+[after asleep-or-dead] he doesnt react
+[after asleep-or-dead] do i take it out
+hes lying behind the wood and doesnt move when i come close, i dont dare to look
+my kid is crying because the fish isnt moving, is it gone
+the snail has been in the same place since tuesday
+one shrimp lies there on its side and the legs still move
+is it a goner
+alive or dead
+dead or alive
+still breathing but wont move
+lifeless on the gravel
+hes just lying there not moving a fin
+floats belly up is he dead
+snail lies on its back
+is the snail alive
+shrimp carcass or shell
+white hollow shrimp on the sand
+transparent shrimp thing on the plants
+i thought it died but it was only the skin
+found an empty shrimp suit
+shrimp is it dead or did it moult
+dead or just moulted
+did it moult or die
+is this my shrimp or its old skin
+shrimp body on the sand is it dead
+white shrimp lying on the ground dead or shell
+no breathing is he dead
+gills dont move anymore
+i cant see him breathing
+i see no breathing
+my loach pretends to be dead
+my loach lies there like dead
+looks dead every time i look
+is my shrimp dead or is it just the moult
+dead shrimp or moult
+moult or dead shrimp
+was it a moult or did it die
+hollow shrimp lying there
+the thing looks like a shrimp but its empty
+hes not moving at all but the colour is fine
+is this thing still alive
+poked him and nothing
+how do i check if hes dead
+lying on his side but the gills move a little
+{snail} hasnt moved for three days
+{snail} smells, dead?
+is that a dead {shrimp} or just its old skin
+see through {shrimp} on the floor not moving
+{snail} is closed up tight
+does a dead fish float
+he looks dead but then he twitched
+completely still since this morning
+my {snail} is hanging out of its shell
+do i wait before i take him out, maybe hes alive
+is he a goner or resting
+not a twitch since breakfast
+{snail} hasnt come out for a week
+cant tell if the {snail} is alive
+shell is empty i think
+there are {shrimp} shells lying about, did they die
+hes lying there and breathes very slightly
+i nudged him, he moved a bit then sank
+is it a corpse or a costume, {shrimp}
+smells rotten and the {snail} doesnt move
+my {shrimp} shed its skin is it dead
+is this an empty shell or a dead {shrimp}
+empty {shrimp} skin on the sand
+found a see through {shrimp}, dead or moulted
+[after lies-on-bottom] are they dead
+[after looks-ill] are they dead
+[after hiding] is he dead or what
+[after gasping] is he dead now
+are my {shrimp} dead
+he doesnt move at all but looks normal
+not moving, colour is still good
+is it dead or is it a shed skin
+empty white shell of a shrimp, dead or moult
+is the snail still alive
+snail hasnt moved for days
+no gill movement
+my loach plays dead
+how do i check if he is alive
+he lies there but his fins move
+eyes are open and he doesnt react
+the snail hasnt moved since yesterday
+my snail has been in the same spot for two days
+he hasnt moved all day and the shell is closed
+my snail isnt moving
+the snail lies on its back and does nothing
+my snail came off the glass and wont move
+he is shut tight in his shell since monday
+the snail fell down and doesnt come out
+the mystery snail does not come out any more
+is my snail dead or just resting
+
+== aggressive
+# Is this kind aggressive or peaceful by nature. A fight in the tank now is fighting.
+do fish nip fins
+are fish fin nippers
+are fish nippy
+will fish nip the others
+do fish bite other fish
+are {fish} aggressive
+are {fish} peaceful
+is a {fish} aggressive
+is a {fish} a peaceful fish
+is he aggressive
+are they aggressive
+are they peaceful
+are these peaceful
+are these nice fish or mean ones
+are {fish} mean
+are {fish} nasty
+are {fish} bullies
+are {fish} friendly
+are {fish} calm
+are {fish} territorial
+do {fish} have a territory
+do {fish} defend their cave
+do {fish} fight
+do {fish} fight each other
+do male {fish} fight
+do males fight over females
+are female bettas aggressive too
+are female bettas less aggressive
+how aggressive is a female betta
+how aggressive are {fish}
+how mean are tiger barbs really
+are tiger barbs as bad as people say
+are {fish} fin nippers
+do {fish} bite
+do {fish} bite people
+can a {fish} bite me
+does a betta bite fingers
+will he bite my finger
+can a pleco hurt me
+are {fish} dangerous to other fish
+are {shrimp} aggressive
+do {shrimp} attack fish
+do shrimp fight
+do snails fight
+are {snail} harmless
+are crabs or crayfish aggressive
+is a goldfish aggressive
+are goldfish bullies
+is a gourami aggressive or calm
+is my gourami a bully by nature
+do angelfish turn nasty when they grow up
+do angelfish get aggressive with age
+do they get more aggressive when they get older
+does breeding make them aggressive
+are they more aggressive when they have eggs
+are cichlids always aggressive
+is there a peaceful cichlid
+which cichlids are not aggressive
+which of my fish is the most aggressive
+which of these is the troublemaker
+which one is likely to cause trouble
+whos the boss in the tank
+do {fish} have a pecking order
+is chasing normal for {fish}
+is it normal for {fish} to chase
+is it in their nature to fight
+why are bettas so aggressive
+why do bettas fight
+why are they called fighting fish
+is it true they fight to the death
+do bettas really kill each other
+what makes a fish aggressive
+what makes them so angry
+temper of a {fish}
+temperament of {fish}
+character of {fish}
+personality of a {fish}
+do {fish} go after small fish
+do {fish} hunt
+is a {fish} a predator
+is a {fish} a community fish
+do they leave others alone
+do they pick on slower fish
+do they nip long fins
+fin nippers which ones
+[planned] im worried {fish} are too aggressive for a community
+[planned] i only want peaceful fish is this one peaceful
+[after about] are they aggressive
+[after about] are they peaceful
+[after about] do they fight
+[after add-these] are they aggressive
+[after add-these] do they bite
+[after add-these] are they peaceful
+[after what-next] are they peaceful
+[after what-next] are those aggressive
+[after mates] are they peaceful enough
+[after male-or-female] do the males fight
+[after male-or-female] are the females calmer
+[after easy-fish] are they aggressive
+[after aggressive] and the females
+[after aggressive] only the males
+[after aggressive] do they grow out of it
+[after flaring] does that mean hes aggressive
+[after adult-size] do they get mean when they are big
+im looking for something gentle for a kids tank, is a {fish} gentle
+people warn me about {fish}, are they that bad
+does he get along with others by nature or is he a loner
+do they have a temper
+nice fish or nasty fish
+calm fish or a fighter
+is this a mean fish
+is a betta always a killer
+how bad is the aggression with cichlids
+do they pick fights
+will he grow nasty
+does the female fight too
+are they known for nipping
+are they bossy
+peaceful fish or not
+is it a gentle fish
+do gouramis turn aggressive
+do they guard a territory
+does it bite
+do {fish} get grumpy with age
+do they turn mean when older
+is there a boss among {fish}
+ranking among {fish}
+do {fish} fight for rank
+do {fish} fight much
+do two of them fight
+is fighting normal for {fish}
+are only the males aggressive
+are males worse than females
+are females nicer
+how angry can a {fish} get
+harmless fish or not
+is he harmless
+pecking order
+do {fish} have a ranking
+do {fish} fight for the top place
+is only the male mean
+are the males the mean ones
+is a {fish} a bully
+do {fish} have a temper
+are {fish} good community fish
+are {fish} dangerous for others
+is he known to be a killer
+peaceful or not, {fish}
+do {fish} nip
+friendly fish?
+is that species known for fighting
+[after about] is it a nice fish
+do {fish} pick fights
+are {fish} known as troublemakers
+is a {fish} dangerous company
+would you call {fish} peaceful
+do {fish} attack others
+gentle giant or killer, {fish}
+nature of the {fish}
+are {fish} calm fish
+
+== happy
+# Is the animal happy, stressed or bored, does it need toys, how can one tell. A clear sign of illness has its own meaning.
+does my betta get bored
+is my betta bored
+toys for my betta
+how do i entertain my betta
+does he get bored
+what can i do to keep him happy
+how do i make my betta happy
+is my fish happy
+is he happy
+is he happy in there
+are they happy
+are my fish happy
+are my shrimp happy
+are my snails happy
+is my betta happy
+is my goldfish happy
+does he like it in there
+does he like his tank
+do my fish like their home
+how do i know if hes happy
+how can i tell if my fish are happy
+how can i tell if my betta is happy
+how do i know if my shrimp are doing well
+signs of a happy betta
+signs of a happy fish
+what does a happy fish look like
+what does a happy betta do
+signs of stress
+signs of stress in fish
+is my fish stressed
+is my betta stressed
+is he stressed
+are they stressed
+is she stressed out
+how do i know if my fish is stressed
+how can i see if a fish is stressed
+what stresses fish
+what stresses a betta out
+what are stress stripes
+stress stripes on my betta
+do horizontal stripes on a female betta mean stress
+how do i calm a stressed fish
+how do i make him less stressed
+how do i destress my fish
+is my betta sad
+he looks sad
+my betta seems depressed
+is my fish depressed
+can fish be sad
+can fish get depressed
+he looks grumpy
+is he bored
+is she bored
+are they bored
+can fish get bored
+do goldfish get bored
+does a fish get bored in a small tank
+isnt it boring for them in there
+bored fish
+boredom
+does he need toys
+do bettas need toys
+do bettas like toys
+do fish play
+do fish like to play
+do fish play with toys
+what toys can i give a betta
+what can i give him to play with
+ping pong ball for a betta
+floating ball for betta toy
+can i play with my fish
+how do i play with my betta
+how do you keep a betta entertained
+how do i keep my goldfish busy
+things to do with a betta
+is a mirror a good toy for a betta
+should i give him a mirror to play with
+how do i give my fish a good life
+how do i make my fish happy
+how do i make the shrimp happier
+what makes fish happy
+what would make him happier
+i want him to have a nice life
+am i a good fish owner
+does he miss the ocean lol
+does he feel trapped
+do they like being watched
+he follows my finger is he playing
+betta follows my finger
+[after company] is he unhappy alone
+[after company] so hes happy alone
+[after tank-big-enough] is he happy in it
+[after habitat] will he be happier with that
+[after habitat] is he bored without it
+[after pacing-glass] is he bored
+[after pacing-glass] is that stress
+[after pacing-glass] is he unhappy
+[after flaring] is he stressed
+[after flaring] is he angry or happy
+[after bubble-nest] does that mean hes happy
+[after bubble-nest] is he happy then
+[after hiding] is he unhappy
+[after sleep] is he depressed
+[after about] how do i keep him happy
+[after happy] and toys
+[after happy] how can i tell
+[after happy] what kind of toys
+[after happy] is a mirror ok
+i feel guilty when i look at him in there all by himself doing laps, is he content
+how would i even notice if he was unhappy
+does a fish know its happy lol
+is he ok or stressed
+is he enjoying it
+content or stressed
+are they relaxed
+do i have happy fish
+how do i cheer up my betta
+cheer him up
+something fun for my betta
+enrichment for bettas
+what games do bettas like
+entertainment for a goldfish
+can i train him so he isnt bored
+what do stressed shrimp look like
+is he having a good life
+does he need more to do
+is my snail ok in there or bored
+does he like his home
+does he like it here
+does he feel good in this tank
+do they feel good
+does he feel at home by now
+is he comfortable
+are the shrimp comfortable
+how can you see stress in a fish
+what does stress look like in a betta
+stressed fish how do i relax him
+relax a stressed fish
+how do i take the stress away from him
+stressed out betta
+what keeps shrimp happy
+make shrimp happy
+does she have fun
+fun for fish
+play with him
+does he like his new home or is he stressed
+is he happy with his tank
+are they happy with the tank
+do fish enjoy being watched
+how do i see that a fish is stressed
+how do i know my shrimp are happy
+what do happy shrimp do
+happy shrimp
+is my fish enjoying life
+hows his mood
+does he like me
+signs of a content fish
+is he having a good time
+what does a stressed fish look like
+is he depressed
+does he need something to do
+hes just hanging around, boredom?
+can i give him a toy
+is a ping pong ball fun for him
+does he like watching tv
+how do i make him happier
+can a fish be sad
+do fish enjoy anything
+what do i look for if i want to know hes well
+does he hate it in there
+[after hiding] or is he only stressed
+[after about] how do i see that hes doing well
+[after happy] and how do i change that
+[after about] how do i make them feel good
+[after habitat] is he happy without that
+how do i tell if hes ok with his life
+does he feel good
+is he in a good mood
+he has a boring life in there, no?
+can i play with him
+what do i do so that he isnt bored
+are they having fun
+i want him to have a good life
+does he enjoy the plants
+is my fish stressed out
+do they feel safe
+how would i notice that he suffers
+does he need a hobby lol
+does he know who feeds him
+is he bored or lazy
+are they content
+does he need company from me
+do they like it in there
+are my goldfish happy in this tank
+is she ok in there on her own or sad
+he seems so unhappy
+my fish looks depressed
+he looks really down
+is he miserable
+she looks sad
+they look bored and sad
+my {fish} looks unhappy
+is this a nice home for him
+do my fish feel good
+would you be happy in there if you were him
+is he suffering in that tank
+is it cruel to keep him in there
+does he feel at home
+do they feel comfortable
+he just looks sad all the time
+i feel sorry for him, is he ok in there
+is it mean to keep them like this
+does she enjoy living there
+is he content
+do you think my fish like living here
+does my goldfish like it in there
+is he enjoying himself in there
+do my fish enjoy it in there
+he seems so down lately
+he looks so gloomy
+he looks miserable
+i think my fish is unhappy
+he seems bored
+does he look sad to you
+is she content in this tank
+do they feel good in there
+is this a nice life for him
+is this a good home for him
+do they have a good life in my tank
+hes not himself, more sad than sick
+my betta looks depressed
+is it cruel to keep him like this
+do you think shes happy with me
+he just looks unhappy
+
+== more-colour
+# How to bring out better colours. Colour that is fading is lost-colour.
+how do i get his colours brighter
+how to make my {fish} more colourful
+food to bring out colour
+how can i get my shrimp redder
+how do i get better colours
+how do i get better colour in my fish
+how do i bring out their colours
+bring out the colour
+make the colours pop
+how do i make the colours pop
+how to get brighter fish
+brighter colours
+better colours
+more colour please
+more red in my shrimp
+how do i make my cherry shrimp more red
+how do i get deep red shrimp
+how can i make my shrimp darker
+my shrimp are more orange than red how do i improve that
+my shrimp arent as red as in the pictures
+the fish in the shop were much brighter than mine
+they looked better in the shop
+the colours are not as nice as on the photos
+my neons could be brighter
+i want my neons to glow
+how do i get my neons to shine
+how do i get my betta to look more blue
+how do i get my betta more vibrant
+how do i make him more vibrant
+how do i enhance his colours
+colour enhancing food
+does colour enhancing food work
+do colour flakes work
+does colour food work or is it marketing
+is colour food worth buying
+is there food that makes fish more colourful
+what food makes fish redder
+what do i feed for better colour
+what to feed goldfish to keep them orange
+which food brings out the blue
+does paprika make fish red
+does astaxanthin help colour
+does spirulina bring out the colour
+does live food make them more colourful
+does dark sand make fish more colourful
+does black substrate bring out colours
+dark background for better colour yes or no
+does the background change their colour
+does the light change how colourful they look
+which light makes fish colours look good
+light that makes the red pop on fish
+what colour light for a red betta
+red fish look dull under my light
+my fish look dull
+fish look a bit dull what can i do
+colours are a bit boring
+his colour is ok but could be better
+my rainbowfish have no colour yet
+when will my rainbowfish get their colours
+when do they get their colour
+when do young {fish} colour up
+at what age do {fish} get their full colour
+do they get more colourful when they get older
+will he get more colour when he grows
+will his colours get stronger
+will the shrimp get redder with age
+why are my female shrimp redder than the males
+do males have more colour
+do males get more colourful when there are females
+will more females make the males more colourful
+do {fish} show better colours in a group
+does warm water make them brighter
+does soft water give better colours
+does water quality affect colour
+does tannin water make fish more colourful
+do almond leaves help with colour
+do minerals make shrimp shells brighter
+do i cull the pale shrimp to get better colour
+how do breeders get such colours
+how do i get show quality colours
+how do i keep his colours bright
+how do i keep the red
+how do i keep them bright
+colour
+colour tips
+how to improve colouration
+colour up
+[after about] how do i get the best colour
+[after feed-what] which food is good for colour
+[after feed-what] is there one for more colour
+[after substrate-which] does black sand make them brighter
+[after light-enough] and for the fish colours
+[after male-or-female] how do i get the males brighter
+[after breed] how do i get redder babies
+[after lost-colour] how do i get it brighter again with food
+[after happy] would he get brighter
+[after more-colour] with food
+[after more-colour] does light matter
+[after more-colour] how long does that take
+[after more-colour] and for shrimp
+in the shop under those lamps they looked like jewels and at home they are just nice
+im after that deep red you see on instagram
+what can i do so my guppies look more colourful
+brighter orange goldfish how
+get the blue on my neons to stand out
+stronger colours
+more intense colour
+better red
+colouring food for fish
+do carrots or paprika do anything for the colour
+do fish colour up over time
+the young ones are grey when do they get colour
+are my fish not colourful enough because of the food
+which bottom colour makes red shrimp look redder
+colour booster
+how to make my bettas colour deeper
+vivid colours
+my rainbowfish are still grey when does the colour come
+young rainbowfish still plain silver
+do young fish get their colour later
+colour comes with age or not
+they shine more in the shop than here
+shop fish look brighter why
+do shrimp get redder when they are older
+darker red shrimp how
+better colours for guppies
+best colours
+rainbowfish without colour how long until they get it
+when does the colour come
+shining more in the shop
+make my fish pop
+theyre healthy but a bit bland
+colour food worth it?
+how do breeders get them so red
+want deeper reds on my {shrimp}
+does the light bring out colours
+fish looked brighter in the shop
+does dark sand make them more colourful
+something to intensify the blue
+how do i get the neon to glow
+what makes colours stronger
+dull looking tank, how do i get more shine
+mine look washed out next to the ones on youtube
+how do i make the colours shine
+my reds arent very red
+colour boosting food
+want them to glow
+does a black floor help the colours
+brighter {shrimp} please
+when do young fish get their colours
+do carrots or paprika make them redder
+
+== flaring
+# A betta spreads its gills or fights its reflection.
+betta attacks his reflection
+betta keeps flaring
+betta flares at himself
+fish is fighting its reflection
+betta fights the glass
+betta sees his reflection
+flaring
+why does he flare
+why is my betta flaring
+why does my betta flare all the time
+betta flaring at nothing
+betta flares at me
+he flares at me when i come near
+he flares his gills at my finger
+flares at the heater
+flares at the snail
+flares at the filter
+flares at the plants
+flares at the camera
+flares at my phone
+flares at the wall
+he puffs up his gills
+puffs himself up
+he puffs up his beard
+the beard under his head comes out
+he spreads his gills
+gills spread like a lion mane
+his gills are sticking out and his fins are wide
+opens his gills wide and dances
+why does he open his gills like that
+he looks like a dragon when he does that with his gills
+is flaring bad
+is flaring bad for a betta
+is flaring good exercise
+is flaring good for him
+is it ok if he flares
+is it normal for bettas to flare
+does flaring stress a betta
+does flaring hurt him
+how often should a betta flare
+how long should i let my betta flare
+how many minutes of flaring a day
+how do i make my betta flare
+how do i get my betta to flare
+my betta never flares
+my betta wont flare is something wrong
+betta stopped flaring
+do female bettas flare
+my female betta flares
+flaring at the other betta through the divider
+two bettas next to each other flaring all day
+do i need to block the view between two bettas
+mirror for a betta
+can i show my betta a mirror
+mirror training for bettas
+is a mirror bad for a betta
+how long can i leave the mirror in front of him
+does he think its another fish
+he thinks his reflection is another betta
+he sees himself in the glass
+he sees himself in the glass and goes mad
+he fights himself
+he fights his mirror image
+attacks his own reflection all day
+he attacks the glass
+he charges at the glass
+swims at the glass with his gills out
+keeps attacking the side of the tank
+how do i stop my betta from flaring
+how do i stop him seeing his reflection
+how do i stop the reflection in the tank
+how do i get rid of the reflection
+reflection in the tank at night
+reflective background makes him crazy
+the black background mirrors him
+he sees himself when the room is dark
+gourami fights his reflection
+my cichlid attacks its reflection
+goldfish staring at its reflection
+do fish recognise themselves in a mirror
+does the reflection stress him
+is my betta angry
+he looks angry with his gills out
+[after happy] he flares a lot
+[after happy] can i use a mirror
+[after happy] is flaring good
+[after aggressive] why does he flare
+[after aggressive] he puffs up all the time
+[after pacing-glass] he flares at the glass too
+[after pacing-glass] could it be his reflection
+[after pacing-glass] does he see himself
+[after torn-fins] did he do it fighting his reflection
+[after flaring] is it bad for him
+[after flaring] how do i stop it
+[after flaring] all day long
+[after flaring] how long is ok
+[after flaring] at a mirror
+[after male-or-female] she flares too
+he turns into a little umbrella with his gills whenever i walk by
+every evening when the room gets dark he goes for the front glass with his gills open
+his face gets this collar and he shakes
+gills out like a collar
+puffing up at the glass
+puffing up his gills
+displays at his own reflection
+sees another betta in the glass
+attacks the mirror
+boxing his reflection
+he wants to fight my finger
+he shows off with his gills open
+is it ok to use a mirror five minutes a day
+stop flaring
+my two bettas see each other and puff up
+should the neighbours betta see him
+reflects himself in the side glass and freaks out
+mirror for five minutes a day good or bad
+is a mirror harmful for bettas
+is a mirror stressful for a betta
+does he believe there is another fish
+he thinks another male is in there but its his reflection
+his reflection upsets him
+the reflection drives him mad
+puffed up all day
+puffs up all the time
+puffed up gills
+his gill covers stand out
+can i stop him flaring
+too much flaring
+he shows off with his gills to the mirror
+shows his gills to me
+gills spread wide when he sees me
+gills open wide like a frill
+he puffs up at the mirror
+he goes all big when he sees his reflection
+spreads his gills like a lizard
+he gets angry at my finger
+black beard comes out
+is it ok to show him a mirror
+he poses all day
+fights with himself in the glass
+does flaring stress him out
+he opens his gill covers at the {snail}
+he has a beard when hes angry
+he hates his reflection
+he spreads everything when i come near
+fights his mirror image
+can i train him with a mirror
+gills stick out sideways when he sees the other one
+does it hurt him to puff up all the time
+he displays all day long
+
+== bubble-nest
+# A nest of bubbles that a betta or gourami made. Other bubbles are tiny-bubbles.
+my betta is making bubbles
+bettas bubbles on the surface what is it
+why is my betta blowing bubbles
+foam at the top of my betta tank
+bubbles at the top of the betta tank
+bubble nest
+bubblenest
+what is a bubble nest
+whats a bubble nest for
+why do bettas make bubble nests
+why does he make a bubble nest
+why is he making a nest
+my betta built a nest
+he built a bubble nest what does it mean
+he made a bubble nest is he happy
+does a bubble nest mean hes happy
+does a bubble nest mean he wants a female
+does he want a girlfriend with that nest
+is a bubble nest a good sign
+is a bubble nest good or bad
+bubble nest good sign or not
+my betta made bubbles
+betta blows bubbles at the surface
+betta blows bubbles in the corner
+he spits bubbles
+he spits little bubbles at the top
+he keeps blowing bubbles
+clump of bubbles in the corner of the bettas tank
+foam in the corner of the tank with the betta
+bubbles under the floating leaf in my betta tank
+foamy bubbles under the lid betta did it
+little raft of bubbles floating
+white foam patch next to the filter and only a betta in there
+pile of bubbles my betta sits under
+he sits under his bubbles and guards them
+he guards his bubble nest
+he gets angry when i touch the nest
+gourami made a bubble nest
+my gourami is making foam
+my gourami is building something at the surface
+honey gourami bubble nest what now
+do gouramis make bubble nests
+do female bettas make bubble nests
+my female betta made a bubble nest
+do all bettas make bubble nests
+my betta never makes a bubble nest
+my betta doesnt make bubble nests is he sick
+why doesnt my betta make a nest
+he used to make nests and stopped
+he stopped making bubble nests
+no bubble nest since i moved him
+how often do bettas make bubble nests
+how long does a bubble nest last
+how big is a bubble nest
+how do i get my betta to make a bubble nest
+does he need floating plants for a nest
+does the filter break his nest
+the filter destroys his bubble nest
+i destroyed the bubble nest in the water change
+water change wrecked the nest is he upset
+can i do a water change with a bubble nest
+do i leave the bubble nest alone
+should i remove the bubble nest
+do i clean the bubble nest away
+can i break the bubble nest
+do i need to protect the nest
+do i have to do something about the bubble nest
+is it dirty foam or a bubble nest
+is it a bubble nest or protein foam
+how do i know its a bubble nest
+what does a bubble nest look like
+are there eggs in the bubble nest
+is he going to have babies the nest is huge
+there is a nest but no female
+he builds a nest although he is alone
+single betta made a nest
+does he do that when hes stressed
+bettas nest
+nest in the tank
+he makes a nest every week
+he made a nest on the first day
+nest of foam between the plants
+[after happy] he made bubbles
+[after happy] he made a bubble nest
+[after happy] theres foam at the top he made it
+[after male-or-female] he makes bubble nests
+[after male-or-female] she made a bubble nest
+[after breed] he already built a nest
+[after flaring] and he makes foam at the top
+[after tiny-bubbles] my betta makes them
+[after tiny-bubbles] the betta spits them out
+[after water-change] what about his bubble nest
+[after bubble-nest] do i leave it
+[after bubble-nest] is that good
+[after bubble-nest] should i take it out
+[after bubble-nest] the filter keeps breaking it
+[after bubble-nest] he does it every day
+i came home and there was a patch of froth in the corner and he sits right below it
+is that spit on the surface from my betta
+what is the foam he makes
+he makes foam
+my betta foams
+froth on the surface betta
+betta froth
+bubbles stuck together at the top in the betta tank
+is he building something up there
+builds nests
+he builds a nest under the leaf
+betta made nest should i be happy
+is it good news when he makes bubbles
+he blows them again and again every morning
+does the nest need calm water
+nest gone after cleaning
+my boy made his first nest
+gourami blowing bubbles
+bubble nest but no female in the tank
+nest without a female
+he is alone and builds a nest
+he lives alone why does he build a nest
+bubbles in the corner from the betta
+betta bubble corner
+foam nest
+foam nest of a gourami
+bubble thing on the surface from the betta
+why does he need that nest
+little pile of bubbles in the corner
+foam under the lid and he guards it
+theres spit bubbles at the top
+bubbles stuck together near the heater, he made them
+is he building something
+does foam at the top mean he wants a girlfriend
+he keeps spitting bubbles
+raft of bubbles
+can i break the foam nest when i clean
+my gourami makes foam
+he destroyed his nest
+no nest, is he unhappy
+a floating raft of foam appeared overnight
+why does he blow bubbles
+is he making a nest
+he looks after his bubbles
+white foam under the floating plant
+nest but no girl
+should i leave the bubbles when i change water
+bubbly patch at the corner of the lid
+
+== digging
+# Fish dig in the sand, move the gravel or uproot things.
+my fish dig up everything
+my cichlids dig up everything
+fish keep digging up the plants
+fish digging in the sand
+why does my fish dig
+fish is moving all the sand
+my goldfish dig in the gravel
+fish keep uprooting my plants
+why do my fish dig
+why does he dig
+digging
+he keeps digging
+he digs all day
+he digs holes
+my fish digs holes in the sand
+holes in the sand every morning
+pits in the sand
+theres a crater in the sand every morning
+big hole in the gravel
+who digs the holes in my sand
+which fish digs
+which of my fish are diggers
+do {fish} dig
+do cichlids dig
+do corys dig
+do corydoras dig in the sand
+do loaches dig
+do goldfish dig
+do {snail} dig
+do {snail} bury themselves
+my snail buried itself
+my snail digs under the sand
+my loach buries itself
+my loaches disappear in the sand
+my kuhli loaches live under the gravel
+fish buried itself in the sand
+betta digging in the gravel
+my goldfish takes stones in his mouth
+goldfish spits gravel
+he picks up stones and spits them out
+fish chews the sand
+fish eats sand
+why does my fish eat sand
+is my fish eating the gravel
+cichlid carrying sand in its mouth
+eating sand and blowing it out of the gills
+corys stick their nose in the sand
+corys nose deep in the gravel is that normal
+is it normal that they dig
+is digging normal
+is digging a bad sign
+is digging a sign of breeding
+are they digging a nest
+does he dig because he wants to breed
+the cichlids move the sand from one side to the other
+they pile up the sand in one corner
+they built a mountain of sand
+my sand is all on one side
+the sand is never flat
+the gravel is all moved around in the morning
+glass is bare in one corner because they dig
+they dig down to the glass
+they are rearranging the tank
+my fish redecorates the tank
+my fish moves the stones
+fish pushes the stones around
+he moves things around in there
+he dug out all my plants
+they dig up every plant i put in
+my geophagus digs up plants
+my cichlid uproots everything i plant
+goldfish pulls the plants out while digging
+how do i stop my fish digging
+how do i stop them digging
+how do i stop my cichlid from moving the sand
+how do i keep plants in with fish that dig
+how do i protect the roots from diggers
+stones round the plants against digging
+can rocks fall over if they dig under them
+they dig under the rocks will it collapse
+digging under the wood
+rocks tipped over because of digging
+rock on the bare glass because cichlids dig
+is my sand deep enough for digging
+do they need sand to dig
+will digging hurt their mouth
+can sharp gravel hurt fish that dig
+digging makes the water cloudy
+the water is dusty because they dig
+they stir up the sand all day
+my plecos digs a cave under the wood
+[after habitat] do they dig
+[after habitat] they dig up everything
+[after about] do they dig
+[after add-these] will they dig up my plants
+[after plants-float-up] the fish dig them out
+[after plants-float-up] its the corys that dig
+[after substrate-which] mine dig a lot
+[after substrate-which] he digs is that ok with sand
+[after digging] how do i stop it
+[after digging] is it normal
+[after digging] will the rocks fall
+[after digging] only at night
+[after eggs] is that why they dig
+[after breed] is that why they dig
+i flatten the sand every sunday and by monday there are craters again
+the plants i put in on friday were floating on saturday because someone keeps digging
+who is making all these holes
+little volcanoes in the sand
+trenches in the sand
+he shovels sand
+shovelling sand with his mouth
+takes a mouthful of sand and spits it out
+throws gravel around
+snout in the sand all day
+burrowing
+my fish burrows
+burrowed into the sand
+moved the gravel into a pile
+landscaping cichlid
+always moving my stones
+does a loach dig itself in
+my fish sifts sand
+sifting sand
+is he digging a nest for eggs
+is he digging because of breeding or for fun
+sucks in sand and lets it out through the gills
+sand comes out of his gills when he eats
+he redecorates everything
+rearranges the whole tank every night
+moves everything around
+diggers
+sand digger
+turning over the gravel
+my cichlid digs like a dog
+how do i stop them digging up the sand
+sand falls out of his gills
+he sucks up sand and it comes out of the gills
+decorates the tank himself every night
+moves the decoration around at night
+craters in the sand every morning
+who keeps moving the gravel
+he takes sand in his mouth and spits it out
+rearranging the furniture all day
+he pulls up everything i plant
+holes in the sand everywhere
+like a little bulldozer
+my {fish} buries himself
+sand all over the plants because of the {fish}
+he spits gravel
+everything i build he tears down
+my {fish} is a landscaper
+sand flies everywhere at night
+he spits sand on the plants
+mounds and holes everywhere
+someone is digging under my stones
+why does he chew the sand
+how do i keep him from digging up the plants
+he keeps burying the thermometer
+he eats the sand
+sand goes in the mouth and out of the gills
+they shovel the sand around all day
+my {fish} redecorates the tank
+all the gravel is on one side now, it was the fish
+does rough gravel hurt diggers
+why does he dig holes
+he digs up my plants
+is it breeding when they dig
+
+== new-fish-hides
+# A fish bought a few days ago hides or does not eat yet. An old one that hides is hiding.
+got him yesterday and he just hides
+new {fish} wont come out
+i bought fish today and they are all hiding
+new fish not eating is that normal
+new fish hiding
+new fish hides
+my new fish is hiding
+my new betta hides all the time
+my new betta is hiding behind the filter
+got a betta yesterday and he hides
+got a betta last week and now he just sits at the bottom
+just brought him home and he hides
+brought them home today and they sit in a corner
+got them 2 days ago and they dont come out
+bought 6 neons this morning they are all in one corner
+i put the new fish in an hour ago and it is hiding behind the wood
+added new fish and cant see them
+new corys hide under the wood since saturday
+new pleco i havent seen him since i bought him
+new shrimp all hiding
+got new shrimp and i cant find any of them
+put 10 shrimp in yesterday and i only see 2
+new shrimp are hiding since i got them
+new snail wont come out of its shell
+new snail hasnt moved since i got it yesterday
+bought a snail today and it stays shut
+new fish wont eat
+my new betta wont eat
+new betta not eating
+got him two days ago and he hasnt eaten
+havent seen the new ones eat yet
+new discus wont eat
+new angelfish ignores food
+my new goldfish doesnt want food
+bought him on friday he still wont eat
+new fish not eating how long is that normal
+how long before a new fish eats
+how long can a new fish go without eating
+when will he start eating hes new
+when do new fish start to eat
+do i feed new fish on the first day
+should i feed him on the first day
+do i feed them right after they come home
+new fish is scared
+new fish is shy
+hes new and really shy
+hes only been here a day
+its his first day and he is just sitting there
+first night in the new tank and he wont move much
+new fish just stays in one spot
+new fish sits at the bottom
+new fish hanging in the corner at the top
+new fish seems stressed
+new fish not settling in
+new fish settling in
+settling in time
+how long does it take a fish to settle in
+how long do new fish need to settle
+how long until they get used to the tank
+how long will he hide
+how long do new fish hide
+when will my new fish come out
+when will he feel at home
+is it normal for new fish to hide
+is it normal that new fish dont eat
+is he just getting used to it
+is he just shy because hes new
+does he need time
+do i leave him alone for now
+how can i help a new fish feel at home
+how do i help him settle
+what can i do to make the new fish less scared
+should i leave the light off for new fish
+lights off the first day
+moved him to a bigger tank and now he hides
+since he moved to the new tank he hides
+moved to the new aquarium yesterday they are all at the bottom
+i upgraded his tank and he seems scared of it
+fresh from the shop and he hides
+got it from the shop today and it doesnt move much
+adopted a betta and he is scared
+he came in the post yesterday and hides
+[after introduce] now he hides
+[after introduce] they are all hiding
+[after introduce] how long till they come out
+[after introduce] do i feed them today
+[after introduce] when do i feed them
+[after introduce] he wont eat
+[after add-at-once] the first ones just hide
+[after quarantine] he hides in there all day
+[after not-eating] i only got him yesterday
+[after not-eating] hes new
+[after hiding] i just bought him
+[after hiding] hes only been here two days
+[after hiding] hes new
+[after new-fish-hides] how long
+[after new-fish-hides] and if he doesnt eat
+[after new-fish-hides] its been three days
+[after new-fish-hides] what can i do
+[after new-fish-hides] should i worry
+we picked him up on saturday, the kids are disappointed because he only sits behind the plant
+paid 30 euros for two gouramis and all i see is the wood they hide under
+hes new here and doesnt touch his food yet
+the new boy wont come out
+first week and still hiding
+day two and he hides
+not eating since we brought him home on sunday
+bought yesterday not eating today
+doesnt eat since the pet shop
+new home shy fish
+theyve only been in since this morning
+only just moved in and scared
+how long is the adjustment period
+time to adjust for a new fish
+new shrimp dont show themselves
+just got him is hiding normal
+i got a new fish and it hides
+is my new one just shy
+the ones i added on friday stay in the corner
+do i leave the new one alone for a while
+leave a new fish in peace for how long
+should i just give the new fish time
+does a new fish need time
+we bought him on saturday and he only sits behind the plant
+we got her this weekend and we never see her
+the new fish i bought sits behind the filter
+only bought him yesterday and he looks scared
+we picked up new neons and they all hide
+since we brought him home he hides
+hides since we got him last week
+new arrival hiding
+does the new fish need time
+give him time or do something hes new
+leave the new fish alone or feed him
+do i leave the new fish alone the first days
+got him on saturday and he sits behind a plant all day
+got him yesterday and i havent seen him since
+bought on saturday, still wont eat
+how long until a new fish settles
+hes shy, only arrived last night
+first day and he lies behind the filter
+new arrivals look scared
+i put them in this morning and they are pale
+just moved in and wont touch the food
+the shop fish hides since i got it
+[after introduce] now he just hides
+[after introduce] they wont come out
+day two and still no sign of them
+shy little guys, arrived this morning
+is it normal that new fish hide
+she has been in her new home for three hours and lies there
+they dont eat yet, came home yesterday
+since i brought him home he hangs behind the heater
+how long do they need to get used to it
+first night in the tank and hes gone pale
+does he need time to settle
+just let him settle in?
+he came home today and doesnt want food
+picked him up yesterday, all he does is sit behind the wood
+do i give him time or do something
+new one is always behind the filter
+since saturday the new {fish} hasnt come out
+the kids want to see the new fish but it wont show
+is it normal that new fish dont eat at first
+
+== noise-scares
+# Do noise, music, tapping on the glass or people walking past upset fish.
+does loud music bother fish
+can fish hear me
+is the tv too loud for them
+is it bad to tap on the glass
+do fish like music
+do my fish like music
+what music do fish like
+can i play music next to the tank
+is loud music bad for them
+is bass bad for fish
+subwoofer next to the fish tank
+speakers next to the aquarium
+can the tank stand next to a speaker
+my son plays drums in the same room
+i practise the guitar next to the tank
+piano next to the fish tank
+tv next to the tank
+is the tv next to the aquarium a problem
+does the television bother them
+does the tv light bother the fish
+does noise bother fish
+does noise stress fish
+does noise disturb a betta
+do shrimp mind noise
+do snails mind noise
+are fish sensitive to noise
+are they scared of loud noises
+do vibrations hurt fish
+do vibrations bother fish
+vibrations from the washing machine
+washing machine next to the tank
+tank on top of the fridge vibrates does it bother them
+drilling in the wall next to the tank
+builders next door drilling all day fish stressed
+hoover near the tank scares them
+vacuum cleaner scares my fish
+fish jump when the door slams
+they dart off when i slam the door
+door bangs next to the tank
+he flinches when i sneeze
+fireworks tonight will my fish be scared
+new years eve fireworks and fish
+does thunder scare fish
+do parties stress fish
+having a party on saturday do the fish mind
+is a busy room bad for fish
+kids run past the tank all day
+lots of people walk past the tank
+tank in a hallway with people walking by
+does it stress them when people walk past
+do footsteps scare them
+heavy footsteps near the tank
+the kids tap on the glass
+my toddler bangs on the tank
+my nephew keeps knocking on the glass
+people knock on the glass
+why shouldnt you tap on the glass
+does tapping on the glass hurt them
+can tapping the glass kill a fish
+does knocking on the tank scare fish
+is knocking on the glass bad
+is it ok to tap to call him for food
+can i tap the glass to see if he reacts
+do i have to be quiet around the tank
+does the dog barking scare the fish
+barking dog next to the tank
+baby screaming next to the tank do fish care
+is a kids room too loud for a fish
+is an office too noisy for fish
+is a gaming room ok for fish with the noise
+does shouting bother fish
+screaming kids and fish
+do they get used to noise
+will they get used to the noise
+does the filter noise bother the fish
+is the noise of the filter bad for the fish
+does the air pump noise annoy them
+noise
+loud noises
+tapping glass
+[planned] is it too loud for fish in my living room
+[planned] the tank will be next to the tv is that ok
+[after place] theres a tv next to it
+[after place] its a noisy room
+[after place] next to the stereo
+[after place] kids run around there
+[after happy] does noise stress them
+[after happy] is the music too loud for him
+[after hiding] could it be the noise
+[after hiding] we have the tv on a lot
+[after hiding] is it the kids knocking on the glass
+[after filter-noise] does it bother the fish
+[after filter-noise] do the fish mind
+[after stand] its next to the washing machine
+[after noise-scares] and music
+[after noise-scares] what about bass
+[after noise-scares] do they get used to it
+[after noise-scares] and tapping on the glass
+my boyfriend games with the volume up two metres from the tank
+theyre resurfacing the road outside and everything shakes
+we have a toddler who thinks the glass is a drum
+does my piano practice annoy them
+do my fish mind me singing
+do they mind the hoover
+do they care about sound
+too much noise for the fish
+the room is loud
+traffic noise and fish
+vibration from the bass
+door slamming
+loud tv
+knocking on the glass
+bang on the glass
+children banging on the aquarium
+people tapping the tank in our waiting room
+fish tank in a noisy classroom
+fish tank next to the dishwasher
+quiet room or living room for fish nerves
+do fish get frightened when someone walks by
+speaker next to the tank
+music box on the same shelf as the tank
+stereo beside the aquarium
+tank beside the speakers too loud
+tapping
+tap on the glass
+tapping on the tank
+tapping the glass ok or not
+is tapping bad
+kids tapping on the glass bad for the fish
+kids hitting the glass
+someone keeps hitting the tank
+road works outside does it scare the fish
+construction noise
+building works next door and the fish
+house shakes when trains go by
+train line next to the house vibrations
+do fish mind if children run around
+speaker beside the tank do they mind
+is a loud busy living room bad for them
+tap on the glass at feeding time ok
+can i knock on the glass when i feed them
+ground shakes from the road works do they notice
+the floor shakes when people walk past
+children running past the tank all day do the fish care
+drill next door
+does the washing machine bother them
+people keep knocking on the glass
+new years eve fireworks
+i dropped something and they all shot off
+can i play music near the tank
+tank next to the speakers
+vacuum cleaner makes them panic
+builders in the house for two weeks
+do they hear me shouting
+party tonight in that room
+they jump when i walk past
+drum kit in the same room, problem?
+hoovering next to the tank
+teenager with loud music
+fireworks tonight
+does my shouting bother them
+i slammed the door and they panicked
+building site next door since monday
+can they feel the bass
+children banging on the glass
+can the tank stand next to the piano
+loud works outside and the fish go crazy
+the hoover makes them dart around
+banging next door scares my fish
+drilling in the wall, are the fish ok
+can i knock on the glass
+does tapping bother them
+do loud people bother fish
+is a party in the room bad for them
+builders in the house, are the fish ok
+the washing machine is next to the tank
+the dog barks at the tank all day
+[after place] its loud there
+are slamming doors a problem
+
+== identify
+can you identify my fish from a photo
+what kind of fish is this
+which fish do i have here
+no idea what species this is
+what is this animal
+got a fish without a name, what could it be
+the shop didnt know what it is
+silver with a red tail what is it
+how do i find out what species mine is
+can you tell me what fish i have
+yellow fish with black stripes, name?
+what sort of {snail} is this
+which {fish} is it exactly
+long thin brown one that hides, what is it called
+i dont know the name of my fish
+identify my fish please
+what breed is he
+which plant is this
+what plant have i got there
+can i send you a photo
+look at this picture
+can i upload a photo of my fish
+is this a male {fish} or another species
+what are those little fish with the blue line called
+found a fish in the tank i never bought, what is it
+inherited a tank and dont know what lives in it
+what do you call the fish with the long nose
+is that a {fish} or a {fish}
+the label fell off, how do i know what it is
+name of the red one with the white fins
+i think its a {fish} but im not sure
+my uncle gave me a fish and has no clue what it is
+what type of {shrimp} do i have
+which species is the big grey one
+is there an app that knows what fish it is
+who is this little guy
+what are these fish
+mystery fish from the shop
+got a mixed bag from the shop, what are they
+which kind of pleco is this
+what is the little one with the moustache
+how do i tell which species it is
+[after male-or-female] and which species is it
+[after adult-size] im not even sure what he is
+[after about] i dont know if mine is one of those
+no idea what kind of fish that is
+whats this one called
+found a snail, which one is it
+i can send you a picture
+long thin fish with a stripe, name?
+name this plant
+what sort of {fish} have i got
+can you tell the species from a photo
+silver fish with a dark spot on the tail, which is it
+label was missing at the shop, what have i bought
+what kind is he
+can you tell me which fish this is
+no idea what the shop sold me
+found this in the tank, what species is it
+what fish are these little ones with a stripe
+which breed do i have
+how do i find out what species it is
+name of this fish?
+
+== breathing
+how do fish breathe
+how do gills work
+how do snails breathe
+how do fish breathe under water
+can fish breathe air
+why do fish not drown
+how do {fish} breathe under water
+how do {snail} breathe
+can a fish drown
+is it possible for a fish to drown
+do fish drown
+could my fish drown in water
+can fish drown
+do fish need air
+do fish need oxygen
+does a fish need air to live
+how do they breathe down there
+how can they breathe in water
+do {fish} breathe air
+does a {fish} breathe through its gills
+what are gills for
+how does a {fish} get its air
+do they need oxygen in the water
+is there enough air in the water for them
+where does the oxygen in the water come from
+how long can a fish live without oxygen
+can fish suffocate
+can they suffocate in the tank
+do {shrimp} breathe air
+how do {shrimp} breathe
+do {snail} breathe air
+do fish hold their breath
+do fish have lungs
+how much oxygen does a fish need
+can a fish run out of air
+could they run out of oxygen in there
+what happens if there is no oxygen in the water
+does water have oxygen in it
+is a fish able to breathe out of water
+how long can fish live out of water
+can {fish} live out of water for a minute
+can a fish breathe on land
+what do gills do
+do fish need air from the top
+do {fish} need to breathe at the top
+
+== mate
+# A partner of the other sex, a pair, or a group of females of the kind that lives here. How many females for each male is sex-ratio, and two males is two-males.
+can i get him a girlfriend
+does my betta need a wife
+should i buy a female for him
+want to put a lady betta in with my male
+is it ok to add a female {fish} to my male
+can he have a girlfriend
+would he like a female to live with
+he looks lonely should i get a girl for him
+can a boy and a girl {fish} share the tank
+do {animal} need a partner
+should {animal} be kept in pairs
+is a pair of {animal} ok
+can male and female bettas live together
+could i put a boy betta and a girl betta together
+thinking of getting a mate for my {fish}
+can i put her in with him
+is it safe to put a female in with a male betta
+i want them to be a couple can i add a female
+do {animal} have to live as a pair
+will he be nice to a female
+would a female calm him down
+can i keep a male and a female together
+boy and girl in one tank ok?
+are female bettas ok with a male
+can i start a betta sorority here
+is a betta sorority a good idea
+how about five female bettas together
+can female bettas live together
+a group of girl bettas instead of one male
+thinking about an all female betta tank
+are girl bettas friendlier with each other
+could i keep {number} female bettas in this tank
+sorority tank in this size, doable?
+does he want a female friend
+my {fish} is single, should i buy him a girl
+can i have a breeding pair of {fish} in here
+is one male and one female enough
+should i find a male for her
+she is alone, does she need a male
+[after company] what about a girl
+[after company] and a female one
+[after company] even a female
+[after lifespan] should i get him a female
+[after bubble-nest] does he want a female now
+[after bubble-nest] so should i get him a wife
+[after add-these] what if its a female
+[after live-together] and a female betta
+[after flaring] would a female be ok
+does my betta need a girlfriend
+would a female betta be a good friend for him
+can i keep female bettas together
+does he need a wife
+should i get a boyfriend for her
+can i keep female bettas in a group
+can i keep a male and a female betta in one tank
+can two female bettas share a tank
+can several female bettas live in one tank
+is a sorority tank a good idea
+do i need to buy him a girlfriend
+can a male and a female share a tank
+could a female move in with him
+he needs a wife
+should i buy a lady for my betta
+does my betta want a female
+can i put a girl fish in with my boy
+can he have a girlfriend for a few days
+can i give him a mate
+could a second one of his kind move in
+is it ok to put a male and a female together
+can boy and girl bettas share a tank
+i want to give my {fish} a partner
+could i buy a partner for the one i have
+would he be nice to a female
+can i add a female to the male
+can i keep a couple of bettas together, one boy one girl
+can three female bettas live together
+what about a group of girls instead
+is a female betta group a good idea
+a betta sorority, yes or no
+would a sorority work in this tank
+five female bettas in one tank, bad idea?
+could i keep only girls together
+do female bettas fight each other as well
+are girl bettas peaceful with each other
+[after mate] what about four girls together
+[after mate] and only females
+[after mate] and if i take two girls
+[after live-together] and a female of the same kind
+
+== two-males
+# Do two or more males of one kind fight. Two different kinds are live-together.
+do two male {fish} fight
+will two boys fight
+can i keep two males together
+is it ok to have two male {fish} in one tank
+two male bettas in one tank with a divider or without
+what happens with two male {animal}
+are two males a problem
+can {number} male {fish} live together
+will the males kill each other
+do male guppies fight each other
+all male guppy tank, will they fight
+could two male gouramis share this tank
+do male peacock cichlids fight each other
+male {fish} aggressive to other males?
+both are boys, is that trouble
+i think i have two males will that work
+if both are male do they fight
+is one male the limit
+only males, is that ok
+can i keep just males
+how do two male rams get on
+will a second male be bullied
+do males always fight
+two dominant males in the same tank?
+do i have to take one of the males out
+are {fish} males ok with each other
+my two boys keep sizing each other up is that normal
+more than one male {fish} ok?
+[after add-these] and if i get two males
+[after add-these] do the males fight
+[after add-these] what if both are boys
+[after how-many-of] can they all be male
+[after live-together] what about two males
+[after male-or-female] what if i have two males
+[after sex-ratio] so two males would fight
+[after mate] and two males
+[after breed] will a second male cause trouble
+can i keep 2 male bettas
+can two male bettas share a tank
+do male {fish} fight each other if there are two
+i ended up with two boys, is that bad
+both of mine turned out to be males
+is it a problem to have two males of one kind
+will two boys get along
+do i have to take one male out
+two males in one tank, does that work
+both are male, will they fight
+can i keep both boys
+can the two males stay together
+do males always fight each other
+i think i have two males now, what happens
+what if they are both boys
+can {number} males live together
+how many males can i have in one tank
+is more than one male ok
+would a second male start a war
+will the males hurt each other
+one male or two
+[after male-or-female] so i have two boys, is that ok
+[after male-or-female] both are male then, will that go wrong
+[after add-these] and if they are both male
+[after add-these] would two boys be a problem
+[after fighting] is it because both are male
+
+== sex-ratio
+# How many females for each male, or how many males in a group.
+how many females should i have for each male
+how many girls per boy
+whats the right male to female ratio
+male female ratio for {fish}
+how many males to how many females
+one male and how many females
+do i need more females than males
+is one female per male enough
+ratio of boys to girls
+i have {number} males and {number} females is that ok
+too many males, how many girls do i need
+what mix of males and females should i buy
+how many males can i have in a group of {number}
+should there be more girls than boys
+is a trio better than a pair
+one male to three females right?
+how many ladies does he need
+whats a good ratio for guppies
+whats a good ratio for mollies
+how many hens per male
+males keep pestering the females, how many females should there be
+is 1m 2f ok
+1 male 3 females good ratio?
+how many female cichlids for one male
+ratio for mbuna males and females
+what should the balance of males and females be
+equal numbers of boys and girls ok?
+the boys outnumber the girls is that bad
+[after male-or-female] how many of each should i have
+[after male-or-female] and how many girls per boy
+[after two-males] so how many females then
+[after add-these] how many of them should be female
+[after how-many-of] how many should be girls
+[after breed] how many females do i need
+[after fighting] would more females help
+[after fighting] how many females should there be
+how many females per male {fish}
+how many females for one male {fish}
+is one male and two females better
+one male and three females is that a good group
+does a male need several females
+whats a good mix of boys and girls
+how many girls should each boy have
+how many ladies per male
+what is the right balance of males and females
+one boy and how many girls
+is one male for three females right
+i have more males than females, is that a problem
+too many boys and not enough girls
+the males chase the females all day, do i need more girls
+should i buy only females to go with them
+how many females for {number} males
+is it bad to have the same number of males and females
+what ratio of males to females for {fish}
+male to female ratio
+[after add-these] how many males and how many females
+[after company] and how many of those should be girls
+
+== inbreeding
+# Brothers and sisters, or parents and young, live together or breed with each other.
+can brother and sister fish breed
+they are all from the same batch, is that a problem
+is inbreeding bad for fish
+they are siblings is that ok
+will inbreeding harm my {fish}
+do i need new blood in the colony
+all my {fish} come from the same mother
+is it bad if siblings mate
+can i keep brothers and sisters together
+will the babies breed with their mum
+can the father breed with his daughters
+what if the babies grow up and breed with each other
+how many generations before inbreeding is a problem
+do shrimp get inbred
+my shrimp colony is years old do i need new shrimp for the genes
+should i swap some males to avoid inbreeding
+are deformed fry from inbreeding
+fish from one family, healthy or not
+is it weird that they mate with their own kids
+the parents and the young live together, will they breed with each other
+siblings living in one tank ok
+do fish avoid their brothers and sisters
+related fish breeding ok?
+same litter guppies ok to keep together
+genetics of my guppies are getting worse, same family for years
+[after babies] can they stay with their brothers and sisters
+[after babies] will they breed with each other later
+[after stop-breeding] do siblings breed too
+[after male-or-female] they are siblings does that matter
+[after breed] can i use brother and sister
+[after bent-spine] is it from inbreeding
+[after bent-spine] could it be because they are related
+all of these come from one mother, will that go wrong
+they are all from the same mum
+do i need new blood in my group
+the whole tank comes from two fish, is that healthy
+do fish mate with their own children
+is it a problem if brother and sister have babies
+will the young be sick because they are related
+should i buy unrelated ones now and then
+my shrimp all come from the same ten, does that matter
+can related fish breed
+the babies are breeding with their mum
+how do i avoid inbreeding
+is inbreeding bad for shrimp
+do the generations get weaker over time
+all my {fish} are related
+when do i need fresh blood in the colony
+[after babies] can those babies have babies with each other
+[after stop-breeding] and is it bad if they are all family
+
+== crossbreed
+# Will two kinds or colours breed with each other, and what do the young look like. Whether they get along is live-together.
+do {fish} and {fish} interbreed
+will platies and swordtails cross
+can mollies breed with guppies
+will endlers and guppies make babies together
+do guppies and endlers mix
+what happens if a guppy mates with an endler
+can two kinds of cichlid breed with each other
+will my labs breed with the zebras
+do different corys crossbreed
+can different kinds of fish have babies together
+hybrids, do they happen in my tank
+will red and blue shrimp breed together
+what if i mix two colours of shrimp
+can i put blue shrimp with my red ones
+red and yellow cherry shrimp together, what do i get
+do different shrimp colours cross
+will the colours mix if i keep both
+mixing neocaridina colours ok?
+what colour do the babies get if i mix them
+will the young all be brown
+can bee shrimp and cherry shrimp breed
+do crystal shrimp cross with cherry shrimp
+will amano shrimp breed with cherry shrimp
+can a betta breed with a gourami
+do i get wild type babies when i mix strains
+will my platies cross with my mollies
+i have two kinds of livebearers will they mate
+keep the lines pure or let them mix
+do peacocks and mbuna hybridise
+are mixed babies healthy
+[after live-together] will they breed with each other
+[after live-together] do they cross
+[after live-together] what would the babies look like
+[after get-along] would they make mixed babies
+[after add-these] would they breed with the ones i have
+[after add-these] what if they mate with mine
+[after crossbreed] and what do the babies look like
+[after crossbreed] are the babies fertile
+[after babies] could the dad be a different kind
+will these two breed with each other
+do {fish} and {fish} mix
+if i put both colours together what do the babies look like
+will the colours mix
+can red shrimp and yellow shrimp be in one tank or do they mix
+do different coloured shrimp have mixed babies
+would they have mixed kids
+what do i get if red and blue shrimp have babies
+will the babies still be red if i add another colour
+can guppies and endlers have babies together
+do guppies mate with mollies
+can platies and swordtails cross
+do hybrids happen in a mixed tank
+will my strain stay pure
+do they interbreed
+would they cross with the ones i have
+if they mate with each other what comes out
+why are my baby shrimp brown when the parents are red
+[after add-these] will they mix with mine
+[after add-these] would those breed with the ones i have
+[after live-together] will they have mixed babies
+[after live-together] do they interbreed
+[after crossbreed] and the colour of the young
+
+== raise-young
+# How to bring up young fish: their tank, water and care. Food alone is fry-food, and saving them from the adults is babies.
+how do i raise the fry
+how do i bring up baby fish
+raising fry step by step
+what do i need to raise fry
+can i raise the babies in the main tank
+do the fry need their own tank
+what kind of tank do fry need
+how do i look after baby {fish}
+how do i care for newborn fry
+do the babies need a heater and filter
+what filter for a fry tank
+how often do i change water for fry
+how do i get the fry to grow faster
+my fry are growing really slowly
+i want to grow the babies out how
+grow out tank for fry, how big
+how do i raise {fish} fry
+eggs hatched, how do i bring them up now
+baby {fish} care tips
+how do i keep a brood alive until they are big
+can i raise fry in a breeder box
+where should the fry live for the first weeks
+first time with fry, what do they need
+they are swimming now how do i raise them
+rearing angelfish fry
+want to raise them properly, what setup
+[after eggs] what do i need to raise the fry
+[after eggs] and once they hatch how do i bring them up
+[after eggs] how do i look after them when they hatch
+[after eggs] can i raise them myself
+[after babies] do they need their own tank
+[after babies] how do i bring them up
+[after babies] how do i help them grow
+[after babies] what do they need to grow up
+[after fry-food] and what else do they need
+[after birth] how do i raise them all
+[after breed] how do i raise the young then
+i want to raise my own shrimp
+i want to raise {shrimp}
+can i raise my own {fish}
+[after eggs] how do i raise them
+my shrimp have babies but they never grow up
+how do i raise baby fish
+how do i look after fry
+does the mum look after them
+what does it take to bring the little ones up
+how do i get the babies through
+i want to raise the fry myself, how
+how do i keep the babies alive
+what do the babies need to grow up
+how do i take care of the fry
+how do i bring up the young ones in their own tank
+does the fry need its own tank
+what sort of tank do i raise fry in
+tips for raising {fish} fry
+how do i raise {fish} babies
+do fry need a heater and a filter
+first time i have fry, how do i keep them going
+what do i have to do so that the babies survive
+how can i help the babies survive the first weeks
+[after eggs] how do i bring them up once they hatch
+[after eggs] and when they hatch, how do i look after them
+[after eggs] how do i keep the little ones alive
+[after babies] how do i get them through the first weeks
+[after babies] what do they need to stay alive
+[after babies] how do i make sure they live
+[after babies] i want them all to survive, how
+[after birth] how do i look after them
+[after fry-food] what else do they need
+
+== young-return
+# When young fish are big enough to join the adults.
+when can the fry go in the main tank
+how big do fry have to be to join the adults
+when is it safe to put the babies with the big ones
+at what size can i move the fry over
+can i put the young back with their parents yet
+the babies are {number} weeks old can they go in with the adults
+when do i let the fry out of the breeder box
+how long do they stay in the breeding box
+when can i release them from the net box
+are they big enough for the big tank now
+how old before fry are safe with adults
+when can baby {fish} live with the grown ups
+when wont they be eaten anymore
+how long do i keep the babies apart
+when do the babies stop being food
+when can i mix the young ones back in
+fry are 1 cm now, ok to add to the main tank?
+can the little ones join the rest now
+[after babies] when can they join the others
+[after babies] when are they safe
+[after babies] how long do they have to stay apart
+[after babies] at what size are they safe
+[after raise-young] when can they go in the big tank
+[after raise-young] when do they move in with the adults
+[after fry-food] when can they live with the grown ups
+[after stop-breeding] when can i put the young ones in
+[after birth] when can they swim with the others
+[after young-return] how many weeks is that
+[after move-mother] when can the babies go back
+when can the babies go in with the others
+when can i put the fry back in the main tank
+how long do they have to stay in the breeding box
+how long can fry stay in a breeder box
+[after babies] when can they go back in
+when can the babies join the others
+when do the fry get to swim with the big ones
+how big do they have to be before they go back
+when can the babies go in the main tank
+how old do babies need to be to join the adults
+when is it safe to put the young in with the others
+can the little ones go back now
+at what size do fry stop being food
+are they big enough to go back in
+when do i let the fry out of the breeding box
+the babies are {number} weeks old, can they move in with the rest
+how long do they stay in the net
+[after raise-young] and when do they go to the others
+[after raise-young] how long do they have to stay in there
+[after babies] when can they swim with the big ones
+[after babies] how long do i keep them away from the adults
+[after fry-food] and when can they join the rest
+
+== move-mother
+# Does a pregnant fish or a mother with eggs have to be moved or put in a breeding box. A cichlid with eggs in its mouth is mouthbrooding.
+do i have to put the pregnant one in her own tank
+should i move the pregnant {fish}
+do i need to separate the mum
+should she go in a breeder box
+do i put her in a breeding box before she gives birth
+should i take the berried shrimp out
+does a shrimp with eggs need her own tank
+can she stay in the tank with her eggs
+is it ok to leave the pregnant fish with the others
+when do i move the female to give birth
+does the mother need to be alone
+should i isolate a pregnant fish
+do i separate the parents from the eggs
+take the mother out after birth or leave her
+will moving her make her lose the babies
+can i leave the shrimp where she is
+is a net breeder cruel for the mum
+pregnant guppy, separate her or not
+should i move her somewhere safe
+does she need peace and quiet somewhere else
+is it stressful to move a pregnant fish
+leave her in there or take her out
+[after eggs] should i separate her
+[after eggs] can she stay in there
+[after eggs] does she need her own tank
+[after eggs] should i take her out
+[after eggs] do i leave her with the others
+[after pregnant] should i separate her
+[after pregnant] does she need her own tank
+[after pregnant] do i put her in a box
+[after birth] do i have to separate her before
+[after birth] should she be alone for it
+[after babies] should i take the mother out
+[after babies] do i have to remove the parents
+[after eggs] do i move her
+[after eggs] do i need to move her
+[after eggs] should i move her
+[after eggs] do i take her out
+do i put her in a breeding box before the birth
+when do i put her in the breeder box
+should i use a breeding box for the birth
+does a breeding box stress her
+should i separate her before she drops
+[after birth] should i put her in a box
+does she need a separate box to give birth
+should i put my pregnant fish in her own tank
+do i separate a pregnant fish
+[after pregnant] do i move her
+should she get her own place
+do i need a separate tank for the pregnant one
+does the mother have to go somewhere else
+is a breeding box a good idea for her
+should i put the pregnant fish in a net
+do i separate the pregnant female
+do i isolate the shrimp with eggs
+can she stay with the others while she carries eggs
+is it better to move her before the babies come
+should i take her out until she has given birth
+is it safe for her to stay in the main tank with the eggs
+does a berried shrimp need to be alone
+[after eggs] should she be on her own
+[after eggs] do i put her somewhere else
+[after eggs] can she stay where she is
+[after pregnant] should i put her in a box
+[after pregnant] do i take her out
+[after pregnant] is it better if shes alone
+[after birth] do i need to separate her for that
+
+== mouthbrooding
+# A cichlid is holding eggs or young in its mouth: strip her, feed her, how long until she spits them out.
+my {fish} is holding eggs in her mouth what do i do
+female cichlid is holding
+she has a mouth full of eggs should i move her
+one of my mbuna is holding
+do i strip the female or let her spit
+how do i strip a holding female
+when will she spit the fry
+how long do they hold for
+how long does a mouthbrooder hold
+should a holding female be moved
+she wont eat and her throat is big, cichlid
+cichlid with a full mouth and not eating
+her chin is bulging and she keeps chewing, malawi cichlid
+do i feed a holding female
+will she starve while holding
+my lab has a big jaw and doesnt eat
+is it ok to leave a holding female in the main tank
+she spat the eggs out early
+she swallowed her eggs
+first time holding, will she lose them
+when do mouthbrooders release the young
+holding for {number} days now, when do they come out
+can i take the fry out of her mouth
+[after mouthbrooding] when does she let them go
+[after mouthbrooding] how many weeks
+[after mouthbrooding] does she eat in that time
+[after mouthbrooding] how long will it take
+[after mouthbrooding] do i move her
+[after eggs] how long does she keep them in her mouth
+[after not-eating] could she be holding
+[after not-eating] her mouth looks full
+mbuna holding eggs
+she is holding
+holding female do i strip her
+will she starve while holding eggs
+{fish} holding eggs and not eating
+holding eggs in her mouth for {number} days no food
+she has a mouthful of eggs
+her mouth is full and she wont eat
+one of my cichlids carries babies in her mouth
+my female has a big chin and refuses food, is she carrying
+when does she let the babies out of her mouth
+how long does she keep them in her mouth
+do i take her out while she holds eggs in her mouth
+should i open her mouth to get the fry out
+is she starving with the eggs in her mouth
+she keeps chewing but doesnt eat, is she holding
+the {fish} has fry in the mouth
+do i strip a holding female
+[after mouthbrooding] can she eat meanwhile
+[after mouthbrooding] does she need her own tank
+[after mouthbrooding] how long can she go on like that
+
+== hold-animal
+# Pick the animal up, stroke or touch it for fun. Catching it to move it is catch-fish.
+can i pick up my axolotl
+can i take him out and hold him
+is it ok to touch my {fish}
+can i stroke my fish
+can i pet my goldfish
+does he like being touched
+can you handle axolotls
+is it bad to hold a fish in your hand
+my son wants to hold the {fish}
+can kids touch the {animal}
+can i take the snail out and hold it
+does it hurt fish when you touch them
+how do i hold an axolotl
+can i let him swim into my hand
+is petting a betta ok
+want to cuddle my axolotl
+can i lift him out for a photo
+can she sit on my hand
+is handling bad for them
+do frogs like to be held
+can i play with him outside the water
+how long can i hold him out of water
+my daughter keeps grabbing the snail is that ok
+[after about] can i hold them
+[after about] do they like being touched
+[after feed-what] can i feed him from my hand and touch him
+[after breathing] so can i take him out for a minute
+[after lifespan] can you handle them
+can i touch my fish
+can i stroke my {fish}
+can i pet my fish
+can i hold my {fish}
+my {fish} let me touch him
+can i pick him up
+can i take him in my hand
+is it ok to touch him
+may the kids carry him around
+can my son hold the axolotl
+do axolotls like being touched
+can i take the axolotl out to cuddle
+does a frog mind being held
+is it bad to touch a fish with bare hands
+can i lift my {fish} out with my hands
+does it hurt a fish when i touch it
+can i hold my snail
+can i pick up the snail
+can you play with an axolotl outside the water
+can i take her out of the water for a photo
+my daughter wants to stroke the fish

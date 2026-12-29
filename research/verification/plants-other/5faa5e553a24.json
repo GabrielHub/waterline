@@ -1,0 +1,149 @@
+{
+ "file": "plants-other",
+ "ids": [
+  "weeping-moss",
+  "erect-moss",
+  "singapore-moss",
+  "phoenix-moss",
+  "fissidens-nobilis",
+  "willow-moss",
+  "stringy-moss",
+  "mini-pellia",
+  "pellia",
+  "subwassertang",
+  "riccia",
+  "java-fern"
+ ],
+ "hashes": {
+  "weeping-moss": "1a3a47d30614",
+  "erect-moss": "943fdc1a212c",
+  "singapore-moss": "1ac6b2c4896d",
+  "phoenix-moss": "9e1687fea907",
+  "fissidens-nobilis": "b45ea684c095",
+  "willow-moss": "f3aea065510c",
+  "stringy-moss": "4c3ce5c5e25b",
+  "mini-pellia": "6c7543d2b2f8",
+  "pellia": "2d2710f00b78",
+  "subwassertang": "8a5576c3ec60",
+  "riccia": "9df80d78ecfc",
+  "java-fern": "c2f02de16f9c"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "weeping-moss",
+  "erect-moss",
+  "singapore-moss",
+  "phoenix-moss",
+  "fissidens-nobilis",
+  "willow-moss",
+  "stringy-moss",
+  "mini-pellia",
+  "pellia",
+  "subwassertang",
+  "riccia",
+  "java-fern"
+ ],
+ "corrections": [
+  {
+   "id": "weeping-moss",
+   "path": "care",
+   "current": "\"Attach it to the upper side of branches so the drooping shoots can hang. Moderate light, CO2 and gentle flow keep them compact.\"",
+   "proposed": "\"It grows naturally on wet rocks and banks but adapts to life underwater. Attach it above branches so the shoots can hang. Moderate light, CO2 and gentle flow keep them compact.\"",
+   "reason": "Its natural habitat is wet terrestrial surfaces, although it grows successfully submerged.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/vesicularia-ferriei-weeping-moss",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "erect-moss",
+   "path": "care",
+   "current": "\"Fix it to flat stones or low wood, where the upright shoots show best. Keep light moderate and water moving gently.\"",
+   "proposed": "\"This normally terrestrial moss grows upright underwater. Fix it to flat stones or low wood. Keep light moderate and water moving gently.\"",
+   "reason": "Bryologists describe it as a terrestrial moss of wet habitats that also grows submerged.",
+   "sourceUrl": "https://www.killies.com/Truthaboutmosses.htm",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "singapore-moss",
+   "path": "problems",
+   "current": "\"Most moss labelled Vesicularia dubyana is really java moss. Dense mats need thinning or the lower layers die.\"",
+   "proposed": "\"Most moss labelled Vesicularia dubyana is really java moss. Thin dense mats or the lower layers die. Bermuda lists Vesicularia dubyana as a prohibited invasive species.\"",
+   "reason": "Bermuda's Invasive Alien Species Act lists this scientific name in Schedule 1, item 97, under Java moss. The legislation prohibits possession, propagation and trade.",
+   "sourceUrl": "https://www.bermuda.fm/legislation/847/pdf#page=19",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fissidens-nobilis",
+   "path": "care",
+   "current": "\"Attach it to stone in soft, clean water with good movement and added CO2. Be patient, as growth is very slow.\"",
+   "proposed": "\"This naturally terrestrial moss can grow underwater. Attach it to stone in soft, clean water with good movement and added CO2. Growth is very slow.\"",
+   "reason": "It naturally inhabits damp rocks and stream banks, although submerged cultivation is possible.",
+   "sourceUrl": "https://www.aquasabi.com/Fissidens-nobilis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "willow-moss",
+   "path": "problems",
+   "current": "\"It fades away in tropical tanks. Wild collected moss can bring in pests, so rinse and quarantine it.\"",
+   "proposed": "\"Some forms decline in warm tropical tanks, especially above 26 °C. Wild collected moss can bring in pests, so rinse and quarantine it.\"",
+   "reason": "Some varieties thrive in moderately warm tropical aquariums. The blanket claim that tropical conditions cause decline is incorrect.",
+   "sourceUrl": "https://www.aquasabi.com/Fontinalis-antipyretica-var-gigantea-Portion",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "pellia",
+   "path": "care",
+   "current": "\"It has little grip, so hold it down with mesh or fishing line over a stone. Moderate water temperature and good phosphate keep it firm.\"",
+   "proposed": "\"This terrestrial liverwort grows well underwater. Hold it down with mesh or fishing line over a stone. Moderate temperature and good phosphate keep it firm.\"",
+   "reason": "Bryologist Rob Gradstein identified it as a terrestrial liverwort capable of sustained submerged growth.",
+   "sourceUrl": "https://bryology.org/wp-content/uploads/2026/05/bt-108.pdf#page=9",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "subwassertang",
+   "path": "form",
+   "current": "\"moss\"",
+   "proposed": "\"fern\"",
+   "reason": "DNA analysis establishes that Subwassertang is the persistent gametophyte of a fern.",
+   "sourceUrl": "https://idtools.org/tools/1055/index.cfm?entityID=4931&packageID=1130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "subwassertang",
+   "path": "care",
+   "current": "\"Tie it to wood or tuck it under mesh, because it has no real roots. It is the young stage of a fern, and baby shrimp shelter in it.\"",
+   "proposed": "\"Tie it to wood or tuck it under mesh, because it has no real roots. It is a fern gametophyte that lives underwater, and baby shrimp shelter in it.\"",
+   "reason": "The gametophyte is a distinct generation in the fern life cycle. It can persist independently underwater without developing into a leafy fern.",
+   "sourceUrl": "https://www.fernway.net/wp-content/uploads/2015/12/Plant-Syst.-Evol.-2009-Li.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "riccia",
+   "path": "problems",
+   "current": "\"It has no roots, so tied patches come loose as they thicken and the shaded base dies. Trim before that happens.\"",
+   "proposed": "\"It has no roots, so tied patches come loose as they thicken and the shaded base dies. Trim before that happens. It is prohibited throughout Western Australia.\"",
+   "reason": "Western Australia's prohibited organisms declaration lists Riccia fluitans as a C1 prohibited organism throughout the state.",
+   "sourceUrl": "https://www.dpird.wa.gov.au/siteassets/documents/biosecurity/waol/bam-declaration-s12-prohibited-organisms.pdf#page=97",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "stringy-moss",
+   "note": "Flowgrow favours Drepanocladus aduncus, while Tropica retains Leptodictyum riparium. The existing qualification is appropriate."
+  },
+  {
+   "id": "mini-pellia",
+   "note": "Several Riccardia species circulate under this name. The exact species and its natural aquatic status remain uncertain."
+  }
+ ]
+}

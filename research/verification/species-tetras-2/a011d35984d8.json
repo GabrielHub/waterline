@@ -1,0 +1,125 @@
+{
+ "file": "species-tetras-2",
+ "ids": [
+  "strawberry-tetra",
+  "pretty-tetra",
+  "red-base-tetra",
+  "ruby-tetra",
+  "toucan-tetra",
+  "veilfin-tetra",
+  "raccoon-tetra",
+  "redline-tetra",
+  "purple-tetra",
+  "x-ray-tetra",
+  "penguin-tetra",
+  "redfin-penguin-tetra"
+ ],
+ "hashes": {
+  "strawberry-tetra": "402945000bcf",
+  "pretty-tetra": "95ffcf645c37",
+  "red-base-tetra": "9f9dc017f279",
+  "ruby-tetra": "b125cd306966",
+  "toucan-tetra": "ddea929ed948",
+  "veilfin-tetra": "f2c7ae1bb347",
+  "raccoon-tetra": "0a6f79a752a6",
+  "redline-tetra": "9e261fac53e2",
+  "purple-tetra": "f1dbaa2e1ad8",
+  "x-ray-tetra": "eba0cf3404b9",
+  "penguin-tetra": "012708818e57",
+  "redfin-penguin-tetra": "98f6159a7a92"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "strawberry-tetra",
+  "pretty-tetra",
+  "red-base-tetra",
+  "ruby-tetra",
+  "toucan-tetra",
+  "veilfin-tetra",
+  "raccoon-tetra",
+  "redline-tetra",
+  "purple-tetra",
+  "x-ray-tetra",
+  "penguin-tetra",
+  "redfin-penguin-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "pretty-tetra",
+   "path": "scientific",
+   "current": "\"Hemigrammus pulcher\"",
+   "proposed": "\"Holopristis pulchra\"",
+   "reason": "The 2024 phylogenetic revision transferred this species to Holopristis. Eschmeyer's Catalog of Fishes accepts the revised name.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/holopristis-pulchra/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "pretty-tetra",
+   "path": "aliases.2",
+   "current": "\"Holopristis pulchra\"",
+   "proposed": "\"Hemigrammus pulcher\"",
+   "reason": "Retain the former scientific name as an alias after updating the accepted name.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/holopristis-pulchra/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "toucan-tetra",
+   "path": "compatibility",
+   "current": "\"Give it a species tank, or add only green neon tetras, pygmy Corydoras and Otocinclus. It is too small and slow for a mixed community.\"",
+   "proposed": "\"Give it a species tank or keep it with tiny, peaceful fish such as green neon tetras, pygmy Corydoras and Otocinclus. Avoid boisterous tankmates.\"",
+   "reason": "The three listed companions are not the only suitable species. Other small peaceful characins and catfish are also compatible.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tucanoichthys-tucano/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "toucan-tetra",
+   "path": "care",
+   "current": "\"Needs very soft, acidic water and an established tank. Newly hatched brine shrimp most days is what keeps it alive and coloured.\"",
+   "proposed": "\"Needs very soft, acidic water and an established tank. Offer tiny live or frozen foods daily, such as baby brine shrimp, moina or cyclops.\"",
+   "reason": "Newly hatched brine shrimp are not essential for survival or colour. Specialist accounts document successful feeding with several other suitably small foods.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/tucanoichthys-tucano/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "purple-tetra",
+   "path": "care",
+   "current": "\"The violet band shows only in dim, soft, tannin-stained water. Vary the diet with frozen foods to keep it bright.\"",
+   "proposed": "\"The stripe varies in colour between populations. Soft water, subdued light and a varied diet with frozen foods help show its colours.\"",
+   "reason": "The lateral stripe varies naturally in colour and intensity, including gold and teal forms. A violet band is not determined solely by lighting and tannins.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hyphessobrycon-metae/",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "strawberry-tetra",
+   "note": "Wild imports are documented, but the exact hiding threshold and typical captive lifespan are poorly established."
+  },
+  {
+   "id": "ruby-tetra",
+   "note": "Seriously Fish recommends a 60 cm tank, while other sources support 45 cm. Adults generally tolerate shrimp, but newborn shrimp may be eaten."
+  },
+  {
+   "id": "toucan-tetra",
+   "note": "Adult dwarf shrimp appear compatible, but reports differ on safety for newborn shrimp and reliable lifespan data are sparse."
+  },
+  {
+   "id": "raccoon-tetra",
+   "note": "The resemblance to H. heliacus is documented, but I could not verify that these species hybridise."
+  },
+  {
+   "id": "redline-tetra",
+   "note": "European breeding is documented, but I found no reliable comparison showing that European-bred fish settle faster."
+  },
+  {
+   "id": "redfin-penguin-tetra",
+   "note": "Aquarium Glaser questions the exact Teles Pires provenance. The species remains undescribed and its captive lifespan is poorly documented."
+  }
+ ]
+}

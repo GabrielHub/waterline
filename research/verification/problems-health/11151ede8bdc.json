@@ -1,0 +1,99 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "shrimp-bacterial-infection",
+  "shrimp-deaths-after-water-change",
+  "snail-shell-erosion",
+  "inactive-or-dying-snail",
+  "crayfish-plague"
+ ],
+ "hashes": {
+  "shrimp-bacterial-infection": "188bda3a691a",
+  "shrimp-deaths-after-water-change": "831c75f4b1c6",
+  "snail-shell-erosion": "534a39cff3c3",
+  "inactive-or-dying-snail": "0eb5c8e5602a",
+  "crayfish-plague": "2d3338f2b05f"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "shrimp-bacterial-infection",
+  "shrimp-deaths-after-water-change",
+  "snail-shell-erosion",
+  "inactive-or-dying-snail",
+  "crayfish-plague"
+ ],
+ "corrections": [
+  {
+   "id": "shrimp-deaths-after-water-change",
+   "path": "firstSteps.0",
+   "current": "\"Stop changing water unless ammonia or nitrite is above 0.\"",
+   "proposed": "\"Stop using the suspect water. If poisoning is likely, change water promptly using a safe, matched supply.\"",
+   "reason": "Copper and other poisons can require immediate dilution even when ammonia and nitrite are zero.",
+   "sourceUrl": "https://www.garnelio.de/en/blogs/blog/garnelensterben-gruende-und-abhilfe",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "shrimp-deaths-after-water-change",
+   "path": "firstSteps.2",
+   "current": "\"Dose a dechlorinator that also binds metals, as the label says.\"",
+   "proposed": "\"Use a conditioner that treats chlorine and chloramine and binds metals. Follow the label.\"",
+   "reason": "Some dechlorinators leave harmful ammonia behind when treating chloraminated water.",
+   "sourceUrl": "https://pinellas.gov/wp-content/uploads/2022/05/tbwq_pcu_take1.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "shrimp-deaths-after-water-change",
+   "path": "treatment",
+   "current": "\"Keep conditions steady and let the colony recover for one to two weeks. If a change is needed, replace no more than 10 percent and drip or pour it in slowly.\"",
+   "proposed": "\"Keep conditions steady for one to two weeks. Make small, slow changes unless poisoning or high ammonia or nitrite requires a larger change with safe, matched water.\"",
+   "reason": "A 10 percent limit can leave dangerous concentrations of pollutants in the tank. Emergency dilution may require much larger changes.",
+   "sourceUrl": "https://www.garnelenhaus.de/wiki/erste-hilfe-im-garnelenaquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "snail-shell-erosion",
+   "path": "cautions.2",
+   "current": "\"Never glue or paint a shell while the snail is under water.\"",
+   "proposed": "\"If holes expose soft tissue, protect the snail from tank mates at once. Never let glue or paint touch living tissue.\"",
+   "reason": "Exposed tissue can be eaten by tank mates. Glue can injure living tissue even when applied outside the water.",
+   "sourceUrl": "https://www.applesnail.net/content/various/snail_disease.htm",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "inactive-or-dying-snail",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "A dead snail decomposes rapidly and can cause an ammonia spike. Suspected death or poisoning warrants a same-day check.",
+   "sourceUrl": "https://articles.hepper.com/how-to-tell-if-aquarium-snail-is-dead/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "inactive-or-dying-snail",
+   "path": "firstSteps.1",
+   "current": "\"Touch the foot or the trapdoor gently. A living snail pulls back or resists.\"",
+   "proposed": "\"Touch the foot or trapdoor gently. A response means it is alive, but no response alone does not prove death.\"",
+   "reason": "Some living snails show no obvious reaction to touch. Treating this as conclusive could lead to discarding a live snail.",
+   "sourceUrl": "https://articles.hepper.com/how-to-tell-if-aquarium-snail-is-dead/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "crayfish-plague",
+   "path": "prevention",
+   "current": "\"Never keep North American species, such as dwarf crayfish or Procambarus, with Cherax or European crayfish, and do not share nets or water between them. Dry equipment completely before it is used elsewhere.\"",
+   "proposed": "\"Never keep North American species, such as dwarf crayfish or Procambarus, with Cherax or European crayfish, and do not share nets or water between them. Clean equipment and keep it completely dry for at least 48 hours before reuse elsewhere.\"",
+   "reason": "Official biosecurity guidance specifies cleaning and a sustained drying period. Equipment that has only just dried may still spread infection.",
+   "sourceUrl": "https://www.npws.ie/news/water-users-urged-take-precautions-due-outbreak-crayfish-plague-munster-blackwater-catchment",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

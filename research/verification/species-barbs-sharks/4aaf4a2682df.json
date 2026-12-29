@@ -1,0 +1,147 @@
+{
+ "file": "species-barbs-sharks",
+ "ids": [
+  "narayan-barb",
+  "lipstick-barb",
+  "ticto-barb",
+  "cumings-barb",
+  "dwarf-barb",
+  "dwarf-golden-barb",
+  "draped-fin-barb",
+  "kosuati-barb",
+  "eight-banded-false-barb",
+  "five-banded-barb",
+  "six-banded-barb",
+  "snakeskin-barb"
+ ],
+ "hashes": {
+  "narayan-barb": "7a5b847aa4b2",
+  "lipstick-barb": "0a4b8f88a0a7",
+  "ticto-barb": "c27dd87bad29",
+  "cumings-barb": "a95249894876",
+  "dwarf-barb": "42d2b82ef563",
+  "dwarf-golden-barb": "6919cdda314b",
+  "draped-fin-barb": "9f8f1ec6fe89",
+  "kosuati-barb": "9001a50a98ac",
+  "eight-banded-false-barb": "a8f388791ff0",
+  "five-banded-barb": "2dbdd96ad93b",
+  "six-banded-barb": "32868748bec1",
+  "snakeskin-barb": "00d8b028d7eb"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "narayan-barb",
+  "lipstick-barb",
+  "ticto-barb",
+  "cumings-barb",
+  "dwarf-barb",
+  "dwarf-golden-barb",
+  "draped-fin-barb",
+  "kosuati-barb",
+  "eight-banded-false-barb",
+  "five-banded-barb",
+  "six-banded-barb",
+  "snakeskin-barb"
+ ],
+ "corrections": [
+  {
+   "id": "narayan-barb",
+   "path": "aliases",
+   "current": "[\"indigo barb\",\"Puntius setnai\",\"Puntius narayani\",\"Pethia narayani\"]",
+   "proposed": "[\"indigo barb\",\"Puntius setnai\",\"Puntius narayani (trade misidentification)\"]",
+   "reason": "Pethia narayani is a distinct species. Its name was historically misapplied to Pethia setnai in the aquarium trade.",
+   "sourceUrl": "https://www.threatenedtaxa.org/index.php/JoTT/article/download/1012/1816/1905?inline=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ticto-barb",
+   "path": "origin",
+   "current": "\"Still and slow shallow waters of Pakistan, India, Nepal, Bangladesh and Sri Lanka\"",
+   "proposed": "\"Still and slow shallow waters of Pakistan, India, Nepal and Bangladesh\"",
+   "reason": "The Sri Lankan fish formerly identified as Pethia ticto was redescribed as the distinct endemic species Pethia melanomaculata in 2015.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25947455/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cumings-barb",
+   "path": "aliases",
+   "current": "[\"two spot barb\",\"Puntius cumingii\",\"Barbus cumingii\",\"Pethia reval (red-finned form)\"]",
+   "proposed": "[\"two spot barb\",\"Puntius cumingii\",\"Barbus cumingii\"]",
+   "reason": "Pethia reval is recognized as a separate species. A 2021 phylogenetic study retained both species despite their close genetic relationship.",
+   "sourceUrl": "https://link.springer.com/article/10.1186/s12862-021-01923-5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-golden-barb",
+   "path": "aliases",
+   "current": "[\"golden dwarf barb\",\"gold clown barb\",\"Puntius gelius\",\"Barbus gelius\",\"Pethia aurea\",\"Pethia canius\"]",
+   "proposed": "[\"golden dwarf barb\",\"gold clown barb\",\"Puntius gelius\",\"Barbus gelius\"]",
+   "reason": "A 2013 taxonomic revision established that Pethia gelius, Pethia aurea and Pethia canius are three distinct species commonly confused in trade.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26106720/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "draped-fin-barb",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Practical Fishkeeping classifies this species as omnivorous. Small live and frozen foods remain appropriate.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/have-you-kept-these-five-underrated-barbs/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "kosuati-barb",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Bangladeshi fisheries references report feeding on epiphyton, including growth attached to aquatic plants. Zoopet also classifies the species as omnivorous.",
+   "sourceUrl": "https://www.zoopet.com/fiskar/fisk.php?NR=2100",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "eight-banded-false-barb",
+   "path": "aliases",
+   "current": "[\"false eight-banded barb\",\"Eirmotus insignis\",\"eight-banded barb\"]",
+   "proposed": "[\"false eight-banded barb\",\"eight-banded barb\"]",
+   "reason": "Eirmotus insignis was described as a distinct Bornean species in 2008. Both species share a trade name.",
+   "sourceUrl": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/56rbz423-433.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "eight-banded-false-barb",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Seriously Fish includes algae alongside small invertebrates in its likely natural diet. AquaInfo and Zoopet explicitly classify it as omnivorous.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/eirmotus-octozona/",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "lipstick-barb",
+   "note": "Ten fish is supported by some care guidance, although Fishkeeper recommends 15 to 20 and Seriously Fish suggests 20 or more to reduce male aggression. The exact minimum remains uncertain."
+  },
+  {
+   "id": "dwarf-barb",
+   "note": "The stated lifespan is plausible, but reliable species-specific longevity and captive breeding records are scarce."
+  },
+  {
+   "id": "kosuati-barb",
+   "note": "The reported difficulty above 25 C lacks strong corroboration. Seriously Fish recommends 24 to 28 C. Frequent trade misidentification complicates comparison."
+  },
+  {
+   "id": "eight-banded-false-barb",
+   "note": "Reliable captive lifespan data are scarce, and published estimates vary. The stated two to four years could not be firmly confirmed."
+  }
+ ]
+}

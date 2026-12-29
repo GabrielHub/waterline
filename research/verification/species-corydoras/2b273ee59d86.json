@@ -1,0 +1,125 @@
+{
+ "file": "species-corydoras",
+ "ids": [
+  "lacerdas-cory-c015",
+  "leopard-corydoras-c102",
+  "long-nosed-fairy-cory",
+  "loreto-cory",
+  "miguelito-cory-c004",
+  "mosaic-cory",
+  "napo-cory",
+  "narcisso-cory-cw006",
+  "network-cory",
+  "orange-venezuelan-cory",
+  "peru-black-cory",
+  "rusty-cory"
+ ],
+ "hashes": {
+  "lacerdas-cory-c015": "2c2671fa8d70",
+  "leopard-corydoras-c102": "71fab4e2adaa",
+  "long-nosed-fairy-cory": "2fa2f601df82",
+  "loreto-cory": "9525c04fe78b",
+  "miguelito-cory-c004": "7b692faa76e9",
+  "mosaic-cory": "2bd884ce0d9c",
+  "napo-cory": "74e797722846",
+  "narcisso-cory-cw006": "d8526da38523",
+  "network-cory": "f1f315b5158f",
+  "orange-venezuelan-cory": "50a03bd99cd4",
+  "peru-black-cory": "4efb5b63a73d",
+  "rusty-cory": "d5af31028e8d"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "lacerdas-cory-c015",
+  "leopard-corydoras-c102",
+  "long-nosed-fairy-cory",
+  "loreto-cory",
+  "miguelito-cory-c004",
+  "mosaic-cory",
+  "napo-cory",
+  "narcisso-cory-cw006",
+  "network-cory",
+  "orange-venezuelan-cory",
+  "peru-black-cory",
+  "rusty-cory"
+ ],
+ "corrections": [
+  {
+   "id": "lacerdas-cory-c015",
+   "path": "groupNote",
+   "current": "\"Six or more with more females than males, because reports differ on how much the males spar.\"",
+   "proposed": "\"Six or more. Keep just one male in a 75 cm tank, as fighting between males can be fatal.\"",
+   "reason": "Fishkeeper recommends one male unless the tank exceeds 90 cm. Breeder Jim Makin also reported losing two males following aggression during spawning.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/lacerdas-cory-c015",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lacerdas-cory-c015",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"cool-water\",\"high-oxygen\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"cool-water\",\"high-oxygen\",\"conspecific-aggression\"]",
+   "reason": "A 2026 comparative study found no venom glands on the pectoral spines of examined Scleromystax species. The spines can still injure handlers. Breeding reports also document serious aggression between males.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/?lang=en",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "napo-cory",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"wild-caught\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "A 2026 comparative study found no venom glands on the pectoral spines of examined Gastrodermus. Sharp spines and separate defensive secretions remain handling hazards.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/?lang=en",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "orange-venezuelan-cory",
+   "path": "origin",
+   "current": "\"Rio Tuy and Lake Valencia drainages, northern Venezuela\"",
+   "proposed": "\"Venezuela, with the orange aquarium strain traced to the Orinoco Llanos\"",
+   "reason": "Aquarium Glaser traces the commercial orange strain to fish collected in the Orinoco Llanos in 1992. The Lake Valencia locality belongs to the original description, and the aquarium strain's identity remains disputed.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/10-catfishes/corydoras-venezuelanus-orange-and-c-sp-venezuela-black/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "peru-black-cory",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"wild-caught\",\"conspecific-aggression\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"wild-caught\",\"conspecific-aggression\"]",
+   "reason": "A 2026 histological study examined Corydoras semiaquilus directly and found no venom-associated pectoral spine glands. Its serrated spines can still cause painful injuries.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "leopard-corydoras-c102",
+   "note": "ScotCat considers C102 identical to Brochis leopardus, while Fishkeeper treats it separately. Its identity and captive breeding history remain unsettled."
+  },
+  {
+   "id": "long-nosed-fairy-cory",
+   "note": "Fishkeeper distinguishes C097 from B. sychri, while ScotCat now identifies C097 as B. sychri. The distinction remains disputed."
+  },
+  {
+   "id": "narcisso-cory-cw006",
+   "note": "I found no reliable species-specific evidence that adult dwarf corys are too small to live with B. bethanae."
+  },
+  {
+   "id": "network-cory",
+   "note": "Seriously Fish and Fishkeeper report no documented captive breeding, while other accounts suggest spawning has occurred. The advanced breeding rating is uncertain."
+  },
+  {
+   "id": "orange-venezuelan-cory",
+   "note": "FishBase and Eschmeyer's Catalog treat Corydoras venezuelanus as a synonym of Osteogaster aenea. Specialists dispute the aquarium strain's exact identity."
+  },
+  {
+   "id": "rusty-cory",
+   "note": "I could not confirm documented crosses with both bronze and black band corys from reliable breeding accounts."
+  }
+ ]
+}

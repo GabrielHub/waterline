@@ -1,0 +1,139 @@
+{
+ "file": "species-livebearers-killifish",
+ "ids": [
+  "borneo-redline-halfbeak",
+  "four-eyed-fish",
+  "american-flagfish",
+  "clown-killifish",
+  "firemouth-panchax",
+  "golden-wonder-panchax",
+  "green-panchax",
+  "blue-panchax",
+  "lyretail-killifish",
+  "gardneri-killifish",
+  "striatum-killifish",
+  "blue-gularis-killifish"
+ ],
+ "hashes": {
+  "borneo-redline-halfbeak": "97336cab8e1f",
+  "four-eyed-fish": "706a2b5e3fb0",
+  "american-flagfish": "d75e92c685b5",
+  "clown-killifish": "51a5dabf9a04",
+  "firemouth-panchax": "190004ea326b",
+  "golden-wonder-panchax": "a7d1b1f3a204",
+  "green-panchax": "400e45ba34b2",
+  "blue-panchax": "9285492aeb2e",
+  "lyretail-killifish": "a85898409db7",
+  "gardneri-killifish": "cf65c2101fad",
+  "striatum-killifish": "97c17fa18649",
+  "blue-gularis-killifish": "2ed36dcad681"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "borneo-redline-halfbeak",
+  "four-eyed-fish",
+  "american-flagfish",
+  "clown-killifish",
+  "firemouth-panchax",
+  "golden-wonder-panchax",
+  "green-panchax",
+  "blue-panchax",
+  "lyretail-killifish",
+  "gardneri-killifish",
+  "striatum-killifish",
+  "blue-gularis-killifish"
+ ],
+ "corrections": [
+  {
+   "id": "borneo-redline-halfbeak",
+   "path": "groupNote",
+   "current": "\"Six or more with extra females. Males each hold a patch of surface, so spread floating plants around.\"",
+   "proposed": "\"Six or more with extra females. A dominant male may claim most of the surface, so spread floating plants around.\"",
+   "reason": "Published observations found that subordinate males may hold little or no territory and retreat under plants.",
+   "sourceUrl": "https://www.biologie.hhu.de/fileadmin/redaktion/Fakultaeten/Mathematisch-Naturwissenschaftliche_Fakultaet/Biologie/Institute/weitere_und_ehemalige_Dozenten/weitere_Dozenten/Prof._Dr._Hartmut_Greven_i._R/2007_03_Dorn-Greven-courtship-and-mating-of-Hemirhamphodon-tengah-Webversion.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "borneo-redline-halfbeak",
+   "path": "care",
+   "current": "\"Soft acidic water, dim light and tannins are required, not optional. Bring lights up gradually and cover every gap, because a sudden flash sends it into the glass or out of the tank. It lays eggs in floating moss, unlike other halfbeaks.\"",
+   "proposed": "\"Keep the water soft and acidic, with dim light and tannins. Bring lights up gradually and cover every gap, because a sudden flash sends it into the glass or out of the tank. It lays eggs in floating moss, unlike other Hemirhamphodon species.\"",
+   "reason": "Egg laying is exceptional within Hemirhamphodon, but other halfbeaks also lay eggs, including members of Zenarchopterus. Care sources recommend tannins without establishing an absolute requirement.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2007.00207.x",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "firemouth-panchax",
+   "path": "sexing",
+   "current": "\"Males have an orange-red throat and a pointed lower tail edge. Females have a plain throat and rounded fins.\"",
+   "proposed": "\"Males have a pointed lower tail edge. Males of the Monrovia form also have an orange-red throat. Females have a plain throat and rounded fins.\"",
+   "reason": "Males of the nominate form lack the orange-red throat found in the Monrovia form.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/epiplatys-dageti-dageti/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-wonder-panchax",
+   "path": "sexing",
+   "current": "\"Males are larger with pointed fins and rows of metallic spots. Females show wider dark bars toward the tail.\"",
+   "proposed": "\"Males are larger and more colourful with pointed fins. Females are smaller with shorter fins. Solid gold fish may lack dark bars entirely.\"",
+   "reason": "A breeder documented a solid gold pair in which neither sex had dark bars. The gold strain cannot reliably be sexed by these markings.",
+   "sourceUrl": "https://www.pvas.com/post/aplocheilus-lineatus-gold",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "blue-panchax",
+   "path": "origin",
+   "current": "\"Lowland ditches, ponds and estuaries from Pakistan to Indonesia\"",
+   "proposed": "\"Lowland ditches, ponds and estuaries of South Asia, east to Myanmar\"",
+   "reason": "The revised classification separates Southeast Asian populations, including native Indonesian fish, as Aplocheilus armatus. Older profiles retain the broader distribution.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/18-toothcarps-killis-and-livebearers/aplocheilus-armatus-2/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-panchax",
+   "path": "compatibility",
+   "current": "\"Mix it with medium fish that live lower down, such as three-spot gouramis, corydoras and larger barbs. Do not add neon tetras or shrimp.\"",
+   "proposed": "\"Mix it with peaceful medium fish that live lower down, such as corydoras and larger barbs. Do not add neon tetras or shrimp.\"",
+   "reason": "Three-spot gouramis occupy the middle and surface layers and can become territorial. They are unsuitable examples of lower-level companions for a surface-dwelling panchax.",
+   "sourceUrl": "https://www.science.nus.edu.sg/wp-content/uploads/sites/11/2024/02/fauna_native_garden_hortpark.pdf#page=45",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gardneri-killifish",
+   "path": "flags",
+   "current": "[\"jumper\",\"conspecific-aggression\",\"one-male\",\"shrimp-eater\",\"needs-cover\"]",
+   "proposed": "[\"jumper\",\"conspecific-aggression\",\"one-male\",\"shrimp-eater\",\"needs-cover\",\"predator\"]",
+   "reason": "Aquarium Co-Op specifically warns that this species can consume tiny fish. The existing flags omit that predation risk.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/top-5-killifish",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "gardneri-killifish",
+   "path": "compatibility",
+   "current": "\"The sturdiest of the common killifish. Kribensis, corydoras and medium tetras work in a larger tank, while small rasboras may be harassed and dwarf shrimp hunted.\"",
+   "proposed": "\"The sturdiest of the common killifish. Kribensis, corydoras and medium tetras work in a larger tank, while tiny rasboras and dwarf shrimp may be eaten.\"",
+   "reason": "Very small tankmates face a documented risk of being eaten, beyond harassment.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/top-5-killifish",
+   "confidence": "medium",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "borneo-redline-halfbeak",
+   "note": "Reliable species-specific evidence for the full 2 to 4 year lifespan is limited."
+  },
+  {
+   "id": "blue-panchax",
+   "note": "The two-male minimum of over 120 cm is plausible, but I could not verify that exact threshold."
+  }
+ ]
+}

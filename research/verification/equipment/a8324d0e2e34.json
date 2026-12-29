@@ -1,0 +1,163 @@
+{
+ "file": "equipment",
+ "ids": [
+  "fish-net",
+  "breeder-box",
+  "light-timer",
+  "gfci-adapter",
+  "automatic-feeder",
+  "circulation-pump",
+  "cooling-fan",
+  "chiller-thermoelectric",
+  "chiller-small",
+  "chiller-medium",
+  "chiller-large",
+  "uv-internal",
+  "uv-inline-small",
+  "uv-inline-large"
+ ],
+ "hashes": {
+  "fish-net": "f83f46c1e0e7",
+  "breeder-box": "1f376b81b903",
+  "light-timer": "12bd52c490dd",
+  "gfci-adapter": "b94fee09cacb",
+  "automatic-feeder": "4bf189d2c9e9",
+  "circulation-pump": "ad953f215333",
+  "cooling-fan": "e55a7d52a44d",
+  "chiller-thermoelectric": "a0bd22712d50",
+  "chiller-small": "3899584e358a",
+  "chiller-medium": "87d69c5523fd",
+  "chiller-large": "bea580e35d3b",
+  "uv-internal": "e8e0d6f374fd",
+  "uv-inline-small": "311447a837e9",
+  "uv-inline-large": "bb0d11bf7e29"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fish-net",
+  "breeder-box",
+  "light-timer",
+  "gfci-adapter",
+  "automatic-feeder",
+  "circulation-pump",
+  "cooling-fan",
+  "chiller-thermoelectric",
+  "chiller-small",
+  "chiller-medium",
+  "chiller-large",
+  "uv-internal",
+  "uv-inline-small",
+  "uv-inline-large"
+ ],
+ "corrections": [
+  {
+   "id": "fish-net",
+   "path": "maintenance",
+   "current": "\"Rinse in hot water and dry fully between tanks to limit the spread of disease. Replace it when the mesh turns rough.\"",
+   "proposed": "\"Disinfect between tanks, rinse thoroughly and dry fully. Replace it when the mesh turns rough.\"",
+   "reason": "A brief hot-water rinse does not reliably disinfect a net. Contaminated nets can spread disease between tanks.",
+   "sourceUrl": "https://ornamentalfish.org/wp-content/uploads/Biosecurity-and-the-ornamental-aquatic-industry-May-2023.pdf#page=14",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "gfci-adapter",
+   "path": "maintenance",
+   "current": "\"Press the test button monthly. Give every cord a drip loop, so that water runs off below the outlet.\"",
+   "proposed": "\"Test monthly and after power cuts. Check that power stops, then press reset and confirm it returns. Give every cord a drip loop.\"",
+   "reason": "Testing interrupts power to the aquarium. The CPSC requires checking that power stops and returns after resetting, and recommends testing after outages.",
+   "sourceUrl": "https://www.cpsc.gov/s3fs-public/099_0.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "circulation-pump",
+   "path": "sizing",
+   "current": "\"For most tanks, add 2 to 4 times the tank volume per hour on top of the filter. River fish tanks need 10 times or more in total.\"",
+   "proposed": "\"Count the filter flow first. Add circulation only if needed and match it to the fish. River fish tanks may need 10 times the tank volume per hour or more in total.\"",
+   "reason": "A regular filter can provide sufficient circulation. Automatically adding extra flow to most tanks can stress fish that prefer gentle currents.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/water-circulation",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "chiller-thermoelectric",
+   "path": "drawbacks",
+   "current": "\"It uses a lot of power for the cooling it gives and is too weak for most axolotl tanks in a hot room. It needs a hole of about 32 mm in a tank, sump or filter.\"",
+   "proposed": "\"It uses a lot of power for the cooling it gives and is too weak for most axolotl tanks in a hot room. Mount it through a 32 mm hole or suspend it from a bracket above the water.\"",
+   "reason": "The IceProbe manufacturer explicitly permits suspending the unit with its probe submerged. Drilling is optional.",
+   "sourceUrl": "https://www.novatecproducts.com/IPAC-50Manual10-28-03.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chiller-small",
+   "path": "drawbacks",
+   "current": "\"It is noisy and blows hot air into the room, so it must not run in a closed cabinet. It needs hoses and a pump of its own.\"",
+   "proposed": "\"It is noisy and blows hot air into the room, so it must not run in a closed cabinet. It needs hoses and a pump or canister filter with suitable flow.\"",
+   "reason": "A compatible canister filter or existing return pump can supply the chiller. A dedicated pump is optional.",
+   "sourceUrl": "https://www.jbjchillers.com/contents/en-us/d10794_residential-aquarium-chiller-installation.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "uv-internal",
+   "path": "maintenance",
+   "current": "\"Replace the bulb after about 6 to 12 months of steady use, since it weakens before it goes dark. Unplug it before opening and never look at a lit bulb.\"",
+   "proposed": "\"Replace the sealed lamp assembly after about 6 to 12 months of steady use. Unplug before servicing, never open the sealed housing and never look at a lit bulb.\"",
+   "reason": "Both cited Green Killing Machine models use sealed replacement lamp assemblies. Opening the lamp housing compromises its waterproof seal.",
+   "sourceUrl": "https://www.gkm.aa-aquarium.com/support",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "uv-inline-small",
+   "path": "watts",
+   "current": "[9,9]",
+   "proposed": "[10.2,10.2]",
+   "reason": "Coralife specifies a 9 W lamp and 10.2 W rated electrical power for the Turbo-Twist 3X.",
+   "sourceUrl": "https://www.coralifeproducts.com/-/media/Project/OneWeb/Coralife/Files/Product-Downloads/Turbo-Twist-UV-Sterilizer-3x/CL_TurboTwist_3x-6x_instructions_Oct23_hq.pdf#page=3",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "uv-inline-large",
+   "path": "watts",
+   "current": "[18,36]",
+   "proposed": "[19,38]",
+   "reason": "Coralife specifies total rated power of 19 W and 38 W for the 6X and 12X respectively. The current figures are lamp wattages.",
+   "sourceUrl": "https://www.coralifeproducts.com/-/media/Project/OneWeb/Coralife/Files/Product-Downloads/Turbo-Twist-UV-Sterilizer-12x/CL_TurboTwist_12x_instructions_Oct23_hq.pdf#page=3",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "uv-inline-large",
+   "path": "maintenance",
+   "current": "\"Replace the lamp about every 6 months of steady use and clean the sleeve at the same time. Shut the flow valves before opening it.\"",
+   "proposed": "\"Replace the lamp about every 6 months of steady use and clean the sleeve at the same time. Unplug the UV unit first, then stop the pump, close the valves and drain the unit before opening.\"",
+   "reason": "Coralife explicitly requires disconnecting UV power before stopping water flow to prevent overheating. Closing valves alone also leaves electrical and UV exposure hazards.",
+   "sourceUrl": "https://www.coralifeproducts.com/-/media/Project/OneWeb/Coralife/Files/Product-Downloads/Turbo-Twist-UV-Sterilizer-12x/CL_TurboTwist_12x_instructions_Oct23_hq.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "chiller-medium",
+   "note": "The stated wattage is plausible for some JBJ units, but TECO lists 315 W for its 1/4 HP model. Actual electrical consumption varies substantially by model."
+  },
+  {
+   "id": "chiller-large",
+   "note": "TECO lists 440 W for its 1/3 HP model, well below the proposed range. Other manufacturers report amperage or cooling capacity, making a general replacement range uncertain."
+  },
+  {
+   "id": "uv-inline-small",
+   "note": "Annual lamp costs depend on whether compatible or original Coralife lamps are used. Coralife's catalog recommends six-month replacement while its manual specifies annual replacement."
+  },
+  {
+   "id": "uv-inline-large",
+   "note": "The annual replacement budget is plausible for compatible bulbs but low for original Coralife lamps. Their catalog and manuals also give different replacement intervals."
+  }
+ ]
+}

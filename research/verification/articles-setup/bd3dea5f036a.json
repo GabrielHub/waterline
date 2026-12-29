@@ -1,0 +1,98 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "substrate-choices-and-depth",
+  "planting-day",
+  "low-tech-planted-tank"
+ ],
+ "hashes": {
+  "substrate-choices-and-depth": "6271b568cdcb",
+  "planting-day": "5afeccb96db5",
+  "low-tech-planted-tank": "01db6aca8656"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "substrate-choices-and-depth",
+  "planting-day",
+  "low-tech-planted-tank"
+ ],
+ "corrections": [
+  {
+   "id": "substrate-choices-and-depth",
+   "path": "sections.0.body",
+   "current": "\"- Sand, 0.2 to 1 mm: natural looking and kind to fish that sift or dig. It holds no nutrients and packs down, so add root tabs for plants.\\n- Fine gravel, 1 to 3 mm: the easiest all-round bed. Roots grip it and water moves through it.\\n- Coarse gravel, over 5 mm: food and waste fall between the stones. Poor for plants and rough on barbels.\\n- Aquasoil: baked clay granules loaded with nutrients. It lowers KH and pH, which suits soft-water plants and shrimp, and it slowly crumbles.\\n- Nutrient layer with a cap: a thin rich layer under gravel. Good value, but hard to replant.\\n- Aragonite, crushed coral and marble chips: calcium carbonate that raises hardness and pH. Right for rift lake cichlids, wrong for soft-water fish.\\n\\nChoose for the fish first. Corydoras, loaches, earth-eaters and rays need smooth sand. Goldfish pick up gravel, and pieces of about 5 to 10 mm can lodge in the mouth, so give them sand or stones too large to swallow.\"",
+   "proposed": "\"- Sand, 0.2 to 1 mm: natural looking and kind to fish that sift or dig. It holds no nutrients and packs down, so add root tabs for plants.\\n- Fine gravel, 1 to 3 mm: the easiest all-round bed. Roots grip it and water moves through it.\\n- Coarse gravel, over 5 mm: food and waste fall between the stones. Poor for plants and rough on barbels if sharp.\\n- Aquasoil: soil granules with varying nutrient levels. Most lower KH and pH, which suits soft-water plants and shrimp, and gradually break down.\\n- Nutrient layer with a cap: a thin rich layer under gravel. Good value, but hard to replant.\\n- Aragonite, crushed coral and marble chips: calcium carbonate that raises hardness and pH. Right for rift lake cichlids, wrong for soft-water fish.\\n\\nChoose for the fish first. Smooth sand suits Corydoras, loaches, earth-eaters and rays. Goldfish pick up gravel, and pieces of about 5 to 10 mm can lodge in the mouth, so give them sand or stones too large to swallow.\"",
+   "reason": "Some aquasoils are unfertilised volcanic soil. Nutrient content and durability vary considerably. Smooth gravel is also suitable for some loaches, as documented by Practical Fishkeeping.",
+   "sourceUrl": "https://www.jbl.de/en/proscapesoil_2026/proscape-mount-aso-soil?country=id",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "substrate-choices-and-depth",
+   "path": "sections.3.body",
+   "current": "\"Aquasoil is the easiest way to grow demanding plants, but it behaves differently from gravel.\\n\\n- It releases ammonium for the first weeks. Change 25 to 50% of the water several times a week and do not add fish until ammonia and nitrite read zero. JBL advises daily partial changes in the first week with its soil.\\n- It pulls carbonate hardness out of the water, often close to zero. Hard tap water uses up this effect faster.\\n- The buffering fades in roughly one to two years, and sooner with large hard-water changes. The pH then drifts up toward your tap water. Structure and root space last longer, and root tabs replace lost nutrients.\\n- Do not rinse it, stir it or gravel-vacuum deep into it. Hover the siphon just above the surface.\\n\\nIt is a poor match for livebearers, goldfish and rift lake cichlids, which want harder water and tend to dig.\"",
+   "proposed": "\"Aquasoil is the easiest way to grow demanding plants, but it behaves differently from gravel.\\n\\n- Some soils release ammonium for the first weeks. Change 25 to 50% of the water several times a week or follow the maker's instructions. Do not add fish until the tank is cycled and ammonia and nitrite read zero.\\n- It pulls carbonate hardness out of the water, often close to zero. Hard tap water uses up this effect faster.\\n- The buffering fades in roughly one to two years, and sooner with large hard-water changes. The pH then drifts up toward your tap water. Structure and root space last longer, and root tabs replace lost nutrients.\\n- Rinse only if the maker recommends it. Do not stir it or gravel-vacuum deep into it. Hover the siphon just above the surface.\\n\\nIt is a poor match for most livebearers, goldfish and rift lake cichlids, which prefer harder water. Digging fish can also disturb the soil.\"",
+   "reason": "Ammonium release varies by product. JBL's ProScape Plant Soil instructions explicitly recommend rinsing and 50% changes every two to three days for the first two weeks. Its general blog gives a different schedule. Livebearers are not generally substrate diggers.",
+   "sourceUrl": "https://www.jbl.de/de-de/productsv2/download_instruction_manual_pdf/25000282#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "planting-day",
+   "path": "sections.1.body",
+   "current": "\"- Take the plant out of its pot and tease away the mineral wool. A few strands left in the roots do no harm, but a lump will rot or float.\\n- Remove yellow, torn or slimy leaves at the base.\\n- Trim roots to about 4 cm. Long roots fold upward in the hole and push the plant out.\\n- Split the pot into small groups.\\n- Rinse everything in tap water and look for snails, eggs and insects.\\n\\nPlants grown in a laboratory cup are free of pests and algae. Wash off the gel before planting. Plants from another aquarium or a shop display can carry snails, planaria or algae, and those sold for ponds or houses may have been treated with insecticide. If you keep shrimp, soak doubtful plants in clean water for a week, changing it daily, or buy laboratory-grown ones.\"",
+   "proposed": "\"- Take the plant out of its pot and tease away the mineral wool. A few strands left in the roots do no harm.\\n- Remove yellow, torn or slimy leaves at the base.\\n- Trim roots to about 4 cm. Long roots fold upward in the hole and push the plant out.\\n- Split the pot into small groups.\\n- Rinse everything in tap water and look for snails, eggs and insects.\\n\\nPlants grown in a laboratory cup are free of pests and algae. Wash off the gel before planting. Plants from another aquarium or a shop display can carry snails, planaria or algae. Nursery plants, including aquarium plants, may have been treated with insecticide. If you keep shrimp, choose laboratory-grown or guaranteed pesticide-free plants. A week of soaking may not remove all residues.\"",
+   "reason": "Pesticide residues can remain for several weeks and kill shrimp. Mineral wool does not rot, and Tropica specifically recommends retaining some as an anchor for carpeting plants.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/an-introduction-to-shrimp/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "planting-day",
+   "path": "sections.3.body",
+   "current": "\"Lay a plate or plastic bag on the substrate and pour onto it slowly, or let water drip from a hose. The first few centimetres matter most. Once the plants are under water you can go a little faster. Slight cloudiness is normal and clears in a few days.\\n\\nReplant anything that floats up. Then start the filter, heater, and CO2 if you use it, and set the timer to 6 hours.\\n\\nDo not add fish that evening. The tank has no working filter bacteria yet, and fresh soil can release ammonia. Begin fishless cycling, or keep testing, and wait until ammonia and nitrite have both been at zero for a week. Tropica suggests three to four weeks before fish. Snails and algae-eating shrimp can go in a little earlier, once ammonia and nitrite read zero.\"",
+   "proposed": "\"Lay a plate or plastic bag on the substrate and pour onto it slowly, or let water drip from a hose. The first few centimetres matter most. Once the plants are under water you can go a little faster. Slight cloudiness is normal and clears in a few days.\\n\\nReplant anything that floats up. Then start the filter, heater, and CO2 if you use it, and set the timer to 6 hours.\\n\\nDo not add fish that evening. A new filter needs time to mature, and fresh soil can release ammonia. Cycle the tank without animals using an ammonia source. Check that it can clear a test dose of ammonia within 24 hours, with both ammonia and nitrite reading zero. Tropica suggests three to four weeks before fish. Wait until the tank is cycled and stable before adding snails or shrimp too.\"",
+   "reason": "An empty aquarium without an ammonia source can read zero for a week without developing adequate biological filtration. Testing alone cannot establish that the tank can process animal waste. Shrimp are particularly vulnerable to an immature tank.",
+   "sourceUrl": "https://www.drtimsaquatics.com/resources/fishless-cycling/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "low-tech-planted-tank",
+   "path": "keyFacts.0.value",
+   "current": "\"15 to 40 umol PAR, or 10 to 20 lumens per litre\"",
+   "proposed": "\"15 to 40 µmol/m²/s at the plants, or roughly 10 to 20 lumens per litre of tank volume\"",
+   "reason": "The light measurement at the plant is photon flux density, which requires area and time in the unit. Lumens per litre are a separate rule of thumb for selecting a light. Both numerical ranges are reasonable.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/par-for-planted-tanks",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "low-tech-planted-tank",
+   "path": "sections.0.body",
+   "current": "\"A low-tech tank keeps every input small so that nothing runs far ahead of the rest. Light is moderate, plants are slow or adaptable, and carbon comes only from the fish, the bacteria in the bed and the air. Growth takes weeks where a CO2 tank takes days. In return, mistakes also develop slowly, and you have time to correct them.\\n\\nIt is the best first planted tank, and a good permanent choice for anyone who wants to look at it more than work on it. The plants still do useful work. They take up ammonia, shade the glass, give fish cover and compete with algae.\\n\\nThe usual cause of failure is a strong light. Many modern LED units are built for CO2 tanks, and at full power over easy plants they grow algae. Buy a light that can be dimmed, or raise it.\"",
+   "proposed": "\"A low-tech tank keeps every input small so that nothing runs far ahead of the rest. Light is moderate, plants are slow or adaptable, and carbon comes from the air, respiration and decomposition. Some plants also use bicarbonate in the water. Growth takes weeks where a CO2 tank takes days. In return, mistakes also develop slowly, and you have time to correct them.\\n\\nIt is the best first planted tank, and a good permanent choice for anyone who wants to look at it more than work on it. The plants still do useful work. They take up ammonia, shade the glass, give fish cover and compete with algae.\\n\\nThe usual cause of failure is a strong light. Many modern LED units are built for CO2 tanks, and at full power over easy plants they grow algae. Buy a light that can be dimmed, or raise it.\"",
+   "reason": "The exclusive list of carbon sources omits dissolved bicarbonate. Many aquatic plants, including the recommended Vallisneria, can use it for photosynthesis.",
+   "sourceUrl": "https://pure.au.dk/portal/en/publications/photosynthetic-inorganic-carbon-acquisition-in-30-freshwater-macr/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "low-tech-planted-tank",
+   "path": "sections.4.body",
+   "current": "\"Green spots on Anubias: the light is too strong or too long, or phosphate is very low. Move the plant into shade and lower the output.\\n\\nHair algae or black beard algae: usually light above what the carbon supply can support, or flow that varies a lot. Cut intensity by a quarter, remove the worst leaves, clean the filter and be patient.\\n\\nPlants not growing at all: check temperature, then feed. Clean sand with no root tabs and very few fish leaves nothing to grow on.\\n\\nCryptocoryne collapse after a move or a big change: leave the roots in place and wait three to four weeks.\\n\\nHoles in Java fern or Hygrophila: likely short of potassium. Dark dots in rows under Java fern leaves are normal and become new plants.\\n\\nChange one thing, wait two weeks and look at the new leaves. Low-tech tanks reward patience, and most problems come from doing too much at once.\"",
+   "proposed": "\"Green spots on Anubias: the light is too strong or too long, or phosphate is very low. Move the plant into shade and lower the output.\\n\\nHair algae or black beard algae: usually light above what the carbon supply can support, or flow that varies a lot. Cut intensity by a quarter, remove the worst leaves, clean the filter and be patient.\\n\\nPlants not growing at all: check temperature, then feed. Clean sand with no root tabs and very few fish leaves nothing to grow on.\\n\\nCryptocoryne collapse after a move or a big change: leave the roots in place and wait three to four weeks.\\n\\nHoles in Java fern or Hygrophila: likely short of potassium. Dark dots under Java fern leaves can be normal spore clusters. Baby plants can also grow on the leaves.\\n\\nChange one thing, wait two weeks and look at the new leaves. Low-tech tanks reward patience, and most problems come from doing too much at once.\"",
+   "reason": "Java fern produces both spore-bearing structures and vegetative plantlets. Rows of spore clusters do not themselves turn into plantlets.",
+   "sourceUrl": "https://idtools.org/tools/1055/index.cfm?entityID=10356&packageID=2197",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "substrate-choices-and-depth",
+   "note": "The risk from disturbing old substrate is documented, but I found no comparative mortality evidence supporting the claim that it causes far more deaths than leaving it alone."
+  }
+ ]
+}

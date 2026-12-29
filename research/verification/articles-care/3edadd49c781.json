@@ -1,0 +1,65 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "rehoming-never-release",
+  "buying-responsibly"
+ ],
+ "hashes": {
+  "rehoming-never-release": "184fade113d7",
+  "buying-responsibly": "4d8a39049c3b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "rehoming-never-release",
+  "buying-responsibly"
+ ],
+ "corrections": [
+  {
+   "id": "rehoming-never-release",
+   "path": "keyFacts.3.value",
+   "current": "\"Down the drain or onto soil, never into a pond or stream\"",
+   "proposed": "\"Down a household drain connected to sewage treatment or onto soil away from waterways, never down a storm drain\"",
+   "reason": "Storm drains can carry untreated aquarium water and invasive organisms directly into natural waterways. The summary needs the distinction already made in the article.",
+   "sourceUrl": "https://www.agriculture.gov.au/agriculture-land/animal/aquatic/how-you-can-protect-aquatic-animal-health",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "rehoming-never-release",
+   "path": "sections.0.body",
+   "current": "\"Letting a fish go in a lake feels generous. It is not. Most released pets die within days or weeks from cold, hunger or predators. They have never had to find food or hide.\\n\\nThe few that survive are the real problem. Goldfish grow large, multiply, tear up plants and turn clear water muddy. Armoured catfish have spread in warm regions such as Florida and Mexico, where they damage fisheries and river banks. The US Geological Survey puts over half of such fish introductions down to aquarium fish that were released or escaped.\\n\\nA released animal can also carry parasites and viruses that local fish have never met. This applies to native species too. A fish that has lived in an aquarium with others from around the world can bring disease back to its own kind.\\n\\nIn many countries and states, release is an offence with real fines. There is no safe place, and that includes park ponds, canals and storm drains.\"",
+   "proposed": "\"Letting a fish go in a lake feels generous. It is not. Most released pets do not survive. Cold, hunger and predators can kill them. Captive-raised fish may struggle to find food or hide.\\n\\nThe few that survive are the real problem. Goldfish grow large, multiply, tear up plants and turn clear water muddy. Armoured catfish have spread in warm regions such as Florida and Mexico, where they damage fisheries and river banks. The US Geological Survey attributed over half of the exotic fish introductions it reported in the United States to aquarium fish that were released or escaped.\\n\\nA released animal can also carry parasites and viruses that local fish have never met. This applies to native species too. A fish that has lived in an aquarium with others from around the world can bring disease back to its own kind.\\n\\nIn many countries and states, release is an offence with real fines. There is no safe place, and that includes park ponds, canals and storm drains.\"",
+   "reason": "Wild-caught aquarium fish have previously found food and avoided predators. Wildlife agencies support poor survival generally, but give no universal days-to-weeks timeframe. The quoted USGS estimate concerned exotic fish introductions in the United States.",
+   "sourceUrl": "https://www.cbd.int/doc/pa/tools/Invasive%20Alien%20Species%20Toolkit.pdf#page=97",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rehoming-never-release",
+   "path": "sections.3.body",
+   "current": "\"Aquarium plants cause as much damage as fish. A small fragment of hydrilla, water hyacinth, cabomba or parrot's feather can start a new stand, and some choke whole lakes.\\n- Never throw trimmings into ponds, ditches or streams.\\n- Dry them fully or freeze them, seal them in a bag and put them in the household bin.\\n- Do not compost them, as seeds and fragments can survive.\\n- Freeze unwanted snails and eggs overnight before you bin them.\\n- Pour tank water down a drain that goes to a treatment plant, or onto soil well away from any stream or drainage ditch. It makes good water for house plants if no medicine or salt has been added.\\n- Rinse nets and buckets before using them outdoors, and never use the same ones for wild ponds.\\n\\nAn outdoor tub or pond must not be able to overflow into a stream when it rains.\"",
+   "proposed": "\"Aquarium plants cause as much damage as fish. A small fragment of hydrilla, water hyacinth, cabomba or parrot's feather can start a new stand, and some choke whole lakes.\\n- Never throw trimmings into ponds, ditches or streams.\\n- Dry them fully or freeze them, seal them in a bag and put them in the household bin.\\n- Do not compost them, as seeds and fragments can survive.\\n- Rehome unwanted snails or ask a vet about humane euthanasia and disposal of eggs. Do not freeze live snails as the sole method of euthanasia.\\n- Pour tank water down a drain that goes to a treatment plant, or onto soil well away from any stream or drainage ditch. If disease is suspected, use the drain only. It makes good water for house plants if no disease is suspected and no medicine or salt has been added.\\n- Clean, disinfect and dry nets and buckets before using them outdoors, and never use the same ones for wild ponds.\\n\\nAn outdoor tub or pond must not be able to overflow into a stream when it rains.\"",
+   "reason": "AVMA guidance for aquatic invertebrates rejects freezing alone as humane euthanasia. Suspected disease also calls for safer wastewater disposal, and rinsing alone does not reliably disinfect equipment.",
+   "sourceUrl": "https://www.socom.mil/SOF-ATL/VRODocumentLibrary/2020-AVMA-GuidelinesEuthanasiaAnimals.pdf#page=89",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "buying-responsibly",
+   "path": "sections.3.body",
+   "current": "\"Roughly nine in ten freshwater aquarium fish come from farms. Farmed fish are used to dry food and tanks. Many strains are hardier in tap water, although some have been inbred for colour and have become weaker.\\n\\nWild-caught is not automatically bad. In parts of the Amazon, small fish are caught by hand in seasonally flooded forest, and the trade gives river communities a reason to protect it. Many of those fish are short-lived and would not survive the dry season in any case. In other places, collecting has harmed rare species with tiny ranges.\\n\\nWhat to do:\\n- Ask where the fish comes from. A shop that knows is a better sign than either answer.\\n- Leave wild-caught fish to keepers who can match their water and quarantine them.\\n- Check the conservation status of anything rare or newly discovered, and prefer captive-bred stock.\\n- Check local law. Some species need a permit or are banned.\"",
+   "proposed": "\"Roughly nine in ten freshwater aquarium fish come from farms. Many farmed fish are used to dry food and tanks, but some need live or frozen food. Many strains are hardier in tap water, although some have been inbred for colour and have become weaker.\\n\\nWild-caught is not automatically bad. In parts of the Amazon, small fish are caught by hand in seasonally flooded forest, and the trade gives river communities a reason to protect it. Many of those fish are short-lived and would not survive the dry season in any case. In other places, collecting has harmed rare species with tiny ranges.\\n\\nWhat to do:\\n- Ask where the fish comes from. A shop that knows is a better sign than either answer.\\n- Leave wild-caught fish to keepers who can match their water and quarantine them.\\n- Check the conservation status of anything rare or newly discovered, and prefer captive-bred stock.\\n- Check local law. Some species need a permit or are banned.\"",
+   "reason": "Captive breeding does not guarantee acceptance of dry food. Aquarium Co-Op reports that most pea puffers are captive-bred and typically refuse dry foods.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/pea-puffer",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "rehoming-never-release",
+   "note": "I could not verify the claimed effect of a small rehoming fee on buyers seeking feeder fish, or the cross-reference to the first aid article."
+  }
+ ]
+}

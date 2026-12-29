@@ -1,0 +1,247 @@
+{
+ "file": "species-loaches",
+ "ids": [
+  "silver-kuhli-loach",
+  "dojo-loach",
+  "large-scaled-weather-loach",
+  "spined-loach",
+  "horsefaced-loach",
+  "forktail-loach",
+  "tiger-hillstream-loach",
+  "spotted-butterfly-loach",
+  "hillstream-loach",
+  "chinese-hillstream-loach",
+  "panda-loach",
+  "ornate-borneo-sucker"
+ ],
+ "hashes": {
+  "silver-kuhli-loach": "c35dea638c95",
+  "dojo-loach": "293ee04aa92f",
+  "large-scaled-weather-loach": "8053384c38db",
+  "spined-loach": "e0aff6e31887",
+  "horsefaced-loach": "192acdc09b8d",
+  "forktail-loach": "ec467311efe2",
+  "tiger-hillstream-loach": "42cdf2e9b0bd",
+  "spotted-butterfly-loach": "15064eb0789a",
+  "hillstream-loach": "08fd0fb556b3",
+  "chinese-hillstream-loach": "7a430a4a9abe",
+  "panda-loach": "682438d6d2a5",
+  "ornate-borneo-sucker": "e40a2feb7d34"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "silver-kuhli-loach",
+  "dojo-loach",
+  "large-scaled-weather-loach",
+  "spined-loach",
+  "horsefaced-loach",
+  "forktail-loach",
+  "tiger-hillstream-loach",
+  "spotted-butterfly-loach",
+  "hillstream-loach",
+  "chinese-hillstream-loach",
+  "panda-loach",
+  "ornate-borneo-sucker"
+ ],
+ "corrections": [
+  {
+   "id": "silver-kuhli-loach",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Adult shrimp are generally safe, but this small crustacean predator can eat newly hatched shrimp.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/pangio-anguillaris/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "silver-kuhli-loach",
+   "path": "flags",
+   "current": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"escape-artist\",\"jumper\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "Pangio have small body scales despite appearing scaleless. The separate medication precaution remains appropriate.",
+   "sourceUrl": "https://thescientificfishkeeper.co.uk/2025/08/23/pangio-kuhli-loaches-the-eel-loach-we-overlook/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "dojo-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"invasive-regulated\",\"burrower\",\"digger\",\"fine-sand\",\"escape-artist\",\"jumper\",\"air-breather\",\"needs-cover\",\"scaleless\",\"medication-sensitive\",\"snail-eater\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"invasive-regulated\",\"burrower\",\"digger\",\"fine-sand\",\"escape-artist\",\"jumper\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"snail-eater\",\"shrimp-eater\"]",
+   "reason": "Fishes of Australia explicitly describes reduced scales embedded in the skin.",
+   "sourceUrl": "https://fishesofaustralia.net.au/home/species/4333",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "large-scaled-weather-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"invasive-regulated\",\"burrower\",\"digger\",\"fine-sand\",\"escape-artist\",\"jumper\",\"air-breather\",\"needs-cover\",\"scaleless\",\"medication-sensitive\",\"snail-eater\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"invasive-regulated\",\"burrower\",\"digger\",\"fine-sand\",\"escape-artist\",\"jumper\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"snail-eater\",\"shrimp-eater\"]",
+   "reason": "Published microscopy documents this species' body scales and their structure.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9367982/pdf/#page=2",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "large-scaled-weather-loach",
+   "path": "care",
+   "current": "\"Often sold as a golden or ordinary dojo; the tall fleshy ridges on the tail base and lack of a dark spot there give it away. Provide soft sand, a sealed lid and no tropical heat. It has established itself in Europe and Japan, and in the UK the dojo loach is the only Misgurnus cleared for sale, so check the law first.\"",
+   "proposed": "\"Often sold as a golden or ordinary dojo. The tall fleshy ridges on the tail base and lack of a dark spot there give it away. Provide soft sand, a sealed lid and no tropical heat. It has established itself in Europe and Japan. Check local restrictions before buying, as UK rules vary by nation.\"",
+   "reason": "The UK-wide sales claim is outdated. Northern Ireland listed the dojo loach as invasive on 7 August 2025, and the 12-month retail transition has expired.",
+   "sourceUrl": "https://www.daera-ni.gov.uk/articles/eu-invasive-alien-species",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "spined-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"cool-water\",\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"air-breather\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "The Bavarian environmental authority describes tiny body scales and facultative intestinal air breathing.",
+   "sourceUrl": "https://www.lfu.bayern.de/natur/natura_2000/ffh/tier_pflanzenarten/doc/fische.pdf#page=11",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "horsefaced-loach",
+   "path": "flags",
+   "current": "[\"burrower\",\"digger\",\"fine-sand\",\"nocturnal\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"burrower\",\"digger\",\"fine-sand\",\"nocturnal\",\"jumper\",\"medication-sensitive\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\"]",
+   "reason": "The taxonomic revision describes scales covering most of the body, with some embedded in the skin.",
+   "sourceUrl": "https://mapress.com/zt/article/download/zootaxa.4341.2.1/12794/12814#page=11",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "horsefaced-loach",
+   "path": "origin",
+   "current": "\"Sumatra, Borneo, Java and Peninsular Malaysia, on sandy river beds; similar species occur in Thailand\"",
+   "proposed": "\"Sumatra, Borneo, Java, Peninsular Malaysia and southern Thailand, on sandy river beds\"",
+   "reason": "The 2017 taxonomic revision confirms that A. dialuzona itself occurs as far north as southern Thailand.",
+   "sourceUrl": "https://mapress.com/zt/article/download/zootaxa.4341.2.1/12794/12814#page=11",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "forktail-loach",
+   "path": "flags",
+   "current": "[\"long-fins\",\"conspecific-aggression\",\"territorial\",\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"jumper\",\"scaleless\",\"medication-sensitive\",\"blackwater\",\"wild-caught\"]",
+   "proposed": "[\"long-fins\",\"conspecific-aggression\",\"territorial\",\"burrower\",\"fine-sand\",\"nocturnal\",\"needs-cover\",\"jumper\",\"medication-sensitive\",\"blackwater\",\"wild-caught\"]",
+   "reason": "The taxonomic description of Vaillantella documents overlapping, relatively large scales.",
+   "sourceUrl": "https://repository.naturalis.nl/pub/318250/ZM1977052008.pdf#page=2",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "tiger-hillstream-loach",
+   "path": "groupNote",
+   "current": "\"Six is best and needed if you hope for fry. Two often means one is driven off every feeding rock.\"",
+   "proposed": "\"Six or more is best for natural behaviour. A pair can breed, but one may bully the other over feeding spots.\"",
+   "reason": "Seriously Fish documents spawning by an adult pair. Six is a social recommendation rather than a breeding requirement.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/sewellia-lineolata",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tiger-hillstream-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"territorial\",\"conspecific-aggression\",\"cool-water\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"conspecific-aggression\",\"cool-water\"]",
+   "reason": "Kottelat describes and illustrates body scales from three different regions of S. lineolata.",
+   "sourceUrl": "https://repository.naturalis.nl/pub/318523/ZM1994068011.pdf#page=3",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "spotted-butterfly-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"territorial\",\"conspecific-aggression\",\"cool-water\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"conspecific-aggression\",\"cool-water\",\"wild-caught\"]",
+   "reason": "The systematic revision describes lateral body scales as a feature of Sewellia. SEW01 remains undescribed.",
+   "sourceUrl": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/46rbz271-288.pdf#page=2",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "hillstream-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "reason": "A comparative study of fish skin documents scales in Beaufortia kweichowensis.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443616/pdf/#page=5",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "chinese-hillstream-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"territorial\",\"conspecific-aggression\",\"cool-water\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"conspecific-aggression\",\"cool-water\"]",
+   "reason": "The 2024 taxonomic revision reports 66 to 74 lateral scales in P. myersi.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/1749-4877.12761?af=R",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "panda-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"cool-water\",\"needs-cover\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"cool-water\",\"needs-cover\",\"wild-caught\"]",
+   "reason": "Seriously Fish reports 71 to 75 lateral-line scales and some territorial defence of preferred feeding spots.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/yaoshania-pachychilus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "ornate-borneo-sucker",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "reason": "The original species description records 60 to 64 lateral-line scales. The belly is unscaled.",
+   "sourceUrl": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/04/46rbz361-371.pdf#page=4",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "silver-kuhli-loach",
+   "note": "Species-specific longevity evidence is limited. The listed lifespan is plausible for kuhli loaches."
+  },
+  {
+   "id": "large-scaled-weather-loach",
+   "note": "The 8 to 15 year lifespan could not be independently confirmed for this species."
+  },
+  {
+   "id": "spined-loach",
+   "note": "Published ages vary considerably, with some research recording seven years. The eight-year upper limit remains uncertain."
+  },
+  {
+   "id": "horsefaced-loach",
+   "note": "Specialist sources require sand deep enough for complete burial but do not establish an exact 8 cm minimum."
+  },
+  {
+   "id": "forktail-loach",
+   "note": "Reliable species-specific lifespan data are scarce, and specialist sources disagree about preferred current strength."
+  },
+  {
+   "id": "spotted-butterfly-loach",
+   "note": "The trade identification is supported, but the species remains undescribed and its precise lifespan is uncertain."
+  },
+  {
+   "id": "chinese-hillstream-loach",
+   "note": "Published aquarium longevity estimates differ substantially, from 2 to 4 years to 8 to 10 years."
+  },
+  {
+   "id": "panda-loach",
+   "note": "Specialist sources disagree about successful captive breeding. The advanced breeding classification remains uncertain."
+  },
+  {
+   "id": "ornate-borneo-sucker",
+   "note": "The captive lifespan, exact water tolerances and sexing advice remain poorly documented for this particular species."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "file": "species-barbs-sharks",
+ "ids": [
+  "tiger-barb",
+  "cherry-barb",
+  "rosy-barb",
+  "black-ruby-barb",
+  "odessa-barb",
+  "gold-barb",
+  "checker-barb",
+  "tinfoil-barb",
+  "red-tailed-tinfoil-barb",
+  "denison-barb",
+  "bala-shark",
+  "rainbow-shark"
+ ],
+ "hashes": {
+  "tiger-barb": "6631b3ab1545",
+  "cherry-barb": "102d968d0c3e",
+  "rosy-barb": "5fc33132176c",
+  "black-ruby-barb": "2a5189dec66b",
+  "odessa-barb": "2e7267986ee3",
+  "gold-barb": "e469a5107ccc",
+  "checker-barb": "fa3b153c943d",
+  "tinfoil-barb": "d0bfed88d648",
+  "red-tailed-tinfoil-barb": "c67ff0b5b4fa",
+  "denison-barb": "1df6be2a01a8",
+  "bala-shark": "c5d2dcf16236",
+  "rainbow-shark": "124d61bc58a7"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "tiger-barb",
+  "cherry-barb",
+  "rosy-barb",
+  "black-ruby-barb",
+  "odessa-barb",
+  "gold-barb",
+  "checker-barb",
+  "tinfoil-barb",
+  "red-tailed-tinfoil-barb",
+  "denison-barb",
+  "bala-shark",
+  "rainbow-shark"
+ ],
+ "corrections": [
+  {
+   "id": "cherry-barb",
+   "path": "scientific",
+   "current": "\"Puntius titteya\"",
+   "proposed": "\"Rohanella titteya\"",
+   "reason": "The 2023 taxonomic revision established Rohanella for the cherry barb. Eschmeyer's Catalog of Fishes accepts this combination.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/zsc.12618",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cherry-barb",
+   "path": "aliases.0",
+   "current": "\"Rohanella titteya\"",
+   "proposed": "\"Puntius titteya\"",
+   "reason": "The former scientific name belongs in the aliases after updating the accepted genus.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/cherry-barb-",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "black-ruby-barb",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Fishkeeper and Shirley Aquatics both warn that black ruby barbs nibble fine-leaved plants.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/black-ruby-barb",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-ruby-barb",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"shrimp-eater\"]",
+   "proposed": "[\"needs-cover\",\"shrimp-eater\",\"hybridises\"]",
+   "reason": "Published research documents viable hybrids with Cuming's barb and the ticto barb, Pethia stoliczkana.",
+   "sourceUrl": "https://www.threatenedtaxa.org/index.php/JoTT/article/download/677/1193/1266?inline=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "black-ruby-barb",
+   "path": "groupNote",
+   "current": "\"Eight or more of both sexes. Rival males only show the dark purple and ruby pattern when others are there to compete with.\"",
+   "proposed": "\"Eight or more of both sexes. Males show their strongest dark purple and ruby colours when spawning or competing with other males.\"",
+   "reason": "Males also develop intense breeding colours when spawning as a pair. Competition enhances coloration but is not essential.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/puntius-nigrofasciatus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "odessa-barb",
+   "path": "care",
+   "current": "\"This is one of the few colourful barbs that is happy in hard, alkaline tap water. Keep it at 18 to 25 C and against a dark background, or the red band on the males fades.\"",
+   "proposed": "\"This is one of the few colourful barbs that is happy in hard, alkaline tap water. Keep it at 18 to 25 C. A dark substrate and planting help bring out the red band on males.\"",
+   "reason": "Dark surroundings can improve colour, but the male stripe does not depend on a dark background. Seriously Fish describes decor as relatively unimportant.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pethia-padamya/",
+   "confidence": "medium",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "cherry-barb",
+   "note": "Reports differ on adult dwarf shrimp safety. Aquarium Co-Op warns that adults may also be attacked. The existing caution rating is appropriate."
+  },
+  {
+   "id": "black-ruby-barb",
+   "note": "Sources disagree on which sex grows longer. Females are consistently described as fuller-bodied."
+  },
+  {
+   "id": "red-tailed-tinfoil-barb",
+   "note": "The Mekong River Commission documents farmed ornamental stock. I could not establish how commonly aquarium specimens are wild-caught."
+  }
+ ]
+}

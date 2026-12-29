@@ -1,0 +1,265 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "red-bellied-pacu",
+  "black-pacu",
+  "vampire-tetra",
+  "african-pike-characin",
+  "african-tigerfish",
+  "goliath-tiger-fish",
+  "red-wolf-fish",
+  "wolf-fish",
+  "sixbar-distichodus",
+  "long-nosed-distichodus",
+  "silver-distichodus",
+  "rocket-gar"
+ ],
+ "hashes": {
+  "red-bellied-pacu": "1e5a04cb3532",
+  "black-pacu": "1fee4a1c417d",
+  "vampire-tetra": "204431744f76",
+  "african-pike-characin": "36343030d538",
+  "african-tigerfish": "81e83303c160",
+  "goliath-tiger-fish": "60e1809b9943",
+  "red-wolf-fish": "53da6c408aaf",
+  "wolf-fish": "a0113f794340",
+  "sixbar-distichodus": "02c7f511c2aa",
+  "long-nosed-distichodus": "08eae06c582c",
+  "silver-distichodus": "85b1153031de",
+  "rocket-gar": "a3773d2c9855"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "red-bellied-pacu",
+  "black-pacu",
+  "vampire-tetra",
+  "african-pike-characin",
+  "african-tigerfish",
+  "goliath-tiger-fish",
+  "red-wolf-fish",
+  "wolf-fish",
+  "sixbar-distichodus",
+  "long-nosed-distichodus",
+  "silver-distichodus",
+  "rocket-gar"
+ ],
+ "corrections": [
+  {
+   "id": "red-bellied-pacu",
+   "path": "origin",
+   "current": "\"Amazon and Orinoco basins; escaped fish turn up in Florida and elsewhere\"",
+   "proposed": "\"Amazon basin. Escaped fish turn up in Florida and elsewhere.\"",
+   "reason": "The 2019 taxonomic revision restricted P. brachypomus to the Amazon basin and described the Orinoco population as P. orinoquensis.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31017302/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-bellied-pacu",
+   "path": "diet",
+   "current": "\"herbivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Although fruit and seeds dominate seasonally, this species also regularly eats crustaceans, insects and fish. Dietary studies classify it as omnivorous.",
+   "sourceUrl": "https://animaldiversity.org/accounts/Piaractus_brachypomus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-bellied-pacu",
+   "path": "flags",
+   "current": "[\"plant-eater\",\"shrimp-eater\",\"snail-eater\",\"jumper\",\"not-recommended\"]",
+   "proposed": "[\"plant-eater\",\"shrimp-eater\",\"snail-eater\",\"jumper\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "Utah explicitly prohibits possession of Piaractus brachypomus without a variance.",
+   "sourceUrl": "https://wildlife.utah.gov/cip/tables",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-bellied-pacu",
+   "path": "care",
+   "current": "\"Often sold as a harmless piranha at 5 cm, it grows to 65 cm or more and 10 kg within a few years, and zoos rarely accept unwanted ones. It breaks heaters, plants and glass lids. Never release it.\"",
+   "proposed": "\"Often sold as a harmless piranha at 5 cm, it can grow to 65 cm or more and weigh 10 kg. Zoos rarely accept unwanted ones. It breaks heaters, plants and glass lids. Never release it.\"",
+   "reason": "The stated growth timeline is misleading. Published growth data estimate about 4 kg at five years, with 10 kg reached much later. Captive broodstock studies also report substantially lower weights at four years.",
+   "sourceUrl": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers20-05/010027698.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-pacu",
+   "path": "flags",
+   "current": "[\"plant-eater\",\"shrimp-eater\",\"snail-eater\",\"jumper\",\"not-recommended\"]",
+   "proposed": "[\"plant-eater\",\"shrimp-eater\",\"snail-eater\",\"jumper\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "Malaysia's fisheries regulations explicitly list Colossoma among prohibited fish genera, with restrictions on keeping and exhibiting live specimens.",
+   "sourceUrl": "https://lom.agc.gov.my/ilims/upload/portal/akta/outputp/2123193/PUA122.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vampire-tetra",
+   "path": "aliases",
+   "current": "[\"Payara\",\"Sabre-tooth tetra\",\"Vampire fish\",\"Dracula fish\",\"Hydrolycus armatus\"]",
+   "proposed": "[\"Payara\",\"Sabre-tooth tetra\",\"Vampire fish\",\"Dracula fish\",\"Scomb\"]",
+   "reason": "Hydrolycus armatus is a separate, much larger species. Treating it as an alias risks serious mistakes in housing.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hydrolycus-scomberoides/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "vampire-tetra",
+   "path": "minGroup",
+   "current": "3",
+   "proposed": "1",
+   "reason": "Seriously Fish recommends keeping this species alone or with suitable companions. Three is the recommended minimum when keeping a group of its own species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hydrolycus-scomberoides/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vampire-tetra",
+   "path": "groupNote",
+   "current": "\"Three or more of equal size, because a pair fights and single fish are very nervous.\"",
+   "proposed": "\"One, or at least three of similar size in a suitably large tank.\"",
+   "reason": "Solitary housing is recommended for this species. The claim that solitary fish necessarily become very nervous is unsupported.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hydrolycus-scomberoides/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vampire-tetra",
+   "path": "temperament",
+   "current": "\"aggressive\"",
+   "proposed": "\"peaceful\"",
+   "reason": "Seriously Fish and Aquarium Glaser describe a relatively peaceful predator that can coexist with calm fish too large to swallow.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/hydrolycus-scomberoides/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vampire-tetra",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\",\"medication-sensitive\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\",\"medication-sensitive\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "Texas prohibits all species of Hydrolycus.",
+   "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-pike-characin",
+   "path": "aliases",
+   "current": "[\"African pike\",\"Kafue pike\",\"Hepsetus\"]",
+   "proposed": "[\"African pike\",\"Hepsetus\"]",
+   "reason": "Following the revision of Hepsetus, the Kafue pike is H. cuvieri. H. odoe does not occur in the Kafue River system.",
+   "sourceUrl": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=894&id=67377",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-pike-characin",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"needs-cover\",\"shrimp-eater\",\"wild-caught\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"jumper\",\"needs-cover\",\"shrimp-eater\",\"wild-caught\",\"invasive-regulated\",\"not-recommended\"]",
+   "reason": "Texas prohibits all African pike fishes in the family Hepsetidae.",
+   "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-tigerfish",
+   "path": "aliases",
+   "current": "[\"Tiger fish\",\"Ngwesh\",\"Tiervis\",\"Striped water dog\",\"Hydrocynus forskahlii\"]",
+   "proposed": "[\"Tiger fish\",\"Ngwesh\",\"Tiervis\",\"Striped water dog\",\"Striped tigerfish\"]",
+   "reason": "Hydrocynus forskahlii is a distinct recognized species. The proposed historical synonymy with H. vittatus was rejected on morphological grounds.",
+   "sourceUrl": "https://faunafri.africamuseum.be/alestidae/hydrocyini/hydrocynus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-tigerfish",
+   "path": "groupNote",
+   "current": "\"One, or a group raised together in a pond-sized tank with constant feeding.\"",
+   "proposed": "\"One, or a group of similar-sized fish raised together in a pond-sized tank.\"",
+   "reason": "Constant feeding is unsafe advice for large predatory fish. Overfeeding can cause disease and serious water quality problems.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/how-often-to-feed-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "silver-distichodus",
+   "path": "aliases",
+   "current": "[\"Dwarf distichodus\",\"Red-finned distichodus\"]",
+   "proposed": "[\"Red-finned distichodus\"]",
+   "reason": "Dwarf distichodus is the established common name of the much smaller Distichodus decemmaculatus. Aquarium references distinguish it from D. affinis.",
+   "sourceUrl": "https://aquafisher.org/en/characiformes/genus-distichodus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "silver-distichodus",
+   "path": "compatibility",
+   "current": "\"The only distichodus for a normal community, alongside Congo tetras, synodontis, small bichirs and peaceful cichlids. Long-finned and slow fish may get nibbled.\"",
+   "proposed": "\"Suitable for a spacious community alongside Congo tetras, synodontis, small bichirs and peaceful cichlids. Long-finned and slow fish may get nibbled.\"",
+   "reason": "Other species, particularly the small and peaceful D. decemmaculatus, are also suitable for community aquariums.",
+   "sourceUrl": "https://www.diendancacanh.com/book/Fish/The_New_Guide_To_Aquarium_Fish_Mary_Bailey_Gina_Sanford.pdf#page=57",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "rocket-gar",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"shrimp-eater\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"predator\",\"jumper\",\"shrimp-eater\",\"slow-eater\",\"wild-caught\",\"invasive-regulated\"]",
+   "reason": "Texas prohibits all species of Ctenolucius and Boulengerella.",
+   "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "black-pacu",
+   "note": "The specific recommendation to keep rays away from its feeding area lacks reliable supporting evidence."
+  },
+  {
+   "id": "vampire-tetra",
+   "note": "The captive lifespan range is poorly documented, and sources disagree about the required current strength."
+  },
+  {
+   "id": "african-pike-characin",
+   "note": "Many lifespan and feeding reports predate the species split. The exact 15 cm prey cutoff remains unverified."
+  },
+  {
+   "id": "african-tigerfish",
+   "note": "Seriously Fish reports aquarium breeding, but published captive reproduction involves artificial induction. Routine aquarium breeding remains unconfirmed."
+  },
+  {
+   "id": "goliath-tiger-fish",
+   "note": "The 15,000 litre recommendation is a rough specialist estimate. Reliable captive lifespan and minimum tank-length data are scarce."
+  },
+  {
+   "id": "red-wolf-fish",
+   "note": "The dorsal-fin sexing distinction has specialist support, but its reliability across the species complex and the upper lifespan estimate remain uncertain."
+  },
+  {
+   "id": "wolf-fish",
+   "note": "The broad distribution covers a species complex. Reliable captive lifespan and adult housing studies are limited."
+  },
+  {
+   "id": "sixbar-distichodus",
+   "note": "Seriously Fish recommends 240 cm and 1,296 litres for one adult, while other sources allow considerably smaller tanks. The stated minimum falls between recommendations."
+  },
+  {
+   "id": "long-nosed-distichodus",
+   "note": "The exact five-fish threshold, 1,000 litre group minimum and captive lifespan lack strong corroboration."
+  },
+  {
+   "id": "silver-distichodus",
+   "note": "The precise three-fish minimum, lifespan and claim that feeding greens prevents fin-nipping remain unverified."
+  },
+  {
+   "id": "rocket-gar",
+   "note": "Group housing is supported, but reliable evidence for solitary fish refusing food and the exact captive lifespan is limited."
+  }
+ ]
+}

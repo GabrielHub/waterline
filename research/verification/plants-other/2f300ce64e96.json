@@ -1,0 +1,109 @@
+{
+ "file": "plants-other",
+ "ids": [
+  "anubias-gracilis",
+  "bucephalandra",
+  "bucephalandra-kedagang",
+  "bucephalandra-wavy-green",
+  "bucephalandra-brownie-ghost",
+  "bucephalandra-red",
+  "java-moss",
+  "spiky-moss",
+  "flame-moss",
+  "taiwan-moss",
+  "christmas-moss",
+  "mini-christmas-moss"
+ ],
+ "hashes": {
+  "anubias-gracilis": "744d6eda4c59",
+  "bucephalandra": "c0ec77d02f88",
+  "bucephalandra-kedagang": "53a99176b4b4",
+  "bucephalandra-wavy-green": "d50ad52854d1",
+  "bucephalandra-brownie-ghost": "6ef3d18ca3af",
+  "bucephalandra-red": "76ff47cb295c",
+  "java-moss": "e689520748e5",
+  "spiky-moss": "0d8979e3e248",
+  "flame-moss": "e3ace909fe18",
+  "taiwan-moss": "20dd3d9dca99",
+  "christmas-moss": "c636bbe6dc85",
+  "mini-christmas-moss": "091bab88ced9"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "anubias-gracilis",
+  "bucephalandra",
+  "bucephalandra-kedagang",
+  "bucephalandra-wavy-green",
+  "bucephalandra-brownie-ghost",
+  "bucephalandra-red",
+  "java-moss",
+  "spiky-moss",
+  "flame-moss",
+  "taiwan-moss",
+  "christmas-moss",
+  "mini-christmas-moss"
+ ],
+ "corrections": [
+  {
+   "id": "anubias-gracilis",
+   "path": "aliases.1",
+   "current": "\"Anubias hederifolia (trade name)\"",
+   "proposed": "\"Anubias hederafolius (trade name)\"",
+   "reason": "Flowgrow and Aquasabi document the trade name as Anubias hederafolius.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/anubias-gracilis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bucephalandra",
+   "path": "aliases.2",
+   "current": "\"Bucephalandra motleyana\"",
+   "proposed": "\"Bucephalandra motleyana (misapplied trade name)\"",
+   "reason": "Bucephalandra motleyana is a distinct accepted species. Its name has been incorrectly applied to other aquarium bucephalandras.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/bucephalandra-motleyana",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "java-moss",
+   "path": "care",
+   "current": "\"Spread it thinly over wood, stone or mesh and trim it when it thickens. It tolerates warm water but looks best below about 26 C.\"",
+   "proposed": "\"Spread it thinly over wood, stone or mesh and trim it when it thickens. It tolerates warm water but looks best below about 26 C. Bermuda prohibits keeping or propagating Java moss as an invasive species.\"",
+   "reason": "Bermuda's Invasive Alien Species Act 2021 explicitly lists Taxiphyllum barbieri in Schedule 1, entry 97. Section 4 prohibits possession and propagation.",
+   "sourceUrl": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/2021/Invasive%20Alien%20Species%20Act%202021",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "taiwan-moss",
+   "path": "aliases.0",
+   "current": "\"Isopterygium sp. (trade name)\"",
+   "proposed": "\"Isopterygium alternans\"",
+   "reason": "Isopterygium alternans is the documented synonym of Taxiphyllum alternans. The unidentified Isopterygium sp. sold as Mini Taiwan moss is a different plant.",
+   "sourceUrl": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=16338",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "christmas-moss",
+   "path": "problems",
+   "current": "\"It grows more slowly than java moss and branches poorly in weak light. It holds on loosely, so thread may be needed for a long time.\"",
+   "proposed": "\"It grows more slowly than java moss and branches poorly in weak light. Tie it in place until it attaches firmly.\"",
+   "reason": "DOOA and Tropica describe Christmas moss as attaching firmly or readily to wood and stone. The claim that it holds on loosely is misleading.",
+   "sourceUrl": "https://www.dooa.jp/en/news/2019/03/mizukusafocus_015/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "spiky-moss",
+   "note": "Flowgrow considers Peacock and Spiky moss identical, while ADA describes them separately. Their exact identity remains unresolved."
+  },
+  {
+   "id": "flame-moss",
+   "note": "The slow growth and upright habit are supported, but I could not verify how many weeks the twisted shape takes to recover after heavy trimming."
+  }
+ ]
+}

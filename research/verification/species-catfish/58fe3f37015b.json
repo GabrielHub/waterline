@@ -1,0 +1,165 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "hybrid-synodontis",
+  "dwarf-synodontis",
+  "polka-dot-synodontis",
+  "ocellifer-catfish",
+  "orange-striped-synodontis",
+  "one-spot-synodontis",
+  "lake-malawi-synodontis",
+  "high-fin-synodontis",
+  "big-nosed-upside-down-catfish",
+  "moustache-synodontis",
+  "poll-synodontis",
+  "paynes-catfish"
+ ],
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hybrid-synodontis",
+  "dwarf-synodontis",
+  "polka-dot-synodontis",
+  "ocellifer-catfish",
+  "orange-striped-synodontis",
+  "one-spot-synodontis",
+  "lake-malawi-synodontis",
+  "high-fin-synodontis",
+  "big-nosed-upside-down-catfish",
+  "moustache-synodontis",
+  "poll-synodontis",
+  "paynes-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "polka-dot-synodontis",
+   "path": "care",
+   "current": "\"It is strictly nocturnal, so a dim night light is the best way to see it. It can live more than 20 years, which makes a permanent 150 cm tank part of the decision.\"",
+   "proposed": "\"It is mainly nocturnal but may learn to come out for daytime feeds. It can live more than 20 years, which makes a permanent 150 cm tank part of the decision.\"",
+   "reason": "Tropical Fish Hobbyist reports that these fish usually learn to feed during daylight. Seriously Fish also describes occasional daytime activity.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/synodontis-angelica",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "polka-dot-synodontis",
+   "path": "sexing",
+   "current": "\"Females become much rounder; no colour difference.\"",
+   "proposed": "\"Mature females are fuller bodied and may lose much of their colour and spotting.\"",
+   "reason": "Mature females can become noticeably plainer than males, contrary to the claim that there is no colour difference.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-angelicus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "one-spot-synodontis",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"territorial\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"territorial\",\"conspecific-aggression\"]",
+   "reason": "Seriously Fish specifically identifies aggression toward its own species and recommends solitary housing except in very large aquariums.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-notatus",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "lake-malawi-synodontis",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"predator\",\"shrimp-eater\",\"territorial\",\"conspecific-aggression\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"predator\",\"shrimp-eater\",\"territorial\",\"wild-caught\",\"venomous\"]",
+   "reason": "Ichthyologist Michael Oliver documented rapid painful swelling following a spine puncture. My-Fish also identifies venomous spines. Several husbandry sources distinguish aggression toward other Synodontis species from tolerance of its own kind.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/synodontis-njassae-njassa-fiederbartwels/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "lake-malawi-synodontis",
+   "path": "groupNote",
+   "current": "\"It fights its own kind in cramped tanks. Keep one, or several only above 500 L.\"",
+   "proposed": "\"It usually tolerates its own kind but may fight other Synodontis species. Provide plenty of separate rock shelters.\"",
+   "reason": "Seriously Fish and AquaInfo describe aggression primarily toward other Synodontis species. Group size recommendations vary considerably, and the stated 500 L cutoff is not established.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-njassae",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "lake-malawi-synodontis",
+   "path": "sexing",
+   "current": "\"No external difference is well documented; females are rounder.\"",
+   "proposed": "\"Mature females are rounder. Males usually have a taller, more pointed dorsal fin.\"",
+   "reason": "Seriously Fish and AquaInfo both document the difference in dorsal fin shape.",
+   "sourceUrl": "https://aquainfo.nl/artikel/synodontis-njassae/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "moustache-synodontis",
+   "path": "care",
+   "current": "\"It swims inverted at the surface and strains food with broad, frilled whiskers. The 5 cm fish in shops grows past 35 cm, so it needs a tank 2 m long.\"",
+   "proposed": "\"It swims inverted at the surface, sweeping food into its mouth with its whiskers and filtering it with its gill rakers. The 5 cm fish in shops grows past 35 cm, so it needs a tank 2 m long.\"",
+   "reason": "The barbels direct food toward the mouth. The numerous gill rakers perform the filtering.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/synodontis-membranaceus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "poll-synodontis",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"shrimp-eater\",\"wild-caught\",\"venomous\"]",
+   "reason": "Wright's peer-reviewed histological study directly demonstrated venom glands associated with the fin spines of S. polli. The missing handling warning could expose keepers to injury.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1558-5646.2010.01149.x",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "poll-synodontis",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "ScotCat documents repeated successful aquarium spawnings by Catfish Study Group breeder Bob Barnes and includes a photograph of six-week-old offspring.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/synodontis_polli.htm",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "poll-synodontis",
+   "path": "compatibility",
+   "current": "\"Belongs with Tanganyikan cichlids of 6 cm and up, and tolerates hard-water rainbowfish. Shell-dweller fry will be eaten.\"",
+   "proposed": "\"Belongs with Tanganyikan cichlids of 6 cm and up, and tolerates hard-water rainbowfish. Do not assume shell-dweller fry are safe.\"",
+   "reason": "A 2026 study found predominantly herbivorous feeding in wild S. polli. Aquarium sources advise caution with tiny fish, but inevitable fry predation is not supported.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13199399/",
+   "confidence": "medium",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "hybrid-synodontis",
+   "note": "Parentage varies between farms, so adult size, lifespan and a fixed 5 cm prey threshold cannot be established for every hybrid."
+  },
+  {
+   "id": "dwarf-synodontis",
+   "note": "Fishkeeper recommends five or more, while Seriously Fish gives no numerical minimum. Four is not clearly unsafe."
+  },
+  {
+   "id": "ocellifer-catfish",
+   "note": "Aquarium Glaser recommends groups of five, while other specialist profiles allow solitary housing. The minimum group remains unsettled."
+  },
+  {
+   "id": "orange-striped-synodontis",
+   "note": "Fishkeeper recommends at least five for welfare, while Seriously Fish and ScotCat do not establish an obligatory group minimum."
+  },
+  {
+   "id": "lake-malawi-synodontis",
+   "note": "Specialist sources disagree on solitary versus group housing and the necessary tank size. The precise minimum group and volume remain uncertain."
+  },
+  {
+   "id": "poll-synodontis",
+   "note": "Recent field research identifies herbivory, while earlier studies document small invertebrates and aquarium sources report acceptance of meaty foods. A categorical change to the captive diet remains uncertain."
+  },
+  {
+   "id": "paynes-catfish",
+   "note": "The temperature and pH are supported by ScotCat, but reliable species-specific hardness and lifespan data are scarce."
+  }
+ ]
+}

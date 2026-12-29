@@ -1,0 +1,125 @@
+{
+ "file": "species-corydoras",
+ "ids": [
+  "corydoras-loxozonus",
+  "cryptic-corydoras",
+  "delphax-cory",
+  "desana-cory",
+  "elegant-cory",
+  "emerald-green-corydoras",
+  "eversi-cory",
+  "fairy-cory",
+  "false-network-cory",
+  "flag-tailed-panda-cory",
+  "flagtail-cory",
+  "flagtail-porthole-catfish"
+ ],
+ "hashes": {
+  "corydoras-loxozonus": "e621ae4b5691",
+  "cryptic-corydoras": "5042cd22a28c",
+  "delphax-cory": "e19174ec59c0",
+  "desana-cory": "e6b646c9a374",
+  "elegant-cory": "33d7ff6a74e2",
+  "emerald-green-corydoras": "f85ce79f166f",
+  "eversi-cory": "22c86d8f6baf",
+  "fairy-cory": "f0957e3ab77c",
+  "false-network-cory": "b63108c17b18",
+  "flag-tailed-panda-cory": "3b9321d5dc33",
+  "flagtail-cory": "0e52190b4bc9",
+  "flagtail-porthole-catfish": "c34eb6c202a6"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "corydoras-loxozonus",
+  "cryptic-corydoras",
+  "delphax-cory",
+  "desana-cory",
+  "elegant-cory",
+  "emerald-green-corydoras",
+  "eversi-cory",
+  "fairy-cory",
+  "false-network-cory",
+  "flag-tailed-panda-cory",
+  "flagtail-cory",
+  "flagtail-porthole-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "corydoras-loxozonus",
+   "path": "care",
+   "current": "\"Steady, slightly cool and well-aerated water is the main need. The dark stripe is confined to the upper body, which separates it from Axelrod's cory in mixed deckeri shipments.\"",
+   "proposed": "\"Steady, slightly cool and well-aerated water is the main need. The dark stripe runs mostly along the upper body before sloping down to the tail, which separates it from Axelrod's cory in mixed deckeri shipments.\"",
+   "reason": "The stripe extends down to the lower part of the tail. Describing it as confined to the upper body makes the identification misleading.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hoplisoma-axelrodi",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "desana-cory",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Bärbel Dornieden documented captive spawning in July 2021, with 11 of 20 eggs hatching and fry photographed at 18 days old.",
+   "sourceUrl": "https://catfishstudygroup.org/pdf/journal/2021_3.pdf#page=21",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "desana-cory",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"blackwater\",\"wild-caught\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"wild-caught\"]",
+   "reason": "The original species description identifies its only known habitat as a clearwater stream and explicitly distinguishes it from the blackwater Rio Tiquie.",
+   "sourceUrl": "https://www.researchgate.net/publication/313187559_Corydoras_desana_a_new_plated_catfish_from_the_upper_rio_Negro_Brazil_with_comments_on_mimicry_within_the_Corydoradinae_Ostariophysi_Siluriformes_Callichthyidae",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "eversi-cory",
+   "path": "care",
+   "current": "\"Shop fish are captive bred, since the wild range is one small stream. No published water figures exist, so stay near neutral, medium-soft water at 22 to 26 C.\"",
+   "proposed": "\"Shop fish are captive bred, since the known wild range is one small stream. Keep them in near-neutral, medium-soft water at 22 to 26 C.\"",
+   "reason": "Hans-Georg Evers published measurements of 28.5 C and conductivity of 8 µS/cm from the collection site. Captive care figures are also published.",
+   "sourceUrl": "https://www.amazonasmagazine.com/2016/03/16/amazonas-excerpt-corydoras-of-the-rio-araguaia/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flag-tailed-panda-cory",
+   "path": "care",
+   "current": "\"It comes from moving water, so run a well-oxygenated tank with surface ripple. Eggs are laid where flow is strongest, and the adults eat them if left in place.\"",
+   "proposed": "\"It comes from moving water, so run a well-oxygenated tank with surface ripple. Eggs may be laid on glass, plants or gravel. Adults may eat eggs or fry.\"",
+   "reason": "Breeders report several egg deposition sites. Don Kinyon successfully raised fry alongside well-fed adults, contradicting the claim that adults invariably eat eggs left in place.",
+   "sourceUrl": "https://www.pvas.com/post/corydoras-oiapoquensis",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "cryptic-corydoras",
+   "note": "FishBase reports 4.5 cm standard length, while specialist aquarium sources report adults of 6 to 7 cm. The typical total length and minimum tank size remain uncertain."
+  },
+  {
+   "id": "delphax-cory",
+   "note": "I could not verify that its long snout gives it a feeding advantage requiring separation from dwarf corys."
+  },
+  {
+   "id": "desana-cory",
+   "note": "Mixed schooling with Tukano corys is documented, but the minimum captive group and claim that any fast bottom feeder will starve it remain unverified."
+  },
+  {
+   "id": "eversi-cory",
+   "note": "I found no documented crosses with Araguaia corys to establish the hybridises flag. Keeping breeding groups separate remains a reasonable precaution."
+  },
+  {
+   "id": "false-network-cory",
+   "note": "The dorsal-fin identification is supported, but I could not establish reliable evidence of routine mixed shoaling with network corys."
+  },
+  {
+   "id": "flagtail-porthole-catfish",
+   "note": "Dianema belongs to Callichthyinae, so the corydoras group depends on the database's grouping convention. Sources disagree about risks to small fish, and evidence for adult shrimp predation and an 8 to 12 year lifespan is limited."
+  }
+ ]
+}

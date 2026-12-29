@@ -1,0 +1,116 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "iron-deficiency",
+  "magnesium-deficiency",
+  "calcium-deficiency",
+  "manganese-deficiency",
+  "boron-deficiency",
+  "crypt-melt",
+  "new-plant-melt",
+  "stunted-tips",
+  "low-co2-plants"
+ ],
+ "hashes": {
+  "iron-deficiency": "7f365a99d4b5",
+  "magnesium-deficiency": "9ef717df1a56",
+  "calcium-deficiency": "12f8c676b0be",
+  "manganese-deficiency": "ff6dcb0c8d6f",
+  "boron-deficiency": "eb64452e9a50",
+  "crypt-melt": "9a943c000910",
+  "new-plant-melt": "24bb04357539",
+  "stunted-tips": "6662295a40cb",
+  "low-co2-plants": "f6cc78c8909d"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "iron-deficiency",
+  "magnesium-deficiency",
+  "calcium-deficiency",
+  "manganese-deficiency",
+  "boron-deficiency",
+  "crypt-melt",
+  "new-plant-melt",
+  "stunted-tips",
+  "low-co2-plants"
+ ],
+ "corrections": [
+  {
+   "id": "calcium-deficiency",
+   "path": "prevention",
+   "current": "\"Never use pure reverse osmosis or distilled water without adding minerals.\"",
+   "proposed": "\"Remineralise reverse osmosis or distilled water for water changes. Use it pure to replace evaporation.\"",
+   "reason": "Evaporation leaves minerals behind. Remineralising every top-up can gradually raise hardness beyond what the livestock tolerate.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/evaporation-from-open-topped-aquariums/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "manganese-deficiency",
+   "path": "treatment",
+   "current": "\"Switch to a complete chelated trace fertiliser at the label dose. There is no useful hobby test for manganese, so judge by new leaves over two to three weeks.\"",
+   "proposed": "\"Switch to a complete chelated trace fertiliser at the label dose. Freshwater manganese tests are available. Judge recovery by new leaves over two to three weeks.\"",
+   "reason": "Zoolek makes an aquarium manganese test covering 0 to 1 mg/L, including concentrations relevant to planted tanks.",
+   "sourceUrl": "https://zoolek.pl/wp-content/uploads/2021/02/1150_aquatest_Mn_instrukcja_001.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "boron-deficiency",
+   "path": "cause",
+   "current": "\"A rare trace shortage. Boron cannot move within the plant, so the growing tip fails first. Low CO2, low calcium and trace overdose are all more likely reasons for the same look.\"",
+   "proposed": "\"A rare trace shortage. Boron moves poorly within many plants, so growing tips often suffer first. Low CO2, low calcium and trace overdose are all more likely reasons for the same look.\"",
+   "reason": "Boron mobility varies considerably among species. Some plants readily redistribute it.",
+   "sourceUrl": "https://extension.umn.edu/agriculture/crop-production/nutrient-management-for-minnesota-crops/boron-for-minnesota-soils",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "boron-deficiency",
+   "path": "firstSteps.1",
+   "current": "\"Test GH to rule out low calcium.\"",
+   "proposed": "\"Test GH and check calcium separately if needed.\"",
+   "reason": "GH measures combined hardness. Water can have high GH from magnesium while containing very little calcium.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/ph-gh-kh",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "new-plant-melt",
+   "path": "prevention",
+   "current": "\"Buy submerged-grown or tissue-culture plants if you want less loss, and plant heavily so a few failures do not matter.\"",
+   "proposed": "\"Buy healthy submerged-grown plants if you want less loss, and plant heavily so a few failures do not matter.\"",
+   "reason": "Delicate tissue-culture plants are particularly prone to melting during acclimatisation, especially in new tanks or tanks without added CO2.",
+   "sourceUrl": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/why-are-my-plants-melting-is-plant-melting-in-a-new-tank-normal",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "stunted-tips",
+   "path": "cautions.0",
+   "current": "\"Raise CO2 slowly while watching the fish. Do not go above about 30 mg/L.\"",
+   "proposed": "\"Raise CO2 slowly and stay below about 30 mg/L. If fish gasp, stop CO2 and increase aeration immediately.\"",
+   "reason": "Sensitive fish can suffer CO2 poisoning below 30 mg/L. The warning needs an immediate response to respiratory distress.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-adding-carbon-dioxide/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "low-co2-plants",
+   "path": "cautions.0",
+   "current": "\"30 mg/L is an upper limit for fish, not a target every tank needs.\"",
+   "proposed": "\"Some fish suffer below 30 mg/L, especially when oxygen is low. If fish gasp, stop CO2 and increase aeration immediately.\"",
+   "reason": "Fish tolerance depends on species and oxygen availability. A fixed upper limit can give false reassurance when increasing CO2.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-adding-carbon-dioxide/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "stunted-tips",
+   "note": "The causes and pruning advice are supported, but I could not establish how rarely a stunted tip recovers across aquarium plant species."
+  }
+ ]
+}

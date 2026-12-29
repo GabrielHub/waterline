@@ -1,0 +1,88 @@
+{
+ "file": "articles-water",
+ "ids": [
+  "tannins-and-blackwater",
+  "hard-water-tanks",
+  "old-tank-syndrome"
+ ],
+ "hashes": {
+  "tannins-and-blackwater": "c00e3966889f",
+  "hard-water-tanks": "b67312b2aae8",
+  "old-tank-syndrome": "ed0c9e92d9fe"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "tannins-and-blackwater",
+  "hard-water-tanks",
+  "old-tank-syndrome"
+ ],
+ "corrections": [
+  {
+   "id": "tannins-and-blackwater",
+   "path": "sections.0.body",
+   "current": "\"When leaves, wood and peat break down in water they release tannins and larger humic and fulvic acids. Together they turn water anything from pale straw to dark tea. New bogwood does this for weeks or months.\\n\\nThe colour is not dirt and does not mean the water is unsafe. Clear water can hold ammonia, and brown water can be perfectly clean. Test it like any other.\\n\\nOne check is useful. Tannin-stained water is brown but transparent. If the water is brown and cloudy, or smells bad, something is rotting. Look for a dead animal, a soft patch on the wood, or a deep pile of leaves with no flow through it.\"",
+   "proposed": "\"When leaves, wood and peat break down in water they release tannins and larger humic and fulvic acids. Together they turn water anything from pale straw to dark tea. New bogwood does this for weeks or months.\\n\\nThe colour is not dirt and does not mean the water is unsafe. Clear water can hold ammonia, and brown water can be perfectly clean. Test it like any other.\\n\\nOne check is useful. Tannin-stained water is brown but transparent. Brown cloudiness can come from substrate dust or decaying material. If the water smells bad, look for a dead animal, a soft patch on the wood, or a deep pile of leaves with no flow through it.\"",
+   "reason": "Brown cloudiness does not establish that something is rotting. Tetra identifies substrate dust as another cause of cloudy brown water.",
+   "sourceUrl": "https://s3-eu-west-1.amazonaws.com/fishkeeper-craft/downloads/Tetra-Aquarium-Problem-Solver.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tannins-and-blackwater",
+   "path": "sections.4.body",
+   "current": "\"Good candidates include many tetras, pencilfish, hatchetfish, rasboras, wild bettas, chocolate gouramis, Apistogramma, discus and many corydoras. Livebearers, goldfish and rift lake cichlids need hard, alkaline water and should not be kept in true blackwater. They will not be hurt by a little colour from new wood in hard water.\\n\\nTannins cut the light that reaches plants. Choose shade plants such as Anubias, Java fern, Cryptocoryne and floating species, or use a brighter light.\\n\\nIf you do not like the colour, put fresh activated carbon or a resin such as Purigen in the filter. The water usually clears within a few days. Water changes help as well. Wood goes on releasing colour until it runs out, so expect to replace the carbon every few weeks for a while.\"",
+   "proposed": "\"Good candidates include many tetras, pencilfish, hatchetfish, rasboras, wild bettas, chocolate gouramis, Apistogramma, discus and many corydoras. Most common livebearers, goldfish and rift lake cichlids are unsuitable for true blackwater. They will not be hurt by a little colour from new wood in hard water.\\n\\nTannins cut the light that reaches plants. Choose shade plants such as Anubias, Java fern, Cryptocoryne and floating species, or use a brighter light.\\n\\nIf you do not like the colour, put fresh activated carbon or a resin such as Purigen in the filter. The water usually clears within a few days. Water changes help as well. Wood goes on releasing colour until it runs out, so expect to replace the carbon every few weeks for a while.\"",
+   "reason": "Some South American livebearers require soft, acidic water. Goldfish also tolerate moderately soft water and do not strictly require alkaline conditions.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/livebearersmore-than-just-the-big-four-full-article",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hard-water-tanks",
+   "path": "sections.3.body",
+   "current": "\"If your tap is soft and you want hard-water fish:\\n\\n- Use crushed coral or aragonite as substrate, or put a bag of it in the filter. It dissolves slowly, raises GH, KH and pH, and slows by itself as pH climbs. It works faster in the filter than on the bottom.\\n- Use limestone or ocean rock for decor.\\n- Add sodium bicarbonate, 3 g per 100 L for each 1 dKH, to new water at every water change.\\n- Add a GH mineral mix, or a rift lake salt that covers both.\\n\\nMix it into the new water in a bucket, not straight into the tank. Raise an established tank by no more than 1 or 2 degrees a day.\\n\\nTest after a week and again after a month. Coral gets coated with film and slows down, so rinse or replace it once or twice a year.\"",
+   "proposed": "\"If your tap is soft and you want hard-water fish:\\n\\n- Use crushed coral or aragonite as substrate, or put a bag of it in the filter. It dissolves slowly, raises GH, KH and pH, and slows by itself as pH climbs. It works faster in the filter than on the bottom.\\n- Use limestone or ocean rock for decor.\\n- Add sodium bicarbonate, 3 g per 100 L for each 1 dKH, to new water at every water change.\\n- Add a GH mineral mix, or a rift lake salt that covers both.\\n\\nMix it into the new water in a bucket, not straight into the tank. Raise an established tank by no more than 1 or 2 degrees a day.\\n\\nTest after a week and again after a month. Check KH regularly. Crushed coral in a filter may need replacing every 1 to 3 months, while coral in the substrate can last a year or more.\"",
+   "reason": "The replacement interval depends on placement and dissolution. Filtered crushed coral can lose effectiveness well before the suggested six to twelve months.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/crushed-coral-1-pound-bag",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hard-water-tanks",
+   "path": "sections.4.body",
+   "current": "\"At pH 8.0 and 25 C, about 5.4% of ammonia is in the toxic form, against 0.6% at pH 7. At pH 8.5 it is 15%. A total reading of 0.5 mg/L, which might pass unnoticed in soft water, can injure fish in a rift lake tank. Stock slowly, filter generously, and treat any ammonia as urgent.\\n\\nMany plants grow well in hard water. Vallisneria, Java fern, Anubias, hornwort, many Cryptocoryne and most swords cope. Some take carbon from bicarbonate, which leaves a white crust on the leaves. Digging and grazing cichlids are a bigger threat than the water.\\n\\nWhite scale on glass and lids is calcium carbonate. Wipe it with a cloth dipped in white vinegar, off the tank, and rinse. Clean heater tubes and pump rotors the same way, because scale makes them run hot.\"",
+   "proposed": "\"At pH 8.0 and 25 C, about 5.4% of ammonia is in the toxic form, against 0.6% at pH 7. At pH 8.5 it is 15%. A total reading of 0.5 mg/L, which might pass unnoticed in soft water, can injure fish in a rift lake tank. Stock slowly, filter generously, and treat any ammonia as urgent.\\n\\nMany plants grow well in hard water. Vallisneria, Java fern, Anubias, hornwort, many Cryptocoryne and most swords cope. Some take carbon from bicarbonate, which leaves a white crust on the leaves. Digging and grazing cichlids are a bigger threat than the water.\\n\\nWhite scale on glass and lids is calcium carbonate. Wipe it with a cloth dipped in white vinegar, off the tank, and rinse. Unplug heaters and pumps before cleaning. Let heaters cool in the water for at least 30 minutes before removal. Clean heater tubes and pump rotors the same way, because scale makes them run hot.\"",
+   "reason": "The cleaning instruction omits electrical isolation and heater cooling before removal. Fluval and Aqueon explicitly require these precautions to prevent injury and equipment damage.",
+   "sourceUrl": "https://fluvalaquatics.com/uk/wp-content/uploads/2023/05/1056-Fluval-T-Heaters_Manual_EU_May2_23_AP_WEB.pdf#page=6",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "old-tank-syndrome",
+   "path": "keyFacts.3.value",
+   "current": "\"10 to 15% a day until pH is close to the tap\"",
+   "proposed": "\"10 to 15% a day in mild cases. If pH is below 7 and total ammonia nitrogen exceeds 5 mg/L, move fish to matched clean water first.\"",
+   "reason": "Daily small changes are reasonable in many cases, but Merck recommends transferring fish before raising pH when total ammonia nitrogen exceeds 5 mg/L in acidic water.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "old-tank-syndrome",
+   "path": "sections.2.body",
+   "current": "\"Test ammonia, pH, KH and nitrate before you do anything.\\n\\nIf ammonia is present and pH is under 7, avoid a big change. Work like this:\\n\\n- Stop feeding for two days, then feed very lightly.\\n- Add an ammonia-binding conditioner at the dose for the full tank.\\n- Change 10 to 15% each day with treated water at the same temperature. Pour slowly.\\n- Test ammonia and pH after each change. If pH rises more than about 0.3 in a day, make the next change smaller.\\n- Remove a little dirt from the gravel each time, one section only. Do not clean the filter media yet.\\n- Run an air stone throughout.\\n\\nDo not add baking soda or pH products to speed things up. A sharp rise is the danger.\\n\\nIf ammonia is zero, 20 to 25% every second day is reasonable.\\n\\nIf fish are already dying, move them to clean water that matches the tank's pH and temperature.\"",
+   "proposed": "\"Test ammonia, pH, KH and nitrate before you do anything.\\n\\nIf fish are already dying, or if total ammonia nitrogen exceeds 5 mg/L and pH is under 7, move them to clean water that matches the tank's pH and temperature before changing the tank water.\\n\\nFor less severe cases with ammonia present and pH under 7, avoid a big change. Work like this:\\n\\n- Stop feeding for two days, then feed very lightly.\\n- Add an ammonia-binding conditioner at the dose for the full tank.\\n- Change 10 to 15% each day with treated water at the same temperature. Pour slowly.\\n- Test ammonia and pH after each change. If pH rises more than about 0.3 in a day, make the next change smaller.\\n- Remove a little dirt from the gravel each time, one section only. Do not clean the filter media yet.\\n- Run an air stone throughout.\\n\\nDo not add baking soda or pH products to speed things up. A sharp rise is the danger.\\n\\nIf ammonia is zero, 20 to 25% every second day is reasonable.\"",
+   "reason": "Waiting for fish to start dying misses a documented emergency threshold. At very high total ammonia nitrogen, rising pH during water changes can expose apparently healthy fish to dangerous concentrations of un-ionized ammonia.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "tannins-and-blackwater",
+   "note": "Sources support KH buffering the acids from leaves, but I could not verify 4 dKH as a reliable cutoff across botanical doses."
+  }
+ ]
+}

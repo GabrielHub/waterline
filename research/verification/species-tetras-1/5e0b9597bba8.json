@@ -1,0 +1,135 @@
+{
+ "file": "species-tetras-1",
+ "ids": [
+  "head-and-tail-light-tetra",
+  "hummingbird-tetra",
+  "robertsi-tetra",
+  "kitty-tetra",
+  "kyburz-tetra",
+  "lemon-tetra",
+  "lipstick-tetra",
+  "serpae-tetra",
+  "loreto-tetra",
+  "blue-loreto-tetra",
+  "candy-cane-tetra",
+  "flag-tetra"
+ ],
+ "hashes": {
+  "head-and-tail-light-tetra": "f844e08bb3d2",
+  "hummingbird-tetra": "cafc126131c4",
+  "robertsi-tetra": "7ab7153459d3",
+  "kitty-tetra": "2fd5f2415ca7",
+  "kyburz-tetra": "221f077e37e5",
+  "lemon-tetra": "e2ce82eb0fee",
+  "lipstick-tetra": "5b5d06c234fa",
+  "serpae-tetra": "8d86ce2f9a1b",
+  "loreto-tetra": "a7e5dc1b9e25",
+  "blue-loreto-tetra": "91f942dbeae8",
+  "candy-cane-tetra": "a4a707496789",
+  "flag-tetra": "b7734577ce41"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "head-and-tail-light-tetra",
+  "hummingbird-tetra",
+  "robertsi-tetra",
+  "kitty-tetra",
+  "kyburz-tetra",
+  "lemon-tetra",
+  "lipstick-tetra",
+  "serpae-tetra",
+  "loreto-tetra",
+  "blue-loreto-tetra",
+  "candy-cane-tetra",
+  "flag-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "head-and-tail-light-tetra",
+   "path": "care",
+   "current": "\"A forgiving starter tetra. Dark substrate and floating plants make the copper spots at the eye and tail base shine.\"",
+   "proposed": "\"A forgiving starter tetra. Dark substrate and floating plants make the copper spots behind the gill cover and at the tail base shine.\"",
+   "reason": "The front reflective marking is behind the gill cover. The eye itself has a reddish upper rim.",
+   "sourceUrl": "https://www.thatpetplace.com/Hemigrammus-ocellifer-head-tail-light-tetra-213762",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hummingbird-tetra",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Adult dwarf shrimp generally coexist safely, but these micropredators can eat newly hatched shrimp.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/trochilocharax-ornatus-kolibrisalmler/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hummingbird-tetra",
+   "path": "flags",
+   "current": "[\"blackwater\",\"wild-caught\",\"needs-cover\",\"slow-eater\"]",
+   "proposed": "[\"blackwater\",\"wild-caught\",\"needs-cover\",\"slow-eater\",\"territorial\"]",
+   "reason": "Males establish small territories and regularly challenge rival males. Both Seriously Fish and Practical Fishkeeping describe this behaviour.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/colourful-and-transparent-the-stunning-hummingbird-tetra/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hummingbird-tetra",
+   "path": "compatibility",
+   "current": "\"Keep it alone or with fish its own size, such as green neon tetras, pygmy corydoras and small Otocinclus. Anything bigger takes the food or the fish.\"",
+   "proposed": "\"Keep it alone or with small peaceful fish, such as green neon tetras, pygmy corydoras and small Otocinclus. Avoid predators and competitive feeders.\"",
+   "reason": "The blanket warning about larger fish is inaccurate. Both Seriously Fish and Practical Fishkeeping identify suitable larger companions, including some Apistogramma.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/trochilocharax-ornatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "kyburz-tetra",
+   "path": "flags",
+   "current": "[\"territorial\",\"conspecific-aggression\",\"needs-cover\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"territorial\",\"conspecific-aggression\",\"needs-cover\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\",\"fin-nipper\"]",
+   "reason": "Aquarium Glaser documents frequent quarrels and damaged fins among adults. Fishkeeper also advises against long-finned companions.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/09-characoids-tetra-relationship/pseudochalceus-kyburzi-4/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lipstick-tetra",
+   "path": "flags",
+   "current": "[\"wild-caught\",\"needs-cover\",\"jumper\"]",
+   "proposed": "[\"wild-caught\",\"needs-cover\",\"jumper\",\"fin-nipper\"]",
+   "reason": "Aquarium Industries specifically warns that lipstick tetras may nip elongated fins. This risk is missing from the flags.",
+   "sourceUrl": "https://www.aquariumindustries.com.au/wp-content/uploads/2015/03/Lipstick-Characin.pdf",
+   "confidence": "medium",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "hummingbird-tetra",
+   "note": "Sources disagree on omnivore versus carnivore. They agree on feeding tiny animal foods daily. The precise wild locality remains unconfirmed."
+  },
+  {
+   "id": "robertsi-tetra",
+   "note": "I could not establish a reliable species-specific lifespan or confirm that most current imports are wild-caught."
+  },
+  {
+   "id": "kyburz-tetra",
+   "note": "Published tank recommendations vary from 130 L to 300 L. The stated minimum is near the low end for territorial adults."
+  },
+  {
+   "id": "loreto-tetra",
+   "note": "Breeding difficulty is disputed. Fishkeeper and Seriously Fish describe routine spawning, while experienced breeders report unsuccessful attempts."
+  },
+  {
+   "id": "blue-loreto-tetra",
+   "note": "The three commonly confused species have overlapping care requirements, but Seriously Fish recommends a longer aquarium for H. metae."
+  },
+  {
+   "id": "candy-cane-tetra",
+   "note": "The group note gives six as the minimum while minGroup is eight. Both numbers are defensible husbandry recommendations, and the exact species remains unresolved."
+  }
+ ]
+}

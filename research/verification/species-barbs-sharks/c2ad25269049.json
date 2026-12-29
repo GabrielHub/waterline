@@ -1,0 +1,183 @@
+{
+ "file": "species-barbs-sharks",
+ "ids": [
+  "black-shark",
+  "giant-barb",
+  "cigar-shark",
+  "diamond-barb",
+  "borneo-redfin-silver-shark",
+  "apollo-shark",
+  "mackerel-barb",
+  "flying-barb",
+  "arulius-barb",
+  "filament-barb",
+  "mascara-barb",
+  "melon-barb"
+ ],
+ "hashes": {
+  "black-shark": "559152d2084e",
+  "giant-barb": "176ab49b284d",
+  "cigar-shark": "5ade8953f579",
+  "diamond-barb": "dfdd99eee534",
+  "borneo-redfin-silver-shark": "fb01807449ad",
+  "apollo-shark": "8d757eb59660",
+  "mackerel-barb": "b0d19253b99b",
+  "flying-barb": "962e8a3b5651",
+  "arulius-barb": "36a6976ccf81",
+  "filament-barb": "4964d476b018",
+  "mascara-barb": "db78cbd4f6ce",
+  "melon-barb": "337a69cdf5d2"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "black-shark",
+  "giant-barb",
+  "cigar-shark",
+  "diamond-barb",
+  "borneo-redfin-silver-shark",
+  "apollo-shark",
+  "mackerel-barb",
+  "flying-barb",
+  "arulius-barb",
+  "filament-barb",
+  "mascara-barb",
+  "melon-barb"
+ ],
+ "corrections": [
+  {
+   "id": "black-shark",
+   "path": "flags",
+   "current": "[\"not-recommended\",\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"plant-eater\"]",
+   "proposed": "[\"not-recommended\",\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"plant-eater\",\"jumper\"]",
+   "reason": "Black sharks are accomplished jumpers. Multiple accounts recommend a secure cover to prevent escape.",
+   "sourceUrl": "https://fishprofiles.com/profiles/freshwater/Cyprinids/Labeo_chrysophekadion/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "cigar-shark",
+   "path": "aliases.5",
+   "current": "\"Leptobarbus rubripinna\"",
+   "proposed": "\"Barbus hoevenii\"",
+   "reason": "Leptobarbus rubripinna is a distinct valid species frequently confused with L. hoevenii. Barbus hoevenii is the original scientific name.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/leptobarbus-hoevenii/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "apollo-shark",
+   "path": "aliases.1",
+   "current": "\"Luciosoma spilopleura\"",
+   "proposed": "\"Barbus setigerus\"",
+   "reason": "Luciosoma spilopleura is a separate valid species whose name is often misapplied in the trade. Barbus setigerus is the original name of L. setigerum.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/luciosoma-setigerum/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mackerel-barb",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"moderate\"",
+   "reason": "Fishkeeper reports successful home aquarium breeding. Practical Fishkeeping also describes spawning and the challenge of protecting eggs from adults.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/mackerel-barb",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "flying-barb",
+   "path": "origin",
+   "current": "\"Ponds, ditches and slow streams from Pakistan and India to Myanmar and Sri Lanka\"",
+   "proposed": "\"Ponds, ditches and slow streams from Pakistan and India to Myanmar\"",
+   "reason": "A molecular and morphological review established that Sri Lanka's only Esomus species is E. thermoicos.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2020/02/IEF_29_4_07_SU.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flying-barb",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "FishBase records consumption of plants, detritus and animals. An Indian feeding study also classifies this species as an omnivore with a preference for animal food.",
+   "sourceUrl": "https://www.fishbase.se/Ecology/Esomus_danrica",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "arulius-barb",
+   "path": "aliases",
+   "current": "[\"Puntius arulius\",\"Puntius tambraparniei\",\"Dawkinsia arulius\",\"trade arulius\",\"longfin barb\"]",
+   "proposed": "[\"Puntius arulius tambraparniei\",\"Puntius tambraparniei\",\"Tambraparni barb\",\"trade arulius\",\"longfin barb\"]",
+   "reason": "Puntius arulius and Dawkinsia arulius denote a separate species. The original subspecies name and Tambraparni barb identify the fish in this record.",
+   "sourceUrl": "https://www.researchgate.net/publication/341670830_Pisces_In_Endemic_Animals_of_India",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mascara-barb",
+   "path": "aliases.1",
+   "current": "\"Puntius lepidus\"",
+   "proposed": "\"Systomus assimilis\"",
+   "reason": "Puntius lepidus was reinstated as the distinct species Dawkinsia lepida in 2020. Systomus assimilis is the original name of the mascara barb.",
+   "sourceUrl": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=31192",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mascara-barb",
+   "path": "origin",
+   "current": "\"Netravati, Chalakudy and Kallada rivers, Karnataka and Kerala, India\"",
+   "proposed": "\"Netravati River basin, Karnataka, India\"",
+   "reason": "The 2020 taxonomic revision restricted confirmed D. assimilis records to the Netravati drainage. The current Catalog of Fishes follows that revision.",
+   "sourceUrl": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=31338",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "melon-barb",
+   "path": "aliases.6",
+   "current": "\"Haludaria melanampyx\"",
+   "proposed": "\"Cirrhinus fasciatus\"",
+   "reason": "FishBase recognizes H. melanampyx and H. fasciata as separate species. Cirrhinus fasciatus is the original name of H. fasciata.",
+   "sourceUrl": "https://www.fishbase.se/identification/SpeciesList.php?genus=Haludaria",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "black-shark",
+   "note": "Practical Fishkeeping recommends 360 cm. Other sources differ, so I could not establish that 300 cm is unsafe for a typical adult."
+  },
+  {
+   "id": "giant-barb",
+   "note": "The Texas prohibition and reported weights check out. Reliable captive water ranges, minimum enclosure dimensions and the first-year growth claim remain unverified."
+  },
+  {
+   "id": "cigar-shark",
+   "note": "Published group recommendations vary. Aquarium Glaser recommends seven, but a firm minimum of more than five was not established."
+  },
+  {
+   "id": "diamond-barb",
+   "note": "The husbandry recommendations are supported, but the 8–12 year lifespan and routine wild-caught status lack strong confirmation."
+  },
+  {
+   "id": "borneo-redfin-silver-shark",
+   "note": "Skittishness and shoaling are documented. The specific claim that solitary fish or pairs regularly crash into glass remains unverified."
+  },
+  {
+   "id": "flying-barb",
+   "note": "Reliable home breeding accounts are scarce, so the moderate breeding rating remains uncertain."
+  },
+  {
+   "id": "mascara-barb",
+   "note": "Older sources describe super red as a colour form. Its identity under the revised species boundaries remains uncertain."
+  },
+  {
+   "id": "melon-barb",
+   "note": "The broad historical range and colour variation may include populations now assigned to other Haludaria species."
+  }
+ ]
+}

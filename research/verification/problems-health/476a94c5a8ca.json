@@ -1,0 +1,136 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "nitrate-stress",
+  "new-tank-syndrome",
+  "old-tank-syndrome",
+  "ph-crash",
+  "acclimation-shock",
+  "chlorine-chloramine-poisoning",
+  "low-oxygen",
+  "cold-shock",
+  "heat-stress"
+ ],
+ "hashes": {
+  "nitrate-stress": "40725f3342eb",
+  "new-tank-syndrome": "4a9efc4010c1",
+  "old-tank-syndrome": "895ef000eccf",
+  "ph-crash": "935560b7695d",
+  "acclimation-shock": "de0319161637",
+  "chlorine-chloramine-poisoning": "b4ca57362fd4",
+  "low-oxygen": "5742e18795da",
+  "cold-shock": "b4d217b40ef1",
+  "heat-stress": "d9914c19ff05"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "nitrate-stress",
+  "new-tank-syndrome",
+  "old-tank-syndrome",
+  "ph-crash",
+  "acclimation-shock",
+  "chlorine-chloramine-poisoning",
+  "low-oxygen",
+  "cold-shock",
+  "heat-stress"
+ ],
+ "corrections": [
+  {
+   "id": "new-tank-syndrome",
+   "path": "cause",
+   "current": "\"The filter has not yet grown the bacteria that break down ammonia and nitrite. Ammonia rises first, in weeks 2 to 3, and nitrite follows. The process usually takes about 6 weeks and sometimes 8 or more.\"",
+   "proposed": "\"The filter has not yet grown the bacteria that break down ammonia and nitrite. Ammonia can rise within the first few days, and nitrite follows. The process usually takes about 6 weeks and sometimes 8 or more.\"",
+   "reason": "Ammonia can accumulate during the first week, often by day 3. The stated timing could give keepers false reassurance.",
+   "sourceUrl": "https://www.aqueon.com/articles/starting-a-new-aquarium-60-days",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "new-tank-syndrome",
+   "path": "firstSteps.1",
+   "current": "\"Change 25 to 50 percent of the water whenever either reading is above 0.\"",
+   "proposed": "\"Whenever either reading is above 0, change 25 to 50% of the water with dechlorinated water.\"",
+   "reason": "Merck recommends changing at least half the water at total ammonia concentrations of 2 mg/L or higher. A smaller change may leave dangerous concentrations.",
+   "sourceUrl": "https://www.merckvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "old-tank-syndrome",
+   "path": "treatment",
+   "current": "\"Bring the water back towards tap values over one to two weeks. As KH rises, the pH follows, so keep the ammonia bound and test daily. Clean the substrate one section at a time. Where ammonia is above 10 mg/L, ask a fish vet. Moving the fish to clean, pH-matched water can be safer.\"",
+   "proposed": "\"If pH is below 7 and total ammonia nitrogen exceeds 5 mg/L, move fish to clean water matched for pH and temperature before raising pH. Otherwise restore water quality slowly over one to two weeks, keeping ammonia bound. Clean the substrate in sections. Test ammonia and nitrite daily until the filter recovers.\"",
+   "reason": "Merck recommends transferring fish at a lower threshold than the record gives when water is acidic. Raising pH can rapidly make accumulated ammonia toxic. The damaged filter also needs monitoring during recovery.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ph-crash",
+   "path": "cause",
+   "current": "\"Carbonate hardness (KH) holds the pH steady. Once it is used up by the filter, soft water, acid substrate or too much CO2, the pH can drop within hours.\"",
+   "proposed": "\"Carbonate hardness (KH) helps hold pH steady. Soft water may have little KH, and filtration or acidic substrate can deplete it. Excess CO2 can also lower pH within hours without using up KH.\"",
+   "reason": "Dissolved CO2 changes pH without consuming total alkalinity. Soft water can start with little buffering capacity. These distinctions affect which corrective treatment is appropriate.",
+   "sourceUrl": "https://www.mdpi.com/2073-4441/8/9/387",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ph-crash",
+   "path": "firstSteps",
+   "current": "[\"Test pH, KH and ammonia.\",\"If CO2 is injected, switch it off and add air.\",\"Change 10 to 15 percent of the water with dechlorinated water that contains some KH.\",\"Wait a few hours, test again and repeat in small steps.\",\"Dose an ammonia binder if ammonia is above 0.\"]",
+   "proposed": "[\"Test pH, KH and ammonia.\",\"If CO2 is injected, switch it off and add air.\",\"Bind detectable ammonia before raising pH.\",\"If pH is below 7 and total ammonia nitrogen exceeds 5 mg/L, move fish to clean, pH- and temperature-matched water.\",\"If KH is low, change 10 to 15% with dechlorinated water containing some KH.\",\"Wait a few hours, test again and repeat in small steps.\"]",
+   "reason": "The original sequence raises pH before neutralising ammonia. Even a partial change can increase toxic free ammonia in an acidic tank with depleted buffering.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "acclimation-shock",
+   "path": "prevention",
+   "current": "\"Float the closed bag to match temperature, then mix in tank water over 30 to 60 minutes. For shrimp and delicate fish, drip tank water slowly for up to two hours. Then net the animals over and discard the bag water.\"",
+   "proposed": "\"Float a normal closed bag to match temperature. Keep breathable shipping bags out of the water. For short journeys, mix in tank water over 30 to 60 minutes or drip acclimate shrimp and delicate fish for up to two hours. Net the animals over and discard the bag water.\"",
+   "reason": "Breathable shipping bags rely on contact with air for gas exchange. Floating them can deprive the animals of oxygen.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/faqs/how-to-acclimate-new-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "chlorine-chloramine-poisoning",
+   "path": "prevention",
+   "current": "\"Treat all tap water before it enters the tank, and ask your water supplier whether chloramine is used. If you refill straight into the tank, dose for the whole tank volume first.\"",
+   "proposed": "\"Treat all tap water before it enters the tank, and ask your water supplier whether chloramine is used. If refilling straight into the tank, follow the conditioner label for the correct dose and timing.\"",
+   "reason": "Direct dosing instructions vary. Tetra AquaSafe specifies the volume of newly added water, while Seachem Prime specifies the aquarium volume. The blanket instruction can cause substantial overdosing.",
+   "sourceUrl": "https://www.tetra.net/en-gb/products/tetra-aquasafe?cHash=812acb3d932bc20829a3bdca23f3f1b5&mdrv=www.tetra.net",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "low-oxygen",
+   "path": "treatment",
+   "current": "\"Fish usually improve within minutes to an hour if oxygen was the problem. If they do not, test ammonia, nitrite and chlorine, because these also cause gasping in well-aerated water. Keep the extra air running until you have fixed the cause.\"",
+   "proposed": "\"Increase aeration immediately and test ammonia, nitrite and chlorine without waiting for improvement. These also cause gasping in well-aerated water. Fish usually improve within minutes to an hour if oxygen was the problem. Keep the extra air running until you have fixed the cause.\"",
+   "reason": "Gasping can indicate acute poisoning. Practical Fishkeeping recommends testing at the first sign of trouble because delaying treatment can be dangerous.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cold-shock",
+   "path": "cautions.1",
+   "current": "\"Never use gas, paraffin or charcoal heaters indoors without ventilation. The fumes can kill people.\"",
+   "proposed": "\"Never burn charcoal indoors, even with ventilation. Only use gas or paraffin heaters approved for indoor use and follow their ventilation instructions. Carbon monoxide can kill.\"",
+   "reason": "Ventilation does not make burning charcoal indoors safe. Carbon monoxide can accumulate to lethal concentrations.",
+   "sourceUrl": "https://www.cpsc.gov/content/cpsc-warns-never-use-charcoal-grills-indoors",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "nitrate-stress",
+   "note": "Merck describes nitrate-associated throat swelling in sharks and rays. I could not confirm it as a sign in freshwater aquarium fish."
+  }
+ ]
+}

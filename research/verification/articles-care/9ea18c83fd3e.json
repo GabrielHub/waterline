@@ -1,0 +1,98 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "aquarium-snails",
+  "betta-care",
+  "goldfish-care"
+ ],
+ "hashes": {
+  "aquarium-snails": "33709c18ee9c",
+  "betta-care": "4d67c583bed8",
+  "goldfish-care": "d8d21b7cfedb"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "aquarium-snails",
+  "betta-care",
+  "goldfish-care"
+ ],
+ "corrections": [
+  {
+   "id": "aquarium-snails",
+   "path": "keyFacts.3.label",
+   "current": "\"Only breeds in brackish water\"",
+   "proposed": "\"Usually needs salt water for larval development\"",
+   "reason": "Many nerites breed in fresh water, with their larvae developing in salt water. Some species complete their entire life cycle in fresh water.",
+   "sourceUrl": "https://pringlelab.ecology.uga.edu/wp-content/uploads/2015/04/March-et-al.-2003-BioScience.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aquarium-snails",
+   "path": "sections.0.body",
+   "current": "\"- Nerite, 1.5 to 4 cm: the best grazer of algae on glass and stone. It lays hard white eggs that never hatch in fresh water, but they leave spots on wood and rock. It climbs out if the lid has gaps.\\n- Mystery snail, about 5 cm: active and entertaining. It eats leftovers and soft algae and leaves healthy plants alone.\\n- Ramshorn, 2 to 2.5 cm in most tanks: eats soft algae and dying leaves. It breeds quickly.\\n- Malaysian trumpet snail, about 2.5 cm: lives in the substrate by day and turns it over. One female can start a population.\\n- Bladder snail, about 1 cm: usually arrives on plants. It is harmless and quick to multiply.\\n- Rabbit snail, 8 cm or more: slow and peaceful, and prefers 27 C or warmer.\\n- Assassin snail, about 2.5 cm: eats other snails.\"",
+   "proposed": "\"- Nerite, 1.5 to 4 cm: the best grazer of algae on glass and stone. It lays hard white egg capsules that leave spots on wood and rock. Most aquarium nerites cannot complete their life cycle in fresh water. It climbs out if the lid has gaps.\\n- Mystery snail, about 5 cm: active and entertaining. It eats leftovers and soft algae and leaves healthy plants alone.\\n- Ramshorn, 2 to 2.5 cm in most tanks: eats soft algae and dying leaves. It breeds quickly.\\n- Malaysian trumpet snail, about 2.5 cm: lives in the substrate by day and turns it over. One female can start a population.\\n- Bladder snail, about 1 cm: usually arrives on plants. It is harmless and quick to multiply.\\n- Rabbit snail, 8 cm or more: slow and peaceful, and prefers 27 C or warmer.\\n- Assassin snail, about 2.5 cm: eats other snails.\"",
+   "reason": "Some nerite eggs hatch in fresh water before the larvae drift downstream to salt water. Hatching and successful development are separate stages.",
+   "sourceUrl": "https://pringlelab.ecology.uga.edu/wp-content/uploads/2015/04/March-et-al.-2003-BioScience.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aquarium-snails",
+   "path": "sections.1.body",
+   "current": "\"Snail shells are mostly calcium carbonate. In soft or acidic water, the shell dissolves faster than the snail can build it. You see white, pitted patches, first at the oldest part near the tip, then thin or cracked edges on the new growth.\\n\\nAim for pH above 7.0 and a GH of 8 or more, with some carbonate hardness as well. If your water is soft, add a mineral supplement, a little crushed coral in the filter, or a piece of cuttlebone. Change the water gradually. Calcium in food also helps: blanched spinach or kale, or pellets made for shrimp.\\n\\nDamage to the shell does not heal over, but new growth can be sound once the water is right.\\n\\nMatch snails to the tank. A soft, acidic aquarium for bee shrimp or wild tetras is the wrong place for them, whatever the algae looks like.\"",
+   "proposed": "\"Snail shells are mostly calcium carbonate. In soft or acidic water, the shell dissolves faster than the snail can build it. You see white, pitted patches, first at the oldest part near the tip, then thin or cracked edges on the new growth.\\n\\nAim for pH above 7.0 and a GH of 8 or more, with some carbonate hardness as well. If your water is soft, add a mineral supplement, a little crushed coral in the filter, or a piece of cuttlebone. Change the water gradually. Calcium in food also helps: blanched spinach or kale, or pellets made for shrimp.\\n\\nOld pits may remain, but snails can repair some shell damage from inside. New growth can be sound once the water is right.\\n\\nMatch snails to the tank. A soft, acidic aquarium for bee shrimp or wild tetras is the wrong place for them, whatever the algae looks like.\"",
+   "reason": "Experimental research demonstrates substantial shell repair in apple snails. Surface erosion can remain visible even after internal repair.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/37872161/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aquarium-snails",
+   "path": "sections.2.body",
+   "current": "\"Snails are not a cleaning service. They eat algae and scraps, but they add waste of their own, and they starve in a spotless tank. Nerites are the most common victims. If the glass is clean, give them an algae wafer or a slice of blanched courgette two or three times a week.\\n\\nAs a guide, allow one nerite per 20 litres and one mystery snail per 20 litres. Fewer is better in a new tank with little algae.\\n\\nA healthy snail moves daily, grips when you lift it, and closes its trapdoor if it has one. A snail that floats for a day may only have trapped air. If it hangs out of its shell, does not respond and smells bad, it is dead. Remove it at once, because one large dead snail can raise ammonia in a small tank within a day.\"",
+   "proposed": "\"Snails are not a cleaning service. They eat algae and scraps, but they add waste of their own, and they starve in a spotless tank. Nerites are the most common victims. If the glass is clean, give them an algae wafer or a slice of blanched courgette two or three times a week.\\n\\nAs a guide, allow one nerite per 20 litres and one mystery snail per 20 litres. Fewer is better in a new tank with little algae.\\n\\nA healthy snail can rest for days. It usually responds to touch and closes its trapdoor if it has one. A snail that floats for a day may only have trapped air. If it hangs out of its shell, does not respond and smells bad, it is dead. Remove it at once, because one large dead snail can raise ammonia in a small tank within a day.\"",
+   "reason": "Healthy apple snails can remain inactive for several days. Daily movement is an unreliable health requirement.",
+   "sourceUrl": "https://www.applesnail.net/content/faq.htm",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "aquarium-snails",
+   "path": "sections.3.body",
+   "current": "\"A snail boom is a sign of spare food. The population grows until it matches what is available, so the lasting cure is to feed less and to remove dying leaves. Do that first, for a month.\\n\\nMeanwhile, remove them by hand.\\n- Put a slice of blanched courgette or a lettuce leaf in the tank at night. Lift it out, covered with snails, in the morning.\\n- Crush small ones against the glass if you have fish that eat them.\\n- Take out mystery snail egg clusters, which sit above the waterline.\\n- Scrape off jelly-like egg patches.\\n\\nA few assassin snails will reduce the numbers over months. They also eat nerites and other snails you may want.\\n\\nDo not buy loaches or puffers just to eat snails. They have needs of their own, and most grow large or live in groups. Avoid snail poisons. They contain copper, kill shrimp, and leave hundreds of dead snails to rot.\"",
+   "proposed": "\"A snail boom is a sign of spare food. The population grows until it matches what is available, so the lasting cure is to feed less and to remove dying leaves. Do that first, for a month.\\n\\nMeanwhile, remove them by hand.\\n- Put a slice of blanched courgette or a lettuce leaf in the tank at night. Lift it out, covered with snails, in the morning.\\n- Crush small ones against the glass if you have fish that eat them.\\n- Take out mystery snail egg clusters, which sit above the waterline.\\n- Scrape off jelly-like egg patches.\\n\\nA few assassin snails will reduce the numbers over months. They also eat nerites and other snails you may want.\\n\\nDo not buy loaches or puffers just to eat snails. They have needs of their own, and most grow large or live in groups. Avoid snail poisons. Some contain copper and can kill shrimp. All can leave large numbers of dead snails to rot.\"",
+   "reason": "Copper-free snail treatments exist, including products formulated for shrimp tanks. The warning about decomposing snails remains valid.",
+   "sourceUrl": "https://www.shrimpsupplies.eu/shrimps-forever-ex-it.html",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "aquarium-snails",
+   "path": "sections.4.body",
+   "current": "\"Some apple snails, close relatives of the mystery snail, are serious pests that strip rice fields and wetlands. In the United States, federal rules restrict moving most of them between states, with an exception for the common mystery snail, Pomacea diffusa, and states can be stricter. The European Union treats the whole Pomacea genus as a plant pest and has restricted bringing it in or spreading it since 2012. Trade names are unreliable, so ask for the scientific name.\\n\\nNever put snails or their eggs into a pond, a drain that leads to a stream, or a compost heap. Freeze unwanted ones overnight, seal them in a bag and put them in the bin.\\n\\nNew plants are the usual route in. Rinse them, pick off jelly patches, and keep them apart for two to four weeks if you want a snail-free tank.\\n\\nSalt and copper used to treat fish can kill snails. Move snails out before you treat, and do large water changes before they go back.\"",
+   "proposed": "\"Some apple snails, close relatives of the mystery snail, are serious pests that strip rice fields and wetlands. In the United States, federal rules restrict moving most of them between states, with an exception for the common mystery snail, Pomacea diffusa, and states can be stricter. The European Union treats the whole Pomacea genus as a plant pest and has restricted bringing it in or spreading it since 2012. Trade names are unreliable, so ask for the scientific name.\\n\\nNever put snails or their eggs into a pond, a drain that leads to a stream, or a compost heap. Crush unwanted eggs with a tool and seal them in a bag for the bin. Rehome unwanted snails where legal or ask a vet about humane disposal. Do not freeze live snails.\\n\\nNew plants are the usual route in. Rinse them, pick off jelly patches, and keep them apart for two to four weeks if you want a snail-free tank.\\n\\nSalt and copper used to treat fish can kill snails. Treat fish in a separate tank if possible. Otherwise, remove the snails first and follow the treatment's removal instructions. Check that copper stays at zero before returning them.\"",
+   "reason": "AVMA guidance treats freezing as a secondary euthanasia step for aquatic invertebrates. Water changes alone may also leave dangerous copper residues. [Seachem's removal instructions](https://www.seachem.com/cupramine.php) require absorbing media and continued removal after copper reaches zero.",
+   "sourceUrl": "https://rcm1.rcm.upr.edu/institutionalresearch/wp-content/uploads/sites/15/2021/11/AVMA-Guidelines-for-Euthanasia-2020-edition.pdf#page=89",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "goldfish-care",
+   "path": "sections.4.body",
+   "current": "\"Goldfish dig and graze all day. Fine sand or smooth stones too large to swallow are safer than pea gravel, which can stick in the throat. Keep decor sparse and smooth, above all for fish with bubble eyes or telescope eyes.\\n\\nSoft plants will be eaten. Try java fern, anubias or bolbitis tied to wood, or accept hornwort and duckweed as food that you replace.\\n\\nThe best company for a goldfish is another goldfish of the same type. Tropical fish need warmer water and are put at risk by goldfish waste. Anything small enough will be swallowed. White cloud mountain minnows are sold as companions, but adult goldfish can eat them. Avoid plecs, which may rasp at the slime on a goldfish's sides.\\n\\nIf your goldfish outgrows your tank, find it a pond with an owner. Never put it in a lake or river. Released goldfish grow large, stir up mud, uproot plants and spread disease.\"",
+   "proposed": "\"Goldfish dig and graze all day. Fine sand or smooth stones too large to swallow are safer than pea gravel, which can stick in the throat. Keep decor sparse and smooth, above all for fish with bubble eyes or telescope eyes.\\n\\nSoft plants will be eaten. Try java fern, anubias or bolbitis tied to wood, or accept hornwort and duckweed as food that you replace.\\n\\nThe best company for a goldfish is another goldfish of the same type. Tropical fish need warmer water and are put at risk by goldfish waste. Anything small enough will be swallowed. White cloud mountain minnows are sold as companions, but adult goldfish can eat them. Avoid plecs, which may rasp at the slime on a goldfish's sides.\\n\\nIf your goldfish outgrows your tank, find it a larger aquarium or, for single-tails, a suitable garden pond with an owner. Never put it in a lake or river. Released goldfish grow large, stir up mud, uproot plants and spread disease.\"",
+   "reason": "Moving an indoor fancy goldfish into an outdoor pond can expose it to unsuitable temperatures and competition. Pond suitability depends on variety, climate and acclimation.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/which-fancy-goldfish-can-i-keep-all-year-round-in-ponds/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "betta-care",
+   "note": "I could not establish that overfeeding is the usual cause of bloating with floating. A [published colony study](https://aalas.kglmeridian.com/downloadpdf/view/journals/72010023/72/3/article-p169.pdf#page=9) found that about half of such cases resolved after fasting, with several possible causes."
+  }
+ ]
+}

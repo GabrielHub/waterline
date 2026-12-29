@@ -1,0 +1,169 @@
+{
+ "file": "plants-stem",
+ "ids": [
+  "lobelia-cardinalis",
+  "senegal-tea-plant",
+  "japanese-cress",
+  "tonina-fluviatilis",
+  "brazilian-pennywort",
+  "mexican-oak-leaf",
+  "water-violet",
+  "murdannia-keisak",
+  "potamogeton-gayi",
+  "lagarosiphon-madagascariensis",
+  "persicaria-sao-paulo",
+  "eichhornia-diversifolia"
+ ],
+ "hashes": {
+  "lobelia-cardinalis": "1881d988ebc6",
+  "senegal-tea-plant": "28f142e3297a",
+  "japanese-cress": "0e77429ffc54",
+  "tonina-fluviatilis": "09611a333c3d",
+  "brazilian-pennywort": "92d9c810be31",
+  "mexican-oak-leaf": "c230f0f06cc7",
+  "water-violet": "f4b712734488",
+  "murdannia-keisak": "403e4eda63e3",
+  "potamogeton-gayi": "a8c8ca64aabf",
+  "lagarosiphon-madagascariensis": "d18cdf5390a1",
+  "persicaria-sao-paulo": "12e9e09ad431",
+  "eichhornia-diversifolia": "a9696ba7c3f7"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "lobelia-cardinalis",
+  "senegal-tea-plant",
+  "japanese-cress",
+  "tonina-fluviatilis",
+  "brazilian-pennywort",
+  "mexican-oak-leaf",
+  "water-violet",
+  "murdannia-keisak",
+  "potamogeton-gayi",
+  "lagarosiphon-madagascariensis",
+  "persicaria-sao-paulo",
+  "eichhornia-diversifolia"
+ ],
+ "corrections": [
+  {
+   "id": "tonina-fluviatilis",
+   "path": "scientific",
+   "current": "\"Tonina fluviatilis\"",
+   "proposed": "\"Paepalanthus fluviatilis\"",
+   "reason": "Kew accepts Paepalanthus fluviatilis and lists Tonina fluviatilis as a synonym.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183852-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "tonina-fluviatilis",
+   "path": "aliases",
+   "current": "[]",
+   "proposed": "[\"Tonina fluviatilis\"]",
+   "reason": "Retain the established aquarium trade name as a documented botanical synonym.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/336869-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mexican-oak-leaf",
+   "path": "aliases.1",
+   "current": "\"Shinnersia rivularis 'Weiss-Gruen'\"",
+   "proposed": "\"Mexican oakleaf\"",
+   "reason": "Weiss-Grün is a distinct white-veined cultivar. The name does not apply to the ordinary green plant.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/shinnersia-rivularis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mexican-oak-leaf",
+   "path": "feeding",
+   "current": "\"water-column\"",
+   "proposed": "\"both\"",
+   "reason": "Mexican oak leaf absorbs nutrients through its roots as well as from the water. Substrate fertilization can benefit it.",
+   "sourceUrl": "https://aquariumbreeder.com/shinnersia-rivularis-care-guide-planting-growing-and-propagation/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "water-violet",
+   "path": "problems",
+   "current": "\"Declines above about 26 C and slowly dies in shade. It is protected in parts of Europe, so buy nursery stock and never collect it.\"",
+   "proposed": "\"Declines above about 26 C and slowly dies in shade. It is protected in parts of Europe. Buy nursery stock where legal. New Hampshire bans its sale, purchase and propagation.\"",
+   "reason": "New Hampshire lists Hottonia palustris as a prohibited exotic aquatic weed. The existing purchasing advice omits this restriction.",
+   "sourceUrl": "https://gc.nh.gov/rules/state_agencies/env-wq1300.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "murdannia-keisak",
+   "path": "problems",
+   "current": "\"It has become a weed in wetlands of the southeastern United States, so keep it out of ponds and streams. Growth is thin and sparse in dim tanks.\"",
+   "proposed": "\"It invades wetlands in the southeastern United States. Washington State bans its purchase, sale and transport. Keep it out of ponds and streams. Growth is sparse in dim tanks.\"",
+   "reason": "Washington State quarantines Murdannia keisak. The existing warning omits its regulated status.",
+   "sourceUrl": "https://www.nwcb.wa.gov/weeds/marsh-dewflower",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lagarosiphon-madagascariensis",
+   "path": "problems",
+   "current": "\"Stalls and dies back quickly if CO2 or nutrients run short. Runners wander into neighbouring plants.\"",
+   "proposed": "\"Stalls and dies back quickly if CO2 or nutrients run short. Runners wander into neighbouring plants. Florida prohibits keeping or growing any Lagarosiphon species without authorization.\"",
+   "reason": "Florida's Class I prohibition covers the entire genus, including Lagarosiphon madagascariensis.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5B-64-011",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "eichhornia-diversifolia",
+   "path": "scientific",
+   "current": "\"Eichhornia diversifolia\"",
+   "proposed": "\"Pontederia diversifolia\"",
+   "reason": "Kew accepts Pontederia diversifolia and lists Eichhornia diversifolia as a synonym.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77188085-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "eichhornia-diversifolia",
+   "path": "aliases.0",
+   "current": "\"Pontederia diversifolia\"",
+   "proposed": "\"Eichhornia diversifolia\"",
+   "reason": "Retain the former scientific name as the aquarium trade synonym after updating the accepted name.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77188085-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "eichhornia-diversifolia",
+   "path": "co2",
+   "current": "\"helpful\"",
+   "proposed": "\"required\"",
+   "reason": "Specialist cultivation references specify added CO2 for robust submerged growth, consistent with the record's own care instructions.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/eichhornia-diversifolia",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "eichhornia-diversifolia",
+   "path": "problems",
+   "current": "\"Lower leaves turn black and drop when nitrate or phosphate runs out, which is the usual cause of failure. Shaded leaves go transparent.\"",
+   "proposed": "\"Lower leaves turn black and drop when nitrate or phosphate runs out. Shaded leaves go transparent. Florida prohibits keeping or growing this species without authorization.\"",
+   "reason": "The US Fish and Wildlife Service specifically identifies this species as prohibited in Florida under the state's genus-wide restriction.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Variableleaf-Water-Hyacinth.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "persicaria-sao-paulo",
+   "note": "Its exact botanical identity remains unresolved. Specialist sources recommend CO2, but evidence for an absolute requirement is mixed."
+  },
+  {
+   "id": "lagarosiphon-madagascariensis",
+   "note": "Reliable species-specific evidence for exact aquarium dimensions and the relative contribution of root feeding is limited."
+  }
+ ]
+}

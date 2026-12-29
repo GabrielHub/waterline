@@ -1,0 +1,143 @@
+{
+ "file": "species-rasboras-danios",
+ "ids": [
+  "zebra-danio",
+  "celestial-pearl-danio",
+  "emerald-dwarf-danio",
+  "glowlight-danio",
+  "gold-ring-danio",
+  "dwarf-spotted-danio",
+  "orange-finned-danio",
+  "quagga-danio",
+  "pearl-danio",
+  "rosy-danio",
+  "blue-danio",
+  "hikari-danio"
+ ],
+ "hashes": {
+  "zebra-danio": "418cb697baf2",
+  "celestial-pearl-danio": "eb1aaf2f5229",
+  "emerald-dwarf-danio": "1ad86bf24d42",
+  "glowlight-danio": "1ea8317b9ff5",
+  "gold-ring-danio": "988ad77eb86e",
+  "dwarf-spotted-danio": "c8ba3e649ab8",
+  "orange-finned-danio": "6b0f42930b28",
+  "quagga-danio": "4f0590900552",
+  "pearl-danio": "09743bee8cea",
+  "rosy-danio": "3187b2b1efb4",
+  "blue-danio": "a709722c44a4",
+  "hikari-danio": "9b104124e37e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "zebra-danio",
+  "celestial-pearl-danio",
+  "emerald-dwarf-danio",
+  "glowlight-danio",
+  "gold-ring-danio",
+  "dwarf-spotted-danio",
+  "orange-finned-danio",
+  "quagga-danio",
+  "pearl-danio",
+  "rosy-danio",
+  "blue-danio",
+  "hikari-danio"
+ ],
+ "corrections": [
+  {
+   "id": "zebra-danio",
+   "path": "origin",
+   "current": "\"India, Bangladesh and possibly Bhutan, in still or slow pools, flooded margins and rice paddies\"",
+   "proposed": "\"India, Nepal, Bangladesh and possibly Bhutan, in still or slow pools, flooded margins and rice paddies\"",
+   "reason": "A population genetics study sampled wild zebrafish in Nepal, confirming its inclusion in the native range.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21923777/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "celestial-pearl-danio",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Fluval and Tetra classify this species as omnivorous. Its natural diet includes algae alongside small invertebrates.",
+   "sourceUrl": "https://fluvalaquatics.com/ca/wp-content/uploads/2022/02/Species-Spotlight_Celestial-Pearl-Danio_EN.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "celestial-pearl-danio",
+   "path": "compatibility",
+   "current": "\"Best alone or with equally small, quiet fish such as glowlight danios, green neon rasboras and pygmy corydoras. Zebra danios and barbs take the food before it dares to come out. Do not house with emerald dwarf danios, because the two can hybridise.\"",
+   "proposed": "\"Best alone or with other small, peaceful fish such as glowlight danios, green neon rasboras and pygmy corydoras. Zebra danios and boisterous barbs may outcompete it for food. Do not house with emerald dwarf danios, because the two can hybridise.\"",
+   "reason": "The blanket exclusion of barbs is inaccurate. Tetra specifically recommends small, peaceful barbs such as cherry barbs.",
+   "sourceUrl": "https://blog.tetra.net/en-en/celestial-pearl-danio-danio-margaritatus/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "emerald-dwarf-danio",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "AquaInfo and other species profiles classify it as an omnivore with a strong preference for small animal foods. Its diet also includes algae.",
+   "sourceUrl": "https://aquainfo.nl/en/article/danio-erythromicron/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "glowlight-danio",
+   "path": "aliases",
+   "current": "[\"Danio choprai\",\"Celestichthys choprae\",\"Brachydanio choprae\",\"Northern glowlight danio\",\"Putao danio\"]",
+   "proposed": "[\"Danio choprai\",\"Celestichthys choprae\",\"Brachydanio choprae\"]",
+   "reason": "Northern glowlight danio and Putao danio refer to Danio flagrans, formally described as a separate species in 2012.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/danio-flagrans/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hikari-danio",
+   "path": "scientific",
+   "current": "\"Danio sp. 'Hikari'\"",
+   "proposed": "\"Danio dichromatus\"",
+   "reason": "Britz and Kullander formally described the yellow and blue Hikari danios as Danio dichromatus in 2024.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2024/09/ief-1196-www.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hikari-danio",
+   "path": "origin",
+   "current": "\"Tanintharyi River drainage, southern Myanmar\"",
+   "proposed": "\"Tanintharyi and Dawei river drainages, southern Myanmar\"",
+   "reason": "The original species description documents specimens from both river drainages.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2024/09/ief-1196-www.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hikari-danio",
+   "path": "compatibility",
+   "current": "\"Sociable with other active danios, barbs and loaches of 5 to 8 cm. Not for tanks with long-finned fish, and best not mixed with blue danios, which may be the same species.\"",
+   "proposed": "\"Sociable with other active danios, barbs and loaches of 5 to 8 cm. Avoid long-finned fish. Blue danios are a separate species.\"",
+   "reason": "The 2024 taxonomic description distinguishes Danio dichromatus from Danio kerri, resolving the earlier uncertainty about their identity.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2024/09/ief-1196-www.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "orange-finned-danio",
+   "note": "Seriously Fish treats KP01 and Burma zebra danio as a possible distinct form whose relationship to Danio kyathit remains unresolved."
+  },
+  {
+   "id": "pearl-danio",
+   "note": "Taxonomic sources disagree over whether Danio tweediei, the Kedah danio, is a separate species or a synonym of Danio albolineatus."
+  },
+  {
+   "id": "dwarf-spotted-danio",
+   "note": "Sources disagree on whether this species primarily occupies the middle and lower or middle and upper water layers."
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "golden-red-stiphodon",
+  "rainbow-stiphodon-goby",
+  "annie-s-dwarf-goby",
+  "sicyopus-exallisquamulus",
+  "dwarf-dragon-goby",
+  "black-toraja-goby",
+  "golden-malili-goby",
+  "kanu-goby",
+  "yellowstripe-goby",
+  "bumblebee-goby",
+  "freshwater-bumblebee-goby",
+  "knight-goby"
+ ],
+ "hashes": {
+  "golden-red-stiphodon": "81133abc313f",
+  "rainbow-stiphodon-goby": "a4fc513b34e0",
+  "annie-s-dwarf-goby": "280b4e170132",
+  "sicyopus-exallisquamulus": "3b94337f4276",
+  "dwarf-dragon-goby": "e1a71611bc74",
+  "black-toraja-goby": "955ee7555037",
+  "golden-malili-goby": "8ee13e95fecd",
+  "kanu-goby": "52f50bf344a6",
+  "yellowstripe-goby": "926bc361e0d2",
+  "bumblebee-goby": "8d50a20e213f",
+  "freshwater-bumblebee-goby": "c5dab965527a",
+  "knight-goby": "0b1c95a74b23"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "golden-red-stiphodon",
+  "rainbow-stiphodon-goby",
+  "annie-s-dwarf-goby",
+  "sicyopus-exallisquamulus",
+  "dwarf-dragon-goby",
+  "black-toraja-goby",
+  "golden-malili-goby",
+  "kanu-goby",
+  "yellowstripe-goby",
+  "bumblebee-goby",
+  "freshwater-bumblebee-goby",
+  "knight-goby"
+ ],
+ "corrections": [
+  {
+   "id": "golden-red-stiphodon",
+   "path": "compatibility",
+   "current": "\"House with nano stream fish and Caridina shrimp, or with other Stiphodon species in tanks over 80 cm. Sicyopus and Rhinogobius gobies are carnivores that will push it off its rocks.\"",
+   "proposed": "\"House with nano stream fish and Caridina shrimp, or with other Stiphodon species in tanks over 80 cm. Peaceful Sicyopus and Rhinogobius gobies can also make good companions.\"",
+   "reason": "Seriously Fish explicitly recommends both genera as companions. Its Sicyopus profile independently supports keeping these gobies together.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/stiphodon-rutilaureus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-red-stiphodon",
+   "path": "sexing",
+   "current": "\"Males are orange-red with 9 to 11 dark bars and a blue upper lip and cheek. Females are pale with two brown stripes.\"",
+   "proposed": "\"Males are orange-red with 9 to 11 dark bars and a blue upper lip and cheek. Females are pale with a dark stripe along the middle of each side.\"",
+   "reason": "Fishes of Australia and Seriously Fish describe a single main lateral stripe in females. Two distinct lateral stripes are characteristic of some other Stiphodon species.",
+   "sourceUrl": "https://fishesofaustralia.net.au/Home/species/4827",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "annie-s-dwarf-goby",
+   "path": "origin",
+   "current": "\"Clear fast streams on Halmahera, North Maluku, Indonesia\"",
+   "proposed": "\"Clear fast streams on Halmahera and central Sulawesi, Indonesia\"",
+   "reason": "A 2021 peer-reviewed study documented populations in three rivers on Sulawesi, extending the previously known range beyond Halmahera.",
+   "sourceUrl": "https://doi.org/10.15560/17.1.261",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "annie-s-dwarf-goby",
+   "path": "compatibility",
+   "current": "\"So small that a tank with only shrimp, nerite snails or tiny Pseudomugil suits it best. Any barb, loach or larger goby will take its food.\"",
+   "proposed": "\"So small that a tank with shrimp, nerite snails or tiny Pseudomugil suits it well. Small peaceful hillstream loaches can also work, but avoid aggressive feeders.\"",
+   "reason": "Species-specific husbandry guidance identifies peaceful hillstream loaches as suitable companions. Food competition depends on the tankmates involved.",
+   "sourceUrl": "https://aquaticarts.com/products/annies-dwarf-goby",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "annie-s-dwarf-goby",
+   "path": "sexing",
+   "current": "\"Males are bright red with blue mottling on the back. Females are clear with brown markings.\"",
+   "proposed": "\"Males are bright red with blue mottling on the back. Female coloration has not been reliably established.\"",
+   "reason": "The original description and subsequent field research could not establish the female colour pattern. Aquarium Glaser also reports no reliable identification of females.",
+   "sourceUrl": "https://borea.mnhn.fr/sites/default/files/pdfs/07-Keith%20-Stiph-annieae.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sicyopus-exallisquamulus",
+   "path": "compatibility",
+   "current": "\"Mixes with algae-eating Stiphodon because the two do not compete for food, and with small danios and hillstream loaches. Adult Neocaridina are usually left alone, but shrimplets are hunted.\"",
+   "proposed": "\"Mixes with algae-eating Stiphodon, small danios and peaceful hillstream loaches. Small shrimp, including adult Neocaridina, may be eaten.\"",
+   "reason": "Seriously Fish warns that this specialised predator is unsuitable for small live invertebrates. Zoopet also warns of shrimp predation. Adult dwarf shrimp cannot reliably be assumed safe.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/sicyopus-exallisquamulus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "dwarf-dragon-goby",
+   "path": "aliases.2",
+   "current": "\"Rhinogobius wui\"",
+   "proposed": "\"Rhinogobius wui (historical misidentification)\"",
+   "reason": "Eschmeyer's Catalog of Fishes recognises Rhinogobius wui as a separate valid species following its 2024 redescription.",
+   "sourceUrl": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=44431",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-dragon-goby",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"territorial\",\"needs-cover\",\"shrimp-eater\",\"hybridises\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"territorial\",\"needs-cover\",\"shrimp-eater\"]",
+   "reason": "Seriously Fish explicitly states that hybridisation with other Rhinogobius remains uncertain. The existing compatibility warning can remain as a precaution.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/rhinogobius-duospilus/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "golden-malili-goby",
+   "path": "care",
+   "current": "\"Warm, clean, alkaline water with low salts is the key; soft acid tanks make it waste away. Pairs spawn in small caves, but the tiny fry have not been raised with any regularity.\"",
+   "proposed": "\"Warm, clean, alkaline water with low salts is the key. Soft acid tanks make it waste away. Pairs lay eggs openly on vertical surfaces, but the tiny fry have not been raised with any regularity.\"",
+   "reason": "Aquarium Glaser reports exposed egg clutches on vertical structures. Fishkeeper also describes eggs deposited on vertical decor.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/mugilogobius-rexi-2/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "kanu-goby",
+   "path": "sizeCm",
+   "current": "5",
+   "proposed": "6",
+   "reason": "Aquarium Glaser reports approximately 6 cm, and the New Caledonian freshwater fish guide gives 6 cm total length. Fishkeeper and Practical Fishkeeping report larger maximum sizes.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/25-perchlike-fishes/mugilogobius-mertoni-2/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "kanu-goby",
+   "path": "compatibility",
+   "current": "\"Works in light brackish water with mollies, Indian glassfish and knight gobies of similar size. Tiny fish such as juvenile bumblebee gobies are eaten.\"",
+   "proposed": "\"Works in light brackish water with mollies and Indian glassfish of similar size. Avoid territorial bottom dwellers such as knight gobies. Tiny fish such as juvenile bumblebee gobies may be eaten.\"",
+   "reason": "Knight gobies are territorial bottom dwellers whose husbandry guidance specifically advises against combining them with other territorial bottom-dwelling species. Kanu gobies also defend territories.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/stigmatogobius-sadanundio/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "bumblebee-goby",
+   "path": "groupNote",
+   "current": "\"Six to 8 or more, with at least one small cave or snail shell each. Aggression in larger groups is spread thin and stays harmless.\"",
+   "proposed": "\"Six to 8 or more, with 2 or 3 hiding places per fish. Larger groups spread aggression, but males can still fight over territories.\"",
+   "reason": "Fishkeeper recommends two or three retreats per fish and warns of aggression when territories are insufficient. Larger groups reduce aggression without guaranteeing harmless behaviour.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/bumblebee-goby",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "freshwater-bumblebee-goby",
+   "path": "care",
+   "current": "\"Real freshwater living is possible as long as the water is hard and alkaline. Hatch brine shrimp several times a week, because its mouth is too small for most frozen foods.\"",
+   "proposed": "\"It can live in hard, alkaline fresh water. Offer baby brine shrimp and other tiny live foods frequently, along with suitably sized frozen foods.\"",
+   "reason": "Fishkeeper recommends several frozen foods for this species, and Aquarium Glaser reports ready acceptance of frozen foods. The stated mouth-size restriction is misleading.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/gobies/freshwater-bumblebee-goby",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "knight-goby",
+   "path": "minGroup",
+   "current": "3",
+   "proposed": "1",
+   "reason": "Knight gobies can be kept singly. They are territorial towards their own species, and keeping multiple individuals is optional.",
+   "sourceUrl": "https://www.thinkfish.co.uk/fish/knight-goby.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "knight-goby",
+   "path": "groupNote",
+   "current": "\"A trio with 1 male, or 5 or more in 120 cm. Provide 2 or 3 hides for each fish so ranking disputes stay brief.\"",
+   "proposed": "\"Keep singly or in a spacious tank with others of its kind. Provide 2 or 3 hides per fish and break up sightlines to limit aggression.\"",
+   "reason": "A trio is unnecessary, and the recommended group sizes do not establish safe stocking thresholds for this territorial species. Fishkeeper and Seriously Fish emphasise separate territories and cover.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/brackish-water-fish/knight-goby-",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "rainbow-stiphodon-goby",
+   "note": "The 80 cm minimum is supported. I could not establish that this is the largest Stiphodon regularly traded."
+  },
+  {
+   "id": "annie-s-dwarf-goby",
+   "note": "Species-specific dietary accounts differ, and reliable captive lifespan and group composition data are scarce."
+  },
+  {
+   "id": "sicyopus-exallisquamulus",
+   "note": "Eschmeyer's Catalog treats this name as a synonym of Sicyopus auxilimentus, while FishBase and WoRMS retain it separately."
+  },
+  {
+   "id": "black-toraja-goby",
+   "note": "Published aquarium maxima reach 8 cm, but field samples contain much smaller adults. The stated 6 cm is plausible. Exact stocking thresholds and captive lifespan remain uncertain."
+  },
+  {
+   "id": "golden-malili-goby",
+   "note": "The precise group stocking thresholds, adult shrimp safety and captive lifespan lack strong species-specific evidence."
+  },
+  {
+   "id": "kanu-goby",
+   "note": "I could not verify the specific ceiling-spawning claim or captive lifespan."
+  },
+  {
+   "id": "yellowstripe-goby",
+   "note": "FishBase reports air breathing at genus level. A field study found roughly six months of wild longevity, but captive lifespan and the preferred salt dose remain uncertain."
+  },
+  {
+   "id": "freshwater-bumblebee-goby",
+   "note": "Identification is disputed. Seriously Fish reports 44 mm standard length, while aquarium sources describe much smaller fish sold under this name. Mekong records may involve other species."
+  }
+ ]
+}

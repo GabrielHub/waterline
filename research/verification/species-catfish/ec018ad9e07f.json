@@ -1,0 +1,241 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "bumblebee-jelly-catfish",
+  "black-tail-jelly-catfish",
+  "electric-catfish",
+  "giraffe-catfish",
+  "dwarf-giraffe-catfish",
+  "swallowtail-glass-catfish",
+  "transparent-african-glass-catfish",
+  "tanganyikan-bullhead-catfish",
+  "spatula-barbel-catfish",
+  "glass-catfish",
+  "striped-glass-catfish",
+  "asian-bumblebee-catfish"
+ ],
+ "hashes": {
+  "bumblebee-jelly-catfish": "fd13622b9d68",
+  "black-tail-jelly-catfish": "913a34c892ce",
+  "electric-catfish": "cc1d92a975f7",
+  "giraffe-catfish": "0cee7b0f5e9b",
+  "dwarf-giraffe-catfish": "c73f263af285",
+  "swallowtail-glass-catfish": "6780ed1145c5",
+  "transparent-african-glass-catfish": "154f0e74162f",
+  "tanganyikan-bullhead-catfish": "19c185081489",
+  "spatula-barbel-catfish": "e68fdfeeb985",
+  "glass-catfish": "d24b9df7f106",
+  "striped-glass-catfish": "3a6280420f28",
+  "asian-bumblebee-catfish": "7058f2647509"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bumblebee-jelly-catfish",
+  "black-tail-jelly-catfish",
+  "electric-catfish",
+  "giraffe-catfish",
+  "dwarf-giraffe-catfish",
+  "swallowtail-glass-catfish",
+  "transparent-african-glass-catfish",
+  "tanganyikan-bullhead-catfish",
+  "spatula-barbel-catfish",
+  "glass-catfish",
+  "striped-glass-catfish",
+  "asian-bumblebee-catfish"
+ ],
+ "corrections": [
+  {
+   "id": "giraffe-catfish",
+   "path": "groupNote",
+   "current": "\"One per tank. Adults quarrel with other large bottom fish.\"",
+   "proposed": "\"One is fine. Groups need an exceptionally large tank with powerful filtration.\"",
+   "reason": "Maidenhead Aquatics describes this species as sociable and explicitly permits groups. AquaInfo also documents two living together peacefully.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/giraffe-catfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "giraffe-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"digger\",\"snail-eater\",\"shrimp-eater\",\"predator\",\"not-recommended\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"digger\",\"snail-eater\",\"shrimp-eater\",\"predator\",\"not-recommended\",\"venomous\"]",
+   "reason": "University of Michigan research identified venom glands associated with the fin spine of an examined Auchenoglanis occidentalis specimen. Spine punctures pose a handling hazard.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=85",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "swallowtail-glass-catfish",
+   "path": "aliases.4",
+   "current": "\"Eutropiellus vanderweyeri\"",
+   "proposed": "\"Eutropiellus vandeweyeri\"",
+   "reason": "January's spelling contains an extra r. The taxonomic checklist, FishBase and ScotCat give vandeweyeri.",
+   "sourceUrl": "https://www.mapress.com/zootaxa/2007f/zt01418p628.pdf#page=61",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "swallowtail-glass-catfish",
+   "path": "origin",
+   "current": "\"Lower Niger and Ogun rivers in Nigeria and Benin; true P. debauwi is from Gabon and the Congo\"",
+   "proposed": "\"Lower Ouémé in Benin and the Ogun, lower Niger and Cross rivers in Nigeria. True P. debauwi is from Gabon and the Congo.\"",
+   "reason": "The Beninese population belongs to the Ouémé drainage. The original conflates the Nigerian river systems with the Beninese distribution.",
+   "sourceUrl": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers21-03/010034171.pdf#page=5",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "transparent-african-glass-catfish",
+   "path": "origin",
+   "current": "\"Nile, Niger, Volta, Chad and Gambia basins\"",
+   "proposed": "\"Nile, Niger, Volta, Chad and Senegal basins\"",
+   "reason": "FishBase and the regional freshwater fish inventory place P. pellucida in the Senegal basin. The inventory assigns the Gambian population to P. spiniserrata.",
+   "sourceUrl": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers21-03/010034171.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "transparent-african-glass-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"needs-cover\",\"nocturnal\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"needs-cover\",\"wild-caught\"]",
+   "reason": "Aquarium Glaser and Practical Fishkeeping both describe this species as active and visible during daylight in suitably lit aquaria.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/parailia-pellucida-3/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "transparent-african-glass-catfish",
+   "path": "care",
+   "current": "\"Nearly invisible in the water and prone to shipping damage, so buy fish that have been in the shop for two weeks. Start with live foods and use half-strength medication if treatment is ever needed.\"",
+   "proposed": "\"Nearly invisible in the water and prone to shipping damage, so buy fish that have been in the shop for two weeks. Start with live foods and follow the medication's directions for scaleless fish.\"",
+   "reason": "Automatic half dosing can leave infections untreated. Aquarium Co-Op specifically warns against halving Ich-X, and its manufacturer labels it for scaleless fish. Other medications have different instructions.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/how-to-treat-ich-on-freshwater-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "transparent-african-glass-catfish",
+   "path": "sexing",
+   "current": "\"No sex difference has been recorded.\"",
+   "proposed": "\"Males have a longer genital papilla. In females it is short and recessed.\"",
+   "reason": "ScotCat explicitly describes differences in the genital papilla between males and females.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/parailia_pellucida.htm",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "tanganyikan-bullhead-catfish",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Seriously Fish and Maidenhead Aquatics classify it as omnivorous. FishBase records occasional vegetable matter alongside its predominantly animal diet.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/tanganyikan-bullhead-catfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tanganyikan-bullhead-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"hard-water\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\",\"venomous\"]",
+   "reason": "Histological examination confirmed venom glands on this species' fin spine. This is a separate hazard from the reported toxic mucus.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=85",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tanganyikan-bullhead-catfish",
+   "path": "compatibility",
+   "current": "\"Lives well under Cyprichromis, Julidochromis and other modest Tanganyikans. Fry are eaten. When badly stressed it releases mucus that can poison every fish in the tank or bag.\"",
+   "proposed": "\"Lives well under Cyprichromis, Julidochromis and other modest Tanganyikans. Fry are eaten. Stress may trigger toxic mucus, especially in confined water, but reports remain unconfirmed.\"",
+   "reason": "Seriously Fish, Maidenhead Aquatics and ScotCat's detailed factsheet qualify the mucus reports. Poisoning an entire established aquarium is not an established outcome.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/lophiobagrus-cyclurus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tanganyikan-bullhead-catfish",
+   "path": "care",
+   "current": "\"Never ship or net it together with other species, because of that toxic slime. It hides under stones all day; drop meaty food by the rocks when the lights go out.\"",
+   "proposed": "\"Ship it separately as a precaution against possible toxic mucus. It hides under stones all day. Offer meaty foods by the rocks after dark and occasional vegetable matter.\"",
+   "reason": "The mucus hazard remains uncertain, so separate transport is precautionary. Maidenhead Aquatics also recommends occasional vegetable foods.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/tanganyikan-bullhead-catfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "spatula-barbel-catfish",
+   "path": "groupNote",
+   "current": "\"Feels safe only in a group of 4 or more; pairs form from it.\"",
+   "proposed": "\"A small group provides company and gives pairs a chance to form.\"",
+   "reason": "Practical Fishkeeping reports solitary fish, pairs and groups in nature and recommends groups of three to six in captivity. Four is a reasonable recommendation, but the claimed exclusive threshold is unsupported.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/the-phyllonemus-catfishes/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "glass-catfish",
+   "path": "care",
+   "current": "\"A shoal hangs in place under plants, facing the current. Add it only to a tank that has run for months, keep the light soft, and never use full-strength copper or dye medications on it. A fish that turns milky is stressed or dying.\"",
+   "proposed": "\"A shoal hangs in place under plants, facing the current. Add it only to a tank that has run for months, keep the light soft, and follow medication directions for scaleless fish. A fish that turns milky is stressed or dying.\"",
+   "reason": "The blanket prohibition on full-strength dye treatments conflicts with manufacturer guidance for formulations such as Ich-X, which contains malachite green and is labeled for scaleless fish. Dosing must be product-specific.",
+   "sourceUrl": "https://www.hikariusa.com/water_quality_folder/ich_x.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "asian-bumblebee-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"territorial\",\"conspecific-aggression\",\"predator\",\"shrimp-eater\",\"fin-nipper\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"territorial\",\"conspecific-aggression\",\"predator\",\"shrimp-eater\",\"fin-nipper\",\"venomous\"]",
+   "reason": "University of Michigan research documented paired venom glands on the fin spine of Pseudomystus siamensis. Handling carries a puncture and envenomation risk.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=83",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "bumblebee-jelly-catfish",
+   "note": "ScotCat reports about 10 cm in aquaria, while FishBase records 20 cm standard length. The lifespan and precise safe tankmate cutoff lack reliable confirmation."
+  },
+  {
+   "id": "black-tail-jelly-catfish",
+   "note": "FishBase reports 35 cm total length, but ScotCat documents a captive fish approaching 50 cm and recommends about 800 L. Typical adult size, lifespan and feeding frequency remain uncertain."
+  },
+  {
+   "id": "electric-catfish",
+   "note": "Florida's family-wide prohibition is confirmed. The typical captive adult size and 20-year lifespan endpoint remain uncertain. Animal Diversity Web reports a captive average of 10 years."
+  },
+  {
+   "id": "dwarf-giraffe-catfish",
+   "note": "Specialist sources support keeping one but do not establish 2 m as a safe threshold for adding another. Reliable lifespan data are sparse."
+  },
+  {
+   "id": "transparent-african-glass-catfish",
+   "note": "ScotCat and Aquarium Glaser describe eight unexpected fry in 1977. This challenges the breeding category, but no suitable alternative category for accidental breeding was supplied."
+  },
+  {
+   "id": "tanganyikan-bullhead-catfish",
+   "note": "Maidenhead Aquatics recommends five or more, while ScotCat documents two being kept together. The exact minimum group and lifespan remain uncertain."
+  },
+  {
+   "id": "spatula-barbel-catfish",
+   "note": "Biparental mouthbrooding is supported. Reliable species-specific longevity figures are scarce."
+  },
+  {
+   "id": "glass-catfish",
+   "note": "An Australian government assessment describes female genital differences, while specialist aquarium profiles regard sexing as unreliable. Hormone-induced breeding has succeeded in research facilities."
+  },
+  {
+   "id": "striped-glass-catfish",
+   "note": "FishBase and ScotCat describe omnivory, while Seriously Fish and AquaInfo support a predominantly carnivorous aquarium diet. The natural balance is unresolved."
+  },
+  {
+   "id": "asian-bumblebee-catfish",
+   "note": "The Mekong River Commission supports omnivory. The claimed mood-dependent change to nearly black and the 12-year lifespan endpoint were not firmly established."
+  }
+ ]
+}

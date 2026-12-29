@@ -1,0 +1,163 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "red-rainbowfish",
+  "lake-wanam-rainbowfish",
+  "celebes-rainbowfish",
+  "madagascar-rainbowfish",
+  "threadfin-rainbowfish",
+  "forktail-rainbowfish",
+  "ivanstoffs-blue-eyes",
+  "red-neon-blue-eye-rainbow",
+  "pacific-blue-eye",
+  "spotted-blue-eye-rainbowfish",
+  "kubuna-hardyhead",
+  "sunset-dwarf-rainbowfish"
+ ],
+ "hashes": {
+  "red-rainbowfish": "4b969bd79adf",
+  "lake-wanam-rainbowfish": "9c5cd39d0751",
+  "celebes-rainbowfish": "9312a502f03e",
+  "madagascar-rainbowfish": "07a93c7e52e1",
+  "threadfin-rainbowfish": "ed6a4a58b0af",
+  "forktail-rainbowfish": "6b31a2c749b1",
+  "ivanstoffs-blue-eyes": "294f0d7621e4",
+  "red-neon-blue-eye-rainbow": "49d656c3f064",
+  "pacific-blue-eye": "56cbb12eb176",
+  "spotted-blue-eye-rainbowfish": "af6cf6602c1b",
+  "kubuna-hardyhead": "eda9056f0c5e",
+  "sunset-dwarf-rainbowfish": "c06d1f2925dc"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "red-rainbowfish",
+  "lake-wanam-rainbowfish",
+  "celebes-rainbowfish",
+  "madagascar-rainbowfish",
+  "threadfin-rainbowfish",
+  "forktail-rainbowfish",
+  "ivanstoffs-blue-eyes",
+  "red-neon-blue-eye-rainbow",
+  "pacific-blue-eye",
+  "spotted-blue-eye-rainbowfish",
+  "kubuna-hardyhead",
+  "sunset-dwarf-rainbowfish"
+ ],
+ "corrections": [
+  {
+   "id": "red-rainbowfish",
+   "path": "scientific",
+   "current": "\"Glossolepis incisus\"",
+   "proposed": "\"Glossolepis incisa\"",
+   "reason": "FishBase and the 2026 revision of Seriously Fish recognize Glossolepis incisa as the accepted name. The genus is feminine.",
+   "sourceUrl": "https://www.fishbase.se/summary/10477",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-rainbowfish",
+   "path": "aliases.3",
+   "current": "\"Glossolepis incisa\"",
+   "proposed": "\"Glossolepis incisus\"",
+   "reason": "Retain the former scientific spelling as an alias after updating the accepted name.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/glossolepis-incisa/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-rainbowfish",
+   "path": "compatibility",
+   "current": "\"Belongs with fish of similar bulk: large rainbowfish, silver dollars, clown loaches and medium barbs. It swallows dwarf shrimp and very small tetras, and it can cross with Melanotaenia as well as other Glossolepis.\"",
+   "proposed": "\"Good companions include other large rainbowfish, silver dollars, clown loaches and medium barbs. It may eat dwarf shrimp and disturb small, quiet fish. It can cross with Melanotaenia and other Glossolepis.\"",
+   "reason": "Fishkeeper specifically describes the narrow mouth and throat as limiting predation on smaller fish. Seriously Fish and Tropical Fish Hobbyist also describe smaller fish as possible companions.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/rainbow-fish/red-rainbowfish-",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lake-wanam-rainbowfish",
+   "path": "groupNote",
+   "current": "\"Keep 6 to 8. If you find true stock, keep a larger single-species group, since the wild population is close to gone.\"",
+   "proposed": "\"Keep 6 to 8. If you find true stock, keep a larger single-species group to preserve the breeding line.\"",
+   "reason": "The 1999 survey found substantial numbers despite earlier reports of near extinction. ANGFA reports that the current wild population is unknown.",
+   "sourceUrl": "https://www.rainbowfish.angfa.org.au/rainbowfish_species/glossolepis/glossolepis_wanamensis.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lake-wanam-rainbowfish",
+   "path": "care",
+   "current": "\"It reacts badly to accumulating waste, so oversize the filter and never add it to a new tank. The species is Critically Endangered in the wild and lives on mainly through hobby breeders.\"",
+   "proposed": "\"It reacts badly to accumulating waste, so use efficient filtration with gentle flow and never add it to a new tank. The species is Critically Endangered and its current wild population is unknown.\"",
+   "reason": "The conservation assessment confirms a serious decline but gives no basis for claiming that most survivors are held by hobby breeders. Captive populations also exist outside private collections.",
+   "sourceUrl": "https://www.agriculture.gov.au/sites/default/files/documents/lake-wanam-rainbowfish-glossolepis-wanamensis-report.pdf#page=6",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lake-wanam-rainbowfish",
+   "path": "flow",
+   "current": "\"moderate\"",
+   "proposed": "\"low\"",
+   "reason": "Both Seriously Fish and Fishkeeper specifically recommend gentle water movement alongside effective filtration for this lake species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/glossolepis-wanamensis/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "pacific-blue-eye",
+   "path": "groupNote",
+   "current": "\"Eight to 10 with 1 male to every 2 females. Large northern males can kill a weaker rival in a tank under 60 cm.\"",
+   "proposed": "\"Eight to 10 with 1 male to every 2 females. Large northern males can kill weaker rivals and need substantially more space than a 60 cm tank provides.\"",
+   "reason": "The 60 cm minimum applies to typical forms. Seriously Fish explicitly recommends substantially larger quarters for the largest northern forms, and ANGFA documents lethal aggression between northern males.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pseudomugil-signifer/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kubuna-hardyhead",
+   "path": "origin",
+   "current": "\"Rivers and grassy creek edges of southern Papua New Guinea\"",
+   "proposed": "\"Rivers and streams of southern New Guinea, from Papua New Guinea west to Lake Yamur in Indonesia\"",
+   "reason": "FishBase and ANGFA document a much wider native distribution extending into Indonesian New Guinea.",
+   "sourceUrl": "https://www.fishbase.se/summary/25669",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "red-rainbowfish",
+   "note": "I could not establish that a lone male typically fades to brown-red or that this is the single largest rainbowfish in general sale."
+  },
+  {
+   "id": "celebes-rainbowfish",
+   "note": "Sensitivity to abrupt water changes is well documented, but I found no mortality data establishing this as the leading cause of death."
+  },
+  {
+   "id": "madagascar-rainbowfish",
+   "note": "Waste sensitivity is documented. I could not verify clamped fins and fungus as characteristic early signs specifically for this species."
+  },
+  {
+   "id": "threadfin-rainbowfish",
+   "note": "FishBase gives an average lifespan of 2 to 3 years, while captive care accounts also report 3 to 5 years."
+  },
+  {
+   "id": "forktail-rainbowfish",
+   "note": "The recommended group size is supported. I could not confirm that a male invariably harasses both companions in a trio."
+  },
+  {
+   "id": "ivanstoffs-blue-eyes",
+   "note": "The Australian import assessment found no recorded hybrids. Species-specific captive lifespan, hardness limits and the 5 cm tankmate cutoff remain poorly documented."
+  },
+  {
+   "id": "red-neon-blue-eye-rainbow",
+   "note": "An Australian import assessment found no documented hybrids. Hobby reports of crosses with P. gertrudae remain unconfirmed by stronger evidence."
+  },
+  {
+   "id": "kubuna-hardyhead",
+   "note": "This is an atherinid silverside grouped with rainbowfish in the hobby. Species-specific lifespan, handling sensitivity and adult Amano shrimp safety remain uncertain."
+  }
+ ]
+}

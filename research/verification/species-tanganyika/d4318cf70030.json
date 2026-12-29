@@ -1,0 +1,179 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "speciosus-shelldweller",
+  "signatus-shelldweller",
+  "callipterus-cichlid",
+  "ornate-julie",
+  "sardine-cichlid",
+  "microlepidotus-sardine-cichlid",
+  "brieni-slender-cichlid",
+  "masked-chalinochromis",
+  "bifrenatus-chalinochromis",
+  "vittatus-telmatochromis",
+  "ventralis-featherfin-cichlid",
+  "nasuta-featherfin-cichlid"
+ ],
+ "hashes": {
+  "speciosus-shelldweller": "895d61c25eac",
+  "signatus-shelldweller": "f7e69b363093",
+  "callipterus-cichlid": "444d8a8e4cc5",
+  "ornate-julie": "766e0f668b17",
+  "sardine-cichlid": "c7246f7a3b9d",
+  "microlepidotus-sardine-cichlid": "a5d1b12863d7",
+  "brieni-slender-cichlid": "643c124af5e8",
+  "masked-chalinochromis": "56295f6af0e2",
+  "bifrenatus-chalinochromis": "d624a4d75636",
+  "vittatus-telmatochromis": "ec647bdab074",
+  "ventralis-featherfin-cichlid": "924f681571a0",
+  "nasuta-featherfin-cichlid": "ce63793ac305"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "speciosus-shelldweller",
+  "signatus-shelldweller",
+  "callipterus-cichlid",
+  "ornate-julie",
+  "sardine-cichlid",
+  "microlepidotus-sardine-cichlid",
+  "brieni-slender-cichlid",
+  "masked-chalinochromis",
+  "bifrenatus-chalinochromis",
+  "vittatus-telmatochromis",
+  "ventralis-featherfin-cichlid",
+  "nasuta-featherfin-cichlid"
+ ],
+ "corrections": [
+  {
+   "id": "signatus-shelldweller",
+   "path": "shrimpSafe",
+   "current": "\"caution\"",
+   "proposed": "\"no\"",
+   "reason": "FishBase specifically identifies small shrimp as natural prey. Ornamental dwarf shrimp are at risk.",
+   "sourceUrl": "https://fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Lamprologus&SpeciesName=signatus&pda=1&sps=",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "callipterus-cichlid",
+   "path": "sexing",
+   "current": "\"Easy when grown. Males reach 12 to 16 cm and females only about 6 cm.\"",
+   "proposed": "\"Nest-building males reach 12 to 16 cm and females about 6 cm. Dwarf males stay smaller than females.\"",
+   "reason": "Adult males occur in two genetically distinct size forms. Dwarf males can be mistaken for females.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/mec.16839",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ornate-julie",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "A dietary study places this species in the mixed invertebrate and plant/algae feeding group. AquaInfo also classifies it as omnivorous.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/mec.17743",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ornate-julie",
+   "path": "compatibility",
+   "current": "\"Multifasciatus or similis on sand and a small Cyprichromis shoal above complete a 100 to 120 cm tank. Other julies, above all the masked julie, may cross with it.\"",
+   "proposed": "\"Multifasciatus or similis on sand and a Cyprichromis shoal above suit a tank at least 120 cm long. Other julies, above all the masked julie, may cross with it.\"",
+   "reason": "The suggested 100 cm community is shorter than the recommended 120 cm swimming length for a sardine cichlid shoal and conflicts with both Cyprichromis records.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/cyprichromis-leptosoma/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "sardine-cichlid",
+   "path": "sizeCm",
+   "current": "12",
+   "proposed": "10",
+   "reason": "True C. leptosoma typically reaches 9 to 10 cm total length. Larger sizes commonly refer to the distinct Jumbo form.",
+   "sourceUrl": "https://aquainfo.nl/en/cichlids-from-lake-tanganyika/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "masked-chalinochromis",
+   "path": "origin",
+   "current": "\"Rocky shores of northern and western Lake Tanganyika\"",
+   "proposed": "\"Rocky shores around Lake Tanganyika\"",
+   "reason": "FishBase and specialist locality records document a nearly lake-wide distribution, including southern and eastern shores.",
+   "sourceUrl": "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=834&genusname=Chalinochromis&speciesname=brichardi",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bifrenatus-chalinochromis",
+   "path": "aliases",
+   "current": "[\"Two-striped Chalinochromis\",\"Chalinochromis sp. 'ndobhoi'\"]",
+   "proposed": "[\"Two-striped Chalinochromis\",\"Chalinochromis bifrenatus\"]",
+   "reason": "The striped bifrenatus and blotched ndobhoi are distinct informal forms. The taxonomic literature documents Chalinochromis bifrenatus as an aquarium trade name.",
+   "sourceUrl": "https://www.mapress.com/zt/article/download/zootaxa.3790.3.2/35098#page=12",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ventralis-featherfin-cichlid",
+   "path": "flags",
+   "current": "[\"long-fins\",\"hard-water\",\"fine-sand\",\"territorial\",\"wild-caught\"]",
+   "proposed": "[\"long-fins\",\"hard-water\",\"fine-sand\",\"territorial\",\"wild-caught\",\"hybridises\"]",
+   "reason": "Genetic research documents hybridisation with O. nasuta, and aquarium sources warn against mixing geographical forms.",
+   "sourceUrl": "https://academic.oup.com/mbe/article/28/8/2253/1051536",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nasuta-featherfin-cichlid",
+   "path": "flags",
+   "current": "[\"long-fins\",\"hard-water\",\"fine-sand\",\"digger\",\"territorial\",\"wild-caught\"]",
+   "proposed": "[\"long-fins\",\"hard-water\",\"fine-sand\",\"digger\",\"territorial\",\"wild-caught\",\"hybridises\"]",
+   "reason": "Genetic research confirms hybridisation with other Ophthalmotilapia species, including O. ventralis. The compatibility text already identifies this risk.",
+   "sourceUrl": "https://academic.oup.com/mbe/article/28/8/2253/1051536",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nasuta-featherfin-cichlid",
+   "path": "sexing",
+   "current": "\"Males grow a fleshy nose and very long pelvic fins. Females lack both.\"",
+   "proposed": "\"Males have a more prominent fleshy nose and much longer pelvic fins. Some females also have a fleshy nose.\"",
+   "reason": "A morphometric revision documented the fleshy nasal projection in some female specimens.",
+   "sourceUrl": "https://www.africamuseum.be/publication_docs/Hanssens%20et%20al%201999.pdf#page=20",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "speciosus-shelldweller",
+   "note": "Could not substantiate the larger territory than ocellatus, the yellow throat feeding claim or the exact lifespan."
+  },
+  {
+   "id": "ornate-julie",
+   "note": "FishBase and Seriously Fish support the northern distribution, but other specialists distinguish northern populations from true southern ornatus."
+  },
+  {
+   "id": "microlepidotus-sardine-cichlid",
+   "note": "Sources confirm interbreeding between locality forms, but I could not establish the specific cross with C. leptosoma."
+  },
+  {
+   "id": "brieni-slender-cichlid",
+   "note": "The exact claim that small groups stop eating and the suitability of breeding leleupi pairs remain uncertain."
+  },
+  {
+   "id": "masked-chalinochromis",
+   "note": "Eschmeyer's Catalog accepts Julidochromis brichardi, while FishBase retains Chalinochromis brichardi. I retained the FishBase name."
+  },
+  {
+   "id": "bifrenatus-chalinochromis",
+   "note": "The cited Seriously Fish profile covers ndobhoi. The precise sexing claim and lifespan for bifrenatus remain unverified."
+  },
+  {
+   "id": "vittatus-telmatochromis",
+   "note": "Algae consumption is established, but I could not verify the exact 50 percent figure or the Blunthead Telmatochromis alias."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "file": "equipment",
+ "ids": [
+  "air-pump-large",
+  "air-pump-battery-backup",
+  "co2-diy-yeast",
+  "co2-diy-citric-acid",
+  "co2-disposable-cartridge",
+  "co2-paintball",
+  "co2-regulator-cylinder",
+  "co2-drop-checker",
+  "tank-glass-nano",
+  "tank-glass-38",
+  "tank-glass-76-110",
+  "tank-glass-150-210",
+  "tank-glass-230-340",
+  "tank-glass-470-680"
+ ],
+ "hashes": {
+  "air-pump-large": "d78b5ed5ed77",
+  "air-pump-battery-backup": "c680e320fa7c",
+  "co2-diy-yeast": "1931b3ead026",
+  "co2-diy-citric-acid": "2c4f4b4f2646",
+  "co2-disposable-cartridge": "fdee34117ab6",
+  "co2-paintball": "02979d695359",
+  "co2-regulator-cylinder": "9ee2d2ad1084",
+  "co2-drop-checker": "19a5cc59c073",
+  "tank-glass-nano": "c8d6002519ac",
+  "tank-glass-38": "46cf5502bdc1",
+  "tank-glass-76-110": "a93aac22f6f6",
+  "tank-glass-150-210": "c57a813ff3de",
+  "tank-glass-230-340": "b3b97b143128",
+  "tank-glass-470-680": "2899ac5428a9"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "air-pump-large",
+  "air-pump-battery-backup",
+  "co2-diy-yeast",
+  "co2-diy-citric-acid",
+  "co2-disposable-cartridge",
+  "co2-paintball",
+  "co2-regulator-cylinder",
+  "co2-drop-checker",
+  "tank-glass-nano",
+  "tank-glass-38",
+  "tank-glass-76-110",
+  "tank-glass-150-210",
+  "tank-glass-230-340",
+  "tank-glass-470-680"
+ ],
+ "corrections": [
+  {
+   "id": "air-pump-large",
+   "path": "sizing",
+   "current": "\"Go up one size for every extra sponge filter or air stone, and again when the tank is deeper than about 45 cm, because back pressure cuts the airflow. For more than four devices, look at a linear piston pump instead.\"",
+   "proposed": "\"Choose a pump that supplies enough air for all the filters and air stones at their working depth. Deeper water and restrictive air stones reduce airflow. For several tanks, consider a linear piston pump.\"",
+   "reason": "Pump sizes are not standardised. Air stones and sponge filters have substantially different airflow and pressure requirements, so adding one pump size per device is unreliable.",
+   "sourceUrl": "https://pawfly.org/blogs/guides/how-to-size-an-aquarium-air-pump",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "air-pump-battery-backup",
+   "path": "maintenance",
+   "current": "\"Unplug it every 3 months to test the switch over, then recharge fully. Replace the battery or pump when run time falls below half.\"",
+   "proposed": "\"Unplug it every 3 months to test the switch over. Recharge only rechargeable batteries. Replace disposable batteries when weak, or replace the rechargeable battery or pump when run time falls below half.\"",
+   "reason": "The Aquatop BREZA uses replaceable D cells. Attempting to recharge disposable batteries can cause leakage or rupture.",
+   "sourceUrl": "https://energizer.com/about-batteries/battery-care/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2-diy-citric-acid",
+   "path": "summary",
+   "current": "\"Two bottles, or a steel cylinder, make CO2 when citric acid drips onto baking soda. A needle valve gives far better control than yeast. Costlier kits use a metal cylinder and a powered shutoff valve.\"",
+   "proposed": "\"Two bottles make CO2 by feeding citric acid solution into baking soda. Steel cylinder kits mix both powders with water in one cylinder. A needle valve gives better control than yeast. Costlier kits include a powered shutoff valve.\"",
+   "reason": "The steel cylinder system mixes the ingredients together in one vessel. The drip mechanism describes the two-bottle design.",
+   "sourceUrl": "https://www.hygger-online.com/product/hygger-co2-generator-kit-with-motorized-valve/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "co2-disposable-cartridge",
+   "path": "sizing",
+   "current": "\"Use the 20 g kit for tanks up to about 57 L and the 45 g kit up to about 113 L. If you plan to run CO2 for more than a year, a refillable cylinder costs less.\"",
+   "proposed": "\"Use the 20 g kit for tanks up to about 57 L and the 45 g kit up to about 113 L. A refillable cylinder can cost less over time, depending on gas use and cartridge prices.\"",
+   "reason": "There is no fixed one-year break-even point. FZONE lists a $49.99 kit, cartridges at $19.99 per pair and up to 50 days per cartridge. At that usage, disposable equipment can remain cheaper beyond a year.",
+   "sourceUrl": "https://fzaqua.com/products/mini-co2-regulator-for-aquariums",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "co2-disposable-cartridge",
+   "path": "maintenance",
+   "current": "\"Close the valve by hand at night. Replace the cartridge when the bubbles stop and check the rubber seal each time.\"",
+   "proposed": "\"Close the valve at night for continuous-flow kits, or as soon as a reservoir diffuser fills. Confirm the cartridge is empty and close the valve before removing it. Check the rubber seal each time.\"",
+   "reason": "Fluval's reservoir-style 20 g kit requires immediate valve closure after filling. Its 45 g manual warns that the diffuser can clog, so stopped bubbles alone do not establish that a pressurised cartridge is empty.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2023/07/Co2-45g-Manual_Jun6_17_SP_Low.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tank-glass-38",
+   "path": "sizing",
+   "current": "\"Choose fish that stay under about 4 cm and check the minimum tank length of each species. The shelf or stand must hold at least 50 kg.\"",
+   "proposed": "\"Choose fish that stay under about 4 cm and check the minimum tank length of each species. Use a level aquarium stand rated for the full weight of the tank, substrate and decorations.\"",
+   "reason": "Aqueon lists the filled tank at approximately 50.35 kg and warns that substrate and decorations affect the load. A shelf rated for exactly 50 kg can be overloaded.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/cgp_2024catalog_aq.pdf#page=57",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tank-glass-470-680",
+   "path": "bestFor",
+   "current": "\"Large cichlids, clown loaches, big rainbowfish schools and other fish that need length.\"",
+   "proposed": "\"Large cichlids, big rainbowfish schools and other fish that need length. Adult clown loach groups need a tank at least 180 cm long and 60 cm wide.\"",
+   "reason": "Seriously Fish and Loaches Online agree on the minimum adult footprint. Standard 473 L tanks are only about 47 cm wide, making the unrestricted recommendation unsuitable for adult clown loaches.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chromobotia-macracanthus",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "air-pump-large",
+   "note": "The manufacturer recommends replacing worn diaphragms according to performance. I could not establish a universal 1 to 2 year service interval."
+  },
+  {
+   "id": "air-pump-battery-backup",
+   "note": "The 150 L rule and half-runtime replacement threshold are not established across models. Published power ratings also extend below 2 W."
+  },
+  {
+   "id": "co2-diy-citric-acid",
+   "note": "Manual kits need no electricity, while powered valves do. I could not confirm a representative wattage range for the combined category."
+  },
+  {
+   "id": "co2-paintball",
+   "note": "The UNS kit documentation specifies a 12 V solenoid but does not establish its wattage. Comparable aquarium solenoids support the stated range."
+  }
+ ]
+}

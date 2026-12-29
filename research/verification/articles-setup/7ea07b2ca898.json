@@ -1,0 +1,122 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "blackwater-tanks",
+  "coldwater-tanks",
+  "electrical-safety-and-drip-loops"
+ ],
+ "hashes": {
+  "blackwater-tanks": "3e74806cc9af",
+  "coldwater-tanks": "6ffda1580260",
+  "electrical-safety-and-drip-loops": "1604cbf5c152"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blackwater-tanks",
+  "coldwater-tanks",
+  "electrical-safety-and-drip-loops"
+ ],
+ "corrections": [
+  {
+   "id": "blackwater-tanks",
+   "path": "sections.1.body",
+   "current": "\"Tannins colour hard water without making it soft. If your tap water has a KH above 4, leaves will barely move the pH. You need to dilute it first, usually with reverse osmosis (RO) water.\\n\\nThe sums are simple. Tap water with a KH of 10 mixed one part to four parts RO gives a KH of 2. Mix it in a clean barrel, bring it to temperature and test before use.\\n\\nDo not run pure RO. Fish need calcium, sodium and other ions, and the Merck Veterinary Manual lists total hardness below 20 mg/L, about 1 dGH, as a hazard. Add a GH remineraliser, or enough tap water, to hold 2 to 5 dGH.\\n\\nKeep the KH at 1 to 2. With nothing left, the acids made by the filter can drop the pH sharply within days. Avoid limestone, coral, marble and shells, which undo all this work.\"",
+   "proposed": "\"Tannins colour hard water without making it soft. If your tap water has a KH above 4, leaves will barely move the pH. You need to dilute it first, usually with reverse osmosis (RO) water.\\n\\nThe sums are simple. Tap water with a KH of 10 mixed one part to four parts RO gives a KH of 2. Treat the tap water for chlorine and chloramine, mix it in a clean barrel, bring it to temperature and test before use.\\n\\nDo not run pure RO. Fish need calcium, sodium and other ions, and the Merck Veterinary Manual lists total hardness below 20 mg/L, about 1 dGH, as a hazard. Add a GH remineraliser, or enough tap water, to hold 2 to 5 dGH.\\n\\nKeep the KH at 1 to 2. With nothing left, the acids made by the filter can drop the pH sharply within days. Avoid limestone, coral, marble and shells, which undo all this work.\"",
+   "reason": "The preparation instructions omit dechlorination. Diluting municipal tap water with RO water can still leave dangerous concentrations of chlorine or chloramine.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/water-conditioner-for-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "blackwater-tanks",
+   "path": "sections.3.body",
+   "current": "\"Filter bacteria work best in neutral to slightly alkaline water. As the pH falls below about 6 they slow down, and a sudden drop can nearly stop them, although bacteria on surfaces can adapt over months. Ammonia then builds up mostly as ammonium, which is much less toxic.\\n\\nThis creates a trap. If a large change with alkaline tap water pushes the pH above 7, that ammonium turns into toxic ammonia within minutes.\\n\\nSo:\\n- Cycle the tank at pH 6.5 to 7 before lowering it, since cycling below pH 6 can take many months\\n- Move the pH down by no more than about 0.2 a day\\n- Keep the stock light and feed little\\n- Change 10 to 20% weekly with water prepared to the same pH, KH and temperature\\n- Test total ammonia as well as pH every week. If ammonia shows, use small matched changes and never a large one.\\n\\nFloating plants help by taking up ammonium directly.\"",
+   "proposed": "\"Filter bacteria work best in neutral to slightly alkaline water. As the pH falls below about 6 they slow down, and a sudden drop can nearly stop them, although bacteria on surfaces can adapt over months. Ammonia then builds up mostly as ammonium, which is much less toxic.\\n\\nThis creates a trap. If a large change with alkaline tap water raises the pH, the proportion of toxic ammonia rises quickly. The risk depends on total ammonia, pH and temperature.\\n\\nSo:\\n- Cycle the tank at pH 6.5 to 7 before lowering it, since cycling below pH 6 can take many months\\n- Move the pH down by no more than about 0.2 a day\\n- Keep the stock light and feed little\\n- Change 10 to 20% weekly with water prepared to the same pH, KH and temperature\\n- Test total ammonia as well as pH every week. If ammonia shows, reduce feeding and test daily. High toxic ammonia can require a water change of 50% or more with clean, closely matched water. Avoid sudden pH increases.\\n\\nFloating plants help by taking up ammonium directly.\"",
+   "reason": "There is no ammonia conversion threshold at pH 7. The toxic fraction increases continuously with pH and temperature. Merck recommends a water change of at least 50% when toxic ammonia is high, with precautions against sudden pH increases. A blanket ban on large changes could prolong poisoning.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "coldwater-tanks",
+   "path": "sections.0.body",
+   "current": "\"Few indoor tanks are cold. A living room usually sits between 18 and 23 C, and a tank with a light and a pump runs a degree or two above the room. That is ideal for temperate fish and too cool for most tropical ones.\\n\\nBefore choosing fish, put a thermometer in a bucket of water in the room for a week, in the coldest season if you can. Note the lowest and highest readings.\\n\\n- Regularly below 16 C: goldfish, white clouds and weather loaches only\\n- 17 to 23 C: a wide choice, listed below\\n- Swings of more than 3 or 4 C in a day: use a small heater set to 18 C as a floor\\n\\nUnheated does not mean unfiltered or low effort. Filter bacteria work more slowly in cool water, so a new tank takes longer to cycle, often six weeks or more, and it should be stocked more lightly.\"",
+   "proposed": "\"Few indoor tanks are cold. A living room usually sits between 18 and 23 C, and a tank with a light and a pump can run a degree or two above the room. That is ideal for temperate fish and too cool for most tropical ones.\\n\\nBefore choosing fish, put a thermometer in a bucket of water in the room for a week, in the coldest season if you can. Note the lowest and highest readings.\\n\\n- Regularly below 16 C: consider goldfish, white clouds, weather loaches or roundtail paradise fish, depending on the minimum temperature\\n- 17 to 23 C: a wide choice, listed below\\n- Swings of more than 3 or 4 C in a day: use a small heater set to 18 C as a floor\\n\\nUnheated does not mean unfiltered or low effort. Filter bacteria work more slowly in cool water, so a new tank takes longer to cycle, often six weeks or more, and it should be stocked more lightly.\"",
+   "reason": "Other aquarium fish can live below 16 C. Seriously Fish gives roundtail paradise fish a range of 10 to 22 C. The three listed species also have different lower temperature limits.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/macropodus-ocellatus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "coldwater-tanks",
+   "path": "sections.2.body",
+   "current": "\"These suit an unheated tank in a normally heated home. Ranges are from trade and species references.\\n\\n- White cloud mountain minnow: 14 to 22 C, 10 or more, 54 litres and 60 cm long. The best first choice.\\n- Zebra danio: 18 to 25 C, very active, 8 or more, in a tank at least 90 cm long\\n- Rosy barb: down to about 17 C, grows to 10 cm or more, so it needs a larger tank than the others\\n- Peppered corydoras: does well in the low 20s, groups of 6\\n- Variatus platy: 17 to 27 C, hard water, breeds freely\\n- Hillstream loaches: 20 to 24 C, clean, fast, oxygen-rich water, 15 or more times turnover with a powerhead\\n- Weather loach: up to 25 cm, soft sand, tight lid\\n- Cherry and Amano shrimp: fine from 17 C, though they breed more slowly\\n\\nDo not mix goldfish with small fish or shrimp, because they eat whatever fits. Keep them away from tropical fish too. The temperatures that suit one stress the other.\"",
+   "proposed": "\"These suit an unheated tank in a normally heated home. Ranges are from trade and species references.\\n\\n- White cloud mountain minnow: 14 to 22 C, 10 or more, 54 litres and 60 cm long. The best first choice.\\n- Zebra danio: 18 to 25 C, very active, 8 or more, in a tank at least 90 cm long\\n- Rosy barb: down to about 17 C, grows to 10 cm or more, so it needs a larger tank than white clouds\\n- Peppered corydoras: does well in the low 20s, groups of 6\\n- Variatus platy: 17 to 27 C, hard water, breeds freely\\n- Hillstream loaches: 20 to 24 C, clean, fast, oxygen-rich water, 15 or more times turnover with a powerhead\\n- Weather loach: up to 25 cm, soft sand, tight lid\\n- Cherry and Amano shrimp: fine from about 17 C. Cherry shrimp breed more slowly in cool water. Amano larvae need brackish or salt water to develop.\\n\\nDo not mix goldfish with small fish or shrimp, because they eat whatever fits. Keep them away from tropical fish too. The temperatures that suit one stress the other.\"",
+   "reason": "Amano shrimp cannot complete their larval development in freshwater. Also, rosy barbs do not require a larger tank than every species listed. Adult weather loaches require more space.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/amano-shrimp",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "electrical-safety-and-drip-loops",
+   "path": "keyFacts.4.value",
+   "current": "\"150 to 350 W with the heater on, under 3 A at 120 V\"",
+   "proposed": "\"150 to 350 W with the heater on. Check equipment labels for current at 120 V.\"",
+   "reason": "At 350 W, current is already 2.92 A at unity power factor. Pumps and electronic lighting can have lower power factors, taking the total above 3 A.",
+   "sourceUrl": "https://www.fluke.com/en-gb/learn/blog/power-quality/power-factor-formula",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "electrical-safety-and-drip-loops",
+   "path": "sections.1.body",
+   "current": "\"Water runs down a cord. If the cord goes straight down from the tank into a socket, the water arrives there too. A drip loop stops that: let each cord hang below the socket and rise again to the plug, so drops fall from the lowest point to the floor.\\n\\n- Make a loop on every cord, including air pump, light and controller cables\\n- Check loops again after moving any equipment\\n- Use a longer extension lead of the correct rating if a cord is too short to form a loop\\n- Mount power strips on the wall or inside the cabinet, above the possible water line and off to the side of the tank, never on the floor or directly beneath the rim\\n- Do not plug one power strip into another\\n- Keep plugs away from hose joints and the filter lid\\n\\nPlace the air pump above the water level, or fit a check valve in the airline. Otherwise water can siphon back through the pump when the power fails.\"",
+   "proposed": "\"Water runs down a cord. If the cord goes straight down from the tank into a socket, the water arrives there too. A drip loop stops that: let each cord hang below the socket and rise again to the plug, so drops fall from the lowest point to the floor.\\n\\n- Make a loop on every cord, including air pump, light and controller cables\\n- Check loops again after moving any equipment\\n- If a cord is too short, move the equipment or have a nearer socket installed. Use a correctly rated extension lead only temporarily if the maker permits it.\\n- Mount power strips on the wall or inside the cabinet, above the possible water line and off to the side of the tank, never on the floor or directly beneath the rim\\n- Do not plug one power strip into another\\n- Keep plugs away from hose joints and the filter lid\\n\\nPlace the air pump above the water level, or fit a check valve in the airline. Otherwise water can siphon back through the pump when the power fails.\"",
+   "reason": "The advice encourages permanent use of an extension lead for continuously operated equipment. ESFI advises that extension cords are temporary solutions regardless of their rating.",
+   "sourceUrl": "https://www.esfi.org/extension-cord-safety-tips",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "electrical-safety-and-drip-loops",
+   "path": "sections.2.body",
+   "current": "\"Unplug before you reach in. A single switched strip for heater, filter, light and pumps makes this easy, and you will do it more often if it takes one press.\\n\\n- Dry your hands before touching any plug\\n- Pull out the heater plug first and let it cool, then change the water\\n- Never lift a pump or heater by its cord\\n- Do not run a submersible pump dry\\n- Fix lights with the maker's brackets. A lamp balanced on the rim is the classic accident.\\n- Keep the light sealed from splash and use a lid or a splash guard\\n\\nReplace any cord that is stiff, cracked, chewed or taped. Look inside heater tubes for moisture. Buy equipment with a recognised safety mark, such as UL, ETL, CE from a known maker, or UKCA. Turn everything back on when you finish and look at the filter and heater before you walk away.\"",
+   "proposed": "\"Unplug before you reach in. A single power strip for heater, filter, light and pumps makes this easy because you can unplug the whole strip.\\n\\n- Dry your hands before touching any plug\\n- Pull out the heater plug first and let it cool, then change the water\\n- Never lift a pump or heater by its cord\\n- Do not run a submersible pump dry\\n- Fix lights with the maker's brackets. A lamp balanced on the rim is the classic accident.\\n- Keep the light sealed from splash and use a lid or a splash guard\\n\\nStop using equipment with a stiff, cracked, chewed or taped cord. Replace the appliance if its cord cannot be replaced safely. Look inside heater tubes for moisture. Buy equipment with a recognised safety mark, such as UL, ETL, CE from a known maker, or UKCA. Follow the maker's instructions before restarting the heater and check the filter and heater before you walk away.\"",
+   "reason": "Switching off a strip does not physically unplug it. Many sealed aquarium heaters and pumps have non-replaceable cords. Fluval requires disposal of heaters with damaged fixed cords and a waiting period after immersion before powering them.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/14880-4_T-Heater_Manual_NA_May7_21_AP_WEB.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "electrical-safety-and-drip-loops",
+   "path": "sections.3.body",
+   "current": "\"Tingle or shock from the water: take your hand out, switch off at the breaker, then unplug everything. Plug items in again one at a time, through a GFCI or RCD, to find the one that trips it. Throw that item away. Do not repair it, and do not put up with a mild tingle.\\n\\nWater on the socket or strip, or a flood around plugs: do not touch them and do not stand in the water. Go to the panel and turn off the circuit. If you cannot reach the panel with dry feet, leave the room and call an electrician or your power company.\\n\\nSomething falls in the tank: do not grab it. Turn off the breaker first.\\n\\nPerson being shocked: cut the power before you touch them, then call emergency services.\\n\\nA ground probe is sometimes sold as a safety device. It is only useful together with a GFCI or RCD, never in place of one.\"",
+   "proposed": "\"Tingle or shock from the water: stop contact immediately. Keep everyone away and call an electrician or your power company. Do not reconnect equipment to find the fault. Seek medical advice even after a mild shock.\\n\\nWater on the socket or strip, or a flood around plugs: do not touch them and do not stand in the water. Turn off the circuit only if you can do so safely from a dry place. Otherwise leave the room and call an electrician or your power company. Have wet electrical equipment checked before restoring power.\\n\\nSomething falls in the tank: do not grab it. Turn off the breaker first if safe to do so.\\n\\nPerson being shocked: call emergency services immediately. Cut the power if safe and do not touch the person until the power is off.\\n\\nA ground probe is sometimes sold as a safety device. It is only useful together with a GFCI or RCD, never in place of one.\"",
+   "reason": "Reconnecting equipment after receiving a shock can restore a dangerous fault. A GFCI or RCD may not trip for every fault. Electrical safety authorities advise avoiding contact, obtaining professional help and seeking medical assessment even after a mild shock. Emergency calls should not be delayed.",
+   "sourceUrl": "https://www.electricalsafety.qld.gov.au/electrical-safety-home/shocks-and-tingles",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "electrical-safety-and-drip-loops",
+   "path": "sections.4.body",
+   "current": "\"Add up the watts printed on each item. A 150 litre tank might have a 150 W heater, a 40 W light, a 10 W filter and a 5 W solenoid, about 205 W. At 120 V that is 1.7 A, and at 230 V about 0.9 A, well inside the limit of a normal socket. The problem comes when a room heater, vacuum cleaner or kettle shares the circuit.\\n\\nA protective device that trips while you are out also turns off the filter and heater. To reduce the harm:\\n- Split essential gear over two protected sockets, for instance one heater and one filter on each\\n- Use a plug-in alarm or a Wi-Fi temperature sensor\\n- Keep a battery air pump for power cuts, because oxygen runs out before warmth does\\n\\nIf the device trips repeatedly, there is a fault. Find the faulty item. Never swap the device for an ordinary socket to keep the tank running.\"",
+   "proposed": "\"Add up the current ratings printed on each item. A 150 litre tank might have a 150 W heater, a 40 W light, a 10 W filter and a 5 W solenoid, about 205 W. At a power factor of 1 that is 1.7 A at 120 V or 0.9 A at 230 V. Actual current can be higher. Include any room heater, vacuum cleaner or kettle sharing the circuit.\\n\\nA protective device that trips while you are out also turns off the filter and heater. To reduce the harm:\\n- Split essential gear between independently protected circuits, for instance one heater and one filter on each\\n- Use a plug-in alarm or a Wi-Fi temperature sensor\\n- Keep a battery air pump for power cuts, because oxygen can fall dangerously low\\n\\nIf the device trips repeatedly, check for overloads and have an electrician investigate the fault. Never swap the device for an ordinary socket to keep the tank running.\"",
+   "reason": "Two protected sockets can share one GFCI or RCD and lose power together. The current calculation also assumes unity power factor. Repeated trips can result from wiring faults or overloads as well as a faulty appliance.",
+   "sourceUrl": "https://leviton.com/content/dam/leviton/residential/product_documents/instruction_sheet/LC_MO_PDF_EL_GFCI_INSTRUCTION.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "blackwater-tanks",
+   "note": "The general buffering advice is sound, but I could not establish a universal 4 dKH cutoff for leaves to have little effect on pH."
+  },
+  {
+   "id": "coldwater-tanks",
+   "note": "Equipment can warm an aquarium, but I could not verify a consistent 1 to 2 C increase above room temperature across different setups."
+  }
+ ]
+}

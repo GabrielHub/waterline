@@ -1,0 +1,107 @@
+{
+ "file": "species-labyrinth",
+ "ids": [
+  "betta",
+  "alien-betta",
+  "crescent-betta",
+  "betta-mahachaiensis",
+  "betta-smaragdina",
+  "betta-stiktos",
+  "betta-siamorientalis",
+  "betta-albimarginata",
+  "betta-channoides",
+  "betta-bellica",
+  "betta-burdigala",
+  "betta-coccina"
+ ],
+ "hashes": {
+  "betta": "c736204fd645",
+  "alien-betta": "313b10f3529b",
+  "crescent-betta": "e555b0f06324",
+  "betta-mahachaiensis": "16d5a0d88597",
+  "betta-smaragdina": "fbce7ad12599",
+  "betta-stiktos": "1655029d0f61",
+  "betta-siamorientalis": "d69dd62a52b2",
+  "betta-albimarginata": "cf2e45d53814",
+  "betta-channoides": "231c417c2041",
+  "betta-bellica": "d6451f599392",
+  "betta-burdigala": "bc3be9a4c038",
+  "betta-coccina": "3551c411412b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "betta",
+  "alien-betta",
+  "crescent-betta",
+  "betta-mahachaiensis",
+  "betta-smaragdina",
+  "betta-stiktos",
+  "betta-siamorientalis",
+  "betta-albimarginata",
+  "betta-channoides",
+  "betta-bellica",
+  "betta-burdigala",
+  "betta-coccina"
+ ],
+ "corrections": [
+  {
+   "id": "alien-betta",
+   "path": "groupNote",
+   "current": "\"Keep singly or as a watched pair. Males posture less than ordinary bettas but still injure each other over time.\"",
+   "proposed": "\"Keep singly. Introduce a female only for supervised breeding. Males can seriously injure each other.\"",
+   "reason": "Aggression varies between hybrid lines. Permanent pairing risks injury to the female, particularly outside spawning.",
+   "sourceUrl": "https://www.interaquaristik.de/Alien-Kampffisch-Gruen-Maennchen-Betta-sp./AKI00931",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "betta-stiktos",
+   "path": "compatibility",
+   "current": "\"House it alone or beside tiny rasboras such as Boraras. It is one of the likely parents of alien bettas, so mixing it with other bubble-nesting Betta ends in hybrids.\"",
+   "proposed": "\"House it alone or beside tiny rasboras such as Boraras. It is one of the likely parents of alien bettas, so keep it apart from other members of the B. splendens group to avoid hybrids.\"",
+   "reason": "Hybridisation is documented within the splendens group. Bubble nesting alone does not establish reproductive compatibility across the genus.",
+   "sourceUrl": "https://www.suisaku.com/en/colomn_yamazaki/910/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "betta-burdigala",
+   "path": "care",
+   "current": "\"Needs near-zero hardness and pH below 6; ordinary tap water leads to slow bacterial decline. Give a small nesting tube at the surface and expect under 20 eggs.\"",
+   "proposed": "\"Use very soft, acidic water, especially for wild fish. Give a small nesting tube at the surface and expect a small brood, often under 20 eggs.\"",
+   "reason": "A published breeder account documents captive generations thriving and spawning in fairly hard water above pH 7. The claim that ordinary tap water causes bacterial decline is unjustified.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/wild-bettas-the-betta-coccina-group",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "betta-coccina",
+   "path": "compatibility",
+   "current": "\"Goes with chili rasboras and dwarf Pangio in a shaded blackwater tank. Dwarf gouramis and any B. splendens will bully or crossbreed with it.\"",
+   "proposed": "\"Goes with chili rasboras and dwarf Pangio in a shaded blackwater tank. Avoid dwarf gouramis and B. splendens because they may bully it.\"",
+   "reason": "Dwarf gouramis belong to a different genus, and B. splendens belongs to a separate species group. There is no reliable evidence for the claimed crossbreeding with B. coccina.",
+   "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4287851/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "betta",
+   "note": "Kuhli loach stocking advice conflicts. Tropical Fish Hobbyist accepts groups in about 38 L, while Aquarium Co-Op recommends about 76 L or more."
+  },
+  {
+   "id": "alien-betta",
+   "note": "The exact hybrid ancestry varies by line, and reliable sources disagree on whether a kuhli loach group suits 45 L."
+  },
+  {
+   "id": "betta-stiktos",
+   "note": "FishBase records 2.8 cm standard length, while specialist captive accounts report up to 5 cm. The stated 4.5 cm total length remains plausible."
+  },
+  {
+   "id": "betta-burdigala",
+   "note": "Published captive lifespan estimates are sparse. I could verify roughly three years but could not establish five years as typical."
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "file": "species-american-cichlids",
+ "ids": [
+  "oscar",
+  "angostura-cichlid",
+  "banded-severum",
+  "severum",
+  "green-chromide",
+  "canara-pearlspot",
+  "orange-chromide",
+  "bandit-cichlid",
+  "twoband-cichlid",
+  "black-belt-cichlid",
+  "blood-parrot-cichlid",
+  "polar-parrot-convict"
+ ],
+ "hashes": {
+  "oscar": "857df0200e5a",
+  "angostura-cichlid": "fba6227d0d63",
+  "banded-severum": "6686ad842d95",
+  "severum": "285eea5cc289",
+  "green-chromide": "1fa8283d2dd4",
+  "canara-pearlspot": "e41a54b0183f",
+  "orange-chromide": "f5b09a60f73c",
+  "bandit-cichlid": "5aef8e023ee6",
+  "twoband-cichlid": "b16caf6b6bcc",
+  "black-belt-cichlid": "99cb2cfbf418",
+  "blood-parrot-cichlid": "903b5979fec3",
+  "polar-parrot-convict": "98d8e9fd8f42"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "oscar",
+  "angostura-cichlid",
+  "banded-severum",
+  "severum",
+  "green-chromide",
+  "canara-pearlspot",
+  "orange-chromide",
+  "bandit-cichlid",
+  "twoband-cichlid",
+  "black-belt-cichlid",
+  "blood-parrot-cichlid",
+  "polar-parrot-convict"
+ ],
+ "corrections": [
+  {
+   "id": "oscar",
+   "path": "origin",
+   "current": "\"Western Amazon and Orinoco basins, South America\"",
+   "proposed": "\"Amazon basin, South America\"",
+   "reason": "The 2022 description of Astronotus mikoljii separated the Orinoco population. Eschmeyer's current catalog assigns A. ocellatus to the Amazon basin.",
+   "sourceUrl": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genus=Astronotus&tbl=species",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "oscar",
+   "path": "compatibility",
+   "current": "\"House with fish too deep or armoured to swallow, such as silver dollars, severums, large headstanders and big plecos. Anything under about 10 cm is food, and flowerhorns or jaguar cichlids will injure it.\"",
+   "proposed": "\"House with fish too large to swallow, such as adult silver dollars, severums, large headstanders and big plecos. Small armoured catfish can also be eaten. Avoid aggressive flowerhorns and jaguar cichlids.\"",
+   "reason": "Armour alone offers inadequate protection. Wild oscars regularly consume small armoured catfish, including Rineloricaria. Tankmates must be too large to swallow.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/astronotus-ocellatus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "banded-severum",
+   "path": "aliases.1",
+   "current": "\"Mouthbrooding severum\"",
+   "proposed": "\"Curare severum\"",
+   "reason": "The mouthbrooding species was formally described as Heros liberifer in 2015. True H. severus is a substrate spawner and is also traded as Curare severum.",
+   "sourceUrl": "https://ciklid.org/artregister/art.php?id=2799",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "banded-severum",
+   "path": "origin",
+   "current": "\"Upper Orinoco and upper Rio Negro, Colombia and Venezuela\"",
+   "proposed": "\"Upper Orinoco and upper Rio Negro, Brazil, Colombia and Venezuela\"",
+   "reason": "The species' type locality and additional documented collecting sites in the upper Rio Negro are in Brazil.",
+   "sourceUrl": "https://www.ichthyologie.de/wp-content/uploads/2019/11/BoFB_Vol15_121_136_Staeck_and_Schindler1.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "canara-pearlspot",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"territorial\"]",
+   "proposed": "[\"needs-cover\",\"territorial\",\"plant-eater\"]",
+   "reason": "Both Seriously Fish and Maidenhead Aquatics report substantial consumption of aquarium plants, particularly soft-leaved species. Some hardy plants can survive.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/etroplus-canarensis/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "orange-chromide",
+   "path": "flags",
+   "current": "[\"hard-water\",\"territorial\",\"needs-cover\"]",
+   "proposed": "[\"hard-water\",\"territorial\",\"needs-cover\",\"brackish\"]",
+   "reason": "This euryhaline species naturally inhabits brackish estuaries and can be maintained in either fresh or brackish water, matching the brackish flag used for the green chromide.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pseudetroplus-maculatus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bandit-cichlid",
+   "path": "aliases",
+   "current": "[\"Guianacara owroewefi\",\"Guianacara dacrya\",\"Blue bandit cichlid\",\"Acara geayi\"]",
+   "proposed": "[\"Acarichthys geayi\",\"Aequidens geayi\",\"Blue bandit cichlid\",\"Acara geayi\"]",
+   "reason": "G. owroewefi and G. dacrya are separate valid species. FishBase lists Acarichthys geayi and Aequidens geayi as historical names for G. geayi.",
+   "sourceUrl": "https://fishbase.se/Nomenclature/46571",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bandit-cichlid",
+   "path": "sexing",
+   "current": "\"Males grow larger with a sloping, thickened forehead and longer front dorsal rays. Females have a dark blotch at the front of the dorsal fin.\"",
+   "proposed": "\"Males usually grow larger and develop a thicker forehead and longer dorsal and anal fins. Females are smaller and less robust.\"",
+   "reason": "The published species diagnosis states that adult G. geayi lose the dark colour on the anterior dorsal spines. It is unreliable as a female identification mark.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/5ZtfT4MzYq6MMDGBx47yqTj/?format=pdf&lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blood-parrot-cichlid",
+   "path": "aliases.3",
+   "current": "\"King Kong parrot\"",
+   "proposed": "\"Blood red parrot\"",
+   "reason": "Aquarium Co-Op distinguishes the larger King Kong parrot as a further hybrid. Its adult size and housing needs can exceed those of the standard blood parrot.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/blood-parrot-cichlid",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "oscar",
+   "note": "US Fish and Wildlife identifies Hawaii import regulation, but the scope of the invasive-regulated flag is unspecified."
+  },
+  {
+   "id": "angostura-cichlid",
+   "note": "Specialist societies recommend 200 cm tanks for social housing. The minimum for a solitary adult and the proposed 180 cm mixed community are less firmly documented."
+  },
+  {
+   "id": "banded-severum",
+   "note": "Sources disagree over the identity of the Inirida form and whether a solitary adult needs 300 or 500 L."
+  },
+  {
+   "id": "green-chromide",
+   "note": "Published group recommendations vary from six to eight. Direct guidance on the minimum volume for six mature fish is scarce."
+  },
+  {
+   "id": "bandit-cichlid",
+   "note": "Species-specific lifespan evidence is scarce, and much aquarium guidance covers several Guianacara species together."
+  },
+  {
+   "id": "black-belt-cichlid",
+   "note": "I could not confirm the one-year deadline for outgrowing a 120 cm tank. Growth rates vary."
+  },
+  {
+   "id": "polar-parrot-convict",
+   "note": "Parentage remains disputed. The cited Maidenhead profile gives carbonate hardness, while independent general hardness and lifespan estimates vary."
+  }
+ ]
+}

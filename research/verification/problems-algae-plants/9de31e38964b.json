@@ -1,0 +1,140 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "leeches",
+  "midge-bloodworms",
+  "mosquito-larvae",
+  "springtails",
+  "floating-plant-aphids",
+  "duckweed-takeover",
+  "bacterial-bloom",
+  "substrate-dust-cloud",
+  "microbubble-haze"
+ ],
+ "hashes": {
+  "leeches": "571222213a4b",
+  "midge-bloodworms": "b01c01a301b2",
+  "mosquito-larvae": "65589ca385ca",
+  "springtails": "afdaad72d95b",
+  "floating-plant-aphids": "2761357fcae2",
+  "duckweed-takeover": "7f9731c71d7d",
+  "bacterial-bloom": "4a56a2ebec1a",
+  "substrate-dust-cloud": "9778f1d4353c",
+  "microbubble-haze": "08825baa7874"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "leeches",
+  "midge-bloodworms",
+  "mosquito-larvae",
+  "springtails",
+  "floating-plant-aphids",
+  "duckweed-takeover",
+  "bacterial-bloom",
+  "substrate-dust-cloud",
+  "microbubble-haze"
+ ],
+ "corrections": [
+  {
+   "id": "leeches",
+   "path": "cautions.0",
+   "current": "\"Copper kills leeches but also kills shrimp, crabs and snails.\"",
+   "proposed": "\"Avoid copper. It can kill shrimp, crabs, snails and sensitive fish, especially in water with low alkalinity.\"",
+   "reason": "Copper toxicity also affects fish. Low alkalinity makes copper sulfate especially dangerous in freshwater.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA008/pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mosquito-larvae",
+   "path": "cause",
+   "current": "\"A mosquito found still water. This happens in tubs, unlidded shrimp tanks, quarantine tanks and buckets of aged water. Eggs can become adults in as little as 10 days in warm conditions.\"",
+   "proposed": "\"A mosquito found still water. This happens in tubs, unlidded shrimp tanks, quarantine tanks and buckets of aged water. Eggs can become adults in as little as 7 days in warm conditions.\"",
+   "reason": "The CDC reports that Aedes mosquitoes can develop from eggs to adults in 7 to 10 days.",
+   "sourceUrl": "https://www.cdc.gov/mosquitoes/about/life-cycle-of-Aedes-mosquitoes.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mosquito-larvae",
+   "path": "treatment",
+   "current": "\"Fish that feed at the surface clear them within hours. In a tank without fish, net daily for two weeks and keep the surface moving.\"",
+   "proposed": "\"Surface-feeding fish may eat many larvae. Net out any larvae and pupae today, check daily for two weeks and keep the surface moving.\"",
+   "reason": "Fish vary substantially in their ability to consume mosquito larvae. Even some guppies failed to clear larvae within 24 hours in controlled trials.",
+   "sourceUrl": "https://www.scielo.br/j/rsp/a/4F6gnNb7XB764WDnCzVpgQK/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "duckweed-takeover",
+   "path": "treatment",
+   "current": "\"To remove it for good, lower the water so fronds stick to the glass, wipe them off, and pick the rest out of moss with tweezers. A small surface skimmer catches strays. Check daily for one to two weeks. If you like it, corral it in a floating ring and thin it weekly. It is an excellent nitrate sponge.\"",
+   "proposed": "\"To remove it for good, lower the water so fronds stick to the glass, wipe them off, and pick the rest out of moss with tweezers. A small surface skimmer catches strays. Guard its intake if you keep shrimp or fry. Check daily for one to two weeks. If you like it, corral it in a floating ring and thin it weekly. It is an excellent nitrate sponge.\"",
+   "reason": "An unprotected surface skimmer can draw in small aquarium animals. Intake guards reduce this risk.",
+   "sourceUrl": "https://www.aquasabi.de/aquascaping-wiki-en_filtration_making-the-filter-shrimp-proof",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "bacterial-bloom",
+   "path": "treatment",
+   "current": "\"If ammonia or nitrite shows, change 30 to 50% of the water with dechlorinated, temperature-matched water and repeat as needed. If both are zero, wait. It normally clears by itself in a few days to a few weeks. A UV steriliser clears the look but not the cause.\"",
+   "proposed": "\"If ammonia or nitrite shows, change 30 to 50% of the water with dechlorinated, temperature-matched water and repeat as needed. If fish are gasping, increase aeration immediately even if both tests are zero. If fish breathe normally and both tests are zero, wait. It normally clears by itself in a few days to a few weeks. A UV steriliser clears the look but not the cause.\"",
+   "reason": "Zero ammonia and nitrite do not rule out dangerous oxygen depletion. Gasping requires immediate action.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/the-a-z-of-fish-health-part-2-f-l/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "substrate-dust-cloud",
+   "path": "signs.3",
+   "current": "\"ammonia test is zero\"",
+   "proposed": "\"ammonia may be zero, but new aquarium soil can release ammonia\"",
+   "reason": "Substrate dust and elevated ammonia can occur together. Fluval specifically recommends testing ammonia after adding its soil substrate.",
+   "sourceUrl": "https://fluvalaquatics.com/uk/faqs/stratum-series",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "substrate-dust-cloud",
+   "path": "prevention",
+   "current": "\"Rinse sand and gravel in small batches until the water runs clear. Do not rinse aquarium soil, since that breaks the grains. Fill slowly over a plate instead.\"",
+   "proposed": "\"Rinse sand and gravel in small batches until the water runs clear. Follow the manufacturer's rinsing instructions for aquarium soil. Fill slowly over a plate.\"",
+   "reason": "Rinsing instructions differ by product. Fluval recommends gently rinsing Stratum, while ADA advises against rinsing its Aqua Soil.",
+   "sourceUrl": "https://fluvalaquatics.com/uk/faqs/stratum-series",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "microbubble-haze",
+   "path": "firstSteps.0",
+   "current": "\"Check when it started. If it followed a water change, wait 24 hours.\"",
+   "proposed": "\"Check when it started. After a water change, watch for up to 24 hours if fish behave normally.\"",
+   "reason": "Rapid warming of incoming water can cause gas bubble disease. Waiting with symptomatic fish risks serious tissue damage or death.",
+   "sourceUrl": "https://www.msdvetmanual.com/all-other-pets/fish/disorders-and-diseases-of-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "microbubble-haze",
+   "path": "treatment",
+   "current": "\"Haze after a water change needs no treatment. For filter bubbles, tighten the joints, reseat or replace the O-ring and purge the air.\"",
+   "proposed": "\"Brief haze after a water change usually clears on its own. If fish show signs of gas bubble disease, aerate vigorously immediately and stop the source of excess gas. For filter bubbles, tighten the joints, reseat or replace the O-ring and purge the air.\"",
+   "reason": "Gas supersaturation can cause rapid mortality. Veterinary guidance calls for vigorous aeration and correction of the underlying cause.",
+   "sourceUrl": "https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "leeches",
+   "note": "Aquasabi supports manual removal and reports fenbendazole is ineffective. Aquarium Science reports some success, but I found no controlled evidence settling efficacy across the listed species."
+  },
+  {
+   "id": "floating-plant-aphids",
+   "note": "The cited root-loss observation involved water lettuce submerged in carbonated water. Frogbit was explicitly untested, and I could not verify the same effect after hours in ordinary aquarium water."
+  }
+ ]
+}

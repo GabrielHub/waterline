@@ -1,0 +1,265 @@
+{
+ "file": "species-loaches",
+ "ids": [
+  "hovering-zebra-loach",
+  "rosy-loach",
+  "japanese-monitor-lizard-loach",
+  "laos-blackline-torpedo-loach",
+  "red-tailed-squirrel-loach",
+  "three-banded-sumo-loach",
+  "sumo-loach",
+  "tiger-stone-loach",
+  "barito-loach",
+  "zipper-loach",
+  "chinese-rainbow-loach",
+  "serpent-loach"
+ ],
+ "hashes": {
+  "hovering-zebra-loach": "53642ad09ea4",
+  "rosy-loach": "8d4c5b99366d",
+  "japanese-monitor-lizard-loach": "2577e2bf8b39",
+  "laos-blackline-torpedo-loach": "fc39d7c1010f",
+  "red-tailed-squirrel-loach": "6e01244dbcda",
+  "three-banded-sumo-loach": "af4b8f9f35ea",
+  "sumo-loach": "97cb41edb988",
+  "tiger-stone-loach": "156672e7e99e",
+  "barito-loach": "5c4e3ac313b8",
+  "zipper-loach": "f0740d218839",
+  "chinese-rainbow-loach": "7ad97bab308c",
+  "serpent-loach": "35ca9beddf6c"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hovering-zebra-loach",
+  "rosy-loach",
+  "japanese-monitor-lizard-loach",
+  "laos-blackline-torpedo-loach",
+  "red-tailed-squirrel-loach",
+  "three-banded-sumo-loach",
+  "sumo-loach",
+  "tiger-stone-loach",
+  "barito-loach",
+  "zipper-loach",
+  "chinese-rainbow-loach",
+  "serpent-loach"
+ ],
+ "corrections": [
+  {
+   "id": "hovering-zebra-loach",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"fine-sand\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"needs-cover\",\"fine-sand\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "Both Seriously Fish and Loaches Online describe 3 to 10 pored lateral-line scales.",
+   "sourceUrl": "https://www.loaches.com/species-index/yunnanilus-cruciatus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rosy-loach",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"fine-sand\",\"scaleless\",\"medication-sensitive\"]",
+   "proposed": "[\"needs-cover\",\"fine-sand\",\"medication-sensitive\"]",
+   "reason": "The original species description documents tiny cycloid scales covering most of the body.",
+   "sourceUrl": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2023/11/RBZ-2023-0051.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rosy-loach",
+   "path": "compatibility",
+   "current": "\"A natural partner for celestial pearl danios, which come from the same waters, and for other nano fish and adult cherry shrimp. Anything over about 5 cm or boisterous takes its food.\"",
+   "proposed": "\"A natural partner for celestial pearl danios, which come from the same waters, and for other nano fish and adult cherry shrimp. Larger or boisterous fish may outcompete it for food.\"",
+   "reason": "Competition depends on feeding behaviour and temperament. The claim that every fish over 5 cm takes its food is unsupported.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/physoschistura-mango/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "japanese-monitor-lizard-loach",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Japanese fisheries researchers repeatedly obtained natural spawning in captive tanks using artificial spawning beds and seasonal temperature changes.",
+   "sourceUrl": "https://www.fish.rd.pref.gifu.lg.jp/nisshi/2013/1304/57-015.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "laos-blackline-torpedo-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"needs-cover\",\"fine-sand\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"needs-cover\",\"fine-sand\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "A morphological study of ten specimens found fine scales covering the body except the belly.",
+   "sourceUrl": "https://dwxzz.alljournals.cn/dwxben/article/pdf/21110#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "laos-blackline-torpedo-loach",
+   "path": "sexing",
+   "current": "\"No clear differences are recorded; females are probably heavier.\"",
+   "proposed": "\"Males have a small flap below the eye and tiny bumps on the first three branched pectoral fin rays.\"",
+   "reason": "Published specimen examinations describe and illustrate these male characteristics.",
+   "sourceUrl": "https://dwxzz.alljournals.cn/dwxben/article/pdf/21110#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "laos-blackline-torpedo-loach",
+   "path": "origin",
+   "current": "\"Main channel and backwaters of the Mekong in Thailand and Laos, over sand and bedrock\"",
+   "proposed": "\"Mekong basin in Thailand, Laos and Yunnan, China, including channels and backwaters over sand and bedrock\"",
+   "reason": "A published range extension documents ten specimens from the Lancang, the upper Mekong in Yunnan.",
+   "sourceUrl": "https://dwxzz.alljournals.cn/dwxben/article/pdf/21110#page=5",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-tailed-squirrel-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"territorial\",\"conspecific-aggression\",\"digger\",\"needs-cover\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"territorial\",\"conspecific-aggression\",\"digger\",\"needs-cover\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "The Central Inland Fisheries Research Institute describes minute embedded scales in this species.",
+   "sourceUrl": "https://www.cifri.res.in/Bulletins/Bulletin%20No.165.pdf#page=45",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "three-banded-sumo-loach",
+   "path": "origin",
+   "current": "\"Ataran River basin on the Myanmar and Thailand border, in steep, stony streams\"",
+   "proposed": "\"Upper Ataran River basin in Kayin State, Myanmar, in steep, stony streams\"",
+   "reason": "The 2023 taxonomic revision restricts confirmed records to the upper Ataran drainage in Myanmar and warns that other species share its trade names.",
+   "sourceUrl": "https://www.nature.com/articles/s41598-023-42852-1.pdf#page=11",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "three-banded-sumo-loach",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Seriously Fish describes an omnivorous diet dominated by aquatic invertebrates with smaller amounts of plant matter and detritus.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/schistura-cf-balteata/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "sumo-loach",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Practical Fishkeeping and Seriously Fish classify this species as omnivorous, with a strong preference for small invertebrates.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/how-many-sumo-loaches-can-i-keep-in-this-tank/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "tiger-stone-loach",
+   "path": "flags",
+   "current": "[\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"needs-cover\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"needs-cover\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "The 2026 revision establishing Pogonoschistura explicitly describes scales covering the entire body.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/11/2/78",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "barito-loach",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"burrower\",\"high-oxygen\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"needs-cover\",\"burrower\",\"high-oxygen\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "The original description documents embedded scales across the body, with some specimens having a bare belly.",
+   "sourceUrl": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2024/12/RBZ-2024-0035.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "zipper-loach",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"needs-cover\",\"high-oxygen\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"fine-sand\",\"needs-cover\",\"high-oxygen\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "Species descriptions document overlapping scales that are considerably reduced on the breast.",
+   "sourceUrl": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-barc/2024/12/e6ca21bbcdc34f42a75732a3ea2d8445.pdf#page=70",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "chinese-rainbow-loach",
+   "path": "flags",
+   "current": "[\"cool-water\",\"high-oxygen\",\"conspecific-aggression\",\"digger\",\"fine-sand\",\"needs-cover\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"cool-water\",\"high-oxygen\",\"conspecific-aggression\",\"digger\",\"fine-sand\",\"needs-cover\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "FishBase describes small round body scales and scaleless cheeks.",
+   "sourceUrl": "https://www.fishbase.se/summary/54990",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "serpent-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"needs-cover\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"needs-cover\",\"escape-artist\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "The species has roughly 90 to 95 scales along its sides and can climb vertical aquarium glass. Unsealed openings present an escape risk.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/serpent-loach",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "serpent-loach",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Seriously Fish describes an omnivorous diet dominated by small invertebrates, with some plant matter and detritus.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/serpenticobitis-octozona/",
+   "confidence": "medium",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "rosy-loach",
+   "note": "Seriously Fish recommends 60 cm of tank length, while Aquarium Co-Op accepts considerably smaller aquariums. The stated minimum is defensible."
+  },
+  {
+   "id": "japanese-monitor-lizard-loach",
+   "note": "Japanese researchers document individuals over 10 years old, but typical captive lifespan and species-specific scale coverage remain uncertain."
+  },
+  {
+   "id": "laos-blackline-torpedo-loach",
+   "note": "FishBase reports 12.5 cm standard length, but recent specimen series are considerably smaller. Typical captive adult length and lifespan remain uncertain."
+  },
+  {
+   "id": "red-tailed-squirrel-loach",
+   "note": "Seriously Fish disputes the tail-ring sexing rule reported by Loaches Online because similar species may have been confused."
+  },
+  {
+   "id": "three-banded-sumo-loach",
+   "note": "The taxonomic revision conflicts with hobby reports on adult size and sexual dimorphism. Species-specific scale coverage and lifespan remain uncertain."
+  },
+  {
+   "id": "sumo-loach",
+   "note": "Published measurements and aquarium size reports differ substantially. Cheek-based sexing, scale coverage and typical lifespan remain uncertain."
+  },
+  {
+   "id": "tiger-stone-loach",
+   "note": "Authorities disagree on whether deignani is a synonym or a separate species. Reliable captive longevity evidence is sparse."
+  },
+  {
+   "id": "barito-loach",
+   "note": "Published captive observations support hiding and burrowing, but do not establish a five-fish minimum, precise water ranges, shrimp safety or lifespan."
+  },
+  {
+   "id": "zipper-loach",
+   "note": "Published size estimates vary considerably because several related species have historically shared this name. The stated 9 cm is plausible."
+  },
+  {
+   "id": "chinese-rainbow-loach",
+   "note": "The exact five-fish threshold, optimum colour temperature and captive lifespan lack strong species-specific evidence."
+  },
+  {
+   "id": "serpent-loach",
+   "note": "The original description reports no secondary sexual dimorphism, conflicting with Fishkeeper's pectoral-ray sexing advice. Captive lifespan is poorly documented."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "barred-bichir",
+  "ornate-bichir",
+  "saddled-bichir",
+  "nile-bichir",
+  "laprade-bichir",
+  "congo-bichir",
+  "mottled-bichir",
+  "cross-river-bichir",
+  "short-fin-bichir",
+  "polls-bichir",
+  "west-african-bichir",
+  "mokelembembe-bichir"
+ ],
+ "hashes": {
+  "barred-bichir": "d7b9bacc0cda",
+  "ornate-bichir": "dd4dce2d3568",
+  "saddled-bichir": "2f56f683b99e",
+  "nile-bichir": "2b235ab4d8f6",
+  "laprade-bichir": "7ad5df0a423f",
+  "congo-bichir": "9855bc4d07b2",
+  "mottled-bichir": "e3f9235bbf88",
+  "cross-river-bichir": "9265c058c2c8",
+  "short-fin-bichir": "c3fcf64d75a6",
+  "polls-bichir": "1bef4fce844a",
+  "west-african-bichir": "6d5b73db6294",
+  "mokelembembe-bichir": "921553673343"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "barred-bichir",
+  "ornate-bichir",
+  "saddled-bichir",
+  "nile-bichir",
+  "laprade-bichir",
+  "congo-bichir",
+  "mottled-bichir",
+  "cross-river-bichir",
+  "short-fin-bichir",
+  "polls-bichir",
+  "west-african-bichir",
+  "mokelembembe-bichir"
+ ],
+ "corrections": [
+  {
+   "id": "ornate-bichir",
+   "path": "compatibility",
+   "current": "\"Mix with large synodontis, knifefish and big, calm cichlids. It is shyer but quicker to strike than smaller bichirs, and takes fish up to a third of its own length.\"",
+   "proposed": "\"Mix with large synodontis, knifefish and big, calm cichlids. It can swallow fish more than half its own length, so choose tank mates too bulky to swallow.\"",
+   "reason": "The published revision documents bichirs consuming prey exceeding half their length. Ornate bichir keepers also report this directly. The stated limit could lead to unsafe stocking.",
+   "sourceUrl": "https://www.researchgate.net/publication/334989593_Revision_of_the_extant_Polypteridae_Actinopterygii_Cladistia",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nile-bichir",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Kamihata documents successful captive breeding of Polypterus bichir bichir in 2007, including photographs of the parents and hatchlings.",
+   "sourceUrl": "https://www.kamihata-online.com/shop/secure/breed.aspx",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "laprade-bichir",
+   "path": "scientific",
+   "current": "\"Polypterus bichir lapradei\"",
+   "proposed": "\"Polypterus bichir\"",
+   "reason": "The 2019 taxonomic revision places lapradei in synonymy with Polypterus bichir. The western form can retain its trade name, but the subspecies is no longer recognised.",
+   "sourceUrl": "https://www.researchgate.net/publication/334989593_Revision_of_the_extant_Polypteridae_Actinopterygii_Cladistia",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mottled-bichir",
+   "path": "compatibility",
+   "current": "\"A sluggish fish for a quiet tank with synodontis, knifefish and big characins. The wide head hides a large gape, so tank mates should be 15 cm or more.\"",
+   "proposed": "\"A sluggish fish for a quiet tank with synodontis, knifefish and big characins. Its large mouth can swallow surprisingly big fish, so choose tank mates too bulky to swallow.\"",
+   "reason": "A 15 cm minimum is unsafe for slender companions. This species has an unusually large gape and can swallow fish substantially longer than that.",
+   "sourceUrl": "https://www.polypterus.info/p_weeksii/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "short-fin-bichir",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "A breeder documented aquarium spawning without hormone treatment and the subsequent hatching of twelve larvae in 2021.",
+   "sourceUrl": "https://www.monsterfishkeepers.com/forums/threads/first-polypterus-palmas-palmas-breeding-report-in-mfk.737313/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "mokelembembe-bichir",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "A breeder documented spawning, fertilisation and successful hatching in an aquarium in 2020.",
+   "sourceUrl": "https://www.monsterfishkeepers.com/forums/threads/world-first-breeding-report-of-polypterus-mokelembembe.725534/page-2",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "mokelembembe-bichir",
+   "path": "care",
+   "current": "\"Give it dark sand, thick plants and leaf litter, since it turns dull and hides on pale, open substrate. It is always wild caught, so quarantine it and start on live or frozen worms.\"",
+   "proposed": "\"Give it dark sand, thick plants and leaf litter, since it turns dull and hides on pale, open substrate. Most are wild caught, so quarantine it and start on live or frozen worms.\"",
+   "reason": "Successful captive hatching has been documented, making the absolute wild-caught claim inaccurate.",
+   "sourceUrl": "https://www.monsterfishkeepers.com/forums/threads/world-first-breeding-report-of-polypterus-mokelembembe.725534/page-2",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "mokelembembe-bichir",
+   "path": "sexing",
+   "current": "\"Not documented for this species. A broader anal fin suggests a male.\"",
+   "proposed": "\"Mature males have a much larger, broader anal fin than females.\"",
+   "reason": "Frank Schäfer specifically documents the enlarged male anal fin in this species. The family-wide taxonomic revision also confirms this sexual difference.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/02-living-fossils/polypterus-mokelembembe-en/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "nile-bichir",
+   "note": "I could not substantiate the claim that most inexpensive specimens sold under this name are misidentified."
+  },
+  {
+   "id": "congo-bichir",
+   "note": "Captive-bred specimens are advertised in Japan, but I could not verify a primary account of successful aquarium breeding."
+  },
+  {
+   "id": "mottled-bichir",
+   "note": "Aquarium spawning is documented, but I could not confirm successful hatching."
+  },
+  {
+   "id": "west-african-bichir",
+   "note": "Captive-bred juveniles have been reported, but their breeding history and identification remain uncertain."
+  },
+  {
+   "id": "polls-bichir",
+   "note": "The insect-based diet is supported, but the precise 60 cm floor allowance per fish and comparative safety with Congo tetras lack strong evidence."
+  },
+  {
+   "id": "cross-river-bichir",
+   "note": "Captive water recommendations vary considerably. The broader pH and hardness limits are less well established than the original habitat measurements."
+  }
+ ]
+}

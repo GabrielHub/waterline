@@ -1,0 +1,39 @@
+{
+ "file": "materials",
+ "ids": [
+  "printed-plastic",
+  "artificial-plants"
+ ],
+ "hashes": {
+  "printed-plastic": "8e3f4bc33a0b",
+  "artificial-plants": "011bef6b272d"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "printed-plastic",
+  "artificial-plants"
+ ],
+ "corrections": [
+  {
+   "id": "artificial-plants",
+   "path": "prep",
+   "current": "\"Rinse in hot water. Check for bare metal wire in the stem and bases that shed paint. Silk is softer than plastic but wears out sooner. Scrub off algae during water changes.\"",
+   "proposed": "\"Rinse in warm water. Check for bare metal wire in the stem and bases that shed paint. Silk is softer than plastic but wears out sooner. Gently wipe algae off silk plants during water changes.\"",
+   "reason": "Manufacturer instructions specify warm water and gentle wiping for silk plants. Scrubbing can fray the fabric.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-bright-green-silk-plant",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "printed-plastic",
+   "note": "1.25 kg/L is reasonable for solid PETG, but finished print density varies with internal fill and wall thickness."
+  },
+  {
+   "id": "artificial-plants",
+   "note": "Bulk density and price per kilogram vary considerably with plant construction and weighted bases. No representative category-wide figures were established."
+  }
+ ]
+}

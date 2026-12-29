@@ -1,0 +1,93 @@
+{
+ "file": "articles-water",
+ "ids": [
+  "nitrogen-cycle",
+  "fishless-cycling",
+  "fish-in-cycling"
+ ],
+ "hashes": {
+  "nitrogen-cycle": "e504c046a6a8",
+  "fishless-cycling": "e7a0c099421b",
+  "fish-in-cycling": "28cdf7256758"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "nitrogen-cycle",
+  "fishless-cycling",
+  "fish-in-cycling"
+ ],
+ "corrections": [
+  {
+   "id": "fishless-cycling",
+   "path": "keyFacts.3.value",
+   "current": "\"About 2 ml per 100 L\"",
+   "proposed": "\"About 2.5 ml per 100 L for 2 mg/L as nitrogen\"",
+   "reason": "A 10% ammonia solution by weight has a density of about 0.96 g/ml. Accounting for the nitrogen fraction of NH3, 2 ml supplies only 1.58 mg/L as nitrogen. The equivalent of the stated ammonium chloride dose is about 2.53 ml.",
+   "sourceUrl": "https://labchem-wako.fujifilm.com/us/product/detail/W01W0101-1750.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fishless-cycling",
+   "path": "sections.0.body",
+   "current": "\"Set the tank up fully first: substrate, hardscape, filter, heater and dechlorinated water. Then collect:\\n\\n- A pure ammonia source. Ammonium chloride sold for aquariums is the simplest. Plain household ammonia works only if it has no perfume, dye or detergent. Shake the bottle, and if foam lingers, do not use it.\\n- Liquid tests for ammonia, nitrite, nitrate, pH and KH.\\n- A syringe or a small scale.\\n\\nSet the heater to about 27 C and run the filter day and night with the surface moving, because the microbes need oxygen. Check KH before you start. If it is under about 4 dKH, raise it with sodium bicarbonate, since the process uses KH up. Around 3 g per 100 L adds 1 dKH.\\n\\nHandle ammonia with gloves in a ventilated room, and never mix it with bleach.\"",
+   "proposed": "\"Set the tank up fully first: substrate, hardscape, filter, heater and dechlorinated water. Then collect:\\n\\n- A pure ammonia source. Ammonium chloride sold for aquariums is the simplest. Plain household ammonia works only if it has no perfume, dye or detergent. Shake the bottle, and if foam lingers, do not use it.\\n- Liquid tests for ammonia, nitrite, nitrate, pH and KH.\\n- A syringe or a small scale.\\n\\nSet the heater to about 27 C and run the filter day and night with the surface moving, because the microbes need oxygen. Check KH before you start. If it is under about 4 dKH, raise it with sodium bicarbonate, since the process uses KH up. Around 3 g per 100 L adds 1 dKH.\\n\\nHandle ammonia solution with chemical-resistant gloves and safety goggles in a well-ventilated room, and never mix it with bleach.\"",
+   "reason": "The recommended 10% ammonia solution can cause serious eye damage. The manufacturer's safety data sheet requires eye protection as well as protective gloves.",
+   "sourceUrl": "https://labchem-wako.fujifilm.com/sds/W01W0101-1750JGHEEN.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fishless-cycling",
+   "path": "sections.1.body",
+   "current": "\"Step 1. Dose ammonia to 2 mg/L. That takes about 0.76 g of ammonium chloride per 100 L, or about 2 ml of a 10% ammonia solution per 100 L. Count the real water volume, not the size printed on the box. Wait an hour, test, and correct if needed. Write down the dose.\\n\\nStep 2. Add mature filter media or a bottled culture now if you have one. Skip any conditioner that binds ammonia once dosing has begun, because it can confuse readings.\\n\\nStep 3. Test ammonia and nitrite every two or three days. For the first week or two very little may happen. When ammonia starts to fall and nitrite appears, the first stage is working. Top ammonia back up to 2 mg/L only when it has dropped below about 0.5 mg/L.\"",
+   "proposed": "\"Step 1. Dose ammonia to 2 mg/L as nitrogen. That takes about 0.76 g of ammonium chloride per 100 L, or about 2.5 ml of a 10% ammonia solution by weight per 100 L. Count the real water volume, not the size printed on the box. Wait an hour, test, and correct if needed. Write down the dose.\\n\\nStep 2. Add mature filter media or a bottled culture now if you have one. Skip any conditioner that binds ammonia once dosing has begun, because it can confuse readings.\\n\\nStep 3. Test ammonia and nitrite every two or three days. For the first week or two very little may happen. When ammonia starts to fall and nitrite appears, the first stage is working. Top ammonia back up to 2 mg/L only when it has dropped below about 0.5 mg/L.\"",
+   "reason": "The two recipes currently deliver different amounts of nitrogen. About 2.5 ml of 10% ammonia by weight supplies the same nitrogen as 0.76 g of ammonium chloride.",
+   "sourceUrl": "https://labchem-wako.fujifilm.com/us/product/detail/W01W0101-1750.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fish-in-cycling",
+   "path": "keyFacts.1.value",
+   "current": "\"Ammonia or nitrite reads 0.25 mg/L or more\"",
+   "proposed": "\"Ammonia or nitrite is detected\"",
+   "reason": "A universal 0.25 mg/L trigger can leave sensitive fish exposed to harmful nitrite. Merck identifies nitrite above 0.1 mg/L as a toxicity risk in low-chloride freshwater. Ammonia toxicity also depends on pH and temperature.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fish-in-cycling",
+   "path": "sections.1.body",
+   "current": "\"Do this at about the same time every day until both tests have read zero for two weeks:\\n\\n- Test ammonia and nitrite. Write the results down.\\n- If either is 0.25 mg/L or higher, change 25 to 50% of the water. If either is above 1 mg/L, change 50% and test again an hour later.\\n- Match the new water to the tank within about 2 C and treat it with a conditioner that handles chlorine and chloramine.\\n- Look at the fish. Fast gill movement, hanging at the surface, clamped fins or red gills mean change water now.\\n\\nFeed lightly, once a day or every other day, and remove what is not eaten in a few minutes. Healthy adult fish cope well with small meals. Less food means less ammonia, and overfeeding is one of the main reasons these tanks go wrong.\"",
+   "proposed": "\"Do this at about the same time every day until both tests have read zero for two weeks:\\n\\n- Test ammonia and nitrite. Write the results down.\\n- If either is detected, change 25 to 50% of the water. If either is above 1 mg/L, change 50% and test again an hour later. Repeat as needed to bring both near zero.\\n- Match the new water to the tank within about 2 C and treat it with a conditioner that handles chlorine and chloramine. If total ammonia nitrogen exceeds 5 mg/L and pH is below 7, move the fish to clean water matched for pH and temperature before raising the tank pH.\\n- Look at the fish. Fast gill movement, hanging at the surface, clamped fins or red gills mean act now.\\n\\nFeed lightly, once a day or every other day, and remove what is not eaten in a few minutes. Healthy adult fish cope well with small meals. Less food means less ammonia, and overfeeding is one of the main reasons these tanks go wrong.\"",
+   "reason": "Nitrite can harm sensitive fish below the stated trigger. Merck also warns that large water changes in acidic tanks with very high total ammonia can abruptly increase toxic free ammonia as pH rises. This matters because the article also covers established tanks that have lost filtration.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fish-in-cycling",
+   "path": "sections.2.body",
+   "current": "\"Some conditioners bind ammonia for a time. Seachem states that Prime holds it for up to 48 hours and can be used at up to five times the normal dose in an emergency. Treat this as cover between water changes, not a replacement for them. Your test may still show ammonia afterwards, because most kits measure the bound form too.\\n\\nAgainst nitrite, chloride is the proven help. Plain salt at about 16 g per 100 L gives roughly 100 mg/L chloride, a very mild level that most fish and plants accept. Dissolve it first, and replace only what you remove in water changes.\\n\\nKeep the surface moving well. Ammonia and nitrite both make breathing harder, so good oxygen buys time. The best help of all is a piece of mature sponge from a healthy tank, placed in or beside your filter.\"",
+   "proposed": "\"Some conditioners bind ammonia for a time. Seachem states that Prime holds it for up to 48 hours and allows up to five times the normal dose in an emergency. Avoid extra doses if oxygen is low or another oxygen-reducing treatment is in use. Treat this as cover between water changes, not a replacement for them. Your test may still show ammonia afterwards, because most kits measure the bound form too.\\n\\nAgainst nitrite, chloride is the proven help. Plain salt at about 16 g per 100 L gives roughly 100 mg/L chloride, a very mild level that most fish and plants accept. It can still harm shrimp, snails, loaches, catfish, elephantnose fish, wild Amazon fish and some plants. For these, rely on water changes. Dissolve the salt first, and replace only what you remove in water changes.\\n\\nKeep the surface moving well. Ammonia and nitrite both make breathing harder, so good oxygen buys time. The best help of all is a piece of mature sponge from a healthy tank, placed in or beside your filter.\"",
+   "reason": "Seachem explicitly warns that large doses can temporarily deplete oxygen and harm fish in poorly oxygenated tanks or when combined with other oxygen-reducing products. The emergency dosing advice needs that exception.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/115001450473-FAQ-Is-it-possible-to-overdose-Seachem-Prime",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fish-in-cycling",
+   "path": "sections.4.body",
+   "current": "\"You will usually see ammonia peak first, then nitrite, then a steady rise in nitrate. The nitrite stage often lasts longest and is the most dangerous part for the fish, so do not relax when ammonia falls.\\n\\nThe filter is keeping up when both tests read zero for a week with no water change needed to hold them there. Move to one water change a week, still testing twice weekly. After two clean weeks you can add another small group, no more than about a quarter of the fish you already have. Then test daily for a week again.\\n\\nFish that have lived through high ammonia may stay prone to illness for some weeks because their gills need time to heal. Keep the water clean and conditions steady, and hold off on new arrivals that could bring disease.\"",
+   "proposed": "\"You will usually see ammonia peak first, then nitrite, then a steady rise in nitrate. The nitrite stage often lasts longest and can also be dangerous for the fish, so do not relax when ammonia falls.\\n\\nThe filter is keeping up when both tests read zero for a week with no water change needed to hold them there. Move to one water change a week, still testing daily until both have stayed at zero for two weeks. After two clean weeks you can add another small group, no more than about a quarter of the fish you already have. Then test daily for a week again.\\n\\nFish that have lived through high ammonia may stay prone to illness for some weeks because their gills need time to heal. Keep the water clean and conditions steady, and hold off on new arrivals that could bring disease.\"",
+   "reason": "Neither stage is universally the most dangerous. Ammonia toxicity depends strongly on pH and temperature, while nitrite toxicity varies with species and chloride concentration. The instruction to reduce testing after one week also contradicts the article's two-week daily testing rule.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": []
+}

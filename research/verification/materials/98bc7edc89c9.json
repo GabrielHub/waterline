@@ -1,0 +1,159 @@
+{
+ "file": "materials",
+ "ids": [
+  "african-hardwood-root",
+  "bonsai-driftwood",
+  "bamboo",
+  "collected-hardwood",
+  "cork-bark",
+  "grapevine-wood",
+  "conifer-softwood",
+  "beach-driftwood",
+  "indian-almond-leaves",
+  "catappa-bark",
+  "alder-cones",
+  "casuarina-cones",
+  "oak-leaves",
+  "beech-leaves"
+ ],
+ "hashes": {
+  "african-hardwood-root": "e88aad61e777",
+  "bonsai-driftwood": "7415fd28e71a",
+  "bamboo": "1c5c78b8507b",
+  "collected-hardwood": "1e483eb4f095",
+  "cork-bark": "d059a2ad72cf",
+  "grapevine-wood": "1f5cf7117f12",
+  "conifer-softwood": "7bfaa547c3f7",
+  "beach-driftwood": "b0c1dd461b3f",
+  "indian-almond-leaves": "3e861894f429",
+  "catappa-bark": "b0f95c9f6cf2",
+  "alder-cones": "9d2c01db980f",
+  "casuarina-cones": "bd0b7488f6b4",
+  "oak-leaves": "81795d3c97eb",
+  "beech-leaves": "e50f09b0ef00"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "african-hardwood-root",
+  "bonsai-driftwood",
+  "bamboo",
+  "collected-hardwood",
+  "cork-bark",
+  "grapevine-wood",
+  "conifer-softwood",
+  "beach-driftwood",
+  "indian-almond-leaves",
+  "catappa-bark",
+  "alder-cones",
+  "casuarina-cones",
+  "oak-leaves",
+  "beech-leaves"
+ ],
+ "corrections": [
+  {
+   "id": "african-hardwood-root",
+   "path": "aliases.2",
+   "current": "\"yati wood\"",
+   "proposed": "\"savanna wood\"",
+   "reason": "Yati wood comes from Asia. Opuva and savannah wood come from Africa. Savanna wood is an alternative trade spelling.",
+   "sourceUrl": "https://www.garnelio.de/en/blogs/blog/wurzeln-verschiedene-holzarten-und-ihre-eignung-fuers-aquarium",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bonsai-driftwood",
+   "path": "ph",
+   "current": "\"neutral\"",
+   "proposed": "\"lowers\"",
+   "reason": "Natural bonsai driftwood releases tannins that can lower pH, particularly in poorly buffered water.",
+   "sourceUrl": "https://buceplant.com/blogs/aquascaping-guides-and-tips/bonsai-driftwood-trees-how-to-plant-and-aquascape",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bonsai-driftwood",
+   "path": "safeForBottomDwellers",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Bonsai driftwood can have particularly sharp branches that pose an injury risk to scaleless loaches and other vulnerable fish.",
+   "sourceUrl": "https://www.swelluk.com/help-guides/driftwood-for-aquariums/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "conifer-softwood",
+   "path": "prep",
+   "current": "\"Keep it out. The one exception is conifer wood sold as genuine bogwood, which has lost its resin over a very long time.\"",
+   "proposed": "\"Keep it out. Only use conifer bogwood confirmed suitable for aquariums. Even ancient pine bogwood can retain resin.\"",
+   "reason": "Bog preservation does not guarantee resin removal. Historical accounts specifically describe the high resin content of preserved bog pine, and chemical studies confirm resin acids can persist in ancient submerged pine.",
+   "sourceUrl": "https://www.nature.scot/naturescot-research-report-1230-ecosystem-services-and-gaelic-scoping-exercise",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "beach-driftwood",
+   "path": "prep",
+   "current": "\"Reject anything painted, tarry or with nails in it. Soak for at least a month with regular water changes, and use a conductivity or salt test to confirm that nothing more is coming out.\"",
+   "proposed": "\"Reject anything painted, tarry, contaminated or with nails in it. Soak for at least a month with regular water changes. Conductivity or salt tests can check for salt, but cannot rule out oil or other pollutants.\"",
+   "reason": "Conductivity detects dissolved ions but is insensitive to many organic pollutants, including oil. A stable reading cannot establish that collected wood is safe.",
+   "sourceUrl": "https://archive.epa.gov/water/archive/web/html/vms59.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "catappa-bark",
+   "path": "bestFor",
+   "current": "\"A quick, strong tint for betta jars, breeding tanks and blackwater setups. It takes less room than leaves.\"",
+   "proposed": "\"A strong tint for betta tanks, breeding tanks and blackwater setups. It takes less room than leaves.\"",
+   "reason": "Recommending jars for bettas encourages inadequate housing. A controlled welfare study found reduced activity and more signs of poor welfare in small jars.",
+   "sourceUrl": "https://www.cambridge.org/core/journals/animal-welfare/article/life-beyond-a-jar-effects-of-tank-size-and-furnishings-on-the-behaviour-and-welfare-of-siamese-fighting-fish-betta-splendens/001D7050503D7D31F937B5C72CCC668B",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "casuarina-cones",
+   "path": "tannins",
+   "current": "\"heavy\"",
+   "proposed": "\"light\"",
+   "reason": "Specialist botanical suppliers describe casuarina cones as releasing relatively little tannin, producing a light tint more slowly than alder cones.",
+   "sourceUrl": "https://bettabotanicals.com/products/casuarina-cones",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "african-hardwood-root",
+   "note": "The rapid sinking is well supported, but I could not verify a representative density of 1.1 kg/L across these trade woods."
+  },
+  {
+   "id": "bonsai-driftwood",
+   "note": "Density and price per kilogram vary with construction. Soaking can take several weeks for some trees."
+  },
+  {
+   "id": "bamboo",
+   "note": "The density is plausible for solid bamboo. The 12-month submerged life and effectiveness of sealing only the ends are poorly documented."
+  },
+  {
+   "id": "grapevine-wood",
+   "note": "Sources disagree on tannin output. I could not establish a representative density for dried aquarium pieces."
+  },
+  {
+   "id": "beach-driftwood",
+   "note": "Density and tannin output depend on the original species and weathering history."
+  },
+  {
+   "id": "catappa-bark",
+   "note": "Sources disagree on whether bark releases tannins faster than leaves. The bulk density is also unverified."
+  },
+  {
+   "id": "alder-cones",
+   "note": "Manufacturers recommend replacement after 2 to 3 weeks, while shrimp keepers report effects lasting around 2 months. The cones themselves can last longer."
+  },
+  {
+   "id": "casuarina-cones",
+   "note": "Three months is plausible for physical durability, although manufacturer guidance recommends replacement after 3 to 4 weeks for water conditioning. Species-specific bulk density is unverified."
+  }
+ ]
+}

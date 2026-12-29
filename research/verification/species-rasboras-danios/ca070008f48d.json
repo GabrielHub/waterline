@@ -1,0 +1,135 @@
+{
+ "file": "species-rasboras-danios",
+ "ids": [
+  "slender-rasbora",
+  "blackline-rasbora",
+  "brilliant-rasbora",
+  "porthole-rasbora",
+  "clown-rasbora",
+  "redline-rasbora",
+  "eyespot-rasbora",
+  "cherryspot-rasbora",
+  "red-cherry-rasbora",
+  "volcano-rasbora",
+  "blue-line-rasbora",
+  "blue-cardinal-rasbora"
+ ],
+ "hashes": {
+  "slender-rasbora": "209bedab1b73",
+  "blackline-rasbora": "db94e0741207",
+  "brilliant-rasbora": "a0d136e04507",
+  "porthole-rasbora": "8a7f68f5f5da",
+  "clown-rasbora": "5c77df3371f5",
+  "redline-rasbora": "ff5bd324158a",
+  "eyespot-rasbora": "bb2b4a4299e9",
+  "cherryspot-rasbora": "ae443c7d2cf9",
+  "red-cherry-rasbora": "8fe33fac90b5",
+  "volcano-rasbora": "5b8ad49a588f",
+  "blue-line-rasbora": "0a85902cef2d",
+  "blue-cardinal-rasbora": "0d3a9bbb80da"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "slender-rasbora",
+  "blackline-rasbora",
+  "brilliant-rasbora",
+  "porthole-rasbora",
+  "clown-rasbora",
+  "redline-rasbora",
+  "eyespot-rasbora",
+  "cherryspot-rasbora",
+  "red-cherry-rasbora",
+  "volcano-rasbora",
+  "blue-line-rasbora",
+  "blue-cardinal-rasbora"
+ ],
+ "corrections": [
+  {
+   "id": "slender-rasbora",
+   "path": "origin",
+   "current": "\"Widespread from the Indus and Sri Lanka to the Mekong, in sandy streams, ponds and paddies\"",
+   "proposed": "\"South Asia, including India and Bangladesh, in sandy streams, ponds and paddies\"",
+   "reason": "The 2010 taxonomic revision reassigned Sri Lankan populations to Rasbora dandia. Subsequent research also questions the identity of Mekong populations.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief21_1_03.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "eyespot-rasbora",
+   "path": "flags",
+   "current": "[\"blackwater\"]",
+   "proposed": "[\"blackwater\",\"jumper\"]",
+   "reason": "Eyespot rasboras can jump when startled. A secure lid is recommended to prevent losses.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/care-sheets/fish/aq_rasboras_jul20_hq.pdf#page=1",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "eyespot-rasbora",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Adult dwarf shrimp are generally safe, but very young shrimp may be eaten. This matches the caution category used elsewhere in these records.",
+   "sourceUrl": "https://www.zierfische.de/augenfleckbaerbling-brevibora-rasbora-dorsiocellata",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-cherry-rasbora",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Species-specific husbandry guidance warns that juveniles may be eaten even though adult shrimp are usually ignored.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/rasbora-lacrimula-kirschbarbling/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-cherry-rasbora",
+   "path": "compatibility",
+   "current": "\"A gentle match for harlequins, small gouramis, corydoras and shrimp. Large or nippy barbs spoil its display.\"",
+   "proposed": "\"A gentle match for harlequins, small gouramis, corydoras and adult shrimp. Shrimplets may be eaten. Large or nippy barbs spoil its display.\"",
+   "reason": "The unrestricted shrimp recommendation overlooks predation on young shrimp.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/rasbora-lacrimula-kirschbarbling/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-cherry-rasbora",
+   "path": "care",
+   "current": "\"Daily small frozen or live foods make the cherry patches at the tail base and dorsal bloom. Keep organic waste low even though flow can be slight.\"",
+   "proposed": "\"Daily small frozen or live foods bring out the orange-red fins. Keep organic waste low even though flow can be slight.\"",
+   "reason": "Rasbora lacrimula has orange-red fins and a dark teardrop-shaped mark at the tail base. Paired red patches at the dorsal and tail bases characterize R. rubrodorsalis.",
+   "sourceUrl": "https://ukaquarist.wordpress.com/2012/06/16/rasbora-lacrimula/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "slender-rasbora",
+   "note": "The published 15 cm maximum relies on older records that may include species separated by later taxonomic revisions."
+  },
+  {
+   "id": "blackline-rasbora",
+   "note": "Good sources support improved colour after settling, but I could not verify the specific two-week timeframe."
+  },
+  {
+   "id": "porthole-rasbora",
+   "note": "Captive breeding remains poorly documented. I could not confirm that juveniles are frequently mislabelled."
+  },
+  {
+   "id": "cherryspot-rasbora",
+   "note": "Research in Laos estimates wild lifespan below one year. Reliable evidence for a captive lifespan of 3 to 5 years was lacking."
+  },
+  {
+   "id": "blue-line-rasbora",
+   "note": "Published aquarium observations are sparse, particularly for lifespan, breeding and sex-specific colour differences."
+  },
+  {
+   "id": "blue-cardinal-rasbora",
+   "note": "The water parameters and adult size are supported, but lifespan, minimum tank dimensions and wild-caught trade status remain poorly documented."
+  }
+ ]
+}

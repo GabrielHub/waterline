@@ -1,0 +1,2419 @@
+[
+  {
+    "id": "choosing-a-filter-and-flow",
+    "title": "Choosing a filter and getting the flow right",
+    "category": "equipment",
+    "summary": "How to size a filter by real flow and media space, which type suits which tank, and how to aim the outlet so waste and gas move without exhausting the fish.",
+    "tags": [
+      "filter",
+      "flow",
+      "turnover",
+      "canister",
+      "sponge filter",
+      "biological media"
+    ],
+    "questions": [
+      "what size filter do I need for my tank",
+      "how many times per hour should my aquarium water turn over",
+      "is a canister filter better than a hang on back",
+      "can you have too much flow in a fish tank",
+      "why is my filter slower than the number on the box"
+    ],
+    "keyFacts": [
+      {
+        "label": "Rated flow, community tank",
+        "value": "5 to 8 times tank volume per hour"
+      },
+      {
+        "label": "Real flow after media and hoses",
+        "value": "Often about 60% of the pump rating"
+      },
+      {
+        "label": "Rated flow, high-tech planted or rift lake tank",
+        "value": "About 10 times tank volume per hour"
+      },
+      {
+        "label": "Practical minimum in a planted tank",
+        "value": "3 times gross volume per hour"
+      },
+      {
+        "label": "Media cleaning",
+        "value": "In old tank water, when flow drops, usually every 4 to 8 weeks"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What a filter has to do",
+        "body": "A filter does three jobs. It traps particles, it gives nitrifying bacteria a surface with fresh oxygen running past, and it moves water around the tank. The second job keeps fish alive. Ammonia from gills and rotting food is turned into nitrite and then into nitrate by bacteria that live on the sponge, ceramic or plastic inside.\n\nThat means media volume and steady flow matter more than a brand name or a long list of stages. A plain coarse sponge has a large usable surface and is easy to clean. Carbon and resins are optional. They remove medication, tannins or a specific contaminant, and they run out. In a planted tank permanent carbon can also take up iron and other trace elements, so keep it for short jobs.\n\nPlants, sand and hardscape carry bacteria too. A heavily planted tank with few fish can run on modest filtration, while a tank of messy fish cannot."
+      },
+      {
+        "heading": "Sizing: rated flow and real flow",
+        "body": "The figure on the box is usually the pump with nothing in the way. Hoses, lift height, packed media and dirt all cut it. The Fluval 207 shows the gap well: its pump is rated at 780 litres per hour, while the maker lists 460 litres per hour through the filter.\n\nUse the rated figure like this:\n- Lightly stocked planted tank or betta: 3 to 5 times the tank volume, with a gentle outlet\n- Normal community: 5 to 8 times\n- Goldfish, large cichlids and rift lake tanks: 8 to 10 times, often from two filters\n- High-tech planted tank with CO2: around 10 times, mostly to spread gas and nutrients\n- Hillstream loaches: 15 to 20 times, made up with a circulation pump\n\nFor a 120 litre community that means a filter rated at 600 to 960 litres per hour. Sources disagree on exact figures, so treat these as starting points and judge by the fish, the plants and the test kit."
+      },
+      {
+        "heading": "Which type suits you",
+        "body": "- Air-driven sponge: cheap, gentle and safe for fry and shrimp. It needs an air pump, is visible in the tank, and suits tanks up to about 80 litres or breeding setups.\n- Internal power filter: compact and simple, but takes up swimming space and holds little media.\n- Hang-on-back: easy to reach and service. The falling water adds oxygen and also drives off injected CO2. It needs a gap behind the tank and an opening in the lid.\n- Canister: the most media, quiet, with inlet and outlet you can place freely. It costs more, takes longer to clean and adds hose joints that must be checked for leaks.\n- Sump: large volume and easy access, mainly for drilled tanks above 300 litres.\n\nIf you are unsure, pick a hang-on-back or a sponge below 80 litres and a canister above 120 litres. On tanks over 250 litres, two medium filters are better than one large one, because one keeps running if the other fails and you can clean them in turn."
+      },
+      {
+        "heading": "Placing the outlet",
+        "body": "Aim for a slow loop around the whole tank. Put the outlet at one end, near the surface, pointing along the length. Put the inlet at the same end or in the corner where waste collects. Watch a pinch of fine food: it should drift past every area within a minute or so.\n\n- The surface should ripple gently. A still, oily surface limits oxygen.\n- In a CO2 tank keep the ripple light, because strong splashing drives gas off.\n- Break up a harsh jet with a spray bar, a sponge on the nozzle or a piece of wood.\n- Leaves should sway. Leaves pinned flat mean too much flow, and dust settling on them means too little.\n\nLong-finned bettas, gouramis and fancy goldfish tire in strong current. Fish that hide behind objects all day or always face the outlet are telling you to turn it down."
+      },
+      {
+        "heading": "Cleaning without losing the bacteria",
+        "body": "Clean the filter when the flow has clearly dropped, not by the calendar alone. Every 4 to 8 weeks is typical, and sooner with large fish.\n\n- Switch off and unplug first.\n- Draw a bucket of old tank water and squeeze the sponges in that. Chlorinated tap water can kill the bacteria on them.\n- Leave ceramic media alone unless it is clogged, then swish it gently.\n- Replace worn media one part at a time, a few weeks apart.\n- Clean the impeller and hoses two to four times a year. A lost third of the flow is often just dirt in the hose.\n\nNever run a filter without its media after a cleaning session or replace everything at once. If the power has been off for several hours, open a canister and rinse the media before restarting it, since the bacteria inside run short of oxygen and the water in the canister turns foul."
+      }
+    ],
+    "related": [
+      "african-cichlid-tanks",
+      "high-tech-planted-tank",
+      "weekly-and-monthly-maintenance",
+      "coldwater-tanks",
+      "electrical-safety-and-drip-loops"
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Filtration in a plant aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_filtration_filtration-in-a-plant-aquarium"
+      },
+      {
+        "title": "Aqua Essentials: Filtration in planted aquariums",
+        "url": "https://aquaessentials.co.uk/blogs/filters/filtration-in-planted-aquariums"
+      },
+      {
+        "title": "Petco: Fluval 207 canister filter specifications and price",
+        "url": "https://www.petco.com/product/fluval-207-performance-canister-filter-120vac"
+      },
+      {
+        "title": "Aqueon: Designing an African Rift Lake cichlid aquarium",
+        "url": "https://aqueon.com/articles/designing-an-african-rift-lake-cichlid-aquarium"
+      },
+      {
+        "title": "Seriously Fish: Sewellia lineolata",
+        "url": "https://www.seriouslyfish.com/species/sewellia-lineolata/"
+      },
+      {
+        "title": "PetSmart: Aquarium maintenance guide",
+        "url": "https://www.petsmart.com/learning-center/fish-care/aquarium-maintenance-guide"
+      },
+      {
+        "title": "Chewy: How to clean an aquarium filter",
+        "url": "https://www.chewy.com/education/fish/general/how-to-clean-aquarium-filter"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "heaters-and-wattage",
+    "title": "Heaters: wattage, placement and what happens when one fails",
+    "category": "equipment",
+    "summary": "Pick wattage from the temperature lift you need, split the load over two heaters in larger tanks, and plan for the day a thermostat sticks.",
+    "tags": [
+      "heater",
+      "wattage",
+      "temperature",
+      "thermostat",
+      "controller"
+    ],
+    "questions": [
+      "what wattage heater do I need for a 100 litre tank",
+      "should I use one or two heaters in my aquarium",
+      "can an aquarium heater overheat and kill fish",
+      "where should I put the heater in my fish tank",
+      "do I need a heater if my house is warm"
+    ],
+    "keyFacts": [
+      {
+        "label": "Heated room, tank with a lid",
+        "value": "0.8 to 1.3 W per litre"
+      },
+      {
+        "label": "Usual design lift",
+        "value": "5 to 6 C above room temperature"
+      },
+      {
+        "label": "Two heaters",
+        "value": "Recommended above about 150 litres, each at half the total"
+      },
+      {
+        "label": "Safest rate of temperature change",
+        "value": "No more than about 1 C per hour"
+      },
+      {
+        "label": "Main failure",
+        "value": "Thermostat stuck on"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Work out the lift, then the watts",
+        "body": "A heater only replaces the heat the tank loses to the room, so the number that matters is the difference between the water you want and the coldest the room gets. A 25 C tank in a room that falls to 19 C at night needs a lift of 6 C. For that, about 0.8 to 1.3 watts per litre is enough with a lid on.\n\n- 40 litres: 50 W\n- 75 litres: 75 to 100 W\n- 120 litres: 100 to 150 W\n- 200 litres: two of 100 W\n- 300 litres: two of 150 W\n- 450 litres: two of 200 W\n\nSmall tanks lose heat faster for their size, so go to the upper end below 40 litres. An unheated room, an open top or a discus tank at 29 C may need half as much again. Glass lids, foam behind the tank and a warmer room all reduce the demand, and the electricity bill with it."
+      },
+      {
+        "heading": "Why not simply buy the biggest",
+        "body": "Heater thermostats wear out, and they often fail with the contacts closed. The heater then runs without stopping. How hot the tank gets depends on how many watts are stuck on. One published estimate puts a 76 litre tank with a failed 100 W heater at about 41 C, which kills tropical fish. The same tank with one failed 50 W heater out of a pair reaches about 32 C, which gives you a chance to notice.\n\nAn oversized heater also switches on and off more often, which wears the contacts sooner. A heater that is a little too small fails gently: it runs all the time on the coldest night and the tank sits a degree or two low.\n\nSo choose the smallest total that holds temperature on the coldest night of the year, and split it in two when the tank is large enough."
+      },
+      {
+        "heading": "Two heaters and a controller",
+        "body": "From about 150 litres upward, use two heaters of half the total wattage at opposite ends. If one dies cold, the other slows the fall. If one sticks on, it can do less harm.\n\nThere are two sensible ways to set them. Put both at the same temperature so they share the work, or set the second 2 C lower so it acts as a backup and lasts longer.\n\nA separate temperature controller adds a second cut-off. The heater plugs into the controller, which cuts the power when its own probe reads too warm. Set the controller 1 to 2 C above the heater, so the heater does the daily work and the controller acts only in a fault. The probe must be fixed under water. A probe that falls out of the tank reads room temperature and tells the heater to run."
+      },
+      {
+        "heading": "Placement and safe handling",
+        "body": "- Place the heater where water moves past it, close to the filter inlet or outlet.\n- Submersible heaters can lie at an angle or flat along the back. Keep the glass off the substrate and away from wood.\n- Check the minimum water line. A heater exposed during a water change can crack.\n- Unplug the heater before every water change. Let it cool for about 15 minutes before lifting it out, and fill the tank before plugging it back in.\n- With large cichlids, turtles or plecos, use a guard, a titanium heater or an in-line heater in the filter hose. Mount an in-line heater upright so air cannot collect inside.\n- Give the cord a drip loop and use a ground-fault protected socket.\n\nIf the glass is cracked, switch off the circuit before you touch the water."
+      },
+      {
+        "heading": "Checking and replacing",
+        "body": "Do not trust the dial. Put a separate thermometer at the far end of the tank from the heater and look at it every day when you feed. A stick-on strip is fine for a glance, but check it against a glass or digital thermometer.\n\nWarning signs are a pilot light that never goes out, a tank that drifts more than 1 C, moisture inside the tube, or fish hanging at the surface on a mild day. Replace a heater that shows any of these.\n\nIf the tank has overheated, unplug the heater, add an airstone and bring the temperature down slowly with small cooler water changes. If it has gone cold, warm it at around 1 C per hour. Sudden changes stress fish more than a day at the wrong temperature. Many keepers replace budget heaters every two to three years and keep a spare, because heaters tend to fail in cold weather when shops are shut."
+      }
+    ],
+    "related": [
+      "electrical-safety-and-drip-loops",
+      "coldwater-tanks",
+      "nano-tanks",
+      "what-a-tank-really-costs"
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Choosing heater wattage",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/heater-wattage"
+      },
+      {
+        "title": "Aquarium Science: Aquarium heaters",
+        "url": "https://aquariumscience.org/index.php/14-8-aquarium-heaters"
+      },
+      {
+        "title": "Aquasabi wiki: Heating an aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_aquarium_heating-an-aquarium"
+      },
+      {
+        "title": "Bulk Reef Supply: Heater best practices",
+        "url": "https://www.bulkreefsupply.com/content/post/best-practices-to-avoid-disaster-with-your-aquarium-heater"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental diseases in aquatic systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a home for fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "lighting-and-par",
+    "title": "Lighting and PAR for planted tanks",
+    "category": "equipment",
+    "summary": "What PAR measures, how much each kind of plant needs, and how to set a light when you do not own a meter.",
+    "tags": [
+      "light",
+      "par",
+      "lumens",
+      "led",
+      "plants",
+      "algae"
+    ],
+    "questions": [
+      "how much PAR do I need for a planted tank",
+      "is my light strong enough for carpet plants",
+      "how many lumens per litre for aquarium plants",
+      "how do I know if my light is too strong",
+      "does light colour temperature matter for plants"
+    ],
+    "keyFacts": [
+      {
+        "label": "Low light at the plant",
+        "value": "15 to 30 umol PAR"
+      },
+      {
+        "label": "Medium light",
+        "value": "30 to 60 umol PAR"
+      },
+      {
+        "label": "High light, CO2 needed",
+        "value": "60 to 120 umol PAR"
+      },
+      {
+        "label": "Lumens per litre, easy plants",
+        "value": "10 to 20"
+      },
+      {
+        "label": "Lumens per litre, medium and demanding plants",
+        "value": "20 to 40, and above 40"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What PAR tells you",
+        "body": "PAR stands for photosynthetically active radiation: light between 400 and 700 nanometres, the part plants use. A PAR meter counts how many of those photons land on a square metre each second, written as umol/m2/s. It is the best single number for aquarium plants because it is measured where the plant is, not at the lamp.\n\nLumens describe brightness to the human eye. Watts describe electricity used. Both are weak guides to plant growth, and old watts-per-litre rules were written for fluorescent tubes, so they do not carry over to LEDs.\n\nColour temperature mainly changes how the tank looks. Most lights sold for planted tanks fall somewhere between 5000 and 8000 K and all of them grow plants. Fixtures with extra red and green make red plants and fish look richer."
+      },
+      {
+        "heading": "How much each plant group needs",
+        "body": "Published ranges differ a lot. One retailer calls 40 to 50 umol high light, while others start high light well above 100. These bands sit in the middle and work as targets measured at the leaf:\n\n- 15 to 30: Anubias, Java fern, most Cryptocoryne, mosses\n- 30 to 60: Amazon swords, Vallisneria, Hygrophila, easy stem plants\n- 60 to 120: most carpets, red stem plants, anything labelled advanced\n- Above 120: specialist tanks with strong CO2 and frequent trimming\n\nMore light is not automatically better. Light sets how fast a plant tries to grow, and CO2 and nutrients must keep pace. When they fall short, the plant stalls and algae takes the surplus. In a tank without injected CO2, staying at or below about 40 to 50 umol is the simplest way to avoid trouble. Above 100 umol, small mistakes in CO2 show up as algae within days."
+      },
+      {
+        "heading": "Setting a light without a meter",
+        "body": "Start with the maker's PAR chart. It gives readings at set depths in the open, usually directly below the centre of the light. Find the row for the distance from the lamp to your substrate, then expect less toward the ends and corners.\n\nIf there is no chart, use lumens per litre as a rough guide for a tank up to about 45 cm deep:\n- 10 to 20 lumens per litre for easy plants\n- 20 to 40 for medium plants\n- Over 40 for demanding plants with CO2\n\nMost modern planted LEDs are stronger than a new tank needs. Begin at 40 to 50% output, or raise the lamp, and hold it for two to three weeks. Increase in steps of about 10%, with a week or two between steps, and stop when growth is compact and the glass stays clean for a week. Some clubs and shops lend PAR meters, and one evening with a meter answers the question for good."
+      },
+      {
+        "heading": "What steals light on the way down",
+        "body": "The reading at the lamp and the reading at the carpet can be very different. Light falls off with distance, so a deep tank needs a much stronger lamp than a shallow one for the same carpet. A 30 to 40 cm deep tank is far easier to plant than one 60 cm deep.\n\n- Lids: dirty or scaled glass can block a noticeable share. Wipe it every week.\n- Water colour: tannins absorb a lot, which is why blackwater tanks favour floating and shade plants.\n- Shade: floating plants, tall stems and overhanging wood can halve the light below them.\n- Surface ripple moves light around and does little harm.\n\nUse these losses on purpose. Put demanding plants under the centre of the light, shade plants at the ends and beneath wood, and a few floating plants over an area where fish want cover."
+      },
+      {
+        "heading": "Reading the plants",
+        "body": "Plants show you whether the setting is right within two to four weeks.\n\nToo little light:\n- Stem plants stretch, with long gaps between leaves\n- Lower leaves drop while the tips keep growing\n- Carpets grow upward and never spread\n- Red plants stay green\n\nToo much light for the CO2 and nutrients available:\n- Green dust returns to the glass within two or three days\n- Green spots form on slow leaves such as Anubias\n- Hair or thread algae appears on the tips nearest the lamp\n- New growth is pale, twisted or stunted\n\nChange one thing at a time and wait two weeks before judging it. If you see algae, cut intensity before you cut hours, and check CO2 and water changes as well. Fish have needs too: many forest species hide under bright light, so leave them a shaded third of the tank."
+      }
+    ],
+    "related": [
+      "photoperiod-and-timers",
+      "co2-and-drop-checkers",
+      "low-tech-planted-tank",
+      "high-tech-planted-tank"
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: PAR for planted tanks",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      },
+      {
+        "title": "2Hr Aquarist: PAR levels",
+        "url": "https://www.2hraquarist.com/blogs/par-levels"
+      },
+      {
+        "title": "Buceplant: Lighting requirements for a planted aquarium",
+        "url": "https://buceplant.com/blogs/aquascaping-guides-and-tips/lighting-requirements-for-a-planted-aquarium"
+      },
+      {
+        "title": "Tropica: Light",
+        "url": "https://tropica.com/en/guide/make-your-aquarium-a-success/light/"
+      },
+      {
+        "title": "Tropica: Fertiliser and CO2",
+        "url": "https://tropica.com/en/guide/make-your-aquarium-a-success/fertiliser-and-co2/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "photoperiod-and-timers",
+    "title": "Photoperiod: how many hours to leave the light on",
+    "category": "plants",
+    "summary": "Six hours for a new tank, about eight for a settled one, on a timer. What a midday break can and cannot do.",
+    "tags": [
+      "photoperiod",
+      "timer",
+      "light hours",
+      "siesta",
+      "algae"
+    ],
+    "questions": [
+      "how long should I leave my aquarium light on",
+      "how many hours of light for a new planted tank",
+      "does a siesta stop algae",
+      "do fish need darkness at night",
+      "can I leave my fish tank light on all day"
+    ],
+    "keyFacts": [
+      {
+        "label": "First 2 to 3 weeks",
+        "value": "6 hours a day"
+      },
+      {
+        "label": "Settled low-tech tank",
+        "value": "7 to 8 hours a day"
+      },
+      {
+        "label": "Settled high-tech tank",
+        "value": "8 to 9 hours a day"
+      },
+      {
+        "label": "Fish-only tank",
+        "value": "6 to 8 hours is plenty"
+      },
+      {
+        "label": "Fish need",
+        "value": "A dark night, same time every day"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Start short, then extend",
+        "body": "A new planted tank has few roots, unstable nutrients and little competition for algae. Long days at that stage feed algae first. Start with 6 hours a day for the first two to three weeks. When new leaves are forming and the glass stays reasonably clean, add half an hour a week until you reach about 8 hours.\n\n- New tank, first 2 to 3 weeks: 6 hours\n- Settled low-tech tank: 7 to 8 hours\n- Settled high-tech tank with stable CO2: 8 to 9 hours\n- Tank with no live plants: whatever hours you like to watch it, up to about 8\n\nTropica gives a ceiling of 8 hours in one guide and 8 to 10 in another. The lower figure is the safer place to stop. Going past 9 or 10 hours rarely gives better plants. If growth is weak at 8 hours, the cause is nearly always intensity, CO2 or nutrients."
+      },
+      {
+        "heading": "Use a timer and keep it regular",
+        "body": "Plants and fish both settle into a daily rhythm. A plug-in timer costs a few dollars and does the job better than a person can. Put the hours where you will enjoy them. If you are home in the evening, run the light from 14:00 to 22:00 and leave the morning dark apart from room light.\n\nIf your light has sunrise and sunset ramps, count only the part above about half power as photoperiod. A one-hour ramp at each end is easier on the fish, which startle when a bright light snaps on in a dark room. Without a ramp, switch on a room lamp a few minutes before the tank light, and leave it on for a while after the tank goes dark.\n\nSet CO2 on a separate timer so it starts one to two hours before the light."
+      },
+      {
+        "heading": "The midday break",
+        "body": "Some keepers split the day, for example 4 hours on, 4 off and 4 on again. In a tank without injected CO2 there is a sound reason for it. Plants use up the dissolved CO2 within a few hours of light, and the dark gap lets respiration and the soil refill it. Diana Walstad uses a 14 hour day with a dimmer 2 to 4 hour break in her soil tanks, arguing that short days tell plants it is winter.\n\nA break does not starve algae. Algae copes with changing light at least as well as plants do. In a tank with injected CO2 there is nothing to gain, because the gas is topped up all day.\n\nUse a split day if you want to see the tank lit both morning and evening without running it for 12 hours straight. Keep the lit total the same as before."
+      },
+      {
+        "heading": "Nights, windows and blackouts",
+        "body": "Fish need a real night. They rest in the dark, and nocturnal species such as many catfish and loaches only feed properly then. Do not leave the tank light or a bright blue moonlight on overnight.\n\nDaylight counts as well. A tank beside a sunny window gets extra hours you do not control, along with heat in summer. Direct sun is a common cause of green water, so choose a wall away from windows or fit a blind.\n\nA blackout is a short treatment for some algae, mainly green water and some blue-green mats. Cover the tank fully for three days, keep the filter running, switch CO2 off, add an airstone and feed little or nothing. Change about half the water afterwards. Healthy plants recover, but the algae returns if the cause is still there."
+      }
+    ],
+    "related": [
+      "lighting-and-par",
+      "co2-and-drop-checkers",
+      "planting-day",
+      "dirted-tank"
+    ],
+    "sources": [
+      {
+        "title": "Tropica: Growing in",
+        "url": "https://tropica.com/en/guide/get-the-right-start/growing-in/"
+      },
+      {
+        "title": "Tropica: Get the right start",
+        "url": "https://tropica.com/en/guide/get-the-right-start/"
+      },
+      {
+        "title": "2Hr Aquarist: Planted tank light hours",
+        "url": "https://www.2hraquarist.com/blogs/light-3pillars/planted-tank-light-hours"
+      },
+      {
+        "title": "Buceplant: Lighting requirements for a planted aquarium",
+        "url": "https://buceplant.com/blogs/aquascaping-guides-and-tips/lighting-requirements-for-a-planted-aquarium"
+      },
+      {
+        "title": "Diana Walstad: Small planted tanks for pet shrimp (2023, PDF)",
+        "url": "https://dianawalstad.com/wp-content/uploads/2023/05/shrimprcs2023.pdf"
+      },
+      {
+        "title": "Aquarium Science: Walstad aquarium",
+        "url": "https://aquariumscience.org/index.php/15-8-walstad-aquarium"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a home for fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "co2-and-drop-checkers",
+    "title": "CO2 injection and drop checkers",
+    "category": "plants",
+    "summary": "What pressurised CO2 does, how to reach a useful level without harming fish, and how to read a drop checker and a pH drop.",
+    "tags": [
+      "co2",
+      "drop checker",
+      "ph drop",
+      "regulator",
+      "diffuser",
+      "fish safety"
+    ],
+    "questions": [
+      "what colour should my drop checker be",
+      "how much CO2 is safe for fish",
+      "when should I turn CO2 on and off",
+      "my fish are gasping after I added CO2",
+      "do I need CO2 for my planted tank"
+    ],
+    "keyFacts": [
+      {
+        "label": "Usual target in lit hours",
+        "value": "20 to 30 mg/L"
+      },
+      {
+        "label": "Toxic range for fish",
+        "value": "Above about 40 mg/L, lower if oxygen is poor"
+      },
+      {
+        "label": "Drop checker fluid",
+        "value": "4 dKH solution with bromothymol blue"
+      },
+      {
+        "label": "Drop checker lag",
+        "value": "1 to 3 hours behind the tank"
+      },
+      {
+        "label": "Timing",
+        "value": "On 1 to 2 hours before lights, off up to 1 hour before lights out"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Do you need it?",
+        "body": "Carbon is the nutrient plants use most, and in still water it reaches the leaf slowly. Injected CO2 removes that limit, so plants grow several times faster and demanding species become possible. It also raises light use, fertiliser demand, trimming and cost.\n\nTropica's plant categories are a useful guide:\n- Easy: no added CO2 needed, though even 3 to 5 mg/L helps\n- Medium: roughly 6 to 15 mg/L\n- Advanced: 15 to 30 mg/L\n\nIf your list is Anubias, Java fern, Cryptocoryne, Vallisneria and floating plants, skip it. If you want a dense carpet, bright red stems or a contest-style layout, plan for a pressurised system from the first day. Yeast bottles give an uneven supply that swings with room temperature, and unstable CO2 causes more algae trouble than none. Liquid carbon products are not a true substitute, and some plants and shrimp react badly to them."
+      },
+      {
+        "heading": "The parts of a safe system",
+        "body": "- Cylinder: kept upright, strapped, and away from heat\n- Regulator: a dual-stage model holds a steady pressure as the cylinder empties, while a cheap single-stage one can release a surge at the end\n- Solenoid: lets a timer switch the gas off at night\n- Needle valve: sets the bubble rate finely\n- Check valve: stops tank water running back into the regulator\n- Diffuser or in-line reactor: turns the gas into a fine mist or dissolves it in the filter hose\n- Drop checker: shows the approximate level\n\nTest every joint with soapy water. CO2 is heavier than air and can build up in a closed cupboard or a small room, so keep the cylinder where air can move. Have cylinders filled and tested by a proper supplier. As a rough guide to use, one maker estimates four to six months from a 1.1 kg (2.5 lb) cylinder on a 75 litre tank at 1 to 2 bubbles per second."
+      },
+      {
+        "heading": "Setting the rate step by step",
+        "body": "Do the first setting on a day when you are at home throughout, ideally before fish go in.\n\n- Measure pH before the gas comes on, using water that has stood in a glass overnight.\n- Start at about one bubble per second for a tank of 60 to 100 litres. Bubble counts differ between counters, so they only help you repeat your own setting.\n- Measure pH again when the lights come on and two hours later.\n- Raise the rate a little each day until the pH in lit hours is about 0.8 to 1.0 lower than the standing sample.\n\nA fall of one pH unit means about ten times as much CO2. If the resting water holds around 3 mg/L, that gives roughly 30. With hard water, the older formula also works: CO2 in mg/L is 3 times dKH times 10 to the power of (7 minus pH). At 4 dKH and pH 6.6 it gives 30. Tannins, aquasoil and other acids make this chart read too high."
+      },
+      {
+        "heading": "Reading a drop checker",
+        "body": "A drop checker holds a small amount of indicator fluid above an air gap. CO2 leaves the tank water, crosses the gap and changes the colour. It must contain 4 dKH reference solution, not tank water, or the reading means nothing.\n\n- Blue: too little CO2\n- Dark to mid green: heading into the useful range\n- Lime green: about 30 mg/L\n- Yellow: too much, act now if fish are present\n\nRead the colour against a white background and aim for a clear green rather than yellow-green. Green covers a wide band, and one source puts its beginning near 10 mg/L, so treat it as a warning light, not a meter. The fluid also trails the tank by one to three hours. Set the rate by pH and plant response, then use the checker to spot drift. Place it on the opposite side from the diffuser and change the fluid about once a month."
+      },
+      {
+        "heading": "Fish safety and what to do in an overdose",
+        "body": "The Merck Veterinary Manual lists CO2 above 40 mg/L as a hazard to fish. Sensitive species, warm water and low oxygen all bring that figure down. Loaches, large tetras and fish already short of oxygen show it first. Fish that seem to cope may still be under stress, so 30 mg/L is a limit to respect and 20 is a comfortable target.\n\nSigns, in order: fish turn dull and stop eating, then hang at the surface breathing fast, then lose balance.\n\nIf you see them:\n- Switch the gas off\n- Point the filter outlet up and run an airstone\n- Change 40 to 50% of the water, dechlorinated and at the same temperature\n- Do not restart until the fish have behaved normally for a day, then use a lower rate\n\nAlways switch CO2 off at night. Plants stop using it in the dark and take up oxygen instead. Never raise CO2 on a day you are leaving the house."
+      }
+    ],
+    "related": [
+      "high-tech-planted-tank",
+      "lighting-and-par",
+      "fertilising-and-estimative-index",
+      "photoperiod-and-timers"
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: CO2, striking the balance",
+        "url": "https://www.practicalfishkeeping.co.uk/features/co2-striking-the-balance/"
+      },
+      {
+        "title": "Aquarium Science: Measuring CO2",
+        "url": "https://aquariumscience.org/index.php/15-6-6-measuring-co2"
+      },
+      {
+        "title": "2Hr Aquarist: CO2 fine tuning, three techniques",
+        "url": "https://www.2hraquarist.com/blogs/choosing-co2-why/co2-fine-tuning-3-techniques"
+      },
+      {
+        "title": "Tropica: Fertiliser and CO2",
+        "url": "https://tropica.com/en/guide/make-your-aquarium-a-success/fertiliser-and-co2/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common environmental hazards for fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "USGS: Toxicity of carbon dioxide to freshwater fishes",
+        "url": "https://pubs.usgs.gov/publication/70215649"
+      },
+      {
+        "title": "Buceplant: UNS CO2 cylinder 2.5 lb, run-time estimate",
+        "url": "https://buceplant.com/products/uns-co2-cylinder-pro-2-5lb"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "fertilising-and-estimative-index",
+    "title": "Fertilising plants and the estimative index",
+    "category": "plants",
+    "summary": "Which nutrients plants need, how the estimative index works in numbers, and leaner options for tanks without CO2.",
+    "tags": [
+      "fertiliser",
+      "estimative index",
+      "nitrate",
+      "potassium",
+      "iron",
+      "root tabs"
+    ],
+    "questions": [
+      "how much fertiliser should I dose in a planted tank",
+      "what is estimative index dosing",
+      "do I need fertiliser if I have fish",
+      "are root tabs better than liquid fertiliser",
+      "is EI dosing safe for shrimp"
+    ],
+    "keyFacts": [
+      {
+        "label": "EI nitrate",
+        "value": "20 mg/L added per week"
+      },
+      {
+        "label": "EI potassium",
+        "value": "30 mg/L added per week"
+      },
+      {
+        "label": "EI phosphate",
+        "value": "3 mg/L added per week"
+      },
+      {
+        "label": "EI iron, with trace mix",
+        "value": "About 0.5 mg/L added per week"
+      },
+      {
+        "label": "EI water change",
+        "value": "50% every week"
+      },
+      {
+        "label": "Low-tech tank",
+        "value": "A quarter to a half of the label dose is usually enough"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What plants take from the water",
+        "body": "Plants need carbon, light and about fourteen mineral nutrients. In practice an aquarium runs short of a handful:\n\n- Nitrogen: from fish waste, or added as nitrate. Shortage yellows the old leaves.\n- Phosphorus: from food. Shortage gives dark, stunted growth and green spots on slow leaves.\n- Potassium: rarely supplied by food. Shortage makes pinholes in older leaves.\n- Iron and trace elements: used up or bound quickly. Shortage makes new leaves pale.\n- Magnesium and calcium: normally supplied by tap water, but missing from pure RO water.\n\nFish food provides nitrogen and phosphorus but little potassium or iron. That is why a stocked low-tech tank often does well on an all-in-one product rich in potassium and trace, while a planted tank with few fish also needs nitrate and phosphate. Heavy root feeders such as Amazon swords and Cryptocoryne respond best to a rich substrate or root tabs."
+      },
+      {
+        "heading": "How the estimative index works",
+        "body": "The estimative index, or EI, was popularised by Tom Barr. You add slightly more of everything than the plants can use, then reset the tank with a large weekly water change so nothing builds up. Testing is hardly needed. It was designed for strong light and stable injected CO2.\n\nTypical weekly additions, in mg/L:\n- Nitrate 20\n- Potassium 30\n- Phosphate 3\n- Magnesium 10\n- Iron 0.5, from a chelated trace mix\n\nSplit the salts over three days and the trace mix over three other days, because iron and phosphate can react and drop out when mixed. Day seven is the 50% water change.\n\nThe arithmetic shows why the change matters. With a 50% change every week, a nutrient the plants ignore levels off at twice the weekly dose, so nitrate stops at about 40 mg/L. Skip the changes and it climbs without limit."
+      },
+      {
+        "heading": "Mixing dry salts for 100 litres",
+        "body": "Dry salts cost far less than bottled products. These weights supply one week of EI for 100 litres of actual water. Divide each by three for a single dose.\n\n- Potassium nitrate: 3.3 g gives 20 mg/L nitrate and about 13 mg/L potassium\n- Monopotassium phosphate: 0.43 g gives 3 mg/L phosphate\n- Potassium sulphate: 3.6 g gives the remaining 16 mg/L potassium\n- Magnesium sulphate (Epsom salt): 10 g gives 10 mg/L magnesium. Leave it out if your tap water is hard.\n- Chelated trace mix: follow the supplier's figure for 0.5 mg/L iron\n\nUse a scale that reads to 0.01 g, since teaspoons vary. Dissolve the salts in a cup of tank water first and keep the trace in its own bottle. Work from true water volume, which is often 10 to 20% less than the size printed on the tank. Label the containers and store them away from children and damp."
+      },
+      {
+        "heading": "Leaner dosing for everyone else",
+        "body": "Full EI is wasteful in most home tanks. Match the dose to the light and carbon:\n\n- Injected CO2, medium light: a half to two thirds of EI\n- No injected CO2, medium light: a quarter to a third, or a complete liquid fertiliser at half the label dose\n- Easy plants, low light, normal stocking: a little all-in-one once a week after the water change, plus root tabs every few months\n\nA simple check is a nitrate test before the weekly water change. Between 5 and 20 mg/L with healthy growth means the balance is right. Zero with yellowing old leaves means more nitrogen. Above 40 means fewer additions, less food or larger water changes.\n\nShrimp and soft-water fish do better on lean dosing. Look for a low copper content in the trace mix, and keep nitrate below 20 mg/L."
+      },
+      {
+        "heading": "When to start and what to watch",
+        "body": "New aquasoil already releases ammonia and other nutrients, so Tropica advises little or no liquid fertiliser for the first three to four weeks. In inert sand or gravel, begin at a quarter dose after the first week, when roots are forming.\n\nJudge the result by new leaves only, since damaged old leaves do not repair themselves. Give each change two weeks. If algae appears, resist cutting all fertiliser. Starved plants leak sugars and lose ground, and the algae carries on. Reduce light, remove what you can by hand, change water and restore steady growth.\n\nRoot tabs hold most of their contents near the plant. Push them 3 to 5 cm deep, one for every 10 to 15 cm of bed around heavy feeders, and renew them every three to nine months depending on the product. Do not dig them up again, because the contents cloud the water and release ammonium."
+      }
+    ],
+    "related": [
+      "co2-and-drop-checkers",
+      "substrate-choices-and-depth",
+      "low-tech-planted-tank",
+      "high-tech-planted-tank"
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: What you need to know about EI plant feeding",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-ei-plant-feeding/"
+      },
+      {
+        "title": "Barr Report: Estimative Index dosing",
+        "url": "https://barrreport.com/posts/16403/"
+      },
+      {
+        "title": "Tropica: Fertiliser and CO2",
+        "url": "https://tropica.com/en/guide/make-your-aquarium-a-success/fertiliser-and-co2/"
+      },
+      {
+        "title": "Tropica: Growing in",
+        "url": "https://tropica.com/en/guide/get-the-right-start/growing-in/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common environmental hazards for fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "substrate-choices-and-depth",
+    "title": "Substrate: which type, how deep and how much",
+    "category": "aquascaping",
+    "summary": "Sand, gravel, aquasoil or a layered bed, with depths for plants and fish and a formula for how many litres to buy.",
+    "tags": [
+      "substrate",
+      "sand",
+      "gravel",
+      "aquasoil",
+      "depth",
+      "corydoras"
+    ],
+    "questions": [
+      "how deep should aquarium substrate be",
+      "is sand or gravel better for my fish tank",
+      "how much substrate do I need",
+      "does aquasoil change pH",
+      "is deep sand dangerous"
+    ],
+    "keyFacts": [
+      {
+        "label": "Fish-only bed",
+        "value": "3 to 5 cm"
+      },
+      {
+        "label": "Planted bed",
+        "value": "5 cm at the front, 7 to 9 cm at the back"
+      },
+      {
+        "label": "Grain for planting",
+        "value": "1 to 3 mm"
+      },
+      {
+        "label": "Bottom dwellers",
+        "value": "Smooth sand below about 1 mm"
+      },
+      {
+        "label": "Litres to buy",
+        "value": "Length x width x average depth in cm, divided by 1000"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The main types",
+        "body": "- Sand, 0.2 to 1 mm: natural looking and kind to fish that sift or dig. It holds no nutrients and packs down, so add root tabs for plants.\n- Fine gravel, 1 to 3 mm: the easiest all-round bed. Roots grip it and water moves through it.\n- Coarse gravel, over 5 mm: food and waste fall between the stones. Poor for plants and rough on barbels.\n- Aquasoil: baked clay granules loaded with nutrients. It lowers KH and pH, which suits soft-water plants and shrimp, and it slowly crumbles.\n- Nutrient layer with a cap: a thin rich layer under gravel. Good value, but hard to replant.\n- Aragonite, crushed coral and marble chips: calcium carbonate that raises hardness and pH. Right for rift lake cichlids, wrong for soft-water fish.\n\nChoose for the fish first. Corydoras, loaches, earth-eaters and rays need smooth sand. Goldfish pick up gravel, and pieces of about 5 to 10 mm can lodge in the mouth, so give them sand or stones too large to swallow."
+      },
+      {
+        "heading": "How deep",
+        "body": "For a tank without rooted plants, 3 to 5 cm is enough. It hides the glass, gives fish something to work and is easy to clean.\n\nFor plants, aim for about 5 cm at the front rising to 7 to 9 cm at the back. The makers' figures agree closely: Tropica soil is laid at 5 to 6 cm, Dennerle suggests at least 4 to 5 cm in front and 7 to 9 cm behind, and a 1 cm nutrient layer wants 4 to 5 cm of gravel on top. Large swords and lilies like the deeper end.\n\nThe slope also makes the tank look deeper. It slides forward over the months, and digging fish speed that up. Hold it with stones, strips of plastic set out of sight, or dense planting. For a steep bank, fill the base with lava rock in mesh bags and lay soil over the top to save money and weight."
+      },
+      {
+        "heading": "How much to buy",
+        "body": "Multiply length by width by average depth, all in centimetres, and divide by 1000 for litres.\n\nA bed that is 4 cm at the front and 8 cm at the back averages 6 cm. For a 90 by 45 cm tank that is 90 x 45 x 6 / 1000, or about 24 litres. Three 9 litre bags would cover it with a little left over.\n\nTo convert to weight, dry sand and gravel weigh about 1.5 to 1.6 kg per litre and aquasoil about 0.9 to 1 kg per litre. The same bed would be about 38 kg of sand or 23 kg of soil. Add it to the total when you check the floor and the stand.\n\nBuy 10% extra. Beds settle, and topping up later with a slightly different batch is noticeable. Large rocks displace substrate, so in a rocky layout you may need less."
+      },
+      {
+        "heading": "Aquasoil: what to expect",
+        "body": "Aquasoil is the easiest way to grow demanding plants, but it behaves differently from gravel.\n\n- It releases ammonium for the first weeks. Change 25 to 50% of the water several times a week and do not add fish until ammonia and nitrite read zero. JBL advises daily partial changes in the first week with its soil.\n- It pulls carbonate hardness out of the water, often close to zero. Hard tap water uses up this effect faster.\n- The buffering fades in roughly one to two years, and sooner with large hard-water changes. The pH then drifts up toward your tap water. Structure and root space last longer, and root tabs replace lost nutrients.\n- Do not rinse it, stir it or gravel-vacuum deep into it. Hover the siphon just above the surface.\n\nIt is a poor match for livebearers, goldfish and rift lake cichlids, which want harder water and tend to dig."
+      },
+      {
+        "heading": "Gas pockets and safe cleaning",
+        "body": "Deep, fine beds with few roots can turn black and smell of rotten eggs when disturbed. How often this produces harmful hydrogen sulphide in home tanks is argued over, and at least one hobby author who tested deep sand found none. The gas itself is dangerous to fish at any detectable level, so prevention is worthwhile and simple.\n\n- Keep fine sand to 3 to 5 cm unless it is full of roots.\n- Do not mix sand into gravel. The small grains fill the gaps and the bed sets hard.\n- Poke open sand with a stick or chopstick once a month, a small area at a time.\n- Malaysian trumpet snails and burrowing loaches keep sand moving for you.\n\nIf an old bed must come out, move the fish first. Removing a deep bed in one go around live animals releases stored waste, and that causes far more deaths than leaving it alone."
+      }
+    ],
+    "related": [
+      "dirted-tank",
+      "planting-day",
+      "fertilising-and-estimative-index",
+      "hardscape-safety-tests",
+      "floor-load-and-stand-levelling"
+    ],
+    "sources": [
+      {
+        "title": "Dennerle Plants: Substrate system",
+        "url": "https://dennerleplants.com/en/care/substrate-system/"
+      },
+      {
+        "title": "Dennerle Plants: Substrate",
+        "url": "https://dennerleplants.com/en/get-started/substrate/"
+      },
+      {
+        "title": "JBL: Choosing and combining substrates",
+        "url": "https://www.jbl.de/en-dk/blog/detail/423"
+      },
+      {
+        "title": "JBL: Sand, gravel or soil",
+        "url": "https://jbl.de/en/blog/detail/146/aquascaping-sand-gravel-or-soil-which-is-best"
+      },
+      {
+        "title": "Tropica: Get the right start",
+        "url": "https://tropica.com/en/guide/get-the-right-start/"
+      },
+      {
+        "title": "AZ Aqua: Tropica Aquarium Soil, recommended depth",
+        "url": "https://www.azaqua.nl/en/aqua-soil/aquarium-soil"
+      },
+      {
+        "title": "Aquarium Science: The anaerobic question",
+        "url": "https://aquariumscience.org/index.php/14-2-4-anaerobic-myth"
+      },
+      {
+        "title": "2Hr Aquarist: Aquasoil maintenance",
+        "url": "https://2hraquarist.com/blogs/substrates-overview/aquasoil-substrate-maintenance"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common environmental hazards for fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "planting-day",
+    "title": "Planting day, step by step",
+    "category": "plants",
+    "summary": "Preparing plants, planting each type correctly, filling without a mess, and what the first four weeks should look like.",
+    "tags": [
+      "planting",
+      "new tank",
+      "rockwool",
+      "melting",
+      "carpet plants",
+      "start-up"
+    ],
+    "questions": [
+      "how do I plant aquarium plants",
+      "should I remove the rockwool from potted plants",
+      "why are my new aquarium plants melting",
+      "how many plants do I need to start a tank",
+      "can I plant and add fish on the same day"
+    ],
+    "keyFacts": [
+      {
+        "label": "Water level while planting",
+        "value": "About 2 cm above the substrate"
+      },
+      {
+        "label": "Root trim",
+        "value": "Cut to about 4 cm"
+      },
+      {
+        "label": "Carpet plants",
+        "value": "Split one pot into 4 to 10 portions"
+      },
+      {
+        "label": "Light for the first 2 to 3 weeks",
+        "value": "6 hours a day"
+      },
+      {
+        "label": "Water changes for the first 3 to 4 weeks",
+        "value": "25 to 50% two or three times a week"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Before you start",
+        "body": "Have everything ready, because plants dry out in minutes. You need long tweezers, sharp scissors, a spray bottle, a tray, paper towels, a plate or plastic bag for filling, and enough dechlorinated water near room temperature.\n\nDo the hardscape first and leave it a day if you can. Stones and wood should sit firmly, with the substrate sloped behind them. Moisten the substrate until water stands about 2 cm above it. Stems and carpets are far easier to plant in shallow water than in dry soil or a full tank.\n\nBuy more plants than seems reasonable. Covering at least half of the bed on the first day gives the plants a head start over algae. Include several fast growers, such as Hygrophila, Limnophila, Egeria or a floating plant, even if they are not part of the final design. You can take them out after two or three months."
+      },
+      {
+        "heading": "Preparing the plants",
+        "body": "- Take the plant out of its pot and tease away the mineral wool. A few strands left in the roots do no harm, but a lump will rot or float.\n- Remove yellow, torn or slimy leaves at the base.\n- Trim roots to about 4 cm. Long roots fold upward in the hole and push the plant out.\n- Split the pot into small groups.\n- Rinse everything in tap water and look for snails, eggs and insects.\n\nPlants grown in a laboratory cup are free of pests and algae. Wash off the gel before planting. Plants from another aquarium or a shop display can carry snails, planaria or algae, and those sold for ponds or houses may have been treated with insecticide. If you keep shrimp, soak doubtful plants in clean water for a week, changing it daily, or buy laboratory-grown ones."
+      },
+      {
+        "heading": "How to plant each type",
+        "body": "- Stem plants: strip the lowest leaves and plant stems one at a time, 2 to 3 cm apart and 3 cm deep. A bunch pushed into one hole rots in the middle.\n- Rosettes such as swords and Cryptocoryne: bury the roots and leave the crown, where leaves meet roots, just above the surface.\n- Carpets: divide a pot into 4 to 10 pieces and set them in a grid 3 to 4 cm apart. Push them deep so only the tips show.\n- Rhizome plants such as Anubias, Java fern and Bucephalandra: never bury the thick stem. Tie or glue it to wood or rock.\n- Bulbs and tubers: lay them on the surface or sink them halfway, with the shoot clear.\n- Mosses: a thin layer tied or glued on. Thick clumps die underneath.\n\nHold the tweezers at an angle, push in, let go, then draw them out sideways with a slight wiggle. Work from the front to the back and mist the leaves every few minutes."
+      },
+      {
+        "heading": "Filling and the first evening",
+        "body": "Lay a plate or plastic bag on the substrate and pour onto it slowly, or let water drip from a hose. The first few centimetres matter most. Once the plants are under water you can go a little faster. Slight cloudiness is normal and clears in a few days.\n\nReplant anything that floats up. Then start the filter, heater, and CO2 if you use it, and set the timer to 6 hours.\n\nDo not add fish that evening. The tank has no working filter bacteria yet, and fresh soil can release ammonia. Begin fishless cycling, or keep testing, and wait until ammonia and nitrite have both been at zero for a week. Tropica suggests three to four weeks before fish. Snails and algae-eating shrimp can go in a little earlier, once ammonia and nitrite read zero."
+      },
+      {
+        "heading": "The first four weeks",
+        "body": "Most plants are grown in humid air at the nursery. Their old leaves are not made for life under water, so they yellow and fall while new, thinner leaves form. This melting is normal, and Cryptocoryne can lose every leaf and grow back from the root. Take dead leaves out, and leave the crown and roots alone.\n\n- Week 1: 25 to 50% water changes two or three times, 6 hours of light, no liquid fertiliser with aquasoil\n- Week 2: brown dust algae often appears. Wipe it off and carry on.\n- Week 3: new growth shows. Extend the light by half an hour if algae is under control.\n- Week 4: move to one change of about 25% a week, start light fertilising, and give stem plants their first trim\n\nTest ammonia and nitrite twice a week in this period. If algae gets ahead, shorten the light first and add more fast-growing plants."
+      }
+    ],
+    "related": [
+      "substrate-choices-and-depth",
+      "photoperiod-and-timers",
+      "low-tech-planted-tank",
+      "dirted-tank"
+    ],
+    "sources": [
+      {
+        "title": "Tropica: Planting",
+        "url": "https://tropica.com/en/guide/get-the-right-start/planting/"
+      },
+      {
+        "title": "Tropica: Get the right start",
+        "url": "https://tropica.com/en/guide/get-the-right-start/"
+      },
+      {
+        "title": "Tropica: Growing in",
+        "url": "https://tropica.com/en/guide/get-the-right-start/growing-in/"
+      },
+      {
+        "title": "Diana Walstad: Small planted tanks for pet shrimp (2023, PDF)",
+        "url": "https://dianawalstad.com/wp-content/uploads/2023/05/shrimprcs2023.pdf"
+      },
+      {
+        "title": "JBL: Sand, gravel or soil",
+        "url": "https://jbl.de/en/blog/detail/146/aquascaping-sand-gravel-or-soil-which-is-best"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "low-tech-planted-tank",
+    "title": "Setting up a low-tech planted tank",
+    "category": "plants",
+    "summary": "A planted tank without injected CO2: modest light, easy plants, light feeding and under an hour of work a week.",
+    "tags": [
+      "low-tech",
+      "easy plants",
+      "no co2",
+      "anubias",
+      "java fern",
+      "beginner"
+    ],
+    "questions": [
+      "can I have a planted tank without CO2",
+      "what are the easiest aquarium plants",
+      "why does my low tech tank get algae",
+      "how much light for a low tech tank",
+      "how often should I water change a low tech planted tank"
+    ],
+    "keyFacts": [
+      {
+        "label": "Light at the plant",
+        "value": "15 to 40 umol PAR, or 10 to 20 lumens per litre"
+      },
+      {
+        "label": "Photoperiod",
+        "value": "6 hours at first, 7 to 8 when settled"
+      },
+      {
+        "label": "CO2",
+        "value": "None added"
+      },
+      {
+        "label": "Fertiliser",
+        "value": "Small weekly dose, plus root tabs for heavy feeders"
+      },
+      {
+        "label": "Water change",
+        "value": "20 to 30% a week with normal stocking"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "The idea",
+        "body": "A low-tech tank keeps every input small so that nothing runs far ahead of the rest. Light is moderate, plants are slow or adaptable, and carbon comes only from the fish, the bacteria in the bed and the air. Growth takes weeks where a CO2 tank takes days. In return, mistakes also develop slowly, and you have time to correct them.\n\nIt is the best first planted tank, and a good permanent choice for anyone who wants to look at it more than work on it. The plants still do useful work. They take up ammonia, shade the glass, give fish cover and compete with algae.\n\nThe usual cause of failure is a strong light. Many modern LED units are built for CO2 tanks, and at full power over easy plants they grow algae. Buy a light that can be dimmed, or raise it."
+      },
+      {
+        "heading": "Plants that work",
+        "body": "Pick five to seven kinds and plant plenty of each.\n\n- On wood and rock: Anubias, Java fern, Bolbitis, Bucephalandra, mosses\n- Rooted, medium: Cryptocoryne wendtii, C. beckettii, small swords, Sagittaria\n- Tall at the back: Vallisneria, Hygrophila polysperma, Limnophila sessiliflora, Bacopa\n- Floating: Amazon frogbit, Salvinia, water sprite left to float\n\nFloating plants are the strongest helpers. Their leaves are in the air, so carbon does not limit them, and they strip out nitrate and ammonia. Keep them to a third of the surface so light reaches the rest.\n\nSome of these are banned as invasive in certain places, including Hygrophila polysperma and Salvinia species in parts of the United States, so check local rules. Avoid dense carpets and most red stem plants. They live for a while and then thin out. Dwarf Sagittaria and Cryptocoryne parva give a lawn effect at a slower pace."
+      },
+      {
+        "heading": "Setting it up",
+        "body": "- Substrate: fine gravel or coarse sand of 1 to 3 mm, 5 cm in front and 7 cm or more behind, with root tabs near the heavy feeders. Aquasoil also works and gives faster rooting.\n- Light: dimmed to 40 to 50%, 6 hours a day for three weeks\n- Filter: 4 to 6 times the tank volume per hour, with a gentle ripple at the surface\n- Hardscape: wood and rock with cracks to hold Anubias and fern\n\nPlant heavily on the first day, including some fast stems as temporary helpers. Fill, start the filter and cycle the tank before adding fish. After three to four weeks extend the light by half an hour a week to 7 or 8 hours, provided the glass stays clean.\n\nAdd fish in small groups from about week five. A light to medium stock is ideal, since the fish then feed the plants without loading the water."
+      },
+      {
+        "heading": "Weekly care",
+        "body": "- Change 20 to 30% of the water, matched for temperature and dechlorinated. Large irregular changes swing CO2 up and down and can trigger algae, so steady is better.\n- Dose a complete liquid fertiliser at about half the label rate after the change.\n- Remove yellow leaves at the base and thin the floating plants.\n- Wipe the front glass.\n- Trim stems when they reach the surface, and replant the tops.\n\nEvery three to six months push fresh root tabs in beside swords and Cryptocoryne.\n\nTest nitrate now and then. Under 5 mg/L with pale plants means feed a little more. Over 40 means more water changes or fewer fish. Some keepers with few fish and dense growth change water every two weeks. That can work, but watch hardness and nitrate, because topping up evaporation leaves minerals behind."
+      },
+      {
+        "heading": "When things go wrong",
+        "body": "Green spots on Anubias: the light is too strong or too long, or phosphate is very low. Move the plant into shade and lower the output.\n\nHair algae or black beard algae: usually light above what the carbon supply can support, or flow that varies a lot. Cut intensity by a quarter, remove the worst leaves, clean the filter and be patient.\n\nPlants not growing at all: check temperature, then feed. Clean sand with no root tabs and very few fish leaves nothing to grow on.\n\nCryptocoryne collapse after a move or a big change: leave the roots in place and wait three to four weeks.\n\nHoles in Java fern or Hygrophila: likely short of potassium. Dark dots in rows under Java fern leaves are normal and become new plants.\n\nChange one thing, wait two weeks and look at the new leaves. Low-tech tanks reward patience, and most problems come from doing too much at once."
+      }
+    ],
+    "related": [
+      "lighting-and-par",
+      "fertilising-and-estimative-index",
+      "planting-day",
+      "dirted-tank",
+      "high-tech-planted-tank"
+    ],
+    "sources": [
+      {
+        "title": "Tropica: Fertiliser and CO2",
+        "url": "https://tropica.com/en/guide/make-your-aquarium-a-success/fertiliser-and-co2/"
+      },
+      {
+        "title": "Tropica: Light",
+        "url": "https://tropica.com/en/guide/make-your-aquarium-a-success/light/"
+      },
+      {
+        "title": "Aquarium Co-Op: PAR for planted tanks",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      },
+      {
+        "title": "Tropica: Growing in",
+        "url": "https://tropica.com/en/guide/get-the-right-start/growing-in/"
+      },
+      {
+        "title": "Practical Fishkeeping: What you need to know about EI plant feeding",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-ei-plant-feeding/"
+      },
+      {
+        "title": "Aquasabi wiki: Refilling evaporated water",
+        "url": "https://aquasabi.com/aquascaping-wiki_aquarium_refilling-evaporated-water"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "high-tech-planted-tank",
+    "title": "Running a high-tech planted tank",
+    "category": "plants",
+    "summary": "Strong light, injected CO2 and full fertilising: what to buy, the order to bring it up in, and the weekly work it commits you to.",
+    "tags": [
+      "high-tech",
+      "co2",
+      "carpet",
+      "red plants",
+      "trimming",
+      "aquasoil"
+    ],
+    "questions": [
+      "what do I need for a high tech planted tank",
+      "how do I start a high tech aquarium without algae",
+      "how much work is a CO2 planted tank",
+      "why are my plants pearling",
+      "can fish live in a high tech tank"
+    ],
+    "keyFacts": [
+      {
+        "label": "Light at the substrate",
+        "value": "60 to 120 umol PAR"
+      },
+      {
+        "label": "CO2 in lit hours",
+        "value": "20 to 30 mg/L"
+      },
+      {
+        "label": "Rated filter flow",
+        "value": "About 10 times tank volume per hour"
+      },
+      {
+        "label": "Water change",
+        "value": "50% every week"
+      },
+      {
+        "label": "Time needed",
+        "value": "1 to 2 hours a week for 100 to 200 litres"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What you are signing up for",
+        "body": "With strong light and injected CO2, plants can grow several times faster than in a low-tech tank. That opens up dense carpets, red stems and layouts that fill in within two or three months. It also means trimming every week or two, regular dosing, and trouble that develops in days when one part falls behind.\n\nIt suits people who enjoy the gardening. If you travel often or want a tank that copes on its own, choose low-tech.\n\nThink of light as the accelerator. CO2, nutrients and flow have to match it. The most reliable approach is to have more CO2 and nutrients than the light can use, then raise the light only as far as your schedule allows. A tank at 60 umol with steady gas looks better than one at 150 with gaps in the supply."
+      },
+      {
+        "heading": "Equipment list",
+        "body": "- Tank with a wide footprint. A depth of 40 to 45 cm front to back gives room for a layout, and a height of 35 to 45 cm keeps light strong at the bottom.\n- Dimmable LED able to give 60 to 120 umol at the substrate\n- Pressurised CO2 with a dual-stage regulator, solenoid, needle valve and check valve\n- In-line diffuser or glass diffuser, plus a drop checker\n- Canister filter rated near 10 times the volume, with only part of the space filled so flow stays high\n- Aquasoil, 5 cm in front and 8 cm or more behind\n- Complete fertiliser or dry salts with a trace mix\n- Two timers, tweezers, curved scissors, a pH pen or test kit\n\nPut money into the regulator and the light first. A cheap regulator that drifts is a danger to fish. Hardscape and plants can start modestly and be improved later."
+      },
+      {
+        "heading": "Bringing it up safely",
+        "body": "- Day 1: plant at least 60 to 70% of the bed, fill, start CO2 the same day at a modest rate, light at 50% for 6 hours\n- Weeks 1 and 2: 50% water changes every second day, or as often as you can manage, to remove ammonia released by the soil. With no fish in the tank, set the CO2 rate now.\n- Weeks 3 and 4: two changes a week. Begin fertiliser at a third of the full dose. First trim of the stems, replanting the tops to thicken the group. Add snails and shrimp once ammonia and nitrite have stayed at zero.\n- Weeks 5 to 8: add fish in groups, one change of 50% a week, full dosing for your light level. Raise light by 10% every one to two weeks if the glass stays clean.\n\nDo not chase faster growth in the first month. A brown film of diatoms in weeks two to four is common and passes as the tank settles."
+      },
+      {
+        "heading": "The weekly routine",
+        "body": "- Check the drop checker and the bubble rate daily. It takes ten seconds.\n- Dose macros and trace on alternate days, or daily with a dosing pump.\n- Once a week: wipe the glass, trim, siphon debris off the surface of the soil, then change 50% of the water.\n- Trim carpets before they reach 3 to 4 cm thick. Lower layers die in the shade and the whole mat can lift.\n- Trim stem plants in stages so the back row is never bare.\n- Every four to six weeks: rinse the filter sponges and hoses, and soak the diffuser in dilute bleach, then rinse and dechlorinate it well.\n\nIf you must skip a week, lower the light to 50% and shorten it to 6 hours. The plants slow down and use less of everything, which is the safest way to bridge a gap or a holiday."
+      },
+      {
+        "heading": "Fish, oxygen and pearling",
+        "body": "Fish live well in these tanks if you respect the gas. Choose small species that suit soft, slightly acidic water, such as tetras, rasboras, dwarf cichlids and Otocinclus. Avoid diggers, plant eaters and hard-water fish.\n\nDuring the day plants release oxygen, sometimes so much that bubbles form on the leaves. This is called pearling. It means the water is saturated with oxygen, and it is also common straight after a water change, when tap water gives up dissolved gas. It is pleasant to see, but a tank can be healthy without it.\n\nAt night plants and bacteria both use oxygen, so dense tanks reach their lowest point before dawn. If fish breathe fast in the early morning, run an airstone overnight on the reverse timer of the lights. That costs nothing in plant growth because CO2 is off then anyway. The hottest weeks of summer are the riskiest, since warm water holds less oxygen."
+      }
+    ],
+    "related": [
+      "co2-and-drop-checkers",
+      "lighting-and-par",
+      "fertilising-and-estimative-index",
+      "aquascaping-styles",
+      "what-a-tank-really-costs"
+    ],
+    "sources": [
+      {
+        "title": "Tropica: Fertiliser and CO2",
+        "url": "https://tropica.com/en/guide/make-your-aquarium-a-success/fertiliser-and-co2/"
+      },
+      {
+        "title": "Tropica: Growing in",
+        "url": "https://tropica.com/en/guide/get-the-right-start/growing-in/"
+      },
+      {
+        "title": "Practical Fishkeeping: CO2, striking the balance",
+        "url": "https://www.practicalfishkeeping.co.uk/features/co2-striking-the-balance/"
+      },
+      {
+        "title": "Practical Fishkeeping: What you need to know about EI plant feeding",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-ei-plant-feeding/"
+      },
+      {
+        "title": "2Hr Aquarist: PAR levels",
+        "url": "https://www.2hraquarist.com/blogs/par-levels"
+      },
+      {
+        "title": "Aqua Essentials: Filtration in planted aquariums",
+        "url": "https://aquaessentials.co.uk/blogs/filters/filtration-in-planted-aquariums"
+      },
+      {
+        "title": "Aquasabi wiki: Filtration in a plant aquarium",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_filtration_filtration-in-a-plant-aquarium"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common environmental hazards for fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "dirted-tank",
+    "title": "Dirted tanks and the Walstad method",
+    "category": "plants",
+    "summary": "Using potting soil under a thin cap to feed plants for years, with the depths, soil type and early risks that decide whether it works.",
+    "tags": [
+      "dirted",
+      "walstad",
+      "soil",
+      "low-tech",
+      "potting mix"
+    ],
+    "questions": [
+      "how deep should soil be in a dirted tank",
+      "what potting soil is safe for an aquarium",
+      "can I add fish straight away to a Walstad tank",
+      "how thick should the cap be over the dirt",
+      "does a Walstad tank need a filter"
+    ],
+    "keyFacts": [
+      {
+        "label": "Soil depth",
+        "value": "2 to 2.5 cm, never more"
+      },
+      {
+        "label": "Cap",
+        "value": "1 to 2.5 cm of 1 to 3 mm sand or fine gravel"
+      },
+      {
+        "label": "Soil type",
+        "value": "Plain organic potting mix, nitrogen 0.1% or less"
+      },
+      {
+        "label": "Wait before shrimp or fish",
+        "value": "At least 2 weeks and until ammonia is zero"
+      },
+      {
+        "label": "Stocking",
+        "value": "Few and small fish"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How it works",
+        "body": "A dirted tank has a thin layer of ordinary organic soil under a cap of sand or fine gravel. Roots reach the soil and feed from it for years. As the organic matter breaks down it also releases CO2, which helps plants in a tank with no gas system.\n\nBiologist Diana Walstad set out the best-known version. She relies on heavy planting, moderate light, some daylight, little filtration and few water changes, with the plants themselves taking up ammonia. Two parts of the method are often forgotten: most of the bed is planted from the first day, and the fish load is light.\n\nIt is a cheap way to grow large root feeders. It is a poor choice if you like to rearrange plants, keep digging fish or want a crisp layout, since every uprooted plant brings up mud."
+      },
+      {
+        "heading": "Choosing and preparing the soil",
+        "body": "Look for a plain organic potting mix with a low analysis, about 0.10-0.05-0.05. Avoid:\n\n- Added chemical fertiliser, slow-release beads or water-holding gel\n- Large amounts of manure or fresh compost\n- Perlite, which floats for months\n- Garden soil that may hold pesticides or road runoff\n\nSieve or pick out sticks and bark. Spread the soil no more than 2.5 cm deep. Wet it until it is moist but not soupy, press out the air and let it stand overnight. Walstad does this so the pores fill with water and the soil does not float later.\n\nSoil rich in nitrogen is the usual reason these tanks fail. It breaks down fast, turns the bed sour and can feed algae for months. More depth does not mean more food for plants. It means less oxygen around the roots."
+      },
+      {
+        "heading": "Capping, planting and filling",
+        "body": "Sources differ on the cap. Walstad uses only enough sand to hold the soil down, because a thick cap keeps oxygen out. Some shops advise 5 cm of gravel over a very thin smear of soil to stop leaks. A workable middle is 1 to 2.5 cm of coarse sand or 1 to 3 mm gravel, deeper where you will plant large roots.\n\n- Keep the soil 2 to 3 cm back from the front glass and fill that strip with the cap material, so the layer does not show.\n- Put heavy stones on the glass or on a pad before the soil goes in.\n- Plant most of the bed the same day, including fast stems and floating plants.\n- Fill over a plate, very slowly.\n- Change the water once or twice straight away until it clears.\n\nLeave large pieces of wood out of small tanks. They smother soil and take planting space."
+      },
+      {
+        "heading": "The first weeks",
+        "body": "Soil that has just been flooded goes through a burst of chemical and biological change. It releases ammonia and nutrients, and its bacteria pull oxygen from the water. Plants are not yet growing fast enough to cope.\n\nSo wait at least two weeks before adding shrimp or fish, and longer if ammonia still shows. During this time:\n- Test ammonia and nitrite every two or three days\n- Change 30 to 50% whenever ammonia passes 0.5 mg/L\n- Run a small filter or airstone for circulation\n- Remove melting leaves\n\nTea-coloured water is normal. Activated carbon clears it if you mind the look. Small gas bubbles rising from the bed are normal too. A strong rotten-egg smell means the bed is short of oxygen. Poke it gently with a thin stick in a few places and change water."
+      },
+      {
+        "heading": "Running it long term",
+        "body": "Light: Walstad runs long days of about 14 hours with a dimmer break of 2 to 4 hours from noon. In a new tank, 6 to 8 hours is safer until plants are growing well. If algae appears, raise the lamp, add floating plants and wipe the glass.\n\nFilter: a small one is a good idea for movement and oxygen, even though the plants handle most of the ammonia. An unfiltered tank has little reserve if a fish dies or the plants stall.\n\nWater: many keepers change 20 to 30% every two to four weeks once the tank is stable. Test nitrate and hardness before deciding to do less.\n\nFish: a few small species. Oxygen demand rises steeply with body size, so ten small tetras are a much lighter load than ten platies.\n\nThe soil feeds plants for several years. When growth fades, add root tabs rather than digging the bed up."
+      }
+    ],
+    "related": [
+      "low-tech-planted-tank",
+      "substrate-choices-and-depth",
+      "planting-day",
+      "photoperiod-and-timers"
+    ],
+    "sources": [
+      {
+        "title": "Diana Walstad: Small planted tanks for pet shrimp (2023, PDF)",
+        "url": "https://dianawalstad.com/wp-content/uploads/2023/05/shrimprcs2023.pdf"
+      },
+      {
+        "title": "Aquarium Science: Walstad aquarium",
+        "url": "https://aquariumscience.org/index.php/15-8-walstad-aquarium"
+      },
+      {
+        "title": "Aquarium Co-Op: Walstad method",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/walstad-method"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hardscape-safety-tests",
+    "title": "Testing rock and wood before it goes in the tank",
+    "category": "ethics-safety",
+    "summary": "Simple checks for lime, metals, oil, rot and stability, with an honest view of what the vinegar test can and cannot tell you.",
+    "tags": [
+      "rocks",
+      "driftwood",
+      "vinegar test",
+      "hardscape",
+      "collected rock",
+      "ph"
+    ],
+    "questions": [
+      "how do I test if a rock is safe for my aquarium",
+      "does the vinegar test work",
+      "can I use rocks from outside in my fish tank",
+      "should I boil rocks for an aquarium",
+      "what wood is safe for a fish tank"
+    ],
+    "keyFacts": [
+      {
+        "label": "Most reliable home test",
+        "value": "Soak for 1 to 2 weeks beside a control bucket"
+      },
+      {
+        "label": "Fizz with acid",
+        "value": "Contains carbonate, will raise KH and pH"
+      },
+      {
+        "label": "Do not boil",
+        "value": "Whole rocks, because trapped water can split them"
+      },
+      {
+        "label": "Avoid",
+        "value": "Rock with metallic veins, green or blue copper minerals, crumbly or oily stone"
+      },
+      {
+        "label": "Wood to avoid",
+        "value": "Fresh, resinous or aromatic wood such as pine, yew and cedar"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Look, scratch and scrub",
+        "body": "Begin with your eyes and a stiff brush. No kit is needed.\n\n- Scrub the stone hard under water. If it powders, flakes or crumbles, leave it out.\n- Look for metallic glitter, rust stains, and bright green or blue patches. Malachite and azurite are copper minerals and are the ones to refuse outright. Pyrite can acidify water.\n- Drip water on it. If the water beads up, the stone may have been oiled for display. Wash it with detergent, rinse for a long time and test again, or return it.\n- Feel for sharp edges where fish will squeeze through, and file them down.\n- Ask where it came from. Refuse rock from mine spoil, roadsides, farm ditches or a lifeless stream.\n\nGranite, basalt, lava rock, quartz, slate and dragon stone are normally inert. Limestone, marble, tufa, coral rock and most Seiryu-type stone contain carbonate."
+      },
+      {
+        "heading": "The acid test and its limits",
+        "body": "Acid makes calcium carbonate fizz and give off CO2. That tells you whether a rock will harden the water. It does not tell you whether the rock is safe, because it says nothing about metals, oils or pesticides.\n\nVinegar is weak. A drop on limestone may show almost nothing, and air leaving a porous dry stone can look like a fizz. To get more from it, scratch the surface to expose fresh stone, wet it first, then put a small chip into a glass of vinegar and watch closely with a torch for five minutes. A steady stream of tiny bubbles means carbonate.\n\nHydrochloric acid gives a clear answer and is hazardous. Use it only outdoors, with gloves and goggles, a few drops at a time, never near bleach, and rinse the rock thoroughly afterwards. For most people the soak test below is a better use of effort."
+      },
+      {
+        "heading": "The soak test",
+        "body": "This is the test that shows what happens in your own water.\n\n- Take two clean buckets that have never held detergent. Fill both with the same tap water, or with RO water for a stricter test.\n- Put the rock or ornament in one. Leave the other empty as a control.\n- Run an airstone in each if you can.\n- Measure pH, GH and KH on day 1, day 7 and day 14.\n\nCompare the two buckets, not just the first and last readings, since tap water changes on its own as it stands. If the rock bucket gains less than about 1 degree of GH and KH in two weeks, the stone is close to inert. If it gains more, keep it for hard-water fish.\n\nCheck for smell, colour, an oily film and slime as well. Any of these is a reason to reject the piece. A bucket exaggerates the effect, because there is a lot of rock for a small amount of water."
+      },
+      {
+        "heading": "Wood",
+        "body": "Bought bogwood, mopani, Manzanita, red moor and spider wood have a good record in aquariums. Collected wood is acceptable if it is a hardwood such as oak, beech, apple or pear, fully dead and dry, with no bark, no green core and no bend left in it. Avoid pine, yew, cedar and other resinous or strongly scented wood, along with anything painted, pressure treated or taken from salt water. Grapevine sold for reptiles rots quickly.\n\n- Brush off dirt and loose bark.\n- Pour boiling water over it, or boil pieces that fit a pan. Wood is safe to boil.\n- Soak it for one to several weeks, changing the water, until it sinks and the water stays fairly clear. Dense mopani may sink at once.\n- Tie or screw stubborn pieces to slate.\n\nWhite fluff on new wood is a harmless fungus and bacteria film. Brush it off or let shrimp and snails eat it. It ends in a few weeks. Brown water is tannin, which lowers pH slightly in soft water."
+      },
+      {
+        "heading": "Cleaning and making it stable",
+        "body": "Do not boil or bake whole rocks. Layered and river-worn stones can hold water that turns to steam and splits them. Scrub them, pour hot water over the outside, and if they came from a pond or another tank soak them for a day in one part plain bleach to twenty parts water. Rinse, then stand them in water with a double dose of dechlorinator until there is no smell. Do not bleach very porous rock or wood unless you can soak it for weeks afterwards.\n\nStability protects fish and glass.\n- Set heavy stones on the bottom before the substrate goes in, on a thin plastic grid or foam pad if the base is uneven. Diggers cannot undermine them.\n- Give each stone three points of contact and push it from every side. It should not rock.\n- Fix tall piles with aquarium-safe silicone, epoxy or cyanoacrylate gel.\n- Leave a hand's width between rock and glass for cleaning."
+      }
+    ],
+    "related": [
+      "decorating-with-antiques-marble-and-wood",
+      "substrate-choices-and-depth",
+      "african-cichlid-tanks",
+      "blackwater-tanks"
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Science: Rocks",
+        "url": "https://aquariumscience.org/index.php/14-3-rocks"
+      },
+      {
+        "title": "Practical Fishkeeping: What you need to know about tank decoration",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-tank-decoration/"
+      },
+      {
+        "title": "Hunker: How to clean river rocks",
+        "url": "https://www.hunker.com/12254278/how-to-clean-river-rocks"
+      },
+      {
+        "title": "Bulk Reef Supply: Aquarium glue guide",
+        "url": "https://fresh.bulkreefsupply.com/content/post/aquarium-glue-guide"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "aquascaping-styles",
+    "title": "Aquascaping styles compared",
+    "category": "aquascaping",
+    "summary": "Nature, iwagumi, Dutch, biotope, jungle and wabi-kusa: what defines each one, what it needs, and which are kind to beginners.",
+    "tags": [
+      "nature aquarium",
+      "iwagumi",
+      "dutch",
+      "biotope",
+      "jungle",
+      "wabi-kusa"
+    ],
+    "questions": [
+      "what are the different aquascaping styles",
+      "which aquascape style is easiest for beginners",
+      "what is an iwagumi aquascape",
+      "what is the difference between dutch and nature aquascaping",
+      "what counts as a biotope aquarium",
+      "what is a wabi kusa"
+    ],
+    "keyFacts": [
+      {
+        "label": "Easiest",
+        "value": "Jungle, then a simple nature layout"
+      },
+      {
+        "label": "Hardest to keep algae free at first",
+        "value": "Iwagumi"
+      },
+      {
+        "label": "Most trimming",
+        "value": "Dutch"
+      },
+      {
+        "label": "Dutch species limit",
+        "value": "About one species per 10 cm of tank length"
+      },
+      {
+        "label": "Iwagumi stones",
+        "value": "One rock type, an odd number, three core stones"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Nature aquarium",
+        "body": "Developed in Japan by Takashi Amano and widely known from the 1990s, this style borrows from landscapes: a wooded hillside, a valley, a fallen tree. Wood or rock forms the frame, and plants soften it. The look is asymmetric and slightly wild, although every part is placed with care.\n\n- Hardscape: branching wood, one kind of rock, a clear main point\n- Plants: moss and ferns on the wood, fine stems behind, a low carpet or sand in front\n- Technique: usually aquasoil, medium to high light and CO2, but a low-tech version with Anubias, Java fern, Cryptocoryne and moss works very well\n- Fish: one or two small schooling species that look in scale\n\nIt is the most flexible style and a good choice if you like both wood and plants. The common mistake is too many plant species. Four to seven is plenty in a tank under 100 litres. Expect to trim the background every two to three weeks."
+      },
+      {
+        "heading": "Iwagumi",
+        "body": "An iwagumi is a composition of stones. The basic form, sanzon iwagumi, has three core rocks: the oyaishi, which is the main stone and sets the direction of the whole layout, the fukuishi, which supports it, and the soeishi, the third. Smaller stones fill in around them. Use one rock type, keep to an odd number, and lean the stones as if a current had shaped them.\n\nThe planting is sparse, often a single carpet such as Eleocharis or Monte Carlo with a little hairgrass behind.\n\nIt looks simple and is not. Carpets need strong light and CO2, and there is little plant mass early on to compete with algae. Help it along with dense planting on the first day, temporary floating plants, short light hours and frequent water changes. Choose a single school of small, calm fish. Good stones in balance matter more here than in any other style."
+      },
+      {
+        "heading": "Dutch",
+        "body": "The Dutch style began in the Netherlands in the 1930s and is about plants, arranged like a formal border. Stone and wood are used sparingly or left out. Groups differ sharply in leaf shape, colour and height, and each group has a clean edge.\n\nGuidance adapted for beginners by the Aquatic Gardeners Association includes:\n- About one species per 10 cm of tank length, so nine in a 90 cm tank\n- A finger's width or more of open space between groups\n- No more than about a quarter of the species in red or orange\n- Each species in one place only\n- At least one plant with really large leaves\n- A row of low plants that narrows as it goes back, called a street, that leads the eye toward the back\n- A focal plant about a third of the way across\n\nIt needs strong light, CO2, steady feeding and weekly trimming. Fish are kept in proper schools of at least 12. Choose it if you enjoy growing plants for their own sake."
+      },
+      {
+        "heading": "Biotope",
+        "body": "A biotope tank copies one real place, for example a leaf-littered forest stream in Borneo or the sand and rock zone of Lake Malawi. Fish, plants, rock, wood, substrate, water chemistry and even light should match that place. Contests judge accuracy ahead of beauty and ask for documented sources.\n\nIt is a satisfying route into a species' natural history, and the fish often behave better because the water and the cover suit them. It can also be cheap, since many habitats contain sand, branches and leaves with no plants at all.\n\n- Choose the location first, then the fish that live there together\n- Look for underwater photographs, collection data and field reports\n- Match pH, hardness, temperature and flow within limits you can hold\n- Do not collect material from protected areas\n\nMost home tanks are better called biotope-style: the right region and conditions, without claiming a perfect copy. That is a perfectly good aim."
+      },
+      {
+        "heading": "Jungle",
+        "body": "A jungle tank is dense, shaded and a little untidy. Large leaves reach the surface, stems tangle, and wood disappears under moss and fern. It is the kindest style for beginners, because plants are allowed to do what they do anyway.\n\nGood plants include Amazon swords, giant Vallisneria, Crinum, Aponogeton, large Cryptocoryne, Java fern, Bolbitis, Anubias on wood, and Amazon frogbit above. Place the biggest plants slightly off centre and let the smaller ones fill the gaps.\n\n- Light: low to medium, helped by floating plants\n- CO2: optional\n- Substrate: rich, or gravel with root tabs, because swords and Cryptocoryne feed heavily\n- Upkeep: remove old outer leaves, thin the surface plants, and pull out runners once a month\n\nShy fish such as dwarf cichlids, gouramis, pencilfish and small catfish show themselves more in this cover. Watch oxygen at night in very dense tanks and keep some surface movement."
+      },
+      {
+        "heading": "Wabi-kusa",
+        "body": "A wabi-kusa is a ball or puck of soil planted with aquatic plants, grown out of the water. Amano's company popularised it as a ready-made clump for filling a layout, and people soon began displaying the balls on their own in a glass bowl.\n\nTo make one, press damp aquasoil into a fist-sized ball, wrap it in fine mesh or moss, and push in short stems of Hygrophila, Ludwigia, Rotala, Hydrocotyle or similar. Stand it in a bowl with a little water at the base.\n\n- Mist it once or twice a day with soft water for the first weeks, or cover it loosely to keep the air humid\n- Give it bright, indirect daylight or a desk lamp for 8 to 10 hours\n- Trim the tallest stems so the slower plants are not shaded\n- Replace the water weekly\n\nThere is no filter or CO2 to manage. It has no room for fish, so keep it as a plant display."
+      }
+    ],
+    "related": [
+      "composition-and-focal-points",
+      "high-tech-planted-tank",
+      "low-tech-planted-tank",
+      "blackwater-tanks",
+      "african-cichlid-tanks"
+    ],
+    "sources": [
+      {
+        "title": "ADA Aqua Journal: Layout composition, Iwagumi",
+        "url": "https://www.adana.co.jp/en/aquajournal/suikeiwords01"
+      },
+      {
+        "title": "Aquasabi wiki: Iwagumi",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_aquascaping_iwagumi"
+      },
+      {
+        "title": "Aquatic Gardeners Association: Some rules for Dutch style aquascaping (PDF)",
+        "url": "https://www.aquatic-gardeners.org/Articles/Vin-Dutch/DutchGuide_2021_100121.pdf"
+      },
+      {
+        "title": "AGA Aquascaping Contest: Rules and guidelines",
+        "url": "https://showcase.aquatic-gardeners.org/guidelines.html"
+      },
+      {
+        "title": "Biotope Aquarium: Evaluation criteria",
+        "url": "https://biotope-aquarium.info/info/evaluation-criteria-of-biotope-aquaria/"
+      },
+      {
+        "title": "Practical Fishkeeping: How to set up an underwater jungle",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-set-up-an-underwater-jungle-aquarium"
+      },
+      {
+        "title": "TFH Magazine: Wabi-kusa",
+        "url": "https://www.tfhmagazine.com/articles/freshwater/wabi-kusa-wonderful-bunches-of-water-weeds"
+      },
+      {
+        "title": "ADA Aqua Journal: Wabi-Kusa",
+        "url": "https://www.adana.co.jp/en/aquajournal/ada-plants-wabi-kusa/"
+      },
+      {
+        "title": "Wikipedia: Aquascaping",
+        "url": "https://en.wikipedia.org/wiki/Aquascaping"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "composition-and-focal-points",
+    "title": "Composition: focal points, balance and depth",
+    "category": "aquascaping",
+    "summary": "Where to put the main stone or branch, how to use empty space, and simple tricks that make a tank look deeper than it is.",
+    "tags": [
+      "composition",
+      "golden ratio",
+      "focal point",
+      "rule of thirds",
+      "depth",
+      "layout"
+    ],
+    "questions": [
+      "where should I put the main rock in my aquascape",
+      "how do I make my aquarium look bigger",
+      "what is the golden ratio in aquascaping",
+      "how do I arrange rocks and driftwood in a fish tank",
+      "why does my aquascape look flat"
+    ],
+    "keyFacts": [
+      {
+        "label": "Golden ratio split",
+        "value": "About 38% from one end, 62% from the other"
+      },
+      {
+        "label": "Focal point in a 60 cm tank",
+        "value": "About 23 cm from one end"
+      },
+      {
+        "label": "Focal point in a 90 cm tank",
+        "value": "About 34 cm from one end"
+      },
+      {
+        "label": "Focal point in a 120 cm tank",
+        "value": "About 46 cm from one end"
+      },
+      {
+        "label": "Open space",
+        "value": "Around a third of the view"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Choose one main point",
+        "body": "A layout reads well when the eye knows where to land first. Pick one feature to be the strongest: the tallest stone, the thickest branch, a red plant or a gap that leads into the distance. Everything else should support it.\n\nSet it off centre. The golden ratio divides a length into roughly 38 and 62%. The rule of thirds is a simpler version at 33 and 67%, and the difference is too small to worry about.\n\n- 60 cm tank: about 23 cm from one end\n- 90 cm tank: about 34 cm\n- 120 cm tank: about 46 cm\n\nDo the same with height. The top of the main feature looks right at about 60 to 70% of the water height, not halfway up and not touching the surface, unless the wood is meant to break through. Put tape on the front glass to mark these lines while you work, then peel it off."
+      },
+      {
+        "heading": "Three basic shapes",
+        "body": "Most good layouts follow one of three outlines.\n\n- Triangle: high at one end and sloping down to the other. It suits small tanks and tanks seen from one side, and it is the easiest to get right.\n- Concave, or valley: high at both ends with an open dip between. Make one side clearly larger and place the low point off centre. It gives the best sense of distance.\n- Convex, or island: high in the middle with open space around it. Move it off centre. It suits tanks viewed from several sides and leaves swimming room at the ends.\n\nDecide on the outline before you buy hardscape, and sketch it at the scale of the tank. If the drawing would look the same in a mirror, change something. Perfect symmetry looks stiff, and two equal masses compete with each other for attention."
+      },
+      {
+        "heading": "Empty space is part of the design",
+        "body": "Leave roughly a third of the view open. An area of bare sand, a low lawn or clear water lets the planted parts stand out, and fish need the room to swim. Beginners almost always fill it in later and regret it.\n\nA path or a stream of sand running from front to back is a strong device. Make it wide at the front and narrow at the back, let it curve, and let it disappear behind a stone. Hold the edges with small stones so soil does not creep into the sand.\n\nKeep the number of materials low. One type of rock, one type of wood and one or two substrates is enough. Using several unrelated stones looks like a collection. If two pieces are different kinds of rock, take one out. The tank will look calmer straight away."
+      },
+      {
+        "heading": "Creating depth",
+        "body": "A tank is only 30 to 50 cm from front to back. These tricks stretch it.\n\n- Slope the substrate from about 4 cm in front to 10 cm or more behind.\n- Put large stones and leaves toward the front or middle and smaller ones behind.\n- Use fine-leaved plants at the back and broader leaves nearer the glass.\n- Overlap objects, so that one partly hides another.\n- Keep the back corners lighter in colour. Very dark plants there draw the corners in.\n- Leave a gap where the background shows through.\n- Choose small fish that stay in a group. A few large fish make the scene shrink.\n\nView the layout from where you normally sit, at that height, not from above. Take a photograph and look at it in black and white. Weak contrast and clumsy gaps show up at once on a small screen."
+      },
+      {
+        "heading": "Working method",
+        "body": "- Build the hardscape dry, in a cardboard box cut to the size of the tank base, or in the empty tank.\n- Start with the largest piece and set it firmly before adding others. Bury stones by a fifth to a third so they look as if they belong.\n- Point the grain and lines of the rocks the same way. Point branches outward and upward from one origin.\n- Take a photo after each change. Leave it overnight and look again in the morning.\n- Check practical limits: a hand's width to the glass for cleaning, hidden inlet and heater, caves with two exits, and nothing that can fall.\n\nPlan for growth as well. Stems double in height in weeks, and moss thickens. Plants that look sparse on the first day will cover the stones in three months, so use hardscape a little larger than feels right."
+      }
+    ],
+    "related": [
+      "aquascaping-styles",
+      "aquarium-backgrounds",
+      "hardscape-safety-tests",
+      "substrate-choices-and-depth"
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Aquascaping with the golden ratio",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_aquascaping_aquascaping-with-the-golden-ratio"
+      },
+      {
+        "title": "The Green Machine: Rules of composition",
+        "url": "https://thegreenmachineonline.com/blog/aquatic-layout-guide-rules-composition-the-golden-ratio-creating-perspectiv/"
+      },
+      {
+        "title": "Buceplant: Three composition guides",
+        "url": "https://buceplant.com/blogs/aquascaping-guides-and-tips/3-composition-guides-for-creating-a-beautiful-aquascape"
+      },
+      {
+        "title": "Aquatic Gardeners Association: Some rules for Dutch style aquascaping (PDF)",
+        "url": "https://www.aquatic-gardeners.org/Articles/Vin-Dutch/DutchGuide_2021_100121.pdf"
+      },
+      {
+        "title": "ADA Aqua Journal: Layout composition, Iwagumi",
+        "url": "https://www.adana.co.jp/en/aquajournal/suikeiwords01"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "decorating-with-antiques-marble-and-wood",
+    "title": "Decorating with antiques, marble, wood and found objects",
+    "category": "aquascaping",
+    "summary": "What is safe under water, what belongs only outside the glass, and how to get an antique or marble look without poisoning the tank.",
+    "tags": [
+      "antique",
+      "marble",
+      "wood",
+      "metal",
+      "ceramic",
+      "ornaments",
+      "found objects"
+    ],
+    "questions": [
+      "can I put antiques in my fish tank",
+      "is marble safe in an aquarium",
+      "can I put metal in a freshwater aquarium",
+      "are ceramic ornaments safe for fish",
+      "can I use old bottles or glass in my tank",
+      "can I use an antique dresser as an aquarium stand"
+    ],
+    "keyFacts": [
+      {
+        "label": "Never submerge",
+        "value": "Copper, brass, bronze, lead, pewter, zinc or galvanised metal"
+      },
+      {
+        "label": "Marble",
+        "value": "Pure carbonate: raises KH, GH and pH"
+      },
+      {
+        "label": "Old glazed or painted ceramic",
+        "value": "Assume it contains lead"
+      },
+      {
+        "label": "Usually safe",
+        "value": "Plain glass, unglazed terracotta, slate, granite, aquarium resin"
+      },
+      {
+        "label": "Furniture as a stand",
+        "value": "Only if built for about 1.5 kg per litre of tank"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Decide: inside the water or outside it",
+        "body": "Most antique objects belong outside the glass. Water dissolves and corrodes things that are harmless on a shelf, and fish live in the result all day. Shrimp and snails are far more sensitive still. Diana Walstad notes that zinc at 0.8 mg/L in her well water is enough to kill shrimp.\n\nThe good news is that a tank sits in a room, and the room does much of the work. A carved frame around the front, an old mirror behind it, brass lamps on either side, a marble-topped stand with a proper steel frame underneath, or dark panelled wood behind an open-topped tank all give the mood with no risk to the animals.\n\nInside the tank, use materials from the safe list and let shape and weathering carry the look. A resin casting of a carved stone does the job of the original. Keep real antiques at least a splash away, since hard water stains brass, marble and wood polish."
+      },
+      {
+        "heading": "Metals",
+        "body": "Do not submerge copper, brass, bronze, lead, pewter, zinc, galvanised steel, tin plate, silver plate or gilded objects. Coins are out as well. The Merck Veterinary Manual lists dissolved copper above 0.2 mg/L as a hazard for fish, and links zinc poisoning to coins and to acidic water in contact with stainless steel. Invertebrates suffer at much lower levels.\n\nSoft, acidic water makes everything worse. It dissolves metal faster, and low alkalinity makes dissolved copper more toxic. A brass object that seemed harmless in hard water can kill in a blackwater tank.\n\n- Marine grade 316 stainless screws are widely used in small amounts, in neutral or hard water\n- Iron rusts and stains. It is less poisonous than copper but ugly.\n- Titanium is inert\n\nIf metal has already been in the tank, take it out, change half the water, run fresh activated carbon and use a copper test."
+      },
+      {
+        "heading": "Marble, limestone and plaster",
+        "body": "Marble is calcium carbonate, the same mineral as limestone. In water it slowly dissolves and raises hardness and pH. That stops by itself in ordinary hard water, with pH settling around 7.6 to 8. Soft, acidic or CO2-injected water dissolves it faster and for longer.\n\n- Good match: rift lake cichlids, livebearers, goldfish, many snails\n- Poor match: discus, wild tetras, Caridina shrimp, blackwater and aquasoil tanks\n\nPolished marble loses its shine under water in months and turns matt. Old marble may carry wax, oil or a resin filler, so scrub it and give it a two-week soak test. Tiles are often sealed or backed with mesh and adhesive, so avoid them.\n\nPlaster, alabaster and gypsum dissolve quickly and push up hardness, so never submerge them. For a marble look in soft water, use white quartz, pale granite or a resin piece made for aquariums."
+      },
+      {
+        "heading": "Ceramic, glass, shells and resin",
+        "body": "- Unglazed terracotta: safe if plain and unpainted. It makes good caves. Avoid pots with metallic or antiqued finishes.\n- Glazed ceramic: modern pieces sold for aquariums or food are the only sensible choice. Public health guidance treats antique tableware, bright decoration laid over the glaze, and chalky or worn glaze as likely lead sources, and nobody can tell by eye.\n- Glass: clear bottles and jars are inert. Remove labels, wire and corks, file sharp rims, and fill them with sand so they stay put. Leave out lead crystal, painted glass and anything that held chemicals. Make sure no fish can swim in and get stuck.\n- Shells and coral: calcium carbonate, so treat them like marble. They can trap small fish.\n- Resin: buy pieces made for aquariums. Reject any that smell, flake or show bare metal.\n\nPaint, varnish, air-drying clay, polish and glue of unknown origin all stay outside."
+      },
+      {
+        "heading": "Wood and furniture",
+        "body": "Carved panels, picture frames, old beams and boat timber may have been treated with oil, wax, stain, lead paint or preservative that no soaking will remove. Keep them out of the water. Inside, use bogwood, Manzanita, mopani or spider wood. A weathered root gives an aged look honestly.\n\nAn antique sideboard or dresser is a tempting stand. Think again. A 120 litre tank with sand and rock weighs roughly 170 kg, and furniture joints were made for linen and plates. The top can sag, which twists the glass, and spilled water swells veneer. If you love the piece, have a joiner fit an internal steel or timber frame that carries the load straight to the floor, with a sealed, flat top under the tank. Tank makers may refuse a warranty claim if the stand was not designed for an aquarium."
+      },
+      {
+        "heading": "Checking a doubtful object",
+        "body": "Ask three questions. What is it made of all the way through? What has been put on its surface? What did it hold or touch before?\n\nIf you cannot answer all three, it stays dry. If you can, and nothing on the lists above rules it out:\n- Scrub it with hot water and no soap\n- Soak it for two weeks next to a control bucket, and compare pH, GH and KH\n- Use a copper test on the soak water. An ordinary aquarium kit will not find lead or zinc.\n- Look for flaking, colour in the water, an oily film or smell\n\nA clean result covers only what you tested. When it goes into the tank, start with one object, watch snails and shrimp first because they react soonest, and take it out if they climb the glass, stop feeding or die. Never use live animals as the first test."
+      }
+    ],
+    "related": [
+      "hardscape-safety-tests",
+      "floor-load-and-stand-levelling",
+      "composition-and-focal-points",
+      "african-cichlid-tanks"
+    ],
+    "sources": [
+      {
+        "title": "California Department of Public Health: Lead in tableware",
+        "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/CLPPB/Pages/Q-A-Lead-in-Tableware.aspx"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common environmental hazards for fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental diseases in aquatic systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "UF/IFAS: Use of copper in freshwater aquaculture and farm ponds",
+        "url": "https://ask.ifas.ufl.edu/publication/FA008"
+      },
+      {
+        "title": "Aquarium Science: Rocks",
+        "url": "https://aquariumscience.org/index.php/14-3-rocks"
+      },
+      {
+        "title": "Practical Fishkeeping: What you need to know about tank decoration",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-you-need-to-know-about-tank-decoration/"
+      },
+      {
+        "title": "Diana Walstad: Small planted tanks for pet shrimp (2023, PDF)",
+        "url": "https://dianawalstad.com/wp-content/uploads/2023/05/shrimprcs2023.pdf"
+      },
+      {
+        "title": "Aqueon: Aquarium dimensions and weights (PDF)",
+        "url": "https://aqueon.com/products/aquariums/-/media/F132B4285FB04BC485B095FCECCF50F0.ashx"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "aquarium-backgrounds",
+    "title": "Backgrounds: film, paint, light and 3D rock",
+    "category": "aquascaping",
+    "summary": "What each background does for the view and the fish, how to fit it cleanly, and the hidden problems with panels inside the tank.",
+    "tags": [
+      "background",
+      "3d background",
+      "black background",
+      "vinyl film",
+      "paint",
+      "frosted"
+    ],
+    "questions": [
+      "what colour background is best for an aquarium",
+      "how do I put a background on my fish tank",
+      "are 3D aquarium backgrounds worth it",
+      "can I paint the back of my aquarium",
+      "can fish get stuck behind a background"
+    ],
+    "keyFacts": [
+      {
+        "label": "Best all-round choice",
+        "value": "Plain matt black on the outside"
+      },
+      {
+        "label": "Cheapest to reverse",
+        "value": "Vinyl or static film"
+      },
+      {
+        "label": "Paint",
+        "value": "Outside of the glass only"
+      },
+      {
+        "label": "Volume lost to a 5 cm panel, 120 x 50 cm",
+        "value": "About 30 litres"
+      },
+      {
+        "label": "Fitting an inside panel",
+        "value": "In a dry, empty tank, before anything else"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why bother",
+        "body": "A bare back pane shows cables, wallpaper and reflections, and light coming through it can make fish nervous. A plain background hides the equipment, deepens the colours and gives fish a sense of cover on one side. Many species show stronger colour against a dark background, because they adjust their own shade to match what surrounds them.\n\n- Black: makes green and red stand out and hides hoses, heaters and algae. It suits nearly every tank.\n- Dark blue: suggests open water, and suits rift lake tanks.\n- Frosted white, lit from behind: a bright, misty effect that suits nature and iwagumi layouts. It shows every speck of algae.\n- Clear, on a plain wall: works for open, modern layouts.\n- Printed scenes: tend to look flat, and the perspective is wrong from most angles.\n\nIf you cannot decide, tape black card behind the tank for a week."
+      },
+      {
+        "heading": "Fitting film or card outside",
+        "body": "Film goes on the outside of the back glass. It is cheap and can be changed.\n\n- Do it before the tank is filled and pushed against the wall.\n- Clean the glass with alcohol or glass cleaner. A single grain of grit makes a bubble.\n- Cut the film 2 cm too large on every side.\n- Spray the glass with water and one drop of washing-up liquid, lay the film on and slide it into place.\n- Push the water out from the centre with a plastic card wrapped in cloth.\n- Trim the edges with a sharp blade when it has dried.\n\nLoose film leaves an air gap that shows as silvery patches. A thin layer of water, glycerine or a background adhesive removes the gap and makes the colour richer. On a tank that is already full, use rigid black acrylic, foam board or card cut to size and slid down behind it. Keep water and soap outside the tank at all times."
+      },
+      {
+        "heading": "Painting the back",
+        "body": "Paint gives the cleanest finish and never bubbles. It is close to permanent, though a razor blade takes most paints off glass.\n\n- Paint the outside only. Never paint an inside surface.\n- Mask the edges, the silicone seams and any drilled holes.\n- Clean the glass twice so that no grease is left.\n- Roll on thin coats of matt acrylic or latex paint and let each one dry fully. Thick or damp coats peel.\n- Look at it from the front with a lamp behind, and add a coat if light shows through. Three or four coats is normal.\n\nWork in fresh air and let the smell go completely before bringing the tank indoors. Do not use spray paint near a running tank. Acrylic tanks scratch and can craze with solvents, so use water-based paint on them and test a corner first. Leave a small area clear if you want to see into a hang-on-back filter or check the water level behind."
+      },
+      {
+        "heading": "3D panels inside the tank",
+        "body": "A moulded rock or root wall gives real depth and can hide the filter inlet and heater. It costs far more than film and has practical drawbacks.\n\n- It takes up water. A panel averaging 5 cm thick in a tank 120 cm long and 50 cm high removes about 30 litres, so stock for the smaller volume.\n- Water behind it goes stale unless you move it. Leave slots top and bottom, and run a small pump or place the filter inlet there. JBL suggests a small pump for this purpose.\n- Fish and shrimp find gaps and get trapped. Seal every edge with silicone, or cover openings with mesh finer than your smallest fish.\n- Foam floats hard. It must be glued across its whole area.\n\nFit it in a dry, empty tank, use plain aquarium-safe silicone with no mould inhibitor, let it cure for at least 48 hours or as long as the maker says, then fill, soak for a day and empty once before use."
+      },
+      {
+        "heading": "Living and simple alternatives",
+        "body": "Plants make the best background of all once they are grown. Vallisneria, Cyperus, tall Cryptocoryne or a row of stems in front of plain black gives depth that a panel cannot match.\n\nA moss wall is another option. Sandwich a thin layer of moss between two sheets of plastic mesh and fix it to the glass with suction cups. It needs moderate light and a trim every month, or the inner layer dies and falls off. Slate or thin stone set upright also works, but only when each piece is bonded to the glass or to a heavy base. Loose slabs fall.\n\nWhatever you choose, keep 5 to 10 cm between the tank and the wall for hoses, cables, drip loops and air. Check behind the tank twice a year for limescale, damp and mould on the wall. A film background also hides slow leaks, so run a finger along the bottom seam while you are there."
+      }
+    ],
+    "related": [
+      "composition-and-focal-points",
+      "decorating-with-antiques-marble-and-wood",
+      "african-cichlid-tanks",
+      "aquascaping-styles"
+    ],
+    "sources": [
+      {
+        "title": "JBL: Aquarium backgrounds",
+        "url": "https://www.jbl.de/en/areas/section/60/background"
+      },
+      {
+        "title": "Reef Builders: Basics of aquarium backgrounds",
+        "url": "https://reefbuilders.com/2013/11/15/basics-marine-aquarium-backgrounds"
+      },
+      {
+        "title": "Universal Rocks: Installing flexible backgrounds",
+        "url": "https://universalrocks.com/faqs/installing-flexible-backgrounds"
+      },
+      {
+        "title": "Aqua-Fish: Guide to aquarium backgrounds",
+        "url": "https://en.aqua-fish.net/articles/aquarium-backgrounds-guide"
+      },
+      {
+        "title": "Aquatic Gardeners Association: Some rules for Dutch style aquascaping (PDF)",
+        "url": "https://www.aquatic-gardeners.org/Articles/Vin-Dutch/DutchGuide_2021_100121.pdf"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "nano-tanks",
+    "title": "Nano tanks: keeping small volumes stable",
+    "category": "special-tanks",
+    "summary": "What can live well in 10 to 45 litres, why small tanks are harder than they look, and the habits that keep them steady.",
+    "tags": [
+      "nano",
+      "small tank",
+      "shrimp",
+      "betta",
+      "stability",
+      "desktop"
+    ],
+    "questions": [
+      "what fish can live in a 20 litre tank",
+      "are small aquariums harder to keep",
+      "how often should I change water in a nano tank",
+      "is a 5 gallon tank big enough for a betta",
+      "do nano tanks need a heater and filter"
+    ],
+    "keyFacts": [
+      {
+        "label": "Smallest tank for schooling fish",
+        "value": "About 45 litres, 45 cm long"
+      },
+      {
+        "label": "Single betta",
+        "value": "20 litres or more, heated and filtered"
+      },
+      {
+        "label": "Dwarf shrimp colony",
+        "value": "10 litres possible, 20 litres much easier"
+      },
+      {
+        "label": "Water change",
+        "value": "20 to 30% every week"
+      },
+      {
+        "label": "Losing 1 litre to evaporation",
+        "value": "2.5% of a 40 litre tank, 10% of a 10 litre tank"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why small is harder",
+        "body": "Everything happens faster in a small volume. The same uneaten pellet that a 200 litre tank absorbs without notice can cause an ammonia reading in 10 litres. A heater fault, a warm afternoon or a missed week has a larger effect as well.\n\n- Temperature follows the room within hours.\n- Evaporation concentrates minerals. One litre lost from a 10 litre tank is a tenth of the water.\n- Dosing errors multiply. A 1 ml slip means little in 200 litres and a great deal in 10.\n- There is less filter media, less plant mass and less room for fish to get away from each other.\n\nThe RSPCA advises a tank larger than 45 x 30 x 30 cm, about 40 litres, as a minimum for fish. If you have space for 60 litres, buy that. It costs little more and is far easier to look after. Nano tanks are excellent for shrimp, snails and plants, and for keepers who already have the weekly habit."
+      },
+      {
+        "heading": "What suits which size",
+        "body": "- Under 10 litres: plants, snails or a wabi-kusa only. No fish.\n- 10 to 19 litres: a small colony of Neocaridina shrimp, one or two small snails. No fish.\n- 20 to 44 litres: one betta with snails, or a shrimp colony of 10 to 20 to start. Do not combine a betta with shrimp you would mind losing.\n- 45 to 54 litres, at least 45 cm long: one group of 10 or more tiny fish such as chilli rasboras, plus shrimp. Check the needs of the exact species first.\n- 54 to 75 litres, 60 cm long: 10 to 12 small tetras or rasboras with a group of six pygmy corydoras.\n\nA 2024 study found that bettas in a furnished 19 litre tank were more active and showed less abnormal behaviour than those in tanks under 6 litres.\n\nNever use a small tank for goldfish, common plecos, angelfish, gouramis larger than dwarf species or anything sold as a baby of a large fish."
+      },
+      {
+        "heading": "Equipment that fits",
+        "body": "- Shape: choose length over height. A 45 cm long, low tank holds more life than a tall cube of the same volume, because surface area lets oxygen in.\n- Filter: a small sponge filter or a hang-on-back turned down low, with a sponge over the inlet to protect shrimp.\n- Heater: 25 W for 10 to 20 litres, 50 W for 40 litres, with a separate thermometer. Very small preset heaters without a thermostat only add a fixed lift, so they overheat the tank in summer.\n- Light: many nano lights are too strong for a shallow tank. Dim them or raise them, and start at 6 hours.\n- Lid: it cuts evaporation, steadies temperature, and stops bettas and shrimp climbing or jumping out.\n\nUse fine gravel or sand of 3 to 4 cm, one piece of wood, one type of rock, and slow plants such as Anubias, Bucephalandra, small Cryptocoryne and moss. They need less trimming in a tight space."
+      },
+      {
+        "heading": "Routine for a small tank",
+        "body": "Short and frequent works best.\n\n- Daily: look at the fish, the thermometer and the water line. Feed only what is eaten in about a minute.\n- Twice a week: top up evaporation with RO or distilled water, since tap water adds more minerals each time.\n- Weekly: change 20 to 30%. Match temperature to within 1 C and dechlorinate before pouring. Add it slowly, through airline or down the glass.\n- Every two to four weeks: squeeze the sponge in old tank water.\n- Test ammonia, nitrite and nitrate weekly for the first three months, then monthly.\n\nFor shrimp, keep changes near 10 to 15% and drip the new water in. Large sudden shifts in hardness can make them moult at the wrong time.\n\nMeasure medicines and fertiliser with a syringe, not a cap. If you will be away, a missed week of food is safer than a neighbour with a full tub."
+      }
+    ],
+    "related": [
+      "choosing-a-filter-and-flow",
+      "heaters-and-wattage",
+      "weekly-and-monthly-maintenance",
+      "low-tech-planted-tank"
+    ],
+    "sources": [
+      {
+        "title": "RSPCA: Choosing an aquarium",
+        "url": "https://rspca.org.uk/adviceandwelfare/pets/fish/environment"
+      },
+      {
+        "title": "Animal Welfare: Life beyond a jar, tank size and furnishings for Betta splendens (2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11704571"
+      },
+      {
+        "title": "RSPCA Australia: How should I care for my Siamese fighting fish?",
+        "url": "https://kb.rspca.org.au/knowledge-base/how-should-i-care-for-my-siamese-fighting-fish/"
+      },
+      {
+        "title": "Practical Fishkeeping: Chilli rasbora care guide",
+        "url": "https://www.practicalfishkeeping.co.uk/features/chilli-rasbora-care-guide-boraras-brigittae/"
+      },
+      {
+        "title": "TFH Magazine: Starting a freshwater nano tank",
+        "url": "https://www.tfhmagazine.com/articles/freshwater/a-big-small-change-starting-a-freshwater-nano-tank-full"
+      },
+      {
+        "title": "Aquasabi wiki: Refilling evaporated water",
+        "url": "https://aquasabi.com/aquascaping-wiki_aquarium_refilling-evaporated-water"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental diseases in aquatic systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "african-cichlid-tanks",
+    "title": "African cichlid tanks: Malawi and Tanganyika setups",
+    "category": "special-tanks",
+    "summary": "Hard, alkaline water, secure rockwork, strong filtration and careful stocking for rift lake cichlids.",
+    "tags": [
+      "african cichlids",
+      "mbuna",
+      "malawi",
+      "tanganyika",
+      "hard water",
+      "rockwork"
+    ],
+    "questions": [
+      "what size tank do I need for African cichlids",
+      "how do I raise pH for African cichlids",
+      "how many mbuna can I keep in a 200 litre tank",
+      "can African cichlids live with community fish",
+      "why are my mbuna killing each other"
+    ],
+    "keyFacts": [
+      {
+        "label": "Tank length for mbuna",
+        "value": "120 cm minimum, 280 litres or more for a mixed group"
+      },
+      {
+        "label": "Temperature",
+        "value": "24 to 27 C"
+      },
+      {
+        "label": "pH, Malawi",
+        "value": "7.8 to 8.6"
+      },
+      {
+        "label": "pH, Tanganyika",
+        "value": "8.0 to 9.0"
+      },
+      {
+        "label": "Carbonate hardness",
+        "value": "Around 8 to 15 dKH for a steady pH"
+      },
+      {
+        "label": "Water change",
+        "value": "30 to 50% every week, nitrate under 20 mg/L"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Choose a lake and a group first",
+        "body": "African cichlid is a loose label. Fish from different habitats should not be mixed at random.\n\n- Mbuna, Lake Malawi: colourful rock grazers, 8 to 14 cm, pushy and always active. They eat algae and other plant matter.\n- Peacocks and haps, Lake Malawi: calmer, more open-water fish, 12 to 25 cm, that eat small animals. They need more swimming space, and mbuna bully them.\n- Tanganyika shell dwellers and small rock species: 4 to 10 cm, suited to 75 to 110 litres in a pair or one colony.\n- Tropheus and Cyphotilapia frontosa: specialist or very large. Not first fish.\n\nDo not add them to a tetra or rasbora community. The water, the food and the temperament all clash. West African river cichlids such as kribensis are different again: they like soft to medium water and fit planted community tanks."
+      },
+      {
+        "heading": "Water: steady and alkaline",
+        "body": "The lakes are alkaline, though less hard than many people expect. Published measurements for Lake Malawi show pH 8.5 to 8.6, about 7 dKH of alkalinity and only 3 to 5 dGH of hardness. Tanganyika is harder, with a higher pH.\n\nCaptive fish do well with pH 7.8 to 8.6, KH of 8 to 15 and GH of 8 to 20. A steady value matters more than hitting a number.\n\nIf your tap water has a KH above about 8, you need no additives. If it is softer:\n- Use aragonite sand or limestone rock as a slow reserve\n- Add a rift lake buffer to new water at each change, measured by KH\n- Avoid driftwood and aquasoil, which pull the pH down\n\nAt high pH, ammonia is far more dangerous. At 25 C about 0.6% of total ammonia is in the toxic form at pH 7, and about 15% at pH 8.5. So cycle fully, and never let the filter stop."
+      },
+      {
+        "heading": "Rockwork and layout",
+        "body": "Mbuna need rocks, and plenty of them. Broken sight lines and more caves than fish keep fighting down to chasing.\n\n- Set the base rocks on the bottom glass, or on a plastic grid, before the sand goes in. These fish dig and will undermine anything resting on sand.\n- Build up to half or two thirds of the height with gaps of different sizes and at least two exits each.\n- Bond unstable pieces with aquarium silicone. Leave space behind for water to pass and for you to catch fish.\n- Use 3 to 5 cm of fine sand. Aragonite or plain pool sand both work.\n- Leave an open strip in front for swimming.\n\nHaps, peacocks and featherfins want the reverse: mostly open sand with a few large rocks. Shell dwellers want 5 cm of fine sand and two or more empty snail shells per fish. Plants are optional. Anubias and Java fern tied to rock, or Vallisneria, last best."
+      },
+      {
+        "heading": "Stocking to spread aggression",
+        "body": "Length counts more than volume. Use a tank 120 cm long as the starting point for mbuna, and prefer 280 litres or more for a mixed group.\n\n- Keep one male with at least three females of each species. Most mbuna cannot be sexed when small, so buy eight or more young and rehome extra males.\n- Choose three or four species in a 280 litre tank, and make them look different. Similar colours and shapes fight and may interbreed.\n- Add the mildest species first and the most aggressive last, or add all of them on one day.\n- Moderate crowding spreads aggression so that no single fish is the target. That means about 15 to 20 adults in 280 litres, or two species and 10 to 12 adults in a 200 litre tank that is 120 cm long. It is only safe with heavy filtration and large weekly changes.\n\nA fish that stays in a top corner with torn fins is being hunted. Move it out the same day. Rearranging the rocks resets territories for a while."
+      },
+      {
+        "heading": "Filtration and feeding",
+        "body": "Plan for a rated flow of about 10 times the tank volume per hour, best split across two filters, with plenty of sponge to catch waste. Change 30 to 50% of the water every week and keep nitrate below 20 mg/L. Strong surface movement keeps oxygen up, which matters in a busy, warm tank.\n\nFeed mbuna a plant-based pellet or flake with spirulina, once or twice a day, as much as they finish in 30 to 60 seconds. Give a day without food each week. Never feed beef heart or mammal meat.\n\nMalawi bloat, a swollen belly with loss of appetite and stringy white droppings, is linked to overfeeding, unsuitable food, stress and poor water. Its exact cause is still argued over. Prevention is modest feeding of the right food and clean water. Peacocks and haps take a richer diet of quality pellets with some frozen shrimp, which is another reason not to mix them with mbuna."
+      }
+    ],
+    "related": [
+      "choosing-a-filter-and-flow",
+      "hardscape-safety-tests",
+      "aquarium-backgrounds",
+      "floor-load-and-stand-levelling"
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: Designing an African Rift Lake cichlid aquarium",
+        "url": "https://aqueon.com/articles/designing-an-african-rift-lake-cichlid-aquarium"
+      },
+      {
+        "title": "Seriously Fish: Pseudotropheus estherae",
+        "url": "https://seriouslyfish.com/species/pseudotropheus-estherae"
+      },
+      {
+        "title": "The Cichlid Fishes of Lake Malawi: Water chemistry",
+        "url": "https://www.malawicichlids.com/mw01011.htm"
+      },
+      {
+        "title": "The Tropical Tank: Setting up a Malawi mbuna tank",
+        "url": "https://www.thetropicaltank.co.uk/mbuna1.htm"
+      },
+      {
+        "title": "Aquatic Community: Mbuna cichlids",
+        "url": "https://www.aquaticcommunity.com/cichlid/mbuna.php"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental diseases in aquatic systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "blackwater-tanks",
+    "title": "Blackwater tanks: tannins, leaves and soft water",
+    "category": "special-tanks",
+    "summary": "How to make soft, tea-coloured water safely, which botanicals to use, and why low pH changes how the filter works.",
+    "tags": [
+      "blackwater",
+      "tannins",
+      "leaf litter",
+      "soft water",
+      "ro water",
+      "botanicals"
+    ],
+    "questions": [
+      "how do I make a blackwater aquarium",
+      "how many Indian almond leaves per litre",
+      "is a low pH safe for my fish",
+      "do tannins lower pH",
+      "which fish like blackwater"
+    ],
+    "keyFacts": [
+      {
+        "label": "Target pH at home",
+        "value": "6.0 to 6.5"
+      },
+      {
+        "label": "Carbonate hardness",
+        "value": "1 to 2 dKH, test weekly"
+      },
+      {
+        "label": "General hardness",
+        "value": "2 to 5 dGH, never zero"
+      },
+      {
+        "label": "Cautious starting dose of leaves",
+        "value": "One medium almond leaf per 20 to 40 litres, then test"
+      },
+      {
+        "label": "Natural blackwater pH",
+        "value": "About 3.0 to 5.5"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What blackwater is",
+        "body": "In parts of the Amazon and Southeast Asia, rain soaks through sand and leaf litter and reaches the river stained like tea. The water holds almost no minerals and plenty of dissolved organic matter, mostly humic substances. Natural pH runs from about 3.0 to 5.5.\n\nThose substances do more than colour the water. In a laboratory study, organic carbon from the Rio Negro protected zebrafish against the salt loss that very acid water normally causes. That is one reason wild fish manage in conditions that would kill others. The study was short and used extracted material, so it does not prove that leaves in an aquarium prevent disease.\n\nAt home you want the soft water, the shade and the leaf litter, with a pH around 6.0 to 6.5. There is no benefit in copying pH 4, and there is a real risk."
+      },
+      {
+        "heading": "Start with soft water",
+        "body": "Tannins colour hard water without making it soft. If your tap water has a KH above 4, leaves will barely move the pH. You need to dilute it first, usually with reverse osmosis (RO) water.\n\nThe sums are simple. Tap water with a KH of 10 mixed one part to four parts RO gives a KH of 2. Mix it in a clean barrel, bring it to temperature and test before use.\n\nDo not run pure RO. Fish need calcium, sodium and other ions, and the Merck Veterinary Manual lists total hardness below 20 mg/L, about 1 dGH, as a hazard. Add a GH remineraliser, or enough tap water, to hold 2 to 5 dGH.\n\nKeep the KH at 1 to 2. With nothing left, the acids made by the filter can drop the pH sharply within days. Avoid limestone, coral, marble and shells, which undo all this work."
+      },
+      {
+        "heading": "Leaves, pods and wood",
+        "body": "Bogwood and leaves do most of the staining. Good choices are Indian almond (catappa), guava, magnolia, oak and beech, collected dry in autumn, away from roads and sprayed ground, or bought for aquariums.\n\n- Rinse the leaves and soak them for a day. Boil seed pods for 15 to 30 minutes so they sink and release less at once.\n- Start with one medium almond leaf for every 20 to 40 litres, wait a week, test pH and KH, then add more.\n- Use alder cones sparingly, starting with one per 20 litres. Too many can kill fish in soft water.\n- Replace leaves as they fall apart, about every three to eight weeks.\n\nYou can also brew leaves in hot water, cool it and add the strained tea at water changes. This gives better control.\n\nA white film on new leaves is normal, and shrimp and small catfish graze on it. Remove carbon from the filter, since it takes the colour out."
+      },
+      {
+        "heading": "The filter at low pH",
+        "body": "Filter bacteria work best in neutral to slightly alkaline water. As the pH falls below about 6 they slow down, and a sudden drop can nearly stop them, although bacteria on surfaces can adapt over months. Ammonia then builds up mostly as ammonium, which is much less toxic.\n\nThis creates a trap. If a large change with alkaline tap water pushes the pH above 7, that ammonium turns into toxic ammonia within minutes.\n\nSo:\n- Cycle the tank at pH 6.5 to 7 before lowering it, since cycling below pH 6 can take many months\n- Move the pH down by no more than about 0.2 a day\n- Keep the stock light and feed little\n- Change 10 to 20% weekly with water prepared to the same pH, KH and temperature\n- Test total ammonia as well as pH every week. If ammonia shows, use small matched changes and never a large one.\n\nFloating plants help by taking up ammonium directly."
+      },
+      {
+        "heading": "Fish, plants and light",
+        "body": "Pick fish that come from this water: cardinal and green neon tetras, pencilfish, hatchetfish, Apistogramma, wild angelfish, chocolate and sparkling gouramis, Boraras rasboras, wild Betta species, kuhli loaches. Tank-bred cardinals and angelfish are used to ordinary tap water, so change conditions gradually. Livebearers, goldfish, rift lake cichlids and most snails do badly, and snail shells dissolve.\n\nLight: keep it dim. The stained water absorbs a lot of it anyway. Floating plants such as frogbit do well, along with Cryptocoryne, Java fern, Anubias and moss close to the surface or on wood. Do not plan a carpet.\n\nA bare design of fine sand, branches and leaf litter is authentic and easy. Aim one or two narrow lights downward so the scene falls off into darkness. Flow should be gentle, with enough movement at the surface for oxygen, because decaying leaves use some of it."
+      }
+    ],
+    "related": [
+      "hardscape-safety-tests",
+      "aquascaping-styles",
+      "low-tech-planted-tank",
+      "decorating-with-antiques-marble-and-wood"
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: A blackwater breakdown",
+        "url": "https://www.practicalfishkeeping.co.uk/features/a-blackwater-breakdown/"
+      },
+      {
+        "title": "Scientific Reports: Rio Negro dissolved organic carbon protects zebrafish at low pH (2016)",
+        "url": "https://www.nature.com/articles/srep20377"
+      },
+      {
+        "title": "Nitrification in acidic and alkaline environments (review, 2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10427799"
+      },
+      {
+        "title": "Nitrification in a biofilm at low pH values (2006)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1489657"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common environmental hazards for fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental diseases in aquatic systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Aquarium Science: Blackwater biotope",
+        "url": "https://aquariumscience.org/index.php/17-2-1-blackwater-biotope"
+      },
+      {
+        "title": "Garnelio: Blackwater aquariums",
+        "url": "https://www.garnelio.de/en/blog/blackwater-aquariums"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "coldwater-tanks",
+    "title": "Coldwater and unheated tanks",
+    "category": "special-tanks",
+    "summary": "Goldfish, white clouds and hillstream fish: what unheated really means indoors, how much space each needs, and how to handle summer heat.",
+    "tags": [
+      "coldwater",
+      "goldfish",
+      "unheated",
+      "white cloud",
+      "hillstream loach",
+      "temperature"
+    ],
+    "questions": [
+      "what fish can live without a heater",
+      "how big a tank do goldfish need",
+      "can goldfish live with tropical fish",
+      "how do I cool down my aquarium in summer",
+      "do coldwater fish need a filter"
+    ],
+    "keyFacts": [
+      {
+        "label": "Goldfish tank",
+        "value": "100 litres for the first adult, 50 litres for each one after"
+      },
+      {
+        "label": "Goldfish temperature",
+        "value": "Best around 16 to 22 C"
+      },
+      {
+        "label": "White cloud minnow",
+        "value": "14 to 22 C, groups of 10 or more"
+      },
+      {
+        "label": "Hillstream loach",
+        "value": "20 to 24 C, very high oxygen and flow"
+      },
+      {
+        "label": "Filter for goldfish",
+        "value": "8 to 10 times tank volume per hour"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What unheated really means",
+        "body": "Few indoor tanks are cold. A living room usually sits between 18 and 23 C, and a tank with a light and a pump runs a degree or two above the room. That is ideal for temperate fish and too cool for most tropical ones.\n\nBefore choosing fish, put a thermometer in a bucket of water in the room for a week, in the coldest season if you can. Note the lowest and highest readings.\n\n- Regularly below 16 C: goldfish, white clouds and weather loaches only\n- 17 to 23 C: a wide choice, listed below\n- Swings of more than 3 or 4 C in a day: use a small heater set to 18 C as a floor\n\nUnheated does not mean unfiltered or low effort. Filter bacteria work more slowly in cool water, so a new tank takes longer to cycle, often six weeks or more, and it should be stocked more lightly."
+      },
+      {
+        "heading": "Goldfish",
+        "body": "Goldfish are large, long-lived, messy fish. The trade body OATA advises at least 100 litres for one adult and 50 litres for each further adult, so 150 litres for two, and more is better. They commonly live 6 to 8 years, and some pass 20.\n\n- Fancy types such as orandas, ryukins and fantails suit indoor tanks 90 to 120 cm long. They swim poorly, so keep the current gentle, and do not mix them with single-tailed goldfish that beat them to the food.\n- Common, comet and shubunkin goldfish are fast and can pass 25 cm. They belong in a pond.\n\nFilter heavily, at 8 to 10 times the volume per hour, and change at least 25% each week. They uproot and eat soft plants. Try Anubias or Java fern on wood, or large Vallisneria. Use sand or stones too big to swallow.\n\nBowls are unsuitable for any fish. They hold too little water, take in too little oxygen and have no room for a filter."
+      },
+      {
+        "heading": "Other fish for cool rooms",
+        "body": "These suit an unheated tank in a normally heated home. Ranges are from trade and species references.\n\n- White cloud mountain minnow: 14 to 22 C, 10 or more, 54 litres and 60 cm long. The best first choice.\n- Zebra danio: 18 to 25 C, very active, 8 or more, in a tank at least 90 cm long\n- Rosy barb: down to about 17 C, grows to 10 cm or more, so it needs a larger tank than the others\n- Peppered corydoras: does well in the low 20s, groups of 6\n- Variatus platy: 17 to 27 C, hard water, breeds freely\n- Hillstream loaches: 20 to 24 C, clean, fast, oxygen-rich water, 15 or more times turnover with a powerhead\n- Weather loach: up to 25 cm, soft sand, tight lid\n- Cherry and Amano shrimp: fine from 17 C, though they breed more slowly\n\nDo not mix goldfish with small fish or shrimp, because they eat whatever fits. Keep them away from tropical fish too. The temperatures that suit one stress the other."
+      },
+      {
+        "heading": "Summer heat",
+        "body": "Heat is a greater danger to these tanks than cold. Warm water holds less oxygen while fish use more. Goldfish cope up to about 25 C for a while. Hillstream fish and white clouds suffer sooner.\n\nPrepare before the hot weather:\n- Keep the tank out of direct sun, and close the curtains.\n- Open the lid and cover the top with mesh so nobody jumps out.\n- Aim a small fan across the surface. Evaporation can take 2 to 3 C off the tank. Top up with RO or soft water every day.\n- Run an airstone day and night.\n- Shorten the light hours, or leave it off.\n- Feed less.\n\nFloat sealed bottles of cold water one at a time in an emergency, and drop the temperature by no more than about 1 C per hour. Never put ice from tap water straight in. For species that need steady cool water in a hot climate, budget for a chiller, which costs several hundred dollars and adds heat to the room."
+      }
+    ],
+    "related": [
+      "choosing-a-filter-and-flow",
+      "heaters-and-wattage",
+      "nano-tanks",
+      "weekly-and-monthly-maintenance"
+    ],
+    "sources": [
+      {
+        "title": "OATA: Goldfish in an aquarium",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-coldwater-fish/how-to-look-after-goldfish-in-an-aquarium-fishtank/"
+      },
+      {
+        "title": "OATA: Fish for unheated aquariums",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-coldwater-fish/how-to-pick-and-look-after-fish-in-unheated-aquariums-tanks/"
+      },
+      {
+        "title": "Seriously Fish: Tanichthys albonubes",
+        "url": "https://seriouslyfish.com/species/tanichthys-albonubes"
+      },
+      {
+        "title": "Seriously Fish: Danio rerio",
+        "url": "https://seriouslyfish.com/species/danio-rerio"
+      },
+      {
+        "title": "Seriously Fish: Sewellia lineolata",
+        "url": "https://www.seriouslyfish.com/species/sewellia-lineolata/"
+      },
+      {
+        "title": "RSPCA: Choosing an aquarium",
+        "url": "https://rspca.org.uk/adviceandwelfare/pets/fish/environment"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a home for fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental diseases in aquatic systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "electrical-safety-and-drip-loops",
+    "title": "Electrical safety and drip loops",
+    "category": "ethics-safety",
+    "summary": "How to keep mains power and water apart: ground-fault protection, drip loops, where to mount sockets, and what to do in a flood.",
+    "tags": [
+      "electrical safety",
+      "gfci",
+      "rcd",
+      "drip loop",
+      "power strip",
+      "shock"
+    ],
+    "questions": [
+      "what is a drip loop on an aquarium",
+      "do I need a GFCI for my fish tank",
+      "is it safe to put my hands in the tank with the heater on",
+      "I feel a tingle when I touch my aquarium water",
+      "can I plug my aquarium into a power strip"
+    ],
+    "keyFacts": [
+      {
+        "label": "GFCI trip level (US)",
+        "value": "About 6 mA of leakage"
+      },
+      {
+        "label": "RCD trip level (UK and Europe)",
+        "value": "30 mA"
+      },
+      {
+        "label": "Test the device",
+        "value": "At least once a month"
+      },
+      {
+        "label": "Drip loop",
+        "value": "Lowest point of every cord hangs below the socket"
+      },
+      {
+        "label": "Typical 100 to 200 litre tank",
+        "value": "150 to 350 W with the heater on, under 3 A at 120 V"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Ground-fault protection comes first",
+        "body": "An aquarium puts several mains appliances in or beside water that people reach into with bare arms. A normal breaker protects wiring from overload. It does not react to the small current that passes through a person.\n\nA ground-fault circuit interrupter (GFCI) in North America, or a residual current device (RCD) elsewhere, compares the current going out with the current coming back. If a little is missing, it cuts the power in a fraction of a second. The US safety agency gives the trip level as about 6 milliamps. RCDs for sockets are usually rated at 30 milliamps.\n\nEvery aquarium circuit should have one. You can fit a protected socket, a breaker in the panel or a plug-in adapter. Have fixed wiring done by an electrician. Press the test button once a month, after any power cut and after installation. If it does not trip, replace it."
+      },
+      {
+        "heading": "Drip loops and sockets",
+        "body": "Water runs down a cord. If the cord goes straight down from the tank into a socket, the water arrives there too. A drip loop stops that: let each cord hang below the socket and rise again to the plug, so drops fall from the lowest point to the floor.\n\n- Make a loop on every cord, including air pump, light and controller cables\n- Check loops again after moving any equipment\n- Use a longer extension lead of the correct rating if a cord is too short to form a loop\n- Mount power strips on the wall or inside the cabinet, above the possible water line and off to the side of the tank, never on the floor or directly beneath the rim\n- Do not plug one power strip into another\n- Keep plugs away from hose joints and the filter lid\n\nPlace the air pump above the water level, or fit a check valve in the airline. Otherwise water can siphon back through the pump when the power fails."
+      },
+      {
+        "heading": "Working in the tank",
+        "body": "Unplug before you reach in. A single switched strip for heater, filter, light and pumps makes this easy, and you will do it more often if it takes one press.\n\n- Dry your hands before touching any plug\n- Pull out the heater plug first and let it cool, then change the water\n- Never lift a pump or heater by its cord\n- Do not run a submersible pump dry\n- Fix lights with the maker's brackets. A lamp balanced on the rim is the classic accident.\n- Keep the light sealed from splash and use a lid or a splash guard\n\nReplace any cord that is stiff, cracked, chewed or taped. Look inside heater tubes for moisture. Buy equipment with a recognised safety mark, such as UL, ETL, CE from a known maker, or UKCA. Turn everything back on when you finish and look at the filter and heater before you walk away."
+      },
+      {
+        "heading": "If something goes wrong",
+        "body": "Tingle or shock from the water: take your hand out, switch off at the breaker, then unplug everything. Plug items in again one at a time, through a GFCI or RCD, to find the one that trips it. Throw that item away. Do not repair it, and do not put up with a mild tingle.\n\nWater on the socket or strip, or a flood around plugs: do not touch them and do not stand in the water. Go to the panel and turn off the circuit. If you cannot reach the panel with dry feet, leave the room and call an electrician or your power company.\n\nSomething falls in the tank: do not grab it. Turn off the breaker first.\n\nPerson being shocked: cut the power before you touch them, then call emergency services.\n\nA ground probe is sometimes sold as a safety device. It is only useful together with a GFCI or RCD, never in place of one."
+      },
+      {
+        "heading": "Load, tripping and power cuts",
+        "body": "Add up the watts printed on each item. A 150 litre tank might have a 150 W heater, a 40 W light, a 10 W filter and a 5 W solenoid, about 205 W. At 120 V that is 1.7 A, and at 230 V about 0.9 A, well inside the limit of a normal socket. The problem comes when a room heater, vacuum cleaner or kettle shares the circuit.\n\nA protective device that trips while you are out also turns off the filter and heater. To reduce the harm:\n- Split essential gear over two protected sockets, for instance one heater and one filter on each\n- Use a plug-in alarm or a Wi-Fi temperature sensor\n- Keep a battery air pump for power cuts, because oxygen runs out before warmth does\n\nIf the device trips repeatedly, there is a fault. Find the faulty item. Never swap the device for an ordinary socket to keep the tank running."
+      }
+    ],
+    "related": [
+      "heaters-and-wattage",
+      "floor-load-and-stand-levelling",
+      "weekly-and-monthly-maintenance",
+      "choosing-a-filter-and-flow"
+    ],
+    "sources": [
+      {
+        "title": "US Consumer Product Safety Commission: GFCI fact sheet (PDF)",
+        "url": "https://www.cpsc.gov/s3fs-public/099_0.pdf"
+      },
+      {
+        "title": "Aqueon: Power cord drip loop (PDF)",
+        "url": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/driploop.pdf"
+      },
+      {
+        "title": "Reef Builders: Aquariums and electrical safety",
+        "url": "https://reefbuilders.com/2024/05/13/what-you-need-to-know-about-aquariums-and-electrical-safety"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a home for fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common environmental hazards for fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "floor-load-and-stand-levelling",
+    "title": "Floor load, stands and levelling",
+    "category": "ethics-safety",
+    "summary": "What a full tank weighs, where to put it on a timber floor, when to call an engineer, and how to level a stand without twisting the glass.",
+    "tags": [
+      "floor load",
+      "weight",
+      "stand",
+      "level",
+      "joists",
+      "rimless"
+    ],
+    "questions": [
+      "how much does a full aquarium weigh",
+      "can my floor support a 300 litre tank",
+      "can I put a fish tank upstairs",
+      "how level does an aquarium stand have to be",
+      "do I need a foam mat under my aquarium"
+    ],
+    "keyFacts": [
+      {
+        "label": "Planning weight, full setup",
+        "value": "About 1.5 kg per litre, plus the stand"
+      },
+      {
+        "label": "US design load, living rooms",
+        "value": "40 psf, about 195 kg per square metre"
+      },
+      {
+        "label": "US design load, bedrooms",
+        "value": "30 psf, about 146 kg per square metre"
+      },
+      {
+        "label": "Get advice above",
+        "value": "About 200 litres upstairs or in an old house, 470 litres on any timber floor"
+      },
+      {
+        "label": "Level tolerance",
+        "value": "Aim for under 3 mm end to end, and no twist or gaps"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Working out the weight",
+        "body": "Water weighs 1 kg per litre. Glass, substrate and rock bring the total higher. Aqueon's published figures for its tanks filled with water:\n\n- 75 litres (20 gallon long): 102 kg\n- 150 litres (40 breeder): 208 kg\n- 208 litres (55 gallon): 283 kg\n- 284 litres (75 gallon): 356 kg\n- 473 litres (125 gallon): 635 kg\n\nThat is roughly 1.25 to 1.4 kg per litre before sand, rock and stand. For planning, use 1.5 kg per litre and add the stand, which is usually 25 to 80 kg. A 200 litre tank comes to about 300 kg plus the stand, as much as four adults standing close together who never leave.\n\nRock adds less than its dry weight, because it pushes water out. Every litre of rock weighs about 2.6 kg and displaces 1 kg of water, so it adds 1.6 kg."
+      },
+      {
+        "heading": "What floors are designed for",
+        "body": "A concrete slab on the ground will carry any normal home aquarium. Timber floors need thought.\n\nUS residential code uses a design load of 40 pounds per square foot (about 195 kg per square metre) for living rooms and 30 (about 146) for bedrooms. This is an average spread over the whole floor, not a limit for the patch under your tank. Every full aquarium goes over that number on its own footprint, and most are fine, because the rest of the room is lightly loaded.\n\nAn engineer's article written for fishkeepers gives these rough bands for sound timber floors:\n- Up to about 210 litres: usually fine almost anywhere\n- 210 to 470 litres: often fine if placed well\n- Above 470 litres: expect to need extra support\n\nRot, notched beams, long spans, old houses and upstairs rooms all lower the limit. These are general guides and no substitute for someone looking at your floor."
+      },
+      {
+        "heading": "Where to put it",
+        "body": "Position makes a large difference.\n\n- Stand the tank against a load-bearing wall, normally an outside wall or a central one.\n- Run it across the joists so the weight falls on several. Joists usually run the short way across a room, and the lines of nails in floorboards sit on top of them.\n- Avoid the middle of a wide room, and avoid setting a long tank parallel between two joists.\n- Choose a stand with a full base or long runners over four small feet.\n\nTest it: ask someone to walk past while you watch a glass of water on the spot. Obvious ripples mean a flexible floor.\n\nCall a structural engineer or a good builder if the tank is over about 200 litres in an upstairs room or an old house, if the floor sags or bounces, if you plan several tanks together, or if you rent. Landlords and insurers may set their own limit."
+      },
+      {
+        "heading": "The stand",
+        "body": "Use a stand made for an aquarium of that size. Aqueon states that a suitable stand is needed both for safety and for its warranty. Shelves, desks, dressers and flat-pack media units are built for much lighter loads. They sag slowly, joints loosen, and chipboard swells after the first spill.\n\nTanks with a plastic frame rest on that frame, so all four edges must be supported along their full length. The centre of the base can hang free. Do not put foam under a framed tank, because it can push up against the bottom panel.\n\nRimless tanks with a flat base need a flat, rigid top under the whole base, with a thin levelling mat between. The mat absorbs grit and tiny bumps. It does not fix a warped top.\n\nCheck the manual for your tank, since the maker's instruction overrides any general rule. In homes with small children, or in earthquake areas, fix the stand to the wall."
+      },
+      {
+        "heading": "Levelling step by step",
+        "body": "- Put the empty stand in place and lay a long spirit level along the front, back, both sides and both diagonals.\n- Raise low corners with plastic or composite shims under the stand, against the floor. Never put shims between the tank and the stand.\n- Push on each corner. The stand should not rock.\n- Set the empty tank on it. Slide a sheet of paper along the edges to find gaps.\n- Add 5 cm of water and measure from the water line to the rim at all four corners.\n- Fill halfway, wait a few hours and measure again. Then fill completely and check the next day.\n\nThere is no universal tolerance, and most makers simply say level. Up to about 3 mm across the length is a common limit among keepers. A slight even tilt is less of a worry than a twist, where opposite corners are high, since twisting strains the seams.\n\nIf it is out, drain the tank before adjusting. Never lift or shim a full tank."
+      }
+    ],
+    "related": [
+      "decorating-with-antiques-marble-and-wood",
+      "what-a-tank-really-costs",
+      "electrical-safety-and-drip-loops",
+      "substrate-choices-and-depth"
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: Aquarium dimensions and weights (PDF)",
+        "url": "https://aqueon.com/products/aquariums/-/media/F132B4285FB04BC485B095FCECCF50F0.ashx"
+      },
+      {
+        "title": "Aqueon: Widescreen kit setup guide (PDF)",
+        "url": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/set-up-guides/widescreen_setupguide-pdf.pdf"
+      },
+      {
+        "title": "African-Cichlid.com: Aquarium weight and wood framed floors",
+        "url": "https://african-cichlid.com/?p=17"
+      },
+      {
+        "title": "Reef Builders: What size aquarium can I have in my house",
+        "url": "https://reefbuilders.com/2023/12/19/what-size-aquarium-can-i-have-in-my-house"
+      },
+      {
+        "title": "JA Spector: Floor load capacity in IRC 2024",
+        "url": "https://www.jaspector.com/codes/irc-2024/ch05-floors/floor-load-capacity-irc-2024/"
+      },
+      {
+        "title": "Aquarium Co-Op Forum: How important is a level stand",
+        "url": "https://forum.aquariumcoop.com/topic/10112-how-important-is-it-for-a-stand-to-be-leveled/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "what-a-tank-really-costs",
+    "title": "What an aquarium really costs to set up and run",
+    "category": "costs",
+    "summary": "Realistic budgets in US dollars for a simple 75 litre tank and a 150 litre CO2 tank, with yearly running costs and where saving money backfires.",
+    "tags": [
+      "cost",
+      "budget",
+      "electricity",
+      "running cost",
+      "setup"
+    ],
+    "questions": [
+      "how much does it cost to set up a fish tank",
+      "how much electricity does an aquarium use",
+      "how much does a planted tank with CO2 cost",
+      "is a bigger tank more expensive to run",
+      "how can I set up an aquarium cheaply"
+    ],
+    "keyFacts": [
+      {
+        "label": "75 litre low-tech tank, set up new",
+        "value": "About $450 to $850"
+      },
+      {
+        "label": "150 litre CO2 planted tank, set up new",
+        "value": "About $1,450 to $2,400"
+      },
+      {
+        "label": "Electricity, 75 litres",
+        "value": "About $50 to $65 a year"
+      },
+      {
+        "label": "Electricity, 150 litres high-tech",
+        "value": "About $95 to $115 a year"
+      },
+      {
+        "label": "Price used",
+        "value": "18.64 cents per kWh, US average, October 2026"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "A simple 75 litre tank",
+        "body": "Prices are US retail in late 2026 and move with sales. The tank, stand and test kit figures come from shop listings. The rest are typical ranges.\n\n- Tank, 76 cm long: $40 to $80\n- Stand: $120 to $185\n- Lid: $20 to $35\n- Sponge or hang-on-back filter: $15 to $45\n- Heater and thermometer: $25 to $40\n- LED light and timer: $35 to $90\n- Sand or gravel and root tabs: $20 to $60\n- Wood and stone: $20 to $60\n- Plants: $40 to $80\n- Liquid test kit: $36 to $41\n- Conditioner, siphon, bucket, net, food: $35 to $60\n- Fish, about 15 small ones: $40 to $80\n\nTotal: about $450 to $850. The fish are often a tenth of the bill or less. A starter kit saves money on the tank, light and filter, but check the light and filter against what you plan to keep. A strong piece of furniture you already own is not a safe way to save on the stand."
+      },
+      {
+        "heading": "A 150 litre CO2 tank",
+        "body": "- Tank, 91 x 46 cm: $75 to $150, and several times that for a rimless one\n- Stand: $150 to $280\n- Canister filter: $153 to $175 for a mid-size model\n- Two heaters: $50 to $80\n- Planted LED: $180 to $280\n- Dual-stage CO2 regulator: $155 to $170\n- Drop checker, diffuser and tubing: $65 to $70\n- 5 lb CO2 cylinder: $80 to $160\n- Aquasoil, three 9 litre bags: $135 to $180\n- Hardscape: $80 to $200\n- Plants: $120 to $250\n- Test kit, trimming tools, fertiliser: $115 to $180\n- Fish and shrimp: $80 to $200\n\nTotal: about $1,450 to $2,400. The CO2 equipment is $300 to $400 of that and lasts for years. Good stone and dense planting on the first day are the items people underestimate. If the budget is tight, start low-tech on the same tank with a dimmable light, and add CO2 later."
+      },
+      {
+        "heading": "Electricity",
+        "body": "Use this sum: watts x hours per day x 365 / 1000 = kWh per year. Multiply by your price. At the US average of 18.64 cents:\n\n75 litres, low-tech:\n- Heater averaging 20 to 30 W over the year: 175 to 260 kWh\n- Light, 15 W for 8 hours: 44 kWh\n- Filter, 5 W all day: 44 kWh\n- Total: 265 to 350 kWh, about $50 to $65\n\n150 litres, high-tech:\n- Heaters averaging 35 to 45 W: 305 to 395 kWh\n- Light, 40 W for 8 hours: 117 kWh\n- Canister, 10 W: 88 kWh\n- Solenoid: 9 kWh\n- Total: 520 to 610 kWh, about $95 to $115\n\nThe heater is over half the total and depends on your room. A lid, foam behind the tank, and 24 C where the fish allow it instead of 27 C all cut it. Larger tanks cost more in total and less per litre, since they lose heat more slowly for their size."
+      },
+      {
+        "heading": "Everything else over a year",
+        "body": "- Food: $20 to $40\n- Water conditioner: $10 to $25\n- Test reagents: $15 to $40\n- Fertiliser and root tabs: $10 to $30 in a low-tech tank, $30 to $80 with full dosing\n- Filter sponges and floss: $10 to $30\n- CO2 refills: often $20 to $40 each, one to three a year at 150 litres\n- Soil refresh or replacement: spread over two to three years, $40 to $80 a year\n- Replacements such as a heater, tubing or pump: allow $20 to $50\n\nThat gives around $85 to $215 a year for the simple tank and $165 to $465 for the high-tech one, before electricity.\n\nSet aside a reserve of about $50 to $100 for medicine and a hospital tub, because illness does not wait for payday. A small sponge filter, a spare heater and a plastic storage tub cover most emergencies. Water itself is cheap: changing 25% of 150 litres weekly uses about 2 cubic metres a year."
+      },
+      {
+        "heading": "Where to save and where not to",
+        "body": "Save on:\n- The tank. Used tanks are plentiful. Fill one outdoors on a level surface and leave it for two days before trusting it.\n- Hardscape. Collected, tested rock and hardwood cost nothing.\n- Plants. Club members give away trimmings every month.\n- Fertiliser. Dry salts cost a few dollars a year.\n- Decor. One good branch beats ten ornaments.\n\nDo not save on:\n- The heater and ground-fault protection\n- The CO2 regulator\n- The stand\n- A liquid test kit\n- Quarantine for new fish\n\nThe most expensive mistake is buying twice: a tank that is too small, a light that is too weak or too strong, or fish that outgrow the space. The second is losing fish by stocking before the tank has cycled, and that costs nothing to avoid except four to six weeks of patience. Decide on the fish first, buy the tank that suits them, and add equipment in the order the animals need it."
+      }
+    ],
+    "related": [
+      "heaters-and-wattage",
+      "low-tech-planted-tank",
+      "high-tech-planted-tank",
+      "floor-load-and-stand-levelling"
+    ],
+    "sources": [
+      {
+        "title": "US Energy Information Administration: Electricity retail prices",
+        "url": "https://www.eia.gov/electricity/monthly/update/end-use.php"
+      },
+      {
+        "title": "Aquarium Science: Aquarium electric cost",
+        "url": "https://aquariumscience.org/index.php/14-13-aquarium-electric-cost"
+      },
+      {
+        "title": "Petco: Fluval 207 canister filter specifications and price",
+        "url": "https://www.petco.com/product/fluval-207-performance-canister-filter-120vac"
+      },
+      {
+        "title": "That Pet Place: Fluval 207 external filter",
+        "url": "https://www.thatpetplace.com/fluval-207-external-canister-filter-20-to-45-gal"
+      },
+      {
+        "title": "Petco: Aqueon 40 gallon aquarium",
+        "url": "https://www.petco.com/product/aqueon-standard-glass-aquarium-tank-40-gallon"
+      },
+      {
+        "title": "PetSmart: Aquarium stand, 20 to 75 gallon",
+        "url": "https://www.petsmart.com/fish/tanks-aquariums-and-nets/aquarium-stands/top-fin-chalked-chestnut-finish-aquarium-fish-tank-stand---20-75-gallon-93153.html"
+      },
+      {
+        "title": "PetSmart: Fluval Plant 3.0 LED",
+        "url": "https://www.petsmart.com/fish/heating-and-lighting/hoods-and-glass-canopies/fluval-plant-30-bluetooth-led-for-planted-aquariums-58629.html"
+      },
+      {
+        "title": "PetSmart: API Freshwater Master Test Kit",
+        "url": "https://www.petsmart.com/fish/fish-shops/api-freshwater-aquarium-master-test-kit-2031130.html"
+      },
+      {
+        "title": "Bulk Reef Supply: Dual stage CO2 regulator",
+        "url": "https://www.bulkreefsupply.com/pro-se-series-dual-stage-co2-regulator-co2art.html"
+      },
+      {
+        "title": "Bulk Reef Supply: 5 lb CO2 cylinder",
+        "url": "https://www.bulkreefsupply.com/co2-tank-5-lbs.html?brs-source=mdredir"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "weekly-and-monthly-maintenance",
+    "title": "The maintenance routine: daily, weekly, monthly",
+    "category": "maintenance",
+    "summary": "A schedule you can keep, how much water to change and why, and how to clean without upsetting the tank.",
+    "tags": [
+      "maintenance",
+      "water change",
+      "cleaning",
+      "schedule",
+      "filter",
+      "testing"
+    ],
+    "questions": [
+      "how often should I change my aquarium water",
+      "how do I clean a fish tank without killing the fish",
+      "how much water should I change each week",
+      "how often should I clean my aquarium filter",
+      "do I have to take the fish out to clean the tank",
+      "what should I check on my fish tank every day"
+    ],
+    "keyFacts": [
+      {
+        "label": "Weekly water change",
+        "value": "25% for most tanks, 50% for heavy stock or full fertilising"
+      },
+      {
+        "label": "Time needed",
+        "value": "30 to 45 minutes a week for 75 to 150 litres"
+      },
+      {
+        "label": "Match new water to within",
+        "value": "About 1 to 2 C"
+      },
+      {
+        "label": "Filter clean",
+        "value": "Every 4 to 8 weeks, in old tank water"
+      },
+      {
+        "label": "Fish stay in the tank",
+        "value": "Always, for routine cleaning"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Every day: two minutes",
+        "body": "Most problems can be seen a day or two before they become serious, if you look.\n\n- Count the fish as they come to feed, and notice who does not.\n- Check for clamped fins, spots, fast breathing, hiding or chasing.\n- Read the thermometer.\n- Confirm that the filter is running and the surface is moving.\n- Look at the CO2 drop checker, if you have one.\n- Feed small amounts that vanish within a minute or two, and take out what is left.\n\nSkip food one day a week. Healthy adult fish cope well, and it cuts waste.\n\nLook at the floor and the cabinet now and then for drips. If something is wrong, test ammonia, nitrite, nitrate and pH before adding any medicine. A 30% change with dechlorinated water at the right temperature is a safe first response to most sudden trouble."
+      },
+      {
+        "heading": "Every week: the water change",
+        "body": "- Switch off and unplug the heater, filter and CO2.\n- Wipe the inside glass. Keep grit out of the pad, since it scratches.\n- Trim plants and remove dead leaves.\n- Siphon 25% of the water. Push the tube into open gravel to lift waste, a third of the bed each week. Over sand or soil, hover just above the surface.\n- Prepare new water at the same temperature, within 1 to 2 C, and add conditioner for its full volume. If you fill from a hose, dose for the whole tank first.\n- Refill slowly over a plate or your hand.\n- Dose fertiliser.\n- Restart everything and check that it runs.\n\nChlorine and chloramine harm fish at very low levels, 0.02 mg/L according to Merck, so never skip the conditioner on treated tap water. Fish stay in the tank throughout. Taking them out causes more stress than the work itself."
+      },
+      {
+        "heading": "How much water, and why",
+        "body": "Water changes remove nitrate and other dissolved waste that no filter takes out, and they replace minerals. The amount follows from simple arithmetic. If nitrate rises by 10 mg/L each week, then in time it peaks at:\n\n- 40 mg/L with 25% weekly changes\n- 20 mg/L with 50% weekly changes\n- 100 mg/L with 10% weekly changes\n\nThis ignores nitrate already in the tap water. So measure how much yours rises in a week and choose the change that keeps it below about 20 to 30.\n\nSteady habits matter more than the exact figure. Topping up evaporation is not a water change, because only pure water leaves and the minerals stay.\n\nIf a tank has been neglected for months, do not change half at once. Its pH and hardness may be far from the tap. Do 10 to 15% every day or two for two weeks."
+      },
+      {
+        "heading": "Every month",
+        "body": "- Test ammonia, nitrite, nitrate, pH, KH and GH, and write the results down. In a new tank test at least weekly for the first three months.\n- Rinse the filter sponges in a bucket of old tank water when the flow has dropped, usually every 4 to 8 weeks. Do not clean the filter on the same day as a deep gravel clean.\n- Clear the inlet strainer and check the impeller.\n- Clean limescale and dirt off the lid and the light.\n- Press the test button on the GFCI or RCD.\n- Look over cords, drip loops and hose clamps.\n- Thin floating plants and fast stems.\n- Compare the fish with their expected adult size, and plan ahead if any will outgrow the tank.\n\nReplace carbon if you use it, since it is spent after about a month. Biological media do not need replacing unless they fall apart."
+      },
+      {
+        "heading": "Twice a year, and before a holiday",
+        "body": "Every six months: clean the filter hoses with a brush, replace airline valves and worn suction cups, check the heater against a second thermometer, look at the silicone seams and the stand for damp, push in fresh root tabs, and throw away expired test reagents and food. LED lights fade slowly over the years, so if plants weaken with nothing else changed, measure or turn up the light.\n\nBefore you travel:\n- Do a normal water change two days ahead, not on the morning you leave.\n- Check the filter flow, the heater and the lid.\n- Reduce light to 6 hours and lower CO2 or turn it off.\n- Adult fish can go without food for a week. For longer trips, use an automatic feeder you have tested for several days, or leave measured portions in a pill box for a helper.\n- Leave a phone number and a note on what to do if the power fails.\n\nDo not clean the filter, add fish or change equipment in the week before you go."
+      }
+    ],
+    "related": [
+      "choosing-a-filter-and-flow",
+      "electrical-safety-and-drip-loops",
+      "fertilising-and-estimative-index",
+      "nano-tanks"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Essential maintenance table",
+        "url": "https://www.merckvetmanual.com/multimedia/table/essential-maintenance"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental diseases in aquatic systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a home for fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      },
+      {
+        "title": "OATA: Goldfish in an aquarium",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-coldwater-fish/how-to-look-after-goldfish-in-an-aquarium-fishtank/"
+      },
+      {
+        "title": "OATA: Fish for unheated aquariums",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-coldwater-fish/how-to-pick-and-look-after-fish-in-unheated-aquariums-tanks/"
+      },
+      {
+        "title": "RSPCA: Choosing an aquarium",
+        "url": "https://rspca.org.uk/adviceandwelfare/pets/fish/environment"
+      },
+      {
+        "title": "Aquasabi wiki: Refilling evaporated water",
+        "url": "https://aquasabi.com/aquascaping-wiki_aquarium_refilling-evaporated-water"
+      },
+      {
+        "title": "Chewy: How to clean an aquarium filter",
+        "url": "https://www.chewy.com/education/fish/general/how-to-clean-aquarium-filter"
+      },
+      {
+        "title": "PetSmart: Aquarium maintenance guide",
+        "url": "https://www.petsmart.com/learning-center/fish-care/aquarium-maintenance-guide"
+      }
+    ],
+    "confidence": "high"
+  }
+]

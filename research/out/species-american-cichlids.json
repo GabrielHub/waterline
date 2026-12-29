@@ -1,0 +1,7504 @@
+[
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Red oscar",
+   "Tiger oscar",
+   "Velvet cichlid",
+   "Marble cichlid",
+   "Acara ocellata"
+  ],
+  "varieties": [
+   "Tiger Oscar",
+   "Red Oscar",
+   "Albino Oscar",
+   "Albino Tiger Oscar",
+   "Black Nemo Oscar",
+   "Chili Red Oscar",
+   "Long-fin Oscar"
+  ],
+  "covers": [
+   "oscar",
+   "albino-tiger-oscar",
+   "black-nemo-oscar"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.8,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "oscar",
+  "name": "Oscar",
+  "scientific": "Astronotus ocellatus",
+  "origin": "Western Amazon and Orinoco basins, South America",
+  "sizeCm": 32,
+  "bodyShape": "stocky",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "groupNote": "One oscar in a large tank is workable. For a pair, raise six juveniles, keep the two that bond and rehome the rest.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "large cichlid pellets",
+   "earthworms",
+   "prawn",
+   "river shrimp",
+   "mussel",
+   "krill"
+  ],
+  "flags": [
+   "predator",
+   "digger",
+   "jumper",
+   "territorial",
+   "shrimp-eater",
+   "snail-eater"
+  ],
+  "lifespanYears": [
+   10,
+   18
+  ],
+  "priceUsd": [
+   8,
+   30
+  ],
+  "compatibility": "House with fish too deep or armoured to swallow, such as silver dollars, severums, large headstanders and big plecos. Anything under about 10 cm is food, and flowerhorns or jaguar cichlids will injure it.",
+  "care": "Heavy filtration and large weekly water changes decide long-term health, because oscars foul water fast and chronic nitrate goes with pitting on the head. Feed pellets and invertebrates, never mammal meat or feeder fish, and weigh the lid down.",
+  "sexing": "No reliable outward difference. A breeding female shows a blunt egg tube beside the vent.",
+  "look": {
+   "primary": "#3A3B30",
+   "secondary": "#D9551F",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Astronotus ocellatus",
+    "url": "https://www.seriouslyfish.com/species/astronotus-ocellatus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Oscar",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/oscar"
+   },
+   {
+    "title": "FishBase: Astronotus ocellatus",
+    "url": "https://www.fishbase.se/summary/Astronotus-ocellatus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Mojarra de Angostura",
+   "Paraneetroplus breidohri",
+   "Paratheraps breidohri",
+   "Cichlasoma breidohri"
+  ],
+  "varieties": [],
+  "covers": [
+   "angostura-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "angostura-cichlid",
+  "name": "Angostura Cichlid",
+  "scientific": "Vieja breidohri",
+  "origin": "Grijalva River basin, Chiapas, Mexico",
+  "sizeCm": 25,
+  "bodyShape": "deep",
+  "minTankL": 450,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   7,
+   7.8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "Grow on a group of juveniles so a pair can form, then keep the pair or a single adult.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "herbivore",
+  "foods": [
+   "spirulina pellets",
+   "green flake",
+   "algae wafers",
+   "blanched greens",
+   "occasional mysis"
+  ],
+  "flags": [
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "plant-eater",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   13,
+   25
+  ],
+  "compatibility": "Settles disputes with display when it has room, so a 180 cm tank can hold it with firemouths, Nicaragua cichlids or a large pleco. Keep it away from other Vieja, which it fights and may cross with.",
+  "care": "Feed mostly plant-based foods; rich meaty diets do not suit its grazing gut. Break up sight lines with secured rock and wood so a chased fish can disappear.",
+  "sexing": "Males are bulkier and grow a hump on the forehead with age. Females often have a dark patch in the middle of the dorsal fin.",
+  "look": {
+   "primary": "#C9B36A",
+   "secondary": "#7A2E3A",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Angostura Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/angostura-cichlid"
+   },
+   {
+    "title": "FishBase: Vieja breidohri",
+    "url": "https://www.fishbase.se/summary/Vieja-breidohri.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 4",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/4/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "True severum",
+   "Mouthbrooding severum",
+   "Inirida severum",
+   "Red Tiger severum",
+   "Cichlasoma severum"
+  ],
+  "varieties": [],
+  "covers": [
+   "banded-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "banded-severum",
+  "name": "Banded Cichlid (True Severum)",
+  "scientific": "Heros severus",
+  "origin": "Upper Orinoco and upper Rio Negro, Colombia and Venezuela",
+  "sizeCm": 22,
+  "bodyShape": "deep",
+  "minTankL": 300,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   5,
+   6.5
+  ],
+  "gh": [
+   0,
+   6
+  ],
+  "groupNote": "Buy five or six young fish if you can house them in 500 L or more; otherwise keep one, or a bonded pair.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "sinking cichlid pellets",
+   "spirulina flake",
+   "blanched peas",
+   "spinach",
+   "bloodworm",
+   "mysis"
+  ],
+  "flags": [
+   "blackwater",
+   "plant-eater",
+   "wild-caught",
+   "needs-cover",
+   "territorial"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   17,
+   60
+  ],
+  "compatibility": "Fits a soft-water tank with angelfish, Satanoperca eartheaters, uaru and larger tetras. Hard-water Central American cichlids want the opposite chemistry and are too rough.",
+  "care": "Most are wild fish from acidic blackwater, so very soft water below pH 6.5 matters more than it does for farmed gold severums. Check the label, because many fish sold as Heros severus are actually the farmed Heros efasciatus.",
+  "sexing": "Males usually carry worm-like markings on the face and longer dorsal and anal tips. Females have a plainer cheek.",
+  "look": {
+   "primary": "#8E8A4B",
+   "secondary": "#2C2A1C",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Heros severus",
+    "url": "https://www.fishbase.se/summary/Heros-severus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 11",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/11/"
+   },
+   {
+    "title": "Seriously Fish: Heros efasciatus (related species)",
+    "url": "https://www.seriouslyfish.com/species/heros-efasciatus/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Green severum",
+   "Gold severum",
+   "Convict fish",
+   "Hero cichlid",
+   "Heros sp. Turquoise",
+   "Heros appendiculatus"
+  ],
+  "varieties": [
+   "Green Severum",
+   "Gold Severum",
+   "Turquoise Severum",
+   "Super Red Severum",
+   "Red Spotted Gold Severum"
+  ],
+  "covers": [
+   "green-severum",
+   "gold-severum",
+   "turquoise-severum"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "severum",
+  "name": "Severum",
+  "scientific": "Heros efasciatus",
+  "origin": "Amazon basin, Brazil and Peru",
+  "sizeCm": 22,
+  "bodyShape": "deep",
+  "minTankL": 280,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "groupNote": "A lone severum can turn bossy as it matures. Two or more raised together, or a group in 500 L, usually behave better.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking cichlid pellets",
+   "spirulina flake",
+   "blanched peas",
+   "spinach",
+   "bloodworm",
+   "chopped prawn"
+  ],
+  "flags": [
+   "plant-eater",
+   "territorial",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   10,
+   35
+  ],
+  "compatibility": "Works with angelfish, Geophagus, keyhole cichlids, silver dollars and bristlenose plecos. Neon-sized tetras are eaten, and red devils or jaguars will beat it up.",
+  "care": "Offer greens daily, since a severum without plant food strips the aquascape. Only tough or bitter plants such as Anubias and Java fern usually last.",
+  "sexing": "Mature males have squiggly gill-cover markings, longer fin tips and sometimes a slight hump. Gold strains are harder to sex because the markings are faint.",
+  "look": {
+   "primary": "#9A9A4A",
+   "secondary": "#2B2F1C",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Heros efasciatus",
+    "url": "https://www.seriouslyfish.com/species/heros-efasciatus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Green Severum",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/green-severum"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "asian-cichlid",
+  "aliases": [
+   "Pearlspot",
+   "Banded green chromide",
+   "Banded pearlspot",
+   "Karimeen",
+   "Chaetodon suratensis"
+  ],
+  "varieties": [],
+  "covers": [
+   "banded-green-chromide"
+  ],
+  "minGroup": 6,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "green-chromide",
+  "name": "Green Chromide",
+  "scientific": "Etroplus suratensis",
+  "origin": "Coastal rivers, lagoons and estuaries of India and Sri Lanka",
+  "sizeCm": 25,
+  "bodyShape": "deep",
+  "minTankL": 800,
+  "minTankLengthCm": 200,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   12,
+   25
+  ],
+  "groupNote": "Keep six to eight. In twos and threes the weakest fish is bullied and the rest stay nervous.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "dried seaweed",
+   "blanched spinach",
+   "sinking pellets",
+   "brine shrimp",
+   "mysis"
+  ],
+  "flags": [
+   "brackish",
+   "hard-water",
+   "plant-eater",
+   "territorial"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   10,
+   40
+  ],
+  "compatibility": "In brackish water pair with mollies, monos or scats. In hard fresh water use larger Dawkinsia barbs, and leave out boisterous cichlids of every kind.",
+  "care": "Lightly brackish, hard, alkaline water keeps it healthiest; soft acidic water leads to decline. Shops sell it at 5 cm, but it needs a two metre tank as an adult.",
+  "sexing": "Hard to tell outside spawning. Breeding males show stronger colour and dark stripes on the nape, while females have a swollen reddish vent.",
+  "look": {
+   "primary": "#7E9A7A",
+   "secondary": "#E8EFD8",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Etroplus suratensis",
+    "url": "https://www.seriouslyfish.com/species/etroplus-suratensis/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Banded Green Chromide",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/brackish-water-fish/banded-green-chromide-"
+   },
+   {
+    "title": "FishBase: Etroplus suratensis",
+    "url": "https://www.fishbase.se/summary/Etroplus-suratensis.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "asian-cichlid",
+  "aliases": [
+   "Banded chromide",
+   "Pearl chromide",
+   "Roman numeral cichlid"
+  ],
+  "varieties": [],
+  "covers": [
+   "canara-pearlspot-chromide"
+  ],
+  "minGroup": 8,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "canara-pearlspot",
+  "name": "Canara Pearlspot Chromide",
+  "scientific": "Etroplus canarensis",
+  "origin": "Netravati and Kumaradhara rivers, southern Karnataka, India",
+  "sizeCm": 13,
+  "bodyShape": "deep",
+  "minTankL": 300,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "groupNote": "Start with eight or more. Rank fights spread out in a group and turn into bullying in small numbers.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "shelled peas",
+   "small pellets",
+   "bloodworm",
+   "mosquito larvae",
+   "brine shrimp"
+  ],
+  "flags": [
+   "needs-cover",
+   "territorial"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   25,
+   45
+  ],
+  "compatibility": "Melon and filament barbs, Malabar danios and mid-sized tetras share its soft water well. Other cichlids outcompete it, and only very small fish are at risk of being eaten.",
+  "care": "Unlike the other two chromides this is a strictly freshwater fish, so do not add salt or crushed coral. Include algae-based food every day.",
+  "sexing": "Adult males are a little larger and thicker through the body; otherwise the sexes match.",
+  "look": {
+   "primary": "#C8B878",
+   "secondary": "#2D2C24",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Etroplus canarensis",
+    "url": "https://www.seriouslyfish.com/species/etroplus-canarensis/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "asian-cichlid",
+  "aliases": [
+   "Etroplus maculatus",
+   "Red chromide",
+   "Yellow chromide"
+  ],
+  "varieties": [
+   "Red Chromide",
+   "Yellow Chromide"
+  ],
+  "covers": [
+   "orange-chromide"
+  ],
+  "minGroup": 8,
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "orange-chromide",
+  "name": "Orange Chromide",
+  "scientific": "Pseudetroplus maculatus",
+  "origin": "Streams, lagoons and estuaries of western and southern India and Sri Lanka",
+  "sizeCm": 8,
+  "bodyShape": "deep",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   7.2,
+   8.5
+  ],
+  "gh": [
+   10,
+   20
+  ],
+  "groupNote": "Eight or more give a stable pecking order. With only a few, one fish is chased into a corner.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "small pellets",
+   "bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "mosquito larvae"
+  ],
+  "flags": [
+   "hard-water",
+   "territorial",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Use quick surface fish as companions, such as zebra danios in fresh water or black mollies if you run it slightly brackish. Skip kribensis, rams and other small cichlids unless the tank is very large.",
+  "care": "Hard alkaline water is the key requirement; it lives in fresh or light brackish water but fails in soft acidic tanks. Keep salinity stable once chosen.",
+  "sexing": "Hard to sex by eye, and reports conflict. Watch for the egg tube on spawning females.",
+  "look": {
+   "primary": "#F0A030",
+   "secondary": "#2A2A2A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pseudetroplus maculatus",
+    "url": "https://www.seriouslyfish.com/species/pseudetroplus-maculatus/"
+   },
+   {
+    "title": "FishBase: Pseudetroplus maculatus",
+    "url": "https://www.fishbase.se/summary/Pseudetroplus-maculatus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Guianacara owroewefi",
+   "Guianacara dacrya",
+   "Blue bandit cichlid",
+   "Acara geayi"
+  ],
+  "varieties": [],
+  "covers": [
+   "bandit-cichlid"
+  ],
+  "minGroup": 6,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "bandit-cichlid",
+  "name": "Bandit Cichlid",
+  "scientific": "Guianacara geayi",
+  "origin": "Rivers and creeks of French Guiana and northern Brazil, with related species across the Guianas",
+  "sizeCm": 12.5,
+  "bodyShape": "standard",
+  "minTankL": 300,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "groupNote": "Six or more with caves for each female. One male may guard several females.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "slow-sinking granules",
+   "green flake",
+   "bloodworm",
+   "mysis",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "flags": [
+   "digger",
+   "needs-cover",
+   "territorial",
+   "fine-sand",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   14,
+   40
+  ],
+  "compatibility": "Does well with medium tetras, hatchetfish, keyhole cichlids and peaceful eartheaters. Avoid tiny tetras and heavy hitters such as green terrors.",
+  "care": "Seat rocks on the tank base before adding sand, because it tunnels under them. Several species are sold under this one name, so keep fish from a single batch together if you hope to breed them.",
+  "sexing": "Males grow larger with a sloping, thickened forehead and longer front dorsal rays. Females have a dark blotch at the front of the dorsal fin.",
+  "look": {
+   "primary": "#B9A56A",
+   "secondary": "#1E1C18",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Bandit Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/bandit-cichlid"
+   },
+   {
+    "title": "FishBase: Guianacara geayi",
+    "url": "https://www.fishbase.se/summary/Guianacara-geayi.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 10",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/10/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Bifasciatum cichlid",
+   "Paratheraps bifasciatus",
+   "Paraneetroplus bifasciatus",
+   "Cichlasoma bifasciatum",
+   "Grijalva Red bifasciatum"
+  ],
+  "varieties": [],
+  "covers": [
+   "bifasciatum-cichlid",
+   "twoband-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "twoband-cichlid",
+  "name": "Twoband Cichlid",
+  "scientific": "Vieja bifasciata",
+  "origin": "Grijalva and Usumacinta basins, Mexico and Guatemala",
+  "sizeCm": 30,
+  "bodyShape": "deep",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   7,
+   8.5
+  ],
+  "gh": [
+   8,
+   30
+  ],
+  "groupNote": "Plan for one adult or a proven pair. Raise six juveniles to get that pair and have homes ready for the others.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "herbivore",
+  "foods": [
+   "spirulina pellets",
+   "algae wafers",
+   "blanched peas",
+   "spinach",
+   "occasional earthworm or prawn"
+  ],
+  "flags": [
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "plant-eater",
+   "hybridises",
+   "hard-water"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Temper varies by individual. In 700 L or more it can live with a similar-sized Nicaragua cichlid, large pleco or Synodontis; some males have to live alone.",
+  "care": "A vegetable-heavy diet and warm hard water bring out the red and gold; skip beef heart and other mammal meat. It is often mixed up with the redheaded cichlid, so look for two dark lines between the eyes.",
+  "sexing": "Males are bigger, with a red face and throat over gold and blue flanks. Females stay plain by comparison.",
+  "look": {
+   "primary": "#C98B4A",
+   "secondary": "#7B1F24",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Vieja bifasciata",
+    "url": "https://www.seriouslyfish.com/species/vieja-bifasciata/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Bifasciatum Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/bifasciatum-cichlid"
+   },
+   {
+    "title": "FishBase: Vieja bifasciata",
+    "url": "https://www.fishbase.se/summary/Vieja-bifasciata.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Blackbelt cichlid",
+   "Theraps maculicauda",
+   "Cichlasoma maculicauda"
+  ],
+  "varieties": [],
+  "covers": [
+   "black-belt-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "black-belt-cichlid",
+  "name": "Black Belt Cichlid",
+  "scientific": "Vieja maculicauda",
+  "origin": "Atlantic slope from Guatemala and Belize to the Chagres River, Panama",
+  "sizeCm": 28,
+  "bodyShape": "deep",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   8,
+   16
+  ],
+  "groupNote": "Safest alone. A pair raised from six juveniles needs its own large tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "herbivore",
+  "foods": [
+   "algae wafers",
+   "spirulina pellets",
+   "blanched courgette",
+   "leafy greens",
+   "occasional shrimp"
+  ],
+  "flags": [
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "plant-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   10,
+   30
+  ],
+  "compatibility": "Can dominate a tank, so choose equals such as Jack Dempseys, Texas cichlids or a big common pleco in 800 L or more. Mild fish like severums get worn down.",
+  "care": "Treat it as a grazer: base meals on algae and greens with only a little protein. Youngsters can start in a 120 cm tank but outgrow it within about a year.",
+  "sexing": "Males are larger and brighter with a forehead hump at maturity. Females are smaller and paler.",
+  "look": {
+   "primary": "#A9A68C",
+   "secondary": "#141414",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Vieja maculicauda",
+    "url": "https://www.seriouslyfish.com/species/vieja-maculicauda/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Black Belt Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/black-belt-cichlid-"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Red parrot cichlid",
+   "Parrot cichlid",
+   "Bloody parrot",
+   "King Kong parrot",
+   "Yellow tiger cichlid",
+   "Shortbody parrot"
+  ],
+  "varieties": [
+   "Red Blood Parrot",
+   "Platinum Blood Parrot",
+   "Yellow Tiger Shortbody Parrot",
+   "Red Tiger Parrot",
+   "Calico Parrot",
+   "King Kong Parrot"
+  ],
+  "covers": [
+   "blood-parrot-cichlid",
+   "platinum-blood-parrot-cichlid",
+   "yellow-tiger-cichlids"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "blood-parrot-cichlid",
+  "name": "Blood Parrot Cichlid",
+  "scientific": "Amphilophus hybrid (parentage uncertain)",
+  "origin": "Farm-bred hybrid, first produced in Taiwan around 1986",
+  "sizeCm": 20,
+  "bodyShape": "deep",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   4,
+   20
+  ],
+  "groupNote": "Can live singly. A shy fish often gains confidence with one or two others if you add about 75 L for each.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "soaked granules",
+   "krill",
+   "mysis",
+   "brine shrimp",
+   "shelled peas"
+  ],
+  "flags": [
+   "hybrid",
+   "digger",
+   "slow-eater",
+   "territorial",
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   10,
+   60
+  ],
+  "compatibility": "Good with silver dollars, larger barbs, severums, blue acaras and bristlenose plecos. Convicts and red devils bully it because its mouth cannot close to bite back, and neon-sized fish may be swallowed.",
+  "care": "Give small sinking foods and check that it actually gets them, since the beak-shaped mouth makes grabbing food slow. Do not buy dyed, tattooed or tail-cut 'heart' fish.",
+  "sexing": "Difficult. Most males are infertile, so a fish that lays eggs is the only sure answer.",
+  "look": {
+   "primary": "#F0642A",
+   "secondary": "#F6B26B",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Red Parrot Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/red-parrot-cichlid"
+   },
+   {
+    "title": "Wikipedia: Blood parrot cichlid",
+    "url": "https://en.wikipedia.org/wiki/Blood_parrot_cichlid"
+   },
+   {
+    "title": "TFH Magazine: Hybrid Parrot Cichlid",
+    "url": "https://www.tfhmagazine.com/articles/freshwater/hybrid-parrot-cichlid-na"
+   },
+   {
+    "title": "Petco: Yellow Tiger Shortbody Parrot Cichlid",
+    "url": "https://www.petco.com/product/yellow-tiger-shortbody-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 13",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/13/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Polar blue parrot",
+   "Blue tiger cichlid",
+   "Polar blue tiger parrot",
+   "Short-bodied convict"
+  ],
+  "varieties": [
+   "Polar Blue Parrot",
+   "Platinum Polar Parrot",
+   "Polar Blue Tiger Parrot"
+  ],
+  "covers": [
+   "polar-blue-parrot-convict",
+   "platinum-polar-parrot-convict",
+   "blue-tiger-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "polar-parrot-convict",
+  "name": "Polar Parrot Convict",
+  "scientific": "Amatitlania hybrid",
+  "origin": "Farm-bred short-bodied convict type, probably crossed with Honduran red point",
+  "sizeCm": 12,
+  "bodyShape": "deep",
+  "minTankL": 180,
+  "minTankLengthCm": 100,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   6,
+   20
+  ],
+  "groupNote": "One or a pair. They are fertile, so a male and female together will soon be guarding fry.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "flake",
+   "mosquito larvae",
+   "mysis",
+   "brine shrimp",
+   "chopped prawn"
+  ],
+  "flags": [
+   "hybrid",
+   "digger",
+   "territorial",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   6,
+   20
+  ],
+  "compatibility": "Pairs up with blood parrots, firemouths, rainbow cichlids and sturdy barbs. It picks fights its compressed body cannot win, so leave out full-size convicts and Jack Dempseys.",
+  "care": "Provide a cave on sand and enough floor for others to escape a breeding pair. Never release or sell fry as pure convicts, and expect some shops to list larger blood-parrot crosses under the blue tiger name.",
+  "sexing": "Females usually show an orange or pinkish belly. Males are larger with longer dorsal and anal tips.",
+  "look": {
+   "primary": "#A9BCD0",
+   "secondary": "#2E3A4A",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Polar Blue Parrot Convict",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/polar-blue-parrot-convict"
+   },
+   {
+    "title": "PetSmart: Polar Blue Tiger Parrot Cichlid",
+    "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/polar-blue-tiger-parrot-cichlid-77192.html"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Aequidens pulcher",
+   "Aequidens latifrons (misapplied)"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-acara"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "blue-acara",
+  "name": "Blue Acara",
+  "scientific": "Andinoacara pulcher",
+  "origin": "Trinidad and Tobago and northern Venezuela",
+  "sizeCm": 16,
+  "bodyShape": "standard",
+  "minTankL": 200,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   28
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "groupNote": "Keep one or a pair. To get a pair, raise six young fish and remove the extras once two bond.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "bloodworm",
+   "brine shrimp",
+   "chopped mussel",
+   "earthworms",
+   "mysis"
+  ],
+  "flags": [
+   "digger",
+   "territorial"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   8,
+   25
+  ],
+  "compatibility": "One of the calmer 15 cm cichlids: good with Corydoras, bristlenose plecos, Congo-sized tetras, severums and firemouths. Fish under 4 cm are at risk, and the pair clears the floor around it when it has eggs.",
+  "care": "Very forgiving of tap water but not of dirty water, so change about a third each week. Offer a flat stone and sand to steer digging away from plants.",
+  "sexing": "Males have pointed dorsal and anal fins; on females those fins are rounded.",
+  "look": {
+   "primary": "#6E8C93",
+   "secondary": "#59C8D8",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Andinoacara pulcher",
+    "url": "https://www.seriouslyfish.com/species/andinoacara-pulcher/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Blue Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/blue-acara"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "EBA",
+   "Neon blue acara",
+   "Powder blue acara",
+   "Andinoacara sp. Electric Blue"
+  ],
+  "varieties": [],
+  "covers": [
+   "electric-blue-acara"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "id": "electric-blue-acara",
+  "name": "Electric Blue Acara",
+  "scientific": "Andinoacara pulcher (ornamental form)",
+  "origin": "Asian fish farms; not found in the wild",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 160,
+  "minTankLengthCm": 100,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   6.5,
+   7.6
+  ],
+  "gh": [
+   3,
+   15
+  ],
+  "groupNote": "Fine alone or as a pair. A group of five or six needs 300 L or more.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "slow-sinking pellets",
+   "flake",
+   "bloodworm",
+   "mosquito larvae",
+   "brine shrimp",
+   "mysis"
+  ],
+  "flags": [
+   "territorial"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Among the easiest medium cichlids for a planted community with rainbowfish, larger tetras, Corydoras, angelfish or keyhole cichlids. Avoid convicts and Jack Dempseys, and do not trust it with neon tetras or shrimp.",
+  "care": "Inspect before buying, because this strain has a high rate of bent jaws, short gill covers and fish that fail to gain weight. Many breeders suspect an old cross with the blue ram, but that has not been proven.",
+  "sexing": "Males reach about 12 to 16 cm with longer fin tips. Females stay nearer 8 to 11 cm and look fuller.",
+  "look": {
+   "primary": "#3FA9E0",
+   "secondary": "#F2A24A",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Electric Blue Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/electric-blue-acara"
+   },
+   {
+    "title": "Practical Fishkeeping: Electric blues",
+    "url": "https://www.practicalfishkeeping.co.uk/features/electric-blues/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Aureus cichlid",
+   "Golden firemouth",
+   "Gold flash cichlid",
+   "Cichlasoma aureum"
+  ],
+  "varieties": [
+   "Blue form",
+   "Gold form"
+  ],
+  "covers": [
+   "blue-flash"
+  ],
+  "minGroup": 4,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "blue-flash-cichlid",
+  "name": "Blue Flash Cichlid",
+  "scientific": "Thorichthys aureus",
+  "origin": "Atlantic slope from Belize to the Motagua River, Guatemala and Honduras",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7.2,
+   8.2
+  ],
+  "gh": [
+   6,
+   15
+  ],
+  "groupNote": "A colony of four to eight shows its throat-flaring best. Once a pair spawns the others need space to retreat.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "flake",
+   "mysis",
+   "brine shrimp",
+   "bloodworm",
+   "daphnia"
+  ],
+  "flags": [
+   "digger",
+   "fine-sand",
+   "territorial",
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   10,
+   30
+  ],
+  "compatibility": "Bluffs far more than it bites, so match it with swordtails, mollies, rainbow cichlids or T-bars. Do not house it with firemouths or ellioti, which cross with it.",
+  "care": "It feeds by sifting, so use fine sand and small sinking food. Loud tankmates such as Salvin's cichlid keep it hiding and off its food.",
+  "sexing": "Females are smaller and rounder with a dark blotch in the dorsal fin. Males have trailing fin tips and no blotch.",
+  "look": {
+   "primary": "#C9B56B",
+   "secondary": "#4FA6D8",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Aureus Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/aureus"
+   },
+   {
+    "title": "FishBase: Thorichthys aureus",
+    "url": "https://www.fishbase.se/summary/Thorichthys-aureus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/3/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Chiseltooth cichlid",
+   "Chisel mouth cichlid",
+   "Vieja bocourti",
+   "Theraps bocourti",
+   "Cichlasoma bocourti"
+  ],
+  "varieties": [],
+  "covers": [
+   "bocourti-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "bocourti-cichlid",
+  "name": "Bocourti Cichlid",
+  "scientific": "Cincelichthys bocourti",
+  "origin": "Lakes and slow rivers of eastern Guatemala and Belize",
+  "sizeCm": 30,
+  "bodyShape": "deep",
+  "minTankL": 600,
+  "minTankLengthCm": 180,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   7.5,
+   8.5
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "Grow out six mixed-size juveniles in a big tank; picking only the biggest often leaves you with all males.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "herbivore",
+  "foods": [
+   "spirulina sticks",
+   "green flake",
+   "algae wafers",
+   "blanched vegetables",
+   "soft fruit",
+   "small pellets"
+  ],
+  "flags": [
+   "plant-eater",
+   "territorial",
+   "digger",
+   "needs-cover",
+   "hard-water",
+   "fine-sand"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   20,
+   40
+  ],
+  "compatibility": "Shy for a 30 cm Central American fish, so give it calm company such as pearsei, uaru-sized grazers or silver dollars. Red devils and jaguars will keep it cornered.",
+  "care": "The mouth stays small even in adults, so use modest pellet sizes and plenty of greens. Its wild population is rated Near Threatened, so ask for captive-bred stock.",
+  "sexing": "Males grow faster and end up larger and heavier. There is no dependable colour difference in young fish.",
+  "look": {
+   "primary": "#B7B08A",
+   "secondary": "#3B4A3A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Bocourti Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/bocourti-cichlid"
+   },
+   {
+    "title": "FishBase: Cincelichthys bocourti",
+    "url": "https://www.fishbase.se/summary/Cincelichthys-bocourti.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Pearlscale cichlid",
+   "Lowland cichlid",
+   "Carpintis Texas cichlid",
+   "Escondido carpintis",
+   "Cichlasoma carpintis"
+  ],
+  "varieties": [
+   "Electric Blue Carpintis",
+   "Super Green Texas",
+   "Escondido"
+  ],
+  "covers": [
+   "carpintis-texas-cichlid",
+   "electric-blue-carpintis",
+   "green-texas-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "carpintis-cichlid",
+  "name": "Green Texas Cichlid (Carpintis)",
+  "scientific": "Herichthys carpintis",
+  "origin": "Lower Panuco drainage, north-eastern Mexico",
+  "sizeCm": 24,
+  "bodyShape": "deep",
+  "minTankL": 320,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   7,
+   8.2
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "groupNote": "Usually kept singly. For breeding, let a pair form from juveniles and have a divider ready.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "spirulina flake",
+   "brine shrimp",
+   "krill",
+   "blanched greens"
+  ],
+  "flags": [
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "hybridises",
+   "hard-water"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   10,
+   40
+  ],
+  "compatibility": "In a 180 cm tank it can live with Jack Dempseys, green terrors or a large pleco. Slender or timid fish are attacked and small ones eaten.",
+  "care": "Expect rearranged gravel and uprooted plants, so set heavy rock on the glass first. Shops call it Texas cichlid, but the true Rio Grande cichlid is a different species with finer spots in rows.",
+  "sexing": "Females carry a black blotch in the dorsal fin. Males are larger, more spangled and may grow a hump.",
+  "look": {
+   "primary": "#3F6B66",
+   "secondary": "#9FE3DC",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Herichthys carpintis",
+    "url": "https://www.seriouslyfish.com/species/herichthys-carpintis/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Carpintis Texas Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/texas-cichlid"
+   },
+   {
+    "title": "Wikipedia: Texas cichlid",
+    "url": "https://en.wikipedia.org/wiki/Texas_cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Emerald cichlid",
+   "Cichlasoma temporale",
+   "Heros crassa"
+  ],
+  "varieties": [],
+  "covers": [
+   "chocolate-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "chocolate-cichlid",
+  "name": "Chocolate Cichlid",
+  "scientific": "Hypselecara temporalis",
+  "origin": "Amazon basin of Peru, Colombia and Brazil, plus coastal rivers to the Oyapock",
+  "sizeCm": 27,
+  "bodyShape": "deep",
+  "minTankL": 400,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   0,
+   12
+  ],
+  "groupNote": "Keep singly or as a compatible pair; same-species rivals squabble as they mature.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "algae wafers",
+   "earthworms",
+   "prawn",
+   "mosquito larvae",
+   "blanched greens"
+  ],
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   10,
+   35
+  ],
+  "compatibility": "A placid giant that suits silver dollars, severums, large Geophagus and big plecos. Skip pushy Central Americans, and expect small tetras to be eaten.",
+  "care": "Moderate the current and give it tall wood to hang beside, because it hovers rather than cruises. Pairs spawn on upright slate and become far less tolerant while guarding.",
+  "sexing": "Males grow much larger with a heavy forehead and trailing fin tips.",
+  "look": {
+   "primary": "#8A4B2C",
+   "secondary": "#D9A441",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Hypselecara temporalis",
+    "url": "https://www.seriouslyfish.com/species/hypselecara-temporalis/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Chocolate Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/chocolate-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 11",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/11/"
+   },
+   {
+    "title": "WA DPIRD: High-risk non-endemic fish listed as noxious elsewhere in Australia",
+    "url": "https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/high_risk_non_endemic_fish_list.pdf"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Wallaciia compressiceps",
+   "Tocantins dwarf pike"
+  ],
+  "varieties": [],
+  "covers": [
+   "compressiceps-dwarf-pike-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "id": "compressiceps-dwarf-pike-cichlid",
+  "name": "Compressiceps Dwarf Pike Cichlid",
+  "scientific": "Crenicichla compressiceps",
+  "origin": "Lower Rio Tocantins, Brazil",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "swallowsCm": 4.5,
+  "minTankL": 150,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   5.5,
+   6.8
+  ],
+  "gh": [
+   2,
+   8
+  ],
+  "groupNote": "One fish or a single pair per tank unless there are caves and broken sight lines for more.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "mysis",
+   "chopped earthworm",
+   "live blackworms",
+   "small sinking pellets once weaned"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "wild-caught",
+   "shrimp-eater",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "priceUsd": [
+   25,
+   45
+  ],
+  "compatibility": "Swallows fish up to about half its own length, so choose deep-bodied tetras or pencilfish well over 5 cm. Dwarf Apistogramma and Corydoras lose the fight for floor space.",
+  "care": "Wild fish may ignore dry food for weeks, so ask what it is eating before you buy. It reacts badly to dissolved waste; small frequent water changes suit it.",
+  "sexing": "Males show striped yellow fins. Ripe females develop a reddish belly.",
+  "look": {
+   "primary": "#C7B07A",
+   "secondary": "#5A3E28",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Wallaciia compressiceps",
+    "url": "https://www.seriouslyfish.com/species/crenicichla-compressiceps/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 8",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/8/"
+   },
+   {
+    "title": "WA DPIRD: High-risk non-endemic fish listed as noxious elsewhere in Australia",
+    "url": "https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/high_risk_non_endemic_fish_list.pdf"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Zebra cichlid",
+   "Cichlasoma nigrofasciatum",
+   "Archocentrus nigrofasciatus",
+   "Cryptoheros nigrofasciatus"
+  ],
+  "varieties": [
+   "Black Convict",
+   "Pink or White Convict",
+   "Albino Convict",
+   "Marble Convict",
+   "Long-fin Convict"
+  ],
+  "covers": [
+   "convict-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "convict-cichlid",
+  "name": "Convict Cichlid",
+  "scientific": "Amatitlania nigrofasciata",
+  "origin": "Rivers and lakes of Guatemala, El Salvador, Honduras and neighbouring Central America",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 150,
+  "minTankLengthCm": 90,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   6,
+   20
+  ],
+  "groupNote": "A single fish or one pair. A male and female will breed, so decide first what happens to several hundred fry a year.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "flake",
+   "bloodworm",
+   "brine shrimp",
+   "spirulina flake",
+   "blanched peas"
+  ],
+  "flags": [
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "hybridises",
+   "invasive-regulated",
+   "snail-eater"
+  ],
+  "lifespanYears": [
+   8,
+   10
+  ],
+  "priceUsd": [
+   4,
+   10
+  ],
+  "compatibility": "A 12 cm pair with fry will drive off fish three times its size. Keep pairs alone, or mix a single fish with Jack Dempseys, Salvin's cichlids or a large pleco in 300 L or more.",
+  "care": "Hard to kill and quick to breed; control of the offspring is the real challenge, since shops rarely want them. Keep one sex if you do not want fry.",
+  "sexing": "Females are smaller with orange scales on the belly, the reverse of most cichlids. Males have long fin points and a steeper forehead.",
+  "look": {
+   "primary": "#AEB4B8",
+   "secondary": "#1B1D22",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Amatitlania nigrofasciata",
+    "url": "https://www.seriouslyfish.com/species/amatitlania-nigrofasciata/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Convict Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/convict-cichlid"
+   },
+   {
+    "title": "FishBase: Amatitlania nigrofasciata",
+    "url": "https://www.fishbase.se/summary/Amatitlania-nigrofasciata.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Biajaca",
+   "Cichlasoma tetracanthum"
+  ],
+  "varieties": [],
+  "covers": [
+   "cuban-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "cuban-cichlid",
+  "name": "Cuban Cichlid",
+  "scientific": "Nandopsis tetracanthus",
+  "origin": "Rivers and lakes of Cuba",
+  "sizeCm": 27,
+  "bodyShape": "standard",
+  "minTankL": 600,
+  "minTankLengthCm": 180,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8.2
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "groupNote": "Keep one, or a pair formed from young fish in 200 cm or more. Remove the rest once two bond.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "earthworms",
+   "shrimp",
+   "krill",
+   "mussel",
+   "spirulina flake"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "hard-water",
+   "shrimp-eater",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Tankmates must be bulky and confident, such as Jack Dempseys or a large pleco in a two metre tank. Tempers vary, and fish raised together from youth are tolerated best. Not for tanks with acaras, geophagus or barbs.",
+  "care": "Hard, alkaline water suits it, and it copes with slight salinity because it enters river mouths. Rare in shops, so buy several juveniles when you see them if you want a pair.",
+  "sexing": "Males are larger and white to beige with black spots. Females show more colour and some vertical bars.",
+  "look": {
+   "primary": "#D8D4C4",
+   "secondary": "#17171A",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Nandopsis tetracanthus",
+    "url": "https://www.fishbase.se/summary/Nandopsis-tetracanthus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/3/"
+   },
+   {
+    "title": "WA DPIRD: High-risk non-endemic fish listed as noxious elsewhere in Australia",
+    "url": "https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/high_risk_non_endemic_fish_list.pdf"
+   },
+   {
+    "title": "AquaInfo: Cuban Cichlid",
+    "url": "https://aquainfo.nl/en/article/nandopsis-tetracanthus-cuban-cichlid/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Green-streaked eartheater",
+   "Geophagus cupido"
+  ],
+  "varieties": [],
+  "covers": [
+   "cupid-cichlid"
+  ],
+  "minGroup": 6,
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "cupid-cichlid",
+  "name": "Cupid Cichlid",
+  "scientific": "Biotodoma cupido",
+  "origin": "Amazon basin from Peru to the Tocantins, and the Essequibo in Guyana",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 300,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   1,
+   6
+  ],
+  "groupNote": "Six to eight form a mild hierarchy. Two or three tend to end with one bullied fish.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "fine sinking granules",
+   "spirulina flake",
+   "bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "mosquito larvae"
+  ],
+  "flags": [
+   "fine-sand",
+   "needs-cover",
+   "digger",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Choose quiet soft-water fish such as rummynose tetras, pencilfish, hatchetfish and small Geophagus. Severums and acaras muscle it away from food.",
+  "care": "Feed three or four small meals a day over soft sand, because it picks and sifts rather than gulps. Stable, low-nitrate soft water is essential, and it is a poor choice for a new tank.",
+  "sexing": "Males tend to be deeper with longer dorsal and tail streamers. Blue cheek lines in males versus spots in females is a useful but uncertain clue.",
+  "look": {
+   "primary": "#C7BE96",
+   "secondary": "#3E9FB0",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Biotodoma cupido",
+    "url": "https://www.seriouslyfish.com/species/biotodoma-cupido/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Cupid Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/cupid-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Cichlasoma cutteri",
+   "Archocentrus cutteri"
+  ],
+  "varieties": [],
+  "covers": [
+   "cutters-blue-eye-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "cutters-blue-eye-cichlid",
+  "name": "Cutter's Blue Eye Cichlid",
+  "scientific": "Cryptoheros cutteri",
+  "origin": "Atlantic streams of Honduras and Guatemala",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 150,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "Best as one compatible pair per tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "flake",
+   "mysis",
+   "brine shrimp",
+   "mosquito larvae"
+  ],
+  "flags": [
+   "territorial",
+   "digger",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   9
+  ],
+  "priceUsd": [
+   10,
+   15
+  ],
+  "compatibility": "Swordtails, mollies and larger characins act as useful target fish that keep the pair bonded. Leave out jade-eyes, convicts and other Cryptoheros, since they interbreed.",
+  "care": "A cave with a sand floor is where everything happens; pairs move fry between pits, so skip rooted plants near it. Allow at least a metre between the cave and any bottom-dwelling tankmate.",
+  "sexing": "Males are longer finned with a slight hump. Females show dark spots and metallic flecks in the dorsal fin.",
+  "look": {
+   "primary": "#C8B48A",
+   "secondary": "#5FB3C7",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Cutter's Blue Eye Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/cutter-s-blue-eye-cichlid"
+   },
+   {
+    "title": "FishBase: Cryptoheros cutteri",
+    "url": "https://www.fishbase.se/summary/Cryptoheros-cutteri.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Thorichthys ellioti",
+   "Spotcheek cichlid",
+   "Cichlasoma ellioti"
+  ],
+  "varieties": [],
+  "covers": [
+   "ellioti-cichlid"
+  ],
+  "minGroup": 4,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "ellioti-cichlid",
+  "name": "Ellioti Cichlid",
+  "scientific": "Thorichthys maculipinnis",
+  "origin": "Papaloapan River basin, eastern Mexico",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 260,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7.2,
+   8.2
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "groupNote": "A small colony suits it better than a pair; allow a 150 cm tank for more than four adults.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking granules",
+   "flake",
+   "blanched greens",
+   "bloodworm",
+   "mysis",
+   "daphnia"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger",
+   "territorial",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Mostly bluff, with flared gills instead of bites. Good with platies, swordtails, rainbow cichlids and calm catfish; a Jack Dempsey or convict pair will keep it pinned down.",
+  "care": "Go easy on rich protein and keep some vegetable food in the mix. Sift-feeding on sharp gravel damages it, so use rounded sand.",
+  "sexing": "Females have a dark smudge in the middle of the dorsal fin and are rounder. Males lack the smudge and grow larger.",
+  "look": {
+   "primary": "#B9A77F",
+   "secondary": "#C24A3A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Ellioti Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/ellioti-cichlid"
+   },
+   {
+    "title": "FishBase: Thorichthys maculipinnis",
+    "url": "https://www.fishbase.se/summary/Thorichthys-maculipinnis.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Paratheraps fenestratus",
+   "Paraneetroplus fenestratus",
+   "Cichlasoma fenestratum",
+   "Blackstripe cichlid"
+  ],
+  "varieties": [
+   "Pink fenestrata"
+  ],
+  "covers": [
+   "fenestratum-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "fenestratum-cichlid",
+  "name": "Fenestratum Cichlid",
+  "scientific": "Vieja fenestrata",
+  "origin": "Papaloapan and Chachalacas river systems, Mexico",
+  "sizeCm": 28,
+  "bodyShape": "deep",
+  "minTankL": 450,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   7,
+   7.8
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "groupNote": "One adult, or a bonded pair watched for bullying of the female.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "herbivore",
+  "foods": [
+   "cichlid pellets with spirulina",
+   "algae wafers",
+   "blanched spinach",
+   "prawn",
+   "mussel"
+  ],
+  "flags": [
+   "plant-eater",
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   10,
+   30
+  ],
+  "compatibility": "In 700 L with plenty of bogwood it can share with Texas cichlids, red terrors of similar size or a large armoured catfish, though success depends on the fish. Its own species is the usual target.",
+  "care": "Adults take years to develop the pink head, so do not judge drab 6 cm juveniles. Mixed Vieja tanks produce unsellable hybrids.",
+  "sexing": "Males are larger, brighter and humped, with drawn-out dorsal and anal fins.",
+  "look": {
+   "primary": "#D68C7C",
+   "secondary": "#1E1E22",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Vieja fenestrata",
+    "url": "https://www.seriouslyfish.com/species/vieja-fenestrata/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Fenestratum Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/fenestratum-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Festive cichlid",
+   "Flag cichlid",
+   "Mesonauta insignis",
+   "Mesonauta mirificus",
+   "Mesonauta egregius",
+   "Cichlasoma festivum"
+  ],
+  "varieties": [],
+  "covers": [
+   "festivum-cichlid"
+  ],
+  "minGroup": 5,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "festivum",
+  "name": "Festivum",
+  "scientific": "Mesonauta festivus",
+  "origin": "Amazon and Paraguay basins of Brazil, Bolivia, Peru and Paraguay",
+  "sizeCm": 14,
+  "bodyShape": "deep",
+  "swallowsCm": 3.5,
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "groupNote": "Timid alone. Five or more give it the confidence to come out and feed.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "small pellets",
+   "spirulina flake",
+   "bloodworm",
+   "brine shrimp",
+   "blanched greens"
+  ],
+  "flags": [
+   "needs-cover",
+   "plant-eater",
+   "territorial"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   10,
+   20
+  ],
+  "compatibility": "A natural companion for angelfish, and good with Geophagus, larger tetras and Corydoras. Boisterous barbs and Central American cichlids scare it off its food, and neon tetras may be eaten.",
+  "care": "Give tall plants, reeds or upright wood to slip between, because open tanks leave it panicky. Several Mesonauta species are sold as festivum, all with the same needs.",
+  "sexing": "Males are slightly bigger with longer dorsal and anal tips. Certainty comes only at spawning.",
+  "look": {
+   "primary": "#B9B56A",
+   "secondary": "#1F1E1A",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Mesonauta festivus",
+    "url": "https://www.seriouslyfish.com/species/mesonauta-festivus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Festive Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/festive-cichlid-"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Cichlasoma meeki",
+   "Red-breasted cichlid"
+  ],
+  "varieties": [],
+  "covers": [
+   "firemouth-cichlid"
+  ],
+  "minGroup": 2,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "firemouth-cichlid",
+  "name": "Firemouth Cichlid",
+  "scientific": "Thorichthys meeki",
+  "origin": "Atlantic slope of southern Mexico, Belize and Guatemala",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 200,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   29
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   6,
+   18
+  ],
+  "groupNote": "A pair suits 200 L. A group of eight is closer to natural but needs a 150 to 180 cm tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "flake with plant matter",
+   "bloodworm",
+   "brine shrimp",
+   "tubifex",
+   "daphnia"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger",
+   "territorial",
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   8,
+   10
+  ],
+  "priceUsd": [
+   6,
+   20
+  ],
+  "compatibility": "Pairs well with swordtails, mollies, larger tetras, rainbow cichlids and armoured catfish. The red throat display is mostly bluff, so convicts, Salvin's cichlids and Jack Dempseys often win.",
+  "care": "Lay fine sand, since it sifts mouthfuls all day and can damage its gills on sharp gravel. Expect short bursts of aggression around eggs and give other fish somewhere to go.",
+  "sexing": "Males are larger and redder under the throat with trailing dorsal and anal tips. Young fish look alike.",
+  "look": {
+   "primary": "#8E8C86",
+   "secondary": "#D8402A",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Thorichthys meeki",
+    "url": "https://www.seriouslyfish.com/species/thorichthys-meeki/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Firemouth Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/firemouth-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Luohan",
+   "Hua Luo Han",
+   "Flower horn"
+  ],
+  "varieties": [
+   "Zhen Zhu",
+   "Kamfa",
+   "Kamfamalau",
+   "Golden Monkey",
+   "Golden Base",
+   "Golden Trimac"
+  ],
+  "covers": [
+   "flowerhorn-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.8,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "flowerhorn-cichlid",
+  "name": "Flowerhorn Cichlid",
+  "scientific": "Hybrid (mainly Amphilophus trimaculatus crosses)",
+  "origin": "Farm-bred hybrid, developed in Malaysia in the 1990s",
+  "sizeCm": 30,
+  "bodyShape": "stocky",
+  "minTankL": 400,
+  "minTankLengthCm": 150,
+  "tempC": [
+   26,
+   29
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "Strictly one to a tank. Breeding attempts need a divider and constant watching.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "quality hybrid cichlid pellets",
+   "krill",
+   "mysis",
+   "prawn",
+   "spinach",
+   "shelled peas"
+  ],
+  "flags": [
+   "hybrid",
+   "species-only",
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "jumper",
+   "invasive-regulated",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   25,
+   300
+  ],
+  "compatibility": "Plan on a tank of its own; it attacks tankmates, reflections and often your hand. Even large plecos get their eyes and fins damaged.",
+  "care": "Oversized filtration and steady warm water matter most, because dirty water leads to hole-in-the-head and overfeeding to gut blockages. Fit a heavy lid and a heater guard, and check import rules, since Australia bans them.",
+  "sexing": "Males usually have the bigger head hump and longer fins, and many are sterile. Females often show black dots in the dorsal fin.",
+  "look": {
+   "primary": "#D9503A",
+   "secondary": "#1D1B22",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Flowerhorn Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/flowerhorn-cichlid"
+   },
+   {
+    "title": "Wikipedia: Flowerhorn cichlid",
+    "url": "https://en.wikipedia.org/wiki/Flowerhorn_cichlid"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Geophagus surinamensis (misapplied)",
+   "Suriname eartheater (misapplied)"
+  ],
+  "varieties": [],
+  "covers": [
+   "geophagus-altifons"
+  ],
+  "minGroup": 6,
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "geophagus-altifrons",
+  "name": "Altifrons Eartheater",
+  "scientific": "Geophagus altifrons",
+  "origin": "Middle and lower Amazon basin, Brazil",
+  "sizeCm": 25,
+  "bodyShape": "standard",
+  "minTankL": 650,
+  "minTankLengthCm": 180,
+  "tempC": [
+   26,
+   30
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "groupNote": "Six or more spread out the pecking order. Two or three leave the weakest hounded.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "fine sinking granules",
+   "spirulina pellets",
+   "bloodworm",
+   "brine shrimp",
+   "mosquito larvae",
+   "tubifex"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   13,
+   55
+  ],
+  "compatibility": "Excellent below severums, angelfish, silver dollars and shoaling characins. Keep territorial floor dwellers such as pike cichlids away, and do not trust it with stingrays, which have eaten eartheaters at night.",
+  "care": "Bare soft sand across most of the floor is non-negotiable, as it sieves for food all day and gravel injures the gills. Feed small amounts three or four times daily and keep nitrate low.",
+  "sexing": "No dependable outward sign. The female's egg tube is visible only while spawning.",
+  "look": {
+   "primary": "#C9BE8E",
+   "secondary": "#5FC3C9",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Geophagus altifrons",
+    "url": "https://www.seriouslyfish.com/species/geophagus-altifrons/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Suriname Eartheater (G. altifrons)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/geophagus-altifrons"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 9",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/9/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Geophagus sp. Porto Franco",
+   "Tocantins eartheater"
+  ],
+  "varieties": [],
+  "covers": [
+   "geophagus-sveni"
+  ],
+  "minGroup": 6,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "geophagus-sveni",
+  "name": "Sven's Eartheater",
+  "scientific": "Geophagus sveni",
+  "origin": "Middle Rio Tocantins drainage, Brazil",
+  "sizeCm": 19,
+  "bodyShape": "standard",
+  "minTankL": 450,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "groupNote": "Buy six to eight juveniles together so rank is settled while they are small.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "fine granules",
+   "daphnia",
+   "bloodworm",
+   "mosquito larvae",
+   "brine shrimp"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   15,
+   60
+  ],
+  "compatibility": "Suits angelfish, Congo and diamond tetras, festivums and plecos. It clears food quickly, so slow Corydoras need their own feeding spot after lights out.",
+  "care": "Offer food in small particles, because it chews and sifts rather than biting chunks. Colour and fin streamers develop only in mature, clean tanks with a wide sandy floor.",
+  "sexing": "Adult males are bigger and brighter with longer tail and dorsal filaments.",
+  "look": {
+   "primary": "#D1B45C",
+   "secondary": "#4FB8C4",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Sven's Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/south-american-cichlids/sven-s-eartheater"
+   },
+   {
+    "title": "FishBase: Geophagus sveni",
+    "url": "https://www.fishbase.se/summary/Geophagus-sveni.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Alto Sinu eartheater",
+   "Gold Dust Geo"
+  ],
+  "varieties": [],
+  "covers": [
+   "gold-dust-eartheater"
+  ],
+  "minGroup": 4,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "gold-dust-eartheater",
+  "name": "Gold Dust Eartheater",
+  "scientific": "Geophagus sp. 'Alto Sinu'",
+  "origin": "Upper Rio Sinu drainage, Colombia",
+  "sizeCm": 17,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "groupNote": "One male with three or more females. Two males need a much longer tank.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking cichlid granules",
+   "flake",
+   "bloodworm",
+   "mysis",
+   "brine shrimp",
+   "chopped krill"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger",
+   "one-male",
+   "conspecific-aggression"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   20,
+   35
+  ],
+  "compatibility": "Midwater companions such as emperor tetras, headstanders and silver dollars work well. Do not mix it with red hump eartheaters, a close relative it may cross with.",
+  "care": "Males chase females hard, so add wood and rock to break the view and keep the sex ratio female-heavy. The female holds the brood in her mouth for two to three weeks and needs quiet then.",
+  "sexing": "Mature males are much larger with a rounded forehead and gold flecking. Females are smaller and plainer.",
+  "look": {
+   "primary": "#B79A4B",
+   "secondary": "#E6C65A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Gold Dust Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/south-american-cichlids/gold-dust-eartheater"
+   },
+   {
+    "title": "Seriously Fish: Geophagus steindachneri (closest relative)",
+    "url": "https://www.seriouslyfish.com/species/geophagus-steindachneri/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Gold saum",
+   "Aequidens rivulatus",
+   "Orange seam green terror",
+   "Goldsaumbuntbarsch"
+  ],
+  "varieties": [
+   "Gold Saum Green Terror"
+  ],
+  "covers": [
+   "green-terror",
+   "gold-saum-green-terror"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "green-terror",
+  "name": "Green Terror (Gold Saum)",
+  "scientific": "Andinoacara rivulatus",
+  "origin": "Pacific coastal rivers of Ecuador and northern Peru",
+  "sizeCm": 22,
+  "bodyShape": "standard",
+  "minTankL": 320,
+  "minTankLengthCm": 150,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "groupNote": "Keep one, or a pair that chose each other from six youngsters. A male may kill a female he has not accepted.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid sticks",
+   "earthworms",
+   "prawn",
+   "mysis",
+   "blanched peas",
+   "spirulina flake"
+  ],
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "predator"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   13,
+   40
+  ],
+  "compatibility": "From about 650 L it can share with Jack Dempseys, large plecos and fast silver dollars. Remove tankmates once a pair forms.",
+  "care": "It comes from cooler coastal rivers, so 21 to 25 C is better for the long term than discus-like heat. Buy young and expect the temper to rise past 12 cm.",
+  "sexing": "Males are far larger with a forehead hump and long fin tips. Females stay smaller, darker and rounded in the fins.",
+  "look": {
+   "primary": "#4F7F78",
+   "secondary": "#F2A33A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Andinoacara rivulatus",
+    "url": "https://www.seriouslyfish.com/species/andinoacara-rivulatus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Gold Saum Green Terror",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/green-terror"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "HRP",
+   "HRP cichlid",
+   "Cryptoheros sp. Honduran Red Point",
+   "Amatitlania siquia (some authors)"
+  ],
+  "varieties": [],
+  "covers": [
+   "honduran-red-point"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "honduran-red-point",
+  "name": "Honduran Red Point",
+  "scientific": "Amatitlania sp. 'Honduran Red Point'",
+  "origin": "Rio Danli, Honduras",
+  "sizeCm": 10,
+  "bodyShape": "standard",
+  "minTankL": 120,
+  "minTankLengthCm": 80,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   6,
+   20
+  ],
+  "groupNote": "Normally one pair per tank; a second pair needs 200 L or more with caves at each end.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "flake",
+   "mysis",
+   "brine shrimp",
+   "mosquito larvae",
+   "chopped prawn"
+  ],
+  "flags": [
+   "territorial",
+   "digger",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "Noticeably milder than a convict, so swordtails, giant danios and robust tetras can stay in a 150 L tank with a pair. Never add convicts, sajica or other close relatives, because fry will be hybrids.",
+  "care": "A flowerpot on its side, sand and hard water are all it asks for. Colour is best on fish with moderate current and varied frozen food.",
+  "sexing": "Females have metallic blue fins and a few orange belly scales. Males are larger with orange-red dorsal and tail fins.",
+  "look": {
+   "primary": "#8FB4CC",
+   "secondary": "#E0643A",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Honduran Red Point",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/honduran-red-point"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   },
+   {
+    "title": "Practical Fishkeeping: How do I keep Honduran red points?",
+    "url": "https://www.practicalfishkeeping.co.uk/features/how-do-i-keep-honduran-red-points/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Inka stone cichlid"
+  ],
+  "varieties": [],
+  "covers": [
+   "inca-stone-cichlid"
+  ],
+  "minGroup": 8,
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "inca-stone-cichlid",
+  "name": "Inca Stone Cichlid",
+  "scientific": "Tahuantinsuyoa macantzatza",
+  "origin": "Aguaytia River basin, Ucayali drainage, Peru",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   10
+  ],
+  "groupNote": "Eight juveniles let natural pairs form; expect harmless arm-wrestling among males.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "slow-sinking granules",
+   "small cichlid pellets",
+   "flake",
+   "mysis",
+   "daphnia",
+   "bloodworm"
+  ],
+  "flags": [
+   "needs-cover",
+   "territorial",
+   "digger"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   7,
+   25
+  ],
+  "compatibility": "Mix with medium tetras, hatchetfish, Corydoras and other quiet cichlids of about 10 cm. It backs down from acaras and anything pushier.",
+  "care": "Scatter loose leaves or small slates, because pairs lay on objects they can drag to safety and then carry the young in the mouth. Use a mature tank with gentle flow.",
+  "sexing": "Mature males are more colourful with extended dorsal and anal fins.",
+  "look": {
+   "primary": "#7D6E5A",
+   "secondary": "#4AA7C4",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Inca Stone Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/inca-stone-cichlid"
+   },
+   {
+    "title": "FishBase: Tahuantinsuyoa macantzatza",
+    "url": "https://www.fishbase.se/summary/Tahuantinsuyoa-macantzatza.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 13",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/13/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Cichlasoma octofasciatum",
+   "Nandopsis octofasciatum",
+   "Cichlasoma biocellatum",
+   "EBJD"
+  ],
+  "varieties": [
+   "Electric Blue Jack Dempsey",
+   "Platinum Jack Dempsey"
+  ],
+  "covers": [
+   "jack-dempsey"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "jack-dempsey",
+  "name": "Jack Dempsey",
+  "scientific": "Rocio octofasciata",
+  "origin": "Atlantic slope from southern Mexico to Honduras",
+  "sizeCm": 22,
+  "bodyShape": "stocky",
+  "minTankL": 280,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   28
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "Hold as a single fish or a bonded pair. Same-sex adults fight in anything but a very large tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "sinking cichlid pellets",
+   "frozen daphnia",
+   "bloodworm",
+   "shrimp",
+   "earthworms",
+   "mosquito larvae"
+  ],
+  "flags": [
+   "territorial",
+   "predator",
+   "digger",
+   "conspecific-aggression",
+   "needs-cover",
+   "shrimp-eater",
+   "snail-eater",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   8,
+   50
+  ],
+  "compatibility": "In a 150 cm tank it can mix with firemouths, larger silver dollars, Salvin's cichlids or a big pleco. The electric blue strain is smaller and milder and should not live with normal Dempseys.",
+  "care": "Dim light and caves calm it and deepen its colour. Electric blue fish are inbred and fragile, so look for straight spines and full bellies, and keep nitrate especially low.",
+  "sexing": "Females show more blue spangling on the lower face and gill cover. Males are larger with pointed fins and fewer cheek spangles.",
+  "look": {
+   "primary": "#2E3340",
+   "secondary": "#4FC3E8",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Rocio octofasciata",
+    "url": "https://www.seriouslyfish.com/species/rocio-octofasciata/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Jack Dempsey",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/jack-dempsey"
+   },
+   {
+    "title": "Practical Fishkeeping: Electric blues",
+    "url": "https://www.practicalfishkeeping.co.uk/features/electric-blues/"
+   },
+   {
+    "title": "Wikipedia: Jack Dempsey (fish)",
+    "url": "https://en.wikipedia.org/wiki/Jack_Dempsey_(fish)"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Blue-eye cichlid",
+   "Archocentrus spilurus",
+   "Cichlasoma spilurum"
+  ],
+  "varieties": [],
+  "covers": [
+   "jade-eye-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "jade-eye-cichlid",
+  "name": "Jade-eye Cichlid",
+  "scientific": "Cryptoheros spilurus",
+  "origin": "Atlantic slope lakes and slow rivers from Belize to Nicaragua",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 150,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "groupNote": "One pair only. Two pairs clash even in larger tanks.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "granules",
+   "small cichlid pellets",
+   "mysis",
+   "mosquito larvae",
+   "brine shrimp"
+  ],
+  "flags": [
+   "territorial",
+   "digger",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   9
+  ],
+  "priceUsd": [
+   9,
+   15
+  ],
+  "compatibility": "A pair can be the only cichlids in 150 L with mollies or swordtails; add robust medium fish only from 150 cm upward. Keep apart from Cutter's, convict and T-bar cichlids.",
+  "care": "Give a pit-friendly sand floor and a cave, and expect 300 or more fry from a good pair. It is less fierce than a convict but still rules the lower half of a small tank.",
+  "sexing": "Females are up to a third smaller with a dark metallic patch in the dorsal fin. Older males grow a slight hump.",
+  "look": {
+   "primary": "#B9A98A",
+   "secondary": "#4FA9B8",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Jade-eye Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/jade-eye-cichlid-"
+   },
+   {
+    "title": "FishBase: Cryptoheros spilurus",
+    "url": "https://www.fishbase.se/summary/Cryptoheros-spilurus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Managuense",
+   "Jaguar guapote",
+   "Aztec cichlid",
+   "Guapote tigre",
+   "Cichlasoma managuense"
+  ],
+  "varieties": [],
+  "covers": [
+   "jaguar-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.9,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "jaguar-cichlid",
+  "name": "Jaguar Cichlid",
+  "scientific": "Parachromis managuensis",
+  "origin": "Atlantic slope from Honduras to Costa Rica, including Lake Nicaragua",
+  "sizeCm": 42,
+  "bodyShape": "stocky",
+  "minTankL": 700,
+  "minTankLengthCm": 180,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8.2
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "groupNote": "One adult per tank unless you have a proven pair and 1000 L.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "large carnivore pellets",
+   "prawn",
+   "krill",
+   "earthworms",
+   "strips of white fish"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "jumper",
+   "not-recommended",
+   "invasive-regulated",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   12,
+   15
+  ],
+  "priceUsd": [
+   18,
+   40
+  ],
+  "compatibility": "Treats any fish that fits its large mouth as food. Only similarly sized bruisers such as a big red devil or an armoured catfish stand a chance, and then only in 1000 L or more.",
+  "care": "A 5 cm juvenile can pass 30 cm within a few years, so do not buy one for a 200 L tank. Use a weighted lid and powerful filtration, and never release it, as it is a known pest species.",
+  "sexing": "Males are larger with pointed fins and a more open spotted pattern. Females are shorter and rounder, often with heavier blotching.",
+  "look": {
+   "primary": "#C8BE8C",
+   "secondary": "#1C1A17",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Parachromis managuensis",
+    "url": "https://www.seriouslyfish.com/species/parachromis-managuensis/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Jaguar Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/jaguar-cichlid"
+   },
+   {
+    "title": "FishBase: Parachromis managuensis",
+    "url": "https://www.fishbase.se/summary/Parachromis-managuensis.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Demon eartheater",
+   "Demonfish",
+   "Geophagus jurupari"
+  ],
+  "varieties": [],
+  "covers": [
+   "jurupari-eartheater"
+  ],
+  "minGroup": 6,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "jurupari-eartheater",
+  "name": "Jurupari Eartheater",
+  "scientific": "Satanoperca jurupari",
+  "origin": "Amazon basin of Brazil, Peru, Bolivia, Ecuador and Colombia",
+  "sizeCm": 20,
+  "bodyShape": "standard",
+  "minTankL": 650,
+  "minTankLengthCm": 180,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "groupNote": "Six to eight at least. Kept in twos they stop feeding or single each other out.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "fine sinking granules",
+   "tubifex",
+   "bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "spirulina wafers"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger",
+   "slow-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Give it upper-water neighbours such as hatchetfish, silver dollars, angelfish and larger tetras. Acaras, pikes and other pushy floor-dwellers starve it out.",
+  "care": "Losses come from too little food as often as from bad water, so feed fine particles three or four times a day over soft sand. White squiggles on the head mean you have the look-alike S. leucosticta.",
+  "sexing": "Not reliable. Egg-laden females look slightly smaller and deeper.",
+  "look": {
+   "primary": "#C2B07A",
+   "secondary": "#7F8F5A",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Satanoperca jurupari",
+    "url": "https://www.seriouslyfish.com/species/satanoperca-jurupari/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Jurupari Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/jurupari-eartheater"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 12",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/12/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Poor man's tropheus",
+   "Hypsophrys nematopus"
+  ],
+  "varieties": [],
+  "covers": [
+   "neet-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "neet-cichlid",
+  "name": "Neet Cichlid",
+  "scientific": "Neetroplus nematopus",
+  "origin": "San Juan River drainage, Nicaragua and Costa Rica",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 160,
+  "minTankLengthCm": 100,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   9,
+   20
+  ],
+  "groupNote": "Kept as a pair, ideally with a few fast target fish so the male does not turn on the female.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "herbivore",
+  "foods": [
+   "spirulina flake",
+   "algae wafers",
+   "small sinking pellets",
+   "mysis",
+   "brine shrimp"
+  ],
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "hard-water",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   14,
+   20
+  ],
+  "compatibility": "Punches far above its 12 cm when guarding fry and drives off much bigger cichlids. Swift non-cichlids such as giant danios or larger barbs are mostly ignored.",
+  "care": "Feed as an algae scraper, not a meat eater, and add rock surfaces and brisk flow like its native rivers. Pairs turn almost black with one white bar when breeding, which is normal.",
+  "sexing": "Males are larger with longer dorsal and anal fins; both sexes change colour when spawning.",
+  "look": {
+   "primary": "#7F8578",
+   "secondary": "#15171A",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Neet Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/neet"
+   },
+   {
+    "title": "FishBase: Neetroplus nematopus",
+    "url": "https://www.fishbase.se/summary/Neetroplus-nematopus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Macaw cichlid",
+   "Moga",
+   "Spilotum",
+   "Copora nicaraguensis",
+   "Cichlasoma nicaraguense"
+  ],
+  "varieties": [],
+  "covers": [
+   "nicaragua-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "nicaragua-cichlid",
+  "name": "Nicaragua Cichlid",
+  "scientific": "Hypsophrys nicaraguensis",
+  "origin": "Lakes and slow rivers of Nicaragua and Costa Rica",
+  "sizeCm": 20,
+  "bodyShape": "stocky",
+  "minTankL": 280,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "Settles best as a bonded pair chosen from six juveniles.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "pellets",
+   "flake",
+   "bloodworm",
+   "prawn",
+   "blanched spinach",
+   "spirulina foods"
+  ],
+  "flags": [
+   "digger",
+   "territorial",
+   "hybridises",
+   "hard-water",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   13,
+   33
+  ],
+  "compatibility": "Mild for a 20 cm Central American, so it goes with rainbow cichlids, firemouths, large barbs and plecos in 180 cm. Red devils, jaguars and convicts are poor choices, the last because it can hybridise.",
+  "care": "Never run it in soft acidic water, where it does badly. It digs deep burrows, and its loose, non-sticky eggs lie in the pit, so rocks must rest on the glass.",
+  "sexing": "Females are smaller but more vivid and keep a solid black side stripe. On males the stripe shrinks to a single spot.",
+  "look": {
+   "primary": "#C58A3C",
+   "secondary": "#3E8FA8",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Hypsophrys nicaraguensis",
+    "url": "https://www.seriouslyfish.com/species/hypsophrys-nicaraguensis/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Nicaragua Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/nicaragua-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Tucunare",
+   "Butterfly peacock bass",
+   "Peacock cichlid",
+   "Cichla monoculus",
+   "Cichla kelberi",
+   "Cichla orinocensis",
+   "Cichla temensis"
+  ],
+  "varieties": [
+   "Butterfly (ocellaris)",
+   "Monoculus",
+   "Kelberi",
+   "Orinoco",
+   "Speckled (temensis)",
+   "Azul (piquiti)"
+  ],
+  "covers": [
+   "peacock-bass"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "peacock-bass",
+  "name": "Peacock Bass",
+  "scientific": "Cichla ocellaris",
+  "origin": "Rivers of the Guianas, with related species across the Amazon and Orinoco",
+  "sizeCm": 55,
+  "bodyShape": "standard",
+  "minTankL": 3400,
+  "minTankLengthCm": 300,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "groupNote": "A single fish or a known pair. Two males will not share even a very large tank.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "whole prawn",
+   "whitebait",
+   "mussel",
+   "earthworms",
+   "large carnivore pellets once weaned"
+  ],
+  "flags": [
+   "predator",
+   "not-recommended",
+   "invasive-regulated",
+   "jumper",
+   "high-oxygen",
+   "territorial",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   13,
+   70
+  ],
+  "compatibility": "Belongs only with other giants such as arowanas, large stingrays and big catfish in pond-sized indoor systems. It eats anything up to about a third of its length.",
+  "care": "Sold as 7 cm striped babies that outgrow a normal home aquarium within a year. Needs heavy oxygenation, very low nitrate and a legal check first, since escaped Cichla have wrecked native fisheries and are regulated in some places.",
+  "sexing": "Mature males are larger and swell at the nape in the breeding season.",
+  "look": {
+   "primary": "#C9A936",
+   "secondary": "#1F2A1E",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Cichla ocellaris",
+    "url": "https://www.seriouslyfish.com/species/cichla-ocellaris/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Peacock Bass",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/peacock-bass"
+   },
+   {
+    "title": "FishBase: Cichla ocellaris",
+    "url": "https://www.fishbase.se/summary/Cichla-ocellaris.html"
+   },
+   {
+    "title": "Wikipedia: Peacock bass",
+    "url": "https://en.wikipedia.org/wiki/Peacock_bass"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 8",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/8/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Brazilian eartheater",
+   "Pearl eartheater",
+   "Mother-of-pearl cichlid",
+   "Pearlscale cichlid"
+  ],
+  "varieties": [],
+  "covers": [
+   "pearl-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "pearl-cichlid",
+  "name": "Pearl Cichlid",
+  "scientific": "Geophagus brasiliensis",
+  "origin": "Coastal rivers of eastern and southern Brazil and Uruguay",
+  "sizeCm": 23,
+  "bodyShape": "standard",
+  "minTankL": 320,
+  "minTankLengthCm": 150,
+  "tempC": [
+   20,
+   26
+  ],
+  "ph": [
+   6,
+   7.6
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "groupNote": "One, or a male and female. Rival males fight hard.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "bloodworm",
+   "brine shrimp",
+   "earthworms",
+   "spirulina flake"
+  ],
+  "flags": [
+   "digger",
+   "territorial",
+   "fine-sand",
+   "conspecific-aggression",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   10,
+   20
+  ],
+  "compatibility": "Rougher than most eartheaters, so use silver dollars, larger barbs, green terrors or plecos. Gentle Geophagus and Satanoperca are bullied by it.",
+  "care": "Handles 20 to 24 C without trouble, which makes it a good pick for a cooler room. Its cold tolerance also makes it an invader, and parts of Australia list it as a pest.",
+  "sexing": "Males grow much larger with a nuchal hump and long fin tips. Females stay smaller and rounder.",
+  "look": {
+   "primary": "#8E8364",
+   "secondary": "#7FD0CF",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Geophagus brasiliensis",
+    "url": "https://www.seriouslyfish.com/species/geophagus-brasiliensis/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Pearl Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/pearl-cichlid"
+   },
+   {
+    "title": "FishBase: Geophagus brasiliensis",
+    "url": "https://www.fishbase.se/summary/Geophagus-brasiliensis.html"
+   },
+   {
+    "title": "PIRSA: Pest profile, Pearl Cichlid (Geophagus brasiliensis)",
+    "url": "https://pir.sa.gov.au/fishing-and-aquaculture/recreational-fishing/rules/species-limits/pest-profile/cichlid_species"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Archocentrus multispinosus",
+   "Cichlasoma multispinosa"
+  ],
+  "varieties": [],
+  "covers": [
+   "rainbow-cichlid"
+  ],
+  "minGroup": 2,
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "rainbow-cichlid",
+  "name": "Rainbow Cichlid",
+  "scientific": "Herotilapia multispinosa",
+  "origin": "Marshes and slow water of Honduras, Nicaragua and Costa Rica",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 120,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "groupNote": "A pair fits 120 L. Several pairs coexist in 300 L because threats rarely turn into injuries.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "small cichlid pellets",
+   "algae wafers",
+   "brine shrimp",
+   "daphnia"
+  ],
+  "flags": [
+   "territorial",
+   "digger"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   9,
+   17
+  ],
+  "compatibility": "The gentlest Central American cichlid commonly sold, good with swordtails, robust tetras, barbs, Corydoras and firemouths. Do not put it with convicts or Salvin's cichlids.",
+  "care": "Its three-pointed teeth are built for algae, so feed plant matter most days. Stress turns it pale and barred, and a calm tank brings back the gold and black.",
+  "sexing": "Hard to tell. Males average larger with more pointed dorsal and anal fins.",
+  "look": {
+   "primary": "#E2AE3A",
+   "secondary": "#1D1A16",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Herotilapia multispinosa",
+    "url": "https://www.seriouslyfish.com/species/herotilapia-multispinosa/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Rainbow Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/rainbow-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Cichlasoma labiatum",
+   "Large-lipped cichlid",
+   "Midevil (hybrid with Midas)"
+  ],
+  "varieties": [],
+  "covers": [
+   "red-devil-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.8,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "red-devil-cichlid",
+  "name": "Red Devil Cichlid",
+  "scientific": "Amphilophus labiatus",
+  "origin": "Lakes Nicaragua and Managua, Nicaragua",
+  "sizeCm": 33,
+  "bodyShape": "stocky",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   5,
+   25
+  ],
+  "groupNote": "One fish. Pairs need around 180 cm, a divider and close watching during courtship.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "large cichlid pellets",
+   "shell-on prawn",
+   "mussel",
+   "earthworms",
+   "blanched peas",
+   "spinach"
+  ],
+  "flags": [
+   "species-only",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "predator",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   9,
+   40
+  ],
+  "compatibility": "Some individuals accept nothing else alive in the tank. Attempts with big plecos or other large Central Americans call for more than 1000 L and a spare tank.",
+  "care": "Treat it as a pet fish: one owner-friendly animal in a bare, heavily filtered tank with guarded equipment. Most shop fish are red devil and Midas crosses, so do not count on pure stock.",
+  "sexing": "Males are longer finned with a larger hump and pointed vent papilla.",
+  "look": {
+   "primary": "#E85A2C",
+   "secondary": "#F4C9A8",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Amphilophus labiatus",
+    "url": "https://www.seriouslyfish.com/species/amphilophus-labiatus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Red Devil",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/red-devil"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Redhump geophagus",
+   "Geophagus hondae",
+   "Geophagus magdalenae"
+  ],
+  "varieties": [],
+  "covers": [
+   "red-hump-eartheater"
+  ],
+  "minGroup": 4,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "red-hump-eartheater",
+  "name": "Red Hump Eartheater",
+  "scientific": "Geophagus steindachneri",
+  "origin": "Magdalena, Cauca and Sinu rivers, Colombia, and Lake Maracaibo drainages, Venezuela",
+  "sizeCm": 17,
+  "bodyShape": "standard",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   28
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "groupNote": "One male to three or more females. Males do not form pairs and wear out a single female.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "fine sinking pellets",
+   "flake",
+   "bloodworm",
+   "tubifex",
+   "mosquito larvae",
+   "brine shrimp"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger",
+   "one-male",
+   "conspecific-aggression",
+   "territorial"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   5,
+   15
+  ],
+  "compatibility": "Great under open-water tetras such as emperors, bleeding hearts and silver dollars. Avoid other floor cichlids of similar size, and keep it away from gold dust eartheaters to prevent crosses.",
+  "care": "The easiest mouthbrooding eartheater: soft sand, 40 percent or larger weekly water changes and one male are enough. Move a holding female to a quiet tank if you want to raise fry.",
+  "sexing": "Dominant males grow a red or orange hump and trailing fins; females are smaller and brownish.",
+  "look": {
+   "primary": "#A99A6E",
+   "secondary": "#C4502E",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Geophagus steindachneri",
+    "url": "https://www.seriouslyfish.com/species/geophagus-steindachneri/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Redhump Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/redhump-eartheater"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 10",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/10/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Festae",
+   "Guayas cichlid",
+   "Cichlasoma festae"
+  ],
+  "varieties": [],
+  "covers": [
+   "red-terror-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.8,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "red-terror-cichlid",
+  "name": "Red Terror",
+  "scientific": "Mesoheros festae",
+  "origin": "Western Ecuador and north-western Peru",
+  "sizeCm": 38,
+  "bodyShape": "stocky",
+  "minTankL": 750,
+  "minTankLengthCm": 200,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   4,
+   18
+  ],
+  "groupNote": "Alone, or as a pair formed from six juveniles. The loser of a mismatched pair is often killed.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "large meaty cichlid pellets",
+   "earthworms",
+   "prawn",
+   "krill",
+   "spinach"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "not-recommended",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   9,
+   40
+  ],
+  "compatibility": "Among the most combative South American cichlids. If you must mix, use equals such as large Vieja or Parachromis motaguensis in well over 1000 L with solid barriers.",
+  "care": "Males can reach 45 cm or so, which rules out most homes; females usually stay under 30 cm. Colourful 5 cm juveniles are cheap, so plan the final tank before buying.",
+  "sexing": "Females keep the red body with black bars into adulthood. Males turn olive to gold with blue-green edging and grow much larger, clear from about 12 cm.",
+  "look": {
+   "primary": "#D8522B",
+   "secondary": "#1A2320",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Mesoheros festae",
+    "url": "https://www.seriouslyfish.com/species/mesoheros-festae/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Red Terror",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/red-terror"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 11",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/11/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Super Red Texas"
+  ],
+  "varieties": [],
+  "covers": [
+   "red-texas"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "red-texas-cichlid",
+  "name": "Red Texas Cichlid",
+  "scientific": "Hybrid (Herichthys male x blood parrot or Amphilophus-type female)",
+  "origin": "Farm and hobby-bred hybrid",
+  "sizeCm": 27,
+  "bodyShape": "deep",
+  "minTankL": 350,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   6,
+   18
+  ],
+  "groupNote": "Keep a single adult; two will fight.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "colour-enhancing cichlid pellets",
+   "krill",
+   "prawn",
+   "mysis",
+   "blanched peas"
+  ],
+  "flags": [
+   "hybrid",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "predator",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   30,
+   350
+  ],
+  "compatibility": "Judge it like a flowerhorn, not a community cichlid. A large armoured pleco or an equally bold Central American in 500 L or more is the most it usually tolerates.",
+  "care": "Juveniles start grey-green and only some fade to red, so pay red prices only for a fish that has already changed. Keep temperature steady and nitrate low while it is fading.",
+  "sexing": "Not dependable by eye, and many males are sterile. Venting or egg laying settles it.",
+  "look": {
+   "primary": "#C8352B",
+   "secondary": "#F0DDE0",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fish Laboratory: Red Texas Cichlid",
+    "url": "https://www.fishlaboratory.com/?p=1154"
+   },
+   {
+    "title": "MonsterFishKeepers: Red Texas parentage",
+    "url": "https://www.monsterfishkeepers.com/forums/threads/red-texas-parentage.734685/latest"
+   },
+   {
+    "title": "Wikipedia: Texas cichlid",
+    "url": "https://en.wikipedia.org/wiki/Texas_cichlid"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Red tiger cichlid",
+   "False yellowjacket cichlid",
+   "Motagua cichlid",
+   "Red dragon cichlid",
+   "Cichlasoma motaguense"
+  ],
+  "varieties": [],
+  "covers": [
+   "red-tiger-motaguense"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.8,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "red-tiger-motaguense",
+  "name": "Red Tiger Motaguense",
+  "scientific": "Parachromis motaguensis",
+  "origin": "Motagua basin and nearby rivers of Guatemala, El Salvador and Honduras",
+  "sizeCm": 30,
+  "bodyShape": "stocky",
+  "minTankL": 540,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   6,
+   16
+  ],
+  "groupNote": "Keep singly. A pair will take over the whole tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "carnivore pellets",
+   "prawn",
+   "earthworms",
+   "fish fillet",
+   "krill"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "shrimp-eater",
+   "jumper"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   13,
+   30
+  ],
+  "compatibility": "A single fish can hold its own beside large Vieja, Texas cichlids or armoured catfish in 750 L. Anything slim enough to swallow disappears, and a breeding pair attacks even bigger fish.",
+  "care": "Guarding parents bite hands and nets, so use long tools and a divider for maintenance. Strong filtration matters because meaty foods foul water quickly.",
+  "sexing": "Females redden more and carry denser dark spots; males are paler and slightly greener.",
+  "look": {
+   "primary": "#C98A3C",
+   "secondary": "#8E2A1C",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Parachromis motaguensis",
+    "url": "https://www.seriouslyfish.com/species/parachromis-motaguensis/"
+   },
+   {
+    "title": "Wikipedia: Parachromis motaguensis",
+    "url": "https://en.wikipedia.org/wiki/Parachromis_motaguensis"
+   },
+   {
+    "title": "Aquatic Community: Keeping Parachromis in Aquariums",
+    "url": "https://www.aquaticcommunity.com/cichlid/keepingparachromis.php"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/3/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Synspilum",
+   "Quetzal cichlid",
+   "Vieja synspila",
+   "Vieja synspilum",
+   "Paraneetroplus synspilus",
+   "Fire head cichlid"
+  ],
+  "varieties": [],
+  "covers": [
+   "redheaded-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "redheaded-cichlid",
+  "name": "Redheaded Cichlid",
+  "scientific": "Vieja melanura",
+  "origin": "Usumacinta basin of Mexico, Guatemala and Belize",
+  "sizeCm": 32,
+  "bodyShape": "deep",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   7,
+   7.8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "One, or an established male and female. Two males seldom last together.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "herbivore",
+  "foods": [
+   "cichlid pellets with spirulina",
+   "algae wafers",
+   "blanched greens",
+   "prawn",
+   "mussel"
+  ],
+  "flags": [
+   "plant-eater",
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   9,
+   35
+  ],
+  "compatibility": "More tolerant of other species than most Vieja: Texas cichlids, Nicaragua cichlids and big plecos can work in 700 L. It is hard on its own kind and turns on everyone when paired.",
+  "care": "Raise it on greens and spirulina for full colour, and expect 180 cm of tank to be needed in the long run. Colour keeps building for years, so plain juveniles are normal.",
+  "sexing": "Males are bigger, redder in the head, humped and longer finned.",
+  "look": {
+   "primary": "#C2532F",
+   "secondary": "#5E8E8C",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Vieja synspila (now V. melanura)",
+    "url": "https://www.seriouslyfish.com/species/vieja-synspila/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Synspilum Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/synspilum-cichlid-"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 4",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/4/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Red side cichlid",
+   "Mayaheros istlanus",
+   "Cichlasoma istlanum"
+  ],
+  "varieties": [
+   "Red form",
+   "Green form"
+  ],
+  "covers": [
+   "redside-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "redside-cichlid",
+  "name": "Redside Cichlid",
+  "scientific": "Amphilophus istlanus",
+  "origin": "Pacific slope rivers of Mexico",
+  "sizeCm": 27,
+  "bodyShape": "stocky",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7.5,
+   8.2
+  ],
+  "gh": [
+   5,
+   15
+  ],
+  "groupNote": "House singly. A pair raised from about five juveniles needs a tank 180 cm long.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "shrimp",
+   "earthworms",
+   "spirulina flake",
+   "krill"
+  ],
+  "flags": [
+   "territorial",
+   "digger",
+   "predator",
+   "conspecific-aggression"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   13,
+   30
+  ],
+  "compatibility": "Keepers describe it as extremely aggressive, so company should be larger than it is and the tank at least 180 cm long. Skip community plans with acaras, firemouths or barbs.",
+  "care": "Comes from alkaline Pacific rivers, so buffer soft tap water. It grows slowly and stays shy until about 15 cm, then the temper arrives; males swell a very heavy hump when breeding.",
+  "sexing": "Breeding males have a massive head hump. Females lay about 500 eggs and stay smaller.",
+  "look": {
+   "primary": "#B8A06A",
+   "secondary": "#B23A2A",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Amphilophus istlanus",
+    "url": "https://www.fishbase.se/summary/Amphilophus-istlanus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   },
+   {
+    "title": "Seriously Fish: Mayaheros urophthalmus (related species)",
+    "url": "https://www.seriouslyfish.com/species/cichlasoma-urophthalmus/"
+   },
+   {
+    "title": "MonsterFishKeepers: Amphilophus istlanus keeping thread",
+    "url": "https://www.monsterfishkeepers.com/forums/goto/post?id=8258593"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Lugubria rosemariae"
+  ],
+  "varieties": [],
+  "covers": [
+   "rosemary-pike-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "rosemary-pike-cichlid",
+  "name": "Rosemary Pike Cichlid",
+  "scientific": "Crenicichla rosemariae",
+  "origin": "Upper Xingu drainage, Brazil",
+  "sizeCm": 28,
+  "bodyShape": "slender",
+  "minTankL": 600,
+  "minTankLengthCm": 180,
+  "tempC": [
+   26,
+   29
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "groupNote": "One adult, or a group of same-size juveniles added on the same day to a very large tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "prawn",
+   "earthworms",
+   "mysis",
+   "strips of white fish",
+   "carnivore pellets once weaned"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "jumper",
+   "needs-cover",
+   "wild-caught",
+   "shrimp-eater",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   40,
+   100
+  ],
+  "compatibility": "Think of deep-bodied fish longer than the pike's own mouth can manage, such as large silver dollars, uaru or big Geophagus. Other pikes are attacked on sight unless raised together.",
+  "care": "Care figures here come from its close relatives, because this species is seldom kept. Provide pipes or hollow logs, warm soft clean water and a tight lid.",
+  "sexing": "In related pikes the male is larger with a pointed dorsal, and the ripe female shows a red belly.",
+  "look": {
+   "primary": "#8C8458",
+   "secondary": "#B4402E",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Crenicichla rosemariae",
+    "url": "https://www.fishbase.se/summary/Crenicichla-rosemariae.html"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Xingu Orange Pike Cichlid (related species)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/xingu-orange-pike-cichlid"
+   },
+   {
+    "title": "Seriously Fish: Lugubria lugubris (related species)",
+    "url": "https://www.seriouslyfish.com/species/lugubria-lugubris/"
+   },
+   {
+    "title": "WA DPIRD: High-risk non-endemic fish listed as noxious elsewhere in Australia",
+    "url": "https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/high_risk_non_endemic_fish_list.pdf"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Diadem cichlid",
+   "Twin spot flag cichlid",
+   "Acara diadema"
+  ],
+  "varieties": [],
+  "covers": [
+   "royal-acara"
+  ],
+  "minGroup": 2,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "royal-acara",
+  "name": "Royal Acara",
+  "scientific": "Aequidens diadema",
+  "origin": "Upper Rio Negro and Orinoco basins, Colombia, Venezuela, Brazil and Peru",
+  "sizeCm": 15,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6,
+   7.4
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "groupNote": "Start with four to six so a pair can form without being forced.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "flake",
+   "mysis",
+   "daphnia",
+   "bloodworm",
+   "chopped krill"
+  ],
+  "flags": [
+   "wild-caught",
+   "territorial",
+   "needs-cover",
+   "digger"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Comfortable with severums, chocolate cichlids, silver dollars and large tetras. Fish under 4 cm may be eaten and convict-type cichlids are too rough.",
+  "care": "Quick to suffer as nitrate climbs, so keep up small weekly water changes. Exporters mislabel it often; look for paired dark side spots and the habit of carrying young in the mouth.",
+  "sexing": "Males grow larger with fuller, longer dorsal and anal fins.",
+  "look": {
+   "primary": "#A8A06C",
+   "secondary": "#4E8F7F",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Royal Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/south-american-cichlids/royal-acara"
+   },
+   {
+    "title": "FishBase: Aequidens diadema",
+    "url": "https://www.fishbase.se/summary/Aequidens-diadema.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 4",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/4/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Salvini",
+   "Yellow belly cichlid",
+   "Tricolor cichlid",
+   "Cichlasoma salvini",
+   "Nandopsis salvini"
+  ],
+  "varieties": [],
+  "covers": [
+   "salvins-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "salvins-cichlid",
+  "notWith": ["angelfish"],
+  "name": "Salvin's Cichlid",
+  "scientific": "Trichromis salvini",
+  "origin": "Southern Mexico, Guatemala and Belize",
+  "sizeCm": 16,
+  "bodyShape": "standard",
+  "minTankL": 200,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6.8,
+   8
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "groupNote": "A pair raised from six juveniles; two strange adults put together often fight badly.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "cichlid pellets",
+   "mysis",
+   "krill",
+   "earthworms",
+   "brine shrimp",
+   "occasional spirulina"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "needs-cover",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   10,
+   40
+  ],
+  "compatibility": "Fast and nasty for 16 cm. Match it with Jack Dempseys or Texas cichlids in 400 L, never with firemouths, angelfish or livebearers, which it hunts.",
+  "care": "Give a sand floor, caves and open swimming length, because a lone or newly added fish hides without cover. Raise them as juveniles if you plan any mix.",
+  "sexing": "Females have a dark patch mid-dorsal and a spot on the lower gill cover, plus a redder belly when breeding. Males are larger with streaming fins.",
+  "look": {
+   "primary": "#E8C52E",
+   "secondary": "#1B2A3A",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Trichromis salvini",
+    "url": "https://www.seriouslyfish.com/species/trichromis-salvini/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Salvini Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/salvini-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Sajica",
+   "Cryptoheros sajica",
+   "Archocentrus sajica",
+   "Cichlasoma sajica"
+  ],
+  "varieties": [],
+  "covers": [
+   "t-bar-cichlid"
+  ],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "t-bar-cichlid",
+  "name": "T-Bar Cichlid",
+  "scientific": "Amatitlania sajica",
+  "origin": "Pacific slope rivers of Costa Rica",
+  "sizeCm": 11,
+  "bodyShape": "standard",
+  "minTankL": 130,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "One pair per 90 cm. Raise mixed sizes together so you get both sexes.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "flake",
+   "spirulina flake",
+   "mysis",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "flags": [
+   "territorial",
+   "digger",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   9
+  ],
+  "priceUsd": [
+   15,
+   20
+  ],
+  "compatibility": "Mild enough for a tank with swordtails, giant danios, larger tetras and bristlenose plecos. Guarding parents push others back but seldom kill. No convicts or Honduran red points, which hybridise with it.",
+  "care": "Provide a half flowerpot or slate cave, since eggs are stuck to an upright or overhanging surface. Moderate current and some algae on the rocks copy its home streams.",
+  "sexing": "Males are larger with a slight hump and longer fins. Females have a yellow, more colourful dorsal fin.",
+  "look": {
+   "primary": "#A89C7A",
+   "secondary": "#2F2B26",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): T-Bar Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/t-bar-cichlid"
+   },
+   {
+    "title": "FishBase: Amatitlania sajica",
+    "url": "https://www.fishbase.se/summary/Amatitlania-sajica.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Triangle cichlid",
+   "Waroo"
+  ],
+  "varieties": [],
+  "covers": [
+   "uaru-cichlid"
+  ],
+  "minGroup": 5,
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "uaru",
+  "name": "Uaru",
+  "scientific": "Uaru amphiacanthoides",
+  "origin": "Central Amazon basin in northern Brazil, and Guyana",
+  "sizeCm": 25,
+  "bodyShape": "deep",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   27,
+   30
+  ],
+  "ph": [
+   5.5,
+   6.8
+  ],
+  "gh": [
+   0,
+   6
+  ],
+  "groupNote": "Keep five or more and move out a pair that starts to dominate.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "herbivore",
+  "foods": [
+   "lettuce",
+   "spinach",
+   "cucumber",
+   "spirulina pellets",
+   "algae wafers",
+   "some mysis"
+  ],
+  "flags": [
+   "plant-eater",
+   "needs-cover",
+   "blackwater"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   20,
+   80
+  ],
+  "compatibility": "Shares warm soft water with discus, angelfish, severums, Geophagus and silver dollars. It is easily bullied by acaras or any Central American cichlid.",
+  "care": "Will graze a planted tank to stumps, so feed leafy greens daily and scape with wood and sand. Needs discus-level cleanliness at 27 C or above; juveniles are brown and spotted and look nothing like adults.",
+  "sexing": "No outward difference. The vent papilla is pointed in males and broad in females at spawning.",
+  "look": {
+   "primary": "#B79A5A",
+   "secondary": "#1C1A17",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Uaru amphiacanthoides",
+    "url": "https://www.seriouslyfish.com/species/uaru-amphiacanthoides/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Uaru (Triangle Cichlid)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/uaru-triangle-cichlid-"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 13",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/13/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Geophagus leucostictus",
+   "Satanoperca macrolepis",
+   "Jurupari (misapplied)"
+  ],
+  "varieties": [],
+  "covers": [
+   "whitespot-eartheater"
+  ],
+  "minGroup": 6,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "whitespot-eartheater",
+  "name": "Whitespot Eartheater",
+  "scientific": "Satanoperca leucosticta",
+  "origin": "Guiana Shield rivers of Guyana, Venezuela, Suriname and northern Brazil",
+  "sizeCm": 19,
+  "bodyShape": "standard",
+  "minTankL": 600,
+  "minTankLengthCm": 180,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5.5,
+   7.4
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "groupNote": "Six or more juveniles together; pairs and trios end in bullying.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "fine sinking granules",
+   "spirulina wafers",
+   "tubifex",
+   "bloodworm",
+   "mosquito larvae",
+   "brine shrimp"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger",
+   "slow-eater",
+   "wild-caught",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   9,
+   60
+  ],
+  "compatibility": "Ideal with angelfish, festivums, headstanders and larger tetras above it. Territorial catfish and acaras stop it feeding, and stingrays may eat it at night.",
+  "care": "Sold very often as jurupari; the white spots and lines on the snout and cheek tell it apart. Keep sand fine and food small, with several light feeds each day.",
+  "sexing": "Males average larger. Females look a little deeper in the body, but guessing is unreliable.",
+  "look": {
+   "primary": "#B7A571",
+   "secondary": "#E9F1EA",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Satanoperca leucosticta",
+    "url": "https://www.seriouslyfish.com/species/satanoperca-leucosticta/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 12",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/12/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Cichlasoma citrinellum",
+   "Midevil (hybrid with red devil)",
+   "Barred Midas"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.8,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "midas-cichlid",
+  "name": "Midas Cichlid",
+  "scientific": "Amphilophus citrinellus",
+  "origin": "San Juan drainage lakes of Nicaragua and Costa Rica",
+  "sizeCm": 30,
+  "bodyShape": "stocky",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6.8,
+   8
+  ],
+  "gh": [
+   8,
+   25
+  ],
+  "groupNote": "One adult, or one pair raised from juveniles in 180 cm.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "earthworms",
+   "prawn",
+   "mussel",
+   "blanched peas"
+  ],
+  "flags": [
+   "species-only",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "predator",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   9,
+   20
+  ],
+  "compatibility": "Bulldozes most tankmates. Only a 1000 L system gives large plecos, Vieja or fast silver dollars a realistic chance beside it.",
+  "care": "Digs craters and shoves decor, so protect the heater and rest rocks on the base. Farmed fish are often crossed with red devils, which look slimmer with thicker lips.",
+  "sexing": "Males are heavier with a larger hump and longer fins. The vent papilla is thin and pointed in males, blunt in females.",
+  "look": {
+   "primary": "#F2992E",
+   "secondary": "#F7E3C4",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Amphilophus citrinellus",
+    "url": "https://www.seriouslyfish.com/species/amphilophus-citrinellus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Midas Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/midas-cichlid"
+   },
+   {
+    "title": "FishBase: Amphilophus citrinellus",
+    "url": "https://www.fishbase.se/summary/Amphilophus-citrinellus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Dovii",
+   "Guapote",
+   "Rainbow bass",
+   "Cichlasoma dovii"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 2,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "wolf-cichlid",
+  "name": "Wolf Cichlid",
+  "scientific": "Parachromis dovii",
+  "origin": "Honduras, Nicaragua and Costa Rica",
+  "sizeCm": 58,
+  "bodyShape": "stocky",
+  "minTankL": 1500,
+  "minTankLengthCm": 240,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   6,
+   20
+  ],
+  "groupNote": "One fish per tank. Even bonded pairs can end with a dead female.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "large carnivore pellets",
+   "whole prawn",
+   "whitebait",
+   "mussel",
+   "earthworms"
+  ],
+  "flags": [
+   "predator",
+   "species-only",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "jumper",
+   "not-recommended",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   12,
+   20
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "No tankmate is safe with an adult male. Plan a species tank from the first day rather than hoping one turns out calm.",
+  "care": "Males pass 50 cm and can exceed 70 cm, a size better suited to an indoor pond than a living-room tank. Expect bites during maintenance, so use a divider and a locked lid.",
+  "sexing": "Males are larger, purple-spotted on a grey to gold body. Females are smaller and often plain yellow with a dark stripe.",
+  "look": {
+   "primary": "#9FA3A0",
+   "secondary": "#5B4F7A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Wolf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/wolf-cichlid"
+   },
+   {
+    "title": "FishBase: Parachromis dovii",
+    "url": "https://www.fishbase.se/summary/Parachromis-dovii.html"
+   },
+   {
+    "title": "Aquatic Community: Keeping Parachromis in Aquariums",
+    "url": "https://www.aquaticcommunity.com/cichlid/keepingparachromis.php"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Rio Grande cichlid",
+   "Rio Grande perch",
+   "Pearl cichlid (Texas)",
+   "Cichlasoma cyanoguttatum"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "texas-cichlid",
+  "name": "Texas Cichlid (Rio Grande Cichlid)",
+  "scientific": "Herichthys cyanoguttatus",
+  "origin": "Lower Rio Grande drainage of Texas and north-eastern Mexico",
+  "sizeCm": 26,
+  "bodyShape": "deep",
+  "minTankL": 300,
+  "minTankLengthCm": 120,
+  "tempC": [
+   20,
+   26
+  ],
+  "ph": [
+   6.8,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "One in 300 L. A pair needs 470 L or more to itself.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "shelled peas",
+   "spinach",
+   "earthworms",
+   "krill",
+   "spirulina foods"
+  ],
+  "flags": [
+   "territorial",
+   "digger",
+   "conspecific-aggression",
+   "hybridises",
+   "predator",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   8,
+   13
+  ],
+  "priceUsd": [
+   10,
+   20
+  ],
+  "compatibility": "Jack Dempseys, convicts and large plecos can cope in a 180 cm tank, but many adults end up living alone. Do not mix with the green Texas, H. carpintis, or you will raise hybrids.",
+  "care": "The only cichlid native to the United States, happiest at 21 to 24 C and needing no tropical heat. Released fish have spread through waterways around New Orleans, so never rehome one outdoors.",
+  "sexing": "Males outgrow females by several centimetres and have pointed fins. Females show a black spot in the dorsal fin.",
+  "look": {
+   "primary": "#6F7F7C",
+   "secondary": "#A9E4E8",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Herichthys cyanoguttatus",
+    "url": "https://www.seriouslyfish.com/species/herichthys-cyanoguttatus/"
+   },
+   {
+    "title": "TFH Magazine: The Texas Cichlid",
+    "url": "https://www.tfhmagazine.com/articles/freshwater/the-texas-cichlid-herichthys-cyanoguttatus"
+   },
+   {
+    "title": "Wikipedia: Texas cichlid",
+    "url": "https://en.wikipedia.org/wiki/Texas_cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/3/"
+   },
+   {
+    "title": "WA DPIRD: High-risk non-endemic fish listed as noxious elsewhere in Australia",
+    "url": "https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/high_risk_non_endemic_fish_list.pdf"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Red neck severum",
+   "Redneck severum",
+   "Red shoulder severum",
+   "Red head severum"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "rotkeil-severum",
+  "name": "Rotkeil Severum",
+  "scientific": "Heros sp. 'Rotkeil'",
+  "origin": "Amazon near Iquitos, Peru",
+  "sizeCm": 20,
+  "bodyShape": "deep",
+  "minTankL": 280,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "groupNote": "A pair, or five or more in 500 L.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking sticks",
+   "spirulina flake",
+   "blanched greens",
+   "bloodworm",
+   "mysis"
+  ],
+  "flags": [
+   "plant-eater",
+   "territorial",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   18,
+   80
+  ],
+  "compatibility": "Easy company for angelfish, Geophagus, festivums and larger tetras. Spawning pairs clear a corner of the tank, and small tetras are at risk.",
+  "care": "The red shoulder patch deepens with age, soft water and varied food. Wild Peruvian fish cost several times more than farmed ones and need softer, more acidic water.",
+  "sexing": "Males have red netting on the gill cover and pointed dorsal and anal fins; females have a clean cheek.",
+  "look": {
+   "primary": "#7F8A5A",
+   "secondary": "#C4472A",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Redneck Severum",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/redneck-severum"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Geophagus sp. Tapajos Red Head",
+   "Orange head Tapajos",
+   "Red Head Tapajos"
+  ],
+  "varieties": [
+   "Albino Red Head Tapajos"
+  ],
+  "covers": [],
+  "minGroup": 6,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "redhead-tapajos-eartheater",
+  "name": "Redhead Tapajos Eartheater",
+  "scientific": "Geophagus pyrocephalus",
+  "origin": "Lower Rio Tapajos, Brazil",
+  "sizeCm": 18,
+  "bodyShape": "standard",
+  "minTankL": 400,
+  "minTankLengthCm": 150,
+  "tempC": [
+   26,
+   29
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "groupNote": "Six or more juveniles; surplus males can be removed once ranks show.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "fine flake",
+   "bloodworm",
+   "mosquito larvae",
+   "daphnia",
+   "spirulina granules"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   20,
+   70
+  ],
+  "compatibility": "One of the best eartheaters for a mixed South American tank with angelfish, uaru, rummynose tetras and plecos. Feed shy catfish separately, because it hoovers the sand clean.",
+  "care": "Cover most of the floor in fine sand and hold nitrate down with weekly water changes. The orange head shows best in warm, clear, slightly acidic water.",
+  "sexing": "Males are larger and brighter with longer streamers, and top males may grow a small hump.",
+  "look": {
+   "primary": "#A9B08A",
+   "secondary": "#E0622A",
+   "pattern": "two-tone",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Redhead Tapajos Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/redhead-tapaj%C3%83%C6%92%C3%82%C2%B3s-eartheater"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Winemilleri"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 6,
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "winemillers-eartheater",
+  "name": "Winemiller's Eartheater",
+  "scientific": "Geophagus winemilleri",
+  "origin": "Upper Rio Negro and Casiquiare region, Venezuela and Brazil",
+  "sizeCm": 22,
+  "bodyShape": "standard",
+  "minTankL": 600,
+  "minTankLengthCm": 180,
+  "tempC": [
+   26,
+   30
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "groupNote": "Keep six to eight; it becomes jumpy in smaller numbers.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "fine granules",
+   "spirulina-based pellets",
+   "bloodworm",
+   "tubifex",
+   "brine shrimp"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   15,
+   70
+  ],
+  "compatibility": "Combine with uaru, severums, angelfish and headstanders from similarly soft water. Avoid pike cichlids, and be wary of stingrays, which have eaten eartheaters at night.",
+  "care": "Needs warmer and softer water than farmed altifrons. Many fish sold under this name are other species, so buy from a specialist if the identity matters to you.",
+  "sexing": "No visible difference until the female lowers her egg tube.",
+  "look": {
+   "primary": "#C6A85A",
+   "secondary": "#6FC0C2",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Geophagus winemilleri",
+    "url": "https://www.seriouslyfish.com/species/geophagus-winemilleri/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Winemiller's Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/south-american-cichlids/winemiller-s-eartheater"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 10",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/10/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Heckel's threadfin",
+   "Heckelii",
+   "Geophagus heckelii"
+  ],
+  "varieties": [
+   "Albino Threadfin Acara"
+  ],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "threadfin-acara",
+  "name": "Threadfin Acara",
+  "scientific": "Acarichthys heckelii",
+  "origin": "Northern Amazon basin and the Essequibo, Guyana",
+  "sizeCm": 21,
+  "bodyShape": "deep",
+  "minTankL": 350,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "groupNote": "A single fish is safest at this size. Groups should be eight or more juveniles in at least 180 cm, because adults can suddenly kill each other.",
+  "levels": [
+   "mid",
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "pellets",
+   "spirulina flake",
+   "blanched spinach",
+   "bloodworm",
+   "mysis",
+   "brine shrimp"
+  ],
+  "flags": [
+   "long-fins",
+   "digger",
+   "conspecific-aggression",
+   "territorial",
+   "fine-sand"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   10,
+   50
+  ],
+  "compatibility": "Gets along with severums, silver dollars, angelfish and plecos. Keep barbs and other nippers away from its dorsal threads.",
+  "care": "Judge the group often as it matures at two to three years, since peaceful young fish can change quickly. Females dig real burrows, so offer a large buried flowerpot.",
+  "sexing": "Adult females are clearly thicker bodied. Males look taller and slimmer.",
+  "look": {
+   "primary": "#C9B26A",
+   "secondary": "#D9582E",
+   "pattern": "spots",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Acarichthys heckelii",
+    "url": "https://www.seriouslyfish.com/species/acarichthys-heckelii/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Threadfin Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/threadfin-acara"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Three-spot demonfish",
+   "Daemon eartheater",
+   "Geophagus daemon"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 6,
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "threespot-eartheater",
+  "name": "Threespot Eartheater",
+  "scientific": "Satanoperca daemon",
+  "origin": "Rio Negro and upper Orinoco, Brazil, Venezuela and Colombia",
+  "sizeCm": 26,
+  "bodyShape": "standard",
+  "minTankL": 750,
+  "minTankLengthCm": 200,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   4.5,
+   6
+  ],
+  "gh": [
+   1,
+   5
+  ],
+  "groupNote": "Six to eight at minimum; lone fish fade and stop feeding.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "fine sinking granules",
+   "bloodworm",
+   "tubifex",
+   "brine shrimp",
+   "spirulina foods"
+  ],
+  "flags": [
+   "blackwater",
+   "fine-sand",
+   "digger",
+   "wild-caught",
+   "slow-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   13,
+   30
+  ],
+  "compatibility": "Match it with blackwater fish such as altum angelfish, larger tetras and Heros severus. Any competitive floor cichlid makes it lose weight.",
+  "care": "The hardest common eartheater: keep pH at 6 or below, almost no hardness, and near-zero nitrate, or its fins and head erode. Offer several small feeds a day so it stays full-bellied.",
+  "sexing": "Sexes look the same. Full females appear deeper when ripe.",
+  "look": {
+   "primary": "#B9A06A",
+   "secondary": "#1A1A1A",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Satanoperca daemon",
+    "url": "https://www.seriouslyfish.com/species/satanoperca-daemon/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Threespot Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/threespot-eartheater"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 12",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/12/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Silver saum green terror",
+   "True green terror",
+   "Peruvian green terror",
+   "Aequidens sp. Silbersaum"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "silver-saum-green-terror",
+  "name": "White Saum Green Terror",
+  "scientific": "Andinoacara stalsbergi",
+  "origin": "Pacific rivers and lagoons of Peru",
+  "sizeCm": 18,
+  "bodyShape": "standard",
+  "minTankL": 300,
+  "minTankLengthCm": 150,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   7.2,
+   8.5
+  ],
+  "gh": [
+   8,
+   25
+  ],
+  "groupNote": "Keep singly or as a self-chosen pair.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "earthworms",
+   "prawn",
+   "mysis",
+   "spirulina flake"
+  ],
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "hard-water",
+   "predator",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Treat it like the gold saum: sturdy company only, such as Jack Dempseys and big plecos in 600 L. Keep the two green terrors apart to avoid crosses.",
+  "care": "Wild water here is hard and alkaline, so do not soften it. Tell it from the common green terror by the white, not orange, edge on the dorsal and tail fins.",
+  "sexing": "Males are larger and develop a hump and long fin tips; females are smaller and darker.",
+  "look": {
+   "primary": "#3F6F6A",
+   "secondary": "#F2F2EA",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Andinoacara stalsbergi",
+    "url": "https://www.fishbase.se/summary/Andinoacara-stalsbergi.html"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Gold Saum Green Terror (notes on naming)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/green-terror"
+   },
+   {
+    "title": "Seriously Fish: Andinoacara rivulatus (related species)",
+    "url": "https://www.seriouslyfish.com/species/andinoacara-rivulatus/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Spangled pike cichlid",
+   "Saxatilia saxatilis",
+   "Pike cichlid"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "id": "ringtail-pike-cichlid",
+  "name": "Ringtail Pike Cichlid",
+  "scientific": "Crenicichla saxatilis",
+  "origin": "Coastal rivers of the Guianas, Venezuela and Trinidad",
+  "sizeCm": 23,
+  "bodyShape": "slender",
+  "minTankL": 400,
+  "minTankLengthCm": 150,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6,
+   7.4
+  ],
+  "gh": [
+   3,
+   15
+  ],
+  "groupNote": "One, or several same-size juveniles with a hide for each and more space.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "mysis",
+   "bloodworm",
+   "chopped prawn",
+   "earthworms",
+   "pellets once weaned"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "jumper",
+   "needs-cover",
+   "shrimp-eater",
+   "wild-caught",
+   "invasive-regulated"
+  ],
+  "lifespanYears": [
+   7,
+   10
+  ],
+  "priceUsd": [
+   13,
+   35
+  ],
+  "compatibility": "Anything torpedo-shaped under 10 cm is prey. Deep fish such as severums, silver dollars and large Geophagus are usually ignored if they were in the tank first.",
+  "care": "Pipes, roots and dim corners let it ambush and relax. Start stubborn wild fish on live earthworms and move them to frozen food; avoid feeder fish.",
+  "sexing": "Males carry more pale spangles on the flank. Females show a red to pink belly and an eye-spot or white edge in the dorsal fin.",
+  "look": {
+   "primary": "#7F7A4E",
+   "secondary": "#E9E3B0",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Crenicichla saxatilis",
+    "url": "https://www.fishbase.se/summary/Crenicichla-saxatilis.html"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Pike Cichlid (Saxatilia spp.)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/pike-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 9",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/9/"
+   },
+   {
+    "title": "WA DPIRD: High-risk non-endemic fish listed as noxious elsewhere in Australia",
+    "url": "https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/high_risk_non_endemic_fish_list.pdf"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Blackgullet cichlid",
+   "Pasionis",
+   "Cichlasoma pasionis"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 4,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "yellow-firemouth",
+  "name": "Yellow Firemouth",
+  "scientific": "Thorichthys pasionis",
+  "origin": "Usumacinta drainage, Mexico and Guatemala",
+  "sizeCm": 15,
+  "bodyShape": "standard",
+  "minTankL": 280,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   7.2,
+   8.4
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "Loose groups of four to six show natural sparring without damage.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "flake",
+   "brine shrimp",
+   "mysis",
+   "mosquito larvae"
+  ],
+  "flags": [
+   "fine-sand",
+   "digger",
+   "territorial",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   15,
+   50
+  ],
+  "compatibility": "Peaceful livebearers, rainbow cichlids and T-bars are good neighbours. Other Thorichthys will cross with it and big Vieja will intimidate it.",
+  "care": "Prefers harder, more alkaline water than the common firemouth. Provide open sand with a few flat stones and feed small particles across the whole floor.",
+  "sexing": "Mature males have longer dorsal and anal threads. Breeding females are rounder with dark pelvic fins.",
+  "look": {
+   "primary": "#D2B54A",
+   "secondary": "#1F1C18",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Yellow Firemouth",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/yellow-firemouth"
+   },
+   {
+    "title": "FishBase: Thorichthys pasionis",
+    "url": "https://www.fishbase.se/summary/Thorichthys-pasionis.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 4",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/4/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Black acara",
+   "Brown acara",
+   "Port cichlid",
+   "Aequidens portalegrensis"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "port-acara",
+  "name": "Port Acara",
+  "scientific": "Cichlasoma portalegrense",
+  "origin": "Coastal basins of Rio Grande do Sul, southern Brazil",
+  "sizeCm": 13,
+  "bodyShape": "standard",
+  "minTankL": 150,
+  "minTankLengthCm": 90,
+  "tempC": [
+   19,
+   24
+  ],
+  "ph": [
+   6,
+   7.4
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "groupNote": "A compatible pair does well on its own in 150 L.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "granules",
+   "flake",
+   "bloodworm",
+   "brine shrimp",
+   "mysis"
+  ],
+  "flags": [
+   "territorial",
+   "digger"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Sits comfortably with hardy fish that also like cooler rooms, such as Buenos Aires tetras, bronze Corydoras and larger barbs. It turns on the whole tank once eggs appear.",
+  "care": "Aim for 19 to 24 C; constant tropical heat does not suit it. A broad leaf or smooth stone is enough to set off spawning.",
+  "sexing": "Males are bigger with longer dorsal and anal fins.",
+  "look": {
+   "primary": "#6B6A55",
+   "secondary": "#3FA08C",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Port Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/port-acara"
+   },
+   {
+    "title": "Aqua-Fish: Red port acara",
+    "url": "https://en.aqua-fish.net/fish/red-port-acara"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Parrot cichlid (wild species)",
+   "Green parrot cichlid"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "true-parrot-cichlid",
+  "name": "True Parrot Cichlid",
+  "scientific": "Hoplarchus psittacus",
+  "origin": "Rio Negro, Jamari and upper Orinoco blackwaters, Brazil, Venezuela and Colombia",
+  "sizeCm": 32,
+  "bodyShape": "deep",
+  "minTankL": 750,
+  "minTankLengthCm": 200,
+  "tempC": [
+   27,
+   30
+  ],
+  "ph": [
+   5.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "groupNote": "Juveniles tolerate a group; adults need to be alone or a pair.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "cichlid pellets",
+   "krill",
+   "bloodworm",
+   "mysis",
+   "mosquito larvae"
+  ],
+  "flags": [
+   "blackwater",
+   "territorial",
+   "wild-caught",
+   "needs-cover",
+   "predator"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   15,
+   80
+  ],
+  "compatibility": "Suited to uaru, large Geophagus and silver dollars in warm blackwater. It is a natural species, not the red hybrid blood parrot, and its needs are the opposite of that hardy fish.",
+  "care": "Very soft acidic water, warmth and near-zero nitrate are essential, and skin pitting follows if they slip. Give small feeds at least three times a day to young fish.",
+  "sexing": "Practically identical. Only the vent papilla at spawning, short and blunt in the male, helps.",
+  "look": {
+   "primary": "#6F8A4A",
+   "secondary": "#1E241A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Parrot Cichlid (Hoplarchus psittacus)",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/parrot-cichlid"
+   },
+   {
+    "title": "FishBase: Hoplarchus psittacus",
+    "url": "https://www.fishbase.se/summary/Hoplarchus-psittacus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Balzanii",
+   "Humpheaded eartheater",
+   "Argentine humphead"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 3,
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "paraguay-eartheater",
+  "name": "Paraguay Eartheater",
+  "scientific": "Gymnogeophagus balzanii",
+  "origin": "Parana and Uruguay basins of Brazil, Paraguay, Argentina and Uruguay",
+  "sizeCm": 17,
+  "bodyShape": "standard",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   18,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   5,
+   15
+  ],
+  "groupNote": "One male with two to six females. Never two males.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking granules",
+   "spirulina flake",
+   "shelled peas",
+   "blanched spinach",
+   "bloodworm",
+   "daphnia"
+  ],
+  "flags": [
+   "cool-water",
+   "fine-sand",
+   "digger",
+   "one-male",
+   "conspecific-aggression"
+  ],
+  "lifespanYears": [
+   5,
+   9
+  ],
+  "priceUsd": [
+   10,
+   30
+  ],
+  "compatibility": "Cool-water shoalers such as Buenos Aires tetras are the right partners. Males will not tolerate other cichlids, and warm-water Geophagus do not share its climate.",
+  "care": "Give it a winter rest of about three months at 16 to 18 C, then 21 to 25 C in summer. Kept hot all year it tends to be short-lived.",
+  "sexing": "Males grow a tall rounded forehead and pointed fins. Females stay small and yellow up when breeding.",
+  "look": {
+   "primary": "#A8A86E",
+   "secondary": "#5FB0A8",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Gymnogeophagus balzanii",
+    "url": "https://www.seriouslyfish.com/species/gymnogeophagus-balzanii/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Paraguay Eartheater",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/paraguay-eartheater"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Maskaheros argenteus",
+   "Platinum cichlid",
+   "White cichlid",
+   "Paraneetroplus argenteus"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "silver-cichlid",
+  "name": "Silver Cichlid (Argentea)",
+  "scientific": "Vieja argentea",
+  "origin": "Usumacinta basin, Mexico and Guatemala",
+  "sizeCm": 28,
+  "bodyShape": "deep",
+  "minTankL": 600,
+  "minTankLengthCm": 180,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "groupNote": "One adult or an established pair.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "pellets",
+   "algae wafers",
+   "kale",
+   "cucumber",
+   "krill",
+   "mysis"
+  ],
+  "flags": [
+   "plant-eater",
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Holds its own with other robust Central Americans, but only one Vieja-type per tank. Small or timid fish are not an option.",
+  "care": "The metallic white body with black speckling appears with size, so 5 cm fish look dull. Young can start in 120 cm but need moving on within a year or so.",
+  "sexing": "Males are larger with a hump and extended fin points.",
+  "look": {
+   "primary": "#D9DAD2",
+   "secondary": "#17181A",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Silver Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/silver-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/3/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Mexican mojarra",
+   "Cichlasoma urophthalmus"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.6,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "mayan-cichlid",
+  "name": "Mayan Cichlid",
+  "scientific": "Mayaheros urophthalmus",
+  "origin": "Atlantic slope from Mexico to Nicaragua",
+  "sizeCm": 27,
+  "bodyShape": "stocky",
+  "minTankL": 700,
+  "minTankLengthCm": 180,
+  "tempC": [
+   23,
+   29
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "groupNote": "Single or a bonded pair.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "wafers",
+   "slow-sinking pellets",
+   "mysis",
+   "krill",
+   "prawn",
+   "blanched kale"
+  ],
+  "flags": [
+   "territorial",
+   "predator",
+   "conspecific-aggression",
+   "digger",
+   "snail-eater",
+   "shrimp-eater",
+   "invasive-regulated",
+   "hard-water"
+  ],
+  "lifespanYears": [
+   7,
+   12
+  ],
+  "priceUsd": [
+   10,
+   30
+  ],
+  "compatibility": "Tough cichlids such as Vieja, Jack Dempseys and Texas cichlids suit it in a two metre tank. It crushes snails and eats small fish.",
+  "care": "Exceptionally adaptable, living from fresh to full salt water, which is why it is established in the Florida Everglades. Check local law before buying and never release it.",
+  "sexing": "Males are larger and brighter with extended dorsal and anal fins.",
+  "look": {
+   "primary": "#C9A35A",
+   "secondary": "#2A4A44",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Mayaheros urophthalmus",
+    "url": "https://www.seriouslyfish.com/species/cichlasoma-urophthalmus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Mayan Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/mayan-cichlid"
+   },
+   {
+    "title": "Florida Museum: Mayan Cichlid",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/mayan-cichlid"
+   },
+   {
+    "title": "WA DPIRD: High-risk non-endemic fish listed as noxious elsewhere in Australia",
+    "url": "https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/high_risk_non_endemic_fish_list.pdf"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Umbie",
+   "Turquoise cichlid",
+   "Caquetaia umbrifera",
+   "Cichlasoma umbriferum"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 2,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "umbee-cichlid",
+  "name": "Umbee Cichlid",
+  "scientific": "Kronoheros umbrifer",
+  "origin": "Atrato and Magdalena rivers, Colombia, and eastern Panama",
+  "sizeCm": 50,
+  "bodyShape": "stocky",
+  "minTankL": 1400,
+  "minTankLengthCm": 240,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   7,
+   7.9
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "groupNote": "One adult per system for almost everyone. Groups and pairs have worked only in very large tanks.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "large carnivore pellets",
+   "prawn",
+   "fish fillet",
+   "crab",
+   "earthworms"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "not-recommended",
+   "jumper",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   12,
+   20
+  ],
+  "priceUsd": [
+   15,
+   55
+  ],
+  "compatibility": "A half-metre hunter that eats fish, shrimp and crabs. Temper differs by strain, from tolerant to fierce, so have a separate tank ready before trying big Vieja or Parachromis with it.",
+  "care": "Do not be misled by a 6 cm juvenile; it needs a tank as long as a sofa and pond-scale filtration. Keep water moving and very clean.",
+  "sexing": "Males grow far larger and longer finned; females mature at about 10 cm.",
+  "look": {
+   "primary": "#6F6A4A",
+   "secondary": "#4FB7D6",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Kronoheros umbriferus",
+    "url": "https://www.fishbase.se/summary/Kronoheros-umbriferus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 11",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/11/"
+   },
+   {
+    "title": "AquaInfo: Kronoheros umbriferus",
+    "url": "https://aquainfo.nl/en/article/kronoheros-umbriferus/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Friedrichsthal's cichlid",
+   "Yellow jacket guapote",
+   "Cichlasoma friedrichsthalii"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.8,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "yellowjacket-cichlid",
+  "name": "Yellowjacket Cichlid",
+  "scientific": "Parachromis friedrichsthalii",
+  "origin": "Atlantic slope of Mexico, Belize, Guatemala and Honduras",
+  "sizeCm": 30,
+  "bodyShape": "stocky",
+  "minTankL": 540,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   18
+  ],
+  "groupNote": "Hold as a single fish; pairs need the tank to themselves.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "carnivore pellets",
+   "shrimp",
+   "fish fillet",
+   "krill",
+   "earthworms"
+  ],
+  "flags": [
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   12,
+   30
+  ],
+  "compatibility": "Feeds mainly on live fish in nature and even plays dead to lure them. House with bulky cichlids of 20 cm or more, such as Vieja and Texas cichlids, in 700 L.",
+  "care": "This is an ambush predator that waits near the bottom, so offer driftwood shade and slow water. Strong filtration and an occasional day without food keep a big, meat-fed adult healthy.",
+  "sexing": "Females turn bright yellow with black markings. Males are larger and more silver with fine red spots.",
+  "look": {
+   "primary": "#D8BE4A",
+   "secondary": "#1D1B17",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Parachromis friedrichsthalii",
+    "url": "https://www.fishbase.se/summary/Parachromis-friedrichsthalii.html"
+   },
+   {
+    "title": "Wikipedia: Parachromis friedrichsthalii",
+    "url": "https://en.wikipedia.org/wiki/Parachromis_friedrichsthalii"
+   },
+   {
+    "title": "Aquatic Community: Keeping Parachromis in Aquariums",
+    "url": "https://www.aquaticcommunity.com/cichlid/keepingparachromis.php"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/3/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Myrnae",
+   "Cryptoheros myrnae",
+   "Archocentrus myrnae"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "topaz-cichlid",
+  "name": "Topaz Cichlid",
+  "scientific": "Amatitlania myrnae",
+  "origin": "Atlantic streams of Costa Rica and Panama",
+  "sizeCm": 11,
+  "bodyShape": "standard",
+  "minTankL": 130,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   8,
+   20
+  ],
+  "groupNote": "One pair in 90 cm; more pairs only with 40 cm or more of floor each.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "granules",
+   "flake",
+   "algae-based foods",
+   "mysis",
+   "brine shrimp"
+  ],
+  "flags": [
+   "territorial",
+   "digger",
+   "hybridises",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   6,
+   9
+  ],
+  "priceUsd": [
+   10,
+   30
+  ],
+  "compatibility": "Works with swordtails, Astyanax tetras and rainbow cichlids. Never with convict or T-bar relatives, which it breeds with.",
+  "care": "Clutches are small, often under 100 eggs, so it is easier to manage than a convict. Slate caves and a fair current suit it.",
+  "sexing": "Females are smaller and brighter with metallic gold in the dorsal fin. Males are larger and plainer.",
+  "look": {
+   "primary": "#B9A56E",
+   "secondary": "#D9B84A",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Topaz Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/central-american-cichlids/topaz-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Orinoco uaru"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 5,
+  "wasteFactor": 1.5,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "panda-uaru",
+  "name": "Panda Uaru",
+  "scientific": "Uaru fernandezyepezi",
+  "origin": "Rio Atabapo, Venezuela and Colombia",
+  "sizeCm": 22,
+  "bodyShape": "deep",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   27,
+   30
+  ],
+  "ph": [
+   4.5,
+   6.2
+  ],
+  "gh": [
+   0,
+   6
+  ],
+  "groupNote": "Keep in a group, separating a pair that starts to bully.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "herbivore",
+  "foods": [
+   "lettuce",
+   "spinach",
+   "cucumber",
+   "spirulina pellets",
+   "granules"
+  ],
+  "flags": [
+   "plant-eater",
+   "blackwater",
+   "wild-caught",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   70,
+   130
+  ],
+  "compatibility": "Only for calm blackwater company such as Heckel discus, altum angelfish and Satanoperca daemon.",
+  "care": "An expert fish: extremely soft acid water, high heat and spotless conditions. It is prone to hole-in-the-head, so treat early pitting at once, and hold out for established fish that already eat greens and pellets.",
+  "sexing": "Cannot be sexed by eye.",
+  "look": {
+   "primary": "#D9D2B4",
+   "secondary": "#16161A",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Panda Uaru",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/panda-uaru"
+   },
+   {
+    "title": "Seriously Fish: Uaru amphiacanthoides (related species)",
+    "url": "https://www.seriouslyfish.com/species/uaru-amphiacanthoides/"
+   },
+   {
+    "title": "Practical Fishkeeping: Uaru fernandezyepezi",
+    "url": "https://www.practicalfishkeeping.co.uk/features/uaru-fernandezyepezi/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 13",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/13/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Three spot cichlid",
+   "Trimac",
+   "Cichlasoma trimaculatum",
+   "Red-eyed cichlid"
+  ],
+  "varieties": [],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.7,
+  "flow": "moderate",
+  "plantSafe": "no",
+  "shrimpSafe": "no",
+  "id": "three-spot-cichlid",
+  "name": "Trimac Cichlid",
+  "scientific": "Amphilophus trimaculatus",
+  "origin": "Pacific slope rivers from Mexico to El Salvador",
+  "sizeCm": 32,
+  "bodyShape": "stocky",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   7,
+   8
+  ],
+  "gh": [
+   6,
+   20
+  ],
+  "groupNote": "One per tank.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "krill",
+   "prawn",
+   "earthworms",
+   "blanched peas"
+  ],
+  "flags": [
+   "territorial",
+   "predator",
+   "conspecific-aggression",
+   "digger",
+   "species-only",
+   "hybridises",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   5,
+   15
+  ],
+  "compatibility": "A main ancestor of the flowerhorn and just as hostile. Large armoured catfish in 750 L are the only common success.",
+  "care": "Cheap and drab when small, it becomes a 30 cm territory holder that needs heavy filtration. Expect it to dig under anything not resting on the glass.",
+  "sexing": "Males are larger with a hump and red eyes. Females stay under about 25 cm and show dorsal spotting.",
+  "look": {
+   "primary": "#B5A45A",
+   "secondary": "#1C1A1A",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Amphilophus trimaculatus",
+    "url": "https://www.fishbase.se/summary/Amphilophus-trimaculatus.html"
+   },
+   {
+    "title": "Wikipedia: Flowerhorn cichlid",
+    "url": "https://en.wikipedia.org/wiki/Flowerhorn_cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "kind": "fish",
+  "group": "american-cichlid",
+  "aliases": [
+   "Red bay snook",
+   "Giant cichlid",
+   "Tenguayaca"
+  ],
+  "varieties": [
+   "Red Bay Snook"
+  ],
+  "covers": [],
+  "minGroup": 1,
+  "wasteFactor": 1.7,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "id": "bay-snook",
+  "name": "Bay Snook",
+  "scientific": "Petenia splendida",
+  "origin": "Grijalva and Usumacinta basins of Mexico, Guatemala and Belize",
+  "sizeCm": 36,
+  "bodyShape": "standard",
+  "minTankL": 1000,
+  "minTankLengthCm": 220,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   7,
+   7.6
+  ],
+  "gh": [
+   8,
+   15
+  ],
+  "groupNote": "Can be kept singly or as a few similar-sized fish in a very long tank.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "silversides",
+   "whole prawn",
+   "krill",
+   "floating carnivore pellets once weaned"
+  ],
+  "flags": [
+   "predator",
+   "not-recommended",
+   "jumper",
+   "shrimp-eater",
+   "needs-cover"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   19,
+   30
+  ],
+  "compatibility": "The jaws shoot forward to swallow surprisingly large fish, but it is not a brawler. Calm big fish such as Vieja melanura or silver dollars over 15 cm fit; red devils do not.",
+  "care": "Wean young fish onto dead foods early, as many arrive eating only live fish. The red form is a colour strain and grows just as big.",
+  "sexing": "Males are larger and slimmer with longer fins. Reliable sexing needs venting.",
+  "look": {
+   "primary": "#D9602E",
+   "secondary": "#2A2420",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Petenia splendida",
+    "url": "https://www.fishbase.se/summary/Petenia-splendida.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Central American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/central-american-cichlids-livestock/page/3/"
+   },
+   {
+    "title": "AquaInfo: Petenia splendida",
+    "url": "https://aquainfo.nl/en/article/petenia-splendida/"
+   }
+  ],
+  "confidence": "medium"
+ }
+]

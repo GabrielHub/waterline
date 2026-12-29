@@ -1,0 +1,4456 @@
+[
+ {
+  "id": "african-butterfly-cichlid",
+  "name": "African Butterfly Cichlid",
+  "scientific": "Anomalochromis thomasi",
+  "aliases": [
+   "Thomasi Cichlid",
+   "Dwarf Jewel Cichlid",
+   "Hemichromis thomasi",
+   "Pelmatochromis thomasi"
+  ],
+  "varieties": [],
+  "covers": [
+   "african-butterfly-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Forest streams of Guinea, Sierra Leone and Liberia",
+  "sizeCm": 7,
+  "bodyShape": "standard",
+  "minTankL": 90,
+  "minTankLengthCm": 80,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 4,
+  "groupNote": "Start with 4 to 8 young fish and let pairs form. In a small tank, rehome the spare fish once a pair claims a corner.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "small cichlid pellets",
+   "flake",
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "territorial"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   8,
+   19
+  ],
+  "compatibility": "Mild enough for cherry barbs, Congo tetras, African red-eyed tetras, corydoras and dwarf gouramis. Spawning pairs guard a flat stone or leaf and will push bottom fish away. Leave out jewel cichlids and other rough relatives.",
+  "care": "Shop juveniles look grey and take months of calm, planted cover to colour up. Provide flat stones and broad leaves as spawning sites, because this fish does not need caves.",
+  "sexing": "Males grow larger and show weaker black markings. Females have bolder dark blotches and a rounder belly before spawning.",
+  "look": {
+   "primary": "#B9A36C",
+   "secondary": "#1F2A24",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Anomalochromis thomasi",
+    "url": "https://www.seriouslyfish.com/species/anomalochromis-thomasi/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): African Butterfly Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/african-butterfly-cichlid"
+   },
+   {
+    "title": "FishBase: Anomalochromis thomasi",
+    "url": "https://www.fishbase.se/summary/Anomalochromis-thomasi.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "agassizs-dwarf-cichlid",
+  "name": "Agassiz's Dwarf Cichlid",
+  "scientific": "Apistogramma agassizii",
+  "aliases": [
+   "Agassizii",
+   "Agassiz's Apisto",
+   "Spade-tail Apistogramma",
+   "A234"
+  ],
+  "varieties": [
+   "Double Red",
+   "Fire Red",
+   "Super Red",
+   "Red Tail",
+   "Gold",
+   "Tefe",
+   "Alenquer",
+   "Santarem"
+  ],
+  "covers": [
+   "agassizs-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Amazon basin from the Ucayali in Peru to the Capim River in eastern Brazil",
+  "sizeCm": 8,
+  "bodyShape": "slender",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   0,
+   10
+  ],
+  "minGroup": 2,
+  "groupNote": "One male with one female in 60 cm, or one male with 2 or 3 females from 90 cm up. Two males rarely work.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "live or frozen brine shrimp",
+   "daphnia",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Pencilfish, cardinal tetras, hatchetfish and otocinclus make good company. Do not house it with other Apistogramma. A female with eggs will attack corydoras and even her own mate.",
+  "care": "Nitrate and stale water harm this species quickly, so do frequent small water changes in a mature tank. Farmed Double Reds accept near-neutral water, while wild fish need soft, acidic water. Give every female her own cave.",
+  "sexing": "Males are larger with a spade-shaped banded tail. Females are smaller, round-tailed and turn bright yellow with black marks when guarding eggs.",
+  "look": {
+   "primary": "#D9A441",
+   "secondary": "#C4381F",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma agassizii",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-agassizii/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma agassizii",
+    "url": "https://dwarfcichlid.com/apistogramma/agassizii/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Agassiz's Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/agassizs-apisto"
+   },
+   {
+    "title": "FishBase: Apistogramma agassizii",
+    "url": "https://www.fishbase.se/summary/Apistogramma-agassizii.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "altum-angelfish",
+  "name": "Altum Angelfish",
+  "scientific": "Pterophyllum altum",
+  "aliases": [
+   "Altum Angel",
+   "Deep Angelfish",
+   "Orinoco Angelfish"
+  ],
+  "varieties": [],
+  "covers": [
+   "altum-angelfish"
+  ],
+  "kind": "fish",
+  "group": "angelfish-discus",
+  "origin": "Upper Orinoco tributaries (Inirida, Atabapo) and upper Rio Negro, Colombia and Venezuela",
+  "sizeCm": 18,
+  "bodyShape": "deep",
+  "minTankL": 500,
+  "minTankLengthCm": 150,
+  "tempC": [
+   27,
+   31
+  ],
+  "ph": [
+   4.8,
+   6.2
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 5,
+  "groupNote": "Keep 5 or 6 together from a young age. Small numbers stay nervous and stop feeding.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live and frozen brine shrimp",
+   "mysis",
+   "mosquito larvae",
+   "bloodworm",
+   "small soft pellets once trained"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "long-fins",
+   "predator",
+   "blackwater",
+   "wild-caught",
+   "medication-sensitive",
+   "slow-eater",
+   "shrimp-eater",
+   "territorial",
+   "needs-cover",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   50,
+   120
+  ],
+  "compatibility": "Suits discus, larger peaceful tetras and big corydoras that tolerate 28 C and acidic water. Neon tetras, guppies and pygmy rasboras get eaten. Exclude tiger barbs, serpae tetras and anything else that bites long fins.",
+  "care": "Most are wild fish that need very soft water at pH 6 or below, near-zero nitrate and live food at first. The body and fins can stand 20 cm or more tall, so choose a tank at least 60 cm high.",
+  "sexing": "Cannot be sexed reliably outside spawning. Males then show a narrow pointed breeding tube and sometimes a slight forehead hump.",
+  "look": {
+   "primary": "#C9C4B2",
+   "secondary": "#5A4634",
+   "pattern": "vertical-bars",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pterophyllum altum",
+    "url": "https://www.seriouslyfish.com/species/pterophyllum-altum/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Altum Angelfish",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/altum-angelfish"
+   },
+   {
+    "title": "FishBase: Pterophyllum altum",
+    "url": "https://www.fishbase.se/summary/Pterophyllum-altum.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/3/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "angelfish",
+  "notWith": [
+   "guppy"
+  ],
+  "swallowsCm": 3.5,
+  "popular": true,
+  "name": "Freshwater Angelfish",
+  "scientific": "Pterophyllum scalare",
+  "aliases": [
+   "Scalare",
+   "Angelfish",
+   "Common Angelfish",
+   "Pterophyllum eimekei"
+  ],
+  "varieties": [
+   "Silver Angelfish",
+   "Golden Angelfish",
+   "Koi Angelfish",
+   "Black Lace Angelfish",
+   "Blue Marbled Angelfish",
+   "Marbled Angelfish",
+   "Veiled Angelfish",
+   "Blue Leopardskin Angelfish",
+   "Bulgarian Green Seal Point Angelfish",
+   "White Platinum Angelfish",
+   "GloFish Angelfish",
+   "Angel Marbled GloFish Orange",
+   "Zebra Angelfish",
+   "Black Angelfish",
+   "Philippine Blue (Pinoy) Angelfish",
+   "Pearlscale Angelfish",
+   "Albino Angelfish"
+  ],
+  "covers": [
+   "angelfish-scalare",
+   "angelfish-var-black-lace",
+   "angelfish-var-blue-marbled",
+   "angelfish-var-golden",
+   "angelfish-var-koi",
+   "angelfish-var-silver",
+   "blue-leopardskin-angelfish",
+   "bulgarian-green-seal-point-angelfish",
+   "marbled-angelfish",
+   "veiled-angelfish",
+   "white-platinum-angelfish",
+   "angel-marbled-glofish-orange",
+   "glofish-angelfish",
+   "glofish-angelfish-pterophyllum-scalare"
+  ],
+  "kind": "fish",
+  "group": "angelfish-discus",
+  "origin": "Amazon basin, Guyana, Suriname and French Guiana; shop fish are farm-bred",
+  "sizeCm": 15,
+  "bodyShape": "deep",
+  "minTankL": 200,
+  "minTankLengthCm": 100,
+  "tempC": [
+   24,
+   29
+  ],
+  "ph": [
+   6,
+   7.8
+  ],
+  "gh": [
+   3,
+   15
+  ],
+  "minGroup": 1,
+  "groupNote": "Keep one, a proven pair, or 5 or more in 250 L and up. Two or three unpaired adults usually end with one being bullied.",
+  "levels": [
+   "mid",
+   "top"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake",
+   "slow-sinking pellets",
+   "frozen brine shrimp",
+   "mysis",
+   "mosquito larvae",
+   "freeze-dried bloodworm"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "long-fins",
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   8,
+   30
+  ],
+  "compatibility": "Good with corydoras, bristlenose plecos, adult black skirt tetras that do not nip, and Bolivian rams. Adults swallow neon tetras, small guppies and dwarf shrimp. Tiger barbs, serpae tetras and fast fin nippers shred the fins, worst of all on veiled forms.",
+  "care": "Height matters as much as volume: use a tank at least 50 cm tall, since fins can span over 20 cm. A spawning pair drives other fish away from its leaf or slate. GloFish angelfish are genetically modified and cannot be kept or sold in the EU.",
+  "sexing": "Hard to tell until spawning, when the male shows a short pointed tube and the female a broader blunt one. Older males often have a steeper, more rounded forehead.",
+  "look": {
+   "primary": "#D5D3C8",
+   "secondary": "#26262A",
+   "pattern": "vertical-bars",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pterophyllum scalare",
+    "url": "https://www.seriouslyfish.com/species/pterophyllum-scalare/"
+   },
+   {
+    "title": "Aquarium Co-Op: Angelfish care",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/angelfish-care"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Angelfish",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/angel-fish-"
+   },
+   {
+    "title": "FishBase: Pterophyllum scalare",
+    "url": "https://www.fishbase.se/summary/Pterophyllum-scalare.html"
+   },
+   {
+    "title": "Wikipedia: GloFish",
+    "url": "https://en.wikipedia.org/wiki/GloFish"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 4",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/4/"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   },
+   {
+    "title": "Angelfish tank mates, Build Your Aquarium",
+    "url": "https://www.buildyouraquarium.com/angelfish-tank-mates/"
+   },
+   {
+    "title": "The best tank mates to pair with angelfish, A-Z Animals",
+    "url": "https://a-z-animals.com/animals/fish/fish-facts/best-tank-mates-to-pair-with-angelfish/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "apistogramma-borellii",
+  "name": "Umbrella Dwarf Cichlid",
+  "scientific": "Apistogramma borellii",
+  "aliases": [
+   "Borelli's Dwarf Cichlid",
+   "Yellow Dwarf Cichlid",
+   "Umbrella Cichlid",
+   "Apistogramma reitzigi"
+  ],
+  "varieties": [
+   "Opal",
+   "Blue",
+   "Yellow",
+   "Red Mask"
+  ],
+  "covers": [
+   "apistogramma-borellii",
+   "apistogramma-borellii-opal"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Paraguay, lower Parana and Uruguay river systems in southern Brazil, Bolivia, Paraguay, Argentina and Uruguay",
+  "sizeCm": 6,
+  "bodyShape": "standard",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   26
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair fits 60 cm. One male with 2 or 3 females needs about 80 cm and a cave for each female.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen daphnia",
+   "baby brine shrimp",
+   "bloodworm",
+   "micro pellets",
+   "flake"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "jumper",
+   "fine-sand",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "One of the gentlest Apistogramma, comfortable with ember tetras, pencilfish, otocinclus and white cloud minnows at 21 to 24 C. Skip rams and discus, which need far warmer water.",
+  "care": "This is a subtropical fish, so constant heat above 26 C shortens its life and an unheated warm room often suits it. It tolerates neutral, moderately hard water better than most of its genus.",
+  "sexing": "Males are almost twice the size of females, metallic blue with a yellow face and tall fins. Females are small and grey-brown, turning lemon yellow when guarding.",
+  "look": {
+   "primary": "#6FA3C4",
+   "secondary": "#E8C23A",
+   "pattern": "two-tone",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma borellii",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-borellii/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma borellii",
+    "url": "https://dwarfcichlid.com/apistogramma/borellii/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Yellow Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/umbrella-dwarf-cichlid--apisto-borellii"
+   },
+   {
+    "title": "FishBase: Apistogramma borellii",
+    "url": "https://www.fishbase.se/summary/Apistogramma-borellii.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 5",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/5/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "cockatoo-dwarf-cichlid",
+  "popular": true,
+  "name": "Cockatoo Dwarf Cichlid",
+  "scientific": "Apistogramma cacatuoides",
+  "aliases": [
+   "Cockatoo Cichlid",
+   "Cacatuoides",
+   "Cockatoo Apisto",
+   "A201"
+  ],
+  "varieties": [
+   "Super Red",
+   "Double Red",
+   "Triple Red",
+   "Orange Flash",
+   "Sunburst",
+   "Gold",
+   "White Gold",
+   "Albino"
+  ],
+  "covers": [
+   "cockatoo-dwarf-cichlid",
+   "apistogramma-cacatuoides-super-red"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Upper Amazon in Peru, Colombia and western Brazil; most shop fish are farm-bred",
+  "sizeCm": 8,
+  "bodyShape": "standard",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair is the safest choice in 60 to 80 cm. Trios often end with one female being hunted unless the floor is over 90 cm long.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "small sinking pellets",
+   "frozen bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "live baby brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "long-fins"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Works with pencilfish, rummynose tetras, cherry barbs and otocinclus that stay off the floor. Corydoras blunder into the nest and get attacked. Cherry shrimp young are eaten.",
+  "care": "The most forgiving red Apistogramma: neutral, medium-hard tap water is fine if nitrate stays low. Break up sight lines with wood and plants, or the male will harass the female non-stop.",
+  "sexing": "Males have tall spiky front dorsal rays and a two-pointed tail. Females are about 5 cm, plain and turn vivid yellow with black fins when brooding.",
+  "look": {
+   "primary": "#C9A85A",
+   "secondary": "#D9441E",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma cacatuoides",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-cacatuoides/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma cacatuoides",
+    "url": "https://dwarfcichlid.com/apistogramma/cacatuoides/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Cockatoo Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/cockatoo-dwarf-cichlid-"
+   },
+   {
+    "title": "FishBase: Apistogramma cacatuoides",
+    "url": "https://www.fishbase.se/summary/Apistogramma-cacatuoides.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "apistogramma-ortegai",
+  "name": "Ortega's Dwarf Cichlid",
+  "scientific": "Apistogramma ortegai",
+  "aliases": [
+   "Rainbow Dwarf Cichlid",
+   "Pebas Apisto",
+   "Apistogramma sp. Papagei",
+   "Apistogramma sp. Papagayo",
+   "Apistogramma sp. Pebas"
+  ],
+  "varieties": [],
+  "covers": [
+   "apistogramma-ortegai"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Small acidic streams of the Ampiyacu drainage near Pebas, Peru",
+  "sizeCm": 6.5,
+  "bodyShape": "standard",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   5,
+   6.5
+  ],
+  "gh": [
+   0,
+   6
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a single pair in 60 cm. Add extra females only in 90 cm or more with a cave each.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "live or frozen daphnia",
+   "baby brine shrimp",
+   "bloodworm",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "blackwater",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   30,
+   45
+  ],
+  "compatibility": "Small pencilfish, green neon tetras and marbled hatchetfish suit its soft water. Avoid Agassiz's and banded dwarf cichlids, which compete for caves and may crossbreed.",
+  "care": "Its home stream measured 26 C and pH 6 over sand and leaves in under 50 cm of water, so copy that with leaf litter and gentle flow. Hard tap water needs cutting with reverse osmosis water.",
+  "sexing": "Males are larger with longer fins and red, blue and yellow on the head and tail. Females are smaller and yellow with dark marks when guarding.",
+  "look": {
+   "primary": "#C8A24B",
+   "secondary": "#3E7FA6",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Apistogramma ortegai",
+    "url": "https://www.fishbase.se/summary/Apistogramma-ortegai.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 6",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/6/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma genus overview",
+    "url": "https://dwarfcichlid.com/apistogramma/"
+   },
+   {
+    "title": "Seriously Fish: Apistogramma agassizii (closely related species)",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-agassizii/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "apistogramma-panduro",
+  "name": "Panduro Dwarf Cichlid",
+  "scientific": "Apistogramma panduro",
+  "aliases": [
+   "Blue Panda Apisto",
+   "Azure Cichlid",
+   "Blue Sky Dwarf Cichlid",
+   "Apistogramma sp. Pandurini",
+   "A183"
+  ],
+  "varieties": [],
+  "covers": [
+   "apistogramma-panduro"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Blackwater streams of the Tahuayo and lower Ucayali drainages, Loreto, Peru",
+  "sizeCm": 8,
+  "bodyShape": "standard",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5,
+   6.8
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Best as a bonded pair, which often stays together for repeated broods.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "live baby brine shrimp",
+   "frozen daphnia",
+   "bloodworm",
+   "micro pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "blackwater",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   25,
+   50
+  ],
+  "compatibility": "Choose surface and midwater company such as brown pencilfish, cardinal tetras and hatchetfish. Never mix it with the panda dwarf cichlid (A. nijsseni), its close relative, because they can crossbreed.",
+  "care": "Dim light, leaf litter and water at or below pH 6.5 bring out the blue. Broods are small, often 50 to 60 fry, and need very soft water to hatch.",
+  "sexing": "Males are sky blue with a dark triangular patch at the tail base. Females are yellow with a black blotch on the front of the body.",
+  "look": {
+   "primary": "#7FB0CC",
+   "secondary": "#1E1E22",
+   "pattern": "two-tone",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma panduro",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-panduro/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma panduro",
+    "url": "https://dwarfcichlid.com/apistogramma/panduro/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Panduro Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/apistogramma-panduro"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 7",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/7/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "german-blue-ram",
+  "popular": true,
+  "name": "Ram Cichlid (German Blue Ram)",
+  "scientific": "Mikrogeophagus ramirezi",
+  "aliases": [
+   "Blue Ram",
+   "Ramirezi",
+   "Butterfly Cichlid",
+   "Ramirez's Dwarf Cichlid",
+   "Microgeophagus ramirezi",
+   "Papiliochromis ramirezi"
+  ],
+  "varieties": [
+   "German Blue Ram",
+   "Electric Blue Ram",
+   "Gold Ram",
+   "Golden Ram",
+   "Black Ram",
+   "Black Israeli Ram",
+   "Balloon Belly Ram",
+   "Gold Head Neon Blue Ram",
+   "Long Fin Ram"
+  ],
+  "covers": [
+   "german-blue-ram",
+   "electric-blue-ram",
+   "gold-ram",
+   "golden-ram",
+   "black-ram",
+   "black-israeli-ram",
+   "balloon-belly-ram",
+   "gold-head-neon-blue-ram"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Warm savanna pools of the Orinoco llanos, Venezuela and Colombia; shop fish are farm-bred",
+  "sizeCm": 5,
+  "bodyShape": "standard",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   27,
+   30
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a bonded pair, or 6 or more in 150 L and up so squabbles are shared out.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "small sinking pellets",
+   "frozen bloodworm",
+   "cyclops",
+   "baby brine shrimp",
+   "daphnia"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "medication-sensitive",
+   "slow-eater",
+   "fine-sand",
+   "needs-cover",
+   "territorial",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   10,
+   30
+  ],
+  "compatibility": "Match it with fish that enjoy 28 C: cardinal and rummynose tetras, Sterbai corydoras, discus and bristlenose plecos. Kribensis, convict cichlids and fast greedy feeders bully or starve it.",
+  "care": "Most losses come from cool, hard or immature water, so wait until the tank is several months old and hold 27 C or more. Buy active fish with full bellies from a local breeder if you can. Balloon forms have deformed spines and are best refused.",
+  "sexing": "Females usually have a pink belly and blue spangles inside the black side spot. Males have a solid black spot and longer front dorsal rays, though gold, black and electric blue strains are hard to sex.",
+  "look": {
+   "primary": "#5FA8D3",
+   "secondary": "#F2C230",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Mikrogeophagus ramirezi",
+    "url": "https://www.seriouslyfish.com/species/mikrogeophagus-ramirezi/"
+   },
+   {
+    "title": "DwarfCichlid.com: Mikrogeophagus ramirezi",
+    "url": "https://dwarfcichlid.com/mikrogeophagus-ramirezi/"
+   },
+   {
+    "title": "Aquarium Co-Op: German blue ram care",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/german-blue-rams"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Ram",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/ram"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Electric Blue Ram",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/electric-blue-ram"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "banded-dwarf-cichlid",
+  "name": "Banded Dwarf Cichlid",
+  "scientific": "Apistogramma bitaeniata",
+  "aliases": [
+   "Two-striped Dwarf Cichlid",
+   "Banded Apisto",
+   "Apistogramma kleei",
+   "Apistogramma sweglesi"
+  ],
+  "varieties": [
+   "Red",
+   "Blue",
+   "Super Red",
+   "Carreiro",
+   "Tefe",
+   "Shishita"
+  ],
+  "covers": [
+   "banded-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Amazon from the Maranon and Ucayali in Peru to the lower Tapajos in Brazil",
+  "sizeCm": 7.5,
+  "bodyShape": "slender",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5,
+   6.8
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "House a pair in 60 cm, or one male with several females in 100 cm or more.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "live brine shrimp",
+   "mosquito larvae",
+   "small pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "blackwater",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught",
+   "long-fins"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   15,
+   50
+  ],
+  "compatibility": "Pair it with quiet blackwater fish such as pencilfish, green neon tetras and hatchetfish. Keep it apart from other Apistogramma, and do not mix wild colour forms from different rivers.",
+  "care": "It copes badly with hard or nitrate-rich water, so blend tap with reverse osmosis water and change a little each week. Oak or almond leaves over fine sand give cover and natural foraging.",
+  "sexing": "Males have tall separated dorsal rays and a two-pointed tail. Females are a third smaller with short fins and go yellow while brooding.",
+  "look": {
+   "primary": "#C7B26B",
+   "secondary": "#4B78A0",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma bitaeniata",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-bitaeniata/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Banded Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/banded-apisto"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 5",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/5/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "blue-dwarf-cichlid",
+  "name": "Blue Dwarf Cichlid",
+  "scientific": "Apistogramma trifasciata",
+  "aliases": [
+   "Three-striped Dwarf Cichlid",
+   "Three-striped Apisto",
+   "Blue Apistogramma",
+   "Trifasciata",
+   "A204"
+  ],
+  "varieties": [
+   "Blue",
+   "Red"
+  ],
+  "covers": [
+   "blue-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Guapore, Paraguay and middle Parana basins in Brazil, Paraguay and Argentina",
+  "sizeCm": 6,
+  "bodyShape": "standard",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   21,
+   26
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 2,
+  "groupNote": "One male tolerates 2 or 3 females if each has her own cave and about 30 cm of floor. Rival males fight.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "daphnia",
+   "moina",
+   "baby brine shrimp",
+   "frozen bloodworm",
+   "micro pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "long-fins"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   20,
+   43
+  ],
+  "compatibility": "Good beside small tetras and pencilfish that like 22 to 25 C, for example black neons and dwarf pencilfish. Leave out corydoras during breeding and any second Apistogramma species.",
+  "care": "It comes from cooler southern rivers, so keep it nearer 24 C than 28 C. Colour fades in bright bare tanks; dark sand, floating plants and plenty of small caves bring it back.",
+  "sexing": "Males are blue with long black front dorsal rays. Females are smaller and yellow, with a third dark line from the pectoral fin to the anal fin.",
+  "look": {
+   "primary": "#5E93C0",
+   "secondary": "#2A2A30",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma trifasciata",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-trifasciata/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Blue Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/apistogramma-trifasciata"
+   },
+   {
+    "title": "FishBase: Apistogramma trifasciata",
+    "url": "https://www.fishbase.se/summary/Apistogramma-trifasciata.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "blue-steel-dwarf-cichlid",
+  "name": "Blue Steel Dwarf Cichlid",
+  "scientific": "Apistogramma sp. 'Steel Blue'",
+  "aliases": [
+   "Steel Blue Apisto",
+   "Blue Head Apisto",
+   "Blaukopf",
+   "Apistogramma sp. Bali",
+   "New Blue Apisto"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-steel-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Not known from the wild; an aquarium form first exported from Singapore in 1994, probably a hybrid",
+  "sizeCm": 6,
+  "bodyShape": "standard",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a pair, or one male with several females at 30 to 50 cm of tank length per female. Shops often stock only males.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "flake",
+   "small granules",
+   "frozen bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "hybrid",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "A shoal of ember, neon or cardinal tetras overhead makes it bolder. Do not keep it with true umbrella dwarf cichlids or Agassiz's dwarf cichlids, since it is sold under both names and will crossbreed.",
+  "care": "Hardier than most dwarf cichlids, but it can be a bully in tanks without cover. Check what you are buying, because it is often mislabelled as A. borellii, and do not pass fry on as a wild species.",
+  "sexing": "Males show bright metallic blue spangling on the face and body. Females are small, rarely sold, and turn yellow with dark pelvic fins when ready to spawn.",
+  "look": {
+   "primary": "#4F86B8",
+   "secondary": "#B8A05A",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "DwarfCichlid.com: Apistogramma sp. Steel Blue",
+    "url": "https://dwarfcichlid.com/apistogramma/sp-steel-blue/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Blue Steel Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-cichlids/blue-steel-dwarf-cichlid"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "bolivian-ram",
+  "popular": true,
+  "name": "Bolivian Ram",
+  "scientific": "Mikrogeophagus altispinosus",
+  "aliases": [
+   "Bolivian Butterfly Cichlid",
+   "Ruby Crown Cichlid",
+   "Ruby Clown Cichlid",
+   "Microgeophagus altispinosus",
+   "Papiliochromis altispinosus"
+  ],
+  "varieties": [],
+  "covers": [
+   "bolivian-ram"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Mamore and Guapore drainages of the upper Madeira, Bolivia and Brazil",
+  "sizeCm": 8,
+  "bodyShape": "standard",
+  "minTankL": 110,
+  "minTankLengthCm": 80,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "Fine as a pair, or as 6 to 8 of mixed sex in 120 cm or more, which is the surest way to get a true pair.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "shrimp pellets",
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "fine-sand",
+   "territorial",
+   "slow-eater",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   10,
+   18
+  ],
+  "compatibility": "A dependable community fish with corydoras, medium tetras, cherry barbs, platies and angelfish. Keep it away from kribensis, which fight over the same floor, and from discus, whose water is too hot for it.",
+  "care": "Leave a clear patch of fine sand, because it spends the day sifting mouthfuls for food. Use sinking food, as it rarely wins a race to flake at the surface.",
+  "sexing": "Very hard to sex. Males are slightly larger with longer tail and dorsal tips; females are deeper-bodied and show a blunt egg tube at spawning.",
+  "look": {
+   "primary": "#C9B06A",
+   "secondary": "#B5442E",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Mikrogeophagus altispinosus",
+    "url": "https://www.seriouslyfish.com/species/mikrogeophagus-altispinosus/"
+   },
+   {
+    "title": "DwarfCichlid.com: Bolivian ram",
+    "url": "https://dwarfcichlid.com/mikrogeophagus-altispinosus-bolivian-ram/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Bolivian Ram",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/bolivian-ram-"
+   },
+   {
+    "title": "Aquarium Co-Op: Dwarf cichlid overview including Bolivian ram",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/bolivian-ram"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   },
+   {
+    "title": "10 Best Aquarium Fish for Beginners, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "cameroon-kribensis",
+  "name": "Cameroon Kribensis",
+  "scientific": "Pelvicachromis kribensis",
+  "aliases": [
+   "Cameroon Krib",
+   "True Kribensis",
+   "Pelvicachromis taeniatus (Cameroon forms)",
+   "Taeniatus Moliwe"
+  ],
+  "varieties": [
+   "Moliwe",
+   "Kienke",
+   "Dehane",
+   "Lobe",
+   "Nyete",
+   "Idenau",
+   "Bipindi"
+  ],
+  "covers": [
+   "cameroon-kribensis"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Coastal rivers and forest streams of Cameroon",
+  "sizeCm": 8.5,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep one pair per tank under 120 cm. Do not mix river forms such as Moliwe and Kienke.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "spirulina flake",
+   "vegetable wafers",
+   "small pellets",
+   "frozen daphnia",
+   "live brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "digger",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   20,
+   60
+  ],
+  "compatibility": "Good with small African tetras, cherry barbs, rasboras and hatchetfish. Common kribensis and giant kribs can crossbreed with it, and large or boisterous fish keep it in hiding.",
+  "care": "Include real plant matter in the diet rather than feeding only meaty frozen food. Provide a small-mouthed cave for each fish so the weaker one can escape while the pair settles.",
+  "sexing": "Males are longer and slimmer with pointed dorsal and anal fins. Females are short and round, with a pink to violet belly at breeding time.",
+  "look": {
+   "primary": "#B7A35C",
+   "secondary": "#B2456B",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "DwarfCichlid.com: Pelvicachromis kribensis",
+    "url": "https://dwarfcichlid.com/pelvicachromis/pelvicachromis-kribensis-beautiful-west-african-dwarf-cichlids/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Cameroon Krib",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-cichlids/cameroon-kribensis"
+   },
+   {
+    "title": "Seriously Fish: Pelvicachromis taeniatus (including Cameroon forms)",
+    "url": "https://www.seriouslyfish.com/species/pelvicachromis-taeniatus/"
+   },
+   {
+    "title": "FishBase: Pelvicachromis kribensis",
+    "url": "https://www.fishbase.se/summary/Pelvicachromis-kribensis.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "checkerboard-cichlid",
+  "name": "Checkerboard Cichlid",
+  "scientific": "Dicrossus filamentosus",
+  "aliases": [
+   "Lyretail Checkerboard Cichlid",
+   "Chessboard Cichlid",
+   "Chequerboard Cichlid",
+   "Crenicara filamentosa"
+  ],
+  "varieties": [],
+  "covers": [
+   "checkerboard-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Rio Negro and upper Orinoco basins in Brazil, Colombia and Venezuela",
+  "sizeCm": 8,
+  "bodyShape": "slender",
+  "minTankL": 120,
+  "minTankLengthCm": 90,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 6,
+  "groupNote": "Buy 6 to 8 or more with extra females. It moves in loose groups over the sand and frets when alone.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live baby brine shrimp",
+   "daphnia",
+   "cyclops",
+   "frozen bloodworm",
+   "micro pellets once trained"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "jumper",
+   "wild-caught",
+   "medication-sensitive",
+   "long-fins",
+   "slow-eater",
+   "territorial"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   9,
+   20
+  ],
+  "compatibility": "Cardinal tetras, green neons and pencilfish share its hot, soft water and calm it down. Rams, larger Apistogramma and pushy bottom feeders crowd it off its food.",
+  "care": "Wild fish decline in neutral or hard water, so settle them at pH 6 or lower with almost no hardness. The mouth is tiny: offer live baby brine shrimp several times a day until dry food is accepted.",
+  "sexing": "Mature males are a third larger and grow two long tail streamers. Females have a rounded tail and often orange or red pelvic fins.",
+  "look": {
+   "primary": "#CBB88A",
+   "secondary": "#2E2A28",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Dicrossus filamentosus",
+    "url": "https://www.seriouslyfish.com/species/dicrossus-filamentosus/"
+   },
+   {
+    "title": "DwarfCichlid.com: Checkerboard cichlid",
+    "url": "https://dwarfcichlid.com/dicrossus-filamentosus-the-checkerboard-cichlid/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Checkerboard Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/chequerboard-cichlid"
+   },
+   {
+    "title": "FishBase: Dicrossus filamentosus",
+    "url": "https://www.fishbase.se/summary/Dicrossus-filamentosus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "discus",
+  "notWith": ["angelfish", "clown-loach"],
+  "popular": true,
+  "name": "Discus",
+  "scientific": "Symphysodon aequifasciatus",
+  "aliases": [
+   "Blue Discus",
+   "Brown Discus",
+   "Green Discus",
+   "Symphysodon haraldi",
+   "Symphysodon tarzoo",
+   "Domestic Discus"
+  ],
+  "varieties": [
+   "Turquoise",
+   "Red Turquoise",
+   "Cobalt",
+   "Blue Diamond",
+   "Pigeon Blood",
+   "Checkerboard Pigeon Blood",
+   "Snakeskin",
+   "Leopard",
+   "Leopard Snakeskin",
+   "Red Melon",
+   "Yellow Melon",
+   "Red Cover",
+   "Albino Platinum",
+   "Albino Golden"
+  ],
+  "covers": [
+   "discus"
+  ],
+  "kind": "fish",
+  "group": "angelfish-discus",
+  "origin": "Lowland Amazon in Brazil, Peru and Colombia; most shop fish are farmed in Southeast Asia and Europe",
+  "sizeCm": 16,
+  "bodyShape": "deep",
+  "minTankL": 300,
+  "minTankLengthCm": 120,
+  "tempC": [
+   28,
+   30
+  ],
+  "ph": [
+   6,
+   7.4
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep 6 or more adults from one source. Many keepers raise 10 to 12 juveniles and remove bullies as they grow.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "discus granules",
+   "soft slow-sinking pellets",
+   "frozen brine shrimp",
+   "frozen bloodworm",
+   "mysis"
+  ],
+  "wasteFactor": 1.4,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "slow-eater",
+   "medication-sensitive",
+   "needs-cover",
+   "high-oxygen",
+   "shrimp-eater",
+   "conspecific-aggression"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   45,
+   120
+  ],
+  "compatibility": "Pairs well with adult cardinal tetras, Sterbai corydoras and bristlenose plecos, all of which stand 28 C or more. Avoid angelfish, tiger barbs, clown loaches and other fast feeders that take the food first.",
+  "care": "Heat, very clean water and several small meals a day decide success, which means large water changes at least weekly. Stable pH matters more than chasing a low number for farmed fish. Quarantine every new discus and do not mix batches from different farms.",
+  "sexing": "No reliable outward difference. At spawning the male's breeding tube is small and pointed, while the female's is wider and rounded.",
+  "look": {
+   "primary": "#C9743A",
+   "secondary": "#4FA6B8",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Aquarium Co-Op: Discus care",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/discus-fish"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Discus",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/discus"
+   },
+   {
+    "title": "Seriously Fish: Symphysodon aequifasciatus",
+    "url": "https://www.seriouslyfish.com/species/symphysodon-aequifasciatus/"
+   },
+   {
+    "title": "FishBase: Symphysodon aequifasciatus",
+    "url": "https://www.fishbase.se/summary/Symphysodon-aequifasciatus.html"
+   },
+   {
+    "title": "Wikipedia: Discus (fish)",
+    "url": "https://en.wikipedia.org/wiki/Discus_(fish)"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/3/"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dwarf-flag-acara",
+  "notWith": ["cockatoo-dwarf-cichlid", "kribensis"],
+  "name": "Dwarf Flag Acara",
+  "scientific": "Laetacara curviceps",
+  "aliases": [
+   "Dwarf Flag Cichlid",
+   "Smiling Acara",
+   "Sheepshead Acara",
+   "Curviceps",
+   "Aequidens curviceps"
+  ],
+  "varieties": [],
+  "covers": [
+   "dwarf-flag-acara"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Slow creeks and ponds of the lower Amazon, Brazil",
+  "sizeCm": 8,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 2,
+  "groupNote": "Raise 6 to 8 youngsters and keep the pair that forms, since adults are hard to sex.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "flake with algae",
+   "granules",
+   "frozen daphnia",
+   "bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "territorial",
+   "fine-sand",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   13,
+   18
+  ],
+  "compatibility": "Lives quietly with corydoras, hatchetfish, lemon tetras and small plecos. Even smaller Apistogramma can bully it, so do not pair it with cockatoo dwarf cichlids or kribensis.",
+  "care": "Needs more open floor than Apistogramma and no caves; it spawns on leaves and flat stones, then digs small pits for the fry. Floating plants and dense edges give it the confidence to stay in view.",
+  "sexing": "Subtle. Males may have longer pelvic and dorsal fins, and females often show a larger dark spot at the base of the dorsal fin.",
+  "look": {
+   "primary": "#A9A878",
+   "secondary": "#4C7FA0",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "DwarfCichlid.com: Laetacara curviceps",
+    "url": "https://dwarfcichlid.com/laetacara-curviceps-the-dwarf-flag-cichlid/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Dwarf Flag Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-flag-acara"
+   },
+   {
+    "title": "Seriously Fish: Laetacara curviceps",
+    "url": "https://www.seriouslyfish.com/species/laetacara-curviceps/"
+   },
+   {
+    "title": "FishBase: Laetacara curviceps",
+    "url": "https://www.fishbase.se/summary/Laetacara-curviceps.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "giant-krib",
+  "name": "Giant Krib",
+  "scientific": "Pelvicachromis sacrimontis",
+  "aliases": [
+   "Green Krib",
+   "Green Kribensis",
+   "Pelvicachromis sp. aff. pulcher",
+   "Sacrimontis"
+  ],
+  "varieties": [
+   "Red",
+   "Green",
+   "Yellow"
+  ],
+  "covers": [
+   "giant-krib"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Lower Niger and Cross River systems, southern Nigeria",
+  "sizeCm": 10,
+  "bodyShape": "standard",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 2,
+  "groupNote": "One pair in 90 cm. A second pair needs a much larger floor and its own set of caves.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid granules",
+   "spirulina flake",
+   "frozen mosquito larvae",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "digger",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   5,
+   7
+  ],
+  "priceUsd": [
+   10,
+   40
+  ],
+  "compatibility": "Congo tetras, larger barbs and rainbowfish of 6 to 8 cm hold their own above it. Keep it apart from common kribensis: the two look alike, arrive in mixed batches and may crossbreed.",
+  "care": "Not truly giant, just stockier than a common krib, so plan for 10 cm males with firm territories. Confirm the species before breeding, because females should have an unmarked dorsal fin.",
+  "sexing": "Males are larger with drawn-out dorsal and anal fins. Females are rounder, with club-shaped pelvic fins and a deep red belly when ready to spawn.",
+  "look": {
+   "primary": "#8E8F4E",
+   "secondary": "#A82E3A",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Giant Krib",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-cichlids/green-kribensis"
+   },
+   {
+    "title": "DwarfCichlid.com: Pelvicachromis genus overview",
+    "url": "https://dwarfcichlid.com/pelvicachromis/"
+   },
+   {
+    "title": "FishBase: Pelvicachromis sacrimontis",
+    "url": "https://www.fishbase.se/summary/Pelvicachromis-sacrimontis.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "golden-eyed-dwarf-cichlid",
+  "name": "Golden-eyed Dwarf Cichlid",
+  "scientific": "Nannacara anomala",
+  "aliases": [
+   "Golden Dwarf Cichlid",
+   "Goldeneye Cichlid",
+   "Anomala"
+  ],
+  "varieties": [],
+  "covers": [
+   "golden-eyed-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Coastal creeks and flooded savannas from the Aruka in Guyana to the lower Marowijne in Suriname",
+  "sizeCm": 8,
+  "bodyShape": "standard",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   3,
+   10
+  ],
+  "minGroup": 2,
+  "groupNote": "One male with 2 or 3 females from 80 cm up; allow each female about 40 x 40 cm of floor.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "carnivore",
+  "foods": [
+   "small cichlid pellets",
+   "spirulina flake",
+   "frozen bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "one-male",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   10,
+   18
+  ],
+  "compatibility": "Easy with neon tetras, harlequin rasboras and other small upper-level fish. A female with fry turns fierce and may injure slow bottom fish such as corydoras, or the male himself.",
+  "care": "A good first dwarf cichlid that breeds in ordinary soft to medium water. In a small tank, move the male out once eggs appear, because the much smaller female will attack him.",
+  "sexing": "Males are nearly twice the length of females with metallic blue-green flanks. Females are yellow with a dark side stripe that breaks into a checkerboard when breeding.",
+  "look": {
+   "primary": "#8FA36B",
+   "secondary": "#3F7E8C",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Nannacara anomala",
+    "url": "https://www.seriouslyfish.com/species/nannacara-anomala/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Golden-eyed Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/golden-eyed-dwarf-cichlid"
+   },
+   {
+    "title": "FishBase: Nannacara anomala",
+    "url": "https://www.fishbase.se/summary/Nannacara-anomala.html"
+   },
+   {
+    "title": "Aquarium Co-Op: Dwarf cichlid overview including golden dwarf cichlid",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/bolivian-ram"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "goldhead-nannacara",
+  "name": "Goldhead Nannacara",
+  "scientific": "Nannacara aureocephalus",
+  "aliases": [
+   "Golden-headed Dwarf Cichlid",
+   "Gold Head Dwarf Cichlid"
+  ],
+  "varieties": [],
+  "covers": [
+   "goldhead-nannacara"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Shaded forest creeks and swamps of the Approuague basin, French Guiana",
+  "sizeCm": 8,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep one male with one female, or with several females in 100 cm or more.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp",
+   "small granules"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "blackwater",
+   "one-male",
+   "shrimp-eater",
+   "medication-sensitive"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Suits small soft-water tetras, pencilfish and hatchetfish. Do not house it with the golden-eyed dwarf cichlid, a close relative, or with slow bottom fish while a female is guarding eggs.",
+  "care": "Add it only to a mature tank with soft, acidic water, since new set-ups and rising nitrate kill it. Shade from floating plants and leaf litter matches the dim creeks it comes from.",
+  "sexing": "Males reach almost double the size of females, with a golden head and longer dorsal and anal fins. Females stay near 5 cm.",
+  "look": {
+   "primary": "#8C8A5A",
+   "secondary": "#D9A62E",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Goldhead Nannacara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/goldhead-nannacara-"
+   },
+   {
+    "title": "FishBase: Nannacara aureocephalus",
+    "url": "https://www.fishbase.se/summary/Nannacara-aureocephalus.html"
+   },
+   {
+    "title": "Seriously Fish: Nannacara anomala (closest relative)",
+    "url": "https://www.seriouslyfish.com/species/nannacara-anomala/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 12",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/12/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "hongsloi-apistogramma",
+  "name": "Hongslo's Dwarf Cichlid",
+  "scientific": "Apistogramma hongsloi",
+  "aliases": [
+   "Hongsloi",
+   "Redline Apisto",
+   "Redline Dwarf Cichlid",
+   "Red Streak Cichlid",
+   "A110"
+  ],
+  "varieties": [
+   "Super Red",
+   "Gold",
+   "Form II"
+  ],
+  "covers": [
+   "hongsloi-apistogramma"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Vichada, middle Meta and middle Orinoco drainages, Colombia and Venezuela",
+  "sizeCm": 7,
+  "bodyShape": "stocky",
+  "minTankL": 65,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 2,
+  "groupNote": "Pairs bond well and the male may help with fry, so two fish are enough.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "live baby brine shrimp",
+   "cyclops",
+   "frozen daphnia",
+   "bloodworm",
+   "small pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "Keep with cardinal tetras, pencilfish or small hatchetfish over an open sandy floor. Macmaster's and viejita dwarf cichlids are close relatives that will crossbreed, so never combine them.",
+  "care": "Line-bred reds take near-neutral water, but wild fish want it soft and acidic. Carotenoid-rich foods such as cyclops keep the red streak strong.",
+  "sexing": "Males are deeper and larger with a red streak above the anal fin and taller dorsal rays. Females are 4 to 5 cm and bright yellow with black marks when brooding.",
+  "look": {
+   "primary": "#D8B24A",
+   "secondary": "#C8321F",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma hongsloi",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-hongsloi/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma hongsloi",
+    "url": "https://dwarfcichlid.com/apistogramma/hongsloi/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Redline Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/redline-apisto"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 6",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/6/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "humphead-dwarf-acara",
+  "name": "Humphead Dwarf Acara",
+  "scientific": "Laetacara araguaiae",
+  "aliases": [
+   "Laetacara sp. Buckelkopf",
+   "Buckelkopf Acara"
+  ],
+  "varieties": [],
+  "covers": [
+   "humphead-dwarf-acara"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Araguaia basin, central Brazil",
+  "sizeCm": 5,
+  "bodyShape": "stocky",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   26
+  ],
+  "ph": [
+   6,
+   7
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a pair, or grow out 6 young fish and let two pair off.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "small granules",
+   "crushed flake with algae",
+   "frozen daphnia",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "territorial",
+   "fine-sand",
+   "shrimp-eater",
+   "medication-sensitive"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   13,
+   30
+  ],
+  "compatibility": "At 5 cm it needs gentle company such as ember tetras, small corydoras and marbled hatchetfish. Boisterous barbs and larger cichlids drive it off food.",
+  "care": "It reacts badly to swings, so hold temperature near 25 C and keep pH steady between small water changes. Plant heavily and leave a flat stone or broad leaf free for spawning.",
+  "sexing": "Young fish cannot be told apart. Adult males may be slightly larger with a steeper forehead and longer fin tips.",
+  "look": {
+   "primary": "#A79C66",
+   "secondary": "#6B4A35",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Laetacara araguaiae",
+    "url": "https://www.seriouslyfish.com/species/laetacara-araguaiae/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Humphead Dwarf Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/humphead-dwarf-acara"
+   },
+   {
+    "title": "FishBase: Laetacara araguaiae",
+    "url": "https://www.fishbase.se/summary/Laetacara-araguaiae.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 2",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/2/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "inca-dwarf-cichlid",
+  "name": "Inca Dwarf Cichlid",
+  "scientific": "Apistogramma baenschi",
+  "aliases": [
+   "Inka Apisto",
+   "Inca Apisto",
+   "Apistogramma sp. Inka 50",
+   "Highfin Nijsseni",
+   "A188"
+  ],
+  "varieties": [],
+  "covers": [
+   "inca-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Shaded blackwater tributaries of the lower Huallaga, northern Peru",
+  "sizeCm": 7,
+  "bodyShape": "standard",
+  "minTankL": 75,
+  "minTankLengthCm": 80,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "One male with 1 to 3 females. A lone male also does well in a community tank.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "live or frozen brine shrimp",
+   "daphnia",
+   "moina",
+   "bloodworm",
+   "small pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "blackwater",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises",
+   "long-fins"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   18,
+   50
+  ],
+  "compatibility": "Bolder than most Apistogramma and good with hatchetfish, pencilfish and small tetras at 23 to 25 C. Two females may spar for hours; keep it apart from nijsseni and panduro, which are close kin.",
+  "care": "Supply more caves than fish and hide them from one another, because females hold their own patches. It lives at pH 7 but eggs develop properly only in very soft water around pH 5 to 6.5.",
+  "sexing": "Males have a very tall jagged dorsal fin and a red band around the tail. Females are smaller with bold vertical bars and a plain yellowish tail.",
+  "look": {
+   "primary": "#8FA2C4",
+   "secondary": "#D43A2A",
+   "pattern": "vertical-bars",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma baenschi",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-baenschi/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma baenschi",
+    "url": "https://dwarfcichlid.com/apistogramma/baenschi/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Inca Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/inca-apisto"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 5",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/5/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "keyhole-cichlid",
+  "name": "Keyhole Cichlid",
+  "scientific": "Cleithracara maronii",
+  "aliases": [
+   "Aequidens maronii",
+   "Maronii Cichlid",
+   "Keyhole Acara"
+  ],
+  "varieties": [],
+  "covers": [
+   "keyhole-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Orinoco delta in Venezuela through Guyana and Suriname to eastern French Guiana",
+  "sizeCm": 11,
+  "bodyShape": "standard",
+  "minTankL": 130,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "Raise 5 or 6 juveniles together, then keep one pair per 90 cm. Adults are shy without a partner.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "flake",
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   9,
+   16
+  ],
+  "compatibility": "Probably the calmest cichlid of its size, happy with lemon tetras, pencilfish, corydoras and angelfish. Convicts, jewel cichlids and other pushy species make it hide and turn dark.",
+  "care": "Add small shoaling fish and tangled wood so it feels safe enough to come out. Dark blotchy colour is a fear signal, so check tankmates and cover when you see it.",
+  "sexing": "Juveniles look identical. Adult males are larger with longer points on the dorsal and anal fins.",
+  "look": {
+   "primary": "#CDB88C",
+   "secondary": "#2B211C",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Cleithracara maronii",
+    "url": "https://www.seriouslyfish.com/species/cleithracara-maronii/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Keyhole Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/keyhole-cichlid"
+   },
+   {
+    "title": "FishBase: Cleithracara maronii",
+    "url": "https://www.fishbase.se/summary/Cleithracara-maronii.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kribensis",
+  "popular": true,
+  "name": "Kribensis",
+  "scientific": "Pelvicachromis pulcher",
+  "aliases": [
+   "Krib",
+   "Rainbow Krib",
+   "Purple Cichlid",
+   "Pelmatochromis pulcher",
+   "Common Kribensis"
+  ],
+  "varieties": [
+   "Albino",
+   "Super Red",
+   "Ndonga",
+   "Yellow",
+   "Green"
+  ],
+  "covers": [
+   "kribensis"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Eastern Benin, southern Nigeria and western Cameroon; shop fish are farm-bred",
+  "sizeCm": 10,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a single pair. In a community tank allow 90 cm of length so other fish can get away from the parents.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "cichlid pellets",
+   "flake",
+   "vegetable wafers",
+   "frozen brine shrimp",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "digger",
+   "shrimp-eater",
+   "conspecific-aggression",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   8,
+   15
+  ],
+  "compatibility": "Works with cherry barbs, Congo tetras, rasboras and gouramis that keep off the floor. A breeding pair will batter corydoras and small loaches, and it clashes with rams and Bolivian rams.",
+  "care": "Expect it to breed: a pair with an upturned flowerpot often spawns without help and then defends half the floor. Fry sex shifts with pH, so near-neutral water gives a more even split.",
+  "sexing": "Males are slimmer and larger with pointed dorsal, anal and tail fins. Females are short and round with a cherry-red to purple belly.",
+  "look": {
+   "primary": "#B9A568",
+   "secondary": "#B03A5B",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pelvicachromis pulcher",
+    "url": "https://www.seriouslyfish.com/species/pelvicachromis-pulcher/"
+   },
+   {
+    "title": "DwarfCichlid.com: Pelvicachromis pulcher",
+    "url": "https://dwarfcichlid.com/pelvicachromis/pelvicachromis-pulcher-a-guide-to-krib-cichlids/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Kribensis",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/kribensis-krib"
+   },
+   {
+    "title": "FishBase: Pelvicachromis pulcher",
+    "url": "https://www.fishbase.se/summary/Pelvicachromis-pulcher.html"
+   },
+   {
+    "title": "Wikipedia: Pelvicachromis pulcher",
+    "url": "https://en.wikipedia.org/wiki/Pelvicachromis_pulcher"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/"
+   },
+   {
+    "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+    "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "long-nosed-angelfish",
+  "name": "Long-nosed Angelfish",
+  "scientific": "Pterophyllum leopoldi",
+  "aliases": [
+   "Leopold's Angelfish",
+   "Roman Nose Angelfish",
+   "Teardrop Angelfish",
+   "Plataxoides leopoldi"
+  ],
+  "varieties": [],
+  "covers": [
+   "long-nosed-angelfish"
+  ],
+  "kind": "fish",
+  "group": "angelfish-discus",
+  "origin": "Solimoes and Amazon from Manacapuru to Santarem in Brazil, and the Rupununi and Essequibo in Guyana",
+  "sizeCm": 11,
+  "bodyShape": "deep",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   26,
+   29
+  ],
+  "ph": [
+   5,
+   6.8
+  ],
+  "gh": [
+   0,
+   6
+  ],
+  "minGroup": 4,
+  "groupNote": "Keep 4 or more so chasing is shared. It is quicker to fight its own kind than the common angelfish.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "frozen brine shrimp",
+   "mosquito larvae",
+   "mysis",
+   "flake",
+   "small pellets"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "long-fins",
+   "predator",
+   "wild-caught",
+   "conspecific-aggression",
+   "territorial",
+   "blackwater",
+   "needs-cover",
+   "shrimp-eater",
+   "hybridises",
+   "medication-sensitive"
+  ],
+  "lifespanYears": [
+   6,
+   10
+  ],
+  "priceUsd": [
+   25,
+   60
+  ],
+  "compatibility": "Medium tetras such as black phantoms, corydoras, small plecos and keyhole cichlids suit it. Neon-sized fish are food, and fin nippers such as serpae tetras will ruin its trailing fins.",
+  "care": "Almost all are wild, so give them soft acidic water, low nitrate and frozen food from day one. Use a tank 45 cm or taller with upright wood and tall stems.",
+  "sexing": "Not reliable until spawning, when the male's tube is slim and pointed. Mature males may carry longer fins and a slight forehead bump.",
+  "look": {
+   "primary": "#C6BE9E",
+   "secondary": "#3A332B",
+   "pattern": "vertical-bars",
+   "fins": "flowing"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pterophyllum leopoldi",
+    "url": "https://www.seriouslyfish.com/species/pterophyllum-leopoldi/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Long-nosed Angelfish",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/long-nosed-angelfish"
+   },
+   {
+    "title": "FishBase: Pterophyllum leopoldi",
+    "url": "https://www.fishbase.se/summary/Pterophyllum-leopoldi.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 4",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/4/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "macmasters-dwarf-cichlid",
+  "name": "Macmaster's Dwarf Cichlid",
+  "scientific": "Apistogramma macmasteri",
+  "aliases": [
+   "Macmasteri",
+   "Red-tailed Dwarf Cichlid",
+   "Macmaster's Apisto",
+   "Sold as Viejita",
+   "A120"
+  ],
+  "varieties": [
+   "Super Red",
+   "Red Neck",
+   "Red Shoulder",
+   "Red Mask",
+   "Gold Red Shoulder"
+  ],
+  "covers": [
+   "macmasters-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Guaytiquia and Metica rivers in the upper Meta system, Colombia",
+  "sizeCm": 8,
+  "bodyShape": "stocky",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a pair and watch them closely, since some males turn on a female with fry. Add females only in 100 cm or more.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "good pellets",
+   "flake"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   20,
+   50
+  ],
+  "compatibility": "Robust enough for rummynose tetras, black neon tetras, hatchetfish and small plecos. Do not mix it with viejita or hongsloi dwarf cichlids: they crossbreed and shops often confuse the names.",
+  "care": "Large males need more floor than most Apistogramma, with wood and leaf litter breaking the tank into zones. Many fish sold as viejita are this species or hybrids, so buy from a breeder who knows the line.",
+  "sexing": "Males are deep-bodied, up to twice the bulk of females, with a squared tail edged in red. Females are smaller with red streaks only at the top and bottom of the tail.",
+  "look": {
+   "primary": "#D2AE4E",
+   "secondary": "#CC2F24",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma macmasteri",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-macmasteri/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma macmasteri",
+    "url": "https://dwarfcichlid.com/apistogramma/macmasteri/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Macmaster's Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/macmasters-apisto"
+   },
+   {
+    "title": "FishBase: Apistogramma macmasteri",
+    "url": "https://www.fishbase.se/summary/Apistogramma-macmasteri.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 6",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/6/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "trade-name-apistogramma",
+  "name": "Apistogramma Sold by Colour Name (Purple, Lemon Yellow)",
+  "scientific": "Apistogramma sp. (species not confirmed)",
+  "aliases": [
+   "Purple Apistogramma",
+   "Lemon Yellow Apistogramma",
+   "Assorted Apistogramma"
+  ],
+  "varieties": [
+   "Purple Apistogramma",
+   "Lemon Yellow Apistogramma"
+  ],
+  "covers": [
+   "purple-apistogramma",
+   "lemon-yellow-apistogramma"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "South America; the shop name does not identify the species or river",
+  "sizeCm": 7,
+  "bodyShape": "standard",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   26
+  ],
+  "ph": [
+   6,
+   7
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a single male and female until you know the species. Do not add a second male.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   15,
+   45
+  ],
+  "compatibility": "Small tetras, pencilfish and hatchetfish are safe choices for any Apistogramma. Do not keep it with another member of the genus, because an unidentified fish may crossbreed.",
+  "care": "Purple and lemon yellow are colour names, not species, so ask the seller for the scientific name before you buy. Until then use the middle ground of 24 to 26 C and soft water, which suits nearly every Apistogramma.",
+  "sexing": "Males are larger with longer fins and stronger colour. A small bright yellow fish with black marks is usually a brooding female of any species, not a yellow strain.",
+  "look": {
+   "primary": "#D9C24A",
+   "secondary": "#8A6BA8",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "DwarfCichlid.com: Apistogramma genus overview",
+    "url": "https://dwarfcichlid.com/apistogramma/"
+   },
+   {
+    "title": "Seriously Fish: Apistogramma baenschi (genus care reference)",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-baenschi/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Dwarf cichlid listing",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-cichlids"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "redbreast-acara",
+  "name": "Redbreast Acara",
+  "scientific": "Laetacara dorsigera",
+  "aliases": [
+   "Redbreasted Acara",
+   "Red-breasted Dwarf Acara",
+   "Aequidens dorsigera"
+  ],
+  "varieties": [],
+  "covers": [
+   "redbreast-acara"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Guapore, Paraguay and middle Parana drainages in Bolivia, Brazil, Paraguay and Argentina",
+  "sizeCm": 7,
+  "bodyShape": "standard",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   26
+  ],
+  "ph": [
+   5,
+   7.5
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "One pair per 60 cm. Start with several juveniles because adults are hard to sex.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake with plant content",
+   "small granules",
+   "frozen daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "territorial",
+   "fine-sand",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Good with bloodfin tetras, black neons, corydoras and hatchetfish in the low to mid 20s C. Kribensis and convicts intimidate it.",
+  "care": "It comes from subtropical rivers and does best at 21 to 25 C, not at ram or discus heat. Give a pair a flat stone away from the filter outlet and the belly will flush deep red.",
+  "sexing": "Both sexes redden when breeding, so colour does not help. Mature males are slightly larger with longer fin tips.",
+  "look": {
+   "primary": "#8E8154",
+   "secondary": "#A8322E",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Laetacara dorsigera",
+    "url": "https://www.seriouslyfish.com/species/laetacara-dorsigera/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Redbreasted Acara",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/redbreasted-acara"
+   },
+   {
+    "title": "FishBase: Laetacara dorsigera",
+    "url": "https://www.fishbase.se/summary/Laetacara-dorsigera.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 11",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/11/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "titan-dwarf-cichlid",
+  "name": "Titan Dwarf Cichlid",
+  "scientific": "Apistogramma kullanderi",
+  "aliases": [
+   "Titanic Dwarf Cichlid",
+   "Kullander's Dwarf Cichlid"
+  ],
+  "varieties": [],
+  "covers": [
+   "titan-dwarf-cichlid"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Upper Curua, Iriri-Xingu drainage, on the Serra do Cachimbo in Brazil",
+  "sizeCm": 10,
+  "bodyShape": "stocky",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Plan for one male with one female. Extra females need a larger floor with separate caves.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   60,
+   150
+  ],
+  "compatibility": "Little aquarium experience is recorded. Medium tetras, pencilfish and small plecos are sensible partners, and smaller dwarf cichlids should be kept elsewhere.",
+  "care": "One of the largest Apistogramma, with males to 8 cm before the tail, and collected from shaded, sluggish backwaters rather than sold widely. Water values here are estimated from related Xingu species, so ask the importer what the fish are living in.",
+  "sexing": "Males reach about 8 cm without the tail and females about 6 cm. Expect longer fins and stronger colour on males.",
+  "look": {
+   "primary": "#A8955C",
+   "secondary": "#3B3A33",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Apistogramma kullanderi",
+    "url": "https://www.fishbase.se/summary/Apistogramma-kullanderi.html"
+   },
+   {
+    "title": "Wikipedia: Apistogramma (cites Varella and Sabaj Perez, A titan among dwarfs)",
+    "url": "https://en.wikipedia.org/wiki/Apistogramma"
+   },
+   {
+    "title": "iNaturalist: Apistogramma species and common names",
+    "url": "https://api.inaturalist.org/v1/taxa?q=apistogramma&rank=species&per_page=100"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma sp. Xingu (related care reference)",
+    "url": "https://dwarfcichlid.com/apistogramma/sp-xingu/"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "zebra-acara",
+  "name": "Zebra Acara",
+  "scientific": "Ivanacara adoketa",
+  "aliases": [
+   "Nannacara adoketa",
+   "Adoketa"
+  ],
+  "varieties": [],
+  "covers": [
+   "zebra-acara"
+  ],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Blackwater creeks of the middle and upper Rio Negro, Brazil",
+  "sizeCm": 10,
+  "bodyShape": "stocky",
+  "minTankL": 120,
+  "minTankLengthCm": 90,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep alone or as one compatible pair. Males fight, and a new male may chase his partner hard.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live daphnia",
+   "grindal worms",
+   "baby brine shrimp",
+   "frozen bloodworm"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "blackwater",
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "slow-eater",
+   "shrimp-eater",
+   "wild-caught",
+   "fine-sand"
+  ],
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "priceUsd": [
+   35,
+   120
+  ],
+  "compatibility": "Use quiet dither fish such as splash tetras, pencilfish and small Hyphessobrycon. Large or lively tankmates outcompete it, and other bottom cichlids start fights.",
+  "care": "Many refuse dry food at first, so have live food ready before you buy. Wild fish need pH 4 to 5.5 with almost no hardness; captive-bred fish cope with about 10 dGH.",
+  "sexing": "Breeding males show crisp black and white stripes and may have longer dorsal and anal fins. Females are pinker and stripe up only when spawning or stressed.",
+  "look": {
+   "primary": "#D8D2C4",
+   "secondary": "#1C1C22",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Ivanacara adoketa",
+    "url": "https://www.seriouslyfish.com/species/ivanacara-adoketa/"
+   },
+   {
+    "title": "FishBase: Ivanacara adoketa",
+    "url": "https://www.fishbase.se/summary/Ivanacara-adoketa.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 11",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/11/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "panda-dwarf-cichlid",
+  "name": "Panda Dwarf Cichlid",
+  "scientific": "Apistogramma nijsseni",
+  "aliases": [
+   "Nijssen's Dwarf Cichlid",
+   "Nijsseni",
+   "Panda Apisto",
+   "A180"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Shaded blackwater tributaries of the lower Ucayali and Yavari, Loreto, Peru",
+  "sizeCm": 8,
+  "bodyShape": "stocky",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   5,
+   6.8
+  ],
+  "gh": [
+   0,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep as a pair. A harem needs 100 cm or more with visual barriers between females.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "live baby brine shrimp",
+   "daphnia",
+   "frozen bloodworm",
+   "micro pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "blackwater",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises",
+   "medication-sensitive"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   20,
+   48
+  ],
+  "compatibility": "Cardinal tetras, brown pencilfish and hatchetfish suit its warm acidic water. Panduro and Inca dwarf cichlids are close relatives, so house them separately to prevent crossbreeding.",
+  "care": "Less forgiving than a cockatoo dwarf cichlid: it needs a mature tank, soft water and nitrate kept very low. A tight lid is essential because startled fish jump.",
+  "sexing": "Females are yellow with large black patches like a panda. Males are bigger and blue-grey, with a rounded tail edged in red.",
+  "look": {
+   "primary": "#8FB3C9",
+   "secondary": "#1B1B1E",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma nijsseni",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-nijsseni/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Panda Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/panda-dwarf-cichlid-"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "viejita-dwarf-cichlid",
+  "name": "Viejita Dwarf Cichlid",
+  "scientific": "Apistogramma viejita",
+  "aliases": [
+   "Viejita",
+   "Red Edge Apisto",
+   "Red Edge Dwarf Cichlid",
+   "Apistogramma sp. Rotsaum",
+   "A123"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Upper Meta basin around Puerto Gaitan, Colombia",
+  "sizeCm": 6.5,
+  "bodyShape": "standard",
+  "minTankL": 65,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   5,
+   6.8
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep one pair, or one male with a few females in 90 cm or more.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "daphnia",
+   "moina",
+   "baby brine shrimp",
+   "frozen bloodworm",
+   "pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "A calm tank of small tetras, small rasboras and otocinclus works well. Keep it away from Macmaster's and Hongslo's dwarf cichlids, which look alike and will crossbreed.",
+  "care": "Most fish sold under this name are really A. macmasteri. A true viejita male has a dark top edge on the dorsal fin, so check photos of the parents and expect to buy from a specialist.",
+  "sexing": "Males are larger and longer-finned with a red-and-dark dorsal edge. Females turn bright yellow with black marks during brood care.",
+  "look": {
+   "primary": "#D6B550",
+   "secondary": "#B92D2A",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma viejita",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-viejita/"
+   },
+   {
+    "title": "FishBase: Apistogramma viejita",
+    "url": "https://www.fishbase.se/summary/Apistogramma-viejita.html"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma macmasteri (comparison with viejita)",
+    "url": "https://dwarfcichlid.com/apistogramma/macmasteri/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 7",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/7/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blue-cheek-dwarf-cichlid",
+  "name": "Blue Cheek Dwarf Cichlid",
+  "scientific": "Apistogramma eunotus",
+  "aliases": [
+   "Eunotus",
+   "Blue Cheek Apisto",
+   "A73"
+  ],
+  "varieties": [
+   "Orange Tail"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Ucayali, Yavari and upper Amazon tributaries in Peru, Colombia and western Brazil",
+  "sizeCm": 7,
+  "bodyShape": "standard",
+  "minTankL": 65,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   28
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   0,
+   10
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair is enough. Keep only one male unless the tank is over 120 cm.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "small pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   4
+  ],
+  "priceUsd": [
+   20,
+   40
+  ],
+  "compatibility": "Mixes well with pencilfish, small tetras and otocinclus that ignore its caves. Do not add other Apistogramma or crowd it with corydoras during breeding.",
+  "care": "Found in black, clear and white water, so it adapts to slightly harder tap water than most Peruvian species. The plain body needs dark sand and dim light to show the blue cheek marks.",
+  "sexing": "Males are larger with blue lines on the cheek and longer dorsal and anal fins. Females are about 5 cm and yellow when guarding.",
+  "look": {
+   "primary": "#B8A469",
+   "secondary": "#3F8FB5",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma eunotus",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-eunotus/"
+   },
+   {
+    "title": "FishBase: Apistogramma eunotus",
+    "url": "https://www.fishbase.se/summary/Apistogramma-eunotus.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 6",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/6/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "steindachners-dwarf-cichlid",
+  "name": "Steindachner's Dwarf Cichlid",
+  "scientific": "Apistogramma steindachneri",
+  "aliases": [
+   "Steindachner's Apisto",
+   "Steindachneri",
+   "A138"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Coastal drainages of Guyana and Suriname, from the Essequibo to the Suriname River",
+  "sizeCm": 10,
+  "bodyShape": "standard",
+  "minTankL": 100,
+  "minTankLengthCm": 90,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a pair in 90 cm, or up to 3 females with one male in 120 cm. Two males usually ends with one hunted.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "moina",
+   "daphnia",
+   "brine shrimp",
+   "pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Large enough to live with lemon tetras, bleeding heart tetras and small plecos. Smaller Apistogramma and rams lose out to its big males.",
+  "care": "Allow more floor than for most of the genus, since males reach 10 cm. Published temperatures disagree, from 20 C to the 30s C in wild pools, so stay in the mid 20s and avoid extremes.",
+  "sexing": "Males are far larger, with a golden shoulder and a squared or lyre-shaped tail. Females are about 6 cm with short fins.",
+  "look": {
+   "primary": "#B9AE86",
+   "secondary": "#26241F",
+   "pattern": "spots",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Apistogramma steindachneri",
+    "url": "https://www.seriouslyfish.com/species/apistogramma-steindachneri/"
+   },
+   {
+    "title": "DwarfCichlid.com: Apistogramma steindachneri",
+    "url": "https://dwarfcichlid.com/apistogramma/steindachneri/"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 7",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/7/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "taeniatus-krib",
+  "name": "Striped Kribensis",
+  "scientific": "Pelvicachromis taeniatus",
+  "aliases": [
+   "Taeniatus Krib",
+   "Nigerian Taeniatus",
+   "Striped Krib",
+   "Pelmatochromis taeniatus"
+  ],
+  "varieties": [
+   "Nigeria Red",
+   "Nigeria Yellow",
+   "Calabar"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Forest streams of Benin and Nigeria",
+  "sizeCm": 8.5,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep one pair, or raise 6 young fish and separate the pair that forms.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "frozen daphnia",
+   "brine shrimp",
+   "bloodworm",
+   "spirulina flake",
+   "small pellets"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "digger",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   18,
+   45
+  ],
+  "compatibility": "Shy, so give it small rasboras, African tetras or hatchetfish as company. Do not combine it with other Pelvicachromis or mix its own locality forms, as they crossbreed.",
+  "care": "Cameroon fish once sold as taeniatus are now P. kribensis, so check the locality name on the tank. Feed mostly live and frozen food and keep the temperature under 26 C outside breeding.",
+  "sexing": "Males are larger with pointed dorsal and anal fins and patterned tails. Females are rounder with a pink flush on the flank.",
+  "look": {
+   "primary": "#B8A052",
+   "secondary": "#A8485E",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pelvicachromis taeniatus",
+    "url": "https://www.seriouslyfish.com/species/pelvicachromis-taeniatus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Taeniatus Krib",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/taeniatus-krib-"
+   },
+   {
+    "title": "DwarfCichlid.com: Pelvicachromis genus overview",
+    "url": "https://dwarfcichlid.com/pelvicachromis/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "subocellatus-krib",
+  "name": "Ocellated Kribensis",
+  "scientific": "Pelvicachromis subocellatus",
+  "aliases": [
+   "Subocellatus Krib",
+   "Yellow Face Krib",
+   "Pelmatochromis subocellatus"
+  ],
+  "varieties": [
+   "Matadi",
+   "Moanda"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Coastal streams of Gabon, Congo, DR Congo and Angola",
+  "sizeCm": 9,
+  "bodyShape": "standard",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "A pair per tank is best. Small groups can work in 120 cm until a pair starts to spawn.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "frozen brine shrimp",
+   "bloodworm",
+   "daphnia",
+   "small pellets",
+   "vegetable flake"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "needs-cover",
+   "digger",
+   "fine-sand",
+   "shrimp-eater",
+   "hybridises"
+  ],
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "priceUsd": [
+   18,
+   40
+  ],
+  "compatibility": "Milder than the common krib and fine with small barbs, killifish, gouramis and tetras. Leave catfish out of a breeding tank because they raid eggs at night.",
+  "care": "Offer several caves and a planted back half, then raise the heat to about 27 C to trigger spawning. Keep Matadi and Moanda fish apart to avoid mixed young.",
+  "sexing": "Breeding females have a yellow face, a bright red belly edged in silver and a dark rear body. Males are larger and plainer with pointed fins.",
+  "look": {
+   "primary": "#C2B06A",
+   "secondary": "#A3243B",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pelvicachromis subocellatus",
+    "url": "https://www.seriouslyfish.com/species/pelvicachromis-subocellatus/"
+   },
+   {
+    "title": "DwarfCichlid.com: Pelvicachromis subocellatus",
+    "url": "https://dwarfcichlid.com/pelvicachromis/pelvicachromis-subocellatus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Subocellatus Krib",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/subocellatus-krib"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nudiceps-dwarf-cichlid",
+  "name": "Nudiceps Dwarf Cichlid",
+  "scientific": "Nanochromis parilus",
+  "aliases": [
+   "Nanochromis nudiceps (trade misuse)",
+   "Congo Dwarf Cichlid",
+   "Nudiceps"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Lower Congo River rapids region, Congo and DR Congo",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a pair only, with about 60 x 30 cm of floor for each pair and plenty of bolt holes.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "algae wafers",
+   "frozen brine shrimp",
+   "daphnia",
+   "bloodworm"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "high-oxygen",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Congo basin tetras and other midwater fish that like soft water are good partners. It fights its own kind and competes with kribensis for caves unless the tank is long.",
+  "care": "It digs under rocks and uproots plants, so rest stones on the glass and use anubias or java fern tied to wood. Give good aeration with calm spots out of the current.",
+  "sexing": "Females are smaller and rounder with a violet belly and a visible egg tube. Males are longer, with stripes in the upper half of the tail.",
+  "look": {
+   "primary": "#A8A3A0",
+   "secondary": "#8E5BA6",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Nanochromis parilus",
+    "url": "https://www.seriouslyfish.com/species/nanochromis-parilus/"
+   },
+   {
+    "title": "DwarfCichlid.com: Nanochromis parilus",
+    "url": "https://dwarfcichlid.com/nanochromis/nanochromis-parilus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Nudiceps Dwarf Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/nudiceps-dwarf-cichlid"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: Old World cichlid price list, page 1",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/all-other-old-world-cichlids-livestock/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "transvestite-dwarf-cichlid",
+  "notWith": ["corydoras"],
+  "name": "Cross-clothed Dwarf Cichlid",
+  "scientific": "Nanochromis transvestitus",
+  "aliases": [
+   "Transvestite Dwarf Cichlid",
+   "Cross-clothed Cichlid",
+   "Transvestitus"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Lake Mai-Ndombe, DR Congo",
+  "sizeCm": 6.5,
+  "bodyShape": "slender",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   4.5,
+   6.5
+  ],
+  "gh": [
+   0,
+   5
+  ],
+  "minGroup": 2,
+  "groupNote": "One pair with many hiding places. Pairs can turn on each other without warning, so have a spare tank ready.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "live baby brine shrimp",
+   "frozen daphnia",
+   "small sinking pellets",
+   "algae wafers"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "blackwater",
+   "digger",
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   25,
+   50
+  ],
+  "compatibility": "Use upper-level tetras or small barbs that accept very soft, acidic water. Leave out corydoras, other catfish and other cave-dwelling cichlids.",
+  "care": "Its lake is stained, warm and close to pH 4, so reverse osmosis water, leaves and steady warmth are the baseline. Break every sight line with wood, because unreceptive females get beaten.",
+  "sexing": "Reversed from most cichlids: females are the showy sex, with white bars on black fins and a violet-red belly. Males are plain grey.",
+  "look": {
+   "primary": "#6E6A70",
+   "secondary": "#B03A6B",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "DwarfCichlid.com: Nanochromis transvestitus",
+    "url": "https://dwarfcichlid.com/nanochromis/nanochromis-transvestitus/"
+   },
+   {
+    "title": "Seriously Fish: Nanochromis transvestitus",
+    "url": "https://www.seriouslyfish.com/species/nanochromis-transvestitus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Dwarf cichlid listing, page 2",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-cichlids?p=2"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "thayers-dwarf-acara",
+  "notWith": ["kribensis"],
+  "name": "Thayer's Dwarf Acara",
+  "scientific": "Laetacara thayeri",
+  "aliases": [
+   "Thayeri Cichlid",
+   "Thayer's Smiling Acara"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Middle and upper Amazon in northern Peru and western Brazil",
+  "sizeCm": 9,
+  "bodyShape": "standard",
+  "minTankL": 100,
+  "minTankLengthCm": 80,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "minGroup": 2,
+  "groupNote": "Keep a pair, ideally one that formed from a group of juveniles.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "flake or granules with algae",
+   "frozen daphnia",
+   "bloodworm",
+   "brine shrimp"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "territorial",
+   "fine-sand",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "A placid fish for tanks with hatchetfish, medium tetras, corydoras and small plecos. Avoid kribensis and convicts, which take over the floor.",
+  "care": "It arrives mostly as wild fish from Peru, so quarantine it and feed frozen food while it settles. Reports of adult size vary up to 12 cm, so leave some room to grow.",
+  "sexing": "Males grow larger and develop longer dorsal, anal and tail fins. Females stay shorter-finned.",
+  "look": {
+   "primary": "#B3A561",
+   "secondary": "#3C332A",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Laetacara thayeri",
+    "url": "https://www.seriouslyfish.com/species/laetacara-thayeri/"
+   },
+   {
+    "title": "FishBase: Laetacara thayeri",
+    "url": "https://www.fishbase.se/summary/Laetacara-thayeri.html"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 11",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/11/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "spade-tailed-checkerboard-cichlid",
+  "name": "Spade-tailed Checkerboard Cichlid",
+  "scientific": "Dicrossus maculatus",
+  "aliases": [
+   "Spadetail Checkerboard Cichlid",
+   "Crenicara maculata"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Lower Tapajos and Maues region of the Brazilian Amazon",
+  "sizeCm": 6.5,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 80,
+  "tempC": [
+   26,
+   29
+  ],
+  "ph": [
+   4.2,
+   6
+  ],
+  "gh": [
+   0,
+   3
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep 6 or more in a loose group over open sand, with more females than males.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live baby brine shrimp",
+   "frozen cyclops",
+   "daphnia",
+   "small frozen foods"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "blackwater",
+   "needs-cover",
+   "jumper",
+   "wild-caught",
+   "medication-sensitive",
+   "slow-eater",
+   "territorial"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   20,
+   40
+  ],
+  "compatibility": "Best with cardinal tetras or small pencilfish, which also steady the parents during brood care. Do not add rams, corydoras in numbers or other cichlids that beat it to food.",
+  "care": "Demands even softer, more acidic water than the lyretail checkerboard, usually pure reverse osmosis water with leaves. Many fish never learn dry food, so plan on daily live or frozen meals.",
+  "sexing": "Size does not help, as females can be as big as males. Males show a blue sheen on the cheeks and gill covers; females often have orange pelvic fins.",
+  "look": {
+   "primary": "#C9B384",
+   "secondary": "#2C2726",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Dicrossus maculatus",
+    "url": "https://www.seriouslyfish.com/species/dicrossus-maculatus/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Spade-tailed Checkerboard Cichlid",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-cichlidsn-a"
+   },
+   {
+    "title": "Aquarium Co-Op: Dwarf cichlid overview including checkerboard cichlids",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/bolivian-ram"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "black-stripe-dwarf-cichlid",
+  "name": "Black Stripe Dwarf Cichlid",
+  "scientific": "Taeniacara candidi",
+  "aliases": [
+   "Taeniacara candidi",
+   "Torpedo Dwarf Cichlid",
+   "Apistogramma weisei"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "dwarf-cichlid",
+  "origin": "Lower Rio Negro and the Amazon down to the Tapajos, Brazil",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   26,
+   29
+  ],
+  "ph": [
+   4.5,
+   6
+  ],
+  "gh": [
+   0,
+   3
+  ],
+  "minGroup": 2,
+  "groupNote": "One pair per tank. A second male is likely to be killed in anything under 120 cm.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "aggressive",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live baby brine shrimp",
+   "daphnia",
+   "mosquito larvae",
+   "frozen bloodworm"
+  ],
+  "wasteFactor": 1.0,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "blackwater",
+   "territorial",
+   "conspecific-aggression",
+   "needs-cover",
+   "jumper",
+   "one-male",
+   "shrimp-eater",
+   "wild-caught",
+   "medication-sensitive",
+   "long-fins"
+  ],
+  "lifespanYears": [
+   2,
+   4
+  ],
+  "priceUsd": [
+   20,
+   40
+  ],
+  "compatibility": "Stick to a few surface dwellers such as hatchetfish or pencilfish. It is among the fiercest dwarf cichlids for its size, so no other bottom fish or cichlids.",
+  "care": "Match new water closely for temperature, pH and hardness, because it sulks for a day or more after careless water changes. Have live food on hand since many refuse dried food.",
+  "sexing": "Males are longer with a spear-shaped or trailing tail and stronger colour. Females are smaller and guard fry fiercely.",
+  "look": {
+   "primary": "#C8B27C",
+   "secondary": "#1F1D1F",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Taeniacara candidi",
+    "url": "https://www.seriouslyfish.com/species/taeniacara-candidi/"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Taeniacara candidi",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/taeniacara-candidi"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 3",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/3/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "heckel-discus",
+  "name": "Heckel Discus",
+  "scientific": "Symphysodon discus",
+  "aliases": [
+   "Red Discus",
+   "Pompadour Fish",
+   "Wild Heckel"
+  ],
+  "varieties": [
+   "Blue Face Heckel"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "angelfish-discus",
+  "origin": "Blackwater of the lower Negro, Abacaxis and Trombetas rivers, Brazil",
+  "sizeCm": 16,
+  "bodyShape": "deep",
+  "minTankL": 350,
+  "minTankLengthCm": 150,
+  "tempC": [
+   28,
+   31
+  ],
+  "ph": [
+   4.5,
+   6.2
+  ],
+  "gh": [
+   0,
+   3
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep 6 or more wild fish together and do not mix them with farmed discus.",
+  "levels": [
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "live and frozen brine shrimp",
+   "mosquito larvae",
+   "bloodworm",
+   "soft discus granules once trained"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "blackwater",
+   "wild-caught",
+   "slow-eater",
+   "medication-sensitive",
+   "needs-cover",
+   "high-oxygen",
+   "shrimp-eater",
+   "conspecific-aggression"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   50,
+   200
+  ],
+  "compatibility": "Cardinal tetras, pencilfish and small whiptail catfish live well in the same hot, acidic water. Farmed discus and angelfish can pass on parasites and bacteria that wild fish have not met.",
+  "care": "It does not adapt to hard or alkaline water the way farmed discus do, so permanent reverse osmosis water below pH 6.2 is required. Expect weeks of quarantine and patient feeding.",
+  "sexing": "Not possible by eye. Only the breeding tube at spawning tells them apart, narrow in males and broad in females.",
+  "look": {
+   "primary": "#8C6A45",
+   "secondary": "#3E7E93",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Symphysodon discus",
+    "url": "https://www.fishbase.se/summary/Symphysodon-discus.html"
+   },
+   {
+    "title": "Wikipedia: Discus (fish)",
+    "url": "https://en.wikipedia.org/wiki/Discus_(fish)"
+   },
+   {
+    "title": "Fishkeeper (Maidenhead Aquatics): Discus",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/discus"
+   },
+   {
+    "title": "The Wet Spot Tropical Fish: South American cichlid price list, page 12",
+    "url": "https://www.wetspottropicalfish.com/product-category/livestock/south-american-cichlids-livestock/page/12/"
+   }
+  ],
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,5622 @@
+[
+  {
+    "aliases": [
+      "Sumatra barb",
+      "Barbus tetrazona",
+      "Puntius tetrazona",
+      "Capoeta tetrazona",
+      "Systomus tetrazona"
+    ],
+    "varieties": [
+      "Balloon albino tiger barb",
+      "Albino tiger barb",
+      "Green tiger barb",
+      "Moss green tiger barb",
+      "Platinum tiger barb",
+      "Black tiger barb",
+      "Golden tiger barb",
+      "GloFish barb"
+    ],
+    "covers": [
+      "tiger-barb",
+      "balloon-albino-tiger-barb",
+      "glofish-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "tiger-barb",
+    "popular": true,
+    "name": "Tiger barb",
+    "scientific": "Puntigrus tetrazona",
+    "origin": "Central and southern Sumatra, Indonesia; farmed worldwide and feral in several countries",
+    "sizeCm": 7,
+    "bodyShape": "deep",
+    "minTankL": 110,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight is the floor and 10 to 15 is better. In small groups the chasing that normally stays inside the shoal is turned on other fish.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "semi-aggressive",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flakes or small granules with some plant content",
+      "frozen bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "fin-nipper",
+      "conspecific-aggression",
+      "shrimp-eater",
+      "hybridises"
+    ],
+    "notWith": [
+      "gourami"
+    ],
+    "lifespanYears": [
+      5,
+      7
+    ],
+    "priceUsd": [
+      3,
+      12
+    ],
+    "compatibility": "Works with quick, short-finned fish such as zebra danios, larger rasboras and botiid loaches. Keep it away from bettas, gouramis, angelfish, guppies and anything else slow or long-finned, because it bites trailing fins.",
+    "care": "Shoal size decides how this fish behaves, so spend the stocking budget on more tiger barbs before adding other species. Balloon forms are bred with deformed, shortened bodies and swim poorly, and GloFish barbs are genetically modified fish that cannot be sold or kept in the EU.",
+    "sexing": "Females are larger and rounder in the belly. Males are slimmer, with a redder snout and stronger red fin edges.",
+    "look": {
+      "primary": "#D9A441",
+      "secondary": "#1C1A17",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Puntigrus tetrazona",
+        "url": "https://www.seriouslyfish.com/species/puntigrus-tetrazona/"
+      },
+      {
+        "title": "FishBase: Puntigrus tetrazona",
+        "url": "https://www.fishbase.se/summary/Puntigrus-tetrazona.html"
+      },
+      {
+        "title": "Wikipedia: Tiger barb",
+        "url": "https://en.wikipedia.org/wiki/Tiger_barb"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: GloFish barb (Puntigrus tetrazona)",
+        "url": "https://wetspottropicalfish.com/product/puntigrus-tetrazona"
+      },
+      {
+        "title": "Wikipedia: GloFish",
+        "url": "https://en.wikipedia.org/wiki/GloFish"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Rohanella titteya",
+      "Barbus titteya",
+      "Capoeta titteya"
+    ],
+    "varieties": [
+      "Albino cherry barb",
+      "Super red cherry barb",
+      "Long-fin cherry barb"
+    ],
+    "covers": [
+      "cherry-barb",
+      "albino-cherry-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "cherry-barb",
+    "popular": true,
+    "name": "Cherry barb",
+    "scientific": "Puntius titteya",
+    "origin": "Shaded lowland streams between the Kelani and Nilwala rivers, southwest Sri Lanka",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more with at least two females to each male. They spread out rather than school tightly, and males hold small display patches.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "micro pellets",
+      "fine flake with algae content",
+      "daphnia",
+      "baby brine shrimp",
+      "frozen bloodworm"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "One of the calmest barbs, suited to small tetras, harlequin rasboras, corydoras, kuhli loaches and honey gouramis. Adult dwarf shrimp are normally left alone but shrimplets get eaten, and tiger barbs will push it into hiding.",
+    "care": "Dense planting and dim or broken light bring males out in full red; in a bare bright tank they stay pale and hide. Too many males leaves the females constantly chased.",
+    "sexing": "Males are slim and turn deep cherry red. Females are plumper and tan with a clear dark side stripe.",
+    "look": {
+      "primary": "#B5322B",
+      "secondary": "#5A2A20",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Puntius titteya",
+        "url": "https://www.seriouslyfish.com/species/puntius-titteya/"
+      },
+      {
+        "title": "FishBase: Puntius titteya",
+        "url": "https://www.fishbase.se/summary/Puntius-titteya.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Cherry barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/cherry-barb-"
+      },
+      {
+        "title": "Wikipedia: Cherry barb",
+        "url": "https://en.wikipedia.org/wiki/Cherry_barb"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Cherry barb",
+        "url": "https://wetspottropicalfish.com/product/puntius-titteya"
+      },
+      {
+        "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Puntius conchonius",
+      "Barbus conchonius",
+      "Cyprinus conchonius",
+      "red barb"
+    ],
+    "varieties": [
+      "Red glass barb",
+      "Neon rosy barb",
+      "Long-fin rosy barb",
+      "Golden rosy barb",
+      "Super red rosy barb"
+    ],
+    "covers": [
+      "rosy-barb",
+      "red-glass-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "rosy-barb",
+    "popular": true,
+    "name": "Rosy barb",
+    "scientific": "Pethia conchonius",
+    "origin": "Hill streams, rivers and lakes from Afghanistan and Pakistan through northern India and Nepal to Bangladesh",
+    "sizeCm": 9,
+    "bodyShape": "deep",
+    "minTankL": 110,
+    "minTankLengthCm": 100,
+    "tempC": [
+      18,
+      24
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      5,
+      19
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, with more females than males. Small groups are nippier and males have nobody to display to.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flakes with algae or spirulina",
+      "blanched spinach or courgette",
+      "daphnia",
+      "frozen bloodworm"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "cool-water",
+      "fin-nipper",
+      "plant-eater",
+      "shrimp-eater",
+      "hybridises"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      3,
+      9
+    ],
+    "compatibility": "Fits a cooler community of white clouds, zebra danios, odessa barbs and weather loaches. It is a poor match for discus, rams and other warm-water fish, and it may nip bettas or long-finned guppies.",
+    "care": "Most problems come from heat: it does best at 18 to 24 C and often needs no heater in a warm room. Feed greens regularly, because hungry shoals graze soft-leaved plants.",
+    "sexing": "Mature males flush rose to copper red with dark fin edges. Females stay olive-gold and are deeper in the body.",
+    "look": {
+      "primary": "#C8644B",
+      "secondary": "#2A2420",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia conchonius",
+        "url": "https://www.seriouslyfish.com/species/pethia-conchonius/"
+      },
+      {
+        "title": "FishBase: Pethia conchonius",
+        "url": "https://www.fishbase.se/summary/Pethia-conchonius.html"
+      },
+      {
+        "title": "Wikipedia: Rosy barb",
+        "url": "https://en.wikipedia.org/wiki/Rosy_barb"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Rosy barb",
+        "url": "https://wetspottropicalfish.com/product/pethia-conchonius"
+      },
+      {
+        "title": "Aquatic Arts: Red glass barb (Pethia conchonius)",
+        "url": "https://aquaticarts.com/products/red-glass-barb-pethia-conchonius-tank-bred"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Puntius nigrofasciatus",
+      "Barbus nigrofasciatus",
+      "ruby barb",
+      "purple-headed barb"
+    ],
+    "varieties": [],
+    "covers": [
+      "black-ruby-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "black-ruby-barb",
+    "popular": true,
+    "name": "Black ruby barb",
+    "scientific": "Pethia nigrofasciata",
+    "origin": "Cool shaded forest streams of southwest Sri Lanka, Kelani to Nilwala basins",
+    "sizeCm": 6,
+    "bodyShape": "deep",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more of both sexes. Rival males only show the dark purple and ruby pattern when others are there to compete with.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "algae-based granules",
+      "spirulina flake",
+      "daphnia",
+      "frozen bloodworm",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "A good community barb with cherry barbs, medium rasboras, tetras and small loaches. It rarely nips in a proper group, but it outcompetes very small or timid fish at feeding time.",
+    "care": "Shop fish look washed out; a dark substrate, floating plants and leaf litter bring the colour up within weeks. Include plenty of algae in the diet, since filamentous algae is a large part of what it eats in the wild.",
+    "sexing": "Displaying males have a purple-red head and front with a black rear body. Females are larger and pale yellow-grey with three clear bars.",
+    "look": {
+      "primary": "#7A2230",
+      "secondary": "#1A1416",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia nigrofasciata",
+        "url": "https://www.seriouslyfish.com/species/pethia-nigrofasciata/"
+      },
+      {
+        "title": "FishBase: Pethia nigrofasciata",
+        "url": "https://www.fishbase.se/summary/Pethia-nigrofasciata.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Black ruby barb",
+        "url": "https://wetspottropicalfish.com/product/pethia-nigrofasciata"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Puntius padamya",
+      "ruby barb",
+      "Barbus sp. Odessa"
+    ],
+    "varieties": [],
+    "covers": [
+      "odessa-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "odessa-barb",
+    "popular": true,
+    "name": "Odessa barb",
+    "scientific": "Pethia padamya",
+    "origin": "Lower Chindwin River and nearby waters, central Myanmar",
+    "sizeCm": 5.5,
+    "bodyShape": "deep",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      18,
+      25
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      5,
+      18
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten of mixed sex. Males spar with fins raised, which is display more than fighting when the shoal is large.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "quality flake",
+      "small granules with algae",
+      "daphnia",
+      "frozen bloodworm"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "cool-water",
+      "shrimp-eater",
+      "fin-nipper"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      9
+    ],
+    "compatibility": "Mixes well with danios, other small Pethia barbs, stone loaches and small Garra. Avoid long-finned bettas and guppies, and avoid pairing it with fish that need 27 C or more.",
+    "care": "This is one of the few colourful barbs that is happy in hard, alkaline tap water. Keep it at 18 to 25 C and against a dark background, or the red band on the males fades.",
+    "sexing": "Males have a broad scarlet band from gill to tail and black-spotted fins. Females are plain silver-beige with faint spots.",
+    "look": {
+      "primary": "#8E8A78",
+      "secondary": "#D1331F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia padamya",
+        "url": "https://www.seriouslyfish.com/species/pethia-padamya/"
+      },
+      {
+        "title": "FishBase: Pethia padamya",
+        "url": "https://www.fishbase.se/summary/Pethia-padamya.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Odessa barb",
+        "url": "https://wetspottropicalfish.com/product/pethia-padamya"
+      },
+      {
+        "title": "10 Best Aquarium Fish for Beginners, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/beginner-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Chinese barb",
+      "green barb",
+      "half-striped barb",
+      "Puntius semifasciolatus",
+      "Barbus semifasciolatus",
+      "Barbus schuberti",
+      "Puntius sachsii"
+    ],
+    "varieties": [
+      "Green barb (wild form)",
+      "Schubert's barb",
+      "Albino gold barb"
+    ],
+    "covers": [
+      "gold-barb",
+      "green-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "gold-barb",
+    "popular": true,
+    "name": "Gold barb",
+    "scientific": "Barbodes semifasciolatus",
+    "origin": "Southern China, Hainan, Taiwan, northern Vietnam and Laos; the gold form is a farm strain",
+    "sizeCm": 7,
+    "bodyShape": "standard",
+    "minTankL": 90,
+    "minTankLengthCm": 90,
+    "tempC": [
+      18,
+      24
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more of both sexes. Males flare and spar in the group without doing damage.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flakes",
+      "algae wafers",
+      "blanched greens",
+      "daphnia",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "cool-water",
+      "plant-eater",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      5,
+      7
+    ],
+    "priceUsd": [
+      3,
+      8
+    ],
+    "compatibility": "Very even-tempered with danios, white clouds, rosy barbs, peaceful loaches and bristlenose plecos. The only common mismatch is temperature, so leave out discus, rams and clown loaches.",
+    "care": "It suits an unheated indoor tank that holds 18 to 24 C. The gold strain is heavily inbred, so reject fish with bent backs or stunted fins, and expect some nibbling on fine-leaved plants.",
+    "sexing": "Females are rounder and slightly larger. Ripe males redden along the belly, which shows best on the wild green form.",
+    "look": {
+      "primary": "#E2B13C",
+      "secondary": "#3C5A32",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Barbodes semifasciolatus",
+        "url": "https://www.seriouslyfish.com/species/barbodes-semifasciolatus/"
+      },
+      {
+        "title": "FishBase: Barbodes semifasciolatus",
+        "url": "https://fishbase.se/summary/4677"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Green barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/green-barb"
+      },
+      {
+        "title": "Species list, Aquarium Stocking Calculator",
+        "url": "https://www.aquariumstockingcalculator.com/species"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "checkered barb",
+      "checkerboard barb",
+      "island barb",
+      "Puntius oligolepis",
+      "Capoeta oligolepis",
+      "Barbus oligolepis"
+    ],
+    "varieties": [],
+    "covers": [
+      "checker-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "checker-barb",
+    "name": "Checker barb",
+    "scientific": "Oliotius oligolepis",
+    "origin": "Creeks, rivers and lakes of western Sumatra, Indonesia",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 68,
+    "minTankLengthCm": 75,
+    "tempC": [
+      20,
+      25
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Males posture at each other with spread orange fins, so keep more females than males.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "fine flake",
+      "micro granules",
+      "daphnia",
+      "brine shrimp",
+      "small bloodworm"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      3,
+      6
+    ],
+    "compatibility": "Suits small peaceful tanks with rasboras, small tetras, corydoras and dwarf loaches. Skip boisterous barbs such as tiger or tinfoil barbs, which take its food.",
+    "care": "Soft to medium, slightly acidic water and planted cover suit it; very hard water does not. Offer small live or frozen food a few times a week to keep the scale pattern and fin colour strong.",
+    "sexing": "Males are smaller and slimmer with orange fins edged in black. Females have plain yellowish fins.",
+    "look": {
+      "primary": "#B98A4A",
+      "secondary": "#2B2622",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Oliotius oligolepis",
+        "url": "https://www.seriouslyfish.com/species/oliotius-oligolepis/"
+      },
+      {
+        "title": "FishBase: Oliotius oligolepis",
+        "url": "https://www.fishbase.se/summary/Oliotius-oligolepis.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Checker barb",
+        "url": "https://wetspottropicalfish.com/product/oliotius-oligolepis"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Barbonymus schwanenfeldii",
+      "Puntius schwanenfeldii",
+      "Barbus schwanenfeldi"
+    ],
+    "varieties": [
+      "Albino tinfoil barb",
+      "Golden tinfoil barb",
+      "Blushing tinfoil barb"
+    ],
+    "covers": [
+      "tinfoil-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "tinfoil-barb",
+    "name": "Tinfoil barb",
+    "scientific": "Barbonymus schwanefeldii",
+    "origin": "Rivers of Thailand, Laos, Cambodia, Vietnam, the Malay Peninsula, Sumatra and Borneo",
+    "sizeCm": 30,
+    "bodyShape": "deep",
+    "minTankL": 750,
+    "minTankLengthCm": 210,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. Single fish and pairs become skittish and may injure themselves against the glass or lid.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "large pellets with vegetable content",
+      "shelled peas",
+      "courgette and spinach",
+      "chopped prawn or mussel",
+      "earthworm"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "high",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "plant-eater",
+      "predator",
+      "jumper",
+      "shrimp-eater",
+      "high-oxygen"
+    ],
+    "lifespanYears": [
+      8,
+      15
+    ],
+    "priceUsd": [
+      5,
+      20
+    ],
+    "compatibility": "Belongs with large sturdy fish: oscars, silver dollars, bala sharks and big catfish. It swallows small tetras and guppies, and its constant rushing about stresses slow or timid fish.",
+    "care": "The 5 cm juveniles in shops become 30 cm fish that need a tank over 2 m long, which rules out most homes. If you have the space, strong filtration, a heavy lid and plenty of greens matter most.",
+    "sexing": "Mature females are deeper in the body, especially when full of eggs. There is no reliable difference in young fish.",
+    "look": {
+      "primary": "#C9CDD0",
+      "secondary": "#C7402D",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Barbonymus schwanefeldii",
+        "url": "https://www.seriouslyfish.com/species/barbonymus-schwanefeldii/"
+      },
+      {
+        "title": "FishBase: Barbonymus schwanefeldii",
+        "url": "https://fishbase.se/summary/4765"
+      },
+      {
+        "title": "Wikipedia: Tinfoil barb",
+        "url": "https://en.wikipedia.org/wiki/Tinfoil_barb"
+      },
+      {
+        "title": "PetMD: Barb fish care sheet",
+        "url": "https://www.petmd.com/fish/barb-fish-care-sheet"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Puntius altus",
+      "Barbus altus",
+      "Puntius bocourti",
+      "tinfoil barb (trade)"
+    ],
+    "varieties": [
+      "Golden tinfoil barb",
+      "Blushing tinfoil barb"
+    ],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "red-tailed-tinfoil-barb",
+    "name": "Red-tailed tinfoil barb",
+    "scientific": "Barbonymus altus",
+    "origin": "Mekong, Chao Phraya and Mae Klong basins, Thailand, Laos, Cambodia and Vietnam",
+    "sizeCm": 22,
+    "bodyShape": "deep",
+    "minTankL": 600,
+    "minTankLengthCm": 180,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. Small groups are nervous and bolt at sudden movement.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "vegetable-based pellets",
+      "peas",
+      "blanched spinach",
+      "bloodworm",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "high",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "plant-eater",
+      "predator",
+      "jumper",
+      "shrimp-eater",
+      "high-oxygen",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      8,
+      12
+    ],
+    "priceUsd": [
+      6,
+      20
+    ],
+    "compatibility": "House it with robust fish of 15 cm or more, such as larger barbs, silver dollars, severums and botiid loaches. Anything bite-sized is food, and calm fish are worn down by its pace.",
+    "care": "Often sold simply as tinfoil barb. Check the tail: solid red without a black line along each lobe means this smaller species, which still needs about 1.8 m of swimming length.",
+    "sexing": "Females are deeper-bodied when mature. Otherwise the sexes look alike.",
+    "look": {
+      "primary": "#D3C08A",
+      "secondary": "#C93A2A",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Barbonymus altus",
+        "url": "https://www.seriouslyfish.com/species/barbonymus-altus/"
+      },
+      {
+        "title": "FishBase: Barbonymus altus",
+        "url": "https://www.fishbase.se/summary/Barbonymus-altus.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Sahyadria denisonii",
+      "Puntius denisonii",
+      "roseline shark",
+      "roseline barb",
+      "red-line torpedo barb",
+      "Miss Kerala",
+      "bleeding-eye barb"
+    ],
+    "varieties": [
+      "Golden roseline barb",
+      "Golden roseline shark"
+    ],
+    "covers": [
+      "denison-barb",
+      "golden-roseline-barb",
+      "golden-roseline-shark"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "denison-barb",
+    "name": "Denison barb",
+    "scientific": "Dawkinsia denisonii",
+    "origin": "Fast hill streams of Kerala and Karnataka, Western Ghats, India",
+    "sizeCm": 12,
+    "bodyShape": "slender",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      18,
+      25
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      5,
+      20
+    ],
+    "minGroup": 6,
+    "groupNote": "Six at least, and eight to ten if the tank allows. Lone fish and trios tend to pester one another and other tank mates.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "sinking granules with astaxanthin",
+      "frozen bloodworm",
+      "brine shrimp",
+      "daphnia",
+      "blanched greens"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "high",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "cool-water",
+      "high-oxygen",
+      "jumper",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      10,
+      35
+    ],
+    "compatibility": "Good with rainbowfish, giant danios, filament barbs and botiid loaches that also like current. It outpaces slow feeders such as discus and angelfish, which want warmer water anyway.",
+    "care": "Oxygen and length matter more than volume: give it 120 cm or more, strong flow and water no warmer than about 25 C. Ask for farm-bred fish, because wild stocks are endangered.",
+    "sexing": "Females grow a little larger and heavier with duller colour. Young fish cannot be sexed.",
+    "look": {
+      "primary": "#B9BDB4",
+      "secondary": "#D8342B",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Dawkinsia (Sahyadria) denisonii",
+        "url": "https://www.seriouslyfish.com/species/sahyadria-denisonii/"
+      },
+      {
+        "title": "FishBase: Dawkinsia denisonii",
+        "url": "https://fishbase.se/summary/SpeciesSummary.php?id=24148"
+      },
+      {
+        "title": "Wikipedia: Denison barb",
+        "url": "https://en.wikipedia.org/wiki/Denison_barb"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Roseline shark",
+        "url": "https://wetspottropicalfish.com/product/sahyadria-denisonii"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "silver shark",
+      "tricolor shark minnow",
+      "tricolour sharkminnow",
+      "Balantiocheilus melanopterus"
+    ],
+    "varieties": [],
+    "covers": [
+      "bala-shark"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "bala-shark",
+    "name": "Bala shark",
+    "scientific": "Balantiocheilos melanopterus",
+    "origin": "Rivers and lakes of Sumatra, Borneo and possibly the Malay Peninsula; trade fish are farmed",
+    "sizeCm": 30,
+    "bodyShape": "slender",
+    "minTankL": 860,
+    "minTankLengthCm": 240,
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 5,
+    "groupNote": "Five or more. In twos and threes the strongest fish harasses the weakest without a break.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "pellets and flakes",
+      "bloodworm",
+      "peas and courgette",
+      "chopped prawn",
+      "earthworm"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "high",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "jumper",
+      "predator",
+      "shrimp-eater",
+      "high-oxygen"
+    ],
+    "lifespanYears": [
+      8,
+      12
+    ],
+    "priceUsd": [
+      7,
+      40
+    ],
+    "compatibility": "Adults suit other big active fish such as tinfoil barbs, large rainbowfish and clown loaches. Neon tetras and guppies end up eaten, and shy fish cannot settle around it.",
+    "care": "Sold at 5 to 8 cm but heading for 30 cm or more, so plan for a tank over 2 m long from the start or choose another fish. It leaps when startled; use a heavy lid and avoid sudden lights-on.",
+    "sexing": "Mature females are thicker through the body. Juveniles show no difference.",
+    "look": {
+      "primary": "#C6CBCF",
+      "secondary": "#1B1B1D",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Balantiocheilos melanopterus",
+        "url": "https://www.seriouslyfish.com/species/balantiocheilos-melanopterus/"
+      },
+      {
+        "title": "FishBase: Balantiocheilos melanopterus",
+        "url": "https://www.fishbase.se/summary/Balantiocheilos-melanopterus.html"
+      },
+      {
+        "title": "Wikipedia: Bala shark",
+        "url": "https://en.wikipedia.org/wiki/Bala_shark"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Bala shark",
+        "url": "https://wetspottropicalfish.com/product/balantiocheilos-melanopterus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "ruby shark",
+      "red-fin shark",
+      "red-finned shark",
+      "Labeo erythrurus",
+      "Labeo frenatus",
+      "Epalzeorhynchos frenatus",
+      "rainbow sharkminnow"
+    ],
+    "varieties": [
+      "Albino ruby shark",
+      "Albino rainbow shark",
+      "GloFish shark"
+    ],
+    "covers": [
+      "rainbow-shark",
+      "albino-ruby-shark",
+      "glofish-shark"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "rainbow-shark",
+    "popular": true,
+    "name": "Rainbow shark",
+    "scientific": "Epalzeorhynchos frenatum",
+    "origin": "Mekong, Chao Phraya and Mae Klong basins, Thailand, Laos and Cambodia; trade fish are farmed",
+    "sizeCm": 15,
+    "bodyShape": "slender",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 1,
+    "groupNote": "Keep one per tank. Each adult wants about a metre of floor to itself, so pairs end with one fish cornered.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "sinking pellets",
+      "cucumber and courgette",
+      "shelled peas",
+      "bloodworm"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "territorial",
+      "conspecific-aggression",
+      "needs-cover",
+      "shrimp-eater",
+      "high-oxygen",
+      "jumper"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      5,
+      25
+    ],
+    "compatibility": "Pair it with fast upper-level fish such as danios, tiger barbs and rainbowfish. Do not mix it with red tail sharks, flying foxes, Siamese algae eaters or Garra, and expect trouble with corydoras and other small bottom fish.",
+    "care": "Young fish are mild and turn territorial as they mature, so judge the tank by the adult. Provide several caves with blocked sight lines and add this fish last. The GloFish form is genetically modified and not legal to sell or keep in the EU.",
+    "sexing": "Females are thicker-bodied. Mature males are slimmer and show a dark edge on the anal fin.",
+    "look": {
+      "primary": "#3B3A3D",
+      "secondary": "#D0402B",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Epalzeorhynchos frenatum",
+        "url": "https://www.seriouslyfish.com/species/epalzeorhynchos-frenatum/"
+      },
+      {
+        "title": "FishBase: Epalzeorhynchos frenatum",
+        "url": "https://www.fishbase.se/summary/Epalzeorhynchos-frenatum.html"
+      },
+      {
+        "title": "Wikipedia: Rainbow shark",
+        "url": "https://en.wikipedia.org/wiki/Rainbow_shark"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Rainbow shark",
+        "url": "https://wetspottropicalfish.com/product/epalzeorhynchos-frenatum"
+      },
+      {
+        "title": "Wikipedia: GloFish",
+        "url": "https://en.wikipedia.org/wiki/GloFish"
+      },
+      {
+        "title": "Best Freshwater Aquarium Fish, Aquarium Store Depot",
+        "url": "https://aquariumstoredepot.com/blogs/news/best-freshwater-aquarium-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "red-tailed black shark",
+      "redtail sharkminnow",
+      "Labeo bicolor"
+    ],
+    "varieties": [
+      "Albino red tail shark"
+    ],
+    "covers": [
+      "red-tail-shark"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "red-tail-shark",
+    "name": "Red tail shark",
+    "scientific": "Epalzeorhynchos bicolor",
+    "origin": "Chao Phraya and Mae Klong basins, Thailand; critically endangered in the wild and farmed for the trade",
+    "sizeCm": 14,
+    "bodyShape": "slender",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 1,
+    "groupNote": "One per tank. Two adults will fight over the same caves until one is injured or starved.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "sinking granules",
+      "blanched spinach",
+      "cucumber",
+      "daphnia and bloodworm"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "territorial",
+      "conspecific-aggression",
+      "needs-cover",
+      "shrimp-eater",
+      "high-oxygen",
+      "jumper",
+      "nocturnal"
+    ],
+    "lifespanYears": [
+      5,
+      10
+    ],
+    "priceUsd": [
+      5,
+      15
+    ],
+    "compatibility": "Usually more hostile than the rainbow shark. It copes with quick shoals such as giant danios, larger barbs and Congo tetras, and with sturdy botiid loaches, but not with other sharks, algae eaters, corydoras or slow long-finned fish.",
+    "care": "Give it a long tank with one favourite cave and line-of-sight breaks, then stock it last so it does not own the whole floor. A pale body or tail is a sign of stress or poor water.",
+    "sexing": "Mature females have a rounder belly. Colour does not separate the sexes.",
+    "look": {
+      "primary": "#16151A",
+      "secondary": "#D8361F",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Epalzeorhynchos bicolor",
+        "url": "https://www.seriouslyfish.com/species/epalzeorhynchos-bicolor/"
+      },
+      {
+        "title": "FishBase: Epalzeorhynchos bicolor",
+        "url": "https://www.fishbase.se/summary/Epalzeorhynchos-bicolor.html"
+      },
+      {
+        "title": "Wikipedia: Red-tailed black shark",
+        "url": "https://en.wikipedia.org/wiki/Red-tailed_black_shark"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Red-tailed black shark",
+        "url": "https://wetspottropicalfish.com/product/epalzeorhynchos-bicolor"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Epalzeorhynchos kalopterum",
+      "Epalzeorhynchos kallopterus",
+      "Barbus kalopterus"
+    ],
+    "varieties": [],
+    "covers": [
+      "flying-fox"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "flying-fox",
+    "name": "Flying fox",
+    "scientific": "Epalzeorhynchos kalopterus",
+    "origin": "Clear rivers of southern Thailand, the Malay Peninsula, Sumatra, Borneo and Java",
+    "sizeCm": 14,
+    "bodyShape": "slender",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 1,
+    "groupNote": "Best kept singly. Adults each claim roughly a metre of floor and drive off anything shaped like themselves.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "spirulina granules",
+      "peas and courgette",
+      "bloodworm",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "territorial",
+      "conspecific-aggression",
+      "needs-cover",
+      "high-oxygen",
+      "jumper",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      8,
+      15
+    ],
+    "priceUsd": [
+      5,
+      13
+    ],
+    "compatibility": "Keep with midwater shoals such as danios, larger rasboras and barbs, or with botiid loaches. Siamese algae eaters, Garra, rainbow sharks and red tail sharks are treated as rivals.",
+    "care": "Often bought by mistake for the Siamese algae eater. Look for a gold line above the dark stripe and black, white-edged fins; this fish grazes some algae but does not clear black beard algae and gets surly with age.",
+    "sexing": "Females become noticeably stouter when mature. Young fish cannot be told apart.",
+    "look": {
+      "primary": "#8A7340",
+      "secondary": "#1D1A18",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Epalzeorhynchos kalopterus",
+        "url": "https://www.seriouslyfish.com/species/epalzeorhynchos-kalopterus/"
+      },
+      {
+        "title": "FishBase: Epalzeorhynchos kalopterus",
+        "url": "https://www.fishbase.se/summary/Epalzeorhynchos-kalopterus.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "SAE",
+      "true Siamese algae eater",
+      "Crossocheilus siamensis",
+      "Crossocheilus oblongus",
+      "Crossocheilus atrilimes",
+      "Siamese flying fox",
+      "red algae eater"
+    ],
+    "varieties": [],
+    "covers": [
+      "siamese-algae-eater"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "siamese-algae-eater",
+    "notWith": ["rainbow-shark", "red-tail-shark", "flying-fox"],
+    "popular": true,
+    "name": "Siamese algae eater",
+    "scientific": "Crossocheilus langei",
+    "origin": "Streams of the Malay Peninsula, Sumatra and Borneo; related species from Thailand share the trade name",
+    "sizeCm": 14,
+    "bodyShape": "slender",
+    "minTankL": 300,
+    "minTankLengthCm": 150,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 6,
+    "groupNote": "A shoaling fish that does best in sixes. Single fish usually survive in a community but stay shy, and pairs or trios can end in bullying.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "black beard algae and other algae",
+      "spirulina wafers",
+      "blanched courgette",
+      "shelled peas",
+      "spinach"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper",
+      "high-oxygen"
+    ],
+    "lifespanYears": [
+      8,
+      12
+    ],
+    "priceUsd": [
+      4,
+      12
+    ],
+    "compatibility": "Peaceful with most community fish, from tetras to rainbowfish and loaches. Avoid rainbow sharks, red tail sharks and flying foxes, which attack it on sight; adult dwarf shrimp are generally safe but shrimplets are not.",
+    "care": "One of the few fish that eats black beard algae, but only while it is hungry, so feed protein sparingly. Confirm the ID before buying: the black stripe runs right through to the end of the tail and the fins are plain.",
+    "sexing": "Mature females are broader when seen from above. There are no colour differences.",
+    "look": {
+      "primary": "#A89A74",
+      "secondary": "#1E1C1A",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Crossocheilus langei",
+        "url": "https://www.seriouslyfish.com/species/crossocheilus-langei/"
+      },
+      {
+        "title": "Seriously Fish: Crossocheilus genus overview",
+        "url": "https://www.seriouslyfish.com/species/crossocheilus-oblongus/"
+      },
+      {
+        "title": "FishBase: Crossocheilus oblongus",
+        "url": "https://fishbase.se/summary/12063"
+      },
+      {
+        "title": "Wikipedia: Siamese algae-eater",
+        "url": "https://en.wikipedia.org/wiki/Siamese_algae-eater"
+      },
+      {
+        "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "reticulated flying fox",
+      "fishnet flying fox",
+      "reticulated Siamese algae eater",
+      "Epalzeorhynchos stigmaeus"
+    ],
+    "varieties": [],
+    "covers": [
+      "fishnet-algae-eater"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "fishnet-algae-eater",
+    "name": "Fishnet algae eater",
+    "scientific": "Crossocheilus reticulatus",
+    "origin": "Mekong and Chao Phraya basins, from Yunnan through Laos and Thailand to Vietnam",
+    "sizeCm": 15,
+    "bodyShape": "slender",
+    "minTankL": 360,
+    "minTankLengthCm": 180,
+    "tempC": [
+      18,
+      24
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. It shoals loosely, and with too few fish the lowest-ranked one is picked on.",
+    "levels": [
+      "bottom",
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "green algae and biofilm",
+      "spirulina wafers",
+      "courgette",
+      "shelled peas",
+      "spinach"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "high-oxygen",
+      "jumper",
+      "wild-caught",
+      "cool-water"
+    ],
+    "lifespanYears": [
+      6,
+      10
+    ],
+    "priceUsd": [
+      7,
+      13
+    ],
+    "compatibility": "Gets along with denison barbs, danios, stone loaches and other stream fish. Leave out Epalzeorhynchos sharks and Chinese algae eaters, which bully similar shapes.",
+    "care": "It needs current, oxygen and a mature tank with algae already growing. It prefers 18 to 24 C, so it is a poor choice for a warm discus or ram tank, and rich meaty food makes it fat and idle.",
+    "sexing": "Adult females are heavier in the body. Fish sold at shop size cannot be sexed.",
+    "look": {
+      "primary": "#B4B3A2",
+      "secondary": "#3A372F",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Crossocheilus reticulatus",
+        "url": "https://www.seriouslyfish.com/species/crossocheilus-reticulatus/"
+      },
+      {
+        "title": "FishBase: Crossocheilus reticulatus",
+        "url": "https://www.fishbase.se/summary/Crossocheilus-reticulatus.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Reticulated Siamese algae eater",
+        "url": "https://wetspottropicalfish.com/product/crossocheilus-reticulatus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "sucking loach",
+      "sucker loach",
+      "honey sucker",
+      "Indian algae eater",
+      "CAE"
+    ],
+    "varieties": [
+      "Golden Chinese algae eater",
+      "Albino Chinese algae eater",
+      "Marbled Chinese algae eater",
+      "Leucistic Chinese algae eater"
+    ],
+    "covers": [
+      "chinese-algae-eater",
+      "golden-chinese-algae-eater"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "chinese-algae-eater",
+    "name": "Chinese algae eater",
+    "scientific": "Gyrinocheilus aymonieri",
+    "origin": "Large rivers of the Mekong, Chao Phraya and Mae Klong basins, Thailand, Laos, Cambodia and Vietnam",
+    "sizeCm": 22,
+    "bodyShape": "slender",
+    "minTankL": 300,
+    "minTankLengthCm": 150,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "minGroup": 1,
+    "groupNote": "Keep one. A group only works at six or more in a very large tank, where no single fish takes all the aggression.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "algae wafers",
+      "cucumber and courgette",
+      "shelled peas",
+      "sinking pellets",
+      "bloodworm"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "not-recommended",
+      "territorial",
+      "conspecific-aggression",
+      "high-oxygen"
+    ],
+    "notWith": [
+      "angelfish-discus",
+      "goldfish-koi"
+    ],
+    "lifespanYears": [
+      8,
+      15
+    ],
+    "priceUsd": [
+      3,
+      10
+    ],
+    "compatibility": "Adults may latch on to flat, slow fish such as discus, angelfish and goldfish and rasp off their mucus, leaving open sores. If kept at all, use fast midwater barbs and danios, and no other algae eaters or sharks.",
+    "care": "Sold tiny as an algae cleaner, it grows past 20 cm, grazes less with age and gets steadily more territorial. For algae control, a bristlenose pleco or Siamese algae eaters are better choices.",
+    "sexing": "Females are plumper. Mature males grow small horn-like bumps on the snout.",
+    "look": {
+      "primary": "#A08A5B",
+      "secondary": "#4A3D29",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Gyrinocheilus aymonieri",
+        "url": "https://www.seriouslyfish.com/species/gyrinocheilus-aymonieri/"
+      },
+      {
+        "title": "FishBase: Gyrinocheilus aymonieri",
+        "url": "https://www.fishbase.se/summary/Gyrinocheilus-aymonieri.html"
+      },
+      {
+        "title": "Wikipedia: Gyrinocheilus aymonieri",
+        "url": "https://en.wikipedia.org/wiki/Gyrinocheilus_aymonieri"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Garra cambodgiensis",
+      "Garra taeniata",
+      "false SAE",
+      "false Siamese algae eater",
+      "stonelapping minnow",
+      "Cambodian logsucker",
+      "black band garra",
+      "false flying fox"
+    ],
+    "varieties": [],
+    "covers": [
+      "false-siamese-flying-fox"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "false-siamese-flying-fox",
+    "notWith": ["angelfish-discus", "rainbow-shark"],
+    "name": "False Siamese flying fox",
+    "scientific": "Ceratogarra cambodgiensis",
+    "origin": "Fast rocky streams of the Mekong, Chao Phraya and Mae Klong basins and northern Malay Peninsula",
+    "sizeCm": 14,
+    "bodyShape": "slender",
+    "minTankL": 300,
+    "minTankLengthCm": 150,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 5,
+    "groupNote": "Five or more spreads the squabbling. Singles turn on lookalike fish, and pairs bicker constantly.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "sinking wafers with spirulina",
+      "bloodworm",
+      "brine shrimp",
+      "chopped prawn",
+      "courgette"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "territorial",
+      "conspecific-aggression",
+      "high-oxygen",
+      "escape-artist",
+      "jumper",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      4,
+      10
+    ],
+    "compatibility": "Pairs well with danios, Devario, small barbs and stream loaches in a tank with current. Leave out angelfish, discus and long-finned fish, plus rainbow sharks and flying foxes that will fight it for floor space.",
+    "care": "Commonly mislabelled as the Siamese algae eater, but its stripe stops at the base of the tail and it will not clear black beard algae. It climbs wet glass, so close every gap around pipes and cables.",
+    "sexing": "Breeding males show a bright red mouth and rougher bumps on the snout. Females are stouter.",
+    "look": {
+      "primary": "#A48F62",
+      "secondary": "#2A2520",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Ceratogarra cambodgiensis",
+        "url": "https://www.seriouslyfish.com/species/garra-cambodgiensis/"
+      },
+      {
+        "title": "FishBase: Garra cambodgiensis",
+        "url": "https://www.fishbase.se/summary/Garra-cambodgiensis.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): False Siamese flying fox",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/false-siamese-flying-fox"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "rainbow garra",
+      "butterfly garra",
+      "banded garra",
+      "clown garra"
+    ],
+    "varieties": [],
+    "covers": [
+      "panda-garra"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "panda-garra",
+    "name": "Panda garra",
+    "scientific": "Garra flavatra",
+    "origin": "Hill streams of the Rakhine Yoma, western Myanmar",
+    "sizeCm": 8,
+    "bodyShape": "slender",
+    "minTankL": 100,
+    "minTankLengthCm": 90,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 4,
+    "groupNote": "Four or more. They chase and flare over rank, and a larger group stops one fish taking all of it.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "spirulina wafers",
+      "bloodworm",
+      "brine shrimp",
+      "biofilm"
+    ],
+    "wasteFactor": 1,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "high-oxygen",
+      "escape-artist",
+      "jumper",
+      "conspecific-aggression"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      8,
+      30
+    ],
+    "compatibility": "A good floor fish for communities of danios, rasboras and odessa barbs, and it usually ignores adult dwarf shrimp. Keep only one kind of small sucker-mouthed bottom fish per tank unless there is room to spread out.",
+    "care": "Aim for ripples across the surface, rounded stones and a tank that has run for months rather than weeks. Algae alone will starve it, so feed sinking food, and seal the lid because it climbs.",
+    "sexing": "Mature males are slimmer with white bumps on the head and along the side. Females are rounder.",
+    "look": {
+      "primary": "#3B2A22",
+      "secondary": "#D9B45A",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Garra flavatra",
+        "url": "https://www.seriouslyfish.com/species/garra-flavatra/"
+      },
+      {
+        "title": "FishBase: Garra flavatra",
+        "url": "https://www.fishbase.se/summary/Garra-flavatra.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Panda garra",
+        "url": "https://wetspottropicalfish.com/product/garra-flavatra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Garra sp. 'redtail'",
+      "Burmese red-tailed garra",
+      "Garra sp. burmanicus",
+      "red tail garra"
+    ],
+    "varieties": [],
+    "covers": [
+      "redtail-garra"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "redtail-garra",
+    "name": "Redtail garra",
+    "scientific": "Garra panitvongi",
+    "origin": "Ataran River drainage on the border of Thailand and Myanmar",
+    "sizeCm": 11,
+    "bodyShape": "slender",
+    "minTankL": 160,
+    "minTankLengthCm": 120,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 4,
+    "groupNote": "Four or more. Males raise the fleshy horn on the snout and shove each other; one fish on its own bullies similar species.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "spirulina wafers",
+      "bloodworm",
+      "chopped prawn",
+      "algae and biofilm"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "high-oxygen",
+      "escape-artist",
+      "jumper",
+      "territorial",
+      "conspecific-aggression",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      12,
+      35
+    ],
+    "compatibility": "Best with quick midwater fish from streams, such as Devario, danios and denison barbs. Avoid panda garra and other small bottom fish in short tanks, since it is bigger and uses its snout to ram.",
+    "care": "Build territories from piled smooth rocks and run strong current with high oxygen. Keep the tank covered, as it jumps and can creep up wet glass.",
+    "sexing": "Not firmly documented. Large males appear to have a bigger snout horn and heavier bumps, and females look deeper.",
+    "look": {
+      "primary": "#6E5C44",
+      "secondary": "#C24B2C",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Garra sp. 'redtail'",
+        "url": "https://www.seriouslyfish.com/species/garra-sp-redtail/"
+      },
+      {
+        "title": "FishBase: Garra panitvongi",
+        "url": "https://fishbase.se/summary/71154"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Red tail garra",
+        "url": "https://wetspottropicalfish.com/product/garra-panitvongi"
+      },
+      {
+        "title": "Florida Museum: new fish species discovered after years of popularity in the aquarium trade",
+        "url": "https://www.floridamuseum.ufl.edu/science/new-fish-species-discovered-after-years-of-popularity-in-the-aquarium-trade"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Garra spilota"
+    ],
+    "varieties": [],
+    "covers": [
+      "garra-spilota"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "garra-spilota",
+    "name": "Spotted garra",
+    "scientific": "Garra spilota",
+    "origin": "Streams of the Rakhine Yoma, western Myanmar",
+    "sizeCm": 7.5,
+    "bodyShape": "slender",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 4,
+    "groupNote": "Four or more. It tolerates its own kind better than most Garra, but still sorts out a ranking.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "bloodworm",
+      "brine shrimp",
+      "chopped prawn",
+      "sinking wafers with spirulina",
+      "cucumber"
+    ],
+    "wasteFactor": 1,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "high-oxygen",
+      "escape-artist",
+      "jumper",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      8,
+      13
+    ],
+    "compatibility": "Suits a small stream community of danios, odessa barbs, rosy barbs and stone loaches. It should not share the floor with rainbow sharks or flying foxes.",
+    "care": "Treat it as a small meat-leaning fish that also grazes, not as an algae cleaner. It wants a well-matured tank, brisk flow and a lid without gaps.",
+    "sexing": "Females look rounder, most clearly when carrying eggs. Males develop only faint bumps on the head.",
+    "look": {
+      "primary": "#8C7A55",
+      "secondary": "#2F2A24",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Garra spilota",
+        "url": "https://www.seriouslyfish.com/species/garra-spilota/"
+      },
+      {
+        "title": "FishBase: Garra spilota",
+        "url": "https://www.fishbase.se/summary/Garra-spilota.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Spotted garra",
+        "url": "https://wetspottropicalfish.com/product/garra-spilota"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "stone sucker",
+      "Ceylon logsucker",
+      "Garra ceylonensis ceylonensis"
+    ],
+    "varieties": [],
+    "covers": [
+      "ceylon-stone-sucker"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "ceylon-stone-sucker",
+    "notWith": ["angelfish-discus"],
+    "name": "Ceylon stone sucker",
+    "scientific": "Garra ceylonensis",
+    "origin": "Rocky rivers and streams of Sri Lanka",
+    "sizeCm": 12,
+    "bodyShape": "slender",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 5,
+    "groupNote": "Either one alone or five and up. Twos and threes argue until both fish turn grey and stressed.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "sinking wafers and pellets",
+      "brine shrimp",
+      "chopped mysis",
+      "diatoms and biofilm"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "conspecific-aggression",
+      "high-oxygen",
+      "escape-artist",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      6,
+      15
+    ],
+    "compatibility": "Combine with black ruby barbs, danios, Devario and sturdy stream loaches. Angelfish, discus and long-finned fish are unsuitable because it barges around at feeding time and may rasp at slow, flat bodies.",
+    "care": "Bright light on smooth rocks grows the film it grazes, but it still needs meaty and sinking foods. New arrivals climb the glass, so block every opening in the lid for the first weeks in particular.",
+    "sexing": "Males in breeding condition have bumps on the head. Females are fuller-bodied.",
+    "look": {
+      "primary": "#9A875D",
+      "secondary": "#3C3325",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Ceylon stone sucker",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/ceylon-stone-sucker-"
+      },
+      {
+        "title": "FishBase: Garra ceylonensis",
+        "url": "https://www.fishbase.se/summary/9803"
+      },
+      {
+        "title": "Aquarium Glaser: Garra ceylonensis",
+        "url": "https://aquariumglaser.de/en/fisharchive/garra-ceylonensis-2"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "red garra",
+      "nibble fish",
+      "spa fish",
+      "kangal fish",
+      "Discognathus rufus"
+    ],
+    "varieties": [],
+    "covers": [
+      "doctor-fish"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "doctor-fish",
+    "name": "Doctor fish",
+    "scientific": "Garra rufa",
+    "origin": "Rivers of Turkey, Syria, Jordan, Israel, Iraq and Iran",
+    "sizeCm": 12,
+    "bodyShape": "slender",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      16,
+      24
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 4,
+    "groupNote": "Four or more. In cramped tanks the group turns on its weakest member.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets with algae",
+      "bloodworm",
+      "brine shrimp",
+      "courgette",
+      "biofilm"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "cool-water",
+      "high-oxygen",
+      "escape-artist",
+      "jumper",
+      "conspecific-aggression"
+    ],
+    "lifespanYears": [
+      4,
+      7
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Suits other cool stream fish, for example rosy barbs, zebra danios and hillstream loaches. Tropical fish that want 26 C are the wrong match, and it may pester slow fish with broad flanks.",
+    "care": "Spa fish are kept hot and hungry so they nibble skin; at home it should live cooler, in fast oxygen-rich water, with regular food. It grows to about 12 cm and needs a tight lid.",
+    "sexing": "Females are thicker in the body. Large males carry patches of bumps on the head and snout.",
+    "look": {
+      "primary": "#7D6B4A",
+      "secondary": "#B0683B",
+      "pattern": "mottled",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Garra rufa",
+        "url": "https://www.seriouslyfish.com/species/garra-rufa/"
+      },
+      {
+        "title": "FishBase: Garra rufa",
+        "url": "https://www.fishbase.se/summary/Garra-rufa.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Nibble fish",
+        "url": "https://wetspottropicalfish.com/product/garra-rufa"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Labeo variegatus",
+      "variegated shark",
+      "harlequin sharkminnow"
+    ],
+    "varieties": [],
+    "covers": [
+      "harlequin-shark"
+    ],
+    "kind": "fish",
+    "group": "algae-eater",
+    "id": "harlequin-shark",
+    "name": "Harlequin shark",
+    "scientific": "Labeo cyclorhynchus",
+    "origin": "Middle and lower Congo River and the Ogooue drainage of Gabon",
+    "sizeCm": 17,
+    "bodyShape": "slender",
+    "minTankL": 300,
+    "minTankLengthCm": 150,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "minGroup": 1,
+    "groupNote": "One only. Adults fight their own kind and anything of a similar outline.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "algae wafers",
+      "sinking pellets",
+      "cucumber and spinach",
+      "shelled peas",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1.3,
+    "flow": "high",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "territorial",
+      "conspecific-aggression",
+      "high-oxygen",
+      "fine-sand",
+      "plant-eater",
+      "needs-cover",
+      "wild-caught",
+      "invasive-regulated"
+    ],
+    "lifespanYears": [
+      8,
+      12
+    ],
+    "priceUsd": [
+      15,
+      40
+    ],
+    "compatibility": "Use quick upper-level company such as Congo tetras, larger danios and barbs. Other sharks, algae eaters, catfish and most cichlids will be attacked or will fight back.",
+    "care": "The marbled juvenile pattern fades to plain dark brown as it grows, so do not buy it for its looks alone. Add it last to a long tank with rounded substrate; Texas bans this genus apart from the black shark.",
+    "sexing": "Not reliable. Females thicken when ripe.",
+    "look": {
+      "primary": "#3A302A",
+      "secondary": "#C9A978",
+      "pattern": "marbled",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Labeo cyclorhynchus",
+        "url": "https://www.seriouslyfish.com/species/labeo-cyclorhynchus/"
+      },
+      {
+        "title": "FishBase: Labeo cyclorhynchus",
+        "url": "https://www.fishbase.se/summary/Labeo-cyclorhynchus.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Harlequin shark",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/harlequin-shark"
+      },
+      {
+        "title": "Texas Parks and Wildlife: prohibited exotic aquatic species",
+        "url": "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "black sharkminnow",
+      "black labeo",
+      "Morulius chrysophekadion"
+    ],
+    "varieties": [
+      "Albino black shark"
+    ],
+    "covers": [],
+    "kind": "fish",
+    "group": "monster-fish",
+    "id": "black-shark",
+    "name": "Black shark",
+    "scientific": "Labeo chrysophekadion",
+    "origin": "Mekong, Chao Phraya and Mae Klong basins, Malay Peninsula, Sumatra, Java and Borneo",
+    "sizeCm": 60,
+    "bodyShape": "stocky",
+    "minTankL": 2000,
+    "minTankLengthCm": 300,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 1,
+    "groupNote": "Keep singly. It is openly hostile to its own species and to other sharks.",
+    "levels": [
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "aggressive",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "algae wafers",
+      "vegetable pellets",
+      "courgette and spinach",
+      "peas",
+      "bloodworm"
+    ],
+    "wasteFactor": 1.5,
+    "flow": "high",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "territorial",
+      "conspecific-aggression",
+      "high-oxygen",
+      "plant-eater"
+    ],
+    "lifespanYears": [
+      10,
+      20
+    ],
+    "priceUsd": [
+      6,
+      25
+    ],
+    "compatibility": "Only for very large systems with big, tough midwater fish such as tinfoil barbs and pacu-sized characins. It harasses anything long and bottom-dwelling, including catfish and other sharks.",
+    "care": "The velvety 7 cm juvenile is easily confused with the red tail shark but keeps growing to 60 cm or more, with fish up to 90 cm recorded. Do not buy one without a tank of about 3 m or an indoor pond.",
+    "sexing": "Adult females are deeper-bodied and may be larger. Juveniles look identical.",
+    "look": {
+      "primary": "#17161A",
+      "secondary": "#4A4650",
+      "pattern": "plain",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Labeo chrysophekadion",
+        "url": "https://www.seriouslyfish.com/species/labeo-chrysophekadion/"
+      },
+      {
+        "title": "FishBase: Labeo chrysophekadion",
+        "url": "https://www.fishbase.se/summary/Labeo-chrysophekadion.html"
+      },
+      {
+        "title": "Texas Parks and Wildlife: prohibited exotic aquatic species",
+        "url": "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Siamese giant carp",
+      "giant carp"
+    ],
+    "varieties": [],
+    "covers": [
+      "giant-barb"
+    ],
+    "kind": "fish",
+    "group": "monster-fish",
+    "id": "giant-barb",
+    "name": "Giant barb",
+    "scientific": "Catlocarpio siamensis",
+    "origin": "Mekong, Chao Phraya and Mae Klong rivers; critically endangered in the wild",
+    "sizeCm": 150,
+    "bodyShape": "stocky",
+    "minTankL": 40000,
+    "minTankLengthCm": 1000,
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 1,
+    "groupNote": "Not a fish for private tanks, alone or grouped. Public displays keep them in open water with other giants.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "herbivore",
+    "foods": [
+      "algae and phytoplankton",
+      "fallen fruit",
+      "vegetable pellets",
+      "leafy greens"
+    ],
+    "wasteFactor": 1.6,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "invasive-regulated",
+      "plant-eater"
+    ],
+    "lifespanYears": [
+      20,
+      40
+    ],
+    "priceUsd": [
+      20,
+      100
+    ],
+    "compatibility": "Only public aquaria have the volume to keep it alongside other large river fish. No home community can hold one past its first year or two.",
+    "care": "One of the largest carps known: a 105 kg fish was landed in 2019 and older reports reach 300 kg. Small ones are sometimes sold at 10 cm; leave them in the shop, and note that Texas prohibits the genus.",
+    "sexing": "No visible difference is known.",
+    "look": {
+      "primary": "#7C7F80",
+      "secondary": "#3E3A3C",
+      "pattern": "plain",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Catlocarpio siamensis",
+        "url": "https://www.fishbase.se/summary/Catlocarpio-siamensis.html"
+      },
+      {
+        "title": "Wikipedia: Giant barb",
+        "url": "https://en.wikipedia.org/wiki/Giant_barb"
+      },
+      {
+        "title": "Texas Parks and Wildlife: prohibited exotic aquatic species",
+        "url": "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "mad barb",
+      "sultan fish",
+      "maroon shark",
+      "Hoven's carp",
+      "red-finned cigar shark",
+      "Leptobarbus rubripinna"
+    ],
+    "varieties": [],
+    "covers": [
+      "cigar-shark"
+    ],
+    "kind": "fish",
+    "group": "monster-fish",
+    "id": "cigar-shark",
+    "name": "Cigar shark",
+    "scientific": "Leptobarbus hoevenii",
+    "origin": "Rivers of the Malay Peninsula, Sumatra, Borneo and Java; the similar L. rubripinna comes from Thailand and the Mekong",
+    "sizeCm": 60,
+    "bodyShape": "slender",
+    "minTankL": 4000,
+    "minTankLengthCm": 400,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 5,
+    "groupNote": "A shoaling fish that wants company of its own kind, which is why even one small group outgrows home tanks.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 5,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "large pellets",
+      "courgette and peas",
+      "fruit",
+      "earthworm",
+      "prawn and mussel"
+    ],
+    "wasteFactor": 1.5,
+    "flow": "high",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "jumper",
+      "high-oxygen",
+      "predator",
+      "plant-eater",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      10,
+      20
+    ],
+    "priceUsd": [
+      10,
+      40
+    ],
+    "compatibility": "Calm toward fish of its own size, such as tinfoil barbs, large catfish and other big river cyprinids. Fish it can swallow will go missing.",
+    "care": "Adults commonly pass 50 cm and can reach 1 m, so this is a public aquarium or tropical pond fish. It needs heavy filtration, very clean water and a weighted lid, as it is a powerful jumper.",
+    "sexing": "Mature females are deeper in the belly. There is no colour difference.",
+    "look": {
+      "primary": "#8E8F86",
+      "secondary": "#B24A36",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Leptobarbus hoevenii",
+        "url": "https://www.seriouslyfish.com/species/leptobarbus-hoevenii/"
+      },
+      {
+        "title": "Seriously Fish: Leptobarbus rubripinna",
+        "url": "https://www.seriouslyfish.com/species/leptobarbus-rubripinna/"
+      },
+      {
+        "title": "FishBase: Leptobarbus hoevenii",
+        "url": "https://www.fishbase.se/summary/Leptobarbus-hoevenii.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "yellow-eyed silver barb",
+      "Puntius pierrei",
+      "Barbodes pierrei",
+      "Barbus pierrei"
+    ],
+    "varieties": [],
+    "covers": [
+      "diamond-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "diamond-barb",
+    "name": "Diamond barb",
+    "scientific": "Hypsibarbus pierrei",
+    "origin": "Middle and lower Mekong and Dong Nai basins, Laos, Thailand, Cambodia and Vietnam",
+    "sizeCm": 30,
+    "bodyShape": "deep",
+    "minTankL": 1000,
+    "minTankLengthCm": 240,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. It lives in shoals that travel long distances, and small groups are nervous.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "vegetable pellets",
+      "algae wafers",
+      "leafy greens",
+      "bloodworm",
+      "chopped prawn"
+    ],
+    "wasteFactor": 1.4,
+    "flow": "high",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "jumper",
+      "high-oxygen",
+      "plant-eater",
+      "predator",
+      "shrimp-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      8,
+      12
+    ],
+    "priceUsd": [
+      10,
+      30
+    ],
+    "compatibility": "Can share a very large tank with bala sharks, tinfoil barbs and big botiid loaches. It will eat small tetras and rasboras once grown.",
+    "care": "This is a fast-growing river barb that passes 30 cm, so budget for a tank of 2.4 m before buying juveniles. Strong external filtration, current and a solid cover are the essentials; plants will be eaten.",
+    "sexing": "Undocumented. Ripe females are probably heavier.",
+    "look": {
+      "primary": "#C4C6BC",
+      "secondary": "#D8A13A",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Hypsibarbus pierrei",
+        "url": "https://www.seriouslyfish.com/species/hypsibarbus-pierrei/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Diamond barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/diamond-barb"
+      },
+      {
+        "title": "FishBase: Hypsibarbus pierrei",
+        "url": "https://www.fishbase.se/summary/Hypsibarbus-pierrei.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "redfin silver shark",
+      "redfin bala shark",
+      "Borneo red fin barb",
+      "Systomus janthochir",
+      "Barbus janthochir"
+    ],
+    "varieties": [],
+    "covers": [
+      "borneo-redfin-silver-shark"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "borneo-redfin-silver-shark",
+    "name": "Borneo redfin silver shark",
+    "scientific": "Cyclocheilichthys janthochir",
+    "origin": "Blackwater rivers of West and Central Kalimantan, Borneo",
+    "sizeCm": 20,
+    "bodyShape": "slender",
+    "minTankL": 400,
+    "minTankLengthCm": 180,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. A lone fish or pair spends its time hiding or crashing into the glass.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "frozen bloodworm",
+      "mysis and brine shrimp",
+      "chopped prawn",
+      "slow-sinking pellets",
+      "flakes"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "blackwater",
+      "jumper",
+      "needs-cover",
+      "high-oxygen",
+      "shrimp-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      6,
+      10
+    ],
+    "priceUsd": [
+      15,
+      40
+    ],
+    "compatibility": "Choose medium, calm fish that accept soft acidic water, such as larger rasboras, pearl gouramis and botiid loaches. Aggressive cichlids and tiny rasboras are both wrong for it.",
+    "care": "More manageable than a bala shark but still a 20 cm shoaling fish that needs 1.8 m of length. Soft, acidic water, dim light and a quiet spot reduce the panicked jumping it is known for.",
+    "sexing": "Females are fuller-bodied and possibly a little duller.",
+    "look": {
+      "primary": "#C9CBC3",
+      "secondary": "#C8352A",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Cyclocheilichthys janthochir",
+        "url": "https://www.seriouslyfish.com/species/cyclocheilichthys-janthochir/"
+      },
+      {
+        "title": "FishBase: Cyclocheilichthys janthochir",
+        "url": "https://www.fishbase.se/summary/Cyclocheilichthys-janthochir.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Borneo redfin silver shark",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/borneo-red-fin-silver-shark"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "shark minnow",
+      "Luciosoma spilopleura"
+    ],
+    "varieties": [],
+    "covers": [
+      "apollo-shark"
+    ],
+    "kind": "fish",
+    "group": "danio-minnow",
+    "id": "apollo-shark",
+    "name": "Apollo shark",
+    "scientific": "Luciosoma setigerum",
+    "origin": "Rivers of the Mekong, Chao Phraya, Malay Peninsula, Sumatra, Java and Borneo",
+    "sizeCm": 23,
+    "bodyShape": "slender",
+    "minTankL": 860,
+    "minTankLengthCm": 240,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. Smaller groups end up with one fish dominating and wearing down the others.",
+    "levels": [
+      "top"
+    ],
+    "activity": 5,
+    "temperament": "semi-aggressive",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "frozen bloodworm",
+      "mysis",
+      "krill and chopped prawn",
+      "floating insect pellets",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 1.3,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "not-recommended",
+      "predator",
+      "jumper",
+      "high-oxygen",
+      "shrimp-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      8,
+      25
+    ],
+    "compatibility": "Mix with sturdy fish over 10 cm, for example bala sharks, larger barbs and botiid loaches. It hunts small fish, so danios, tetras and guppies are not safe.",
+    "care": "A surface predator that lunges and leaps, so it needs a very long tank with every lid gap closed. It copes badly with built-up waste; plan on big filters and frequent water changes.",
+    "sexing": "Mature females are deeper in the belly. No other difference is recorded.",
+    "look": {
+      "primary": "#A9AE9E",
+      "secondary": "#23211F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Luciosoma setigerum",
+        "url": "https://www.seriouslyfish.com/species/luciosoma-setigerum/"
+      },
+      {
+        "title": "FishBase: Luciosoma setigerum",
+        "url": "https://www.fishbase.se/summary/Luciosoma-setigerum.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Apollo shark",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/apollo-shark-"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "butterfly barb",
+      "green-barred danio",
+      "royal opsarius",
+      "Barilius pulchellus",
+      "Daniops macropterus"
+    ],
+    "varieties": [],
+    "covers": [
+      "mackerel-barb"
+    ],
+    "kind": "fish",
+    "group": "danio-minnow",
+    "id": "mackerel-barb",
+    "name": "Mackerel barb",
+    "scientific": "Opsarius pulchellus",
+    "origin": "Fast headwaters of the Chao Phraya and Mekong basins, Thailand, Laos, Cambodia and Vietnam",
+    "sizeCm": 12,
+    "bodyShape": "slender",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      20,
+      25
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. In twos and threes the subordinate fish is chased without rest.",
+    "levels": [
+      "mid",
+      "top"
+    ],
+    "activity": 5,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "frozen bloodworm",
+      "fruit flies and small crickets",
+      "daphnia",
+      "mysis",
+      "insect-based granules"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "high",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "jumper",
+      "high-oxygen",
+      "predator",
+      "shrimp-eater",
+      "wild-caught",
+      "cool-water"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      8,
+      20
+    ],
+    "compatibility": "Keep with robust stream fish such as filament barbs, larger Devario, Garra and Schistura loaches. It grabs food first and can swallow very small fish, so it is wrong for a quiet community.",
+    "care": "Current, oxygen and cool clean water decide success, with nitrate kept low by large water changes. It clears open tanks easily, so cover cable and pipe gaps too.",
+    "sexing": "Males have longer dorsal, anal and pectoral fins and a yellow-orange belly when breeding. Females are duller and heavier.",
+    "look": {
+      "primary": "#9DB0A0",
+      "secondary": "#2C4A46",
+      "pattern": "vertical-bars",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Opsarius pulchellus",
+        "url": "https://www.seriouslyfish.com/species/opsarius-pulchellus/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Mackerel barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/mackerel-barb"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Esomus danricus",
+      "Indian flying barb",
+      "Cyprinus danrica"
+    ],
+    "varieties": [],
+    "covers": [
+      "flying-barb"
+    ],
+    "kind": "fish",
+    "group": "danio-minnow",
+    "id": "flying-barb",
+    "name": "Flying barb",
+    "scientific": "Esomus danrica",
+    "origin": "Ponds, ditches and slow streams from Pakistan and India to Myanmar and Sri Lanka",
+    "sizeCm": 8,
+    "bodyShape": "slender",
+    "minTankL": 110,
+    "minTankLengthCm": 120,
+    "tempC": [
+      21,
+      26
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Reports of nipping mostly come from small groups.",
+    "levels": [
+      "top"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "floating insect granules",
+      "daphnia",
+      "mosquito larvae",
+      "brine shrimp",
+      "fine flake"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "jumper",
+      "fin-nipper",
+      "needs-cover",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      6,
+      10
+    ],
+    "compatibility": "Fits with danios, rosy barbs, medium rasboras and bottom fish. Slow or long-finned tank mates such as bettas and pearl gouramis may lose bits of fin.",
+    "care": "It earns the name: a tight lid and some floating plants are essential. Offer small live or frozen food often, and turn down thin or hollow-looking fish, since wasting is reported in this species.",
+    "sexing": "Males are slimmer and usually smaller than females.",
+    "look": {
+      "primary": "#B7AE8D",
+      "secondary": "#4C4636",
+      "pattern": "lateral-stripe",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Esomus danrica",
+        "url": "https://www.seriouslyfish.com/species/esomus-danrica/"
+      },
+      {
+        "title": "FishBase: Esomus danrica",
+        "url": "https://www.fishbase.se/summary/Esomus-danrica.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Flying barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/flying-barb"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Flying barb",
+        "url": "https://wetspottropicalfish.com/product/esomus-danricus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Puntius arulius",
+      "Puntius tambraparniei",
+      "Dawkinsia arulius",
+      "trade arulius",
+      "longfin barb"
+    ],
+    "varieties": [],
+    "covers": [
+      "arulius-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "arulius-barb",
+    "name": "Arulius barb",
+    "scientific": "Dawkinsia tambraparniei",
+    "origin": "Tambraparni River basin, Tamil Nadu, southern India",
+    "sizeCm": 14,
+    "bodyShape": "deep",
+    "minTankL": 300,
+    "minTankLengthCm": 150,
+    "tempC": [
+      20,
+      25
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more of both sexes. Males settle rank by parallel swimming and raised filaments, seldom with real damage.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets",
+      "spirulina flake",
+      "cucumber and spinach",
+      "bloodworm",
+      "mysis"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "high",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "high-oxygen",
+      "plant-eater",
+      "shrimp-eater",
+      "hybridises"
+    ],
+    "lifespanYears": [
+      6,
+      9
+    ],
+    "priceUsd": [
+      9,
+      18
+    ],
+    "compatibility": "Good company for denison barbs, giant danios, large rainbowfish and yoyo loaches. Very small fish and long-finned species do not suit it.",
+    "care": "Juveniles are dull in the shop and take a year or two to grow the long dorsal filaments and red-blue sheen. Give clean, oxygenated water and plant only Java fern or Anubias, as soft plants are eaten.",
+    "sexing": "Adult males have long filaments on the dorsal fin and bumps on the snout. Females are bigger, deeper and plainer.",
+    "look": {
+      "primary": "#B7A48B",
+      "secondary": "#2C2A35",
+      "pattern": "mottled",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Dawkinsia tambraparniei",
+        "url": "https://www.seriouslyfish.com/species/dawkinsia-tambraparniei/"
+      },
+      {
+        "title": "FishBase: Dawkinsia tambraparniei",
+        "url": "https://www.fishbase.se/summary/Dawkinsia-tambraparniei.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Arulius barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/arulius-barb"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Trade arulius barb",
+        "url": "https://wetspottropicalfish.com/product/dawkinsia-tambraparniei"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "blackspot barb",
+      "mahecola barb",
+      "Puntius filamentosus",
+      "Barbus filamentosus"
+    ],
+    "varieties": [],
+    "covers": [
+      "filament-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "filament-barb",
+    "name": "Filament barb",
+    "scientific": "Dawkinsia filamentosa",
+    "origin": "Rivers, reservoirs and coastal lowlands of southwest India",
+    "sizeCm": 14,
+    "bodyShape": "standard",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      20,
+      25
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Sparring stays between the males when there are enough of them.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "quality granules",
+      "flake with algae",
+      "bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "high-oxygen",
+      "plant-eater",
+      "shrimp-eater",
+      "hybridises"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      8,
+      15
+    ],
+    "compatibility": "A steady shoaling fish for tanks with denison barbs, larger rasboras, rainbowfish and botiid loaches. Do not add dwarf shrimp or fish under about 4 cm.",
+    "care": "The barred, red-finned juveniles turn into plain silver-green adults with a black tail spot, which surprises many buyers. Provide open swimming space, good oxygen and weekly water changes of 30 to 50 percent.",
+    "sexing": "Adult males have stronger colour, head bumps and dorsal filaments. Females are larger and deeper, and some also carry short filaments.",
+    "look": {
+      "primary": "#A6AE8A",
+      "secondary": "#1E1D1B",
+      "pattern": "spots",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Dawkinsia filamentosa",
+        "url": "https://www.seriouslyfish.com/species/dawkinsia-filamentosa/"
+      },
+      {
+        "title": "FishBase: Dawkinsia filamentosa",
+        "url": "https://www.fishbase.se/summary/Dawkinsia-filamentosa.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Filament barb",
+        "url": "https://wetspottropicalfish.com/product/dawkinsia-filamentosa"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Puntius assimilis",
+      "Puntius lepidus",
+      "mahecola barb",
+      "neon red filament barb"
+    ],
+    "varieties": [
+      "Red mascara barb",
+      "Super red mascara barb"
+    ],
+    "covers": [
+      "mascara-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "mascara-barb",
+    "name": "Mascara barb",
+    "scientific": "Dawkinsia assimilis",
+    "origin": "Netravati, Chalakudy and Kallada rivers, Karnataka and Kerala, India",
+    "sizeCm": 13,
+    "bodyShape": "standard",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      20,
+      25
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Ranking contests between males are frequent but rarely harmful.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "granules with carotenoids",
+      "flake",
+      "bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "high-oxygen",
+      "plant-eater",
+      "shrimp-eater",
+      "hybridises"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      15,
+      30
+    ],
+    "compatibility": "Suits a river community of denison barbs, larger danios, Garra and stream loaches. Keep it apart from filament and arulius barbs if you want pure young, as the genus interbreeds.",
+    "care": "Fish sold as super red are a colour form of this species and show best in cool, clean, well-oxygenated water. Wild populations are endangered, so ask for captive-bred stock.",
+    "sexing": "Males are brighter and grow bumps on the head in breeding condition. Females are larger and heavier.",
+    "look": {
+      "primary": "#B9A98E",
+      "secondary": "#C43C2E",
+      "pattern": "two-tone",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Dawkinsia assimilis",
+        "url": "https://www.seriouslyfish.com/species/dawkinsia-assimilis/"
+      },
+      {
+        "title": "FishBase: Dawkinsia assimilis",
+        "url": "https://www.fishbase.se/summary/Dawkinsia-assimilis.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "ember barb",
+      "banded barb",
+      "panda barb",
+      "Puntius fasciatus",
+      "Barbus fasciatus",
+      "Dravidia fasciata",
+      "Haludaria melanampyx"
+    ],
+    "varieties": [],
+    "covers": [
+      "melon-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "melon-barb",
+    "name": "Melon barb",
+    "scientific": "Haludaria fasciata",
+    "origin": "Western Ghats of southern India, from Goa to Kanyakumari",
+    "sizeCm": 7,
+    "bodyShape": "standard",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more of both sexes, with extra females to share male attention.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "granules with algae",
+      "flake",
+      "bloodworm",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "shrimp-eater",
+      "hybridises"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Lives well with cherry barbs, medium rasboras, tetras and small loaches. It rushes food, so slow or timid eaters such as Oreichthys and dwarf gouramis miss out.",
+    "care": "Colour depends on where the stock came from, ranging from orange through red to purple, so buy the whole group from one source. Shaded planting and soft to medium water keep males vivid.",
+    "sexing": "Males are smaller and deep red to purple with black or red in the dorsal fin. Females are larger and paler.",
+    "look": {
+      "primary": "#C4593A",
+      "secondary": "#1F1A1A",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Haludaria fasciata",
+        "url": "https://www.seriouslyfish.com/species/haludaria-fasciata/"
+      },
+      {
+        "title": "FishBase: Haludaria fasciata",
+        "url": "https://www.fishbase.se/summary/Haludaria-fasciata.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Panda barb",
+        "url": "https://wetspottropicalfish.com/product/haludaria-fasciata"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "indigo barb",
+      "Puntius setnai",
+      "Puntius narayani",
+      "Pethia narayani"
+    ],
+    "varieties": [],
+    "covers": [
+      "narayan-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "narayan-barb",
+    "name": "Narayan barb",
+    "scientific": "Pethia setnai",
+    "origin": "Clear streams of the Western Ghats in Goa and Karnataka, India",
+    "sizeCm": 6,
+    "bodyShape": "deep",
+    "minTankL": 90,
+    "minTankLengthCm": 90,
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      4,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. A mixed-sex shoal keeps males displaying to each other instead of chasing others.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "small granules",
+      "flake with algae",
+      "daphnia",
+      "bloodworm",
+      "brine shrimp"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "An easy companion for danios, melon barbs, tetras and hillstream-type loaches at moderate temperatures. Avoid large boisterous barbs that crowd it off food.",
+    "care": "Clean, moving water and a dark, planted setting bring out the indigo sheen on males. Wild stock is vulnerable, so choose bred fish where offered.",
+    "sexing": "Males are a bit smaller, slimmer and more intensely coloured.",
+    "look": {
+      "primary": "#8E8C9C",
+      "secondary": "#23222B",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia setnai",
+        "url": "https://www.seriouslyfish.com/species/pethia-setnai/"
+      },
+      {
+        "title": "FishBase: Pethia setnai",
+        "url": "https://www.fishbase.se/summary/Pethia-setnai.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "red lipstick barb",
+      "tulip barb",
+      "Puntius erythromycter"
+    ],
+    "varieties": [],
+    "covers": [
+      "lipstick-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "lipstick-barb",
+    "name": "Lipstick barb",
+    "scientific": "Pethia erythromycter",
+    "origin": "Upper Ayeyarwady basin around Myitkyina and Lake Indawgyi, northern Myanmar",
+    "sizeCm": 4,
+    "bodyShape": "standard",
+    "minTankL": 90,
+    "minTankLengthCm": 90,
+    "tempC": [
+      20,
+      24
+    ],
+    "ph": [
+      6.8,
+      7.5
+    ],
+    "gh": [
+      4,
+      12
+    ],
+    "minGroup": 10,
+    "groupNote": "Ten is a working minimum, with three or four females per male. In small groups males spar all day and wear each other down.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "micro granules",
+      "fine flake with algae",
+      "daphnia",
+      "mosquito larvae",
+      "brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "cool-water",
+      "fin-nipper",
+      "conspecific-aggression",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Goes with small sturdy fish such as pearl danios, odessa barbs and small stone loaches. Bettas, guppies and other trailing fins can be nipped.",
+    "care": "Plant heavily enough that rival males lose sight of each other. Keep it near neutral and below about 24 C with regular water changes, since it reacts badly to rising nitrate.",
+    "sexing": "Males have a red mouth and turn inky blue when courting. Females are plumper, slightly larger and plain.",
+    "look": {
+      "primary": "#7F7E80",
+      "secondary": "#C6322E",
+      "pattern": "two-tone",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia erythromycter",
+        "url": "https://www.seriouslyfish.com/species/pethia-erythromycter/"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Lipstick barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/lipstick-barb"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "two-spot barb",
+      "tic-tac-toe barb",
+      "Puntius ticto",
+      "Barbus ticto"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "ticto-barb",
+    "name": "Ticto barb",
+    "scientific": "Pethia ticto",
+    "origin": "Still and slow shallow waters of Pakistan, India, Nepal, Bangladesh and Sri Lanka",
+    "sizeCm": 7,
+    "bodyShape": "deep",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      18,
+      24
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more of mixed sex. Males flare at each other but rarely connect.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "easy",
+    "diet": "omnivore",
+    "foods": [
+      "flake with algae",
+      "granules",
+      "bloodworm",
+      "daphnia"
+    ],
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "cool-water",
+      "shrimp-eater"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "A natural fit for unheated or lightly heated tanks with rosy barbs, white clouds and danios. Warm-water fish such as rams and discus are a bad pairing.",
+    "care": "Fish labelled ticto are often odessa barbs; the real one is silvery with two dark spots and no red flank band. It tolerates water down to about 14 C but keeps better at 18 to 24 C.",
+    "sexing": "Males are slimmer with more red and spotting in the fins. Females are rounder.",
+    "look": {
+      "primary": "#B9B5A3",
+      "secondary": "#2A2723",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia ticto",
+        "url": "https://www.seriouslyfish.com/species/pethia-ticto/"
+      },
+      {
+        "title": "FishBase: Pethia ticto",
+        "url": "https://www.fishbase.se/summary/Pethia-ticto.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "two spot barb",
+      "Puntius cumingii",
+      "Barbus cumingii",
+      "Pethia reval (red-finned form)"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "cumings-barb",
+    "name": "Cuming's barb",
+    "scientific": "Pethia cumingii",
+    "origin": "Bentota and Gin river drainages, southwest Sri Lanka",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      5.8,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more keeps it confident and out in the open.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "fine granules with algae",
+      "crushed flake",
+      "daphnia",
+      "brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      3,
+      5
+    ],
+    "priceUsd": [
+      5,
+      10
+    ],
+    "compatibility": "Gentle enough for cherry barbs, small rasboras, ember tetras and otocinclus. Tiger barbs and other pushy fish will keep it from feeding.",
+    "care": "Shaded, planted tanks with a little current match its streams. The species is endangered at home in Sri Lanka, so farm-bred fish are the responsible choice.",
+    "sexing": "Males are slimmer and brighter, most of all when spawning. Females are fuller.",
+    "look": {
+      "primary": "#C2B187",
+      "secondary": "#E0B637",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia cumingii",
+        "url": "https://www.seriouslyfish.com/species/pethia-cumingii/"
+      },
+      {
+        "title": "FishBase: Pethia cumingii",
+        "url": "https://www.fishbase.se/summary/Pethia-cumingii.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "pygmy barb",
+      "spotted-sail barb",
+      "spottedsail barb",
+      "Puntius phutunio",
+      "Barbus phutunio"
+    ],
+    "varieties": [],
+    "covers": [
+      "dwarf-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "dwarf-barb",
+    "name": "Dwarf barb",
+    "scientific": "Pethia phutunio",
+    "origin": "Lower Ganges and Brahmaputra basins, India and Bangladesh",
+    "sizeCm": 3.5,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      21,
+      25
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten or more. Alone or in threes it stays hidden.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "baby brine shrimp",
+      "microworm",
+      "fine granules"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "slow-eater"
+    ],
+    "lifespanYears": [
+      3,
+      4
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Best alone or with other miniature fish such as chili rasboras, small danios and little Lepidocephalichthys loaches. Adult cherry and amano shrimp are fine, though newborn shrimp may be picked off.",
+    "care": "Feed small live or frozen foods most days, because dried food alone leaves it thin and colourless. Thick planting matters more than tank volume for getting it to show itself.",
+    "sexing": "Males are slimmer with reddish lower fins. Those fins are yellow in females.",
+    "look": {
+      "primary": "#B79B7C",
+      "secondary": "#2B2522",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia phutunio",
+        "url": "https://www.seriouslyfish.com/species/pethia-phutunio/"
+      },
+      {
+        "title": "FishBase: Pethia phutunio",
+        "url": "https://www.fishbase.se/summary/Pethia-phutunio.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "golden dwarf barb",
+      "gold clown barb",
+      "Puntius gelius",
+      "Barbus gelius",
+      "Pethia aurea",
+      "Pethia canius"
+    ],
+    "varieties": [],
+    "covers": [
+      "dwarf-golden-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "dwarf-golden-barb",
+    "name": "Dwarf golden barb",
+    "scientific": "Pethia gelius",
+    "origin": "Slow waters of the Ganges and Brahmaputra drainages, India, Nepal and Bangladesh",
+    "sizeCm": 4,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      18,
+      23
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten at least. The shoal gives it the nerve to leave the plants.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "cyclops",
+      "baby brine shrimp",
+      "micro granules"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "cool-water",
+      "needs-cover",
+      "slow-eater"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      4,
+      7
+    ],
+    "compatibility": "Keep in a quiet cool tank with white clouds, small danios or on its own, plus adult dwarf shrimp. Large, fast or warm-water fish are unsuitable.",
+    "care": "It does best at 18 to 23 C with barely any current; do not heat it past 24 C. Several near-identical species are sold under this name and all want the same care.",
+    "sexing": "Females are rounder, often a bit larger, and paler than males.",
+    "look": {
+      "primary": "#D8B35A",
+      "secondary": "#3A2C20",
+      "pattern": "marbled",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia gelius",
+        "url": "https://www.seriouslyfish.com/species/pethia-gelius/"
+      },
+      {
+        "title": "FishBase: Pethia gelius",
+        "url": "https://www.fishbase.se/summary/Pethia-gelius.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Dwarf golden barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/dwarf-golden-barb"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Gold clown barb",
+        "url": "https://wetspottropicalfish.com/product/pethia-gelius"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "high-fin barb",
+      "neon highfin barb",
+      "Oreichthys sp. high fin",
+      "draped fin barb"
+    ],
+    "varieties": [],
+    "covers": [
+      "draped-fin-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "draped-fin-barb",
+    "name": "Drape fin barb",
+    "scientific": "Oreichthys crenuchoides",
+    "origin": "Tributaries of the Brahmaputra in West Bengal, India",
+    "sizeCm": 4.5,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more with several females. Subordinate males need numbers and cover to avoid being picked on.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "baby brine shrimp",
+      "small bloodworm",
+      "fine soft granules"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "long-fins",
+      "needs-cover",
+      "slow-eater",
+      "fine-sand",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      4
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Use tiny quiet companions: chili rasboras, lambchop rasboras, pygmy corydoras or otocinclus. Tiger barbs and other nippers shred the tall dorsal fin.",
+    "care": "A hesitant feeder that loses out in busy tanks, so target small live or frozen food daily. Fine sand suits it, because it feels for food with bristles under the jaw.",
+    "sexing": "Males carry an oversized flag-like dorsal fin and stronger colour. Females have a normal fin and a rounder belly.",
+    "look": {
+      "primary": "#C9A26A",
+      "secondary": "#2A2320",
+      "pattern": "spots",
+      "fins": "long"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Oreichthys crenuchoides",
+        "url": "https://www.seriouslyfish.com/species/oreichthys-crenuchoides/"
+      },
+      {
+        "title": "FishBase: Oreichthys crenuchoides",
+        "url": "https://www.fishbase.se/summary/Oreichthys-crenuchoides.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Drape fin barb",
+        "url": "https://wetspottropicalfish.com/product/oreichthys-crenuchoides"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Cyprinus cosuatis"
+    ],
+    "varieties": [],
+    "covers": [
+      "kosuati-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "kosuati-barb",
+    "name": "Kosuati barb",
+    "scientific": "Oreichthys cosuatis",
+    "origin": "Ditches, ponds and streams of the Ganges and Brahmaputra basins, India, Nepal and Bangladesh",
+    "sizeCm": 5,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      4,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Kept singly or in a cramped tank it withdraws and weaker fish are harried.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "baby brine shrimp",
+      "cyclops",
+      "fine granules"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "slow-eater",
+      "fine-sand",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      3,
+      4
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Pairs with peaceful miniatures such as Boraras rasboras, honey gouramis, Badis and pygmy corydoras. Anything pushy at feeding time starves it.",
+    "care": "True cosuatis is rare in shops, and many fish under the name are related undescribed species or drape fin barbs. Some reports say it struggles above about 25 C without extra aeration. Offer leaf litter, floating plants, soft substrate and daily small live or frozen foods.",
+    "sexing": "Males are slightly larger with a taller dorsal fin and red pelvic fins. Females are rounder.",
+    "look": {
+      "primary": "#C6B184",
+      "secondary": "#2D2824",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Oreichthys cosuatis",
+        "url": "https://www.seriouslyfish.com/species/oreichthys-cosuatis/"
+      },
+      {
+        "title": "FishBase: Oreichthys cosuatis",
+        "url": "https://www.fishbase.se/summary/24052"
+      },
+      {
+        "title": "BdFISH: Kosuati barb, Oreichthys cosuatis",
+        "url": "https://en.bdfish.org/?p=3074"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "false eight-banded barb",
+      "Eirmotus insignis",
+      "eight-banded barb"
+    ],
+    "varieties": [],
+    "covers": [
+      "eight-banded-false-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "eight-banded-false-barb",
+    "name": "Eight-banded false barb",
+    "scientific": "Eirmotus octozona",
+    "origin": "Sluggish forest waters of southern Peninsular Malaysia and possibly Thailand",
+    "sizeCm": 4,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      23,
+      26
+    ],
+    "ph": [
+      5,
+      6.5
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten or more. A tight group under cover is what gets it eating.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "cyclops",
+      "baby brine shrimp",
+      "mosquito larvae"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      7,
+      15
+    ],
+    "compatibility": "Needs a species tank or very mild company such as chili rasboras and lambchop rasboras. It is easily starved out by ordinary community fish.",
+    "care": "For keepers with soft acidic water and a mature, dim, leaf-littered tank; it does badly in hard alkaline water. New imports are often thin, so quarantine them and start with live food.",
+    "sexing": "Males are slimmer and show pale red in the fins when settled. Females are fuller.",
+    "look": {
+      "primary": "#B59E7E",
+      "secondary": "#2E2823",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Eirmotus octozona",
+        "url": "https://www.seriouslyfish.com/species/eirmotus-octozona/"
+      },
+      {
+        "title": "FishBase: Eirmotus octozona",
+        "url": "https://www.fishbase.se/summary/Eirmotus-octozona.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Eight banded false barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/eight-banded-false-barb"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "fiveband barb",
+      "pentazona barb",
+      "Puntius pentazona",
+      "Barbus pentazona",
+      "Systomus pentazona"
+    ],
+    "varieties": [],
+    "covers": [
+      "five-banded-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "five-banded-barb",
+    "name": "Five-banded barb",
+    "scientific": "Desmopuntius pentazona",
+    "origin": "Slow blackwater streams of northwest Borneo",
+    "sizeCm": 5.5,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten or more. It loses its colour and hides when kept as a pair or trio.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "brine shrimp",
+      "small bloodworm",
+      "micro granules"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      4,
+      8
+    ],
+    "compatibility": "Calm enough for harlequin rasboras, kuhli loaches, chocolate gouramis and small tetras. Though striped like a tiger barb it is shy, and real tiger barbs overwhelm it.",
+    "care": "Soft, slightly acidic water, floating plants and tannins make the bands glow orange-brown. Most fish sold under this name are the near-identical six-banded barb, which wants the same tank.",
+    "sexing": "Males are slimmer, a little smaller and more strongly coloured.",
+    "look": {
+      "primary": "#C98A54",
+      "secondary": "#26211F",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Desmopuntius pentazona",
+        "url": "https://www.seriouslyfish.com/species/desmopuntius-pentazona/"
+      },
+      {
+        "title": "FishBase: Desmopuntius pentazona",
+        "url": "https://www.fishbase.se/summary/Desmopuntius-pentazona.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Five banded barb",
+        "url": "https://wetspottropicalfish.com/product/desmopuntius-pentazona"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "pentazona barb (trade)",
+      "six-banded tiger barb",
+      "Puntius hexazona",
+      "Barbus hexazona",
+      "Systomus hexazona"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "six-banded-barb",
+    "notWith": ["tiger-barb"],
+    "name": "Six-banded barb",
+    "scientific": "Desmopuntius hexazona",
+    "origin": "Peat swamp streams of the Malay Peninsula, Sumatra, Singapore and southern Borneo",
+    "sizeCm": 5.5,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Numbers bring it forward; small groups sulk at the back.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "small bloodworm",
+      "brine shrimp",
+      "soft micro pellets"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      5,
+      8
+    ],
+    "compatibility": "A peaceful barb for blackwater setups with rasboras, sparkling gouramis and kuhli loaches. Leave out fast feeders like danios and tiger barbs.",
+    "care": "The usual pentazona barb of the trade. Tell it from the true five-banded barb by the missing dark spot at the back of the dorsal fin base, and give both dim, soft, tea-coloured water.",
+    "sexing": "Females are deeper and a little larger. Males are slimmer with warmer orange tones.",
+    "look": {
+      "primary": "#C77F4B",
+      "secondary": "#231F1E",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Desmopuntius hexazona",
+        "url": "https://www.seriouslyfish.com/species/desmopuntius-hexazona/"
+      },
+      {
+        "title": "FishBase: Desmopuntius hexazona",
+        "url": "https://www.fishbase.se/summary/Desmopuntius-hexazona.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "rhombo barb",
+      "rhomboid barb",
+      "Puntius rhomboocellatus",
+      "Barbus rhomboocellatus",
+      "Barbus kahajani"
+    ],
+    "varieties": [],
+    "covers": [
+      "snakeskin-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "snakeskin-barb",
+    "name": "Snakeskin barb",
+    "scientific": "Desmopuntius rhomboocellatus",
+    "origin": "Peat swamps and blackwater streams of southern Kalimantan, Borneo",
+    "sizeCm": 5.5,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Males show their diamond pattern best in front of rivals.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "brine shrimp",
+      "small bloodworm",
+      "quality micro granules"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      8,
+      12
+    ],
+    "compatibility": "Combine with espei rasboras, pearl gouramis, kuhli loaches and other soft-water fish. Rough barbs and cichlids stop it feeding.",
+    "care": "The hollow diamond bands darken in soft, tannin-stained water with low light and look faded in hard bright tanks. Rotate in live or frozen food several times a week.",
+    "sexing": "Males are slimmer and redder. Females are thicker-bodied and paler.",
+    "look": {
+      "primary": "#C58A5E",
+      "secondary": "#2B211D",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Desmopuntius rhomboocellatus",
+        "url": "https://www.seriouslyfish.com/species/desmopuntius-rhomboocellatus/"
+      },
+      {
+        "title": "FishBase: Desmopuntius rhomboocellatus",
+        "url": "https://www.fishbase.se/summary/Desmopuntius-rhomboocellatus.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Rhombo or snakeskin barb",
+        "url": "https://wetspottropicalfish.com/product/desmopuntius-rhomboocellatus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Foersch's fire barb",
+      "giant sixbanded barb",
+      "Puntius foerschi",
+      "Barbus foerschi",
+      "Systomus foerschi"
+    ],
+    "varieties": [],
+    "covers": [
+      "boomerang-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "boomerang-barb",
+    "name": "Boomerang barb",
+    "scientific": "Desmopuntius foerschi",
+    "origin": "Blackwater streams of Central and East Kalimantan, Borneo",
+    "sizeCm": 6,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      4.8,
+      6.8
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. They bicker among themselves, which stays harmless in a larger shoal.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "micro pellets",
+      "daphnia",
+      "brine shrimp",
+      "mysis",
+      "flake with plant content"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "caution",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      10,
+      20
+    ],
+    "compatibility": "Suits a soft-water group of small Desmopuntius barbs, rasboras and sparkling gouramis. Fast danios and long-finned fish are both poor choices.",
+    "care": "It fares badly in hard water and tends to come down with velvet or white spot when conditions slip. Set up a mature tank with peat or leaf tannins before buying.",
+    "sexing": "Males are smaller, slimmer and more orange. Females are fuller.",
+    "look": {
+      "primary": "#C9793F",
+      "secondary": "#241E1C",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Desmopuntius foerschi",
+        "url": "https://www.seriouslyfish.com/species/desmopuntius-foerschi/"
+      },
+      {
+        "title": "FishBase: Desmopuntius foerschi",
+        "url": "https://www.fishbase.se/summary/Desmopuntius-foerschi.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Boomerang barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/boomerang-barb"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Puntius lineatus",
+      "Barbus lineatus"
+    ],
+    "varieties": [],
+    "covers": [
+      "lined-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "lined-barb",
+    "notWith": ["tiger-barb"],
+    "name": "Lined barb",
+    "scientific": "Striuntius lineatus",
+    "origin": "Peat swamps and blackwater streams of southern Peninsular Malaysia, Sumatra and Borneo",
+    "sizeCm": 6,
+    "bodyShape": "standard",
+    "minTankL": 75,
+    "minTankLengthCm": 80,
+    "tempC": [
+      21,
+      25
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, ideally of both sexes. It schools loosely and is nervous in small numbers.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "not-in-aquaria",
+    "diet": "omnivore",
+    "foods": [
+      "micro granules with algae",
+      "daphnia",
+      "bloodworm",
+      "brine shrimp"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Goes with harlequin rasboras, kuhli loaches, small gouramis and other quiet soft-water fish. Avoid tiger barbs and large danios.",
+    "care": "Check what you are buying: the bigger striped barb is also sold as lined barb and needs a 120 cm tank. Dark substrate, wood and dim light sharpen the pencil-like stripes.",
+    "sexing": "Males are slimmer and slightly smaller with crisper stripes.",
+    "look": {
+      "primary": "#C3A56F",
+      "secondary": "#2A2521",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Striuntius lineatus",
+        "url": "https://www.seriouslyfish.com/species/striuntius-lineatus/"
+      },
+      {
+        "title": "FishBase: Striuntius lineatus",
+        "url": "https://www.fishbase.se/summary/Striuntius-lineatus.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Lined barb (listed as Desmopuntius johorensis)",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/lined-barb"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "aliases": [
+      "Johor barb",
+      "lined barb (UK trade)",
+      "Puntius johorensis",
+      "Puntius eugrammus",
+      "Barbus eugrammus"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "striped-barb",
+    "name": "Striped barb",
+    "scientific": "Desmopuntius johorensis",
+    "origin": "Blackwater streams and ditches of southern Thailand, Malaysia, Singapore, Sumatra and Borneo",
+    "sizeCm": 11,
+    "bodyShape": "standard",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      22,
+      25
+    ],
+    "ph": [
+      5,
+      6.8
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten. Small groups are shy and show little colour.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "spirulina flake",
+      "micropellets",
+      "daphnia",
+      "mosquito larvae",
+      "bloodworm"
+    ],
+    "wasteFactor": 1,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "no",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "shrimp-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      7
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "Works with larger rasboras, pearl gouramis and kuhli loaches that share soft acidic water. Too big to trust with dwarf shrimp or tiny rasboras.",
+    "care": "Young fish wear four bars and change to long stripes as they pass about 3 to 4 cm, so shop fish may look like another species. Plan for an 11 cm adult and keep the water soft.",
+    "sexing": "Males are slimmer, a little smaller and more vivid.",
+    "look": {
+      "primary": "#C09A63",
+      "secondary": "#29231F",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Desmopuntius johorensis",
+        "url": "https://www.seriouslyfish.com/species/desmopuntius-johorensis/"
+      },
+      {
+        "title": "FishBase: Desmopuntius johorensis",
+        "url": "https://www.fishbase.se/summary/Desmopuntius-johorensis.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Lined barb (listed as Desmopuntius johorensis)",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/lined-barb"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "clown barb",
+      "big spot barb",
+      "Puntius dunckeri",
+      "Barbus dunckeri",
+      "Barbodes everetti (misapplied)"
+    ],
+    "varieties": [],
+    "covers": [
+      "bigspot-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "bigspot-barb",
+    "name": "Bigspot barb",
+    "scientific": "Barbodes dunckeri",
+    "origin": "Clear streams and acidic swamps of Peninsular Malaysia; trade fish are mostly farmed",
+    "sizeCm": 13,
+    "bodyShape": "standard",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      23,
+      27
+    ],
+    "ph": [
+      6,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more. Rank disputes stay inside the group when there are enough fish.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "granules",
+      "flake",
+      "bloodworm",
+      "daphnia",
+      "blanched greens"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "high-oxygen",
+      "shrimp-eater",
+      "plant-eater"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      7,
+      12
+    ],
+    "compatibility": "House it with fish of similar size such as larger rasboras, Devario, gouramis over 8 cm and botiid loaches. It is lively at meals and will swallow shrimp and fry.",
+    "care": "Sold as clown barb at 4 cm, it reaches about 13 cm, so a 120 cm tank is the realistic minimum. Keep up weekly water changes, since it does poorly with built-up waste.",
+    "sexing": "Males are brighter and grow bumps on the head. Females are larger and deeper.",
+    "look": {
+      "primary": "#C98F5A",
+      "secondary": "#2A3148",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Barbodes dunckeri",
+        "url": "https://www.seriouslyfish.com/species/barbodes-dunckeri/"
+      },
+      {
+        "title": "FishBase: Barbodes dunckeri",
+        "url": "https://www.fishbase.se/summary/Barbodes-dunckeri.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Clown barb",
+        "url": "https://wetspottropicalfish.com/product/barbodes-dunckeri"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "clown barb",
+      "Kuching spanner barb (trade)",
+      "Puntius everetti",
+      "Barbus everetti"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "everetts-barb",
+    "name": "Everett's barb",
+    "scientific": "Barbodes everetti",
+    "origin": "Forest streams of Sarawak and West Kalimantan, Borneo",
+    "sizeCm": 13,
+    "bodyShape": "standard",
+    "minTankL": 240,
+    "minTankLengthCm": 120,
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "minGroup": 6,
+    "groupNote": "Six or more, bought together so they grow up with a settled order.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "advanced",
+    "diet": "omnivore",
+    "foods": [
+      "granules and flake",
+      "bloodworm",
+      "brine shrimp",
+      "daphnia",
+      "blanched spinach"
+    ],
+    "wasteFactor": 1.1,
+    "flow": "moderate",
+    "plantSafe": "caution",
+    "shrimpSafe": "no",
+    "flags": [
+      "high-oxygen",
+      "shrimp-eater",
+      "plant-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      5,
+      8
+    ],
+    "priceUsd": [
+      8,
+      12
+    ],
+    "compatibility": "Fine with other 8 to 15 cm river fish, including filament barbs, larger rasboras and loaches. Not for tanks with dwarf shrimp or nano fish.",
+    "care": "The true clown barb of older books, but most shop clown barbs are the more colourful bigspot barb. It likes warm, clean, moving water and shaded edges.",
+    "sexing": "Females are larger and plainer. Males colour up and develop head bumps when ready to spawn.",
+    "look": {
+      "primary": "#B88C62",
+      "secondary": "#2C3042",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Barbodes everetti",
+        "url": "https://www.seriouslyfish.com/species/barbodes-everetti/"
+      },
+      {
+        "title": "FishBase: Barbodes everetti",
+        "url": "https://www.fishbase.se/summary/Barbodes-everetti.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Barbodes everetti",
+        "url": "https://wetspottropicalfish.com/product/barbodes-everetti"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Barbodes lateristriga",
+      "T-barb",
+      "Puntius lateristriga",
+      "Barbus lateristriga"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "spanner-barb",
+    "name": "Spanner barb",
+    "scientific": "Striuntius lateristriga",
+    "origin": "Clear rocky hill streams of the Malay Peninsula, Sumatra and Java",
+    "sizeCm": 16,
+    "bodyShape": "deep",
+    "minTankL": 300,
+    "minTankLengthCm": 150,
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "minGroup": 6,
+    "groupNote": "Start with six or more young fish. Adult males become more solitary and need room to keep apart.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 4,
+    "temperament": "semi-aggressive",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "sinking pellets with vegetable content",
+      "bloodworm",
+      "brine shrimp",
+      "courgette",
+      "peas"
+    ],
+    "wasteFactor": 1.2,
+    "flow": "moderate",
+    "plantSafe": "no",
+    "shrimpSafe": "no",
+    "flags": [
+      "high-oxygen",
+      "plant-eater",
+      "shrimp-eater",
+      "conspecific-aggression"
+    ],
+    "lifespanYears": [
+      6,
+      10
+    ],
+    "priceUsd": [
+      6,
+      15
+    ],
+    "compatibility": "Needs tough company such as larger danios, big barbs, Garra and botiid loaches. Its feeding rushes intimidate shy fish, and small tetras are at risk from adults.",
+    "care": "Easy to feed and hardy but large and boisterous, so give at least 1.5 m of length. Use Java fern or Anubias on wood, because soft plants are eaten.",
+    "sexing": "Males are more strongly marked with bumps on the head. Females are larger and heavier.",
+    "look": {
+      "primary": "#C7B07A",
+      "secondary": "#23262C",
+      "pattern": "lateral-stripe",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Striuntius lateristriga",
+        "url": "https://www.seriouslyfish.com/species/barbodes-lateristriga/"
+      },
+      {
+        "title": "FishBase: Striuntius lateristriga",
+        "url": "https://www.fishbase.se/summary/Barbodes-lateristriga.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "African banded barb",
+      "blue-barred barb",
+      "blue banded barb",
+      "Angola barb",
+      "fire barb (trade)",
+      "Barbus barilioides",
+      "Barbus fasciolatus"
+    ],
+    "varieties": [],
+    "covers": [
+      "barilioides-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "barilioides-barb",
+    "name": "Barilioides barb",
+    "scientific": "Enteromius fasciolatus",
+    "origin": "Vegetated floodplains and streams from Angola to Zambia, Zimbabwe and the southern Congo basin",
+    "sizeCm": 6.5,
+    "bodyShape": "slender",
+    "minTankL": 90,
+    "minTankLengthCm": 90,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      5.5,
+      6.8
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight to ten or more. Males form a pecking order and weaker ones need plants to slip behind.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 3,
+    "temperament": "peaceful",
+    "difficulty": "moderate",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "micro pellets",
+      "fine flake",
+      "daphnia",
+      "cyclops",
+      "small bloodworm"
+    ],
+    "wasteFactor": 0.9,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "needs-cover",
+      "blackwater"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      10,
+      15
+    ],
+    "compatibility": "Mixes with kribensis, small African tetras, corydoras and kuhli loaches in a quiet tank. Loud barbs and large cichlids drive it into the plants for good.",
+    "care": "Colour is the reward for soft, tannin-stained water and low light; in a bright hard-water tank it looks plain grey-brown. Feed small live or frozen food in the early evening when it is most active.",
+    "sexing": "Males are redder with sharper blue-black bars. Females are a little larger and rounder.",
+    "look": {
+      "primary": "#C0734A",
+      "secondary": "#2B3350",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Enteromius fasciolatus",
+        "url": "https://www.seriouslyfish.com/species/enteromius-fasciolatus/"
+      },
+      {
+        "title": "FishBase: Enteromius fasciolatus",
+        "url": "https://www.fishbase.se/summary/Enteromius-fasciolatus.html"
+      },
+      {
+        "title": "Fishkeeper (Maidenhead Aquatics): Barilioides barb",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/barilioides-barb-"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Enteromius fasciolatus",
+        "url": "https://wetspottropicalfish.com/product/enteromius-fasciolatus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "butterfly barb",
+      "Barbus hulstaerti"
+    ],
+    "varieties": [],
+    "covers": [
+      "african-butterfly-barb"
+    ],
+    "kind": "fish",
+    "group": "barb",
+    "id": "african-butterfly-barb",
+    "name": "African butterfly barb",
+    "scientific": "Enteromius hulstaerti",
+    "origin": "Forest streams of the central Congo basin, Democratic Republic of the Congo",
+    "sizeCm": 3.5,
+    "bodyShape": "standard",
+    "minTankL": 45,
+    "minTankLengthCm": 45,
+    "tempC": [
+      20,
+      24
+    ],
+    "ph": [
+      5,
+      6.5
+    ],
+    "gh": [
+      1,
+      5
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. Isolated fish withdraw, and males need rivals to colour up.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "baby brine shrimp",
+      "microworm",
+      "fine granules"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      15,
+      25
+    ],
+    "compatibility": "Give it a species tank or gentle miniatures such as jae barbs, chili rasboras and otocinclus. Normal community fish frighten it away from food.",
+    "care": "Very soft acidic water, dim light and temperatures no higher than 24 C are the key points. Nearly all fish are wild-caught, so quarantine and begin with live food.",
+    "sexing": "Males have yellow fins edged in black. Females are drabber without the yellow.",
+    "look": {
+      "primary": "#B39A5C",
+      "secondary": "#1E1B19",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Enteromius hulstaerti",
+        "url": "https://www.seriouslyfish.com/species/enteromius-hulstaerti/"
+      },
+      {
+        "title": "FishBase: Enteromius hulstaerti",
+        "url": "https://www.fishbase.se/summary/Enteromius-hulstaerti.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Butterfly barb",
+        "url": "https://wetspottropicalfish.com/product/enteromius-hulstaerti"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "charcoal barb",
+      "Barbus jae"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "jae-barb",
+    "name": "Jae barb",
+    "scientific": "Enteromius jae",
+    "origin": "Shaded rainforest streams from Cameroon to Gabon and the Congo",
+    "sizeCm": 4,
+    "bodyShape": "standard",
+    "minTankL": 54,
+    "minTankLengthCm": 60,
+    "tempC": [
+      20,
+      24
+    ],
+    "ph": [
+      5,
+      6.5
+    ],
+    "gh": [
+      1,
+      5
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more, all from the same locality so forms are not crossed.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "advanced",
+    "diet": "carnivore",
+    "foods": [
+      "daphnia",
+      "brine shrimp nauplii",
+      "grindal worm",
+      "micro granules"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "blackwater",
+      "needs-cover",
+      "slow-eater",
+      "wild-caught",
+      "hybridises"
+    ],
+    "lifespanYears": [
+      2,
+      4
+    ],
+    "priceUsd": [
+      15,
+      25
+    ],
+    "compatibility": "Suits a quiet West African tank with butterfly barbs, small lampeyes and dwarf African tetras. It cannot compete with ordinary barbs or danios.",
+    "care": "A specialist nano fish: keep it cool, soft, acidic and dim, with frequent small live foods. Males from some rivers turn solid blood red when breeding.",
+    "sexing": "Males are red to orange with dark fins. Females are brownish and rounder.",
+    "look": {
+      "primary": "#B5472F",
+      "secondary": "#2A2422",
+      "pattern": "vertical-bars",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Enteromius jae",
+        "url": "https://www.seriouslyfish.com/species/enteromius-jae/"
+      },
+      {
+        "title": "FishBase: Enteromius jae",
+        "url": "https://www.fishbase.se/summary/Enteromius-jae.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Jae barb",
+        "url": "https://wetspottropicalfish.com/product/enteromius-jae"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "aliases": [
+      "Barbus callipterus"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "clipper-barb",
+    "name": "Clipper barb",
+    "scientific": "Enteromius callipterus",
+    "origin": "Coastal rivers of West Africa from Ivory Coast to Cameroon, plus the Chad and Benue basins",
+    "sizeCm": 8,
+    "bodyShape": "standard",
+    "minTankL": 110,
+    "minTankLengthCm": 90,
+    "tempC": [
+      21,
+      25
+    ],
+    "ph": [
+      6.2,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "minGroup": 8,
+    "groupNote": "Eight or more. It shoals actively and looks its best in a crowd.",
+    "levels": [
+      "mid"
+    ],
+    "activity": 4,
+    "temperament": "peaceful",
+    "difficulty": "easy",
+    "breeding": "moderate",
+    "diet": "omnivore",
+    "foods": [
+      "flake",
+      "small granules",
+      "daphnia",
+      "bloodworm"
+    ],
+    "wasteFactor": 1,
+    "flow": "moderate",
+    "plantSafe": "yes",
+    "shrimpSafe": "caution",
+    "flags": [
+      "shrimp-eater",
+      "wild-caught"
+    ],
+    "lifespanYears": [
+      4,
+      6
+    ],
+    "priceUsd": [
+      6,
+      12
+    ],
+    "compatibility": "A sensible shoal for West African tanks with Congo tetras, kribensis and Synodontis. Skip dwarf shrimp and very small shy fish.",
+    "care": "Published care data are thin, so water values here follow related West African barbs. Give open swimming room, moderate temperatures and a mixed diet.",
+    "sexing": "Females are probably deeper when ripe. No clear colour difference is recorded.",
+    "look": {
+      "primary": "#B7A67C",
+      "secondary": "#1F1D1B",
+      "pattern": "spots",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "FishBase: Enteromius callipterus",
+        "url": "https://www.fishbase.se/summary/Enteromius-callipterus.html"
+      },
+      {
+        "title": "Wikipedia: Clipper barb",
+        "url": "https://en.wikipedia.org/wiki/Clipper_barb"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "aliases": [
+      "dwarf ember barb",
+      "amber barb"
+    ],
+    "varieties": [],
+    "covers": [],
+    "kind": "fish",
+    "group": "barb",
+    "id": "dwarf-amber-barb",
+    "notWith": ["betta", "honey-gourami"],
+    "name": "Dwarf amber barb",
+    "scientific": "Barboides gracilis",
+    "origin": "Slow coastal streams from Benin and Nigeria to Cameroon and Equatorial Guinea",
+    "sizeCm": 2,
+    "bodyShape": "slender",
+    "minTankL": 30,
+    "minTankLengthCm": 45,
+    "tempC": [
+      22,
+      26
+    ],
+    "ph": [
+      6,
+      7
+    ],
+    "gh": [
+      1,
+      6
+    ],
+    "minGroup": 20,
+    "groupNote": "Twenty or more. One of the smallest barbs, it only relaxes in a crowd.",
+    "levels": [
+      "mid",
+      "bottom"
+    ],
+    "activity": 2,
+    "temperament": "peaceful",
+    "difficulty": "advanced",
+    "breeding": "moderate",
+    "diet": "carnivore",
+    "foods": [
+      "baby brine shrimp",
+      "small daphnia",
+      "microworm",
+      "powdered dry food"
+    ],
+    "wasteFactor": 0.8,
+    "flow": "low",
+    "plantSafe": "yes",
+    "shrimpSafe": "yes",
+    "flags": [
+      "needs-cover",
+      "slow-eater"
+    ],
+    "lifespanYears": [
+      1,
+      3
+    ],
+    "priceUsd": [
+      10,
+      15
+    ],
+    "compatibility": "Best in its own planted nano tank, with adult dwarf shrimp or small snails at most. Even a honey gourami or betta could eat it.",
+    "care": "At 2 cm it refuses much dried food at first, so have baby brine shrimp ready before it arrives. Small tanks swing quickly; keep up small, regular water changes.",
+    "sexing": "Males are slimmer and slightly more amber. Females are rounder.",
+    "look": {
+      "primary": "#D08A3C",
+      "secondary": "#3A2A20",
+      "pattern": "translucent",
+      "fins": "short"
+    },
+    "sources": [
+      {
+        "title": "Seriously Fish: Barboides gracilis",
+        "url": "https://www.seriouslyfish.com/species/barboides-gracilis/"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: listing with the price of Barboides gracilis",
+        "url": "https://wetspottropicalfish.com/product/puntius-titteya"
+      }
+    ],
+    "confidence": "medium"
+  }
+]

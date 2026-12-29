@@ -1,0 +1,5959 @@
+[
+ {
+  "id": "clown-loach",
+  "name": "Clown Loach",
+  "scientific": "Chromobotia macracanthus",
+  "aliases": [
+   "Botia macracantha",
+   "Botia macracanthus",
+   "Tiger botia",
+   "Clown botia"
+  ],
+  "varieties": [
+   "Sumatran form (all-orange pelvic fins)",
+   "Borneo form (orange and black pelvic fins)"
+  ],
+  "covers": [
+   "clown-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Sumatra and Borneo (Indonesia), in large rivers and the floodplains they spill into",
+  "sizeCm": 28,
+  "bodyShape": "stocky",
+  "minTankL": 650,
+  "minTankLengthCm": 180,
+  "tempC": [
+   25,
+   30
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six is the floor and ten is better. They form a pecking order led by the largest female, and a lone fish becomes withdrawn or bad tempered.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "chopped prawn",
+   "small snails",
+   "blanched courgette or cucumber"
+  ],
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "not-recommended",
+   "scaleless",
+   "medication-sensitive",
+   "snail-eater",
+   "shrimp-eater",
+   "plant-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "nocturnal",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   15,
+   30
+  ],
+  "priceUsd": [
+   15,
+   60
+  ],
+  "compatibility": "Suits big, active, peaceful fish that like 26 C or warmer, such as silver sharks, tinfoil barbs and larger rasboras. Bettas, guppies and other slow long-finned fish risk nipped fins, and snails and shrimp get eaten. Do not mix with Malawi cichlids.",
+  "care": "Shop fish are 4 to 6 cm, but adults reach 20 to 30 cm and can outlive a family dog, so plan a 180 x 60 cm tank for the group from the start. They catch white spot easily when chilled or moved; add them only to a mature tank and use reduced doses of medication.",
+  "sexing": "Mature females are larger and noticeably deeper bodied. Tail shape has been suggested as a clue but is not proven.",
+  "look": {
+   "primary": "#e8923a",
+   "secondary": "#1c1a1a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Chromobotia macracanthus",
+    "url": "https://www.seriouslyfish.com/species/chromobotia-macracanthus/"
+   },
+   {
+    "title": "Loaches Online: Clown Loach",
+    "url": "https://www.loaches.com/species-index/clown-loach-chromobotia-macracanthus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Clown Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/clown-loach-"
+   },
+   {
+    "title": "Wikipedia: Clown loach",
+    "url": "https://en.wikipedia.org/wiki/Clown_loach"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "banded-tiger-loach",
+  "name": "Banded Tiger Loach",
+  "scientific": "Syncrossus helodes",
+  "aliases": [
+   "Tiger botia",
+   "Botia helodes",
+   "Mekong tiger loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "banded-tiger-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Mekong, Chao Phraya and Mae Klong basins in Thailand, Laos, Cambodia and Vietnam",
+  "sizeCm": 28,
+  "bodyShape": "stocky",
+  "minTankL": 400,
+  "minTankLengthCm": 180,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep 6 at least and 8 or more if the tank allows. In pairs and trios one fish usually ends up bullied into hiding.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking carnivore pellets",
+   "krill",
+   "chopped prawn",
+   "frozen bloodworm",
+   "blanched cucumber"
+  ],
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "predator",
+   "territorial",
+   "conspecific-aggression",
+   "snail-eater",
+   "shrimp-eater",
+   "plant-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Not a community fish. Works with large fast cyprinids such as tinfoil barbs and bigger Devario, and with other tiger or skunk loaches kept in their own groups. Bullies angelfish, gouramis and any placid or long-finned fish.",
+  "care": "It reaches 25 to 30 cm, so a 180 cm tank with a cave per fish is the working minimum. New imports often arrive thin from internal parasites; quarantine and watch the belly line for several weeks.",
+  "sexing": "Adult females are stockier and probably larger; the dominant fish in a group is often female.",
+  "look": {
+   "primary": "#a8925a",
+   "secondary": "#2b2a26",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Syncrossus helodes",
+    "url": "https://www.seriouslyfish.com/species/syncrossus-helodes"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Banded Tiger Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/banded-tiger-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "green-tiger-loach",
+  "name": "Green Tiger Loach",
+  "scientific": "Syncrossus hymenophysa",
+  "aliases": [
+   "Tiger loach",
+   "Tiger botia",
+   "Botia hymenophysa"
+  ],
+  "varieties": [],
+  "covers": [
+   "green-tiger-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Sumatra, Borneo and Peninsular Malaysia, in flowing rivers with sunken timber",
+  "sizeCm": 21,
+  "bodyShape": "stocky",
+  "minTankL": 350,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   29
+  ],
+  "ph": [
+   5.5,
+   7.2
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six minimum, eight or more preferred, so that chasing is spread out and a hierarchy can settle.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking carnivore pellets",
+   "frozen mysis",
+   "krill",
+   "frozen bloodworm",
+   "blanched spinach"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "territorial",
+   "conspecific-aggression",
+   "snail-eater",
+   "shrimp-eater",
+   "plant-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Choose sturdy, quick tank mates like larger Devario, Spanner barbs or tinfoil barbs. Banded and redfin tiger loaches or skunk loaches can share a big tank if each has its own group. Avoid slow, flat or long-finned fish and anything under about 8 cm.",
+  "care": "Buy the tank for a 20 cm fish and fit a tight lid, because startled tiger loaches jump. Provide more hides than fish and seal narrow gaps they could wedge into.",
+  "sexing": "Adult females are clearly stockier; there is no reliable difference in young fish.",
+  "look": {
+   "primary": "#9a9a5a",
+   "secondary": "#35503f",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Syncrossus hymenophysa",
+    "url": "https://www.seriouslyfish.com/species/syncrossus-hymenophysa"
+   },
+   {
+    "title": "Loaches Online: Syncrossus hymenophysa",
+    "url": "https://www.loaches.com/species-index/syncrossus-hymenophysa"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Green Tiger Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/green-tiger-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "redfin-tiger-loach",
+  "name": "Redfin Tiger Loach",
+  "scientific": "Syncrossus berdmorei",
+  "aliases": [
+   "Redfin peppered tiger loach",
+   "Burmese peppered firetail botia",
+   "Berdmore's loach",
+   "Blyth's loach",
+   "Botia berdmorei",
+   "Laos yellow tiger botia"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Myanmar and Manipur in northeast India, in shaded, clear headwater streams",
+  "sizeCm": 23,
+  "bodyShape": "stocky",
+  "minTankL": 370,
+  "minTankLengthCm": 180,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   4,
+   15
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep 6 to 8 or more. In twos and threes the dominant fish harasses the others constantly.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking carnivore pellets",
+   "chopped prawn",
+   "frozen bloodworm",
+   "brine shrimp",
+   "blanched courgette"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "territorial",
+   "conspecific-aggression",
+   "snail-eater",
+   "shrimp-eater",
+   "plant-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   20,
+   60
+  ],
+  "compatibility": "Pair with large, fast barbs and Devario or with robust Yasuhikotakia loaches in a very big tank. Even large fish are bullied if they are placid, and long fins get shredded.",
+  "care": "Unlike the other tiger loaches it prefers 22 to 26 C, so do not house it with clown loaches at 28 C. Needs a long tank, strong oxygenation and weekly water changes of a third or more.",
+  "sexing": "Females are heavier bodied and the largest, dominant fish is often female.",
+  "look": {
+   "primary": "#d8c27a",
+   "secondary": "#b5432a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Syncrossus berdmorei",
+    "url": "https://www.seriouslyfish.com/species/syncrossus-berdmorei"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Redfin Peppered Tiger Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/redfin-peppered-tiger-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yoyo-loach",
+  "name": "Yoyo Loach",
+  "scientific": "Botia almorhae",
+  "aliases": [
+   "Botia lohachata",
+   "Pakistani loach",
+   "Almora loach",
+   "Reticulated loach",
+   "Lochata"
+  ],
+  "varieties": [],
+  "covers": [
+   "yoyo-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Ganges drainage of northern India and possibly Nepal, in rocky pools and slower river stretches",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep 6 or more. They squabble over rank and darken to grey while sparring, which is normal; a pair or trio leaves one fish under constant pressure.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "easy",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "brine shrimp",
+   "small snails",
+   "blanched courgette or cucumber"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   13,
+   40
+  ],
+  "compatibility": "Good with quick mid-sized fish such as tiger barbs, rosy barbs, larger danios and rainbowfish. Avoid bettas, guppies, angelfish and very small tetras, and expect it to eat ornamental snails and dwarf shrimp.",
+  "care": "A 5 cm shop fish becomes a boisterous 13 to 15 cm adult, so start with a 120 cm tank and plenty of caves. Most fish sold under this name are really the closely related Botia lohachata or hybrids; the care is the same.",
+  "sexing": "Females are plumper, especially when full of eggs; males often show red around the mouth and barbels.",
+  "look": {
+   "primary": "#d9d3a8",
+   "secondary": "#3a3a36",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Botia almorhae",
+    "url": "https://www.seriouslyfish.com/species/botia-almorhae"
+   },
+   {
+    "title": "Loaches Online: Yoyo Loach",
+    "url": "https://www.loaches.com/species-index/botia-almorhae"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Yoyo Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/yo-yo-loach-pakistani-loach-"
+   },
+   {
+    "title": "Aquarium Co-Op: ten loaches compared",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/yoyo-loach"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "zebra-loach",
+  "name": "Zebra Loach",
+  "scientific": "Botia striata",
+  "aliases": [
+   "Candystripe loach",
+   "Thin line loach",
+   "Striped loach",
+   "Botia striata kolhapurensis"
+  ],
+  "varieties": [],
+  "covers": [
+   "zebra-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "A few rivers in the Western Ghats of Karnataka and Maharashtra, India",
+  "sizeCm": 9,
+  "bodyShape": "standard",
+  "minTankL": 150,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Buy 6 or more together; single fish hide and lose condition.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen daphnia",
+   "frozen bloodworm",
+   "small snails",
+   "blanched cucumber"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   12,
+   25
+  ],
+  "compatibility": "The easiest of the striped botias for a community of barbs, danios, larger tetras and rainbowfish. It bothers slow fish like bettas and fancy guppies, and clears out small snails and shrimp.",
+  "care": "Needs clean, well aerated water, fine sand and many tight hides; it suffers first when waste builds up. The wild range is tiny and the species is listed as Endangered, so ask for farm-bred stock.",
+  "sexing": "Females are rounder and slightly larger, and often look full of eggs.",
+  "look": {
+   "primary": "#cfae62",
+   "secondary": "#3b4a3c",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Botia striata",
+    "url": "https://www.seriouslyfish.com/species/botia-striata"
+   },
+   {
+    "title": "Loaches Online: Zebra Loach",
+    "url": "https://www.loaches.com/species-index/botia-striata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Zebra Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/zebra-loach-candystripe-loach-"
+   },
+   {
+    "title": "Wikipedia: Botia striata",
+    "url": "https://en.wikipedia.org/wiki/Botia_striata"
+   },
+   {
+    "title": "Aquarium Co-Op: ten loaches compared",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/yoyo-loach"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "polka-dot-loach",
+  "name": "Polka Dot Loach",
+  "scientific": "Botia kubotai",
+  "aliases": [
+   "Burmese border loach",
+   "Angelicus loach",
+   "Angelicus botia",
+   "Marbled loach",
+   "Cloud botia",
+   "Leopard loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "polka-dot-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Upper Ataran and neighbouring Salween headwaters on the Myanmar and Thailand border",
+  "sizeCm": 12,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. In a good sized group they hover together in midwater instead of hiding.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "brine shrimp",
+   "small snails",
+   "blanched spinach"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "Lives well with robust barbs, larger danios, Congo tetras and other Botia such as the Burmese and yoyo loaches. Too boisterous for long-finned fish and shy nano species; shrimp and small snails are food.",
+  "care": "Newly imported fish commonly carry internal parasites, so quarantine and treat thin fish before they join the display. Give soft to medium water, good flow and several caves to stop squabbles.",
+  "sexing": "Females are fuller with a rounded snout; males have a longer snout and fleshier lips.",
+  "look": {
+   "primary": "#23211c",
+   "secondary": "#e6c95c",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Botia kubotai",
+    "url": "https://www.seriouslyfish.com/species/botia-kubotai"
+   },
+   {
+    "title": "Loaches Online: Polka-Dot Loach",
+    "url": "https://www.loaches.com/species-index/botia-kubotai"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Polka Dot Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/polka-dot-loach-"
+   },
+   {
+    "title": "Aquarium Co-Op: ten loaches compared",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/yoyo-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "emperor-botia",
+  "name": "Emperor Botia",
+  "scientific": "Botia udomritthiruji",
+  "aliases": [
+   "Emperor loach",
+   "Botia sp. Tenasserim",
+   "Tenasserim botia"
+  ],
+  "varieties": [],
+  "covers": [
+   "emperor-botia"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Tanintharyi (Tenasserim) River drainage, southern Myanmar",
+  "sizeCm": 14,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   1,
+   8
+  ],
+  "minGroup": 6,
+  "groupNote": "Aim for 6 or more. Cost tempts people to buy two or three, which usually ends with one stressed fish; mixing with other Botia is a fair second best.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "mysis",
+   "small snails",
+   "blanched cucumber"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   80,
+   250
+  ],
+  "compatibility": "House with active open-water cyprinids or with polka dot, Burmese and ladder loaches of similar size. Avoid very small fish, long-finned species and any tank where shrimp or snails matter.",
+  "care": "Rare and expensive, so quarantine every fish and only add it to a tank that has run for many months. Soft water, dim light, sand and one tight cave per fish keep it settled.",
+  "sexing": "Females have a deeper belly and rounded snout; males a longer snout with thicker lips.",
+  "look": {
+   "primary": "#dcb558",
+   "secondary": "#2a2620",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Botia udomritthiruji",
+    "url": "https://www.seriouslyfish.com/species/botia-udomritthiruji"
+   },
+   {
+    "title": "Loaches Online: Emperor Botia",
+    "url": "https://www.loaches.com/species-index/botia-unknown01"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "queen-loach",
+  "name": "Queen Loach",
+  "scientific": "Botia dario",
+  "aliases": [
+   "Bengal loach",
+   "Botia geto",
+   "Geto loach",
+   "Botia macrolineata"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Ganges and Brahmaputra basins of northern India, Bangladesh and Bhutan",
+  "sizeCm": 13,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Five is a bare minimum and 6 to 10 is better; one alpha takes charge and the rest share the nudging.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "brine shrimp",
+   "small snails",
+   "blanched courgette or cucumber"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Fits a tank of medium barbs, Garra, Siamese algae eaters and other Botia. It jostles over food and hides, so timid bottom fish such as small corydoras are poor company, and long fins may be nipped.",
+  "care": "Stream fish that dislikes stale water: change 30 to 50 percent weekly and keep the surface moving. White spot and skin parasites show up after shipping, and doses must be safe for scaleless fish.",
+  "sexing": "Mature females are fuller bodied; there is no other dependable sign.",
+  "look": {
+   "primary": "#d9b24a",
+   "secondary": "#2e2f2b",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Botia dario",
+    "url": "https://www.seriouslyfish.com/species/botia-dario"
+   },
+   {
+    "title": "Loaches Online: Bengal Loach",
+    "url": "https://www.loaches.com/species-index/botia-dario"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Queen Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/queen-loach-bengal-loach-"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "burmese-loach",
+  "notWith": ["betta", "guppy"],
+  "name": "Burmese Loach",
+  "scientific": "Botia histrionica",
+  "aliases": [
+   "Silver striped loach",
+   "Golden zebra loach",
+   "Burmese zebra loach",
+   "Asian loach"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Myanmar, Manipur in India and Yunnan in China, in shaded clear headwaters",
+  "sizeCm": 13,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. If squabbling gets heavy, adding a few more usually calms things.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "brine shrimp",
+   "small snails",
+   "blanched spinach"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   20,
+   50
+  ],
+  "compatibility": "One of the gentler mid-sized botias; mixes with polka dot and yoyo loaches, barbs, danios and larger rasboras. Keep it away from fancy guppies, bettas and dwarf shrimp.",
+  "care": "Give a mature 120 cm tank with sand, smooth wood and one hide per fish. Hormone-farmed hybrids are on the market, so buy from a seller who can name the source if you want the true species.",
+  "sexing": "Females are rounder with a blunt snout; males have a longer snout and thicker lips.",
+  "look": {
+   "primary": "#d8cfa6",
+   "secondary": "#2d2b28",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Botia histrionica",
+    "url": "https://www.seriouslyfish.com/species/botia-histrionica"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Silver Striped Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/silver-striped-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ladder-loach",
+  "name": "Ladder Loach",
+  "scientific": "Botia rostrata",
+  "aliases": [
+   "Twin-banded loach",
+   "Gangetic loach",
+   "Sergeant major loach",
+   "Botia dayi"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Lower Ganges and Brahmaputra basins in India and Bangladesh",
+  "sizeCm": 13,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   22,
+   27
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Keep 6 or more of its own kind and give the lowest ranked fish somewhere to vanish.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "algae wafers",
+   "frozen bloodworm",
+   "mysis",
+   "small snails"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Best with robust barbs, danios and other Botia of similar size. Will nip trailing fins on bettas, guppies and angelfish, and eats snails and small shrimp.",
+  "care": "Uses the whole floor of a 120 cm tank, so choose length and sand over height. It tolerates slightly cooler water than most botias, and it is greedy: feed small amounts to avoid fatty, bloated fish.",
+  "sexing": "Females are fuller with a rounder snout; males look longer in the face with fleshy lips.",
+  "look": {
+   "primary": "#d6cd9a",
+   "secondary": "#38342c",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Botia rostrata",
+    "url": "https://www.seriouslyfish.com/species/botia-rostrata"
+   },
+   {
+    "title": "Loaches Online: Twin-banded Loach",
+    "url": "https://www.loaches.com/species-index/botia-rostrata"
+   },
+   {
+    "title": "Wikipedia: List of freshwater aquarium fish species",
+    "url": "https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "dwarf-chain-loach",
+  "name": "Dwarf Chain Loach",
+  "scientific": "Ambastaia sidthimunki",
+  "aliases": [
+   "Dwarf botia",
+   "Chipmunk botia",
+   "Botia sidthimunki",
+   "Yasuhikotakia sidthimunki",
+   "Sid"
+  ],
+  "varieties": [],
+  "covers": [
+   "dwarf-chain-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Mae Klong basin in western Thailand and the Ataran drainage on the Myanmar border",
+  "sizeCm": 6,
+  "bodyShape": "standard",
+  "minTankL": 90,
+  "minTankLengthCm": 80,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six minimum, ten or more for the behaviour people buy them for: a loose shoal cruising in midwater by day.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "micro pellets",
+   "sinking wafers",
+   "frozen daphnia",
+   "cyclops",
+   "small snails"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   25,
+   55
+  ],
+  "compatibility": "The best botia for planted community tanks with tetras, rasboras, small barbs and peaceful gouramis. Now and then a group nips slow, long-finned or very sedentary fish. Eats small snails and will take young shrimp.",
+  "care": "Buy a full group at once, since small groups turn shy or pick on each other. Nearly all stock is farm bred, which matters because the wild fish is Endangered; watch new arrivals for weight loss from worms.",
+  "sexing": "Adult females are rounder and slightly bigger; males have a longer snout and thicker lips.",
+  "look": {
+   "primary": "#e6dcae",
+   "secondary": "#1f1d1b",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Ambastaia sidthimunki",
+    "url": "https://www.seriouslyfish.com/species/ambastaia-sidthimunki"
+   },
+   {
+    "title": "Loaches Online: Dwarf Loach",
+    "url": "https://www.loaches.com/species-index/yasuhikotakia-sidthimunki"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Dwarf Chain Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/dwarf-chain-loach-"
+   },
+   {
+    "title": "Wikipedia: Ambastaia sidthimunki",
+    "url": "https://en.wikipedia.org/wiki/Ambastaia_sidthimunki"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "black-lined-loach",
+  "name": "Black-lined Loach",
+  "scientific": "Ambastaia nigrolineata",
+  "aliases": [
+   "Botia nigrolineata",
+   "Yasuhikotakia nigrolineata",
+   "Black-striped dwarf loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "black-lined-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Upper Mekong in Yunnan and northern Laos, and the Nan River in northern Thailand",
+  "sizeCm": 9,
+  "bodyShape": "standard",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   4,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more, ideally ten; it is shyer than the dwarf chain loach and needs company to come out.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking micro pellets",
+   "frozen bloodworm",
+   "cyclops",
+   "small snails",
+   "blanched cucumber"
+  ],
+  "wasteFactor": 1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Good with subtropical company such as danios, cherry barbs, hillstream loaches and small Botia. Tiger loaches and skunk loaches are too rough for it, and slow long-finned fish are at risk.",
+  "care": "Often mistaken for the dwarf chain loach, but it grows half as big again and prefers 20 to 25 C, so a warm discus-style tank is wrong for it. Keep flow and oxygen up with sand and shaded hides.",
+  "sexing": "Females are rounder and a little larger; adult males have longer snouts and thicker lips.",
+  "look": {
+   "primary": "#e7dfb8",
+   "secondary": "#1b1a19",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Ambastaia nigrolineata",
+    "url": "https://www.seriouslyfish.com/species/ambastaia-nigrolineata"
+   },
+   {
+    "title": "Loaches Online: Black Lined Loach",
+    "url": "https://www.loaches.com/species-index/yasuhikotakia-nigrolineata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Black-lined Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/black-lined-loach-"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "silver-loach",
+  "name": "Silver Loach",
+  "scientific": "Yasuhikotakia lecontei",
+  "aliases": [
+   "Yellow-finned loach",
+   "Botia lecontei",
+   "LeConte's loach",
+   "Botia pulchripinnis"
+  ],
+  "varieties": [],
+  "covers": [
+   "silver-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Mekong, Chao Phraya and Mae Klong rivers in Thailand, Laos, Cambodia and Vietnam",
+  "sizeCm": 16,
+  "bodyShape": "standard",
+  "minTankL": 280,
+  "minTankLengthCm": 120,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more with a hide for each. An alpha emerges and in-fighting is routine in smaller groups.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "algae wafers",
+   "frozen bloodworm",
+   "chopped prawn",
+   "blanched courgette"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "territorial",
+   "conspecific-aggression",
+   "snail-eater",
+   "shrimp-eater",
+   "plant-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "nocturnal",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "notWith": [
+    "gourami",
+    "angelfish-discus"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Milder than the skunk loach but still too pushy for a quiet community. Keep with large barbs, bigger Devario and other sturdy loaches; leave out gouramis, angelfish and small bottom dwellers.",
+  "care": "Commonly sold as a small, plain 'silver botia' with no hint that it reaches 15 to 18 cm. Give it a 120 cm tank with strong filtration, sand and dim light, and feed after dusk when it is active.",
+  "sexing": "Mature females are fuller bodied and slightly larger.",
+  "look": {
+   "primary": "#9da39a",
+   "secondary": "#d9a13a",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Yasuhikotakia lecontei",
+    "url": "https://www.seriouslyfish.com/species/yasuhikotakia-lecontei"
+   },
+   {
+    "title": "Loaches Online: Silver Loach",
+    "url": "https://www.loaches.com/species-index/yasuhikotakia-lecontei"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "skunk-loach",
+  "name": "Skunk Loach",
+  "scientific": "Yasuhikotakia morleti",
+  "aliases": [
+   "Skunk botia",
+   "Hora's loach",
+   "Botia horae",
+   "Botia morleti",
+   "Cream botia"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Mekong, Chao Phraya and Mae Klong basins in Thailand, Laos and Cambodia",
+  "sizeCm": 9,
+  "bodyShape": "stocky",
+  "minTankL": 160,
+  "minTankLengthCm": 120,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. A single skunk loach or a pair turns its attention to everything else in the tank.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking catfish pellets",
+   "frozen bloodworm",
+   "daphnia",
+   "snails",
+   "blanched cucumber"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "territorial",
+   "conspecific-aggression",
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "nocturnal",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   8,
+   18
+  ],
+  "compatibility": "Small but combative: it nips fins and harasses slow or shy fish, and corydoras are a common casualty. Tiger barbs, larger danios, tinfoil barbs and other tough loaches stand up to it. Snails do not last.",
+  "care": "Do not buy one as a snail cure for a community tank. Give a 120 cm tank with several stable rock caves, because it digs under stones, and keep the lid tight.",
+  "sexing": "Mature females are rounder and slightly bigger than males.",
+  "look": {
+   "primary": "#d9c7a0",
+   "secondary": "#2a211b",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Yasuhikotakia morleti",
+    "url": "https://www.seriouslyfish.com/species/yasuhikotakia-morleti"
+   },
+   {
+    "title": "Loaches Online: Skunk Loach",
+    "url": "https://www.loaches.com/species-index/yasuhikotakia-morleti"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Skunk Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/skunk-loach-"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "redtail-botia",
+  "name": "Redtail Botia",
+  "scientific": "Yasuhikotakia modesta",
+  "aliases": [
+   "Blue botia",
+   "Red-finned blue loach",
+   "Orange-finned loach",
+   "Redtail loach",
+   "Botia modesta"
+  ],
+  "varieties": [
+   "Yellow-finned form",
+   "Dyed 'blueberry', 'raspberry' and similar fish (artificially coloured; avoid)"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Mekong, Chao Phraya and Mae Klong rivers in Thailand, Laos, Cambodia and Vietnam",
+  "sizeCm": 20,
+  "bodyShape": "stocky",
+  "minTankL": 400,
+  "minTankLengthCm": 150,
+  "tempC": [
+   25,
+   28
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more in a large tank. They click audibly at feeding time and settle disputes by chasing, so numbers and hides both matter.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "algae wafers",
+   "chopped prawn",
+   "frozen bloodworm",
+   "blanched courgette"
+  ],
+  "wasteFactor": 1.4,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "fin-nipper",
+   "territorial",
+   "conspecific-aggression",
+   "snail-eater",
+   "shrimp-eater",
+   "plant-eater",
+   "needs-cover",
+   "jumper",
+   "digger",
+   "fine-sand",
+   "nocturnal",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   10,
+   15
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Needs large, fast tank mates such as tinfoil barbs, or other tough loaches such as tiger and skunk loaches. Small peaceful fish are intimidated and trailing fins are nipped.",
+  "care": "Typically 18 cm or more in tanks and up to 25 cm, so it needs a 150 cm aquarium. Fish sold as blueberry or raspberry loaches have been dyed, which harms them; choose naturally blue-grey fish.",
+  "sexing": "Females are deeper bodied and slightly larger when mature.",
+  "look": {
+   "primary": "#6f8797",
+   "secondary": "#d8502c",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Yasuhikotakia modesta",
+    "url": "https://www.seriouslyfish.com/species/yasuhikotakia-modesta"
+   },
+   {
+    "title": "Loaches Online: Blue Botia",
+    "url": "https://www.loaches.com/species-index/yasuhikotakia-modesta"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Red-finned Blue Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/red-finned-blue-loach"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "chinese-golden-zebra-loach",
+  "name": "Chinese Golden Zebra Loach",
+  "scientific": "Sinibotia pulchra",
+  "aliases": [
+   "Golden zebra loach",
+   "Golden Chinese loach",
+   "Twelve-banded Chinese loach",
+   "Botia pulchra"
+  ],
+  "varieties": [],
+  "covers": [
+   "chinese-golden-zebra-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Pearl River system in Guangxi and Guangdong, southern China",
+  "sizeCm": 11,
+  "bodyShape": "standard",
+  "minTankL": 150,
+  "minTankLengthCm": 120,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   3,
+   15
+  ],
+  "minGroup": 5,
+  "groupNote": "Three or four is the lowest that works; five or more shows better colour and less sulking.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "chopped earthworm",
+   "mysis",
+   "small snails"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "Pairs with subtropical stream fish: medium danios, Devario, Garra, white clouds and hillstream loaches. It may shoulder weaker bottom fish off food, so skip corydoras in tight quarters.",
+  "care": "Keep it at 20 to 24 C with brisk, clean water; long spells above 25 C are the usual mistake. It is reclusive, so build stacked slate and pebble hides and feed at lights out.",
+  "sexing": "Not established. Rounder adults are probably females.",
+  "look": {
+   "primary": "#b8923f",
+   "secondary": "#3a2a1c",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Sinibotia pulchra",
+    "url": "https://www.seriouslyfish.com/species/sinibotia-pulchra"
+   },
+   {
+    "title": "Loaches Online: Sinibotia pulchra",
+    "url": "https://www.loaches.com/species-index/sinibotia-pulchra"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Chinese Golden Zebra Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/chinese-golden-zebra-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kansu-loach",
+  "name": "Kansu Loach",
+  "scientific": "Sinibotia robusta",
+  "aliases": [
+   "Botia robusta",
+   "Golden Chinese loach",
+   "Robust loach",
+   "Botia hexafurca"
+  ],
+  "varieties": [],
+  "covers": [
+   "kansu-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Pearl River system, mainly the Liu and Gui rivers in Guangxi, southern China",
+  "sizeCm": 10,
+  "bodyShape": "stocky",
+  "minTankL": 150,
+  "minTankLengthCm": 120,
+  "tempC": [
+   19,
+   24
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   3,
+   15
+  ],
+  "minGroup": 5,
+  "groupNote": "Five or more. In a pair the stronger fish may stop the other from feeding.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "mosquito larvae",
+   "chopped earthworm",
+   "small snails"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "territorial",
+   "conspecific-aggression",
+   "snail-eater",
+   "shrimp-eater",
+   "needs-cover",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "The feisty member of its genus. Choose quick, solid tank mates such as medium Devario, rosy barbs and Garra, and keep it away from corydoras and small shy loaches.",
+  "care": "Room temperature suits it in most homes, but a hot summer may need a fan or chiller. Build a rock and gravel floor with flat slate, and keep nitrate low with weekly changes.",
+  "sexing": "Unconfirmed; heavier fish are presumed female.",
+  "look": {
+   "primary": "#c8a050",
+   "secondary": "#33261b",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Sinibotia robusta",
+    "url": "https://www.seriouslyfish.com/species/sinibotia-robusta"
+   },
+   {
+    "title": "Loaches Online: Sinibotia robusta",
+    "url": "https://www.loaches.com/species-index/sinibotia-robusta"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Kansu Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/kansu-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "honeycomb-loach",
+  "name": "Honeycomb Loach",
+  "scientific": "Leptobotia taeniops",
+  "aliases": [
+   "Leptobotia purpurea",
+   "Botia purpurea",
+   "Parabotia taeniops",
+   "Purple Chinese loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "honeycomb-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Middle and upper Yangtze, mostly Hunan province, China",
+  "sizeCm": 15,
+  "bodyShape": "standard",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   17,
+   22
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more; five is better. Lone fish and pairs become withdrawn or quarrelsome.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking carnivore pellets",
+   "chopped earthworm",
+   "frozen bloodworm",
+   "chopped mussel"
+  ],
+  "wasteFactor": 1.2,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "predator",
+   "shrimp-eater",
+   "snail-eater",
+   "needs-cover",
+   "jumper",
+   "nocturnal",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   30,
+   80
+  ],
+  "compatibility": "Calm with fish its own size, such as larger Devario, rosy barbs, Garra and other cool-water Chinese loaches. The mouth is big for its body, so white clouds and other fish under 5 cm can disappear at night.",
+  "care": "This is an unheated-tank fish: hold 17 to 22 C with strong current and high oxygen, and plan for cooling in summer. Net it with a soft container, because the spines under the eyes tangle in mesh and cut skin.",
+  "sexing": "Unknown; mature females are presumably heavier bodied.",
+  "look": {
+   "primary": "#6b4a3c",
+   "secondary": "#c9a074",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Leptobotia taeniops",
+    "url": "https://www.seriouslyfish.com/species/leptobotia-taeniops"
+   },
+   {
+    "title": "Loaches Online: Leptobotia taeniops",
+    "url": "https://www.loaches.com/species-index/leptobotia-taeniops"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Honeycomb Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/honeycomb-loach"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "imperial-flower-loach",
+  "name": "Imperial Flower Loach",
+  "scientific": "Leptobotia elongata",
+  "aliases": [
+   "Royal clown loach",
+   "Botia elongata",
+   "Elongate loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "imperial-flower-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Middle and upper Yangtze, China, in fast, rocky river channels",
+  "sizeCm": 45,
+  "bodyShape": "stocky",
+  "minTankL": 2900,
+  "minTankLengthCm": 360,
+  "tempC": [
+   16,
+   21
+  ],
+  "ph": [
+   6.8,
+   8
+  ],
+  "gh": [
+   5,
+   20
+  ],
+  "minGroup": 3,
+  "groupNote": "Three to five, which is why the tank requirement is so extreme.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "advanced",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "whole prawns",
+   "mussel",
+   "earthworms",
+   "fish fillet pieces",
+   "sinking carnivore pellets"
+  ],
+  "wasteFactor": 1.7,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "not-recommended",
+   "predator",
+   "cool-water",
+   "shrimp-eater",
+   "snail-eater",
+   "needs-cover",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen"
+  ],
+  "lifespanYears": [
+   15,
+   25
+  ],
+  "priceUsd": [
+   80,
+   400
+  ],
+  "compatibility": "Not hostile, but any fish that fits in its mouth will be eaten, including fish up to goldfish size. Only very large cool-water cyprinids in a pond-sized indoor system are sensible company.",
+  "care": "It grows to about half a metre and 3 kg, so it belongs in public aquaria or purpose-built systems of roughly 3000 litres with chilling and river-strength flow. The species is also listed as Vulnerable, so demand proof of captive breeding.",
+  "sexing": "Unknown; larger, heavier fish are assumed to be female.",
+  "look": {
+   "primary": "#c99335",
+   "secondary": "#4a2a1a",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Leptobotia elongata",
+    "url": "https://www.seriouslyfish.com/species/leptobotia-elongata"
+   },
+   {
+    "title": "Loaches Online: Royal Clown Loach",
+    "url": "https://www.loaches.com/species-index/leptobotia-elongata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Imperial Flower Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/imperial-flower-loach"
+   },
+   {
+    "title": "Wikipedia: Leptobotia elongata",
+    "url": "https://en.wikipedia.org/wiki/Leptobotia_elongata"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kuhli-loach",
+  "popular": true,
+  "name": "Kuhli Loach",
+  "scientific": "Pangio semicincta",
+  "aliases": [
+   "Pangio kuhlii",
+   "Coolie loach",
+   "Half-banded kuhli loach",
+   "Striped kuhli loach",
+   "Leopard eel",
+   "Acanthophthalmus kuhlii",
+   "Acanthophthalmus semicinctus"
+  ],
+  "varieties": [
+   "Albino kuhli loach"
+  ],
+  "covers": [
+   "kuhli-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Peninsular Malaysia, Sumatra and Borneo, among leaf litter in slow forest streams and swamps",
+  "sizeCm": 9,
+  "bodyShape": "eel",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   0,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. In small numbers they bury themselves and are rarely seen; a dozen will pile into the same hide and come out at dusk.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "sinking micro pellets",
+   "frozen bloodworm",
+   "daphnia",
+   "grindal worms",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "burrower",
+   "fine-sand",
+   "nocturnal",
+   "needs-cover",
+   "escape-artist",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "blackwater"
+  ],
+  "lifespanYears": [
+   8,
+   14
+  ],
+  "priceUsd": [
+   5,
+   12
+  ],
+  "compatibility": "Ideal with small calm fish: ember tetras, chili and harlequin rasboras, sparkling gouramis, pygmy corydoras. Safe with adult cherry shrimp and snails, though newly hatched shrimplets and fish eggs may be eaten. Avoid cichlids and large loaches.",
+  "care": "Soft sand and leaf litter come first; sharp gravel damages the barbels and bare skin. They squeeze through tiny gaps, so sponge the filter intake and close every hole in the lid, and drop food in after lights out.",
+  "sexing": "Ripe females are thicker, sometimes with green eggs showing; males have a thickened first ray on the pectoral fins.",
+  "look": {
+   "primary": "#d98f4a",
+   "secondary": "#3a2116",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pangio semicincta",
+    "url": "https://www.seriouslyfish.com/species/pangio-semicincta"
+   },
+   {
+    "title": "Loaches Online: Pangio kuhlii",
+    "url": "https://www.loaches.com/species-index/pangio-kuhlii"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Kuhli Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/kuhli-loach-"
+   },
+   {
+    "title": "Wikipedia: Kuhli loach",
+    "url": "https://en.wikipedia.org/wiki/Kuhli_loach"
+   },
+   {
+    "title": "Aquarium Co-Op: Kuhli Loach care",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/kuhli-loach"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   },
+   {
+    "title": "Top 10 Easy Fish That Beginners Always Love, Aquarium Co-Op",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/top-10-easy-beginner-fish"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "black-kuhli-loach",
+  "name": "Black Kuhli Loach",
+  "scientific": "Pangio oblonga",
+  "aliases": [
+   "Java loach",
+   "Chocolate kuhli loach",
+   "Cinnamon loach",
+   "Acanthophthalmus javanicus"
+  ],
+  "varieties": [],
+  "covers": [
+   "black-kuhli-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Java, Sumatra, Borneo, Peninsular Malaysia and Thailand, in shallow forest streams and swamps",
+  "sizeCm": 8,
+  "bodyShape": "eel",
+  "minTankL": 70,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   5,
+   7
+  ],
+  "gh": [
+   0,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more; it is bolder by day than the striped kuhli once the group is big enough. The two will rest together.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "sinking micro pellets",
+   "frozen bloodworm",
+   "daphnia",
+   "microworms",
+   "crushed flake"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "burrower",
+   "fine-sand",
+   "nocturnal",
+   "needs-cover",
+   "escape-artist",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "blackwater"
+  ],
+  "lifespanYears": [
+   8,
+   14
+  ],
+  "priceUsd": [
+   6,
+   23
+  ],
+  "compatibility": "Suits quiet planted tanks with small rasboras, croaking gouramis, small tetras and other kuhli loaches. Adult dwarf shrimp are ignored. Boisterous barbs and territorial loaches keep it in hiding.",
+  "care": "Add it to a tank that has matured for a few months, with sand and plenty of roots or leaves to thread through. Keep the current gentle and feed small sinking foods in the evening.",
+  "sexing": "Females are heavier and slightly longer; males have a branched, thickened first pectoral ray.",
+  "look": {
+   "primary": "#3b2119",
+   "secondary": "#7a4a32",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pangio oblonga",
+    "url": "https://www.seriouslyfish.com/species/pangio-oblonga"
+   },
+   {
+    "title": "Loaches Online: Pangio oblonga",
+    "url": "https://www.loaches.com/species-index/pangio-oblonga"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Black Kuhli Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/black-kuhli-loach"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "golden-kuhli-loach",
+  "name": "Golden Kuhli Loach",
+  "scientific": "Pangio doriae",
+  "aliases": [
+   "Golden eel loach",
+   "Golden eel kuhli",
+   "Pink kuhli loach",
+   "Eucirrhichthys doriae"
+  ],
+  "varieties": [
+   "Pink form"
+  ],
+  "covers": [
+   "golden-kuhli-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Borneo and Peninsular Malaysia, over sand, silt and leaf litter in slow shallows",
+  "sizeCm": 10,
+  "bodyShape": "eel",
+  "minTankL": 80,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Five is the least that settles; larger groups dig shared burrows and sit with only their heads showing.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking micro pellets",
+   "frozen daphnia",
+   "mosquito larvae",
+   "grindal worms"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "burrower",
+   "fine-sand",
+   "nocturnal",
+   "needs-cover",
+   "escape-artist",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "blackwater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   8,
+   18
+  ],
+  "compatibility": "Keep with small peaceful fish such as Boraras, ember tetras, chocolate or sparkling gouramis and other kuhlis. Large, quick feeders leave nothing for it.",
+  "care": "A plain golden to pinkish kuhli that spends more time under the sand than the striped kinds, so give at least 4 cm of fine sand. Cover filter intakes and scatter food over the substrate at night.",
+  "sexing": "Females are thicker when carrying eggs; males have longer, upturned pectoral fins with a thick first ray.",
+  "look": {
+   "primary": "#d0a46a",
+   "secondary": "#b9805a",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pangio doriae",
+    "url": "https://www.seriouslyfish.com/species/pangio-doriae"
+   },
+   {
+    "title": "Loaches Online: Golden Eel Loach",
+    "url": "https://www.loaches.com/species-index/pangio-doriae"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "giant-kuhli-loach",
+  "name": "Giant Kuhli Loach",
+  "scientific": "Pangio myersi",
+  "aliases": [
+   "Myers' loach",
+   "Myers' kuhli",
+   "Acanthophthalmus myersi"
+  ],
+  "varieties": [
+   "Albino",
+   "Leucistic"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Lower Mekong basin in Thailand, Laos and Cambodia",
+  "sizeCm": 10,
+  "bodyShape": "eel",
+  "minTankL": 80,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   5.5,
+   7
+  ],
+  "gh": [
+   0,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. Only a little longer than other kuhlis but clearly thicker, so allow a bit more floor space.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "carnivore",
+  "foods": [
+   "sinking micro pellets",
+   "frozen bloodworm",
+   "mysis",
+   "brine shrimp",
+   "grindal worms"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "burrower",
+   "fine-sand",
+   "nocturnal",
+   "needs-cover",
+   "escape-artist",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "blackwater"
+  ],
+  "lifespanYears": [
+   8,
+   14
+  ],
+  "priceUsd": [
+   10,
+   20
+  ],
+  "compatibility": "Fits soft-water communities of rasboras, small tetras, pearl gouramis and corydoras. Leaves adult shrimp alone; eggs and fry on the floor are eaten.",
+  "care": "Dense planting that reaches the surface helps, because groups have spawned among floating plants. Use sand, a mature filter with a sponge guard, and a lid without gaps.",
+  "sexing": "Females become visibly swollen with greenish eggs; males have thicker first pectoral rays.",
+  "look": {
+   "primary": "#cf7f3c",
+   "secondary": "#24140f",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pangio myersi",
+    "url": "https://www.seriouslyfish.com/species/pangio-myersi"
+   },
+   {
+    "title": "Loaches Online: Giant Kuhli Loach",
+    "url": "https://www.loaches.com/species-index/pangio-myersi"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "silver-kuhli-loach",
+  "name": "Silver Kuhli Loach",
+  "scientific": "Pangio anguillaris",
+  "aliases": [
+   "Eel loach",
+   "Eel kuhli",
+   "Acanthophthalmus anguillaris"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Borneo, Sumatra, Peninsular Malaysia and the Mekong and Chao Phraya basins",
+  "sizeCm": 11,
+  "bodyShape": "eel",
+  "minTankL": 80,
+  "minTankLengthCm": 60,
+  "tempC": [
+   23,
+   27
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   0,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more; it is an active burrower and small groups simply vanish under the sand.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking micro pellets",
+   "frozen bloodworm",
+   "mysis",
+   "daphnia"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "burrower",
+   "fine-sand",
+   "nocturnal",
+   "needs-cover",
+   "escape-artist",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   8,
+   15
+  ],
+  "compatibility": "Mix with small rasboras, dwarf gouramis, tetras and other kuhli species. Leave out corydoras-sized bullies such as skunk loaches and any fish that vacuums up sinking food first.",
+  "care": "Give an open patch of deep, soft sand; coarse gravel scrapes its nearly scaleless skin. Expect to see it mostly at feeding time and after dark.",
+  "sexing": "Females are heavier; males have longer pectoral fins and some develop a small hump behind the head.",
+  "look": {
+   "primary": "#b9b4a4",
+   "secondary": "#6b665c",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pangio anguillaris",
+    "url": "https://www.seriouslyfish.com/species/pangio-anguillaris"
+   },
+   {
+    "title": "Loaches Online: Eel Loach",
+    "url": "https://www.loaches.com/species-index/pangio-anguillaris"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquarium Co-Op: ten loaches compared",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/yoyo-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dojo-loach",
+  "name": "Dojo Loach",
+  "scientific": "Misgurnus anguillicaudatus",
+  "aliases": [
+   "Weather loach",
+   "Oriental weatherfish",
+   "Pond loach",
+   "Cobitis anguillicaudata"
+  ],
+  "varieties": [
+   "Golden dojo loach",
+   "Gold leopard dojo loach",
+   "Pink / leucistic dojo loach",
+   "Albino"
+  ],
+  "covers": [
+   "dojo-loach",
+   "golden-dojo-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "China, Korea, Japan, eastern Russia and northern Vietnam, in ponds, ditches and rice fields",
+  "sizeCm": 20,
+  "bodyShape": "eel",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   15,
+   23
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 3,
+  "groupNote": "Three or more; they like to rest in a heap and are calmer in company.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "earthworms",
+   "mysis",
+   "small snails"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "low",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "invasive-regulated",
+   "burrower",
+   "digger",
+   "fine-sand",
+   "escape-artist",
+   "jumper",
+   "air-breather",
+   "needs-cover",
+   "scaleless",
+   "medication-sensitive",
+   "snail-eater",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "Good for unheated tanks with white clouds, rosy barbs, larger danios and, in big quarters, single-tailed goldfish. It unsettles slow fancy goldfish at feeding time and eats fry, eggs, shrimp and small snails. Not for tropical tanks at 25 C or above.",
+  "care": "Kept too warm it becomes stressed and short lived, so aim for 15 to 23 C and a lid with no openings. Never release it or put it in an outdoor pond: it is on the EU list of invasive species, import is banned in Australia, and wild populations exist in many US states. Check local law before buying.",
+  "sexing": "Males have longer pectoral fins with a rounded bony plate; females are plumper.",
+  "look": {
+   "primary": "#8a7347",
+   "secondary": "#4a3c24",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Misgurnus anguillicaudatus",
+    "url": "https://www.seriouslyfish.com/species/misgurnus-anguillicaudatus"
+   },
+   {
+    "title": "Loaches Online: Weather Loach",
+    "url": "https://www.loaches.com/species-index/weather-loach-misgurnis-anguillicaudatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Weather Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/weather-loach-"
+   },
+   {
+    "title": "FishBase: Misgurnus anguillicaudatus",
+    "url": "https://www.fishbase.se/summary/Misgurnus-anguillicaudatus.html"
+   },
+   {
+    "title": "Wikipedia: Pond loach",
+    "url": "https://en.wikipedia.org/wiki/Pond_loach"
+   },
+   {
+    "title": "Wikipedia: List of invasive alien species of Union concern",
+    "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "large-scaled-weather-loach",
+  "name": "Large-scaled Weather Loach",
+  "scientific": "Misgurnus dabryanus",
+  "aliases": [
+   "Paramisgurnus dabryanus",
+   "Chinese weather loach",
+   "Misgurnus mizolepis",
+   "Mud loach"
+  ],
+  "varieties": [
+   "Golden",
+   "Albino"
+  ],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Yangtze and Pearl river systems in China, and parts of Taiwan",
+  "sizeCm": 18,
+  "bodyShape": "eel",
+  "minTankL": 240,
+  "minTankLengthCm": 120,
+  "tempC": [
+   16,
+   23
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   2,
+   18
+  ],
+  "minGroup": 3,
+  "groupNote": "Three or more so they can bunch together when resting.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "earthworms",
+   "brine shrimp",
+   "mysis"
+  ],
+  "wasteFactor": 1.3,
+  "flow": "low",
+  "plantSafe": "caution",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "invasive-regulated",
+   "burrower",
+   "digger",
+   "fine-sand",
+   "escape-artist",
+   "jumper",
+   "air-breather",
+   "needs-cover",
+   "scaleless",
+   "medication-sensitive",
+   "snail-eater",
+   "shrimp-eater"
+  ],
+  "lifespanYears": [
+   8,
+   15
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Same company as the dojo loach: white clouds, larger danios, rosy barbs and other calm cool-water fish that swim above it. It eats eggs, fry and shrimp and startles slow fancy goldfish.",
+  "care": "Often sold as a golden or ordinary dojo; the tall fleshy ridges on the tail base and lack of a dark spot there give it away. Provide soft sand, a sealed lid and no tropical heat. It has established itself in Europe and Japan, and in the UK the dojo loach is the only Misgurnus cleared for sale, so check the law first.",
+  "sexing": "Males have enlarged pectoral fins with thickened rays; females are deeper bodied.",
+  "look": {
+   "primary": "#a18a50",
+   "secondary": "#5a4c2c",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Misgurnus dabryanus",
+    "url": "https://www.seriouslyfish.com/species/paramisgurnus-dabryanus"
+   },
+   {
+    "title": "Loaches Online: Chinese Weather Loach",
+    "url": "https://www.loaches.com/species-index/misgurnus-mizolepis"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Weather Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/weather-loach-"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "spined-loach",
+  "name": "Spined Loach",
+  "scientific": "Cobitis taenia",
+  "aliases": [
+   "Spiny loach",
+   "European spined loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "spined-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Europe, from eastern England and France to the Volga, in slow clear water over fine sand",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 80,
+  "tempC": [
+   12,
+   20
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   5,
+   15
+  ],
+  "minGroup": 1,
+  "groupNote": "Mostly solitary; one is fine, and several can share a tank if each has its own patch of sand.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "live or frozen daphnia",
+   "cyclops",
+   "frozen bloodworm",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "cool-water",
+   "burrower",
+   "fine-sand",
+   "nocturnal",
+   "needs-cover",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   8
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "For an unheated tank with small gentle cool-water fish such as white clouds, bitterling and sticklebacks. Goldfish and weather loaches outcompete it, and tropical fish need water that is too warm for it.",
+  "care": "Needs very fine sand it can filter through its gills, gentle flow and a genuinely cool winter; year-round warmth is the main reason it fails. It is covered by the EU Habitats Directive, so never collect wild fish and only buy documented captive stock.",
+  "sexing": "Females are larger, up to 12 cm; males stay smaller and slimmer.",
+  "look": {
+   "primary": "#cdb98a",
+   "secondary": "#6a5232",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Cobitis taenia",
+    "url": "https://www.fishbase.se/summary/Cobitis-taenia.html"
+   },
+   {
+    "title": "Loaches Online: Spined Loach",
+    "url": "https://www.loaches.com/species-index/cobitis-taenia-taenia"
+   },
+   {
+    "title": "Wikipedia: Spined loach",
+    "url": "https://en.wikipedia.org/wiki/Spined_loach"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "horsefaced-loach",
+  "name": "Horseface Loach",
+  "scientific": "Acantopsis dialuzona",
+  "aliases": [
+   "Horse-faced loach",
+   "Long-nosed loach",
+   "Banana loach",
+   "Acantopsis choirorhynchos"
+  ],
+  "varieties": [],
+  "covers": [
+   "horsefaced-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Sumatra, Borneo, Java and Peninsular Malaysia, on sandy river beds; similar species occur in Thailand",
+  "sizeCm": 19,
+  "bodyShape": "slender",
+  "minTankL": 250,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   28
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 3,
+  "groupNote": "Buy three at least, six if the tank is long enough. They lie near each other in the sand but are not a tight shoal.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "sinking pellets",
+   "frozen bloodworm",
+   "brine shrimp",
+   "tubifex",
+   "daphnia"
+  ],
+  "wasteFactor": 1.1,
+  "flow": "moderate",
+  "plantSafe": "caution",
+  "shrimpSafe": "caution",
+  "flags": [
+   "burrower",
+   "digger",
+   "fine-sand",
+   "nocturnal",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "high-oxygen",
+   "shrimp-eater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   8,
+   12
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Gentle with fish that swim above it, such as rasboras, danios, barbs and rainbowfish. Do not add other big sand sifters or territorial loaches, which compete for the same floor.",
+  "care": "At least 8 cm of fine sand is essential, since the whole fish dives under when startled; on gravel it cannot bury itself or feed properly. It uproots stem plants, and once settled it is almost impossible to catch, so house it in its permanent tank.",
+  "sexing": "Females grow much larger and look more reddish; males are slimmer, silvery grey, with extended pectoral rays.",
+  "look": {
+   "primary": "#cbb88f",
+   "secondary": "#5e4c33",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Acantopsis dialuzona",
+    "url": "https://www.seriouslyfish.com/species/acantopsis-choirorhynchos"
+   },
+   {
+    "title": "Loaches Online: Horse Faced Loach",
+    "url": "https://www.loaches.com/species-index/acantopsis-choirorhynchus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Horsefaced Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/horsefaced-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "forktail-loach",
+  "name": "Forktail Loach",
+  "scientific": "Vaillantella maassi",
+  "aliases": [
+   "Fork-tailed loach",
+   "Dragon loach",
+   "Red line cobra loach",
+   "Chocolate long-finned loach",
+   "Vaillantella flavofasciata"
+  ],
+  "varieties": [],
+  "covers": [
+   "forktail-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Sumatra, Borneo, Peninsular Malaysia and southern Thailand, in shaded blackwater forest streams",
+  "sizeCm": 13,
+  "bodyShape": "eel",
+  "minTankL": 130,
+  "minTankLengthCm": 120,
+  "tempC": [
+   24,
+   27
+  ],
+  "ph": [
+   4.5,
+   7
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more with several caves per fish. Each claims a patch about 10 to 15 cm across and defends it from its own kind.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "live daphnia",
+   "frozen bloodworm",
+   "brine shrimp",
+   "sinking micro pellets"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "long-fins",
+   "conspecific-aggression",
+   "territorial",
+   "burrower",
+   "fine-sand",
+   "nocturnal",
+   "needs-cover",
+   "jumper",
+   "scaleless",
+   "medication-sensitive",
+   "blackwater",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Good under pearl or chocolate gouramis, rasboras and other peaceful upper-level fish. Tiger barbs, skunk loaches and other nippers tear its long dorsal fin and forked tail, and similar bottom fish may be chased.",
+  "care": "Success depends on dim, soft, tannin-stained water and enough broken sight lines on the floor. New fish often ignore dry food, so start with live or frozen foods in the evening.",
+  "sexing": "Females are thicker bodied; no other difference is known.",
+  "look": {
+   "primary": "#4a3327",
+   "secondary": "#e07a33",
+   "pattern": "lateral-stripe",
+   "fins": "long"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Vaillantella maassi",
+    "url": "https://www.seriouslyfish.com/species/vaillantella-maassi"
+   },
+   {
+    "title": "Loaches Online: Fork-Tail Loach",
+    "url": "https://www.loaches.com/species-index/vaillantella-maassi"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Forktail Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/forktail-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tiger-hillstream-loach",
+  "name": "Tiger Hillstream Loach",
+  "scientific": "Sewellia lineolata",
+  "aliases": [
+   "Reticulated hillstream loach",
+   "Gold ring butterfly sucker",
+   "Vietnamese hillstream loach",
+   "Sewellia songboensis"
+  ],
+  "varieties": [],
+  "covers": [
+   "tiger-hillstream-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Fast rocky streams of central Vietnam; also reported from the Mekong in southern Laos",
+  "sizeCm": 6.5,
+  "bodyShape": "flat",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   15
+  ],
+  "minGroup": 6,
+  "groupNote": "Six is best and needed if you hope for fry. Two often means one is driven off every feeding rock.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "gel food with spirulina",
+   "blanched spinach",
+   "small frozen foods"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "conspecific-aggression",
+   "cool-water"
+  ],
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "priceUsd": [
+   10,
+   46
+  ],
+  "compatibility": "Good with white clouds, danios, stream gobies and adult shrimp in cool moving water. It outcompetes smaller Borneo suckers and other quiet grazers for food rocks. Not suited to discus, rams or anything that needs 27 C.",
+  "care": "Put it only in a tank that has grown algae and biofilm for several months, with high oxygen, smooth stones and bright light. Many shop fish arrive hollow bellied, so choose rounded ones that are actively grazing, and cover the tank because it climbs glass.",
+  "sexing": "Females are broader and the snout runs smoothly into the pectoral fins; males are squarer at the shoulder with rough ridges on the front fin rays.",
+  "look": {
+   "primary": "#2b2a24",
+   "secondary": "#d9c98a",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Sewellia lineolata",
+    "url": "https://seriouslyfish.com/species/sewellia-lineolata"
+   },
+   {
+    "title": "Loaches Online: Sewellia lineolata",
+    "url": "https://www.loaches.com/species-index/sewellia-lineolata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Reticulated Hillstream Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/gold-ring-hillstream-loach"
+   },
+   {
+    "title": "Aquarium Co-Op: Hillstream Loach care",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/hillstream-loach"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "spotted-butterfly-loach",
+  "name": "Spotted Butterfly Loach",
+  "scientific": "Sewellia sp. 'spotted' (SEW01)",
+  "aliases": [
+   "Sewellia sp. spotted",
+   "Sewellia special",
+   "Spotted hillstream loach"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Quang Nam province, central Vietnam, in fast streams and cascades",
+  "sizeCm": 8,
+  "bodyShape": "flat",
+  "minTankL": 100,
+  "minTankLengthCm": 90,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. Males wrestle belly to belly over good spots, so give each a flat stone.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "gel food with spirulina",
+   "frozen daphnia",
+   "blanched courgette"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "conspecific-aggression",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   10
+  ],
+  "priceUsd": [
+   25,
+   60
+  ],
+  "compatibility": "Shares a river tank well with danios, white clouds and Rhinogobius gobies. Expect short scuffles with tiger hillstream loaches and pressure on little Gastromyzon species.",
+  "care": "Larger and more fond of shade than the tiger hillstream loach, so combine algae-covered boulders with darker overhangs. It needs strong current, a mature tank and a tight lid.",
+  "sexing": "Females are wide with a smooth head-to-fin outline; males are narrower with raised ridges on the first pectoral rays.",
+  "look": {
+   "primary": "#25231e",
+   "secondary": "#d8d0a4",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Sewellia sp. SEW01",
+    "url": "https://www.seriouslyfish.com/species/sewellia-sp-sew01"
+   },
+   {
+    "title": "Loaches Online: Sewellia sp. spotted",
+    "url": "https://www.loaches.com/species-index/sewellia-sp-spotted"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hillstream-loach",
+  "name": "Hillstream Loach",
+  "scientific": "Beaufortia kweichowensis",
+  "aliases": [
+   "Butterfly loach",
+   "Chinese hillstream loach",
+   "Butterfly pleco",
+   "Hong Kong pleco",
+   "Beaufortia leveretti (misapplied)",
+   "Chinese sucker"
+  ],
+  "varieties": [],
+  "covers": [
+   "hillstream-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Headwaters of the Xi Jiang (West River) in Guizhou, Guangxi and Guangdong, southern China",
+  "sizeCm": 8,
+  "bodyShape": "flat",
+  "minTankL": 90,
+  "minTankLengthCm": 75,
+  "tempC": [
+   18,
+   24
+  ],
+  "ph": [
+   6.5,
+   8
+  ],
+  "gh": [
+   2,
+   15
+  ],
+  "minGroup": 5,
+  "groupNote": "Five or six. Pairs and trios tend to stay hidden, and in a larger group the push-and-shove contests are harmless.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "small sinking pellets",
+   "spirulina gel food",
+   "blanched kale"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   12,
+   45
+  ],
+  "compatibility": "White clouds, danios, stream gobies and dwarf shrimp share its taste for cool, quick water. It seldom gives way to other sucker loaches, so small Gastromyzon lose out. Goldfish and warm-water fish are a poor match.",
+  "care": "Low oxygen kills it faster than anything else: aim for 18 to 24 C, a broken surface and strong flow over smooth stones. It cannot live on leftover algae in a clean new tank, so wait for a mature one. 'Hillstream loach' is a loose shop label also used for Sewellia, Gastromyzon and Pseudogastromyzon.",
+  "sexing": "Females are wider with a smoothly rounded head outline; males are slimmer with a squarer snout.",
+  "look": {
+   "primary": "#8b7a4c",
+   "secondary": "#2f2a1e",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Beaufortia kweichowensis",
+    "url": "https://www.seriouslyfish.com/species/beaufortia-kweichowensis"
+   },
+   {
+    "title": "Loaches Online: Butterfly Hillstream Loach",
+    "url": "https://www.loaches.com/species-index/beaufortia-kweichowensis"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Hillstream Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/hillstream-loach-"
+   },
+   {
+    "title": "Tropical Fish Hobbyist: Keeping Hillstream Loaches",
+    "url": "https://www.tfhmagazine.com/articles/freshwater/hillstream-loach-care"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "chinese-hillstream-loach",
+  "name": "Myers' Hillstream Loach",
+  "scientific": "Pseudogastromyzon myersi",
+  "aliases": [
+   "Chinese hillstream loach",
+   "Chinese butterfly pleco",
+   "Hong Kong otocinclus",
+   "Pseudogastromyzon cheni (misapplied)"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Hong Kong and Guangdong, southern China, in shallow fast streams",
+  "sizeCm": 6,
+  "bodyShape": "flat",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   18,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more, with plenty of pebbles so several males can each hold a pit.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "frozen daphnia",
+   "brine shrimp",
+   "blanched spinach"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "conspecific-aggression",
+   "cool-water"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   15,
+   38
+  ],
+  "compatibility": "Fine with danios, white clouds, gobies and shrimp. It bickers with fish of the same flat shape; robust Beaufortia and Sewellia cope, small Borneo suckers do not. Skip goldfish.",
+  "care": "Rounded river gravel matters here, because males dig spawning pits under stones and fry hide between the pebbles. Keep it cool, bright and fast flowing, and leave algae on the rocks.",
+  "sexing": "Females are larger, fuller and paler; males are more contrasting with rough tubercles on the head.",
+  "look": {
+   "primary": "#5a4a2e",
+   "secondary": "#c8452f",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pseudogastromyzon myersi",
+    "url": "https://www.seriouslyfish.com/species/pseudogastromyzon-myersi"
+   },
+   {
+    "title": "Loaches Online: Myers' Hillstream Loach",
+    "url": "https://www.loaches.com/species-index/pseudogastromyzon-myersi"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Hillstream Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/hillstream-loach-"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "panda-loach",
+  "name": "Panda Loach",
+  "scientific": "Yaoshania pachychilus",
+  "aliases": [
+   "Protomyzon pachychilus",
+   "Panda hillstream loach",
+   "Panda goby (misnomer)"
+  ],
+  "varieties": [],
+  "covers": [
+   "panda-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Mountain streams on Dayaoshan in Guangxi, southern China",
+  "sizeCm": 6.5,
+  "bodyShape": "slender",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   18,
+   23
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   3,
+   15
+  ],
+  "minGroup": 5,
+  "groupNote": "Five or more; they are sociable and graze close together.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "spirulina gel food",
+   "frozen cyclops",
+   "baby brine shrimp"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "cool-water",
+   "needs-cover",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   25,
+   60
+  ],
+  "compatibility": "Best with white clouds, danios, Rhinogobius gobies and gentle hillstream loaches in a cool river tank. Pushy Schistura and tiger hillstream loaches take its food and space.",
+  "care": "Buy it for the adult pattern: the crisp black and white bars of juveniles fade to a brown and cream mottle. It needs a mature tank at 18 to 23 C with very high oxygen, and a cooling plan for hot summers.",
+  "sexing": "Not documented; larger, wider fish are probably females.",
+  "look": {
+   "primary": "#e9e2cf",
+   "secondary": "#1d1a18",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Yaoshania pachychilus",
+    "url": "https://www.seriouslyfish.com/species/yaoshania-pachychilus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Panda Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/panda-loach"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   },
+   {
+    "title": "Aquatics Unlimited: loach price list",
+    "url": "https://aquaticsunlimited.com/product-category/freshwater-livestock/freshwater-fish/loaches/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ornate-borneo-sucker",
+  "name": "Ornate Borneo Sucker",
+  "scientific": "Gastromyzon ornaticauda",
+  "aliases": [
+   "Blue-tailed Borneo loach",
+   "Blue tail Borneo sucker",
+   "Ornate-tailed Borneo sucker"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-tail-borneo-sucker",
+   "ornate-borneo-sucker"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Kuamut headwaters of the Kinabatangan basin, Sabah, Malaysian Borneo",
+  "sizeCm": 7,
+  "bodyShape": "flat",
+  "minTankL": 90,
+  "minTankLengthCm": 75,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more, each with its own smooth stone to defend.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "spirulina gel food",
+   "blanched courgette",
+   "small frozen foods"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "Keep with small stream fish such as white clouds, danios and Stiphodon gobies, plus shrimp and snails. Bold Sewellia and Beaufortia dominate the grazing rocks.",
+  "care": "One of the larger Gastromyzon, so give more rock surface than for the 5 cm kinds. Needs mature algae growth, fast oxygen-rich water under 25 C and a lid without gaps. Care figures come from close relatives, as little is recorded for this species itself.",
+  "sexing": "Females are reported to be larger and broader.",
+  "look": {
+   "primary": "#4a3a2a",
+   "secondary": "#2f8f9a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Gastromyzon ornaticauda",
+    "url": "https://en.wikipedia.org/wiki/Gastromyzon_ornaticauda"
+   },
+   {
+    "title": "FishBase: Gastromyzon ornaticauda",
+    "url": "https://www.fishbase.se/summary/Gastromyzon-ornaticauda.html"
+   },
+   {
+    "title": "Quality Marine: Heavenly Hillstreams",
+    "url": "https://qualitymarine.com/news/heavenly-hillstreams"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "blue-zebra-borneo-sucker",
+  "name": "Blue Zebra Borneo Sucker",
+  "scientific": "Gastromyzon sp. 'SK03'",
+  "aliases": [
+   "Bluefin zebra hillstream loach",
+   "Blue zebra hillstream loach",
+   "Double blue zebra Borneo loach",
+   "Blue Borneo sucker"
+  ],
+  "varieties": [],
+  "covers": [
+   "blue-zebra-borneo-sucker-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Riam Kiwa stream system in South Kalimantan, Indonesian Borneo",
+  "sizeCm": 5.5,
+  "bodyShape": "flat",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more in a wide, shallow tank rather than a tall one.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "spirulina gel food",
+   "blanched spinach"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "White clouds, small danios, stream gobies and shrimp are safe company. Avoid large, pushy grazers and anything that needs heat above 25 C.",
+  "care": "It is a specialist film grazer, not a cleaner for a new tank: seed smooth stones with algae first and rotate them in. Provide very strong oxygenation; excess meaty food can cause gut trouble.",
+  "sexing": "Females are wider with a rounder head, easiest to see from below.",
+  "look": {
+   "primary": "#23262b",
+   "secondary": "#5aa0d0",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Gastromyzon sp. SK03",
+    "url": "https://www.seriouslyfish.com/species/gastromyzon-sp-sk03"
+   },
+   {
+    "title": "The Fish Barn: Blue Zebra Hillstream Loach",
+    "url": "https://thefishbarn.co.uk/product/blue-zebra-hillstream-loach/"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "bloody-mary-hillstream-loach",
+  "name": "Bloody Mary Hillstream Loach",
+  "scientific": "Gastromyzon sp. 'Bloody Mary'",
+  "aliases": [
+   "Red Lamandau hillstream loach",
+   "Double red Borneo loach",
+   "Bloody Mary Borneo loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "bloody-mary-hillstream-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Borneo, in fast rocky streams; the species is undescribed and its exact locality is uncertain",
+  "sizeCm": 5,
+  "bodyShape": "flat",
+  "minTankL": 80,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   3,
+   12
+  ],
+  "minGroup": 5,
+  "groupNote": "Five or six; they are social but still spar over the best rocks.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "fine sinking granules",
+   "frozen cyclops",
+   "blanched courgette"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   25,
+   55
+  ],
+  "compatibility": "Suited to a river tank with white clouds, danios, small gobies and dwarf shrimp. Do not pair with cichlids, large loaches or competing hillstream fish such as Beaufortia.",
+  "care": "Red shows on the fins and upper tail and is strongest on settled fish grazing dark stones. Sold under a trade name with no formal description, so treat care ranges as those of its close relatives: cool, fast, oxygen-rich and algae covered.",
+  "sexing": "Females are broader and fuller, seen from above.",
+  "look": {
+   "primary": "#2e2320",
+   "secondary": "#c62f2a",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "AquaBota: Gastromyzon sp. Bloody Mary",
+    "url": "https://www.aquabota.com/gb/alguivores-gobies-loricariides/21097-gastromyzon-viriosus-28-32cm-wild-8715897343902.html"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Hillstream Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/hillstream-loach-"
+   },
+   {
+    "title": "Quality Marine: Heavenly Hillstreams",
+    "url": "https://qualitymarine.com/news/heavenly-hillstreams"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "katibas-sucker-loach",
+  "name": "Katibas Sucker Loach",
+  "scientific": "Gastromyzon katibasensis",
+  "aliases": [
+   "Katibas Borneo sucker"
+  ],
+  "varieties": [],
+  "covers": [
+   "katibas-sucker-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Headwaters of the Katibas River, Sarawak, Malaysian Borneo",
+  "sizeCm": 4.5,
+  "bodyShape": "flat",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6,
+   7.5
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more, following what works for its close relatives.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "spirulina gel food",
+   "frozen cyclops"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   25,
+   60
+  ],
+  "compatibility": "Choose only small, quiet stream fish like white clouds and Stiphodon gobies, and shrimp. Larger sucker loaches push such a small grazer off its food.",
+  "care": "Very rarely exported, with no published aquarium record, so every value here is borrowed from related Gastromyzon. The wild fish is Near Threatened with a small range; look for a seller who can show legal origin, or choose a commoner species.",
+  "sexing": "Undescribed; in related species females are wider.",
+  "look": {
+   "primary": "#8e3a2c",
+   "secondary": "#c8463a",
+   "pattern": "plain",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "FishBase: Gastromyzon katibasensis",
+    "url": "https://www.fishbase.se/summary/Gastromyzon-katibasensis.html"
+   },
+   {
+    "title": "Sarawak Museum: New species of Gastromyzon from Lanjak-Entimau",
+    "url": "https://museum.sarawak.gov.my/web/subpage/webpage_view/538"
+   },
+   {
+    "title": "Seriously Fish: Gastromyzon ctenocephalus (close relative)",
+    "url": "https://www.seriouslyfish.com/species/gastromyzon-ctenocephalus"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "mottled-hillstream-loach",
+  "name": "Mottled Hillstream Loach",
+  "scientific": "Gastromyzon sp. 'SK02'",
+  "aliases": [
+   "SK02 red tail hillstream loach",
+   "Red tail Borneo sucker",
+   "Red tail hillstream loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "mottled-hill-stream-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Headwaters of the Amandit stream in the Meratus mountains, South Kalimantan, Indonesian Borneo",
+  "sizeCm": 5.5,
+  "bodyShape": "flat",
+  "minTankL": 75,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.8
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more. Males climb on top of each other in contests that look rough but do no damage.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "spirulina gel food",
+   "small frozen foods as a treat"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Works with danios, rasboras, halfbeaks and Rhinogobius gobies that enjoy moving water. Keep it away from large or competitive bottom fish.",
+  "care": "Turn the tank over at least ten times an hour, keep it near 22 C and leave the green film on the rocks for it. The shop name 'mottled' is not tied to one species; this record describes the brown-mottled, red-tailed Borneo sucker most often described that way.",
+  "sexing": "Females are broader with a rounder head than males.",
+  "look": {
+   "primary": "#4a3728",
+   "secondary": "#c23a2c",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Gastromyzon sp. SK02",
+    "url": "https://www.seriouslyfish.com/species/gastromyzon-sp-sk02"
+   },
+   {
+    "title": "Quality Marine: Heavenly Hillstreams",
+    "url": "https://qualitymarine.com/news/heavenly-hillstreams"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "spotted-borneo-sucker",
+  "name": "Spotted Borneo Sucker",
+  "scientific": "Gastromyzon ctenocephalus",
+  "aliases": [
+   "Borneo sucker",
+   "Blue dorsal Borneo sucker",
+   "Gastromyzon punctulatus (misapplied)",
+   "Hong Kong pleco (misnomer)",
+   "Spotted hillstream loach"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Sarawak and Sambas river headwaters in western Borneo",
+  "sizeCm": 5,
+  "bodyShape": "flat",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more; single fish decline.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "blanched spinach",
+   "spirulina gel food",
+   "frozen bloodworm as a treat"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   12,
+   25
+  ],
+  "compatibility": "White clouds, small danios, otocinclus, gobies and shrimp all work. It is easily bullied off rocks by tiger hillstream loaches and by Chinese algae eaters.",
+  "care": "The commonest Borneo sucker and usually mislabelled as Gastromyzon punctulatus, whose fins are yellow rather than blue. Give it a mature tank, pebbles with algae and strong aeration; light feeding of meaty foods avoids gut problems.",
+  "sexing": "Females are heavier with a rounder head; males carry fine rough bumps on the head and front fins.",
+  "look": {
+   "primary": "#2a2622",
+   "secondary": "#6fa3c8",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Gastromyzon ctenocephalus",
+    "url": "https://www.seriouslyfish.com/species/gastromyzon-ctenocephalus"
+   },
+   {
+    "title": "Loaches Online: Gastromyzon ctenocephalus",
+    "url": "https://www.loaches.com/species-index/gastromyzon-ctenocephalus"
+   },
+   {
+    "title": "Tropical Fish Hobbyist: Keeping Hillstream Loaches",
+    "url": "https://www.tfhmagazine.com/articles/freshwater/hillstream-loach-care"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Hillstream Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/hillstream-loach-"
+   },
+   {
+    "title": "Loaches Online forum: Gastromyzon identification",
+    "url": "https://forums.loaches.com/viewtopic.php?p=997"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "zebra-borneo-sucker",
+  "name": "Zebra Borneo Sucker",
+  "scientific": "Gastromyzon zebrinus",
+  "aliases": [
+   "Striped Borneo sucker",
+   "Striped hillstream loach",
+   "Zebra hillstream loach"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Upper Sambas River, West Kalimantan, Indonesian Borneo",
+  "sizeCm": 6,
+  "bodyShape": "flat",
+  "minTankL": 75,
+  "minTankLengthCm": 75,
+  "tempC": [
+   20,
+   24
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more. It often arrives mixed in with the spotted Borneo sucker and the two can be kept together.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "blanched kale",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "territorial",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Peaceful with small cyprinids, stream gobies, small torrent catfish and shrimp. Large or territorial bottom fish are the main hazard.",
+  "care": "Provide fast, clean, cool water and bright light over smooth stones so film keeps growing. Use only old, leached wood and fit a close lid, because it walks up wet glass.",
+  "sexing": "Females are plumper and often slightly larger.",
+  "look": {
+   "primary": "#1f1d1a",
+   "secondary": "#dccf9e",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Gastromyzon zebrinus",
+    "url": "https://www.seriouslyfish.com/species/gastromyzon-zebrinus"
+   },
+   {
+    "title": "Loaches Online: Gastromyzon zebrinus",
+    "url": "https://www.loaches.com/species-index/gastromyzon-zebrinus"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "saddle-back-loach",
+  "name": "Saddle-back Loach",
+  "scientific": "Homaloptera orthogoniata",
+  "aliases": [
+   "Saddleback loach",
+   "Orchid loach",
+   "Lizard loach",
+   "Gecko loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "saddle-back-loaches"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Borneo, in clear, fast forest streams of Sarawak and Kalimantan",
+  "sizeCm": 11,
+  "bodyShape": "slender",
+  "minTankL": 130,
+  "minTankLengthCm": 120,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more; in smaller numbers it clings to one spot and stops feeding boldly.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "live or frozen daphnia",
+   "frozen bloodworm",
+   "brine shrimp",
+   "mysis",
+   "algae film on rocks"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "needs-cover",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   20,
+   45
+  ],
+  "compatibility": "Calm with other hillstream loaches, danios and Garra. It goes frantic when it smells food and can knock tiny fish aside, while warm-water or slow-water fish need the opposite conditions.",
+  "care": "It travels badly and is often starved on arrival, so quarantine it in strong flow and offer live or frozen food several times a day. Unlike round Borneo suckers it cannot live mainly on algae.",
+  "sexing": "Mature females are larger and fuller bodied.",
+  "look": {
+   "primary": "#b98a55",
+   "secondary": "#3a2518",
+   "pattern": "two-tone",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Homaloptera orthogoniata",
+    "url": "https://www.seriouslyfish.com/species/homaloptera-orthogoniata"
+   },
+   {
+    "title": "Loaches Online: Homaloptera orthogoniata",
+    "url": "https://www.loaches.com/species-index/homaloptera-orthogoniata"
+   },
+   {
+    "title": "Wikipedia: List of freshwater aquarium fish species",
+    "url": "https://en.wikipedia.org/wiki/List_of_freshwater_aquarium_fish_species"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "red-gecko-loach",
+  "name": "Red Gecko Loach",
+  "scientific": "Homaloptera confuzona",
+  "aliases": [
+   "Lizard loach",
+   "Gecko loach"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Lower Mekong in Laos and Cambodia, and streams in southern Thailand",
+  "sizeCm": 8.5,
+  "bodyShape": "slender",
+  "minTankL": 120,
+  "minTankLengthCm": 120,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more of its own kind bring it out into view.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 2,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "live or frozen daphnia",
+   "brine shrimp",
+   "mysis",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "needs-cover",
+   "cool-water",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   6
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "White clouds, danios and other hillstream loaches make good company. Its rush at feeding time alarms very small, timid fish.",
+  "care": "The hard part is the first month: many arrive thin, so feed small frozen foods often and keep oxygen at maximum. After that, strong flow, rounded boulders and a covered tank see it through.",
+  "sexing": "Females are slightly larger and rounder.",
+  "look": {
+   "primary": "#a8623c",
+   "secondary": "#3f2418",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Homaloptera confuzona",
+    "url": "https://www.seriouslyfish.com/species/homaloptera-confuzona"
+   },
+   {
+    "title": "Loaches Online: Homaloptera confuzona",
+    "url": "https://www.loaches.com/species-index/homaloptera-confuzona"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Red Gecko Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/red-gecko-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "green-lizard-loach",
+  "name": "Green Lizard Loach",
+  "scientific": "Homalopteroides tweediei",
+  "aliases": [
+   "Alligator hillstream loach",
+   "Homaloptera tweediei",
+   "Lizard loach",
+   "Gecko fish"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Peninsular Malaysia, the lower Mekong and western Borneo",
+  "sizeCm": 4.5,
+  "bodyShape": "slender",
+  "minTankL": 60,
+  "minTankLengthCm": 60,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6.4,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more; pairs and trios stay out of sight.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 1,
+  "temperament": "peaceful",
+  "difficulty": "advanced",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "baby brine shrimp",
+   "daphnia",
+   "cyclops"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "high-oxygen",
+   "escape-artist",
+   "medication-sensitive",
+   "scaleless",
+   "slow-eater",
+   "needs-cover",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   6
+  ],
+  "priceUsd": [
+   15,
+   30
+  ],
+  "compatibility": "Needs calm neighbours such as small rasboras, spotted Borneo suckers and small gobies. Busy danios and big loaches clear the food before it moves. It may eat fish fry and newborn shrimp.",
+  "care": "It is a sit-and-wait hunter, not an algae eater, and often ignores pellets. Target feed tiny frozen foods by pipette near its perch, in clean, well-oxygenated moving water.",
+  "sexing": "Females may be plumper and broader; not dependable.",
+  "look": {
+   "primary": "#8d8a5a",
+   "secondary": "#4a3f28",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Homalopteroides tweediei",
+    "url": "https://www.seriouslyfish.com/species/homalopteroides-tweediei"
+   },
+   {
+    "title": "Loaches Online: Homaloptera tweediei",
+    "url": "https://www.loaches.com/species-index/homaloptera-tweediei"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "crimson-loach",
+  "name": "Crimson Loach",
+  "scientific": "Schistura sp. 'crimson'",
+  "aliases": [
+   "Jasper loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "crimson-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Shallow, fast forest streams around Nilambur, Kerala, southern India",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "minTankL": 120,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 1,
+  "groupNote": "Keep one, a proven pair, or ten or more in a big tank. Groups of three or four usually end with losses.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "mosquito larvae",
+   "sinking pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "fin-nipper",
+   "high-oxygen",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "digger",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Use quick upper-level fish such as Devario, danios, Opsarius and small barbs as distraction. It attacks other stone loaches, and corydoras, kuhli loaches and long-finned fish should never share its tank.",
+  "care": "Break up the floor with stones and wood so fish cannot see each other, and run strong, oxygen-rich flow. It is an undescribed species from a protected forest area, so check where the seller got it.",
+  "sexing": "Males show deeper red on the front of the body and swollen cheeks; females are pinker and fuller.",
+  "look": {
+   "primary": "#b8432f",
+   "secondary": "#3a2620",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Crimson Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/crimson-loach"
+   },
+   {
+    "title": "Loaches Online: Schistura sp. Crimson",
+    "url": "https://www.loaches.com/species-index/schistura-sp-crimson"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "galaxy-loach",
+  "notWith": ["corydoras"],
+  "name": "Galaxy Loach",
+  "scientific": "Mesonoemacheilus guentheri",
+  "aliases": [
+   "Gunther's loach",
+   "Nemacheilus guentheri",
+   "Noemacheilus guentheri"
+  ],
+  "varieties": [],
+  "covers": [
+   "galaxy-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Western Ghats streams of Tamil Nadu and Kerala, southern India",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 90,
+  "minTankLengthCm": 80,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 5,
+  "groupNote": "Sources differ: some advise four or more, others one, a pair or ten-plus. Five in a well-broken-up tank is workable, and more is safer than three.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "frozen daphnia",
+   "frozen bloodworm",
+   "brine shrimp",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "high-oxygen",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Said to be the calmer cousin of the zodiac loach. Mix with danios, Devario, Garra and robust hillstream loaches, but not with other stone loaches, corydoras or long-finned fish.",
+  "care": "Clean, fast, well-aerated water over gravel and cobbles decides success, because it reacts badly to organic waste. Feed small frozen foods several times a week to hold the spotted pattern.",
+  "sexing": "Males have a small flap under the eye and thicker pectoral rays; females are slightly larger and rounder.",
+  "look": {
+   "primary": "#4b2f22",
+   "secondary": "#e3c56b",
+   "pattern": "spots",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Mesonoemacheilus guentheri",
+    "url": "https://www.seriouslyfish.com/species/mesonoemacheilus-guentheri"
+   },
+   {
+    "title": "Loaches Online: Mesonoemacheilus guentheri",
+    "url": "https://www.loaches.com/species-index/mesonoemacheilus-guentheri"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Galaxy Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/galaxy-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "zodiac-loach",
+  "name": "Zodiac Loach",
+  "scientific": "Mesonoemacheilus triangularis",
+  "aliases": [
+   "Batik loach",
+   "Nemacheilus triangularis",
+   "Noemacheilus triangularis"
+  ],
+  "varieties": [],
+  "covers": [
+   "zodiac-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Forest streams of the Western Ghats in Kerala and Tamil Nadu, southern India",
+  "sizeCm": 7,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   20,
+   25
+  ],
+  "ph": [
+   6.2,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "A single fish, a true pair or a large group all work; six is the smallest useful group and ten spreads aggression better.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "omnivore",
+  "foods": [
+   "frozen daphnia",
+   "frozen bloodworm",
+   "brine shrimp",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "high-oxygen",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Good with danios, Devario, small barbs, Garra and sturdy hillstream loaches such as Sewellia. Corydoras, small Borneo suckers and any other stone loach of similar shape are likely to be chased.",
+  "care": "Stack stones so there are more gaps than fish and aim a powerhead along the tank. Change a third of the water weekly, as it does not tolerate a build-up of waste.",
+  "sexing": "Females are slightly larger and round out when ripe; males have a small flap below the eye.",
+  "look": {
+   "primary": "#6b4028",
+   "secondary": "#ead9a8",
+   "pattern": "marbled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Mesonoemacheilus triangularis",
+    "url": "https://www.seriouslyfish.com/species/mesonoemacheilus-triangularis"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Zodiac Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/zodiac-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hovering-zebra-loach",
+  "name": "Hovering Zebra Loach",
+  "scientific": "Micronemacheilus cruciatus",
+  "aliases": [
+   "Yunnanilus cruciatus",
+   "Vietnamese multi-banded zebra loach",
+   "Laos pygmy multi-stripe loach",
+   "Banded dwarf loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "hovering-zebra-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Coastal rivers of central Vietnam",
+  "sizeCm": 3.5,
+  "bodyShape": "slender",
+  "minTankL": 55,
+  "minTankLengthCm": 60,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6,
+   7.2
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 8,
+  "groupNote": "Eight at least and fifteen looks better; the whole group hangs in open water like tiny rasboras.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "moderate",
+  "diet": "omnivore",
+  "foods": [
+   "daphnia",
+   "baby brine shrimp",
+   "cyclops",
+   "microworms",
+   "crushed flake"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   6,
+   14
+  ],
+  "compatibility": "For quiet nano tanks with chili rasboras, green neon rasboras, white clouds or pygmy corydoras. Barbs, large danios and botias scare it off its food. Baby shrimp may be eaten.",
+  "care": "Fragile on import, so give it a mature, heavily planted tank with sand and floating cover, and feed very small foods twice a day. Egg-scattering among fine leaves is possible once the group is settled.",
+  "sexing": "Females are rounder and slightly larger.",
+  "look": {
+   "primary": "#d8c79a",
+   "secondary": "#2b2722",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Micronemacheilus cruciatus",
+    "url": "https://www.seriouslyfish.com/species/micronemacheilus-cruciatus"
+   },
+   {
+    "title": "Loaches Online: Yunnanilus cruciatus",
+    "url": "https://www.loaches.com/species-index/yunnanilus-cruciatus"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Hovering Zebra Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/hovering-zebra-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "rosy-loach",
+  "name": "Rosy Loach",
+  "scientific": "Physoschistura mango",
+  "aliases": [
+   "Petruichthys sp. rosy",
+   "Tuberoschistura arakanensis (misapplied)",
+   "Yunnanilus sp. orange",
+   "Burmese pink loach",
+   "Rosy botia"
+  ],
+  "varieties": [],
+  "covers": [
+   "rosy-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Shallow plant-filled wetlands near Hopong, Shan State, Myanmar",
+  "sizeCm": 3,
+  "bodyShape": "slender",
+  "minTankL": 45,
+  "minTankLengthCm": 45,
+  "tempC": [
+   21,
+   26
+  ],
+  "ph": [
+   6.8,
+   7.8
+  ],
+  "gh": [
+   5,
+   18
+  ],
+  "minGroup": 10,
+  "groupNote": "Ten or more, with several males, so the orange colour and midwater dancing show.",
+  "levels": [
+   "bottom",
+   "mid"
+  ],
+  "activity": 4,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "easy",
+  "diet": "omnivore",
+  "foods": [
+   "baby brine shrimp",
+   "daphnia",
+   "cyclops",
+   "microworms",
+   "crushed flake"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "low",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive"
+  ],
+  "lifespanYears": [
+   3,
+   5
+  ],
+  "priceUsd": [
+   7,
+   17
+  ],
+  "compatibility": "A natural partner for celestial pearl danios, which come from the same waters, and for other nano fish and adult cherry shrimp. Anything over about 5 cm or boisterous takes its food.",
+  "care": "Small bodies burn through food, so offer tiny meals two or three times a day in a planted tank with sand. Dense moss lets some fry survive with the adults.",
+  "sexing": "Males are slim and orange with a solid side stripe; females are larger, greyer and speckled.",
+  "look": {
+   "primary": "#e08a4c",
+   "secondary": "#4a3a30",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Physoschistura mango",
+    "url": "https://www.seriouslyfish.com/species/physoschistura-mango"
+   },
+   {
+    "title": "Loaches Online: Rosy Loach",
+    "url": "https://www.loaches.com/species-index/tuberoschistura-arakanensis"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Rosy Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/rosy-loach"
+   },
+   {
+    "title": "Aquarium Co-Op: ten loaches compared",
+    "url": "https://www.aquariumcoop.com/blogs/aquarium/yoyo-loach"
+   },
+   {
+    "title": "Aquatic Arts: loach price list",
+    "url": "https://aquaticarts.com/collections/loaches"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "japanese-monitor-lizard-loach",
+  "name": "Japanese Monitor Lizard Loach",
+  "scientific": "Niwaella delicata",
+  "aliases": [
+   "Ajime loach",
+   "Ajime dojo",
+   "Cobitis delicata",
+   "Japanese loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "japanese-monitor-lizard-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Clear upper rivers of central Honshu, Japan",
+  "sizeCm": 10,
+  "bodyShape": "slender",
+  "minTankL": 90,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   23
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   1,
+   12
+  ],
+  "minGroup": 5,
+  "groupNote": "Five or more; it is gregarious and surprisingly bold once settled.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "algae film on rocks",
+   "algae wafers",
+   "sinking granules",
+   "frozen daphnia",
+   "mosquito larvae"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "yes",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "escape-artist",
+   "jumper",
+   "fine-sand",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   25,
+   60
+  ],
+  "compatibility": "White clouds, danios, hillstream loaches and Rhinogobius gobies suit its cool, quick water. Warm-water communities and rough stone loaches do not.",
+  "care": "Unusually for a loach of its shape it grazes algae film, so it needs mature stones and vegetable-based food rather than bloodworm every day. Keep it near 20 C with strong current and a close-fitting lid.",
+  "sexing": "Hard to tell when young; old females are 1 to 2 cm longer and deeper bodied.",
+  "look": {
+   "primary": "#c9b487",
+   "secondary": "#4e3a26",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Niwaella delicata",
+    "url": "https://www.seriouslyfish.com/species/niwaella-delicata"
+   },
+   {
+    "title": "Loaches Online: Japanese Loach",
+    "url": "https://www.loaches.com/species-index/niwaella-delicata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Japanese Monitor Lizard Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/japanese-monitor-lizard-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "laos-blackline-torpedo-loach",
+  "name": "Laos Blackline Torpedo Loach",
+  "scientific": "Nemacheilus longistriatus",
+  "aliases": [
+   "Blackline torpedo loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "laos-blackline-torpedo-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Main channel and backwaters of the Mekong in Thailand and Laos, over sand and bedrock",
+  "sizeCm": 12,
+  "bodyShape": "slender",
+  "minTankL": 130,
+  "minTankLengthCm": 100,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 4,
+  "groupNote": "Four or more, with stones placed so each can break eye contact.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "frozen daphnia",
+   "frozen bloodworm",
+   "brine shrimp",
+   "sinking pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "high-oxygen",
+   "needs-cover",
+   "fine-sand",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   12,
+   30
+  ],
+  "compatibility": "Open-water danios, Devario and rasboras are the best company, and Garra or hillstream loaches can share the floor. Schistura and other stone loaches may fight with it in small tanks.",
+  "care": "Treat it as a river fish: long tank, sand with scattered stones, high oxygen and weekly changes of a third or more. Daily small frozen foods keep weight on imported fish.",
+  "sexing": "No clear differences are recorded; females are probably heavier.",
+  "look": {
+   "primary": "#cdb98c",
+   "secondary": "#2a241d",
+   "pattern": "lateral-stripe",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Nemacheilus longistriatus",
+    "url": "https://www.seriouslyfish.com/species/nemacheilus-longistriatus"
+   },
+   {
+    "title": "FishBase: Nemacheilus longistriatus",
+    "url": "https://www.fishbase.se/summary/Nemacheilus-longistriatus.html"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "red-tailed-squirrel-loach",
+  "name": "Red-tailed Squirrel Loach",
+  "scientific": "Aborichthys elongatus",
+  "aliases": [
+   "Red-tailed striped sand loach",
+   "Nemacheilus elongatus"
+  ],
+  "varieties": [],
+  "covers": [
+   "red-tailed-squirrel-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Himalayan foothill streams in Darjeeling district, West Bengal, India",
+  "sizeCm": 8,
+  "bodyShape": "slender",
+  "minTankL": 110,
+  "minTankLengthCm": 90,
+  "tempC": [
+   18,
+   23
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   4,
+   12
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more. Males bite each other over burrows and then share them again, so offer several.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "mysis",
+   "brine shrimp",
+   "daphnia",
+   "sinking pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Good with zebra danios, Devario, Garra and sturdy hillstream loaches in a cool river tank. Its frantic feeding unsettles calm fish, and corydoras, kuhli loaches and long-finned fish suffer.",
+  "care": "Rest large stones on the glass before adding gravel, because males tunnel underneath and can topple them. Keep it below about 23 C with strong flow; it fades quickly in stale, warm water.",
+  "sexing": "Males have more rings in the tail; females are fuller with stronger body markings.",
+  "look": {
+   "primary": "#b79a68",
+   "secondary": "#c9402b",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Aborichthys elongatus",
+    "url": "https://www.seriouslyfish.com/species/aborichthys-elongatus"
+   },
+   {
+    "title": "Loaches Online: Aborichthys elongatus",
+    "url": "https://www.loaches.com/species-index/aborichthys-elongatus"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "three-banded-sumo-loach",
+  "name": "Three-banded Sumo Loach",
+  "scientific": "Schistura ataranensis",
+  "aliases": [
+   "Tri-band sumo loach",
+   "Schistura cf. balteata",
+   "Sumo loach II",
+   "Chubby loach"
+  ],
+  "varieties": [
+   "Pink form",
+   "Yellow form"
+  ],
+  "covers": [
+   "three-banded-sumo-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Ataran River basin on the Myanmar and Thailand border, in steep, stony streams",
+  "sizeCm": 9,
+  "bodyShape": "stocky",
+  "minTankL": 100,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 1,
+  "groupNote": "One, a known pair, or ten or more in a large rocky tank. Threes and fours tend to fight until one or two are left.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp",
+   "sinking pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "high-oxygen",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Shoals of danios, Devario or small barbs overhead make it bolder and spread its attention. Do not combine it with other Schistura, corydoras, kuhli loaches or slow long-finned fish.",
+  "care": "Rockwork that blocks every sight line matters more than volume. Give strong current, high oxygen and stable readings, and check the external filter when cleaning, since fry have turned up there.",
+  "sexing": "Mature males have puffed-out cheeks, clearest from above; females are thicker in the belly.",
+  "look": {
+   "primary": "#d98a78",
+   "secondary": "#3a2622",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Schistura cf. balteata",
+    "url": "https://www.seriouslyfish.com/species/schistura-cf-balteata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Tri-Band Sumo Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/tri-band-sumo-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "sumo-loach",
+  "name": "Sumo Loach",
+  "scientific": "Schistura balteata",
+  "aliases": [
+   "Nemacheilus balteatus",
+   "Orange saddle-back loach"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Tenasserim drainage of southern Myanmar and neighbouring western Thailand",
+  "sizeCm": 9,
+  "bodyShape": "stocky",
+  "minTankL": 100,
+  "minTankLengthCm": 90,
+  "tempC": [
+   22,
+   26
+  ],
+  "ph": [
+   6.3,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 1,
+  "groupNote": "Safest as a single fish or proven pair; the alternative is ten or more, never three or four.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "brine shrimp",
+   "daphnia",
+   "sinking pellets"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "digger",
+   "high-oxygen",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   12,
+   28
+  ],
+  "compatibility": "Leaves fast midwater fish such as Opsarius, danios and Devario alone but drives other bottom loaches away. Corydoras, kuhlis and slow-moving fish are poor choices.",
+  "care": "Sold side by side with the three-banded sumo; the true sumo has no black bar at the base of the tail. Give it one defended cave under rockwork in fast, clean water with small live or frozen foods most days.",
+  "sexing": "Males have broad cheeks and mouth; females are fuller bodied.",
+  "look": {
+   "primary": "#d0814f",
+   "secondary": "#2f211c",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Schistura balteata",
+    "url": "https://www.seriouslyfish.com/species/schistura-balteata"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Sumo Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/sumo-loach"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tiger-stone-loach",
+  "name": "Tiger Stone Loach",
+  "scientific": "Pogonoschistura kohchangensis",
+  "aliases": [
+   "Ornate tiger sand loach",
+   "Schistura kohchangensis",
+   "Nemacheilus kohchangensis",
+   "Nemacheilus deignani"
+  ],
+  "varieties": [],
+  "covers": [
+   "tiger-stone-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Southeastern Thailand, including Koh Chang, and southwestern Cambodia",
+  "sizeCm": 8.5,
+  "bodyShape": "slender",
+  "minTankL": 100,
+  "minTankLengthCm": 90,
+  "tempC": [
+   21,
+   25
+  ],
+  "ph": [
+   6.5,
+   7.5
+  ],
+  "gh": [
+   2,
+   12
+  ],
+  "minGroup": 1,
+  "groupNote": "Not a shoaling fish. Keep one, or several only where stones divide the floor into separate territories.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp",
+   "sinking pellets",
+   "algae wafers"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "territorial",
+   "conspecific-aggression",
+   "high-oxygen",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   8,
+   20
+  ],
+  "compatibility": "Boisterous rather than vicious: fine under danios, Devario, small barbs and with Sewellia or Beaufortia. Too hectic for corydoras, kuhli loaches and long-finned fish.",
+  "care": "The shop name is loose, so confirm what you are buying; other barred stone loaches need similar care but can be fiercer. Provide fast, well-aerated water, cobbles and small portions, because it gorges.",
+  "sexing": "Males have a small flap under the eye and thick pectoral rays; females are slightly fuller.",
+  "look": {
+   "primary": "#c9a765",
+   "secondary": "#3b2a1c",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Pogonoschistura kohchangensis",
+    "url": "https://www.seriouslyfish.com/species/pogonoschistura-kohchangensis"
+   },
+   {
+    "title": "Loaches Online: Ornate Tiger Sand Loach",
+    "url": "https://www.loaches.com/species-index/schistura-kohchangensis"
+   }
+  ],
+  "confidence": "low"
+ },
+ {
+  "id": "barito-loach",
+  "name": "Barito Loach",
+  "scientific": "Kapuasia falaris",
+  "aliases": [
+   "Kapuasia falaris loach"
+  ],
+  "varieties": [],
+  "covers": [
+   "barito-loach"
+  ],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Barito River basin, South Kalimantan, Indonesian Borneo",
+  "sizeCm": 7.5,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   5.8,
+   7.2
+  ],
+  "gh": [
+   1,
+   10
+  ],
+  "minGroup": 5,
+  "groupNote": "Reported peaceful with its own kind; start with five or more, since a small number hides all day.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "mosquito larvae",
+   "tubifex",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "needs-cover",
+   "burrower",
+   "high-oxygen",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   8
+  ],
+  "priceUsd": [
+   15,
+   40
+  ],
+  "compatibility": "Early reports describe it as gentle with all tank mates, so try rasboras, small barbs, danios and Borneo suckers. Avoid territorial Schistura and large botias.",
+  "care": "Only named in 2024, so experience is thin. It wedges into rock crevices or pushes into gravel and bursts out at feeding time, so provide stacked rounded stones, good oxygen and meaty foods.",
+  "sexing": "Males have a round flap under the eye and skin ridges between thicker pectoral rays; females grow slightly larger.",
+  "look": {
+   "primary": "#efe0d2",
+   "secondary": "#33201a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Aquarium Glaser: Kapuasia falaris",
+    "url": "https://www.aquariumglaser.de/en/fisharchive/kapuasia-falaris-2/"
+   },
+   {
+    "title": "Kottelat, Tan and Hasan 2024: Kapuasia falaris, a new species of nemacheilid loach from Borneo",
+    "url": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2024/12/RBZ-2024-0035.pdf"
+   }
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "zipper-loach",
+  "name": "Zipper Loach",
+  "scientific": "Paracanthocobitis botia",
+  "aliases": [
+   "Acanthocobitis botia",
+   "Eyespot loach",
+   "Mottled loach",
+   "Nemacheilus botia"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Brahmaputra basin in Assam, India; closely related species across South Asia are sold under the same name",
+  "sizeCm": 9,
+  "bodyShape": "slender",
+  "minTankL": 100,
+  "minTankLengthCm": 80,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6.2,
+   7.2
+  ],
+  "gh": [
+   4,
+   14
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more; singles stay hidden.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "easy",
+  "breeding": "advanced",
+  "diet": "carnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "brine shrimp",
+   "small sinking pellets"
+  ],
+  "wasteFactor": 0.9,
+  "flow": "moderate",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "fine-sand",
+   "needs-cover",
+   "high-oxygen",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   6,
+   15
+  ],
+  "compatibility": "The best stone loach for a community: safe with danios, rasboras, small barbs, kuhli loaches and Borneo suckers. Keep it apart from Schistura, which bully it.",
+  "care": "It sieves sand through its gills for food, so a soft sandy area is a must alongside rocks and moving water. Larger rounded gravel in one corner gives accidental spawns a chance.",
+  "sexing": "Males are slimmer with a groove below the eye; females are fuller.",
+  "look": {
+   "primary": "#b49a6a",
+   "secondary": "#3d2f20",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Paracanthocobitis botia",
+    "url": "https://www.seriouslyfish.com/species/acanthocobitis-botia"
+   },
+   {
+    "title": "Loaches Online: Zipper Loach",
+    "url": "https://www.loaches.com/species-index/acanthocobitis-botia"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Zipper Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/zipper-loach-"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "chinese-rainbow-loach",
+  "name": "Chinese Rainbow Loach",
+  "scientific": "Traccatichthys pulcher",
+  "aliases": [
+   "Rainbow loach",
+   "Rainbow mountain loach",
+   "Beautiful hillstream loach",
+   "Micronemacheilus pulcher",
+   "Nemacheilus pulcher"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Guangxi, Guangdong and Hainan, southern China",
+  "sizeCm": 11,
+  "bodyShape": "slender",
+  "minTankL": 150,
+  "minTankLengthCm": 100,
+  "tempC": [
+   19,
+   24
+  ],
+  "ph": [
+   6.6,
+   7.5
+  ],
+  "gh": [
+   3,
+   12
+  ],
+  "minGroup": 5,
+  "groupNote": "Five or more, because aggression spread over a group stays at the level of nips.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 4,
+  "temperament": "semi-aggressive",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "omnivore",
+  "foods": [
+   "frozen bloodworm",
+   "daphnia",
+   "mysis",
+   "sinking pellets",
+   "flake"
+  ],
+  "wasteFactor": 1,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "no",
+  "flags": [
+   "cool-water",
+   "high-oxygen",
+   "conspecific-aggression",
+   "digger",
+   "fine-sand",
+   "needs-cover",
+   "shrimp-eater",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   5,
+   8
+  ],
+  "priceUsd": [
+   15,
+   35
+  ],
+  "compatibility": "Lively partner for danios, white clouds in groups, small barbs and robust hillstream loaches. Quiet bottom fish and long-finned species are stressed by it.",
+  "care": "Colour is at its best around 22 C in fast, clean water with daily frozen food. Give sand to dig in and a separate shelter for every fish.",
+  "sexing": "Not known for certain; males may be brighter and females stouter.",
+  "look": {
+   "primary": "#7a5a34",
+   "secondary": "#3f9a86",
+   "pattern": "mottled",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Chinese Rainbow Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/chinese-rainbow-loach"
+   },
+   {
+    "title": "Loaches Online: Traccatichthys pulcher",
+    "url": "https://www.loaches.com/species-index/traccatichthys-pulcher"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "serpent-loach",
+  "name": "Serpent Loach",
+  "scientific": "Serpenticobitis octozona",
+  "aliases": [
+   "Snake loach",
+   "Eight-banded serpent loach"
+  ],
+  "varieties": [],
+  "covers": [],
+  "kind": "fish",
+  "group": "loach",
+  "origin": "Sekong River basin, southern Laos",
+  "sizeCm": 6,
+  "bodyShape": "slender",
+  "minTankL": 80,
+  "minTankLengthCm": 75,
+  "tempC": [
+   23,
+   26
+  ],
+  "ph": [
+   6,
+   7
+  ],
+  "gh": [
+   2,
+   10
+  ],
+  "minGroup": 6,
+  "groupNote": "Six or more is close to essential; it is very social and peaceful within the group.",
+  "levels": [
+   "bottom"
+  ],
+  "activity": 3,
+  "temperament": "peaceful",
+  "difficulty": "moderate",
+  "breeding": "not-in-aquaria",
+  "diet": "carnivore",
+  "foods": [
+   "frozen daphnia",
+   "baby brine shrimp",
+   "frozen bloodworm",
+   "micro pellets"
+  ],
+  "wasteFactor": 0.8,
+  "flow": "high",
+  "plantSafe": "yes",
+  "shrimpSafe": "caution",
+  "flags": [
+   "high-oxygen",
+   "needs-cover",
+   "scaleless",
+   "medication-sensitive",
+   "wild-caught"
+  ],
+  "lifespanYears": [
+   4,
+   7
+  ],
+  "priceUsd": [
+   10,
+   25
+  ],
+  "compatibility": "Choose small current-loving fish such as danios, small Devario, rasboras and Borneo suckers. Do not mix it with Schistura or other loaches of the same shape, which push it aside.",
+  "care": "Give strong, oxygen-rich flow over fine gravel and pebbles and feed small live or frozen foods every day; dry food alone is not enough. Weekly changes of a third keep waste low.",
+  "sexing": "No differences have been described.",
+  "look": {
+   "primary": "#2f2620",
+   "secondary": "#dcc99a",
+   "pattern": "vertical-bars",
+   "fins": "short"
+  },
+  "sources": [
+   {
+    "title": "Seriously Fish: Serpenticobitis octozona",
+    "url": "https://www.seriouslyfish.com/species/serpenticobitis-octozona"
+   },
+   {
+    "title": "Maidenhead Aquatics Fishkeeper: Serpent Loach",
+    "url": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/serpent-loach"
+   }
+  ],
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,152 @@
+{
+ "file": "species-dwarf-cichlids",
+ "ids": [
+  "subocellatus-krib",
+  "nudiceps-dwarf-cichlid",
+  "transvestite-dwarf-cichlid",
+  "thayers-dwarf-acara",
+  "spade-tailed-checkerboard-cichlid",
+  "black-stripe-dwarf-cichlid",
+  "heckel-discus"
+ ],
+ "hashes": {
+  "subocellatus-krib": "22046f616a18",
+  "nudiceps-dwarf-cichlid": "894935b428cd",
+  "transvestite-dwarf-cichlid": "711f66346fdc",
+  "thayers-dwarf-acara": "d90b3493e4a5",
+  "spade-tailed-checkerboard-cichlid": "13b17b74a7ac",
+  "black-stripe-dwarf-cichlid": "26b7ad94693d",
+  "heckel-discus": "0b1091627a2a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "subocellatus-krib",
+  "nudiceps-dwarf-cichlid",
+  "transvestite-dwarf-cichlid",
+  "thayers-dwarf-acara",
+  "spade-tailed-checkerboard-cichlid",
+  "black-stripe-dwarf-cichlid",
+  "heckel-discus"
+ ],
+ "corrections": [
+  {
+   "id": "nudiceps-dwarf-cichlid",
+   "path": "sexing",
+   "current": "\"Females are smaller and rounder with a violet belly and a visible egg tube. Males are longer, with stripes in the upper half of the tail.\"",
+   "proposed": "\"Females are smaller and rounder with a violet belly and a prominent egg tube near spawning. Males are longer with extended dorsal and anal fins. Both sexes have stripes in the upper half of the tail.\"",
+   "reason": "The upper tail stripes distinguish the species from N. nudiceps and occur in both sexes. They cannot distinguish males from females.",
+   "sourceUrl": "https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=180&genusname=Nanochromis&speciesname=parilus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "transvestite-dwarf-cichlid",
+   "path": "flags",
+   "current": "[\"blackwater\",\"digger\",\"territorial\",\"conspecific-aggression\",\"needs-cover\",\"fine-sand\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"blackwater\",\"digger\",\"territorial\",\"conspecific-aggression\",\"needs-cover\",\"fine-sand\",\"shrimp-eater\"]",
+   "reason": "Aquarium Glaser reports regular availability of captive-bred fish and very rare availability of wild specimens. The wild-caught flag misrepresents typical sourcing.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/nanochromis-transvestitus-2/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "spade-tailed-checkerboard-cichlid",
+   "path": "sizeCm",
+   "current": "6.5",
+   "proposed": "9",
+   "reason": "Several specialist accounts report adult males around 9 cm and females around 6 cm. The current value underestimates adult males.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/25-perchlike-fishes/25d-perchlike-fishes-4-south-american-dwarf-cichlids/dicrossus_maculatus_checkerboard_cichlids_part_3_en/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "spade-tailed-checkerboard-cichlid",
+   "path": "minGroup",
+   "current": "6",
+   "proposed": "2",
+   "reason": "Juveniles shoal, but adults can be maintained as a pair. Requiring six adults in the stated minimum tank risks territorial conflict between males.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/will-checkerboard-cichlids-suit-my-set-up/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "spade-tailed-checkerboard-cichlid",
+   "path": "groupNote",
+   "current": "\"Keep 6 or more in a loose group over open sand, with more females than males.\"",
+   "proposed": "\"Keep a pair or one male with several females. Give each female cover and keep additional males in much larger tanks.\"",
+   "reason": "Adult males defend territories. Breeding accounts support one male with several females in an 80 cm aquarium and substantially more space for multiple males.",
+   "sourceUrl": "https://e-akvarium.cz/dicrossus-maculatus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "spade-tailed-checkerboard-cichlid",
+   "path": "flags",
+   "current": "[\"blackwater\",\"needs-cover\",\"jumper\",\"wild-caught\",\"medication-sensitive\",\"slow-eater\",\"territorial\"]",
+   "proposed": "[\"needs-cover\",\"jumper\",\"wild-caught\",\"medication-sensitive\",\"slow-eater\",\"territorial\"]",
+   "reason": "The species is associated primarily with clearwater habitats in the Tapajos region. The blackwater designation is misleading.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/mec.15855",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "spade-tailed-checkerboard-cichlid",
+   "path": "care",
+   "current": "\"Demands even softer, more acidic water than the lyretail checkerboard, usually pure reverse osmosis water with leaves. Many fish never learn dry food, so plan on daily live or frozen meals.\"",
+   "proposed": "\"Keep in clean, soft, acidic water. Very soft water below pH 5.5 is mainly needed for breeding. Many fish refuse dry food, so plan on daily live or frozen meals.\"",
+   "reason": "The comparison with the lyretail is reversed. Specialist accounts distinguish routine maintenance from the extreme water conditions needed for successful egg development. Pure reverse osmosis water is unnecessary for routine care and can be unstable.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/25-perchlike-fishes/25d-perchlike-fishes-4-south-american-dwarf-cichlids/dicrossus_maculatus_checkerboard_cichlids_part_3_en/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "spade-tailed-checkerboard-cichlid",
+   "path": "sexing",
+   "current": "\"Size does not help, as females can be as big as males. Males show a blue sheen on the cheeks and gill covers; females often have orange pelvic fins.\"",
+   "proposed": "\"Adult males are usually larger, with more elaborate fins and a blue sheen on the cheeks and gill covers. Females often have orange pelvic fins.\"",
+   "reason": "Although Seriously Fish reports similar sizes, multiple independent specialist and breeding accounts describe substantially larger adult males.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/dwarf-cichlidsn-a",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "heckel-discus",
+   "path": "compatibility",
+   "current": "\"Cardinal tetras, pencilfish and small whiptail catfish live well in the same hot, acidic water. Farmed discus and angelfish can pass on parasites and bacteria that wild fish have not met.\"",
+   "proposed": "\"Choose cardinal tetras and only pencilfish or whiptail catfish that tolerate the tank temperature. Farmed discus and angelfish can pass on parasites and bacteria that wild fish have not met.\"",
+   "reason": "Commonly sold whiptails such as Rineloricaria fallax have recommended temperatures below the Heckel discus range. Several popular pencilfish also have an upper limit of 28 C.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/rineloricaria-fallax",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "heckel-discus",
+   "path": "care",
+   "current": "\"It does not adapt to hard or alkaline water the way farmed discus do, so permanent reverse osmosis water below pH 6.2 is required. Expect weeks of quarantine and patient feeding.\"",
+   "proposed": "\"Keep in very soft, acidic water. If using reverse osmosis water, remineralise it lightly and keep conditions stable. Expect weeks of quarantine and patient feeding.\"",
+   "reason": "Heckels require suitable water chemistry, but reverse osmosis is not compulsory when the source water is suitable. Experienced suppliers also maintain wild Heckels at pH up to 6.5.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-do-i-need-for-discus/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "thayers-dwarf-acara",
+   "note": "Adult size reports vary from roughly 8 to 12 cm, and recommended pair volumes vary considerably. The existing values are at the low end but not conclusively unsafe."
+  },
+  {
+   "id": "black-stripe-dwarf-cichlid",
+   "note": "The stated lifespan is plausible, but strong species-specific evidence for medication sensitivity is limited."
+  },
+  {
+   "id": "spade-tailed-checkerboard-cichlid",
+   "note": "Species-specific evidence for medication sensitivity is limited. Published husbandry sources also disagree on the preferred adult group size."
+  },
+  {
+   "id": "heckel-discus",
+   "note": "FishBase includes the lower Trombetas in its distribution, while field specialist Heiko Bleher questions that locality."
+  }
+ ]
+}

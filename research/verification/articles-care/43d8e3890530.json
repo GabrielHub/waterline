@@ -1,0 +1,92 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "adding-new-fish",
+  "acclimation-methods",
+  "quarantine-tank"
+ ],
+ "hashes": {
+  "adding-new-fish": "782cbb7d9165",
+  "acclimation-methods": "762d131a8b34",
+  "quarantine-tank": "0615a785e5f0"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "adding-new-fish",
+  "acclimation-methods",
+  "quarantine-tank"
+ ],
+ "corrections": [
+  {
+   "id": "adding-new-fish",
+   "path": "sections.4.body",
+   "current": "\"Topping up an existing shoal is one of the easier introductions. Shoaling fish such as tetras, rasboras and corydoras accept more of their own kind quickly, and a bigger group usually means calmer fish. Buy enough to make a difference. Taking a tired group of four up to ten is better than taking it to six.\\n\\nMatch the species exactly. Several rasboras and corydoras look alike in the shop and will only loosely join each other.\\n\\nIt is harder with species that keep a ranking. Tiger barbs, gouramis and most cichlids will test newcomers. Add several at once, of similar size to the residents, so attention is spread out. Never add a single small juvenile to a settled group of adult cichlids.\\n\\nDo not add a second male betta to a tank with a betta in it, whatever the size of the tank.\"",
+   "proposed": "\"Topping up an existing shoal is one of the easier introductions. Shoaling fish such as tetras, rasboras and corydoras accept more of their own kind quickly, and a bigger group usually means calmer fish. Buy enough to make a difference. Taking a tired group of four up to ten is better than taking it to six.\\n\\nMatch the species exactly. Several rasboras and corydoras look alike in the shop and will only loosely join each other.\\n\\nIt is harder with species that keep a ranking. For tiger barbs, add several at once, of similar size to the residents, so attention is spread out. Check the species and sex before adding gouramis or cichlids. Some will attack others of their own kind. Never add a single small juvenile to a settled group of adult cichlids.\\n\\nDo not add a second male betta to a tank with a betta in it, whatever the size of the tank.\"",
+   "reason": "Adding several gouramis or cichlids indiscriminately can provoke serious aggression. Many commonly kept gouramis should have only one male per tank, and some territorial cichlids are best kept individually.",
+   "sourceUrl": "https://www.aqueon.com/resources/care-guides/gouramis",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "acclimation-methods",
+   "path": "keyFacts.0.value",
+   "current": "\"15 to 30 minutes, sealed bag, lights off\"",
+   "proposed": "\"15 to 30 minutes, sealed ordinary bag, lights off. Never float a breather bag.\"",
+   "reason": "Breather bags rely on gas exchange through their walls. Floating them can restrict oxygen exchange and suffocate the animals.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/faqs/how-to-acclimate-new-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "acclimation-methods",
+   "path": "sections.2.body",
+   "current": "\"Drip acclimation spreads the change over a longer time. It suits dwarf shrimp, snails, wild-caught fish and anything going into water with very different hardness.\\n1. Match temperature by floating first.\\n2. Tip animals and bag water into a clean container that is deeper than it is wide.\\n3. Run airline tubing from the tank as a siphon. Tie a loose knot in it or use a valve to get 1 to 2 drops per second.\\n4. Add gentle aeration if you can, and cover the container.\\n5. Wait until the volume has at least tripled, or until a TDS meter shows the two waters nearly match. This takes 1 to 3 hours.\\n6. Net the animals into the tank.\\n\\nWatch the temperature. A small container in a cool room can lose several degrees in two hours, which undoes the good you are doing. Stand it in a warm place, or float it in the tank.\"",
+   "proposed": "\"Drip acclimation spreads the change over a longer time. It suits dwarf shrimp, snails, wild-caught fish and anything going into water with very different hardness.\\n1. Match temperature by floating an ordinary bag. Keep breather bags out of the water and let them warm near the tank.\\n2. Tip animals and bag water into a clean container that is deeper than it is wide.\\n3. Run airline tubing from the tank as a siphon. Tie a loose knot in it or use a valve to get 1 to 2 drops per second.\\n4. Add gentle aeration if you can, and cover the container.\\n5. Wait until the volume has at least tripled, or until a TDS meter shows the two waters nearly match. This takes 1 to 3 hours.\\n6. Net the animals into the tank.\\n\\nWatch the temperature. A small container in a cool room can lose several degrees in two hours, which undoes the good you are doing. Stand it in a warm place, or float it in the tank.\"",
+   "reason": "Shrimp are commonly shipped in breather bags. These must remain exposed to air during temperature adjustment.",
+   "sourceUrl": "https://www.theshrimpfarm.com//posts/acclimating-shrimp/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "acclimation-methods",
+   "path": "sections.3.body",
+   "current": "\"Fish posted overnight or longer need different handling. In a sealed bag they breathe out carbon dioxide, which makes the water acidic. They also release ammonia, which is far less harmful in acidic water because most of it is in the ionised form.\\n\\nWhen you open the bag, carbon dioxide escapes and pH climbs. The same ammonia then shifts towards its toxic form while the fish are still sitting in it. A long drip can therefore do more harm than the change of water.\\n\\nFloat the bag unopened until the temperature matches. Then open it, net the fish out and put them straight into the quarantine tank. If there is a large difference in hardness, ask the seller for their numbers beforehand and set the quarantine tank to match. You can then bring it towards your own water over the next few weeks. A conditioner that binds ammonia, added as the bag is opened, buys a little time if you cannot move the fish at once.\"",
+   "proposed": "\"Fish posted overnight or longer need different handling. In an ordinary sealed bag they breathe out carbon dioxide, which lowers the pH. They also release ammonia, which is far less harmful in acidic water because most of it is in the ionised form.\\n\\nWhen you open the bag, carbon dioxide escapes and pH climbs. The same ammonia then shifts towards its toxic form while the fish are still sitting in it. A long drip can therefore do more harm than the change of water.\\n\\nFloat an ordinary bag unopened until the temperature matches. Keep a breather bag out of the water on the tank lid for 30 to 60 minutes instead. Then open it, net the fish out and put them straight into the quarantine tank. If there is a large difference in hardness, ask the seller for their numbers beforehand and set the quarantine tank to match. You can then bring it towards your own water over the next few weeks. A conditioner that binds ammonia, added as the bag is opened, buys a little time if you cannot move the fish at once.\"",
+   "reason": "Gas-permeable shipping bags require different handling. Aquarium Co-Op specifically recommends keeping them on the aquarium lid during temperature adjustment. Carbon dioxide lowers pH without necessarily making the water acidic.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/faqs/how-to-acclimate-new-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "acclimation-methods",
+   "path": "sections.4.body",
+   "current": "\"Keep the light off until the next day and skip feeding until then. Expect pale colours and hiding.\\n\\nWatch breathing for the first hour. Fast gill movement that settles within an hour or two is normal after a journey. Gasping at the surface, rolling, or lying on one side is not. Increase aeration, check temperature, and test ammonia and nitrite in the tank.\\n\\nShrimp often sit still for a few hours and then begin to graze. Deaths over the following week, often around the first moult, usually point to a mineral or copper problem in the tank, not to the hour of acclimation.\\n\\nDispose of bag water down a drain, never into a pond or stream. Wash your hands afterwards. Shop water can carry fish parasites, plant pests and some bacteria that infect people through cuts.\"",
+   "proposed": "\"Keep the light off until the next day and skip feeding until then. Expect pale colours and hiding.\\n\\nWatch breathing for the first hour. Fast gill movement that settles within an hour or two is normal after a journey. Gasping at the surface, rolling, or lying on one side is not. Increase aeration, check temperature, and test ammonia and nitrite in the tank.\\n\\nShrimp often sit still for a few hours and then begin to graze. Deaths over the following week, especially around a moult, can follow rushed acclimation, unsuitable mineral levels, copper exposure or poor water quality.\\n\\nDispose of bag water down a drain, never into a pond or stream. Wash your hands afterwards. Shop water can carry fish parasites, plant pests and some bacteria that infect people through cuts.\"",
+   "reason": "Rushed acclimation can cause moulting problems and delayed deaths. Timing alone cannot distinguish acclimation stress from copper exposure, mineral problems or other water quality issues.",
+   "sourceUrl": "https://www.shrimpscience.com/articles/drip-acclimation/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "quarantine-tank",
+   "path": "sections.4.body",
+   "current": "\"Fish parasites cannot live on plants for long, but some have resting stages that travel in water or on wet leaves. Rinse new plants, remove dying leaves and snail eggs, and keep them in a fish-free container for two to four weeks if you can. Plants grown in sterile gel cups do not need this.\\n\\nSnails and shrimp can carry the same free stages in their water. A few weeks apart from fish is a reasonable step, and never dose them with copper.\\n\\nFrogs need longer. Chytrid fungus can take two months to show in dwarf frogs, so hold them for at least 60 days.\\n\\nWhen the tank is empty, break it down. Wash and disinfect the glass, net and siphon, rinse well, and let everything dry fully. Return the sponge to the main tank only if no disease appeared. If there was illness, throw the sponge away and seed a new one.\"",
+   "proposed": "\"Fish parasites cannot live on plants for long, but some have resting stages that travel in water or on wet leaves. Rinse new plants, remove dying leaves and snail eggs, and keep them in a fish-free container for two to four weeks if you can. Plants grown in sterile gel cups do not need this.\\n\\nSnails and shrimp can carry the same free stages in their water. A few weeks apart from fish is a reasonable step, and never dose them with copper.\\n\\nFrogs need longer. Chytrid fungus can take two months to show in dwarf frogs, so hold them for at least 60 days.\\n\\nWhen the tank is empty, break it down. Wash and disinfect the glass, net and siphon, rinse well, and let everything dry fully. Disinfect the sponge before returning it to the main tank, even if no disease appeared, or discard it and seed a new one.\"",
+   "reason": "Apparently healthy fish can carry pathogens. Merck and aquatic veterinary guidance require disinfection of quarantine equipment, including filter media, before reuse in the main tank.",
+   "sourceUrl": "https://cafishvet.com/fish-tanks/correct-quarantine-tank-setup/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "adding-new-fish",
+   "note": "I could not verify that jumping peaks on the first night or that the stated death timelines reliably distinguish transport stress from disease."
+  },
+  {
+   "id": "acclimation-methods",
+   "note": "I could not establish a general one-to-two-hour threshold for normal rapid breathing after transport across freshwater species."
+  }
+ ]
+}

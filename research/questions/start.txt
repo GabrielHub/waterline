@@ -1,0 +1,5191 @@
+# Questions as people type them, one a line. "node scripts/train-ear.ts" learns from this folder.
+# == id starts a meaning of src/advisor/meanings.ts. What it is, and is not, stands below it.
+# Write real names and numbers, or {animal} {fish} {shrimp} {snail} {plant} {material} {illness} {number}.
+# Marks go first: [planned] [cycling] [running] [toxic] for the tank, [after id] for a follow-up, [toxic; after id] for both.
+
+== set-up
+# How to begin with a tank: I bought one, what now, the steps, what goes in first. Cycling alone is cycle-how.
+steps to set up a fish tank
+what order do i set everything up
+how to set up my first aquarium
+where do i start
+total beginner where do i start
+total noob where do i even start
+im new to this what do i do first
+never had fish before where do i start
+what are the first steps
+how do i get started
+new to fish keeping any advice
+got a tank for christmas what now
+just bought a tank what now
+i got a new tank what do i do first
+how do i start
+got given a tank what do i do with it
+new to fish keeping any tips
+any advice for a beginner
+which way round do i do things substrate then water
+do i put the gravel in before the water
+do i fill the tank before the plants
+substrate first or water first
+do i put water in before gravel
+how do i set up a tank
+how do i set up an aquarium step by step
+walk me through setting up a tank
+talk me through it from the beginning
+from scratch
+starting from scratch how does this work
+whats step one
+what is the very first step
+what do i do after i bought the tank
+unboxed the tank and now what
+unpacked everything what now
+ive got the tank the filter and the heater what next
+tank is on the stand now what
+the empty tank is standing here what do i do
+i have an empty tank
+got a tank from a neighbour no idea how to start
+my aunt gave me her old aquarium how do i get it going
+bought a second hand tank how do i get it ready
+found my old tank in the loft and want to start again
+want to start again after 10 years how did it go
+i want to get into fish keeping
+i want to start an aquarium
+thinking of getting fish how do i begin
+id like fish what do i need to do first
+first tank
+my first aquarium
+first time fish owner
+first timer here
+newbie here help
+complete newbie with a 60 litre tank
+absolute beginner
+i have no idea what im doing
+i know nothing about fish tanks
+explain it to me like im five how to start a tank
+whats the right order
+in what order do things go in
+what goes in first
+what goes in the tank first
+sand first or plants first
+plants first or water first
+do i plant before i fill
+fill it halfway then plant
+does the wood go in before the sand
+rocks before or after the substrate
+do i put rocks on the glass or on top of the gravel first
+do i attach the filter before i add water
+do i plug in the heater before the water is in
+when do i turn the filter on after filling
+what do i do on the first day
+what happens on day one
+day 1 what do i have to do
+what do i need to do this weekend to get the tank going
+how long does it take to set up a tank
+how do i prepare the tank
+do i need to wash the tank before i use it
+do i rinse a new tank before filling
+how do i fill the tank without making a mess of the sand
+how do i fill it without stirring everything up
+pour water on a plate is that how you fill it
+how do i start a planted tank
+starting a planted tank any order of doing things
+setting up a 60p what order hardscape soil plants water
+dry start or flood right away
+hardscape first then soil right
+how do i set up a shrimp tank
+setting up a betta tank
+how do i set up a goldfish tank properly the shop just said fill it
+the shop said just add water and fish is that really all
+is it true that you just fill it and go
+so i have a tank now
+so i bought an aquarium today
+got my tank today
+new tank day
+ive decided to get an aquarium
+i want to do it right from the start
+how do i do this properly
+what should i know before i start
+what do beginners get wrong
+common beginner mistakes
+what are the biggest mistakes with a new tank
+tips for a first tank
+tips for a newbie
+give me a plan for my new tank
+is there a checklist for setting up a tank
+do you have a guide for beginners
+where should i begin
+how do i begin
+get started
+setup
+set up help
+setting up
+[planned] what do i do first
+[planned] how do i begin with this one
+[planned] ok i have everything what do i do with it
+[after shopping-list] got all that now what
+[after shopping-list] and then
+[after tank-to-buy] ok bought it what now
+[after place] and then what do i do
+[after set-up] what comes after that
+[after set-up] and before the water
+[after set-up] in which order
+[after set-up] step by step please
+new tank
+new tank what do i do
+new aquarium what first
+set up tank
+set up my first fish tank
+seting up a tank
+setting up an aquariam for the first time
+how to start
+how to start a fish tank
+how to start a aquarium
+how do you start an aquarium
+how do i make a fish tank
+how do i build an aquarium from nothing
+start new tank
+starting a fish tank
+starting out
+just starting out
+just getting started with fish
+im brand new to aquariums
+beginner here
+i am a beginner
+im a begginer with a new tank
+never kept fish
+never done this before
+where to start
+where do i even begin
+what do i do with a new tank
+what do i do with an empty tank
+the box is here how do i put it all together
+tank arrived what do i do
+my kit arrived today what now
+tank filter light all here now what
+everything is bought now i want to build it
+helping my son set up his first tank what do we do first
+my kids got a tank for their birthday and i know nothing
+my husband brought home an aquarium what now
+got a free tank from facebook what do i do with it
+i want fish but i dont know what to do first
+what do i need to do before i get fish
+what do i need to do before the fish come
+do i put water in first or decorate first
+decorations before the water or after
+gravel wood plants water is that the order
+does the soil go in before the stones
+what comes after the gravel
+sand is in what comes next
+filled it with sand and water what comes next
+is there anything i should do before i fill it
+what should i do the first week with a new tank
+first week with a new tank what to do
+first steps
+next steps for my new tank
+from empty glass box to fish tank how
+beginner guide
+beginner tips
+beginner advice
+newbie tips
+any tips for starting
+any advice before i start
+whats the easiest way to start
+how hard is it to start an aquarium
+aquarium for dummies
+scaping day tomorrow what order do i go in
+hardscape is done what next
+aquascape first steps soil slope wood stones plants
+reset my tank and start over how do i go about it
+breaking down my old tank and starting fresh what steps
+i am starting with an empty tank what do i do
+empty tank what comes first
+empty tank and no idea what to do
+i want an aquarium what do i do first
+i want an aquarium how does it work
+im getting an aquarium what do i need to do
+decided on an aquarium what are the first steps
+just got an aquarium
+just bought an aquarium
+just bought my first tank
+i just set up a tank
+common mistakes when starting
+what mistakes do beginners make
+what mistakes should i avoid with my first tank
+what goes wrong with first tanks
+guide for beginners
+guide for setting up a tank
+guide to a new tank
+a simple guide please i have a new tank
+instructions for a new tank
+step by step setup
+steps for a new tank
+steps to start a tank
+soil then stones or stones then soil
+stones or soil first
+hardscape before soil
+hardscape or substrate first
+substrate then hardscape then plants then water
+substrate then water then plants
+gravel then water
+gravel is in what now
+sand is in and the wood is in now the water
+water is in what now
+filled the tank now what
+filled it and the filter runs now what
+tank is full of water what do i do now
+filter first or water first
+when do i turn everything on
+when do i switch the filter and heater on for the first time
+how do i put it all together
+how do i get my new aquarium going
+how do i get a tank up and running
+up and running how
+how do i go about setting up a tank
+how do i go about it
+what do i have to think of when i set up a tank
+what do i have to know as a beginner
+what should a beginner do first
+what should i do with my new tank first
+beginner mistakes
+what do most beginners do wrong
+guide for beginners please i just bought a tank
+what comes after the substrate
+what do i do before i fill the tank
+anything to do before filling it
+stones first then soil or the other way round
+got a tank for my birthday, now what
+bought everything, its all in boxes, what do i do first
+how does one start this hobby
+tell me from the beginning
+total newbie here where do i start
+im lost, how do i go about this
+walk me through it
+i want an aquarium. go.
+tank just arrived
+what comes first, water or fish
+setting up an aquarium for dummies
+instructions for the first day
+do i fill it before or after the plants
+in what order do i do all this
+too much information online, just tell me how to begin
+fresh start with an empty tank
+[planned] everything is here now, first step?
+[planned] ok lets do this, how
+[after shopping-list] got it all, and then
+[after set-up] and then
+[after tank-to-buy] and how do i start
+all the boxes are here, whats step one
+new to this, how does it go
+which way do i put it all together
+from empty glass to aquarium, how
+plan of action for a new tank please
+unboxed the tank today
+how do i do this without messing up
+soil then water or water then soil
+how do i get started with fish
+help me build my first tank
+got a second hand tank and want to start it up
+my kids gave me an aquarium, now what do i do
+[planned] ready to start, where do i begin
+how to start an aquarium
+got an empty tank here, what goes in first
+gravel is in, whats next
+what do i do on day one
+guide for someone who never had a tank
+someone gave me a used tank, how do i get going
+i just decided i want fish, where do i begin
+order of setting everything up
+from empty glass to fish, how
+we bought everything, now what
+
+== cycle-how
+# How to cycle a tank. What cycling means is word.
+how do i cycle a tank
+how to cycle without fish
+how do i get the bacteria going
+[cycling] what do i have to do while it cycles
+how does cycling work
+how do you cycle an aquarium
+how do i start the cycle
+how do i start cycling
+how do i do a fishless cycle
+fishless cycling how
+fishless cycle step by step
+steps for cycling a tank
+explain how to cycle a tank
+walk me through cycling
+cycling instructions
+cycling guide
+cycling for dummies
+cycling a tank for beginners
+cycle tank
+tank cycling
+how do i do the nitrogen cycle thing
+how do i do this cycling thing everyone talks about
+everyone says i have to cycle how do i do that
+people online say cycle your tank first how
+what do i have to do to cycle it
+what do i need to do for the cycle
+what exactly do i do during cycling
+what do i do every day while cycling
+what do i do now that i want to cycle
+how do i grow bacteria
+how do i grow good bacteria in the filter
+how do i get good bacteria into the tank
+how do i build up bacteria
+how do i get beneficial bacteria
+how do i feed the filter so that it grows bacteria from nothing
+how do i get the filter ready
+how do i mature a filter
+how do i mature my tank
+how do i prepare the water for fish
+how do i make the tank ready for fish
+how do i break in a new tank
+how do i run in a new tank
+run in the filter how
+running in a new aquarium
+best way to cycle a tank
+easiest way to cycle a tank
+safest way to cycle
+whats the proper way to cycle
+the correct method for cycling a new filter
+how do i cycle a small tank
+how do i cycle a 20 gallon
+how to cycle a nano
+how do i cycle a planted tank
+how do i cycle a shrimp tank
+how do i cycle a tank for a betta
+how do i cycle for goldfish
+how do i cycle a new canister
+how do i cycle a sponge filter
+how do i cycle without ammonia from a bottle
+do i just let the filter run or do i need to do something
+is it enough to let the tank stand for a while
+do i just leave the water running for a few weeks
+does it cycle by itself if i do nothing
+does an empty tank cycle on its own
+will the tank cycle with nothing in it
+the shop never told me about cycling how do i do it
+the shop told me to let it run with nothing in it is that cycling
+is it true that you just leave it running for a month
+i want to cycle my tank
+starting my cycle today
+filled the tank today want to cycle it
+how do i cycle again after everything died
+how do i restart the cycle
+do i have to do it again from the start how do i cycle a cleaned tank
+silent cycle how does that work
+dark start how do i do it
+doing a dark start with aquasoil
+[planned] how will i cycle this one
+[planned] what do i do to get the bacteria going in here
+[cycling] am i doing this right
+[cycling] do i just wait
+[cycling] do i have to do anything or just wait
+[after set-up] and how do i cycle it
+[after set-up] how does the cycling part work
+[after cycle-needed] ok so how do i do it
+[after cycle-needed] how then
+[after cycle-needed] ok what do i have to do
+[after word] and how do i do that
+[after word] how does it work
+[after word] how do i start that
+[after fish-now] ok so how do i cycle it
+cycle
+cycling
+cycle a tank
+cycle a new tank
+cycle the tank how
+cycle my tank
+cylce my tank how
+cicle a tank
+how to cycle
+how to cycle a tank
+how to cycle a new fish tank
+how to cycle an aquarium for beginners
+how to cycle properly
+how to do a fishless cycle
+fishless cycle
+fishless cycling
+i dont understand cycling what do i actually do
+i dont get this cycling business what are the steps
+cycling explained simply what do i do
+what do you do to cycle a tank
+what do i put in to cycle the tank
+what is needed to cycle a tank
+the filter needs bacteria how do i get them in there
+how do i get bacteria in my filter
+how do i start the bacteria
+how do i start the nitrogen cycle
+how do i establish the nitrogen cycle
+how do i establish a tank
+how do i get the tank established
+how do i season a tank
+how do i condition a new tank for fish over the next weeks
+how do i cycle it the right way
+i want to do it right and cycle first how
+doing my first cycle how does it go
+new filter how do i cycle it
+new tank want to cycle it without fish what do i do
+i read about cycling and want to do it whats the method
+set the tank up yesterday how do i start cycling
+tank is running now how do i cycle it
+water is in filter is on how do i cycle now
+just let it run or add something for the cycle
+is letting it run empty the same as cycling
+if i just let it run does it cycle
+recycle my tank after a crash how
+my filter died and i need to cycle again how
+cycle crashed how do i cycle it again
+[cycling] do i need to do anything while it cycles
+[cycling] what should i be doing while it cycles
+[cycling] what do i do in the meantime
+[cycling] what do i do during the cycle
+i want to cycle it properly how do i go about it
+i need to cycle it how
+i need to cycle my tank what do i do
+i have to cycle my tank how do i do that
+i am starting to cycle my tank what do i need to do
+start of the cycle what do i do
+start cycling
+start cycle
+start a cycle
+starting a cycle
+starting a fishless cycle
+beginning the cycle
+how do i begin cycling
+how do i kick off a cycle with no fish
+how do i mature a new filter before the fish come
+how do i mature a new tank
+how do i build up the filter bacteria
+how do i get the filter going with bacteria
+how do i cycle again after a crash
+how do i cycle a tank again from the beginning
+how do i cycle a tank from zero
+how do i cycle a tank with nothing in it
+how do i cycle an empty tank
+how do i cycle this tank
+how do i cycle this one
+how do i cycle it
+how to do the cycle
+how to do cycling right
+how does a fishless cycle work
+how does the cycle work
+how does the nitrogen cycle get started
+cycle method
+cycling method
+cycling steps
+cycling steps for a new tank
+cycling process step by step
+cycling plan
+cycling how to
+cycling how
+whats the procedure for cycling
+what do i do for cycling
+what does cycling involve
+what does it take to cycle a tank
+is cycling just waiting
+is it just waiting or do i add something
+do i have to add something to cycle
+do i just run the filter for a month
+[cycling] just wait or do something
+[cycling] what is my part in this do i just wait
+starting to cycle today what do i do
+i start my cycle today how
+let a new filter mature how
+show me how to cycle
+how does that cycling business work in practice
+bacteria part, how do i do that
+steps for running in a new tank
+how do i start the nitrogen thing
+do i just let it run empty
+what do i actually have to do to cycle
+simple cycling guide
+how do i get the good bacteria
+running in the tank, how exactly
+fishless cycle instructions
+[planned] how will i cycle it
+[after cycle-needed] alright, what do i do then
+[after cycle-needed] fine, how
+[after word] and how do you do that
+[cycling] what do i do all this time
+[cycling] am i doing the cycling right, what are the steps
+[after cycle-needed] ok how do i do it
+[after cycle-needed] and how does it work
+[after cycle-how-long] what do i have to do in that time
+[after cycle-how] do i add anything
+[after set-up] how do i do the cycling part
+how do i breed the bacteria
+what exactly do i do to get it cycled
+step by step cycling please
+water is in, filter is on, what else for the cycle
+getting the filter ready how
+make bacteria grow how
+which steps before fish go in, bacteria wise
+do i add something so it cycles
+how do people cycle a tank
+[cycling] what am i supposed to do now
+[cycling] is running the filter all i do
+how do i avoid new tank syndrome
+how do i prevent new tank syndrome
+what do i do while i wait for the bacteria
+is the water left running for weeks without fish
+do i have to put something in to cycle
+start the cycle over, how
+crashed tank, how do i cycle it again
+how do i build up the bacteria
+what exactly do i do to cycle
+do i just let it run
+
+== cycle-needed
+# Must a tank be cycled, can it be skipped, what happens without it.
+do i really have to cycle it
+what happens if i dont cycle
+can i skip the cycling thing
+do i need to cycle my tank
+do i have to cycle
+is cycling necessary
+is cycling really necessary
+is it necessary to cycle a tank
+is cycling important
+why do i need to cycle
+why do i have to cycle the tank
+why cycle
+why is cycling so important
+whats the point of cycling
+whats the point of waiting with an empty tank
+what is the cycle good for
+is cycling a myth
+is cycling just a way to sell more stuff
+is cycling just internet nonsense
+can i skip cycling
+can i skip the cycle
+can i get away without cycling
+can i just not cycle
+can i do it without cycling
+what if i skip it
+what if i dont cycle the tank
+what if i just put the fish in without cycling
+what happens to fish in an uncycled tank
+what can go wrong if i dont cycle
+will fish die if i dont cycle
+will my fish die in an uncycled tank
+is it bad if the tank isnt cycled
+is an uncycled tank dangerous
+how bad is it not to cycle
+do i need to cycle for a betta
+do bettas need a cycled tank
+does a betta bowl need cycling
+do i need to cycle for just one fish
+do i need to cycle a tank for goldfish
+do goldfish need a cycled tank
+do i need to cycle for shrimp
+do shrimp need a cycled tank
+do snails need a cycled tank
+do i need to cycle a small tank
+does a small tank need cycling as well
+does a nano tank have to be cycled
+does a planted tank need to cycle
+do i have to cycle if i have loads of plants
+do i need to cycle with plants
+heavily planted do i still have to cycle
+do i need to cycle if i use bottled spring water
+do i need to cycle again after moving
+do i have to cycle again if i get a new filter
+do i need to cycle a second tank
+do i need to cycle every time i add a fish
+can hardy fish go without cycling
+nobody told me i had to cycle
+the shop said i dont need to cycle
+the shop said cycling isnt necessary with their water stuff
+the guy in the shop laughed when i asked about cycling
+shop never mentioned a cycle do i really need it
+my parents never cycled and their fish lived for years
+we never did that when i was a kid why do i have to now
+my friend never cycled hers and the fish are fine
+is it true that you have to cycle a tank
+is it true that fish die without a cycle
+my gran kept goldfish in a bowl for years without any of that
+i dont want to cycle
+i really dont want to wait weeks do i have to
+i have no patience for cycling can i leave it out
+seems like a lot of fuss is cycling worth it
+is it worth cycling a 10 litre tank
+cycling yes or no
+must i cycle
+no cycle what happens
+does it matter if its not cycled
+who needs cycling
+do i need to do that nitrogen thing
+is the nitrogen cycle that important
+do i need good bacteria in the tank
+do i really need bacteria
+can fish live without the bacteria
+isnt changing the water enough instead of cycling
+cant i just change the water every day instead of cycling
+[planned] will this one need cycling
+[cycling] do i really have to finish this
+[cycling] can i stop cycling and just add the fish
+[after cycle-how] do i have to do that
+[after cycle-how] is that really necessary
+[after cycle-how] can i skip that
+[after cycle-how] what if i dont
+[after cycle-how] what happens if i dont do it
+[after set-up] do i have to cycle it
+[after word] do i have to do that
+[after word] is that important
+[after word] what happens if i dont
+[after cycle-how-long] cant i just skip it then
+[after bottled-bacteria] do i still have to cycle then
+do i have to cycle my tank
+do i realy need to cycle
+do i need to cycle
+need to cycle
+no cycling
+without cycling
+skip cycling
+skip the cycle
+not cycling
+cycling a must
+is it a must to cycle
+is it mandatory to cycle
+is it really that bad to skip the cycle
+what would happen without cycling
+what would happen if i didnt cycle
+could i just leave the cycling out
+could i just leave out the cycling step
+can i avoid cycling
+can i ignore the cycling advice
+do people really cycle their tanks
+does everybody cycle their tank
+does anyone actually do this cycling
+why do people cycle tanks
+why does everyone go on about cycling
+why cant i just add fish without cycling
+why cant fish go in an uncycled tank
+why is an uncycled tank bad for fish
+whats so bad about an uncycled tank
+does cycling make a difference
+does it make a difference if i cycle
+cycling seems pointless
+cycling is a waste of time right
+sounds like rubbish to me cycling
+i had tanks in the 80s and nobody cycled anything
+we just filled it and put fish in back then
+dad always said fresh water and fish in done
+my mate put his fish in the same day and they live so why cycle
+i never heard of cycling is it needed
+never heard of cycling before is it important
+the shop says cycling is old fashioned
+the shop said the water conditioner means no cycling
+isnt conditioner enough without a cycle
+if i use conditioner do i still have to cycle
+with a good filter do i still need to cycle
+with a big filter do i still need to cycle
+with just two shrimp do i need to cycle
+only one little betta does that need a cycle
+is a cycle needed for a 5 gallon betta tank
+is a cycle needed for snails only
+if i change water daily can i leave out the cycle
+do tanks without a filter need to cycle
+is cycling needed with aquasoil and tons of stems
+do i need to cycle again after a move
+do i need to cycle again if i change the filter
+do i need to cycle again after a deep clean
+do i need to cycle again with new gravel
+do i need to cycle again
+do i have to cycle again
+does it need cycling again
+does a tank need cycling twice
+does my tank need to be cycled
+does my new tank need cycling
+does this tank need to be cycled
+does it have to be cycled
+does it have to be cycled before fish
+does it need to be cycled
+does every tank need cycling
+does every filter need cycling
+is the cycle needed
+is the cycle necessary
+is the cycle important
+is a cycle really needed
+is this cycling thing really needed
+is this cycling thing for real
+could i change water every day in place of cycling
+daily water changes instead of cycling
+water changes instead of a cycle ok
+what if i change water often do i still need the cycle
+nobody told me about cycling is it really necessary
+nobody cycled in my family and fish lived is it needed
+my parents never did any cycling is it really a thing
+my neighbour never cycles and has healthy fish
+my dad says cycling is nonsense
+old school keepers never cycled why should i
+i see no reason to cycle
+give me one good reason to cycle
+reasons to cycle a tank
+why is cycling necessary
+why is it necessary to cycle
+why do tanks need to be cycled
+why should i cycle my tank first
+why should i wait and cycle when the water is clear
+what is cycling for
+what does cycling do for the fish
+what good does cycling do
+not cycling is it that bad
+not cycled is it that bad
+what are the dangers of an uncycled tank
+what are the risks if i dont cycle
+risk of not cycling
+after moving do i have to cycle again
+moved house does the tank need cycling again
+do i need to cycle again after moving the tank
+new filter do i need to cycle again
+daily water changes and no cycle would that do
+[after cycle-how] is it a must
+[after cycle-how] do i have to
+[after word] do i have to do it
+[after word] do i need that
+do i really have to wait that long before fish
+is the waiting thing a myth
+cant i just put them in on day one
+my dad never cycled anything
+the shop said i can add fish after a day, true?
+is it that important, cycling
+why cant fish go in straight away
+do i have to do this whole bacteria thing
+what if i dont bother
+everybody says wait weeks, nonsense or true
+what goes wrong if i skip it
+is it absolutely necessary to run in the tank
+do {shrimp} tanks need cycling as well
+must i cycle if i have plants
+[planned] four weeks of nothing, seriously?
+is that cycling thing really a must
+cant i skip the wait
+what if i put fish in right now without all that
+my friend put fish in the same day and theyre fine
+why do i have to wait weeks
+is cycling a scam to sell stuff
+just water and fish, why make it complicated
+seller says no waiting needed
+what is new tank syndrome and how do i avoid it
+
+== cycle-how-long
+# How long cycling takes, how much longer, why so long.
+[after cycle-how] how long does it take
+[after cycle-how] how long will that take
+[after cycle-how] how many weeks
+[after cycle-how] how long
+why is my cycle taking so long
+how long does cycling take
+how long does it take to cycle a tank
+how long does a fishless cycle take
+how long does a cycle usually take
+how long will my tank take to cycle
+how many weeks does cycling take
+how many days to cycle
+how long do i have to cycle
+how long do i need to cycle before i get fish
+how long until its cycled
+how long till my tank is cycled
+how much longer does the cycle take
+how much longer do i have to wait
+when will my tank be cycled
+when is it going to be finished cycling
+when will the cycle finish
+when does the cycle end
+is 2 weeks enough to cycle
+is one week enough for cycling
+is a month enough for the cycle
+can a tank cycle in a week
+can a tank be cycled in 24 hours
+can a tank be cycled after 3 days
+does it really take 6 weeks
+does it always take 4 to 6 weeks
+does it have to take that long
+does it take longer in cold water
+do big tanks take longer to cycle
+does a small tank cycle quicker than a big one
+does a bigger tank need longer for the bacteria
+how long do bacteria need to grow
+how long does it take for bacteria to grow in the filter
+how long do bacteria take to settle
+how long does the ammonia phase last
+how long does the nitrite phase last
+how long does nitrite take to go down in a cycle
+how long from nitrite to nitrate
+how long until ammonia drops when cycling
+how long before nitrites show up
+how long before i see nitrite
+how long to cycle with plants
+how long does a planted tank take to cycle
+how long does a dark start take
+how long does aquasoil leach
+how long with bottled bacteria
+how long with a used filter
+how long do i leave the tank running before fish
+how long should an aquarium run in
+how long do i let the filter run in
+how long should the tank stand before its cycled
+the shop said 24 hours is enough for the cycle
+the shop said a week everyone else says six who is right on the cycle time
+is it true that cycling takes 6 weeks
+cycle time
+cycling duration
+average time to cycle a tank
+why does it take so long
+why does cycling take forever
+this cycling is taking forever
+its taking ages
+cycling takes so long
+im so impatient how long is this going to take
+im 3 weeks in and its still not done
+week 5 of cycling and im getting bored
+day 20 of the cycle how many more
+its been 4 weeks of cycling how much longer
+been cycling since november
+[planned] how long will it take before this one is cycled
+[cycling] how long
+[cycling] how much longer
+[cycling] how long is it going to take
+[cycling] how many more days
+[cycling] how many weeks to go
+[cycling] when is it over
+[cycling] when will it be ready
+[cycling] when am i done
+[cycling] why is it taking so long
+[cycling] how far along am i
+[cycling] is it nearly done
+[after cycle-how] and how many days is that
+[after cycle-how] why does that take so long
+[after cycle-needed] how long does that take
+[after cycle-needed] and how long
+[after set-up] how long does the cycling take
+[after cycle-no-nitrite] when will it come
+[after cycle-no-nitrite] how long until it shows
+[after cycle-ammonia] how many weeks do i do that
+[after bottled-bacteria] how long does it take with them
+[after used-filter] how long does it take then
+[cycling] when will it be done
+how long to cycle
+how long to cycle a tank
+how long to cycle a fish tank
+how long to cycle a 20 gallon tank
+how long to cycle a 5 gallon
+how long to cycle a nano tank
+how long does it take for a tank to cycle
+how long does it take a tank to be cycled
+how long does the cycle take
+how long does the cycling proces take
+how long does cycleing take
+how long is a cycle
+how long is the cycling phase
+how long do i cycle for
+how long do you cycle a tank
+how many weeks to cycle a tank
+how many weeks for a cycle
+how many days does a cycle take
+how many months does it take to cycle
+days or weeks for cycling
+cycling time
+cycle length
+time to cycle
+time needed to cycle
+usual time for a cycle
+normal length of a cycle
+is it normal that cycling takes 8 weeks
+is it normal for it to take over a month to cycle
+shouldnt it be done by now its week 6
+shouldnt the cycle be finished after 5 weeks
+when does it finish cycling
+when should the cycle be done
+when should my tank be cycled if i start today
+if i start cycling now can i be done by easter
+if i start today when is it cycled
+how long before a new tank is cycled
+how long before the bacteria are there
+how long until there are enough bacteria
+how long until the filter is ready
+how long until my filter is mature
+how long does a filter need to mature
+how long does a new filter take to grow bacteria
+halfway through the cycle how long is left
+nitrite is up how much longer now
+nitrite is dropping how many days left
+im on day 12 how far to go
+its been 9 days of cycling how long to go
+started two weeks ago when is it finished
+why is cycling so slow
+why does cycling take weeks
+why cant it cycle quicker what takes so long
+what takes so long about cycling
+[cycling] how long now
+[cycling] how much time is left
+[cycling] will it be done next week
+[cycling] when does this end
+[after cycle-done] and how long does that take
+[after cycle-plants] how long does it take with plants
+3 weeks in and not done yet how much longer
+4 weeks in and still cycling is that long
+three weeks and its still cycling is that normal
+still cycling after a month is that normal
+still not done after 3 weeks how long does it normally take
+still cycling how long can it take
+how long can a cycle take at most
+whats the longest a cycle can take
+whats the shortest a cycle can take
+whats the normal time for a cycle
+how many days are left in my cycle
+how many more days until its cycled
+how many more days of cycling
+how many more weeks of cycling
+how many more weeks until its done cycling
+how much time does a cycle need
+how much time does it take to cycle
+how much time until its cycled
+start today done when
+started on monday when is it cycled
+started cycling on the 1st when is it over
+when will the cycle be over
+when will my cycle be done
+when will my cycle be finished
+when will my tank finish cycling
+when is the cycle normally done
+when can i expect the cycle to finish
+expected cycling time
+how long until nitrite drops
+how long until the nitrites are gone in the cycle
+how long does the first stage take
+how long does each stage of the cycle take
+how long does stage two last
+in how many weeks is a tank cycled
+will it be cycled in 2 weeks
+will it be cycled in a month
+will it be cycled by the end of the month
+two weeks enough to cycle
+is it possible that a cycle takes 3 months
+do i have to wait the whole 6 weeks
+do i really have to wait 6 weeks
+[cycling] do i have to wait much longer
+[cycling] how many more weeks
+3 weeks and still not done is that long
+three weeks of cycling and not finished is that normal
+still not finished after 3 weeks how long will it be
+when will this be over
+how many more weeks
+im on day 15 and nothing happens, how long does it go on
+still not done after three weeks, normal?
+when does the wait end
+how long is an empty tank empty
+usual duration of cycling
+start to finish, how many days
+its taking forever
+why does this take ages
+two weeks in, how much is left
+getting impatient here
+staring at water for weeks now
+[cycling] when is it finally done
+[cycling] is there an end in sight
+[toxic] when will it be safe for them
+[after cycle-how] how many weeks is that
+[after cycle-how] and how long
+[after cycle-how-long] still that long
+[after cycle-with-fish] how long does it go on
+[after bottled-bacteria] and how long does it take then
+how many more weeks of an empty tank
+when do i finally get to see something swimming
+tired of staring at empty water
+how long till i can stop waiting
+weeks or months
+does it always take a month
+how long is this going to take
+is five weeks normal
+when is the boring part over
+how much longer
+im so impatient
+how long do i have to look at an empty tank
+three weeks in and still waiting
+[cycling] roughly how many days to go
+ive been waiting three weeks, how many more
+my patience is running out
+day 18 now
+day {number} of cycling, when is it over
+[cycling] week three and i cant wait any more
+[cycling] im getting impatient
+three weeks in and nothing happens, how much longer
+im getting impatient, when is it done
+day {number} and still not ready
+how much longer does it take
+how long do i still have to wait
+[after fish-now] how much longer
+[after fish-now] how much longer do i have to wait
+[after fish-now] how many more days
+[after fish-now] ok when then
+[after fish-now] when then
+[after fish-now] so when is it time
+[after fish-now] how long until then
+[after add-these] ok when then
+[after add-these] so when can i
+[after add-these] when is it ready
+[after cycle-faster] so when
+[after cycle-faster] ok when then
+[after cycle-faster] when will it be done
+[after cycle-with-fish] when then
+[after cycle-how-long] how much longer
+[after cycle-how-long] and how much longer still
+[after cycle-done] how much longer will that take
+[after water-ok] how much longer
+[after water-ok] how much longer will it be like that
+[after cloudy] how much longer does that last
+[after cycle-stuck] how much longer now
+
+== cycle-faster
+# How to speed cycling up.
+how to cycle a tank fast
+quickest way to cycle a tank
+can i cycle a tank faster
+is there a way to speed up cycling
+how do i make the cycle quicker
+[after cycle-how-long] can i speed it up
+[after cycle-how-long] how do i speed it up
+[after cycle-how-long] can i make it faster
+[after cycle-how-long] any way to speed that up
+[after cycle-how-long] is there a quicker way
+can i speed up the cycle
+how do i speed up cycling
+speed up cycle
+speeding up a fishless cycle
+fastest way to cycle
+whats the fastest way to cycle a new tank
+fast cycle
+quick cycle
+instant cycle
+is an instant cycle possible
+can you cycle a tank overnight
+how do i cycle a tank in a week
+how do i cycle a tank in a few days
+how to get a tank cycled in 7 days
+is there a shortcut for cycling
+shortcuts for the cycle
+any tricks to cycle faster
+tricks to get bacteria to grow faster
+how do i make the bacteria grow faster
+how do i get the bacteria to multiply quicker
+what makes bacteria grow quicker
+what makes a cycle go faster
+what helps the cycle along
+what can i do to help the cycle
+what can i add to make it cycle faster
+can i boost the cycle
+boost the bacteria
+give the cycle a kick
+kickstart the cycle
+jump start the cycle
+jumpstart a tank
+how do i hurry it up
+hurry the cycle up
+can i hurry this up somehow
+i need it cycled by saturday
+i need the tank ready for my sons birthday next week can i cycle it quicker
+the tank has to be cycled by christmas
+fish are arriving next week and its not cycled how do i speed it up
+im moving house and have 5 days to cycle a tank
+how can i shorten the cycle
+reduce cycling time
+cut down cycling time
+get through the cycle quicker
+does warmer water speed up the cycle
+does a higher temperature make cycling faster
+does turning the heater up speed up cycling
+does 30 degrees help the bacteria grow faster
+does more air make the cycle quicker
+does an air stone speed up cycling
+does more flow help the cycle
+does more ammonia make it cycle faster
+if i add double the ammonia does it go quicker
+does a higher ph speed up the cycle
+does ph matter for the speed of cycling
+does kh help the cycle go faster
+does running two filters cycle it faster
+does more filter media make the cycle faster
+do water changes slow down the cycle
+does changing water slow the cycle
+does light slow down cycling
+what slows down the cycle
+does feeding the tank more make it quicker
+the shop said their stuff cycles a tank in one day
+is it true you can cycle a tank in 24 hours
+is there a way to skip the waiting
+i dont want to wait 6 weeks is there a faster way
+six weeks is too long can i do it quicker
+cant wait that long any tricks
+im impatient can i make it faster
+so is there any way to make it quicker
+[cycling] can i make it go faster
+[cycling] how do i speed this up
+[cycling] can i do anything to help
+[cycling] how can i help it along
+[cycling] any way to get it done sooner
+[after cycle-how] is there a faster way
+[after cycle-how] can i do it faster
+[after cycle-how] what would speed that up
+[after cycle-how-long] thats too long
+[after cycle-how-long] that long isnt there a trick
+[after cycle-how-long] is there a shortcut
+[after cycle-how-long] what helps
+[after cycle-needed] can it be done quicker at least
+[after cycle-running] would warmer be faster
+[after cycle-stuck] how do i get it moving again
+[after fish-now] can i make it ready sooner
+[after cycle-how-long] quicker please
+[after cycle-how-long] any shortcut
+cycle faster
+cycle quicker
+cycle a tank fast
+cycle fast
+cycle tank quickly
+cycle tank in 1 week
+cycle tank overnight
+fast cycling
+faster cycling
+quick cycling
+quicker cycling
+rapid cycle
+speed up
+speed up cycling
+speed up my cycle
+speed up the cycling proces
+speeding it up
+sped up cycle
+accelerate the cycle
+accelerate cycling
+get the tank cycled asap
+get it cycled as fast as possible
+what is the quickest method to cycle
+what is the fastest way to get a tank ready
+what speeds up cycling
+what speeds up the bacteria
+what can speed up a cycle
+things that make cycling faster
+ways to speed up the cycle
+hacks for cycling
+any hacks to cycle a tank quicker
+secret to a fast cycle
+can cycling be sped up
+can cycling go faster
+can it be done in less than 6 weeks
+can i do it in half the time
+can i save time on the cycle
+i want fish soon how do i cycle quickly
+i need fish in there in two weeks how do i cycle fast enough
+got fish coming on friday need a fast cycle
+emergency fast cycle how
+have to have it cycled in ten days any ideas
+cycle is too slow what can i do to help it
+the cycle is crawling how do i push it
+push the cycle
+would raising the temp to 30 speed it up
+crank the heater to cycle faster
+crank up the heat for a faster cycle
+more oxygen for a faster cycle
+does stirring the water make it cycle faster
+do i get there sooner with a bigger dose of ammonia
+is there a faster way
+is there a faster way to cycle
+is there a quick way to cycle
+is there a quick method for cycling
+is there something to speed up the cycle
+is there something i can add to speed it up
+is there any trick to make cycling quicker
+can i cut the cycle in half
+can i do the cycle in half the time
+can i shorten the time it takes to cycle
+can i make my tank cycle faster
+can i make the bacteria grow quicker
+can i get it cycled sooner
+can i get the tank ready sooner
+can i get it done quicker
+can i help the cycle along
+can i help the bacteria grow
+help the cycle
+help the bacteria along
+how do i boost my cycle
+how do i boost bacteria growth
+how do i make it cycle faster
+how do i make it cycle in less time
+how do i get my tank to cycle quicker
+how do i get my tank cycled fast
+how do i get bacteria to grow fast
+how fast can i cycle a tank
+how fast can a tank cycle
+how quickly can i cycle a tank
+how quick can it be done if i push it
+whats the best way to speed it up
+whats the trick to a quick cycle
+which trick makes the cycle faster
+which method is the fastest for cycling
+faster method than fish food
+faster than 4 weeks possible
+sooner than 6 weeks somehow
+less waiting please how
+save time cycling
+does it cycle faster with a heater
+does it cycle faster with more ammonia
+does it cycle faster with air
+what makes the cycle quicker
+what gets the cycle done faster
+how do i get bacteria to multiply faster
+does darkness speed up the cycle
+is there any shortcut
+make it go quicker
+i dont have the patience, what speeds it up
+hurry the bacteria up
+six weeks is too long, any trick
+does warmer water help it along
+turbo cycle
+quickest way to a ready tank
+how can i boost the bacteria
+instant cycle possible?
+help it along somehow
+[after cycle-how-long] cant that go faster
+[after cycle-how-long] any way to shorten it
+[after cycle-needed] can i at least make it quicker
+can i jump the queue
+how do i get it done by the weekend
+what makes the bacteria grow faster
+secret tricks for a quick cycle
+warm it up to go faster?
+i want fish next week, speed it up
+is there something to shorten the wait
+faster please
+[cycling] would a few fish speed it up
+[cycling] do i speed it up with some guppies
+
+== cycle-done
+# How to know that cycling is over. Whether fish can go in now is fish-now.
+how do i know when the tank is cycled
+how do i know the cycle is finished
+how can i tell if its cycled
+what readings mean its cycled
+when is a tank fully cycled
+signs that the cycle is complete
+[after cycle-how] how do i know when its done
+[after cycle-how] how do i know when its finished
+[after cycle-how] how do i know when its ready
+[after cycle-how] how will i know
+[after cycle-how] how can i tell
+[after cycle-how] when is it finished
+[after cycle-how] is it done yet
+is my tank cycled
+is my tank fully cycled
+is it cycled
+is it cycled yet
+is the cycle finished
+is the cycle done
+is my cycle complete
+has my tank cycled
+has it finished cycling
+have i finished cycling
+am i done cycling
+am i cycled
+how do i know if my tank is cycled
+how do i tell when the cycle is over
+how do i check if my tank is cycled
+how can i be sure its cycled
+how can i test if the filter is ready
+how do i test whether the bacteria are working
+how do you know when cycling is finished
+what do i look for at the end of the cycle
+what are the signs of a cycled tank
+what should my test show when its cycled
+what should the readings be at the end of cycling
+what numbers tell me the cycle is over
+which values mean the cycle has ended
+what does a finished cycle look like
+when is cycling finished
+when is the cycle over
+when is a tank considered cycled
+when does a tank count as cycled
+when can i say its cycled
+at what point is it cycled
+0 ammonia 0 nitrite and some nitrate is that cycled
+ammonia zero nitrite zero nitrate 20 does that mean its cycled
+ammonia and nitrite are both zero is it cycled
+nitrite dropped to zero is that the end of the cycle
+nitrate is showing up does that mean its done
+i have nitrates now am i done
+got nitrates is it cycled
+only nitrate left is the cycle over
+2 ppm ammonia gone in 24 hours is that cycled
+it eats 2 ppm in a day is that it
+ammonia gone overnight does that mean its cycled
+does it have to clear 2ppm in 24 hours
+how fast does the ammonia have to disappear to call it cycled
+do i need zero ammonia for it to count as cycled
+does nitrate have to be there for a cycled tank
+does clear water mean its cycled
+does algae mean my tank is cycled
+algae started growing is it cycled
+is brown algae a sign that the cycle is done
+does cloudy water mean its cycled
+everything reads zero is it cycled or did it never start
+all zeros is that a finished cycle
+all my tests say 0 am i cycled
+does the test strip tell me when its cycled
+can the shop test if my tank is cycled
+the shop tested my water and says its cycled
+the shop says its cycled but i doubt it after 5 days
+is it true that a tank is cycled after a month
+is a tank automatically cycled after 6 weeks
+its been running for months so it must be cycled right
+tanks been up 8 weeks surely its cycled
+tank has been going for a year is it cycled
+do i test again to make sure the cycle is finished
+do i need to do a last water change when the cycle is finished
+what do i do when the cycle is finished
+cycled or not
+fully cycled or only half
+so i think its cycled
+so i think the cycle is finished
+pretty sure its cycled now
+i think im done cycling
+finally cycled i think
+[cycling] is it done
+[cycling] is it finished
+[cycling] am i there yet
+[cycling] am i done now
+[cycling] is it over
+[cycling] how do i know
+[cycling] how will i know when its ready
+[after cycle-how-long] how do i know when its over
+[after cycle-how-long] how can i tell its finished
+[after cycle-needed] how do i know if it is
+[after cycle-needed] how do i know if mine is cycled
+[after cycle-faster] and how do i know when its finished
+[after cycle-ammonia] and when is it done
+[after bottled-bacteria] how do i know if it worked
+[after used-filter] how can i tell its cycled then
+[after test-how] so is it cycled
+cycled
+is it cycled now
+is my tank cycled yet
+is my tank cycled now
+is my tank cycled or not
+is my tank done cycling
+is my tank finished cycling
+is my filter cycled
+is the filter ready
+is the filter mature
+is the tank mature
+is my cycle finished
+is my cycle over
+cycle complete
+cycle finished
+cycle done
+done cycling
+finished cycling
+has the cycle completed
+did my tank cycle
+did it cycle already
+did my tank finish cycling
+tank cycled how do i know
+how to know if tank is cycled
+how to tell if tank is cycled
+how to tell if your tank is cycled
+how to check if a tank is cycled
+how can you tell a tank is cycled
+how do i see that the cycle is finished
+how will i know its cycled
+how do i confirm its cycled
+how do i prove that the cycle is done
+what tells me that its cycled
+what proves a tank is cycled
+what does it look like when a tank is cycled
+what do the tests say when a tank is cycled
+what nitrate means its cycled
+what are the readings of a cycled tank
+readings for a cycled tank
+cycled tank parameters
+cycled tank values
+end of cycle signs
+end of the cycle how do i recognise it
+no more ammonia no more nitrite is it over
+no ammonia no nitrite does it mean its cycled
+ammonia 0 nitrite 0 nitrate 40 fully cycled right
+0 0 20 am i cycled
+0 0 10 is that cycled
+zero ammonia and nitrite two days in a row is it done
+both zero in 24 hours so its cycled
+both gone within a day so the cycle is finished
+i dosed ammonia and it was gone the next morning cycled
+does a cycled tank have nitrates
+does snail survival mean the tank is cycled
+plants grow well does that mean its cycled
+my shrimp survive in it so is it cycled
+been running 2 months is it cycled by now
+[cycling] is this finished
+[cycling] is it cycled now
+[cycling] did it work
+[cycling] can i stop now
+nitrite at zero again so the cycle has ended
+nitrite is back to zero is the cycle done
+nitrite went up and came down again is it over
+nitrite fell to 0 today am i cycled
+nitrites gone nitrates up cycled
+nitrites are gone is it cycled
+nitrites gone is that it
+what readings do i want at the end
+what readings show the tank is cycled
+what readings do i need before its cycled
+what numbers do i want to see at the end of the cycle
+what values say the cycle is done
+what should ammonia and nitrite be when its cycled
+which numbers show that its cycled
+done cycling or not
+done cycling yet
+am i finished cycling
+am i done with the cycle
+have i cycled my tank
+has it cycled
+has it cycled yet
+has the tank finished cycling
+is it completely cycled
+is it really cycled
+is it safe to say its cycled
+is my new tank cycled
+is my tank completely cycled
+is my tank properly cycled
+is my tank through the cycle
+is the cycling over
+is the cycling done
+is this tank cycled
+is this cycled
+is that a finished cycle
+do i have a cycled tank
+does that mean its cycled
+does that mean the cycle is over
+how do i know its cycled
+how do i know im done cycling
+how do i know the filter is ready
+how do i know the bacteria are there
+how do i know when to stop cycling
+when do i know its cycled
+when do i know that the cycle is over
+[after cycle-ammonia] does that mean its cycled
+[after cycle-no-nitrite] does that mean its cycled already
+[cycling] zero zero ten so done
+nitrite came back down to zero cycle over
+nitrite is zero after the spike is it cycled
+how do i see that its finished
+which numbers do i have to get
+am i there yet
+when is a tank officially cycled
+what should the test say at the end
+ammonia zero nitrite zero, done?
+is it done when nitrate shows up
+what tells me the bacteria are there
+finished or not, how do i check
+sign that its complete
+[after cycle-how-long] how do i notice
+[after cycle-how] when do i know it worked
+[after cycle-faster] and how do i see if it is ready
+how will i know
+am i finished with the cycle
+what do the tests have to look like
+zero zero and some nitrate, thats it?
+can i call it done
+how do i check that the filter is ready
+what tells me its safe now
+
+== fish-now
+# Is the tank ready, can fish go in now, today or on the first day, when can they. With a kind named it is add-these.
+is my tank ready
+is the tank ready
+is it ready yet
+is my tank ready yet
+is my tank ready for fish
+its been 2 weeks can i put fish in
+tank has been running for a week is it ready for fish
+is it ready for fish
+is it safe to put fish in yet
+can fish go in now
+am i ready to get fish
+ready to add fish
+can i get my fish this weekend
+water has been in for 3 days can i add fish
+is it safe now
+is it safe yet
+is it ready now
+is my tank safe now
+is the water safe now
+can i set the tank up and add fish the same weekend
+can i get the fish the same day as the tank
+can i buy the fish and the tank together
+set it up today can i get fish tomorrow
+can i put fish in the day after
+do i have to wait before i get fish
+can the fish go straight in
+can i add fish now
+can i add fish yet
+can i put fish in now
+can i put the fish in
+can i put them in today
+can i put them in now
+can they go in now
+can they move in
+when can i add fish
+when can i get fish
+when can i put fish in
+when can i buy my first fish
+when can the first fish go in
+when is it safe to add fish
+when is it ok to put fish in
+when can they go in
+when do i get to buy fish
+when will it be safe for fish
+how soon can i add fish
+how soon after setting up can i put fish in
+how long do i have to wait before i put fish in
+how long before i can add fish
+how long until i can get fish
+how long must the water stand before fish go in
+how many days before fish can go in
+how do i know when its safe to add fish
+how do i know its ready for fish
+do i need to wait or can i add fish now
+do i have to wait a week before adding fish
+do i still have to wait
+can i add fish on the first day
+can i add fish the same day
+can i put fish in straight away
+can i put fish in right after filling
+can i put fish in a brand new tank
+can i put fish in a new tank after 24 hours
+the shop said 24 hours then fish can go in
+the shop said i can put fish in after 2 days
+the shop said i can add fish straight away
+shop says the tank is ready after a day is it
+the lady in the shop said wait a week then add fish
+is it true that i can add fish after 24 hours
+is a week long enough before adding fish
+is 3 days enough before the fish go in
+is 48 hours enough before the fish go in
+is it too early for fish
+is it too soon for fish
+is my tank ready for its first fish
+is my tank ready for shrimp
+is my tank ready for a betta
+is my aquarium ready
+is the aquarium ready for animals
+is the water ready
+is the water ready for fish
+is the water ok to put fish in now
+ready for fish
+ready
+am i ready
+am i good to go
+good to go
+good to add fish
+are we ready for fish
+is it time for fish
+is it time to add fish
+is it time to go to the shop
+can i go fish shopping
+can i go buy fish tomorrow
+can i pick up my fish on saturday
+im going to the shop today can i bring fish home
+want to buy fish today
+i want to get fish today
+my kids want fish now
+the kids are begging for fish can i put some in already
+kids cant wait can we get the fish today
+i have fish in a bag and the tank is new can they go in
+fish are in the car and the tank was filled this morning
+i already bought the fish can i put them in
+tank is set up can i add fish
+tank set up yesterday when can fish go in
+tank has been running for 10 days can i get fish
+filter has been running for a week fish now
+its been a month can i add fish
+six weeks have passed time for fish
+water is clear now can i add the fish
+the water looks crystal clear so fish can go in right
+temperature is right so can i put fish in
+heater says 25 can they go in now
+ammonia is zero now can i add fish
+ammonia and nitrite 0 can i add fish
+nitrite is gone can i stock now
+nitrite still showing can i add fish anyway
+tests look good can i stock
+can i stock now
+can i start stocking
+when can i start stocking
+time to stock
+cycle finished can i add livestock now
+cycle is done can i get fish
+its cycled now can i add fish
+plants are in when can the fish go in
+planted yesterday can i add fish now
+soil still leaching when can i put fish in
+so can i get fish now
+so fish today yes or no
+fish tomorrow
+[planned] when can i put the first fish in
+[planned] how soon after i fill it can the fish go in
+[cycling] can i add fish
+[cycling] can i add fish now
+[cycling] can i already add one fish
+[cycling] can they go in already
+[cycling] when can i get fish
+[cycling] when can i add my fish
+[cycling] is it safe for fish
+[cycling] could i put just one in
+[running] is it safe to add fish again
+[after cycle-done] so can i add fish now
+[after cycle-done] can i put fish in then
+[after cycle-done] then fish can go in
+[after cycle-how] and when can i add fish
+[after cycle-how] and when do the fish go in
+[after cycle-how-long] so when can i add fish
+[after cycle-how-long] and after that i can add fish
+[after cycle-needed] when can i put fish in then
+[after set-up] when do the fish go in
+[after set-up] and when can i add fish
+[after bottled-bacteria] can i add fish right after
+[after used-filter] can i put fish in right away then
+[after water-ok] so can i add fish
+[after cycle-plants] and when can the fish go in
+[after one-died] when can i get new ones
+[after change-why] can i add fish after that
+[after conditioner-dose] can fish go in after that
+[after fish-now] how long is that
+[after fish-now] when can i
+[after fish-now] tomorrow then
+[after fish-now] how many days do i wait
+fish now
+fish yet
+fish today
+add fish now
+add fish today
+add fish to new tank
+add fish when
+add fish the first day
+can i add fish
+can i ad fish now
+can i add fishes now
+can i add fish today
+can i add fish tomorrow
+can i add fish already
+can i add fish to a new tank
+can i add fish this week
+can i add my first fish
+can i get fish
+can i get fish now
+can i get fish yet
+can i get my first fish now
+can i buy fish now
+can i buy fish today
+can i put fish in it
+can i put fish in it yet
+can i put my fish in
+can i put my fish in now
+can i put my fish in the new tank
+can the fish move in
+can they go in
+can they go in today
+can fish go in
+can fish go in today
+may i add fish
+may the fish go in now
+should i wait before adding fish
+should i wait longer before i get fish
+do i wait longer or get fish now
+when to add fish
+when to add fish to a new tank
+when to put fish in a new tank
+when do i add fish
+when do i put the fish in
+when do the fish go in
+when do the fish come in
+when should i add fish
+when should the fish go in
+when may i put fish in
+when could i get fish
+when is my tank ready
+when is my tank ready for fish
+when is the tank ready
+when is the water ready for fish
+when is it ready
+when will my tank be ready for fish
+when will it be ready for fish
+when will the water be safe for fish
+how long before fish
+how long till i can have fish
+how long to wait before adding fish
+how long to wait before putting fish in new tank
+how long after filling can i add fish
+how long does a new tank have to stand before fish
+how long does water have to sit before adding fish
+how many weeks until fish
+ready yet
+ready for fish yet
+ready for shrimp yet
+is it ready for shrimp
+is it ready for a betta
+is it okay to add fish
+is it okay to add fish today
+is it ok to add fish after one week
+is the tank safe for fish
+is this tank safe for fish now
+is the water good enough for fish now
+is it alright to put them in
+is today the day for fish
+everything is running can i add fish
+everything is set up can i get fish
+everything looks good can i go get fish
+got water plants and filter so fish next
+plants are growing can i add fish
+filled it an hour ago can fish go in
+filled the tank on monday can i add fish on friday
+its day 3 can i put fish in
+its been 5 days fish yet
+three weeks in can i finally get fish
+waited 4 weeks is it time for fish
+waited long enough can i put fish in now
+the petstore said wait 24 hours
+the shop says i can add a few fish now
+the guy at the shop says let it run 3 days then add fish
+the shop wont sell me fish yet when can i
+my little girl keeps asking when the fish come
+is it too soon
+is it still too soon for fish
+is it still too early
+too early for fish or ok
+too soon for fish or can they go in
+can i go and buy fish
+can i go get fish
+can i go to the shop and buy fish now
+can i go to the pet shop for fish yet
+can i shop for fish yet
+can i bring fish home today
+can i bring my first fish home
+can i bring them home already
+can i start adding fish
+can i start with fish
+can i start putting fish in
+can i put animals in now
+can i add animals
+can animals go in
+can i finally add fish
+can i finally get fish
+can we get fish now
+can we put the fish in now
+can we put fish in today
+can we buy fish yet
+let the filter run 3 days then fish is that ok
+let it run a week and then add fish is that right
+let it stand for 24 hours then add fish
+after how many days can i add fish
+after how many days can i put fish in
+after how long can i put fish in a new tank
+after a week can i put fish in
+after two weeks can the fish go in
+at what point can i add fish
+at what point can fish go in
+from when can i add fish
+how many weeks before i can buy fish
+how many days until fish
+do i have to wait for fish
+do i have to wait long until i can add fish
+do i have to wait before i put my fish in
+the tank is new can fish go in
+new tank can i add fish
+new tank when can i add fish
+new tank when can fish go in
+brand new tank can fish go in
+just filled the tank can i add fish
+just set it up can i put fish in
+[after fish-now] do i have to wait that long
+[after fish-now] and when is it ready
+[after fish-now] and then
+fish in on the same day
+fish the same day i fill it
+can fish go in on the day i fill it
+let it run for 3 days and then fish go in
+is 3 days of running enough before fish go in
+how long must the water sit before fish can go in
+can i go to the shop this weekend
+is it safe to put animals in
+ready for fish?
+can the first ones move in
+are we good to go
+when can i finally get fish
+tank has been running for a week, fish now?
+can i put something alive in there yet
+can {shrimp} go in already
+would a {snail} be ok this early
+am i allowed to add fish today
+water is clear, can they go in
+first fish tomorrow?
+do i have to keep waiting or can i start
+can they move in this week
+[cycling] can i get the fish on friday
+[cycling] is it ok to put in a few snails already
+[after cycle-done] so may i
+[after water-ok] can i put fish in then
+[after cycle-how-long] and one little fish now
+[after cycle-done] can i buy fish
+[after water-ok] so are fish ok now
+[after cycle-running] and when can fish go in
+[after bottled-bacteria] so can i add fish today
+fish today, yes or no
+can i finally get some
+the wait is over right
+are we there yet, fish wise
+is my tank ready for its first animals
+going to the shop tomorrow, ok?
+when do the fish move in
+can life go in there now
+are the bacteria enough for a few fish
+would one little fish hurt
+tank is a week old, fish?
+i cant wait any longer, can i get two {fish}
+is it safe for {fish} now
+first {shrimp} today ok?
+[cycling] kids are nagging for fish, can i give in
+[cycling] is it too soon for {shrimp}
+[cycling] may i buy fish this weekend
+[cycling] i want to go to the shop on friday for fish, ok?
+[cycling] can i bring home a few fish tomorrow
+[cycling] is monday too early for fish
+[after cycle-done] so i can buy fish now
+can i add fish on day 1
+can i put fish in on the first day
+new tank set up yesterday, can i add fish
+tank is one day old, fish now?
+can i set it up and add fish on the same day
+when can i put them in
+may i add new fish
+can i add the new fish
+could i get new fish now
+could i buy a few fish this weekend
+can i fetch the fish tomorrow
+fish on monday, ok?
+is it ok to pick fish up at the shop today
+[after add-these] when can i then
+[after add-these] ok when
+[after add-these] so when can they go in
+[after add-these] until when do i wait
+[after add-these] how long do i have to wait
+[after room-for-more] when can i then
+[after what-next] when can i add them
+can i get fish this weekend
+can i buy some fish on friday
+could i get my first fish tomorrow
+is it ok to buy fish at the weekend
+thinking of getting fish on sunday, ok?
+[cycling; after add-these] when then
+[cycling; after cycle-faster] ok when can i then
+[cycling; after cycle-with-fish] so when can i add them
+[cycling; after fish-now] and when then
+[after add-these] ok and when
+[after cycle-faster] so when is it ready for fish
+[after cycle-with-fish] when is it safe then
+
+== cycle-ammonia
+# Feeding the filter while cycling: which ammonia, how much, how often again, or fish food in its place.
+do i add fish food to cycle
+can i use fish food to cycle
+can i cycle with fish food
+can i use fish food to cycle the tank
+can i use fish food instead of ammonia
+does fish food work for cycling
+should i put fish food in an empty tank
+ghost feeding to cycle
+[after cycle-how] can i use fish food instead
+[after cycle-how] does fish food work
+[after cycle-how] what about fish food
+do i need to feed the tank
+should i be feeding the tank
+do i need to feed the tank while its empty
+do i need to feed the bacteria
+what do i feed the bacteria
+do i keep dosing ammonia
+how often do i add ammonia
+[after cycle-how] what should my ammonia be
+[after cycle-how] what should my ammonia be right now
+[after cycle-how] how much ammonia should there be
+[after cycle-how] what level of ammonia for cycling
+which ammonia do i use for cycling
+what kind of ammonia do i need to cycle
+where do i get ammonia for cycling
+where do i buy ammonia
+can i use household ammonia
+can i use cleaning ammonia
+can i use ammonia from the pharmacy
+can i use ammonium chloride
+dr tims ammonia how much
+how many drops of dr tims
+how much ammonia do i add
+how much ammonia for cycling
+how much ammonia do i need for 60 litres
+how much ammonia per litre to start
+how many ml of ammonia
+how many ppm of ammonia
+what ppm should i dose to
+do i dose to 2 ppm or 4 ppm
+is 4 ppm ammonia too much for cycling
+is 8 ppm too much for the bacteria
+i put too much ammonia in for cycling
+overdosed ammonia in my cycle
+added way too much ammonia to the empty tank now its off the chart
+ammonia is at 5 while cycling is that too high
+how often do i dose ammonia when cycling
+how often do i need to add ammonia
+do i add ammonia every day
+do i dose ammonia daily
+do i have to keep adding ammonia
+do i redose when it hits zero
+do i add more ammonia now
+do i need to add more ammonia
+should i add more ammonia
+should i top the ammonia up again
+when do i add ammonia again
+when do i stop adding ammonia
+when do i add the next dose
+ammonia dropped to 0 do i add more
+ammonia is gone what now do i dose again
+do i stop dosing ammonia when nitrite shows up
+do i keep adding ammonia while nitrite is high
+nitrite is sky high do i keep dosing
+last dose of ammonia before the fish when
+do i need ammonia to cycle
+do i need an ammonia source
+what can i use as an ammonia source
+whats a good ammonia source
+where does the ammonia come from if there are no fish
+where does the ammonia come from in an empty tank
+what do bacteria eat when there are no fish
+do bacteria starve without fish
+will the bacteria die if i dont feed them
+how do i keep the bacteria alive without fish
+how do i keep the filter alive until the fish come
+how do i keep the cycle going with no fish in the tank
+can i use a prawn to cycle
+can i use a shrimp from the supermarket to cycle
+raw shrimp method
+does a dead prawn work for cycling
+can i use fish flakes to feed the bacteria
+how much fish food do i put in an empty tank
+how much food for ghost feeding
+how often do i ghost feed
+a pinch of flakes every day to cycle right
+is fish food better than ammonia for cycling
+fish food or ammonia
+fish food or bottled ammonia for cycling
+does the food have to rot
+my fish food is going mouldy in the empty tank
+can i use urine for cycling
+can i pee in the tank to start the cycle
+is pee a source of ammonia
+is it true you can use urine to cycle a tank
+can i get the ammonia from aquasoil
+does aquasoil give enough ammonia to cycle
+do i need extra ammonia with aquasoil
+soil gives off ammonia so no dosing right
+the shop had no ammonia what else can i use
+the shop said put some food in the empty tank
+the shop looked at me funny when i asked for ammonia
+so i add ammonia and then
+so i dosed 2 ppm this morning
+dosing ammonia
+ammonia dosing schedule
+feeding the empty tank
+feeding the filter
+[cycling] how much do i add
+[cycling] how often do i add it
+[cycling] do i have to add more
+[cycling] what do i feed it
+[cycling] ammonia is at zero
+[cycling] ammonia is at 2 ppm is that right
+[cycling] should i keep putting food in
+[after cycle-how] where do i get ammonia
+[after cycle-how] which ammonia
+[after cycle-how] how much ammonia do i put in
+[after cycle-how] i dont have ammonia
+[after cycle-how] do i have to add it every day
+[after cycle-how] how often do i add it
+[after cycle-ammonia] how often
+[after cycle-ammonia] and when do i add more
+[after cycle-ammonia] how much
+[after cycle-ammonia] and with fish food
+[after cycle-ammonia] when do i stop
+[after cycle-no-nitrite] do i add more ammonia then
+[after cycle-done] do i keep adding ammonia until i get fish
+[after cycle-done] what do i feed the bacteria until then
+ammonia for cycling
+ammonia for fishless cycle
+ammonia dose
+ammonia dose for cycling
+ammonia to start the cycle
+ammonia to feed the bacteria
+amonia for cycling how much
+pure ammonia
+pure ammonia where from
+add ammonia
+adding ammonia
+add ammonia how often
+[cycling] how much ammonia
+how much ammonia to add
+how much ammonia to start a cycle
+how much ammonia to cycle a 20 gallon tank
+how much amonia do i put in an empty tank
+how much ammonia per gallon for cycling
+how much ammonia every day
+how many drops of ammonia
+what level of ammonia do i want for cycling
+what ammonia level to cycle a tank
+target ammonia for a fishless cycle
+keep ammonia at 2 ppm all the time
+dose back up to 2 ppm each time it drops
+top it back up to 2ppm or wait
+wait for nitrite to drop before i add ammonia again
+do i skip ammonia while nitrites are high
+do i add ammonia again when its zero
+when to add more ammonia
+when to add ammonia again
+when to stop adding ammonia
+can i stop with the ammonia
+which ammonia to buy
+which ammonia is safe for cycling
+what sort of ammonia do i buy
+ammonia without soap or perfume
+does the ammonia have to be pure
+does it matter if the ammonia foams
+the ammonia foams when i shake it can i use it
+is there another way than ammonia
+ammonia substitute for cycling
+instead of ammonia
+cycling without buying ammonia
+fish food to cycle
+fish food method
+fish food for cycling how much
+cycle with fish food
+cycle with a prawn
+prawn in a sock
+shrimp in a stocking to start the cycle
+put a piece of fish in the tank to rot for the cycle
+throw in some flakes every day until its cycled
+feed an empty tank
+feeding the bacteria
+feed the bacteria
+feed the filter without fish
+filter needs food until the fish come
+does the cycle need food
+do i need to put anything in the empty tank for the bacteria to eat
+bacteria need something to eat right
+how do i keep my bacteria fed
+no fish yet how do i keep the bacteria going
+fish come in 2 weeks how do i keep the filter fed till then
+all fish are gone how do i keep the filter alive
+ghost feeding
+ghost feed or dose ammonia
+buy ammonia
+buy ammonia for my tank where
+where can i buy pure ammonia
+where can i find ammonia for a fishless cycle
+where can i get ammonia
+where do people get their ammonia for cycling
+where do i get ammonia for my tank
+is supermarket ammonia ok for cycling
+is ammonia from the hardware store ok
+is ammonium chloride the same as ammonia for cycling
+janitorial ammonia for a fishless cycle
+ammonia from amazon for cycling
+ghost feed
+ghost feeding how much
+ghost feeding how often
+ghost feeding the tank with flakes
+ghost feeding or ammonia which is better
+how do i ghost feed
+flakes in an empty tank
+flakes instead of ammonia
+flakes every day in an empty tank for the bacteria
+rotting food for the cycle
+rotting prawn in the tank for the cycle
+piece of fish or prawn to rot in the tank
+let a prawn rot in the tank
+supermarket prawn to cycle
+frozen shrimp to cycle a tank
+one shrimp from the freezer for the ammonia
+do the bacteria die without food
+do bacteria need feeding
+do i need to keep the bacteria fed until the fish come
+do i need to feed the filter
+do i need to feed the cycle
+do i need to add ammonia every day
+do i need to add ammonia again
+do i need to put ammonia in
+do i have to add ammonia
+do i have to dose ammonia
+do i have to use ammonia
+do i add ammonia
+do i add ammonia again
+do i add ammonia when it reaches zero
+will the bacteria starve
+will bacteria starve if the ammonia is at zero
+will the filter bacteria starve without fish
+ammonia hit zero do i dose again
+ammonia is used up add more
+[cycling] ammonia used up now what
+[cycling] zero ammonia do i dose
+[cycling] do i top up the ammonia
+do bacteria die if they get no ammonia
+bacteria die without food how do i feed them
+ghost feeding an empty tank
+ghost feeding with fish flakes for the cycle
+how much fish food for the cycle
+how much food to cycle a tank
+pure ammonia for cycling where do i get it
+where from do i get pure ammonia
+how many drops go in
+how often do i have to add ammonia
+do bacteria need feeding while theres no fish
+went away and forgot the ammonia, are my bacteria dead
+what do i feed the filter with
+throw in a shrimp from the supermarket?
+is there food for bacteria
+fish flakes to start the cycle
+ammonia is at zero again, add more?
+which ppm should i dose to
+when do i top up the ammonia
+where do i get ammonia
+no fish in there, what do the bacteria eat
+do i keep dosing every day
+didnt add anything for a week, did the bacteria die
+pinch of food every day even without fish
+[after cycle-how] and how much of it
+[after cycle-how] what do i use for that
+[after cycle-how] where do i get the ammonia
+[after cycle-ammonia] and if i forget
+[after cycle-stuck] do i add more ammonia
+on holiday for a week and nobody fed the cycle
+missed a week of dosing, are the bacteria gone
+no ammonia for ten days, did they starve
+forgot to dose for a while is the filter dead
+how much ammonia do i pour in
+do i feed an empty tank
+drops of ammonia per litre
+how high should i dose
+where can i buy ammonia
+rotting prawn method
+fish food instead of ammonia ok?
+the ammonia is all gone, put more in?
+do the bacteria starve if i stop dosing
+didnt top it up for a week
+window cleaner with ammonia ok
+keep adding or stop
+put a prawn in to rot, does that work
+raw shrimp in a sock to start the cycle
+piece of dead fish as an ammonia source
+[cycling] went on holiday and nobody dosed, are the bacteria dead
+[cycling] missed the ammonia for a week, did they starve
+[cycling] do the bacteria die if i dont feed them
+[after cycle-ammonia] and when it reads zero
+[after cycle-ammonia] is fish food as good
+can i use bottled ammonia to cycle
+can i use bottled ammonia
+is it ok to put ammonia in the empty tank
+can i pour in cleaning ammonia to start it
+may i use household ammonia for the cycle
+i forgot to add ammonia for a week, are the bacteria dead
+didnt dose while i was on holiday, start again?
+i was away and nobody fed the filter
+no ammonia for ten days, do i start over
+can i use a raw prawn to cycle
+a bit of dead fish in a sock to start the cycle
+does a prawn from the shop work as ammonia
+[cycling] do i feed an empty tank
+[cycling] nothing lives in there do i still have to feed it
+[cycling] do the bacteria need feeding
+[cycling] what do the bacteria live on without fish
+[cycling] should i keep feeding the filter
+[cycling] does the tank need food while its empty
+[cycling] do i need to add anything while there are no fish
+[cycling] will the bacteria starve without fish
+nothing lives in here yet, do i need to feed it
+do the bacteria need food
+does the tank need food when its empty
+do i put fish food in an empty tank
+what do the bacteria live on while there are no fish
+no fish yet, what do i feed the filter
+the tank is empty, does it still need something to eat
+[cycling] theres no animal in there, do i have to add something
+[cycling] do i need to feed anything while its empty
+[cycling] what do the bacteria eat until fish move in
+[cycling] is it ok to leave the empty tank without food
+[cycling] does the filter starve without fish
+[cycling] can i use a raw shrimp from the kitchen
+[cycling] can i rot a piece of prawn for ammonia
+[cycling] is a piece of fish fillet ok to start the cycle
+[cycling] forgot to dose for a week, are the bacteria dead now
+[cycling] i was on holiday and gave no ammonia, do they starve
+[cycling] how long do the bacteria last without ammonia
+
+== cycle-no-nitrite
+# Cycling, and nitrite or nitrate still reads zero.
+[after cycle-how] no nitrite yet
+[after cycle-how] still no nitrite
+[after cycle-how] cycling day 10 and no nitrite yet
+[after cycle-how] ammonia but no nitrite
+[after cycle-how] week 2 and no nitrites
+[after cycle-how] why is there no nitrite yet
+[cycling] no nitrite
+[cycling] still no nitrite
+no nitrites yet
+still no nitrites after two weeks
+[cycling] nitrite is still zero
+[cycling] nitrite stays at 0
+[cycling] nitrite reads 0 all the time
+[cycling] nitrite wont show up
+[cycling] nitrite isnt showing up
+[cycling] nitrites not appearing
+why is my nitrite zero while cycling
+why do i have no nitrite
+why are there no nitrites
+why cant i see any nitrite
+where are my nitrites
+[cycling] where is the nitrite
+when does nitrite show up
+when do nitrites appear
+when should i see nitrite
+when should nitrite start to rise
+should i have nitrite by now
+should there be nitrite by now
+shouldnt there be some nitrite after 10 days
+is it normal to have no nitrite after a week
+is it normal that nitrite is 0 at the start of cycling
+is it bad that i have no nitrites
+is something wrong if theres no nitrite
+[cycling] ammonia 2 nitrite 0 nitrate 0
+ammonia 4ppm nitrite 0 nitrate 0 day 12
+ammonia but nothing else
+only ammonia no nitrite no nitrate
+i only have ammonia
+only ammonia is showing up
+ammonia is there but no nitrite
+ammonia going down but no nitrite
+ammonia dropped but i never saw nitrite
+i never saw a nitrite spike
+i never had a nitrite spike is that ok
+skipped the nitrite phase
+can you skip the nitrite stage
+did i miss the nitrite spike
+nitrite test always shows light blue
+the nitrite test doesnt change colour
+could my nitrite test be broken it always says zero
+no nitrate yet
+[cycling] still no nitrate
+nitrate is still 0 while cycling
+nitrates are zero after 3 weeks of cycling
+[cycling] no nitrates showing up
+[cycling] nitrite but no nitrate
+[cycling] i have nitrite but no nitrate
+when does nitrate show up in the cycle
+when should i see nitrates in a new tank
+why is there no nitrate in my new tank
+the plants eat the nitrate so i see none during the cycle
+do plants hide the nitrite during cycling
+planted tank cycling and all zeros
+all zeros while cycling
+everything is 0 since i started
+nothing is happening in my cycle
+[cycling] nothing going on in my tests
+has my cycle even started
+has the cycle started
+did the cycle start at all
+how do i know the cycle has started
+its been 3 weeks and no nitrite
+day 5 no nitrite
+day 14 and nitrites are zero
+second week no change
+week three still only ammonia
+two weeks of dosing ammonia and nitrite is zero
+the shop said i should have nitrite by now
+is it true that nitrite takes 2 weeks to show
+bottled bacteria in and still no nitrite
+so still nothing on the nitrite test
+[cycling] nitrite nada
+[cycling] zip on nitrite
+[cycling] no sign of nitrite
+not a trace of nitrite
+[cycling] nitrite 0
+[cycling] nitrite is zero
+[cycling] nitrate is zero
+[cycling] still nothing
+[cycling] nothing is happening
+why is nothing happening
+should i see something by now
+[cycling] is that normal that its still zero
+[after cycle-how] nothing is happening
+[after cycle-how] i did all that and theres no nitrite
+[after cycle-how-long] i still have no nitrite
+[after cycle-ammonia] i did that but nitrite is still 0
+[after bottled-bacteria] used it and still no nitrite
+[after cycle-done] but nitrate is still zero
+[after cycle-no-nitrite] is that normal
+[after cycle-no-nitrite] and no nitrate either
+[after cycle-no-nitrite] should i worry
+[cycling] nothing happens
+[cycling] nothing has changed for 10 days
+[cycling] nitrite zero
+[cycling] nitrite not there
+[cycling] nitrite not showing
+[cycling] nitrite still at 0
+nitrite is still 0 after 8 days
+[cycling] nitrit is still zero
+[cycling] nitrite never appeared
+[cycling] nitrite never went up
+[cycling] nitrite never rises
+[cycling] nitrite not rising
+[cycling] nitrite not going up
+[cycling] nitrite wont go up
+[cycling] nitrite wont rise
+[cycling] nitrites wont appear
+[cycling] no nitrites
+no nitrites in week 2
+no nitrites in my cycle
+[cycling] no nitrites or nitrates
+[cycling] no nitrite no nitrate
+no nitrite no nitrate only ammonia
+no nitrite only ammonia
+no nitrite after 10 days
+no nitrite after a month
+no nitrite spike
+[cycling] no nitrite reading
+[cycling] no nitrate
+no nitrate in new tank
+no nitrate after cycling
+[cycling] no nitrate showing
+[cycling] no nitrates
+no nitrates yet in my cycle
+[cycling] i dont see any nitrite
+i dont have any nitrites yet
+[cycling] i cant get nitrite to show
+[cycling] im not getting any nitrite
+[cycling] im not seeing any nitrites
+havent got nitrites yet
+[cycling] havent seen any nitrite
+havent had a nitrite spike yet
+[cycling] not getting nitrates
+waiting for nitrite
+waiting for nitrites to show up
+waiting for the nitrite spike
+still waiting for nitrite
+[cycling] still at zero
+when will nitrite appear
+when will i see nitrites
+when does the nitrite spike come
+when does the nitrite come
+when does nitrite start
+how come there is no nitrite
+how come i have ammonia but no nitrite
+why does my test show no nitrite
+is my cycle working if nitrite is zero
+is the cycle working theres no nitrite yet
+is the cycle even going
+ammonia rises but nitrite stays zero
+ammonia has started dropping but nitrite is still zero
+ammonia falls but nothing turns up after it
+plenty of ammonia zero nitrite
+two ppm ammonia and not a hint of nitrite
+cycling and no nitrite
+cycling and no nitrite yet
+cycling and nitrite is 0
+cycling for a week no nitrite
+cycling for 2 weeks and nitrite is still 0
+cycling but nothing changes on the tests yet
+cycling with fish food and no nitrite
+is it normal to have no nitrites yet
+is it normal that i dont have nitrite yet
+is it ok that i never saw a nitrite spike
+is it possible to never see nitrite
+is a nitrite spike necessary
+do i have to see a nitrite spike
+do i have to have nitrite in the cycle
+do you always get a nitrite spike
+does every tank get a nitrite spike
+will nitrite show up later
+will i get a nitrite spike at all
+missed the nitrite spike
+my nitrite test is always light blue while cycling
+nitrite test stays blue while its cycling
+second week of cycling and nothing changed
+two weeks in and nothing on the tests
+two weeks in and only ammonia
+one week in and nothing yet
+one week in no nitrite
+ten days in no nitrite
+day 7 and still no nitrite
+day 21 no nitrite
+[cycling] nitrite test wont change colour
+[cycling] test always says 0
+[cycling] everything reads zero
+[cycling] all zeros
+[cycling] just ammonia
+[cycling] only ammonia so far
+[cycling] nitrate still at 0
+nitrite stays at zero
+no nitrite after ten days
+ammonia there but nothing else
+still no sign of nitrite
+where is the nitrite
+waiting for nitrite to appear
+nitrate wont show
+only ammonia on the test so far
+no nitrates yet, is something wrong
+shouldnt there be nitrite by now
+nitrite test is always blue
+no sign of nitrite
+week two and nitrite is nothing
+should nitrite be there by now
+only ammonia, where are the others
+why is there no nitrate
+nitrite test stays blue all the time
+
+== cycle-stuck
+# The cycle does not go on: ammonia or nitrite has not fallen for weeks.
+my cycle has stalled
+cycle is stuck
+my cycle is not moving
+[cycling] ammonia not dropping
+cycling for 2 months and still ammonia
+nitrite stuck high for weeks
+is something wrong with my cycle
+stalled cycle
+stuck cycle
+my cycle stopped
+cycle stopped halfway
+cycle has come to a standstill
+cycle isnt progressing
+cycle not progressing
+[cycling] no progress for a month
+[cycling] no progress in weeks
+the cycle just wont finish
+my tank wont cycle
+tank wont finish cycling
+tank refuses to cycle
+why wont my tank cycle
+why is my cycle stuck
+why has it stopped cycling
+[cycling] why wont the ammonia go down
+ammonia wont go down while cycling
+ammonia hasnt moved in 3 weeks
+ammonia has been at 2 ppm for a month
+ammonia stays at 4 for weeks
+ammonia not going down in my fishless cycle
+[cycling] ammonia is stuck
+[cycling] ammonia doesnt budge
+[cycling] ammonia never drops
+[cycling] ammonia used to drop and now it doesnt
+ammonia went back up at the end of the cycle
+[cycling] nitrite wont come down
+[cycling] nitrite not dropping
+[cycling] nitrite doesnt drop
+[cycling] nitrites are stuck at 5
+nitrites off the chart for 3 weeks
+nitrite has been dark purple for a month
+nitrite purple forever
+nitrite has been high forever and i have no fish
+nitrite phase never ends
+[cycling] stuck on nitrite
+stuck in the nitrite phase
+stuck in the ammonia phase
+stuck at the second stage
+the second half of the cycle isnt happening
+cycling for 8 weeks and still nitrite
+two months in and its still not cycled
+ten weeks and still not cycled
+its been 3 months and my tank still isnt cycled
+been cycling forever and the numbers dont change
+[cycling] same numbers every day for weeks
+the readings havent changed since last month
+my tests look the same as 3 weeks ago
+it was going well and then it stopped
+it was nearly done and now its stuck
+cycle went backwards
+what stops a cycle
+what can stall a cycle
+what makes a cycle stall
+can a low ph stall the cycle
+ph dropped to 6 and the cycle stopped
+does low kh stop the cycle
+is too much nitrite stopping my cycle
+[cycling] can too much ammonia stall it
+can too much ammonia kill the bacteria
+did i kill the bacteria
+how do i unstick my cycle
+how do i restart a stalled cycle
+how do i get a stuck cycle going again
+how do i fix a stalled cycle
+do i need a water change to get the cycle moving
+should i do a big water change because the cycle is stuck
+should i start the cycle over
+do i start over
+the shop said the cycle should be done weeks ago
+is it true that a cycle can stall
+so my cycle is stuck i think
+whats wrong with my cycle
+my cycle isnt working
+cycle doesnt work
+cycling not working
+cycling problem
+did my cycle fail
+[cycling] its stuck
+[cycling] its not moving
+[cycling] it wont go down
+[cycling] it hasnt changed for weeks
+[cycling] nitrite is still high after 6 weeks
+[cycling] no change for a month
+[after cycle-how-long] its been longer than that
+[after cycle-how-long] mine has taken 3 months already
+[after cycle-how-long] im way past that
+[after cycle-how] ive been doing that for 2 months and nothing changes
+[after cycle-no-nitrite] its been 6 weeks now
+[after cycle-done] but the nitrite wont go away
+[after cycle-ammonia] it doesnt go down any more
+[after cycle-stuck] what do i do
+[after cycle-stuck] should i start again
+[after cycle-stuck] is it the ph
+[after bottled-bacteria] i did that and its still stuck
+[cycling] stalled
+[cycling] stuck
+cycle stalled
+cycle stuck
+cycle stoped
+cycle stopped
+cycle frozen
+cycle wont complete
+cycle wont finish
+cycle wont move
+cycle is taking forever and nitrite wont fall
+cycle has been stuck for weeks
+cycle has stopped
+my cycle is stuck
+my cycle is stalled
+my cycle has stopped
+my cycle has frozen
+my cycle seems stuck
+my cycle got stuck at nitrite
+my cycling has stalled
+cycling has stalled
+cycling is stuck
+cycling stuck at ammonia
+stuck cycle what to do
+[cycling] stuck with high nitrites
+stuck with high nitrites for a month
+[cycling] stuck with ammonia that wont drop
+stuck at 2ppm ammonia
+stalled fishless cycle
+stalled cycle fix
+unstall the cycle
+unstick a cycle
+get the cycle moving
+get the cycle unstuck
+[cycling] get it going again
+nitrites high for weeks
+nitrites very high for 4 weeks and not falling
+nitrites have been maxed out for weeks
+[cycling] nitrites maxed out
+nitrites through the roof for a month no fish
+[cycling] nitrites wont drop
+[cycling] nitrites wont drop to zero
+nitrites wont come down in the cycle
+[cycling] nitrite still not falling
+[cycling] nitrite refuses to fall
+[cycling] nitrite remains high
+[cycling] nitrite never goes back to zero
+[cycling] nitrite never comes down
+[cycling] nitrite is not turning into nitrate
+[cycling] nitrite not converting
+[cycling] ammonia not converting
+[cycling] ammonia remains the same
+ammonia still the same after 4 weeks
+ammonia has not dropped at all in 5 weeks
+[cycling] ammonia not being eaten
+[cycling] ammonia isnt being processed
+[cycling] ammonia not processed any more
+bacteria arent eating the ammonia
+bacteria stopped working
+filter stopped eating the ammonia
+took ages and now it just sits there at the same numbers
+[cycling] the values just sit there
+numbers have been stuck for 3 weeks
+[cycling] numbers wont move
+[cycling] readings wont budge
+i think the bacteria died in the middle of the cycle
+ph crash during the cycle
+ph crashed and now ammonia wont drop
+kh is 0 and the cycle stopped
+do i restart the cycle
+do i need to begin the cycle all over again
+50 days in and still nitrite
+how do i get my stalled cycle moving
+how do i unstall my cycle
+how do i get the cycle moving again
+how do i get my cycle going again its stuck
+how do i fix my cycle
+how do i fix a stuck cycle
+how do i save a stalled cycle
+my cycle needs a push its stuck
+fix my cycle
+restart a stuck cycle
+nitrite wont move after 5 weeks of cycling
+nitrites pegged at the top of the chart for weeks
+nitrites off the chart and not moving for 3 weeks
+nitrites at max for a month
+nitrites have been purple for weeks
+nitrites stay high
+weeks of high nitrite with no end
+high nitrites for weeks no fish in the tank
+week 7 and nitrite wont drop
+week 8 nitrites still sky high
+week 6 of cycling and nothing moves any more
+two months of cycling and it doesnt move on
+three months of cycling and still not done whats wrong
+why has my cycle stopped
+why did my cycle stall
+why is my cycle not finishing
+why does my tank not cycle
+why isnt my tank cycling
+why isnt the ammonia dropping after all these weeks
+the bacteria are not growing
+the bacteria wont grow
+bacteria not growing
+bacteria died during cycling
+did the bacteria die while i was cycling
+did i kill my cycle
+did i overdose ammonia and stall it
+has my cycle failed
+has the cycle stalled
+has it stalled
+is my cycle stalled
+is my cycle stuck
+is my cycle broken
+is the cycle stuck
+is it stuck
+does low ph stall a cycle
+does high ammonia stall the cycle
+[cycling] has it stalled
+[cycling] is it stuck
+[cycling] the nitrite stays high
+[cycling] the nitrite wont go away
+[cycling] nitrite maxed out
+high ammonia killed the bacteria
+does high nitrite stop the cycle
+how do i get my cycle moving
+the cycle needs to get moving again
+does the cycle stop when kh is low
+low kh and the cycle stops
+nothing has changed for two weeks
+numbers dont move
+nitrite off the charts for ages
+its stuck
+ammonia has been at 4 forever
+no progress
+same reading every day
+my cycle crashed
+is it stalled
+how do i get it going again
+nitrite sky high and wont fall
+[cycling] ammonia just sits there
+[cycling] same colour on the test for ten days
+[cycling] nitrite refuses to come down
+its going nowhere
+no change in ten days
+nitrite wont come down
+the cycle has stopped
+same numbers over and over
+it was going well and now nothing
+frozen at 5 nitrite
+is my cycle dead
+restart it?
+why does nothing move
+[cycling] ammonia is not going down after 2 weeks
+i went away and didnt add ammonia, are the bacteria dead
+forgot to dose for a week, do i start over
+havent dosed for {number} days while cycling
+nitrite just wont drop
+{number} weeks and nitrite is still there
+stuck at the same reading for weeks
+[after cycle-done] but nitrite is still high
+[after cycle-stuck] so what do i do
+did i kill the bacteria with too much ammonia
+something is off with my cycle
+ammonia has not moved for days
+[cycling] ph fell to 6 did the cycle stop
+[cycling] ph is down to 6.4 has it stopped
+[cycling] low ph, is the cycle dead
+[cycling] my ph dropped and ammonia isnt moving anymore
+[cycling] kh is zero has the cycle stalled
+[cycling] has my cycle crashed
+[cycling] ph sank to 6, did my cycle die
+[cycling] ph is really low now, does that stop the cycle
+[cycling] the ph fell and nothing moves any more
+[cycling] can a low ph stop the bacteria
+[cycling] ammonia doesnt go down since the ph dropped
+
+== cycle-with-fish
+# Cycle with fish in the tank, or fish are in and the tank was never cycled.
+[after lower-value] how long will it take
+[after lower-value] how long does it take
+[after lower-value] how long do i keep doing this
+[after lower-value] when will it be ok
+[after lower-value] when can i stop
+[after lower-value] how long till its gone
+can i cycle with fish
+can i cycle a tank with fish in it
+can i cycle the tank with a betta in it
+fish in cycle
+fish in cycling
+fish in cycle how to
+how do i do a fish in cycle
+how do i do a fish in cycle without killing them
+how do i cycle a tank with fish in it
+how do i cycle when i already have fish
+how do i cycle with a goldfish in there
+is it cruel to cycle with fish
+is fish in cycling cruel
+is fish in cycling ok
+is it safe to cycle with fish
+what fish can i use to cycle a tank
+which fish are good for cycling
+hardy fish for cycling
+can i use zebra danios to cycle
+can i use a cheap fish to start the cycle
+can i use guppies to cycle
+can i use snails to cycle the tank
+can i use shrimp to cycle the tank
+the shop told me to buy a few starter fish
+the shop sold me starter fish
+shop said put 2 hardy fish in to cycle it
+the shop never told me to cycle and the fish are already in
+the shop sold me the tank and the goldfish the same day and never said a word about cycling
+i didnt know about cycling and already have fish
+i didnt know you had to cycle a tank and now the fish are in
+i never cycled my tank
+i never cycled and i have 6 fish in there
+never cycled what now
+i forgot to cycle
+nobody told me about cycling and i already have a betta
+i put fish in without cycling
+ive put the fish in too early
+put fish in too soon
+i added fish on day one
+added the fish before the cycle was finished
+added fish too early what do i do
+i messed up and added fish to an uncycled tank
+i just found out my tank isnt cycled and there are fish in it
+i just learned about the cycle my goldfish has been in for a week
+my fish are in an uncycled tank
+betta in an uncycled tank
+goldfish in an uncycled bowl
+how do i keep fish alive in an uncycled tank
+how do i keep my fish safe while the tank cycles
+how do i protect my fish during the cycle
+how do i save my fish from new tank syndrome
+new tank already has fish what do i do
+new tank with fish in and ammonia is rising
+ammonia is going up and the fish are in there new tank
+fish are in the tank and its only a week old
+the tank is 5 days old and has 10 fish in it
+tank is new and the fish are already swimming in it now what
+fish are already in
+too late the fish are already in
+its too late to cycle without fish
+should i take the fish back until its cycled
+should i return the fish and cycle first
+do i take the fish out to cycle the tank
+where do i put the fish while the tank is cycling
+how often do i change water in a fish in cycle
+how many water changes when cycling with fish
+do i change water every day with fish in a new tank
+daily water changes with fish in cycle how much
+how long does a fish in cycle take
+how much do i feed during a fish in cycle
+will prime protect my fish while it cycles
+prime every day during a fish in cycle
+is it true that you cycle faster with fish
+is it true you should always start with a couple of hardy fish
+so i have fish and no cycle
+so the tank isnt cycled and there are two goldfish in it
+i bought a tank with fish in it and the owner washed the filter
+[cycling] there are fish in it
+[cycling] i already have fish in there
+[cycling] the fish are already in there is that bad
+[cycling] will my fish survive this
+[cycling] is it ok for the fish that are in there
+[cycling] can the betta stay in while it cycles
+[cycling; toxic] how do i keep them alive
+[cycling; toxic] what do i do with the fish
+[after cycle-how] i already have fish
+[after cycle-how] i already have fish in there
+[after cycle-how] can i do it with fish in
+[after cycle-how] what if theres already fish in it
+[after cycle-needed] too late i already have fish
+[after cycle-needed] but the fish are already in
+[after cycle-needed] i didnt and now they are in there
+[after fish-now] i already did
+[after fish-now] ive already put them in
+[after fish-now] theyre already in
+[after cycle-how-long] can the fish stay in meanwhile
+[after cycle-with-fish] how often do i change the water
+[after cycle-with-fish] how long does that take
+[after cycle-with-fish] is it bad for them
+[after cycle-with-fish] should i bring them back
+[after set-up] ive already got the fish in it
+[after introduce] the tank isnt cycled though they are already in
+[toxic; after cycle-how] the fish are in there already
+[toxic; after lower-value] and until when
+fish in the uncycled tank
+fish in uncycled tank
+uncycled tank with fish
+uncycled tank and i have fish
+uncycled tank with a betta in it what do i do
+tank not cycled fish already in
+tank not cycled but has fish
+tank isnt cycled but i have fish in it
+tank was never cycled
+tank was never cycled and there are 4 fish in it
+not cycled and full of fish
+not cycled but fish inside
+fish were added before cycling
+fish went in on day one
+fish went in too soon
+fish in there from the first day
+fish added too early
+fish too early
+too early i already put the fish in
+already have fish in my new tank
+already have fish
+already got the fish in
+already bought fish and put them in
+already bought the fish and the tank isnt cycled
+we got the fish the same day as the tank and now i read about cycling
+we didnt cycle and now there are goldfish in it
+we didnt know and put the fish in straight away
+my kid won a goldfish so its in an uncycled tank now
+got a goldfish from a fair in a brand new tank with no cycle
+i was never told about cycling fish are in since saturday
+i made a mistake and put fish in without cycling
+i skipped the cycle and now there is ammonia
+i skipped cycling and have fish now what
+i didnt cycle now what
+i didnt cycle first what do i do now
+i didnt cycle my tank and i have a betta
+cycling with fish
+cycling with fish inside
+cycling with a betta
+cycling with goldfish
+cycling a tank with goldfish already in
+cycle with fish
+cycle with fish in
+cycle with fish in the tank
+cycle with one fish
+cycle using danios
+cycle using hardy fish
+fish in cycling steps
+fish in cycling water changes
+fish in cycle water changes how often
+fish in cycle day 6 ammonia 0.5
+fish in cycle feeding
+fish in cycle with prime
+starter fish for cycling
+starter fish good or bad
+sacrificial fish for cycling
+do i need starter fish
+use fish to start the cycle
+start the cycle with fish
+is it possible to cycle with fish
+is it mean to use fish for cycling
+is it too late to cycle with fish in
+what do i do if fish are in an uncycled tank
+what now that the fish are in and its not cycled
+what are the risks of cycling with fish
+will the fish survive a fish in cycle
+will my goldfish make it through the cycle
+will my betta be ok in an uncycled tank
+i have fish but no cycle
+i have fish but the tank isnt cycled
+i have fish in a new tank that isnt cycled
+i have fish in there and its not cycled
+i have 3 goldfish in an uncycled tank
+i have a betta in an uncycled tank
+i have shrimp in an uncycled tank
+i got fish before i knew about cycling
+i got fish before cycling
+i got a betta and never cycled
+i bought fish without cycling first
+i bought fish and the tank before i knew better
+my tank isnt cycled and i have fish
+my tank isnt cycled and there are fish in it
+my tank wasnt cycled when i put the fish in
+my new tank has fish but no bacteria
+my new tank has fish and rising ammonia
+my fish are in a new tank that never cycled
+my fish live in an uncycled tank
+do i have to give the fish back until its cycled
+do i give the fish back and start the cycle properly
+do i bring the fish back to the shop and cycle
+take the fish back to the shop until its cycled
+return fish and cycle or leave them in
+the shop gave me starter fish
+the shop recommended danios to start the tank
+the shop says use guppies to cycle it
+the shop says put two fish in to get it going
+the shop says starter fish help the filter
+is it bad to cycle with fish
+is it possible to do a cycle with my betta inside
+is a fish in cycle bad for the fish
+is a fish in cycle ok
+is a fish in cycle safe
+is it harmful to cycle with fish
+can fish survive cycling
+can fish survive an uncycled tank
+can my fish survive the cycle
+can my betta survive a cycle
+can a goldfish survive the cycle
+can a tank cycle with fish in it
+can the tank still cycle with fish in
+can it cycle while the fish are in
+will it still cycle with fish in
+what do i do now that i have fish in an uncycled tank
+what should i do my fish are in an uncycled tank
+how do i help my fish through the cycle
+how do i get my fish through the cycle
+steps for a fish in cycle
+fish in cycling step by step
+fish in and ammonia rising in my new tank
+ammonia rising in a new tank with fish in it
+the shop told me to put starter fish in
+the shop talked me into starter fish
+[after cycle-with-fish] should i give them back
+i already put fish in and only now read about cycling
+fish are swimming in a brand new tank oh no
+nobody told me about cycling and i have fish
+can the fish do the cycling
+is it cruel to use fish to start the tank
+got the fish the same day as the tank
+the shop sold me fish and tank together
+cycle while the {fish} is in there
+new tank with fish, how do i keep them alive
+too late, fish are in
+how do i get through the cycle with my {fish}
+is it possible with {fish} already living there
+starting with a couple of hardy fish
+[after cycle-needed] but my fish are already in
+[after cycle-needed] too late, what do i do
+[after fish-now] but there are fish in already
+[after cycle-how] and with fish in
+[after set-up] i already have fish
+i didnt know about cycling and the fish are in
+the fish are already swimming in there
+too late to cycle?
+got tank and fish as a present yesterday
+fish in cycle how
+can i save them, the tank is brand new
+the shop let me take fish home straight away
+the fish have to live through the cycle now
+can i use fish to cycle my tank
+is it ok to use a fish to cycle
+can i start the cycle with a few fish
+fish to get the bacteria going, ok or not
+a hardy fish to cycle the tank
+[cycling] can one fish help the cycle along
+[cycling] would a fish speed it up
+[cycling] put a couple of cheap fish in to start it
+what if i put six hardy fish in to get it started
+can i throw in a few cheap fish to start it
+can i put some danios in to get the filter going
+how about a couple of tough fish to kick it off
+is it ok to start with one goldfish so the bacteria have food
+people say put in a few hardy fish first to feed the filter
+should i start the filter with some fish
+[cycling] can a couple of fish get it going
+[cycling] what if i add one fish to feed the bacteria
+[cycling] a single fish to help the filter along
+[cycling] what about two or three tough ones to help it along
+
+== cycle-plants
+# Plants before or during the cycle.
+what comes first plants or fish
+do i add plants or fish first
+plants before fish or fish before plants
+do plants help with cycling
+do plants speed up the cycle
+do plants help it go quicker
+what goes in first the fish or the plants
+do plants go in before fish
+plants before fish or after
+do i put the plants in first
+should plants go in before the fish
+can i add plants while cycling
+can i add plants before cycling
+can i add plants before the tank is cycled
+can i add plants right away
+can i put plants in straight away
+can i put plants in on day one
+can i plant on the first day
+can i plant now or do i wait
+can i plant before its cycled
+can plants go in an uncycled tank
+do plants need a cycled tank
+do i need to cycle before i plant
+do i wait with the plants until its cycled
+do i have to wait to plant until the cycle is over
+do i plant before or after the cycle
+do i plant before cycling or after
+when do i add plants
+when can i add plants
+when can i put the plants in
+when do the plants go in
+when should i plant a new tank
+when in the cycle do plants go in
+how soon can i add plants
+how long before i can put plants in
+should i cycle with plants in the tank
+should i put plants in while its cycling
+is it ok to have plants during the cycle
+is it better to cycle with plants
+cycling with plants
+planted cycle
+plant heavy cycle
+does high ammonia kill plants
+will ammonia hurt my plants while cycling
+does ammonia burn plants
+will my plants survive the cycle
+will the plants die during cycling
+can plants survive in a tank with no fish
+can plants live without fish
+do plants need fish first
+do the plants need the fish poo or can they go in before
+does java fern survive cycling
+is it ok to put java moss in during the cycle
+which plants can go in during cycling
+which plants help with the cycle
+do floating plants help the cycle
+does hornwort help to cycle
+do plants eat the ammonia while cycling
+do plants use up the ammonia the bacteria need
+do plants slow down the cycle
+do plants bring bacteria with them
+do plants carry good bacteria for the cycle
+do plants replace cycling
+can plants do the cycling for me
+is a heavily planted tank cycled right away
+plants in first then fish
+fish first or plants first
+plants first
+is it plants then fish
+how long should the plants be in before the fish
+how long do plants need to root before i add fish
+should the plants settle before fish go in
+let the plants grow in first
+do i let the plants grow in before i add shrimp
+the shop said wait with plants until the cycle is over
+the shop said plants need fish waste so fish first
+is it true that plants speed up cycling
+is it true that plants make cycling unnecessary
+i ordered plants and the tank isnt cycled yet
+plants arrive tomorrow and the tank is still cycling
+my plants came early can they go in
+got the plants already do they go in now
+so i want to plant while its cycling
+planting day before or after the cycle
+stems in from day one to soak up ammonia
+fast stems from day 1 yes or no
+soil leaching ammonia can i plant already
+[planned] do the plants go in at the start or later
+[planned] should i plant it before i cycle it
+[cycling] can i add plants
+[cycling] can i put plants in
+[cycling] can i add plants now
+[cycling] can i already plant
+[cycling] can i plant yet
+[cycling] is it too early for plants
+[cycling] will plants help
+[after cycle-how] do the plants go in already
+[after cycle-how] can i put plants in
+[after cycle-how] with plants or without
+[after cycle-how] do plants help
+[after cycle-how] should i add plants before that
+[after cycle-how-long] can i put plants in meanwhile
+[after cycle-how-long] what about plants
+[after cycle-faster] do plants help
+[after fish-now] and plants
+[after fish-now] what about plants can they go in
+[after set-up] when do the plants go in
+[after plant-ideas] can i put them in before its cycled
+[after plant-ideas] can they go in right away
+[after cycle-ammonia] is that bad for my plants
+plants while cycling
+plants during cycling
+plants during the cycle
+plants before cycling
+plants before the cycle
+plants before cycle or after
+plants in an uncycled tank
+plants in a new tank
+plants in a new tank straight away
+plants on day one
+plants on the first day
+plants and cycling
+plants first then fish
+plants or fish first
+plants without fish
+plants in cycling tank ok
+plants when
+add plants when
+add plants before cycling
+add plants during cycling
+add plants now or later
+add plants first
+adding plants to an uncycled tank
+planting while cycling
+planting during the cycle
+planting before the cycle
+plant now or after the cycle
+plant first or cycle first
+cycle first or plant first
+cycle then plant
+cycle before planting
+cycle with plants
+cycle with plants only
+cycle with live plants
+cycle with java moss and anubias in
+can live plants go in now or after the cycle
+can live plants go in before the fish
+can i put live plants in a brand new tank
+can i put live plants in while there is ammonia
+can i start with just plants
+can i start with plants only and add fish later
+can i keep a plants only tank for a few weeks first
+can i do plants now and fish in a month
+is it too soon to plant
+is it too early to plant
+is it ok to plant right after filling
+do live plants help cycle a tank
+do live plants help with ammonia during the cycle
+do plants make the cycle quicker or slower
+do plants steal the ammonia from the bacteria
+do plants need to go in before the bacteria grow
+do plants suffer from the ammonia in a new tank
+do i buy plants now or wait for the cycle
+do i buy the plants first or the fish
+do i get plants before i get fish
+should i buy plants before fish
+should i get the plants first
+should the plants or the fish go in first
+should i wait with planting until the ammonia is gone
+wait with plants
+which first plants or fish
+when to plant a new tank
+when to add plants to a new tank
+when to add plants when cycling
+when to put plants in a new aquarium
+how early can plants go in
+how long do i wait before i plant
+plants die during cycling
+plants dying during the cycle is that the ammonia
+do plants die during cycling
+do plants die from ammonia
+do plants survive cycling
+do plants survive the ammonia of a new tank
+do plants survive without fish
+do plants grow without fish
+will plants survive without fish poo
+will plants grow in a tank without fish
+will my plants be ok during the cycle
+will plants be ok in a new tank
+is ammonia bad for plants while its cycling
+is it bad for the plants if i cycle now
+does cycling harm plants
+does cycling hurt plants
+does the cycle hurt the plants
+do plants slow cycling
+do plants delay the cycle
+do plants interfere with cycling
+do plants compete with the bacteria
+do plants take the food from the bacteria
+do plants speed it up
+do plants make it cycle faster
+do more plants mean a quicker cycle
+do lots of plants help the cycle
+does it cycle faster with plants
+does the tank cycle faster with plants in
+does planting help the cycle
+should i plant before cycling
+should i plant before or after cycling
+should i plant now or wait until its cycled
+should i put the plants in now
+should i add plants now or after the cycle
+should i cycle first and then plant
+is it fine to plant now
+plants already in is that ok for the cycle
+plants are already in and now i want to cycle
+tank is planted but not cycled
+planted but not cycled
+fully planted and cycling
+[cycling] is it ok to plant now
+[cycling] are plants ok now
+[cycling] can they go in the plants
+can plants go in right away
+plants first and fish later?
+do plants help while it runs in
+plant on day one
+wait with the plants until its cycled?
+all the plants in now ok?
+is it fine to plant while the ammonia is high
+plants before the fish, how long before
+[planned] first the plants, weeks later the fish, right?
+[after cycle-how] and the plants in the meantime
+plants now or later
+can i already plant
+do i wait with the greenery
+are plants ok in ammonia
+plant first then fish?
+do plants mind the cycling
+can i use plants to cycle
+dry start for a carpet or flood right away
+should i do a dry start
+is a dry start worth it
+dry start method for monte carlo
+can i grow the carpet without water first
+how long does a dry start take
+dsm or fill it on day one
+plant it dry and mist it, or fill it
+dry start or water from day one
+does a dry start make sense for a carpet
+how does a dry start work
+should i flood it right away or grow the carpet first
+is it better to grow the plants damp before filling
+dry start method, worth it?
+do i fill it up at once or start dry
+
+== cycle-running
+# Do the heater, the filter and the light have to be on while cycling.
+do i keep the heater on while cycling
+does the heater need to be on to cycle
+do i need the heater on without fish
+what temperature for cycling
+should the heater be on during cycling
+do i need the filter on while cycling
+[after cycle-how] do i leave the lights off
+[after cycle-how] should the light be on
+[after cycle-how] do i need the lights on yet
+[after cycle-how] do i keep the light on
+[after cycle-how] should i turn the light on yet
+do i have to run the filter while cycling
+does the filter have to run during the cycle
+does the filter need to be on all the time while it cycles
+can i turn the filter off at night while cycling
+can i switch off the filter while the tank is empty
+can i cycle without a filter running
+do i leave the filter running with no fish in it
+do i need the heater on while cycling
+does the heater need to be on with no fish in there
+can i cycle without a heater
+can i cycle a cold tank
+can i leave the heater off until i get fish
+heater on or off for cycling
+heater during fishless cycle
+temperature for a fishless cycle
+what temp should the water be for cycling
+what temperature do the bacteria like
+what temperature do bacteria need
+best temperature for bacteria growth
+how warm should an empty tank be while cycling
+how warm for cycling
+do bacteria need warm water
+do bacteria die in cold water
+is 20 degrees too cold for cycling
+is 28 degrees good for cycling
+does it cycle at room temperature
+does cycling work at 18 degrees
+do bacteria need light
+does light matter for the bacteria
+do i need the light on while cycling
+do i need the lights on for cycling
+light on or off while cycling
+lights on or off during a fishless cycle
+should i leave the lights off while it cycles
+can i leave the light off until there are fish
+will the bacteria grow in the dark
+does the tank have to be dark for the cycle
+does light harm the bacteria
+do i need light for the plants while its cycling
+how many hours of light during cycling
+will i get algae if the light is on while cycling
+do i need an air pump while cycling
+does the air stone have to run while cycling
+do bacteria need oxygen so should the bubbler run
+do i need the lid on while cycling
+do i need co2 on during the cycle
+co2 on or off while cycling
+does everything have to be on when there are no fish yet
+do i have to leave everything on in an empty tank
+does all the equipment need to run while cycling
+does the whole lot have to run day and night during cycling
+which equipment has to run during cycling
+seems a waste of electricity to run the heater with no fish
+its an empty tank why would i heat it
+why run the filter if theres nothing in the tank
+can i turn everything off for the weekend while its cycling
+power was off for a night while cycling do i start again
+the filter was off for a day during the cycle
+heater broke in the middle of the cycle does it matter
+i had the heater off for the first two weeks of cycling
+i cycled with the filter off was that wrong
+the shop said the heater isnt needed until i have fish
+the shop said keep the lights off for the first weeks
+is it true that light harms the bacteria
+is it true the bacteria need 27 degrees
+so filter on heater on light off
+filter 24 7 during cycle
+dark start means no light right
+flow on low or full while cycling
+filter on full power while cycling
+[cycling] do i leave the light on
+[cycling] do i need the light on
+[cycling] does the light need to be on
+[cycling] does the heater have to be on
+[cycling] do i need the heater already
+[cycling] can i turn the heater off
+[cycling] can i switch the filter off
+[cycling] does the filter have to run at night
+[cycling] what temperature should it be
+[cycling] how warm should it be
+[cycling] do i have to leave it all running
+[after cycle-how] does the heater need to be on
+[after cycle-how] do i need the heater for that
+[after cycle-how] what temperature
+[after cycle-how] does the filter have to be on
+[after cycle-how] with the filter on
+[after cycle-how-long] does everything have to run that long
+[after cycle-running] and the light
+[after cycle-running] and the heater
+[after cycle-running] and the filter
+[after cycle-running] also at night
+[after cycle-faster] do i turn the heater up
+[after cycle-plants] do i need the light on for them
+heater on while cycling
+heater on during cycle
+heater on or off during the cycle
+heater on in an empty tank
+heater while cycling
+heater for cycling
+heater needed for cycling
+heater without fish
+filter on while cycling
+filter on during cycle
+filter running while cycling
+filter running in an empty tank
+filter running without fish
+lights while cycling
+lights on while cycling
+lights during cycling
+lights during cycle on or off
+lights off while cycling
+light while cycling
+light during the cycle
+light on during a fishless cycle
+light needed for cycling
+lamp on or off while its cycling
+air pump during cycling
+bubbler during cycling
+temperature while cycling
+temperature for cycling
+temperature for cycling a tank
+temperature for bacteria
+temp for cycling
+temp during cycle
+temp for fishless cycle
+cycling temperature
+cycling temp
+cycling in cold water
+cycling without heater
+cycling without a heater
+cycling in the dark
+cycling with lights on
+cycle at 25 or 28
+cycle at room temp ok
+cycle without heater possible
+what temp do i set the heater to for cycling
+what do i set the heater to while its cycling
+set the heater to 28 for the cycle
+do i need to heat an empty tank
+do i need to heat the water while cycling
+do i have to heat the tank before there are fish
+do i turn on the heater before fish are in
+do i plug everything in during cycling
+do i keep everything running while cycling
+do i keep the filter on when there are no fish
+do i keep the light off for the cycle
+does the light need to be on while cycling
+does the light have to be on for cycling
+does cycling need light
+does cycling need heat
+does cycling need a heater
+does cycling need air
+does an empty tank need a filter running
+does an empty tank need the light on
+do nitrifying bacteria need light
+do nitrifying bacteria like it warm
+should the filter be on while cycling
+should the light be on while cycling
+should the tank be heated while cycling
+should i run the light while cycling with plants
+is light bad for cycling
+is light necessary for the cycle
+is heat important for the cycle
+is it ok if the tank is cold during cycling
+photoperiod while cycling a planted tank
+can i switch the filter off while its cycling
+can i switch the filter off at night during the cycle
+can i switch the light off while cycling
+can i switch the heater off while cycling
+can the filter be off during the cycle
+can the heater be off during the cycle
+can the light be off during the cycle
+does the filter run day and night while cycling
+does the filter need to run without fish
+does the filter have to run with no fish in the tank
+does the heater need to run without fish
+does the heater have to run with no fish in it
+does the light have to run without fish or plants
+do i leave the heater on while the tank is empty
+do i leave the light on while cycling
+do i leave it all on while cycling
+do i run the filter all the time while cycling
+do i run the heater while cycling
+do i run the air pump while cycling
+do i run the light while cycling
+should i run the heater during the cycle
+should i run the filter while there are no fish
+should i turn the light on while cycling
+should i turn the heater on before i have fish
+should i turn up the heat while cycling
+should the water be warm for cycling
+should the water be warm for the bacteria
+which temperature for cycling
+which temperature do i set while cycling
+which temperature do bacteria want
+warm or cold for cycling
+warm water for bacteria
+is it ok to cycle at 22 degrees
+is it ok to cycle in cold water
+is 24 degrees ok for cycling
+is 30 degrees too hot for cycling
+is 30 too hot for the bacteria
+is the heater needed for cycling
+is the light needed for cycling
+is the filter needed for cycling
+is it ok to keep the light on while cycling
+is it ok to cycle in the dark
+what should the temperature be during the cycle
+what should the heater be on for cycling
+best temperature for the filter bacteria
+best temperature to grow bacteria
+25 or 28 for cycling
+25 or 28 degrees while cycling
+[cycling] is the light needed
+[cycling] do i switch the light on
+[cycling] can the filter go off at night
+[cycling] do i set the heater
+can i switch the light off while it cycles
+heater on without fish?
+does everything have to be on when nothing lives there
+save power during the cycle
+filter off at night while cycling
+lamp necessary with no fish and no plants
+is warm water needed for the cycle
+which devices need to run now
+empty tank, do i heat it
+light in the dark phase needed?
+[cycling] do i leave the pump running all the time
+do i need the light with nothing in it
+is the heater needed for bacteria
+can i turn stuff off until fish come
+do i leave everything on without fish
+pump on all night in an empty tank?
+does the tank need to be warm already
+what has to be switched on while its empty
+
+== bottled-bacteria
+# Do bacteria from a bottle work, does the tank need them.
+can i add bacteria from a bottle
+should i buy bacteria in a bottle
+is bottled bacteria any good
+can i add bacteria
+do i need to add bacteria
+does quick start work
+are bacteria starters worth it
+do i need bacteria starter
+should i add more bacteria
+do i add more bacteria
+should i add bacteria
+do i need bottled bacteria
+does bottled bacteria work
+bottled bacteria
+bacteria in a bottle
+is bottled bacteria a scam
+is bacteria in a bottle snake oil
+is it worth buying the bacteria stuff
+waste of money or useful the bacteria bottles
+do those bottles of bacteria actually do anything
+do the bacteria in the bottle really live
+are the bacteria in the bottle dead or alive
+does bacteria in a bottle go off
+how long does bottled bacteria keep
+does bottled bacteria need to be in the fridge
+my bottle of bacteria froze is it still ok
+my bacteria bottle is out of date
+does tetra safestart work
+does tetra safe start plus work
+is seachem stability any good
+stability how much and how long
+seachem stability every day for a week
+fluval biological enhancer or stability
+api quick start useful or not
+api quickstart
+fritz zyme 7 worth it
+fritzyme turbo start
+dr tims one and only does it work
+which bottled bacteria is best
+which bacteria starter should i buy
+what brand of bacteria is good
+best bacteria product
+how much bacteria do i add
+how much of the bacteria stuff do i pour in
+how often do i add bacteria
+do i add bacteria every water change
+do i need to add bacteria after a water change
+do i add bacteria after cleaning the filter
+do i add bacteria after medication
+do i need bacteria for an old tank
+should i put bacteria in the filter or in the water
+where do i pour the bacteria
+do i add the bacteria before or after the conditioner
+does conditioner kill the bottled bacteria
+can i add too much bacteria
+can you overdose bacteria
+is too much bacteria bad
+is filter starter the same as bacteria
+filter starter
+do i need filter starter
+the powder that came with the filter what is it do i need it
+there was a sachet of bacteria with the tank
+the tank came with a little bottle of bacteria
+does the starter bottle make the tank safe right away
+can i add fish the same day if i use bottled bacteria
+can i skip cycling with bottled bacteria
+do i still have to cycle if i use quick start
+does it instantly cycle with a bottle
+the shop told me to buy bacteria
+the shop said add this bottle and its ready the next day
+the shop sold me a bottle and said i can put the goldfish in right away
+the shop sold me safe start is that enough
+shop says bacteria every week or the tank crashes
+is it true that the bottle replaces the cycle
+is it true that bottled bacteria are all dead
+are there natural bacteria so i dont need the bottle
+where do the bacteria come from if i dont buy any
+do the bacteria come by themselves
+do bacteria appear on their own or do i have to add them
+do i have to buy bacteria or do they just show up
+can i make my own bacteria
+will bottled bacteria speed up my cycle
+does bottled bacteria make the cycle faster
+bacteria bottle clouded my water
+i poured the whole bottle of bacteria in
+i put bacteria in what now
+so i bought a bottle of live bacteria
+bacterial starter for a planted tank yes no
+microbe lift special blend any use
+purigen and bacteria together ok
+bacteria balls or gel
+[cycling] do i need to add bacteria
+[cycling] should i buy bacteria
+[cycling] i have a bottle of bacteria do i use it
+[running] should i still add bacteria from time to time
+[after cycle-how] do i need a bottle of bacteria
+[after cycle-how] can i use bacteria from a bottle
+[after cycle-how] what about those bacteria bottles
+[after cycle-how] where do the bacteria come from
+[after cycle-how] i have quick start
+[after cycle-faster] do the bottles help
+[after cycle-faster] what about bottled bacteria
+[after cycle-faster] which one do i buy
+[after cycle-stuck] should i add bacteria
+[after cycle-stuck] would bottled bacteria help
+[after cycle-how-long] and with bottled bacteria
+[after bottled-bacteria] which one
+[after bottled-bacteria] how much
+[after bottled-bacteria] how often
+[after bottled-bacteria] so i dont need it
+[after filter-clean] do i add bacteria afterwards
+[after used-filter] is that better than a bottle
+bacteria
+bactera in a bottle
+bacteria bottle
+bacteria starter
+bacteria booster
+bacteria additive
+bacteria supplement
+bacteria from the shop
+bacteria product
+bacteria products
+bacteria stuff from the shop
+bacteria needed or not
+bacteria drops
+bacteria powder
+live bacteria
+live bacteria in a bottle
+live bacteria from the shop
+starter bacteria
+start bacteria
+filter bacteria from a bottle
+filter bacteria to buy
+nitrifying bacteria in a bottle
+beneficial bacteria bottle
+beneficial bacteria products
+beneficial bacteria do i need to buy it
+good bacteria in a bottle
+buy bacteria
+buying bacteria
+add bacteria
+add bacteria or not
+add bacteria to a new tank
+adding bacteria
+adding bacteria weekly
+adding bacteria after a water change
+bottle bacteria
+bottled bacteria worth it
+bottled bacteria yes or no
+bottled bacteria for new tank
+bottled bacteria for an old tank
+bottled bacteria dose
+bottled bacteria brands
+quick start
+quick start any good
+quickstart
+safe start
+safestart
+tetra safestart
+seachem stability
+stability
+stability or safestart
+prime and stability together
+does stability work
+does safe start work
+does safestart really work
+does the bacteria stuff work
+does that bacteria liquid really do something
+does bacteria in a bottle work
+does live bacteria work
+does it help to buy bacteria
+is seachem stability worth it
+is safe start enough
+is quick start enough for a new tank
+is it good to add bacteria every week
+is it necessary to buy bacteria
+is bacteria from the shop alive
+are bottled bacteria necessary
+are bottled bacteria real
+are those bacteria products a rip off
+are starter bacteria worth the money
+which bacteria
+which bacteria do i buy
+which bacteria for my filter
+what is quick start for
+what is stability for
+what does bottled bacteria do
+what does filter starter do
+do i still need to cycle with bottled bacteria
+do i still need to cycle if i add bacteria from a bottle
+do i need to cycle when i use bottled bacteria
+can bottled bacteria replace cycling
+can bacteria from a bottle replace the cycle
+can i use bottled bacteria instead of cycling
+can i use safestart and add fish the same day
+does quick start cycle the tank for me
+does quick start mean i can add fish today
+does the bottle cycle the tank instantly
+does the bacteria bottle really replace the cycle
+is it cycled if i pour in bottled bacteria
+sachet of bacteria that came with the filter
+sachet of bacteria do i use it
+little packet of bacteria in the box
+packet of bacteria that came with the tank
+the kit came with bacteria do i add them
+the filter came with bacteria capsules
+bacteria capsules for the filter
+bacteria tablets
+how much stability do i add
+how much stability per day
+how much safestart do i put in
+how much quick start do i use
+how much bacteria for 60 litres
+how long do i add stability
+how many days do i add bacteria
+how often do i add stability
+how often quick start
+what dose of bacteria
+whole bottle of bacteria at once or bit by bit
+use the whole bottle of safestart
+can i use an old bottle of bacteria
+do bacteria bottles expire
+bacteria bottle expired
+bacteria from a bottle or natural
+bacteria from the bottle died probably
+are the bottled ones any good
+are bottled bacteria any good
+are bacteria bottles worth it
+are bacteria bottles a scam
+are bacteria additives needed
+[after cycle-needed] and if i use bottled bacteria
+[after cycle-needed] i have a bottle of bacteria for that
+quick start and no cycling is that ok
+do i need to cycle if i have quick start
+stability how much
+stability for how long
+how long do i dose stability
+does the stuff in the bottle do anything
+snake oil or useful, those bacteria products
+is starter bacteria a scam
+they sold me a bottle of bacteria
+how much of the bacteria do i pour in
+do i need to buy bacteria
+live bacteria in a bottle, really?
+do i keep adding the bacteria
+bottle says fish on the first day, true?
+the bacteria capsules, use them or not
+safe start worth the money
+is that bacteria juice worth it
+do those starter bottles work
+i bought live bacteria, how do i use it
+how often do i add the bacteria
+starter from the shop yes or no
+is bottled bacteria a gimmick
+do i need the bacteria liquid
+fridge bacteria
+[after bottled-bacteria] how much do i use
+[after bottled-bacteria] when do i put it in
+[after bottled-bacteria] how many capfuls
+[after bottled-bacteria] all at once
+[after bottled-bacteria] which one is best
+
+== used-filter
+# Filter sponge, gravel or water from a running tank to start a new one.
+can i use gravel from my friends tank to speed things up
+can i use gravel from an old tank
+does old gravel help cycling
+can i use sand from another tank to cycle
+does gravel from another tank have bacteria
+will old gravel help the new tank
+can i use decorations from another tank to cycle
+can i use old tank water to cycle it
+can i use water from another tank
+can i use old tank water in a new tank
+does old tank water help cycle
+can i use my friends tank water
+will water from another tank speed it up
+can i use an old filter
+can i use my old filter on the new tank
+can i use the filter from my other tank
+can i use filter media from another tank
+can i use a sponge from another filter
+can i take half the sponge from my old filter
+can i put my old sponge in the new filter
+can i borrow some filter media from a friend
+can i use a friends filter sponge
+can i squeeze a dirty sponge into the new tank
+can i squeeze my old sponge out in the new tank
+squeezing filter gunk into the new tank does it help
+does filter gunk help a new tank
+does the brown muck from an old filter help
+does mulm help start a tank
+can i add mulm from my old tank
+seeding a new filter
+seed the new filter
+how do i seed a new tank
+seeded media
+seeded sponge from the lfs
+can i ask the shop for some used filter media
+would a shop give me old filter sponge
+where can i get seeded media
+how do i move bacteria from one tank to another
+how do i transfer bacteria to a new filter
+can i transfer the cycle to a new tank
+does the cycle move with the filter
+is a tank cycled right away with an old filter
+is the new tank cycled if i move the filter over
+do i need to cycle if i use a used filter
+do i need to cycle if i move the old filter to the new tank
+moving my filter to a bigger tank do i need to cycle
+upgrading to a bigger tank using the same filter
+upgrading tanks can i keep the old filter
+new tank old filter
+old filter new tank
+old canister on the new 90p is it instantly cycled
+run the new filter next to the old one for a few weeks
+how long do i run both filters together
+how long should the new filter run alongside the old one
+can i run two filters to seed the new one
+how long does it take to seed a sponge
+how much old media do i need
+how much of the old filter do i take
+can i take filter media without crashing my old tank
+will it hurt my old tank if i take some media
+how do i transport filter media without the bacteria dying
+how long do bacteria survive in a sponge out of water
+how long can filter media stay dry
+my old filter has been dry for months does it still have bacteria
+the old filter was in the shed for a year is it still any good
+can i use a dried out sponge to start
+bought a used tank with the filter still wet does it still work
+bought a second hand filter is it still full of bacteria
+do i have to clean a used filter before i use it
+should i disinfect a second hand filter
+can a used filter bring diseases
+is it risky to take a sponge from someone elses tank
+can i catch snails or illness from my friends sponge
+can i use old gravel in the new tank
+can i move the sand from my old tank to the new one
+can i use wood from my old tank to help the new one
+do rocks from an old tank carry bacteria
+do plants from an old tank bring enough bacteria
+are there bacteria in the water of an old tank
+is there any use in putting old water in the new tank
+should i fill the new tank with water from the old one
+half old water half new water for the new tank
+do i keep the old water when i upgrade
+the shop gave me a bag of their tank water for the bacteria
+the shop said take some of our water home that cycles your tank
+is it true that old tank water cycles a new tank
+is it true the bacteria live in the filter and not in the water
+is most of the bacteria in the filter or in the gravel
+so my friend offered me his old filter sponge
+a mate has a running tank can that help me
+my sister has an aquarium can i take something from hers to start mine
+i have another tank running can i use it to start this one
+i already have a cycled tank how do i use it for the second one
+got some ceramic rings from a mates filter
+ceramic rings from an old filter
+bio media from an established tank
+[planned] can i use my other tank to get this one started
+[cycling] can i use something from my other tank
+[cycling] can i put a sponge from my old tank in
+[after cycle-how] i have another tank can i use that
+[after cycle-how] can i take the filter from my old tank
+[after cycle-how] a friend has a tank can i use his filter
+[after cycle-faster] can i use a sponge from another tank
+[after cycle-faster] would old filter media help
+[after cycle-faster] what about gravel from another tank
+[after cycle-faster] where do i get used filter material
+[after cycle-how-long] and with an old filter
+[after bottled-bacteria] is an old sponge better
+[after used-filter] and the water
+[after used-filter] and the gravel
+[after used-filter] how much of it do i need
+[after used-filter] do i rinse it first
+[after cycle-stuck] can i use a sponge from another tank
+old filter
+old filter on new tank
+old filter in new tank
+old filter media
+old filter media in new filter
+old filter sponge
+old sponge
+old sponge in new filter
+old sponge in a new tank
+old media in new filter
+used filter
+used filter media
+used filter sponge
+used filter from a friend
+used sponge
+used sponge from another tank
+used gravel
+old gravel
+old gravel in a new tank
+old gravel for the bacteria
+old sand
+old sand for the new tank
+old tank water
+old water in new tank
+old water for new tank
+old decorations for bacteria
+established filter
+established filter media
+established media
+established media in new tank
+mature filter
+mature filter media
+mature sponge
+mature sponge from a friend
+seeding
+seeding a tank
+seeding a filter
+seeding with old media
+seeded filter
+seed filter from another tank
+seed media
+dirty sponge in new tank
+dirty filter from my other tank
+dirty filter water into the new tank
+filter squeezings
+filter juice
+squeeze sponge into new tank
+squeeze the old filter into the new one
+sponge from another tank
+sponge from a friends tank
+sponge from my other aquarium
+media from another tank
+media from my other filter
+filter from another tank
+filter from my old tank
+filter from my old tank straight onto the new one
+filter already has bacteria can i use it for a new tank
+transfer filter to new tank
+transfer bacteria
+transfer media
+swap the sponge from my running tank into the new one
+move filter to new tank
+move the filter over to the new tank
+moving to a bigger tank with the old filter
+keep the old filter when i upgrade
+two filters on one tank to grow bacteria
+borrow a filter
+borrowed sponge
+borrowing bacteria from a friend
+bacteria from another tank
+bacteria from a friends tank
+bacteria from my old tank
+get bacteria from a running tank
+take bacteria from my other tank
+water from another tank
+water from an established tank
+water from my friends tank
+water from the shops tank
+shop gave me used media
+instant cycle with old media
+is my new tank cycled if i use the old filter
+is a new tank cycled with an old filter
+is the tank cycled when i use an old filter
+is it cycled right away with a used filter
+is a used filter as good as a cycled tank
+does a used filter cycle the tank
+does an old filter cycle a new tank
+does an old filter make cycling faster
+does an old filter still have bacteria
+does an old sponge help a new filter
+does an old sponge speed it up
+does used media cycle a tank
+does old media speed up the cycle
+does shop water cycle my tank
+does water from another tank contain bacteria
+does water from the shop help the cycle
+the shop gave me some of their water to cycle my tank
+the shop offered me a used sponge
+the shop says take a bag of our water for your new tank
+a friend gave me his old filter
+a friend gave me a used sponge
+a friend gave me water from his tank
+my friend has a running tank what can i take from it
+my friend has a tank can i use something from it
+i have another tank running what can i move over
+i have another tank can i use its filter for this one
+i have an old filter can i use it for the new tank
+i have two tanks can the old one help the new one
+i already have an aquarium can it help start the second
+from my old tank what can i use for the new one
+from tank to tank bacteria how
+take the sponge out of my old filter and put it in the new
+take half of the media out of my old filter
+put old media in the new canister
+put the old sponge into the new filter
+put a sponge in my old tank to collect bacteria
+put the new filter on the old tank first
+run the new filter on the old tank first
+run both filters on the new tank
+hang the new sponge in the old tank for a month
+grow bacteria on a sponge in my other tank
+share filter media between tanks
+share a sponge
+dirty old filter into new tank good idea
+my friend has an old tank, can i take something from it
+can i borrow bacteria
+dirty sponge from a running tank
+squeeze the old filter into the new tank
+put my old filter on the new aquarium
+does used gravel carry bacteria
+old water in the new tank?
+i have a second tank, can that help start this one
+take the media over from the old one
+piece of filter floss from a mate
+friend offers me his dirty filter sponge
+can i jumpstart it with an old filter
+squeezed sponge water into the new tank ok?
+i have a running tank, how can i use that for the new one
+old media in the new filter
+gravel from my old tank to help the new one
+move the filter across
+can i use the filter from my friends tank
+can i use old filter media to cycle a new tank
+
+== add-at-once
+# How many fish at a time, and how long to wait between groups.
+can i add all the fish at once
+how long between adding new fish
+how many should i put in at a time
+how many fish can i add at once
+how many fish can i add at a time
+how many can i add at once
+how many can i put in at the same time
+how many fish should i start with
+how many fish do i start with
+how many fish can i add in one go
+how many fish can i add per week
+how many new fish a week
+how many to begin with
+can i put them all in on the same day
+can i add them all together
+can i add everything at the same time
+can i put all of them in at once
+can i buy all my fish at once
+can i get all the fish in one trip
+can i fully stock the tank in one go
+can i stock it all at once after a fishless cycle
+do i add them all together or bit by bit
+do i add fish slowly
+do i have to add fish slowly
+do i need to add fish gradually
+do i have to stagger the fish
+why cant i add all the fish at once
+why do i have to add them slowly
+all at once or a few at a time
+all at once or in groups
+a few at a time or the whole lot
+in stages or all together
+one group at a time
+one by one or all together
+one fish a week or more
+should i add the whole school at once
+do i add the whole shoal at once
+can i add 10 neons at once
+is adding 15 fish at once too much
+is 6 new fish at once too many
+is it bad to add too many fish at once
+is it ok to add 8 fish in one day
+i want to add 12 tetras and 6 corys on the same day
+what happens if i add too many at once
+what happens to the cycle if i add lots of fish at once
+will adding lots of fish crash the tank
+will my filter cope if i add ten at once
+can the filter handle all of them at once
+how long do i wait before adding more fish
+how long between adding fish
+how long do i wait between fish
+how long between groups
+how long after the first fish can i add more
+how long after the first ones can i get the next
+how many weeks between new fish
+when can i add more fish after the first ones
+when can i add the next fish
+when can i add the next batch
+when can the second group go in
+when can i get the rest of my fish
+added 5 fish last week can i add more now
+i got six tetras on saturday when can i get the others
+got my first fish 3 days ago can i get more
+got the first 4 guppies in how soon can the rest follow
+is one week between new fish enough
+is two weeks between groups long enough
+do i test before i add the next ones
+the shop said i can put everything in at once
+the shop said only 2 or 3 fish at a time
+the shop wanted to sell me all 20 at once
+is it true that you should only add a few fish at a time
+is it true you have to wait a month between fish
+so can they all go in together
+so i want to put them all in on sunday
+stocking slowly how slowly
+how slowly do i stock
+stock slowly or full stock
+stocking schedule
+pace of stocking
+adding fish gradually
+shrimp all at once or a few at a time
+can i add 20 shrimp at once
+do i add 10 shrimp first and more later
+[planned] can they all go in at once
+[planned] can i put all of these in on the same day
+[planned] do i buy them all together or in steps
+[cycling] can they all go in once its done
+[after fish-now] how many can i add
+[after fish-now] all of them
+[after fish-now] all at once
+[after fish-now] how many at first
+[after add-first] all of them at once
+[after add-first] how long do i wait before the next ones
+[after add-first] and when do the others follow
+[after add-at-once] how long do i wait in between
+[after add-at-once] and when can i add the rest
+[after add-at-once] why not all of them
+[after add-these] all at once
+[after add-these] can they all go in on the same day
+[after cycle-done] can i add them all at once
+[after introduce] can i do all of them on one day
+[after quarantine] can they all go in together
+all at once
+all fish at once
+all fish at the same time
+all together or in stages
+all of them in one go
+all my fish on one day
+add all at once
+add all fish at once
+add them all at once
+add them all
+add them slowly
+add fish slowly
+adding all fish at once
+adding too many fish at once
+too many fish at once
+too many new fish at once
+how many at once
+how many at a time
+how many fish at once
+how many fish at a time
+how many fish at first
+how many fish to add at once
+how many fish to add at a time
+how many fish to start with
+how many fish to start with in a new tank
+how many fish first
+how many fish the first time
+how many fish can go in at the start
+how many fish do i buy the first time
+how many do i add first
+how many do i start with
+how many do i buy at first
+how many shrimp to start with
+how many shrimp should i start with
+how many neons should i add at once
+how many tetras can i add at one time
+how many new fish can the filter take at once
+how many new ones can i add per month
+how much time between new fish
+how much time between adding fish
+how much time between the groups
+how long between fish
+how long between new fish
+how long between adding groups
+how long between batches
+how long to wait between adding fish
+how long to wait before adding more fish
+how long to wait to add more fish
+how long until i can add more fish
+how long until i can add the next group
+how soon can i add more
+how soon can i add more fish
+how soon can i add the second lot
+when can i add more
+when can i add more fish
+when can i add the others
+when can i add the rest
+when can i buy the next fish
+when can i buy more fish
+when can the next ones go in
+when should i add the next fish
+wait between fish
+wait before adding more
+wait a week between fish
+wait how long between groups
+whole shoal at once
+whole school at once
+whole group at the same time
+whole stock in one day
+split the shoal or add all together
+do i split the group and add half now
+half now half later
+half of them now and the rest next month
+first 6 then 6 more two weeks later is that ok
+should i add 5 now and 5 later
+add in groups
+add in batches
+stock in stages
+stock the tank all at once
+fully stock at once
+how many can i add now without crashing the tank
+how many can i add per week
+how many can i add each time
+how many can i add in one day
+how many can i add the first time
+how many at first
+how many fish on the first day
+how many fish on day one
+how many fish at the beginning
+how many fish go in the first week
+how many fish in the first batch
+how many in the first group
+how many in one go
+how many in one go is ok
+how many new fish can i add in one day
+how many should go in first
+how many should i add first
+how many should i buy to begin with
+how many do i put in at once
+how many do i put in first
+the others when can they go in
+the others when do they follow
+the rest when
+the next group when
+the second batch when
+when does the second batch go in
+when do the next ones go in
+when do i add the next lot
+when do i add the others
+when do i add the rest of the fish
+how many days between two groups of fish
+how many days between additions
+how many weeks between additions
+how fast can i stock
+how fast can i stock my tank
+how fast can i add fish
+how fast should i add fish
+stocking pace
+stock it all in one day
+stock in one go
+stock bit by bit
+add the fish bit by bit
+bit by bit or all at once
+all six at once or two at a time
+all ten tetras at once
+all my planned fish at once
+is it ok to add all my fish at once
+is it ok to add the whole group at once
+is it ok to add them all together
+is it better to add fish slowly
+is it better to add them all at once
+is there a limit to how many i can add at once
+will the filter cope with all of them at once
+will ammonia go up if i add them all at once
+can i add the lot
+can i put the whole shoal in at once
+can i add a whole shoal of 12 at once
+start with how many fish
+how many fish to begin with before i add more
+stock how fast
+how fast do i stock it
+how many go in first and how many later
+all of them on the same day?
+can i buy the whole group at once
+how many per week
+whats a safe number to start with
+bring home ten at a time ok?
+how much time between two batches
+full stock in one go
+space them out how
+how many fish in the first round
+next lot when
+{number} fish at the same time too much?
+[after fish-now] how many can i start with
+[after add-first] and how many of them to begin
+[after add-these] all on the same day
+[after how-many-of] can i add them all at once
+[after what-next] do i buy them all together
+can i add everything i want in one go
+how do i pace it
+slowly or all together
+how many animals per week
+is {number} at once too many
+buy half now half later
+whats a good gap between new fish
+all {number} on one day
+
+== add-first
+# Which of the planned animals goes in first and which last.
+[after add-these] which should go in first
+[after add-these] which do i add first
+[after add-these] which fish goes in first
+[after add-these] who goes in first
+which fish should i add first
+which fish go in first
+which fish first
+what fish do i add first
+what fish should go in first
+which one first
+which ones first
+who goes in first
+who should go in first
+who moves in first
+who goes in last
+which fish go in last
+which fish should i add last
+which do i add last
+what goes in last
+what order should i add my fish in
+in what order do i add the fish
+in which order should i add them
+order of adding fish
+order of stocking
+stocking order
+best stocking order for my list
+does the order matter when adding fish
+does it matter which fish goes in first
+does it matter who is in the tank first
+do i add the shrimp or the fish first
+shrimp before fish or fish before shrimp
+shrimp first or fish first
+do shrimp go in before the fish
+should shrimp go in first so they can breed
+do i add the betta last
+should the betta go in first or last
+betta first or the others first
+do i put the betta in after the tetras
+corys first or tetras first
+do i add the tetras or the corys first
+do bottom dwellers go in first
+snails first
+can the snails go in first
+do the snails go in before the fish
+do snails go first or last
+when do i add the algae eaters first or last
+do the otos go in last
+otos first or last
+when do the otos go in
+do i put the shoal in before the centrepiece
+centerpiece fish first or last
+big fish first or small fish first
+small fish before big fish
+do the peaceful ones go in first
+the aggressive one goes in last right
+territorial fish last
+do i add the cichlids last
+should the angelfish go in last
+angelfish or neons first
+do i add the gourami before the rasboras
+do i start with the neons
+do i start with the hardy ones
+which of them is the hardiest to start with
+which of my fish is the best one to start with
+which of these should i start with
+which of these can go in first
+which of those first
+what do i start with
+who do i start with
+which kind should i buy first
+which one should i get first
+which one do i buy first
+is it better to start with the corys
+is it true that the betta should go in last
+is it true that whoever comes first owns the tank
+the shop said put the biggest in first
+the shop said start with the catfish
+first fish in then what
+first the tetras then the corys then the rams ok
+tetras then corys then gourami is that a good order
+so the plan is guppies first
+i want neons shrimp and a gourami who first
+got a list of 4 species which goes in first
+amano crew first then the fish
+cleanup crew in before the fish or after
+[planned] which of them goes in first
+[planned] which should i add first
+[planned] what do i add first
+[planned] who goes in first
+[planned] who comes last
+[planned] in what order do they go in
+[cycling] which ones go in first when its done
+[cycling] who should go in first after the cycle
+[after add-at-once] which first
+[after add-at-once] which ones first
+[after add-at-once] who first
+[after add-at-once] with which do i start
+[after fish-now] which ones should go in first
+[after fish-now] who goes first
+[after fish-now] which fish first
+[after cycle-done] which fish go in first
+[after mates] which do i add first
+[after live-together] who should go in first
+[after live-together] which one first
+[after what-next] which of those first
+[after add-first] and last
+[after add-first] and after that
+[after add-first] and the snails
+[after company] put them in first or him
+[after add-these] before or after the others
+add which first
+add which fish first
+first fish to add
+first fish to put in
+first fish for my list
+first fish which one of them
+first ones in
+first in
+first the shrimp or the tetras
+first the corys or the gourami
+first the big ones or the small ones
+last fish to add
+last fish in
+last to go in
+last one in
+order
+order to add fish
+order to add my fish
+order for adding fish
+order for stocking
+order of fish
+order of introduction
+in what order do i get them
+in what order do i buy my fish
+in what order do i put them in
+in which order do the fish go in
+in which order do i add the species
+right order to add fish
+right order for fish and shrimp
+correct order of adding my fish
+stock order
+stocking sequence
+sequence for adding fish
+who first
+who first who last
+who goes first
+who goes in before who
+who should move in first
+who should be last
+who should be added last
+which animal first
+which animals go in first
+which animal goes in first
+which goes first
+which goes in first
+which goes in last
+which kind goes in first
+which species first
+which species goes in first
+which species do i add first
+which species last
+which group first
+which group goes in first
+which shoal first
+which fish to add first
+which fish to add last
+which fish to start with from my list
+which of the fish should go in before the others
+start with which fish
+start with shrimp or fish
+start with the small ones
+begin with the tetras
+begin with which one
+betta last
+betta goes in last right
+gourami last
+cichlids last
+shrimp first
+shrimp first then fish
+shrimp first or last
+snail first
+snails before fish
+corys first
+corys before tetras
+peaceful fish first
+timid fish first
+shy ones first then the bold ones
+do the shy ones go in before the bossy ones
+does the boss go in last
+of all my fish who goes in first
+of my list which goes in first
+of those which one goes in first
+of these fish which should be first
+from my list which one goes in first
+out of my list who goes first in the tank
+which of my planned fish go in first
+which of the planned ones goes in first
+which of the planned ones goes in last
+which fish from my plan first
+which fish is first in and which is last
+which fish has to be in the tank first
+which fish should be in the tank first
+which fish do i put in first
+which fish do i put in last
+which fish do i get first and which later
+which ones go in now and which later
+which ones go in later
+which should go in before the betta
+which animals should wait until the end
+which do i put in first
+which do i put in last
+who should be in the tank first
+who should be in the tank before the betta
+who should come last
+who do i add first
+who do i add last
+who do i put in first
+who do i put in last
+who do i put in the tank first
+who gets in first
+do shrimp or fish go in first
+do shrimp go first
+do shrimp go last
+do the shrimp go in first so they can settle
+do the corys go first
+do the tetras go first
+do the small fish go first
+do the big fish go last
+do the territorial fish go last
+does the betta go in last
+does the gourami go in last
+does the angelfish go in last
+does the centrepiece go in last
+does the pleco go first or last
+should the shoal go in first
+should the shoal go in before the big one
+should the snails go in first
+should the shy ones go in first
+should the boss go in last
+is it better to add shrimp before fish
+is it better to add the betta last
+is it better if the small ones go in first
+put the shrimp in first
+put the betta in last
+put the tetras in first
+put who in first
+[planned] who first
+[planned] which first
+[planned] which one last
+[planned] the order for adding these
+which one do i get first of these
+which one of them do i get first
+which fish from my list goes in first
+first fish out of the ones i planned
+which of my planned fish starts
+right order for my animals
+{fish} first or {shrimp} first
+last one in should be who
+do i begin with the {snail}
+start with the bottom fish?
+{shrimp} before the fish?
+which species gets to move in first
+sequence for adding my list
+the {fish} last, right?
+[planned] from my list who should be the first
+[after fish-now] which ones to begin with
+whats a good order
+do the {shrimp} go in before the {fish}
+is it smart to begin with {fish}
+{fish} or {snail} first
+who should be the pioneers
+the shy ones first?
+[planned] which one of these goes in to begin with
+in what order should i add the animals
+in which order do the animals go in
+what goes in first when its cycled
+which animals go in first once its done
+once the cycle is finished what do i start with
+who do i add first after cycling
+what do i add first when the tank is ready
+what are good first animals when its ready
+[cycling] what should be the first fish once its ready
+[cycling] which fish do i begin with when the cycle is over
+[cycling] what do i start with when its done
+[after cycle-done] what goes in first then
+[after cycle-done] and what do i add first
+[after fish-now] and which ones go first
+[cycling] once its finished who moves in first
+[cycling] who goes in first when its done
+[cycling] when its ready which animals do i start with
+[cycling] which fish first once the cycle is over
+[cycling] what do i begin with when the tank is ready
+[cycling] after the cycle, what goes in first
+[cycling] which one should be the first
+[cycling] who should be first to move in
+[cycling] shrimp or fish first when its finished
+[planned] which animals go in first
+[after cycle-done] and what do i put in first
+[after cycle-done] who goes in first then
+[after cycle-how-long] and then which fish first
+[after fish-now] and which ones first
+[after fish-now] who goes in first then
+
+== introduce
+# How to move new animals from the bag into the tank, how long it floats, what about its water.
+how long do i float the bag
+how long to leave the bag in the tank
+how long should i leave the fish in the bag
+how long do i let the bag sit in the water
+do i pour the bag water in
+can i pour the bag into the tank
+do i tip the bag in
+should i put the shop water in my tank
+how do i add new shrimp to the tank
+how do i acclimate shrimp
+how do i introduce shrimp
+how long to acclimate shrimp
+how do i drip acclimate shrimp
+how do i put new shrimp in
+how do i put new fish in
+how do i add new fish to the tank
+how do i add fish to my tank
+how do i introduce new fish
+how do i introduce new fish to the tank
+how do i introduce a new fish to the others
+how do i introduce my new betta
+how do i get the fish from the bag into the tank
+how do i release the fish into the tank
+how do i let them out of the bag
+how do i acclimate new fish
+how do i acclimatise fish
+how do i acclimatize my new goldfish
+acclimation
+acclimating fish
+how to acclimate
+how long do i acclimate them
+how long does acclimation take
+do i need to acclimate
+can i just put him straight in
+can i just tip them in
+can i dump them in
+can i just plop them in
+do i open the bag while it floats
+bag open or closed
+floating the bag
+do i float the bag with the light off
+do i float the bag or drip
+drip or float
+plop and drop or drip
+plop and drop
+drip acclimation for fish
+drip method how
+how fast should it drip
+how many drops per second
+how long do i drip
+how long to drip acclimate
+is 30 minutes in the bag enough
+is an hour in the bag too long
+how long can fish stay in the bag
+how long can a fish live in a bag
+how long can they stay in the transport bag
+fish have been in the bag for 3 hours
+can i leave them in the bag overnight
+the bag has been in the tank for 20 minutes now what
+do i add tank water to the bag
+how much tank water do i put in the bag
+do i mix the bag water with my water
+can i pour the water from the bag into my tank
+should i throw the bag water away
+is the shop water bad for my tank
+shop water in my tank by accident
+i poured the bag water in
+do i use a net to take them out of the bag
+net them out of the bag or pour them
+net or pour
+do i turn the lights off when i add new fish
+lights off for new fish
+do i feed the others first when i add new fish
+do i feed new fish right away
+the new fish are here what do i do with them
+got my new fish at home what do i do now
+got the fish in a bag on the kitchen table what now
+just brought home a goldfish in a bag
+im on my way home with the fish what do i do when im there
+picking up my fish later how do i put them in
+fish coming in the post how do i add them
+shrimp arrive tomorrow what do i do
+shrimp came in the mail how do i get them in the tank
+how do i move fish from one tank to another
+how do i move my fish to the new tank
+how do i transfer my betta to his new home
+moving fish to the bigger tank how do i do it gently
+how do i carry fish home from the shop
+how do i transport fish
+how do i add snails do they need to float too
+do snails need acclimating
+do plants need to float in the bag too
+can temperature shock kill them when i put them in
+how do i stop them going into shock when i add them
+the shop said just float it for 15 minutes
+the shop said pour everything in
+the shop said ten minutes a forum says two hours
+is it true you should never put shop water in your tank
+is it true that dripping is better than floating
+so the bag is floating now
+so ive got the new fish floating in the bag
+bags floating rn how long
+[after fish-now] ok how do i put them in
+[after fish-now] how do i do it
+[after add-at-once] and how do i put them in
+[after add-first] and how do i put him in
+[after quarantine] then how do i move them over
+[after healthy-shop] and how do i get him into the tank
+[after introduce] and the water in the bag
+[after introduce] how long
+[after introduce] do i open the bag
+[after introduce] and with shrimp
+[after introduce] is 10 minutes enough
+[after new-fish-die] did i put them in wrong
+[after isolate] how do i put him back with the others
+add new fish
+add new fish how
+adding new fish
+adding new fish to the tank
+adding a new fish
+adding new shrimp
+adding my new betta to the tank
+new fish how to add
+new fish into the tank
+new fish in a bag
+new fish in a bag what do i do
+fish in a bag
+fish in the bag
+fish in bag how long
+fish still in the bag
+bag
+bag in the tank how long
+bag floating how long
+bag water
+bag water in the tank
+bag water yes or no
+bag water into the bin
+float bag
+float the bag
+float the bag how long
+float them how long
+floating bag time
+floating time
+acclimate
+acclimate fish
+acclimate new fish
+acclimate betta
+acclimate shrimp
+acclimate shrimp how long
+acclimate snails
+acclimating new fish
+acclimating shrimp
+acclimation time
+acclimitise fish
+aclimate my fish
+climatise the fish
+getting fish used to the new water
+getting them used to my water
+get him used to the tank
+get them used to the temperature
+let them get used to the water how
+let them out
+let them out of the bag when
+let the fish go in the tank
+let the fish swim out of the bag
+release fish
+release the new fish
+releasing new fish in my aquarium
+pour them in
+pour fish into tank
+pour or net
+drip
+drip acclimate
+drip acclimation
+drip acclimation shrimp
+drip line for new shrimp
+drip how long
+dripping time
+drip acclimate fish or just float
+temp acclimate only or drip
+temperature match the bag
+matching the water in the bag
+15 minutes floating enough
+move fish to new tank
+move fish into another tank
+moving fish
+moving fish between tanks
+moving my betta to a bigger tank how
+transferring fish
+transferring fish to a new tank
+put new fish in tank
+putting new fish in
+putting in new fish
+putting shrimp in the tank
+putting him in his new tank
+settling in new fish on the first day
+bringing new fish home
+bring fish home how
+how do i bring fish home from the shop
+how do i get the fish home safely
+how do i take fish home in a bag
+fish ride home from the shop how long in the bag
+transfer fish to the new tank
+transfer him to his new tank
+transfer my goldfish into the bigger tank
+transfer fish without stress
+lights off when i add new fish
+lights off when i put them in
+lights off after adding fish
+do i turn off the light after i let them in
+do i leave the light off the first day after adding fish
+turn off the light when the new fish go in
+putting them in the tank
+putting my new fish in the water
+getting new fish into the tank
+getting shrimp into the tank
+got shrimp in a bag what do i do
+got new shrimp how do i add them
+got a new betta how do i put him in his tank
+got new fish today how do i put them in
+got new fish today what do i do with the bag
+brought fish home what do i do now
+brought home a betta in a cup how do i get him in the tank
+betta in a cup how do i move him over
+cup water in the tank or not
+open the bag or leave it closed
+open the bag and add tank water bit by bit
+add a cup of tank water every 5 minutes right
+tip the fish and the water in
+tip the bag into the tank
+tip them straight in
+scoop them out of the bag with a net
+use a net or tip them in
+straight into the tank from the bag
+straight in or float first
+float first or straight in
+leave the bag floating for an hour
+leave the bag on the water for how long
+how long does the bag float
+how long does the bag need to float
+how long in the bag
+how long do they stay in the bag
+how long do i acclimate shrimp for
+how long do i acclimate snails
+how slow should i add them to my water
+get the fish used to my water
+used to my water how slowly
+lights off when new fish go in
+keep the lights off when i let new fish in
+drip or not
+drip them for how long
+got the bag here, what do i do with it
+just open the bag and in they go?
+how do i get him from the bag to the tank
+pour everything in including the water?
+does the shop water go in
+they are in the bag on my kitchen table
+drip method
+how do i acclimate {shrimp}
+new {fish} coming home today, steps
+do i let them swim out by themselves
+lights off when i add them?
+how long can they stay in the bag
+used a cup to add tank water, right?
+they are in the bag, now what
+in the car on the way home with fish
+how do i let them in gently
+do i tip the bag water in
+how do i get them used to the tank
+bag floats in the tank, and next?
+{shrimp} arrived by post, how do i put them in
+how slow do i have to go
+adding my first {fish} today, what do i do
+do i open the bag straight away
+[after healthy-shop] and then how do i get him into the tank
+what do i do first when i get home with the fish
+i just got home with new fish
+new fish are here, what first
+came home from the shop with {number} {fish}, what do i do
+how do i introduce the new ones
+
+== quarantine
+# Do new fish need a tank of their own first, for how long, and what if there is none. A sick fish is isolate.
+[after quarantine] i dont have a second tank
+[after quarantine] what if i dont have a quarantine tank
+[after quarantine] do i need a whole other tank
+[after quarantine] can i use a plastic box
+[after quarantine] what can i use instead
+[after quarantine] do i need a filter for it
+[after quarantine] what do i need for it
+do i need to quarantine new fish
+should i quarantine new fish
+should i quarantine
+do i have to quarantine
+do i really need to quarantine
+do i quarantine every new fish
+is quarantine necessary
+is quarantining really worth it
+is quarantine overkill
+is it worth having a quarantine tank
+what is a quarantine tank for
+why quarantine
+why should i quarantine new fish
+what happens if i dont quarantine
+can i skip quarantine
+can i put new fish straight in the main tank without quarantine
+new fish straight in with the others or separate first
+new fish in a separate tank first
+do new fish go in another tank first
+do new arrivals need their own tank
+do new shrimp need quarantine
+should i quarantine shrimp
+do i need to quarantine snails
+does a betta need quarantine if he lives alone
+do i quarantine the first fish in a new tank
+do i need quarantine if the tank is empty
+quarantine for my very first fish makes no sense right
+how long do i quarantine
+how long should i quarantine new fish
+how long do new fish stay in quarantine
+how many weeks quarantine
+is 2 weeks quarantine enough
+is a week of quarantine enough
+4 weeks quarantine really
+when can they come out of quarantine
+when can i move them from quarantine to the main tank
+how do i quarantine
+how do i quarantine a fish
+how do i set up a quarantine tank
+quarantine tank setup
+quarantine setup
+what do i need for a quarantine tank
+how big does a quarantine tank need to be
+what size qt
+how many litres for quarantine
+does a quarantine tank need a filter
+does a quarantine tank need a heater
+does a quarantine tank need gravel
+does a quarantine tank need to be cycled
+do i cycle the quarantine tank
+sponge filter for a qt
+does my qt have to run all the time
+can i quarantine in a bucket
+can i quarantine in a plastic tub
+quarantine in a storage box
+can i quarantine without a second tank
+i dont have a quarantine tank for new fish
+i only have one tank what about new fish
+only one tank and i want to add new fish safely
+no space for a second tank
+no room for a quarantine tank
+i cant afford another tank just for new fish
+do i medicate during quarantine
+do i treat new fish in quarantine
+med trio in qt yes or no
+prophylactic treatment in quarantine
+what do i watch for in quarantine
+what do i check during quarantine
+do i feed them normally in quarantine
+do fish get stressed in quarantine
+can i quarantine fish from different shops together
+can i quarantine two new species together
+the shop quarantines their fish do i still have to
+the shop said their fish are quarantined already
+shop says quarantine isnt needed
+is it true that most people dont quarantine
+nobody i know quarantines
+i never quarantine and it always went fine
+didnt quarantine is that bad
+i put new fish straight in without quarantine
+new fish are already in with the old ones no quarantine
+so do i need a qt for new fish
+qt
+qt or no qt
+qt yes or no
+quarantine yes or no
+qt for wild caughts how long
+could new fish bring in a disease
+do new fish bring diseases in
+how do i avoid bringing in ich with new fish
+how do i keep my old fish safe when i buy new ones
+can new fish make my old fish ill
+[after introduce] do they need a separate tank first
+[after introduce] straight in with the others
+[after introduce] shouldnt i quarantine them
+[after add-these] do i need to quarantine them
+[after add-these] can they go straight in with the others
+[after add-at-once] do they need quarantine
+[after healthy-shop] do i still need to quarantine
+[after new-fish-die] would quarantine help
+[after catching] should i keep new ones separate at first
+[after quarantine] for how long
+[after quarantine] how long
+[after quarantine] how big
+[after quarantine] what do i look out for
+[after quarantine] is a bucket ok
+[after quarantine] i have no room for that
+[after quarantine] does it need a heater
+[after quarantine] what if i dont
+[after quarantine] and shrimp
+[after quarantine] can i skip it
+[after fish-now] or do they need quarantine first
+quarantine
+quarantining
+quarentine new fish
+quarintine
+qurantine tank
+quarantine or not
+quarantine needed
+quarantine new fish
+quarantine new fish how long
+quarantine new shrimp
+quarantine new snails
+quarantine a new betta
+quarantine new corys
+quarantine shop fish
+quarantine tank
+quarantine tank needed
+quarantine tank size
+quarantine tank filter
+quarantine tank heater
+quarantine tank without filter
+quarantine tank for one fish
+quarantine tub
+quarantine bucket
+quarantine box
+quarantine period
+quarantine time
+quarantine length
+quarantine for new arrivals
+quarantine without extra tank
+quarantine with meds
+no quarantine
+no quarantine tank
+no quarantine tank what now
+without quarantine
+skip quarantine
+dont have a qt
+dont have space to quarantine
+have no second tank for new fish
+qt tank
+qt tank size
+qt setup
+qt for new fish
+qt how long
+qt new shrimp or not
+separate tank for new fish
+separate tank before they join the others
+second tank for new fish
+second tank for new arrivals
+extra tank for new fish needed
+keep new fish separate
+keep new fish apart
+keep the new ones apart for a while
+keep new fish on their own first
+new fish straight in
+new fish straight to the main tank
+new fish direct in the main tank
+new fish may be sick should i keep them apart first
+new fish could carry something
+new fish from a bad shop should i keep them separate
+new fish from a private breeder do they need quarantine
+how likely is it that new fish bring something in
+how do you quarantine fish
+how do people quarantine new fish
+how long quarantine
+how long in quarantine
+how long to quarantine
+how long to quarantine new fish
+how long to quarantine a betta
+how long to quarantine shrimp
+how long to keep new fish apart
+does everyone quarantine new fish
+do you quarantine
+do shops quarantine their fish
+do i really need a quarantine tank
+do i need a quarantine tank
+do i need a separate tank for new fish
+do i need a second tank for quarantine
+do i need to keep new fish apart
+do i need to keep new fish separate at first
+do i need to isolate new fish
+do i need to isolate new arrivals
+do i need to isolate new shrimp
+should i isolate new fish first
+should i isolate new fish before adding them
+should i keep new fish separate first
+should i keep new fish in another tank first
+should new fish go into quarantine
+should new fish be kept separate
+should new fish go in with the old ones right away
+should all new fish be quarantined
+can new fish go straight in
+can new fish go straight in with the others
+can new fish go directly into my main tank
+can i add new fish without quarantine
+can i add new fish straight to my tank
+can i leave out quarantine
+can i leave out the quarantine
+can i get away without quarantine
+is it ok to skip quarantine
+is it ok not to quarantine
+is it risky to add fish without quarantine
+is it risky to put new fish straight in with mine
+what if my new fish carry a disease
+what if the new fish are ill
+what if the new fish bring ich
+new fish quarantine how many weeks
+new fish quarantine yes or no
+new fish quarantine in a bucket
+when are new fish safe to add to my old ones
+when is quarantine over
+when can the new ones join the others after quarantine
+when can new fish leave quarantine
+out of quarantine when
+after quarantine how do i know they are healthy
+[after quarantine] is that really necessary
+[after quarantine] when can they join the others
+[after quarantine] my main tank is empty though
+[after quarantine] do i feed them in there
+[after quarantine] do i need to cycle it
+[after quarantine] can i use a bucket instead
+[after quarantine] what do i do without one
+[after quarantine] i only have this tank
+[after quarantine] two weeks enough
+[after quarantine] even for snails
+add new fish straight in without quarantine
+could my new fish carry a disease should i keep them apart
+new fish might carry disease what do i do
+new fish straight into my tank is that risky
+[after quarantine] how do i manage without one
+straight in with the others or not
+do i need a second tank for newcomers
+how many weeks apart
+is quarantine overkill for {number} {fish}
+expensive fish, keep them separate first?
+do new {shrimp} need quarantine
+can i skip the quarantine
+where do new fish stay first
+separate them for a while before they join?
+risk of putting new ones directly in
+whats the point of quarantine
+how do i set up a quarantine box
+two weeks or four in quarantine
+into the main tank straight away?
+do people really quarantine
+new fish, separate first?
+how long do i keep them apart
+is a quarantine tank necessary at home
+can i trust fish from the shop
+do i risk my other fish if i add the new one now
+quarantine without a second tank
+four weeks alone in a box, really?
+[after introduce] or keep them apart first
+[after new-fish-die] would a separate tank help
+is a quarantine tank necessary
+do i really have to quarantine
+should new fish be in their own tank first
+where do the new {shrimp} go first
+where do new shrimp go first
+do new fish go in a separate tank first
+straight in the main tank or a separate tank first
+new fish arrive tomorrow, do they go in with the rest right away
+do i keep new ones apart first
+should new shrimp be alone at first
+can new ones go straight in with the others

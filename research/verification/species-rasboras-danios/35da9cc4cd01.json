@@ -1,0 +1,165 @@
+{
+ "file": "species-rasboras-danios",
+ "ids": [
+  "white-cloud-mountain-minnow",
+  "vietnamese-white-cloud",
+  "danionella-cerebrum",
+  "harlequin-rasbora",
+  "lambchop-rasbora",
+  "glowlight-rasbora",
+  "somphongs-rasbora",
+  "chilli-rasbora",
+  "dwarf-rasbora",
+  "least-rasbora",
+  "phoenix-rasbora",
+  "strawberry-rasbora"
+ ],
+ "hashes": {
+  "white-cloud-mountain-minnow": "3940a4f9aa44",
+  "vietnamese-white-cloud": "43f583fe1545",
+  "danionella-cerebrum": "a38d447f1e34",
+  "harlequin-rasbora": "ef4362a5bbea",
+  "lambchop-rasbora": "0cc2eff20752",
+  "glowlight-rasbora": "30896b07e533",
+  "somphongs-rasbora": "49a6a2226f6f",
+  "chilli-rasbora": "0a336550b8f3",
+  "dwarf-rasbora": "8f8501237292",
+  "least-rasbora": "59fd508d0c94",
+  "phoenix-rasbora": "821507fb9886",
+  "strawberry-rasbora": "706bb79874b4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "white-cloud-mountain-minnow",
+  "vietnamese-white-cloud",
+  "danionella-cerebrum",
+  "harlequin-rasbora",
+  "lambchop-rasbora",
+  "glowlight-rasbora",
+  "somphongs-rasbora",
+  "chilli-rasbora",
+  "dwarf-rasbora",
+  "least-rasbora",
+  "phoenix-rasbora",
+  "strawberry-rasbora"
+ ],
+ "corrections": [
+  {
+   "id": "white-cloud-mountain-minnow",
+   "path": "compatibility",
+   "current": "\"Ideal with medaka, Vietnamese white clouds, cherry shrimp, hillstream loaches and nerite snails in an unheated room. Goldfish grow large enough to eat it, and standard tropical fish want water that is too warm.\"",
+   "proposed": "\"Good with medaka and cherry shrimp. Vietnamese white clouds, hillstream loaches and nerite snails need temperatures that suit their species too. Goldfish grow large enough to eat it, and most tropical fish prefer warmer water.\"",
+   "reason": "The suggested unheated conditions extend down to 16 C. Common hillstream loaches generally need around 20 C or more, and some nerites need at least 22 C.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/hillstream-loaches",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "vietnamese-white-cloud",
+   "path": "compatibility",
+   "current": "\"Lives well with cherry shrimp, pygmy corydoras and other tiny fish happy at 18 to 23 C. Anything larger or boisterous, including full-sized barbs, keeps it hidden.\"",
+   "proposed": "\"Lives well with cherry shrimp and other tiny fish happy at 18 to 23 C. Keep with pygmy corydoras at 22 to 23 C. Much larger or boisterous fish can intimidate it.\"",
+   "reason": "Aquarium Co-Op and Seriously Fish both recommend 22 to 26 C for pygmy corydoras. The lower part of the stated range is too cold for them.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/pygmy-corydoras",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "danionella-cerebrum",
+   "path": "lifespanYears",
+   "current": "[1,2]",
+   "proposed": "[3,4]",
+   "reason": "Table 1 of a peer-reviewed review lists a captive lifespan of 3 to 4 years specifically for Danionella cerebrum.",
+   "sourceUrl": "https://www.frontiersin.org/articles/10.3389/fnmol.2022.867010/pdf#page=4",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "harlequin-rasbora",
+   "path": "flags",
+   "current": "[]",
+   "proposed": "[\"jumper\"]",
+   "reason": "Species-specific care guides warn that startled harlequins can jump out, and Aqueon recommends secure lids for rasboras.",
+   "sourceUrl": "https://www.fishlaboratory.com/fish/harlequin-rasbora/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "harlequin-rasbora",
+   "path": "compatibility",
+   "current": "\"One of the safest schooling fish for a planted community: tetras, corydoras, honey gouramis, dwarf cichlids and most calm bettas. Only fish big enough to swallow it, such as adult angelfish with small juveniles, are a problem.\"",
+   "proposed": "\"Good with peaceful tetras, corydoras, honey gouramis, dwarf cichlids and calm bettas. Avoid aggressive tankmates and fish big enough to swallow it, such as adult angelfish with small juveniles.\"",
+   "reason": "Aggressive or boisterous tankmates can stress or injure harlequins even when they cannot swallow them. Tropical Fish Hobbyist and OATA both advise peaceful companions.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/trigonostigma-heteromorpha",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lambchop-rasbora",
+   "path": "flags",
+   "current": "[]",
+   "proposed": "[\"jumper\"]",
+   "reason": "Lambchop rasboras can leap from uncovered aquariums when startled. Species-specific care guides recommend a secure cover.",
+   "sourceUrl": "https://www.aquaticcommunity.com/barbs/lambchop-rasbora.php",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "chilli-rasbora",
+   "path": "flags",
+   "current": "[\"blackwater\",\"needs-cover\",\"hybridises\"]",
+   "proposed": "[\"blackwater\",\"needs-cover\",\"hybridises\",\"jumper\"]",
+   "reason": "Chilli rasboras can jump out when frightened, particularly in tanks filled near the rim. Species-specific guides recommend a lid.",
+   "sourceUrl": "https://aquariumbreeder.com/chili-rasboras-detailed-guide-care-diet-and-breeding-2/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "least-rasbora",
+   "path": "compatibility",
+   "current": "\"Choose nano company: kuhli loaches, pygmy corydoras, otocinclus and dwarf shrimp. Keep apart from other Boraras species, since they interbreed.\"",
+   "proposed": "\"Choose nano company such as kuhli loaches, pygmy corydoras, otocinclus and dwarf shrimp. Keep apart from other Boraras species because they may interbreed.\"",
+   "reason": "Seriously Fish describes hybridisation as a possibility. I found no confirmation that this species routinely interbreeds with other Boraras.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/boraras-urophthalmoides/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "phoenix-rasbora",
+   "path": "compatibility",
+   "current": "\"Combines with green neon rasboras, small bettas such as Betta hendra, pygmy corydoras and shrimp. Do not add chilli rasboras, which look alike and may be the same species.\"",
+   "proposed": "\"Combines with green neon rasboras, small bettas such as Betta hendra, pygmy corydoras and shrimp. Keep chilli rasboras separate because the two species may hybridise.\"",
+   "reason": "Kottelat's taxonomic review supports recognising B. merah and B. brigittae as separate species. A breeder also reports sterile offspring from their crosses.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/the-genus-boraras-miniature-jewels-full-article",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "white-cloud-mountain-minnow",
+   "note": "The Hainan distribution needs further taxonomic verification following the 2022 description of T. flavianalis from Hainan."
+  },
+  {
+   "id": "danionella-cerebrum",
+   "note": "Species-specific evidence for medication sensitivity, the lower temperature limit and minimum colony size is sparse. The lifespan estimate comes from laboratory literature."
+  },
+  {
+   "id": "somphongs-rasbora",
+   "note": "The conservation breeding recommendation is supported, but I could not verify crosses with other Trigonostigma or a well-documented captive lifespan."
+  },
+  {
+   "id": "chilli-rasbora",
+   "note": "The precise 1 cm mouth-width threshold for predation is unsupported. Sources advise avoiding larger predatory fish generally."
+  },
+  {
+   "id": "dwarf-rasbora",
+   "note": "I could not confirm documented interspecific crosses involving B. maculatus. The hybridisation warning appears precautionary."
+  },
+  {
+   "id": "strawberry-rasbora",
+   "note": "Seriously Fish warns of possible hybridisation, but I could not verify documented crosses involving B. naevus."
+  }
+ ]
+}

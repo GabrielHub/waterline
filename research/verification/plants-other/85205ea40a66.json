@@ -1,0 +1,112 @@
+{
+ "file": "plants-other",
+ "ids": [
+  "star-duckweed",
+  "watermeal",
+  "salvinia-minima",
+  "salvinia-cucullata",
+  "giant-salvinia",
+  "amazon-frogbit",
+  "red-root-floater",
+  "water-lettuce",
+  "water-hyacinth",
+  "azolla",
+  "marimo"
+ ],
+ "hashes": {
+  "star-duckweed": "373083a872eb",
+  "watermeal": "de7d032266a0",
+  "salvinia-minima": "11a240c8a32b",
+  "salvinia-cucullata": "2d9f76833736",
+  "giant-salvinia": "aa46216f2b2e",
+  "amazon-frogbit": "8a032a953128",
+  "red-root-floater": "8d74d00cb773",
+  "water-lettuce": "0d51f30cca94",
+  "water-hyacinth": "6331a83ef0c2",
+  "azolla": "8d8d9429fb95",
+  "marimo": "ac56d5d5a97d"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "star-duckweed",
+  "watermeal",
+  "salvinia-minima",
+  "salvinia-cucullata",
+  "giant-salvinia",
+  "amazon-frogbit",
+  "red-root-floater",
+  "water-lettuce",
+  "water-hyacinth",
+  "azolla",
+  "marimo"
+ ],
+ "corrections": [
+  {
+   "id": "salvinia-minima",
+   "path": "problems",
+   "current": "\"Strong flow and dripping lids turn it brown. It is prohibited in Florida and invasive in the southern United States, so never release it.\"",
+   "proposed": "\"Strong flow and dripping lids turn it brown. It is invasive in the southern United States, so check local rules and never release it.\"",
+   "reason": "Florida's prohibited aquatic plant rule explicitly excludes Salvinia minima, despite the conflicting UF/IFAS description.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-5B-64-011",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "amazon-frogbit",
+   "path": "scientific",
+   "current": "\"Limnobium laevigatum\"",
+   "proposed": "\"Hydrocharis laevigata\"",
+   "reason": "Kew accepts Hydrocharis laevigata and lists Limnobium laevigatum as a synonym. EPPO also uses the updated name.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77182334-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-root-floater",
+   "path": "problems",
+   "current": "\"Surface flow and condensation rot it quickly. Holes or pale leaves suggest it has run out of nutrients.\"",
+   "proposed": "\"Surface flow and condensation rot it quickly. Holes or pale leaves suggest a nutrient shortage. Bermuda prohibits it as an invasive species, so check local rules and never release it.\"",
+   "reason": "Bermuda's Invasive Alien Species Act lists Phyllanthus fluitans as prohibited under Schedule 1, item 94.",
+   "sourceUrl": "https://www.bermuda.fm/legislation/847/pdf#page=19",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "azolla",
+   "path": "care",
+   "current": "\"Float it in calm, bright water and thin it often. Bacteria in its leaves take nitrogen from the air, so it pulls less nitrate from the tank than duckweed does.\"",
+   "proposed": "\"Float it in calm, bright water and thin it often. Bacteria in its leaves take nitrogen from the air, but it can also absorb nitrate from the water.\"",
+   "reason": "Nitrogen fixation does not guarantee lower nitrate uptake. A controlled comparison found that Azolla filiculoides removed more nitrate than Lemna minor under the tested conditions.",
+   "sourceUrl": "https://www.witpress.com/Secure/elibrary/papers/WP01/WP01030FU.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "azolla",
+   "path": "problems",
+   "current": "\"Red, curled plants can mean low phosphate or stress. It breaks into tiny bits that spread everywhere, and the related Azolla pinnata is a federal noxious weed in the United States.\"",
+   "proposed": "\"Red, curled plants can mean low phosphate or stress. Tiny fragments spread easily. England bans its sale as an invasive plant. The related Azolla pinnata is a federal noxious weed in the United States.\"",
+   "reason": "The warning mentions restrictions on a related species but omits the sale ban on Azolla filiculoides itself in England.",
+   "sourceUrl": "https://www.gov.uk/guidance/wild-plants-sell-them-legally",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marimo",
+   "path": "scientific",
+   "current": "\"Aegagropila linnaei\"",
+   "proposed": "\"Aegagropila brownii\"",
+   "reason": "A 2023 nomenclatural revision established Aegagropila brownii as the correct name for freshwater marimo. Japan's National Institute for Environmental Studies has adopted it.",
+   "sourceUrl": "https://notulaealgarum.com/2023/documents/Notulae%20Algarum%20No.%20293.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "azolla",
+   "note": "Kew accepts Azolla caroliniana separately, while VASCAN and Flowgrow treat it as a synonym of A. filiculoides. I left the disputed alias unchanged."
+  }
+ ]
+}

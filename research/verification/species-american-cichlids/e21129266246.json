@@ -1,0 +1,195 @@
+{
+ "file": "species-american-cichlids",
+ "ids": [
+  "fenestratum-cichlid",
+  "festivum",
+  "firemouth-cichlid",
+  "flowerhorn-cichlid",
+  "geophagus-altifrons",
+  "geophagus-sveni",
+  "gold-dust-eartheater",
+  "green-terror",
+  "honduran-red-point",
+  "inca-stone-cichlid",
+  "jack-dempsey",
+  "jade-eye-cichlid"
+ ],
+ "hashes": {
+  "fenestratum-cichlid": "26bf4fbd4651",
+  "festivum": "80e3fd4a9ca5",
+  "firemouth-cichlid": "17717e46b1b9",
+  "flowerhorn-cichlid": "dd3d4d385d03",
+  "geophagus-altifrons": "7c3ce32745bf",
+  "geophagus-sveni": "8d34654adca7",
+  "gold-dust-eartheater": "d648a8637e39",
+  "green-terror": "7a6aff674c97",
+  "honduran-red-point": "f78da05a274f",
+  "inca-stone-cichlid": "66f71b41a476",
+  "jack-dempsey": "57fda207bb86",
+  "jade-eye-cichlid": "124ceb7c0a84"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fenestratum-cichlid",
+  "festivum",
+  "firemouth-cichlid",
+  "flowerhorn-cichlid",
+  "geophagus-altifrons",
+  "geophagus-sveni",
+  "gold-dust-eartheater",
+  "green-terror",
+  "honduran-red-point",
+  "inca-stone-cichlid",
+  "jack-dempsey",
+  "jade-eye-cichlid"
+ ],
+ "corrections": [
+  {
+   "id": "fenestratum-cichlid",
+   "path": "care",
+   "current": "\"Adults take years to develop the pink head, so do not judge drab 6 cm juveniles. Mixed Vieja tanks produce unsellable hybrids.\"",
+   "proposed": "\"Adult colour develops gradually, so do not judge drab 6 cm juveniles. Mixed Vieja tanks can produce hybrids.\"",
+   "reason": "Hybridisation is a risk, not a certainty. Fenestrata hybrids are commercially traded, contradicting the claim that they are unsellable.",
+   "sourceUrl": "https://nicksaquariumoceanariumterrarium.com.au/products/fenestrata-cross-cichlid-vieja-fenestrata-x-sp",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "festivum",
+   "path": "aliases",
+   "current": "[\"Festive cichlid\",\"Flag cichlid\",\"Mesonauta insignis\",\"Mesonauta mirificus\",\"Mesonauta egregius\",\"Cichlasoma festivum\"]",
+   "proposed": "[\"Festive cichlid\",\"Flag cichlid\",\"Cichlasoma festivum\"]",
+   "reason": "FishBase recognises M. insignis, M. mirificus and M. egregius as separate valid species. Their shared trade name does not make them scientific synonyms.",
+   "sourceUrl": "https://www.fishbase.org/identification/SpeciesList.php?genus=Mesonauta",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "festivum",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"plant-eater\",\"territorial\"]",
+   "proposed": "[\"needs-cover\",\"plant-eater\",\"territorial\",\"jumper\"]",
+   "reason": "Festivums can jump out when frightened. Multiple husbandry references recommend a fitted lid.",
+   "sourceUrl": "https://www.b-aqua.com/pages/Fiche.aspx?Id=2260",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "flowerhorn-cichlid",
+   "path": "flags",
+   "current": "[\"hybrid\",\"species-only\",\"predator\",\"territorial\",\"conspecific-aggression\",\"digger\",\"jumper\",\"invasive-regulated\",\"hybridises\"]",
+   "proposed": "[\"hybrid\",\"species-only\",\"predator\",\"territorial\",\"conspecific-aggression\",\"digger\",\"jumper\",\"invasive-regulated\",\"hybridises\",\"snail-eater\",\"shrimp-eater\"]",
+   "reason": "Published stomach-content research documented substantial consumption of freshwater snails and Caridina shrimp by adult flowerhorns.",
+   "sourceUrl": "https://bonn.leibniz-lib.de/dateien/dokumente/hilgers_2018_0.pdf#page=10",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "geophagus-sveni",
+   "path": "aliases",
+   "current": "[\"Geophagus sp. Porto Franco\",\"Tocantins eartheater\"]",
+   "proposed": "[\"Tocantins eartheater\"]",
+   "reason": "The Nordic Cichlid Association lists Porto Franco as a separate undescribed form formerly associated with G. argyrostictus. It maintains a separate entry for G. sveni.",
+   "sourceUrl": "https://ciklid.org/artregister/art.php?id=2779",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "geophagus-sveni",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"digger\"]",
+   "proposed": "[\"fine-sand\",\"digger\",\"invasive-regulated\"]",
+   "reason": "Peer-reviewed research identifies G. sveni as invasive in the Paraná-Paraguay basin. Paraná's official invasive species list also includes G. cf. sveni.",
+   "sourceUrl": "https://peerj.com/articles/12443.pdf#page=11",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gold-dust-eartheater",
+   "path": "origin",
+   "current": "\"Upper Rio Sinu drainage, Colombia\"",
+   "proposed": "\"Rio Sinu tributary of the Rio Cauca, Colombia\"",
+   "reason": "The published collection account places this fish in a smaller river of the same name within the Cauca drainage. The larger Rio Sinu is a separate river system.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/geophagus-sp-alto-sinu-2/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "honduran-red-point",
+   "path": "compatibility",
+   "current": "\"Noticeably milder than a convict, so swordtails, giant danios and robust tetras can stay in a 150 L tank with a pair. Never add convicts, sajica or other close relatives, because fry will be hybrids.\"",
+   "proposed": "\"Noticeably milder than a convict, so swordtails and robust tetras can share a spacious tank with a pair. Avoid convicts, sajica and other close relatives because they may hybridise.\"",
+   "reason": "Giant danios need a substantial school and a recommended footprint of at least 120 by 45 cm. A blanket 150 L recommendation with breeding cichlids is unsafe. Hybridisation is possible but not inevitable.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/devario-malabaricus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "jack-dempsey",
+   "path": "aliases.1",
+   "current": "\"Nandopsis octofasciatum\"",
+   "proposed": "\"Nandopsis octofasciata\"",
+   "reason": "ITIS and NCBI record the historical Nandopsis combination with the feminine ending octofasciata.",
+   "sourceUrl": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=661982",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "jack-dempsey",
+   "path": "compatibility",
+   "current": "\"In a 150 cm tank it can mix with firemouths, larger silver dollars, Salvin's cichlids or a big pleco. The electric blue strain is smaller and milder and should not live with normal Dempseys.\"",
+   "proposed": "\"In a 150 cm tank consider larger silver dollars or a big pleco. Other cichlids need much more space, and firemouths may be bullied. The electric blue strain is smaller and milder and should not live with normal Dempseys.\"",
+   "reason": "Seriously Fish recommends a very large aquarium for mixing Dempseys with other cichlids. Fishkeeper specifically warns against housing firemouths with large aggressive species.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/firemouth-cichlid",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "jade-eye-cichlid",
+   "path": "flags",
+   "current": "[\"territorial\",\"digger\",\"hybridises\",\"needs-cover\"]",
+   "proposed": "[\"territorial\",\"digger\",\"hybridises\",\"needs-cover\",\"conspecific-aggression\"]",
+   "reason": "Conspecific aggression is specifically documented, including aggression between potential breeding partners and between established pairs.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/central-american-cichlids/129-cryptoheros-spilurus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "jade-eye-cichlid",
+   "path": "compatibility",
+   "current": "\"A pair can be the only cichlids in 150 L with mollies or swordtails; add robust medium fish only from 150 cm upward. Keep apart from Cutter's, convict and T-bar cichlids.\"",
+   "proposed": "\"Keep a pair alone in a 90 cm tank. From 150 cm upward consider robust medium fish such as mollies or swordtails. Keep apart from Cutter's, convict and T-bar cichlids.\"",
+   "reason": "Fishkeeper recommends the minimum 90 cm aquarium for a pair without tankmates. Breeding aggression makes the existing livebearer recommendation risky at that size.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/jade-eye-cichlid-",
+   "confidence": "medium",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fenestratum-cichlid",
+   "note": "The exact age at which the pink head develops is poorly documented. Specialist tank-size recommendations also vary considerably."
+  },
+  {
+   "id": "geophagus-sveni",
+   "note": "Species-specific longevity evidence is limited, and the claim that fin streamers develop only under the stated conditions could not be verified."
+  },
+  {
+   "id": "gold-dust-eartheater",
+   "note": "The precise lifespan and reported hybridisation with red hump eartheaters remain unverified for this undescribed form."
+  },
+  {
+   "id": "green-terror",
+   "note": "Increasing aggression with maturity is documented, but the specific 12 cm threshold is uncertain."
+  },
+  {
+   "id": "honduran-red-point",
+   "note": "The taxonomic relationship to A. siquia remains disputed. I could not establish a reliable minimum of 200 L for two breeding pairs."
+  },
+  {
+   "id": "inca-stone-cichlid",
+   "note": "The proposed group size has specialist support, but independent evidence for eight adults in 250 L and the exact lifespan is limited."
+  }
+ ]
+}

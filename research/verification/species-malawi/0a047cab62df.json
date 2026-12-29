@@ -1,0 +1,175 @@
+{
+ "file": "species-malawi",
+ "ids": [
+  "chipokae-cichlid",
+  "chisumulae-cichlid",
+  "exasperatus-cichlid",
+  "rusty-cichlid",
+  "aurora-cichlid",
+  "cobalt-zebra",
+  "red-zebra-cichlid",
+  "kenyi-cichlid",
+  "daktari-cichlid",
+  "goldbreast-zebra",
+  "chilumba-tropheops",
+  "zebra-mbuna"
+ ],
+ "hashes": {
+  "chipokae-cichlid": "9b8a6221ebb1",
+  "chisumulae-cichlid": "c88e460850ba",
+  "exasperatus-cichlid": "7bd2ef6aed0c",
+  "rusty-cichlid": "fc68c95f2a20",
+  "aurora-cichlid": "fcdd5de6d6c1",
+  "cobalt-zebra": "95c8b2001563",
+  "red-zebra-cichlid": "3ce03ba05e65",
+  "kenyi-cichlid": "d9173295e088",
+  "daktari-cichlid": "86faab7aed81",
+  "goldbreast-zebra": "3659318d1f48",
+  "chilumba-tropheops": "c0b6be50fce6",
+  "zebra-mbuna": "36aecbf083fb"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "chipokae-cichlid",
+  "chisumulae-cichlid",
+  "exasperatus-cichlid",
+  "rusty-cichlid",
+  "aurora-cichlid",
+  "cobalt-zebra",
+  "red-zebra-cichlid",
+  "kenyi-cichlid",
+  "daktari-cichlid",
+  "goldbreast-zebra",
+  "chilumba-tropheops",
+  "zebra-mbuna"
+ ],
+ "corrections": [
+  {
+   "id": "chisumulae-cichlid",
+   "path": "flags",
+   "current": "[\"hard-water\",\"territorial\",\"needs-cover\",\"shrimp-eater\",\"hybridises\"]",
+   "proposed": "[\"hard-water\",\"needs-cover\",\"shrimp-eater\",\"hybridises\"]",
+   "reason": "Field observations found no territorial individuals. Aquarium accounts also distinguish occasional chasing from territorial defence.",
+   "sourceUrl": "https://malawicichlids.com/ribbink_marsh_etal_1983_a_preliminary_survey_of_the_cichlid_fishes_of_rocky_habitats_in_lake_malawi.pdf#page=89",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aurora-cichlid",
+   "path": "diet",
+   "current": "\"omnivore\"",
+   "proposed": "\"herbivore\"",
+   "reason": "Specialist profiles describe an algae grazer requiring a predominantly plant-based diet. Animal foods should be occasional treats.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/aurora",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aurora-cichlid",
+   "path": "sexing",
+   "current": "\"Males are pale blue with a yellow throat, breast and fins. Females are plain silver-grey.\"",
+   "proposed": "\"Males are usually blue with a yellow throat, breast and fins. Females are light brown to grey-brown.\"",
+   "reason": "Field studies describe brown females. Some Mozambique populations also have brown-backed males.",
+   "sourceUrl": "https://treatment.plazi.org/GgServer/xhtml/03BB942A0D7683639DEFFB04FF1DFA20",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aurora-cichlid",
+   "path": "compatibility",
+   "current": "\"Good with rusties, acei and Labeotropheus. Skip red, cobalt and ice blue zebras, because females of these species look alike and cross-breed.\"",
+   "proposed": "\"Good with rusties, acei and Labeotropheus. Avoid other Maylandia because of aggression and the risk of cross-breeding.\"",
+   "reason": "The females of these species do not generally look alike. Cobalt females are commonly blue, while red zebra females can be orange. The general warning about mixing Maylandia is sound.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/aurora",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cobalt-zebra",
+   "path": "sexing",
+   "current": "\"Males are larger and deeper cobalt. Females are paler blue, or white or blotched in some populations.\"",
+   "proposed": "\"Males are usually larger and brighter. Both sexes can be blue or white, and some females are blotched.\"",
+   "reason": "A peer-reviewed study documents both male and female white morphs as well as blue morphs. White colour alone cannot identify a female.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/full/10.1111/jeb.13929",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-zebra-cichlid",
+   "path": "sexing",
+   "current": "\"Wild males are pale blue and females orange or blotched. In all-orange strains males are larger with clear egg spots, and venting is needed.\"",
+   "proposed": "\"Wild males are usually blue but can be orange or blotched. Females can be brown, orange or blotched. In all-orange strains males are usually larger with more egg spots. Venting can confirm sex.\"",
+   "reason": "Wild populations include orange and blotched males and brown females. The original description excludes these natural colour forms.",
+   "sourceUrl": "https://www.malawi.si/Malawi/Maylandia/Maylandia%20estherae/slides/Maylandia%20estherae%20%27Minos%20Reef%27.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "daktari-cichlid",
+   "path": "origin",
+   "current": "\"Undu Reef to Liutche, Tanzanian shore of Lake Malawi\"",
+   "proposed": "\"Undu and Hai reefs in Tanzania and Chiwindi and Liutche in Mozambique, Lake Malawi\"",
+   "reason": "The species occurs on both sides of the international border. Liutche is in Mozambique.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/maylandia-sp-daktari-2/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "daktari-cichlid",
+   "path": "diet",
+   "current": "\"herbivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Daktari feed extensively on plankton as well as rock growth. The Indian National Bureau of Fish Genetic Resources recommends a varied diet including vegetable matter.",
+   "sourceUrl": "https://www.nbfgr.res.in/Ganga_Aquarium/97.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "daktari-cichlid",
+   "path": "sexing",
+   "current": "\"Males turn clear yellow and grow larger. Females and young are brownish grey.\"",
+   "proposed": "\"Dominant males are yellow, with a blue sheen in Mozambique. Females are beige in Tanzania and yellowish in Mozambique. Subordinate males may resemble females.\"",
+   "reason": "Colour varies geographically and with male dominance. The original description only fits the common Tanzanian trade form.",
+   "sourceUrl": "https://www.zoopet.com/fiskar/fisk.php?NR=878",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "daktari-cichlid",
+   "path": "sources.2.title",
+   "current": "\"Seriously Fish: Maylandia estherae (closest relative)\"",
+   "proposed": "\"Seriously Fish: Maylandia estherae (related species)\"",
+   "reason": "Specialist accounts place Daktari in the lime group and identify the undescribed lime and lime nkhomo forms as close relatives. The claim that the red zebra is its closest relative is unsupported.",
+   "sourceUrl": "https://www.malawi.si/MalawiByLocations/Undu%20Reef/slides/Maylandia%20sp.%20%27daktari%27%20Undu%20Reef.html",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "chipokae-cichlid",
+   "note": "Extreme aggression is well documented, but I could not establish that it invariably kills the named tankmates."
+  },
+  {
+   "id": "aurora-cichlid",
+   "note": "I could not verify the precise one-metre territorial spacing or the resulting 180 cm threshold for two males."
+  },
+  {
+   "id": "cobalt-zebra",
+   "note": "The recommendation to mix peaceful rusties with this aggressive zebra deserves caution. Sources differ on suitable companions."
+  },
+  {
+   "id": "red-zebra-cichlid",
+   "note": "I could not substantiate the claim that most retail stock is of mixed lineage."
+  },
+  {
+   "id": "daktari-cichlid",
+   "note": "Most specialist sources give 9–11 cm, although some report larger captive fish. The exact 150 cm spacing between rival males is unverified."
+  },
+  {
+   "id": "chilumba-tropheops",
+   "note": "Specialists report a wider distribution than Mphanga Rocks, although that locality is correct for the commonly traded form."
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "file": "species-rainbows-gobies-puffers",
+ "ids": [
+  "banded-rainbowfish",
+  "splendid-rainbowfish",
+  "crimson-spotted-rainbowfish",
+  "murray-river-rainbowfish",
+  "yellow-rainbowfish",
+  "parkinsons-rainbowfish",
+  "red-striped-rainbowfish",
+  "millennium-rainbowfish",
+  "kali-tawa-rainbowfish",
+  "neon-blue-eye",
+  "blue-neon-goby",
+  "cobalt-blue-goby"
+ ],
+ "hashes": {
+  "banded-rainbowfish": "bdb91ea6c8c2",
+  "splendid-rainbowfish": "7861862de765",
+  "crimson-spotted-rainbowfish": "fc9ddb87b31e",
+  "murray-river-rainbowfish": "cbe0286b2dae",
+  "yellow-rainbowfish": "cd1429eea24f",
+  "parkinsons-rainbowfish": "93b6bb5dde81",
+  "red-striped-rainbowfish": "5b5a607496b3",
+  "millennium-rainbowfish": "3d3807e7b994",
+  "kali-tawa-rainbowfish": "ecd7e65a561f",
+  "neon-blue-eye": "643565e58a72",
+  "blue-neon-goby": "8ecf4d9ebe50",
+  "cobalt-blue-goby": "605913d44f1f"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "banded-rainbowfish",
+  "splendid-rainbowfish",
+  "crimson-spotted-rainbowfish",
+  "murray-river-rainbowfish",
+  "yellow-rainbowfish",
+  "parkinsons-rainbowfish",
+  "red-striped-rainbowfish",
+  "millennium-rainbowfish",
+  "kali-tawa-rainbowfish",
+  "neon-blue-eye",
+  "blue-neon-goby",
+  "cobalt-blue-goby"
+ ],
+ "corrections": [
+  {
+   "id": "banded-rainbowfish",
+   "path": "compatibility",
+   "current": "\"Large enough for semi-aggressive community tanks with Denison barbs, bigger loaches and calm medium cichlids such as Geophagus. Nano fish are bullied away from food.\"",
+   "proposed": "\"Large enough for semi-aggressive community tanks with Denison barbs, bigger loaches and calm medium cichlids such as Geophagus. Its rapid movements can disturb smaller fish.\"",
+   "reason": "Both specialist profiles describe peaceful behaviour. Small fish may be disturbed by its activity, but routine bullying is inaccurate.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/melanotaenia-trifasciata/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "splendid-rainbowfish",
+   "path": "compatibility",
+   "current": "\"Shares space well with other large rainbowfish, bigger danios, Bristlenose plecos and Synodontis. It is known to cross with M. rubrostriata in nature, so keep those two apart.\"",
+   "proposed": "\"Shares space well with other large rainbowfish, bigger danios, Bristlenose plecos and Synodontis. Keep it apart from M. rubrostriata because they may hybridise in aquaria.\"",
+   "reason": "The documented warning concerns possible aquarium hybrids. Distribution surveys place the two species on separate islands in Torres Strait, and the claimed natural cross is unsubstantiated.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/melanotaenia-splendida/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "murray-river-rainbowfish",
+   "path": "care",
+   "current": "\"The most cold-tolerant rainbowfish, yet it still dies when water falls below about 10 C, so ponds need care in winter. Hard, clean water matches its home rivers.\"",
+   "proposed": "\"The most cold-tolerant rainbowfish, but losses increase below 10 C, so ponds need care in winter. Hard, clean water suits it.\"",
+   "reason": "Southern populations can survive several days at 7 C, although infection and mortality risks increase. Hardness also varies considerably across its native habitats.",
+   "sourceUrl": "https://rainbowfish.angfa.org.au/rainbowfish_species/australis/melanotaenia_fluviatilis.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "yellow-rainbowfish",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Fishkeeper specifically reports that this species readily eats duckweed, a live floating plant.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/rainbow-fish/yellow-rainbowfish",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "parkinsons-rainbowfish",
+   "path": "flags",
+   "current": "[\"jumper\",\"hybridises\"]",
+   "proposed": "[\"jumper\",\"hybridises\",\"high-oxygen\"]",
+   "reason": "The species profile explicitly requires high dissolved oxygen levels, particularly at its preferred warm temperatures.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/rainbow-fish/parkinsons-rainbowfish-",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "parkinsons-rainbowfish",
+   "path": "compatibility",
+   "current": "\"Keeps pace with red rainbowfish, silver dollars and medium loaches in a warm 4 ft tank. Floating plants such as duckweed are eaten, and tiny fish are outcompeted.\"",
+   "proposed": "\"Keeps pace with red rainbowfish and medium loaches in a warm 120 cm tank. Adult silver dollars need at least 180 cm. Floating plants such as duckweed are eaten, and tiny fish can be outcompeted.\"",
+   "reason": "Seriously Fish and Practical Fishkeeping recommend a 180 cm tank for a group of adult silver dollars. The suggested 120 cm setup is too short for them.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/metynnis-argenteus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-striped-rainbowfish",
+   "path": "compatibility",
+   "current": "\"Good with Congo tetras, angelic Synodontis, bigger barbs and other deep-bodied rainbows. It interbreeds with M. splendida where their ranges meet, so choose one or the other.\"",
+   "proposed": "\"Good with Congo tetras, angelic Synodontis, bigger barbs and other deep-bodied rainbows. It may hybridise with M. splendida in aquaria, so choose one or the other.\"",
+   "reason": "The specialist profile warns about potential aquarium hybrids. Published distribution surveys do not establish a natural contact zone or interbreeding between these species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/melanotaenia-rubrostriata/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "millennium-rainbowfish",
+   "path": "scientific",
+   "current": "\"Glossolepis pseudoincisus\"",
+   "proposed": "\"Glossolepis pseudoincisa\"",
+   "reason": "FishBase and Eschmeyer's Catalog of Fishes accept Glossolepis pseudoincisa. The original spelling remains common in aquarium literature.",
+   "sourceUrl": "https://www.fishbase.se/summary/10479",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "millennium-rainbowfish",
+   "path": "compatibility",
+   "current": "\"A smaller stand-in for the red rainbowfish beside Boeseman's, medium barbs and corydoras. Small tetras and guppies are run ragged, and G. incisus will hybridise with it.\"",
+   "proposed": "\"A smaller stand-in for the red rainbowfish beside Boeseman's, medium barbs and corydoras. Small tetras and guppies may be disturbed. Keep G. incisa separate if breeding to avoid possible hybrids.\"",
+   "reason": "The Australian import assessment reports no documented hybrids of this species in captivity or the wild. A precaution is reasonable, but a definite cross is unverified. The accepted name of the red rainbowfish is G. incisa.",
+   "sourceUrl": "https://www.dcceew.gov.au/sites/default/files/documents/tami-rainbowfish-glossolepis-pseudoincisus-report.pdf#page=13",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "neon-blue-eye",
+   "path": "origin",
+   "current": "\"Tidal mangrove creeks of north-western Australia, from Broome to Darwin\"",
+   "proposed": "\"Tidal mangrove creeks of northern Australia, from Broome to the Gulf of Carpentaria\"",
+   "reason": "Fishes of Australia and ANGFA document populations east of Darwin, including the Norman River area in Queensland.",
+   "sourceUrl": "https://fishesofaustralia.net.au/home/species/4092",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cobalt-blue-goby",
+   "path": "compatibility",
+   "current": "\"Keep it with small current-loving fish such as Danio margaritatus, Sewellia and Pseudomugil. It ignores shrimp, and it is outcompeted by greedy bottom feeders like large corydoras groups.\"",
+   "proposed": "\"Keep it with small current-loving fish such as white clouds and Sewellia. It ignores shrimp and can be outcompeted by greedy bottom feeders like large corydoras groups.\"",
+   "reason": "Danio margaritatus inhabits shallow, densely vegetated pools and needs gentle filtration. The goby's fast-flowing stream setup is unsuitable as a general recommendation for this danio. Flow preferences also vary across Pseudomugil.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/danio-margaritatus/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "banded-rainbowfish",
+   "note": "Local colour forms are well documented, but I could not verify the estimate of 35."
+  },
+  {
+   "id": "kali-tawa-rainbowfish",
+   "note": "ANGFA confirms the 2019 collection, but species status remains unresolved and reliable captive lifespan data are scarce."
+  },
+  {
+   "id": "neon-blue-eye",
+   "note": "A breeder reports about two years in captivity. The exact typical adult lifespan is uncertain, although the recorded 1 to 2 years is reasonable."
+  },
+  {
+   "id": "blue-neon-goby",
+   "note": "Starvation is a documented risk, but I could not verify that it is the most common cause of death or establish a firm captive lifespan."
+  }
+ ]
+}

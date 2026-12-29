@@ -1,0 +1,129 @@
+{
+ "file": "species-dwarf-cichlids",
+ "ids": [
+  "kribensis",
+  "long-nosed-angelfish",
+  "macmasters-dwarf-cichlid",
+  "trade-name-apistogramma",
+  "redbreast-acara",
+  "titan-dwarf-cichlid",
+  "zebra-acara",
+  "panda-dwarf-cichlid",
+  "viejita-dwarf-cichlid",
+  "blue-cheek-dwarf-cichlid",
+  "steindachners-dwarf-cichlid",
+  "taeniatus-krib"
+ ],
+ "hashes": {
+  "kribensis": "415276e565c5",
+  "long-nosed-angelfish": "c8ca6a791c21",
+  "macmasters-dwarf-cichlid": "38d214df0f32",
+  "trade-name-apistogramma": "8bdd934615de",
+  "redbreast-acara": "e925a7d9d30a",
+  "titan-dwarf-cichlid": "9e9ca2400ea0",
+  "zebra-acara": "7d2cba4df043",
+  "panda-dwarf-cichlid": "bc9f763f4fb8",
+  "viejita-dwarf-cichlid": "4ce087b95de1",
+  "blue-cheek-dwarf-cichlid": "06bc4110d098",
+  "steindachners-dwarf-cichlid": "262895048bde",
+  "taeniatus-krib": "bd4dc395d6c7"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "kribensis",
+  "long-nosed-angelfish",
+  "macmasters-dwarf-cichlid",
+  "trade-name-apistogramma",
+  "redbreast-acara",
+  "titan-dwarf-cichlid",
+  "zebra-acara",
+  "panda-dwarf-cichlid",
+  "viejita-dwarf-cichlid",
+  "blue-cheek-dwarf-cichlid",
+  "steindachners-dwarf-cichlid",
+  "taeniatus-krib"
+ ],
+ "corrections": [
+  {
+   "id": "kribensis",
+   "path": "flags",
+   "current": "[\"territorial\",\"needs-cover\",\"digger\",\"shrimp-eater\",\"conspecific-aggression\",\"hybridises\"]",
+   "proposed": "[\"territorial\",\"needs-cover\",\"digger\",\"shrimp-eater\",\"conspecific-aggression\",\"hybridises\",\"fin-nipper\"]",
+   "reason": "Tropical Fish Hobbyist and Aquarium Industries both document fin nipping when kribs live with slow-moving, long-finned fish.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/keeping-kribs-the-culture-of-pelvicachromis-cichlids-full",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "trade-name-apistogramma",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "1",
+   "reason": "Apistogramma can be kept singly. Requiring a pair before identifying the species creates avoidable aggression and hybridisation risks.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/apistogramma-dwarf-cichlid",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "trade-name-apistogramma",
+   "path": "groupNote",
+   "current": "\"Keep a single male and female until you know the species. Do not add a second male.\"",
+   "proposed": "\"Keep one fish until you know the species. Only pair a male and female of the same species.\"",
+   "reason": "Colour names cannot establish that two fish belong to the same species. Specialist breeding guidance recommends confirming species before pairing.",
+   "sourceUrl": "https://dwarfcichlid.com/apistogramma-and-dwarf-cichlid-aquarium-care/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "trade-name-apistogramma",
+   "path": "compatibility",
+   "current": "\"Small tetras, pencilfish and hatchetfish are safe choices for any Apistogramma. Do not keep it with another member of the genus, because an unidentified fish may crossbreed.\"",
+   "proposed": "\"Tetras, pencilfish and hatchetfish too large to swallow are usually suitable. Breeding pairs may attack them. Avoid other Apistogramma because unidentified fish may crossbreed.\"",
+   "reason": "Compatibility cannot be guaranteed across the genus. Apistogramma eat small prey and breeding pairs can attack or kill tankmates.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/apistogramma-dwarf-cichlid",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "taeniatus-krib",
+   "path": "care",
+   "current": "\"Cameroon fish once sold as taeniatus are now P. kribensis, so check the locality name on the tank. Feed mostly live and frozen food and keep the temperature under 26 C outside breeding.\"",
+   "proposed": "\"Most Cameroon forms are now P. kribensis, but the Wouri form is P. drachenfelsi. Check the locality. Feed a staple rich in plant matter, supplement with live or frozen food and keep below 26 C outside breeding.\"",
+   "reason": "The 2014 revision recognised the Wouri population separately. Stomach analyses and specialist feeding guidance also support a plant-rich diet with animal foods as supplements.",
+   "sourceUrl": "https://dwarfcichlid.com/pelvicachromis/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "long-nosed-angelfish",
+   "note": "I could not establish species-specific evidence for the medication-sensitive flag."
+  },
+  {
+   "id": "trade-name-apistogramma",
+   "note": "Adult size, water requirements and lifespan remain provisional without a confirmed species."
+  },
+  {
+   "id": "titan-dwarf-cichlid",
+   "note": "The original description confirms size and habitat, but reliable captive water ranges, stocking, lifespan and feeding records remain scarce."
+  },
+  {
+   "id": "panda-dwarf-cichlid",
+   "note": "The medication-sensitive flag lacks clear species-specific evidence. Sources also differ on the extent of its distribution."
+  },
+  {
+   "id": "viejita-dwarf-cichlid",
+   "note": "Frequent misidentification makes lifespan and hybridisation reports for genuine A. viejita difficult to verify."
+  },
+  {
+   "id": "blue-cheek-dwarf-cichlid",
+   "note": "The lifespan is plausible for the genus but lacks strong species-specific documentation."
+  },
+  {
+   "id": "steindachners-dwarf-cichlid",
+   "note": "FishBase extends the distribution to the Marowijne basin, while Seriously Fish lists the Suriname River as the easternmost named drainage."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "file": "species-invertebrates-herps",
+ "ids": [
+  "bamboo-shrimp",
+  "vampire-shrimp",
+  "green-lace-shrimp",
+  "gold-spotted-shrimp",
+  "opae-ula",
+  "cardinal-shrimp",
+  "blue-leg-poso-shrimp",
+  "red-line-shrimp",
+  "whisker-shrimp",
+  "tadpole-shrimp",
+  "mystery-snail",
+  "nerite-snail"
+ ],
+ "hashes": {
+  "bamboo-shrimp": "a1962a291be0",
+  "vampire-shrimp": "b1b59f415682",
+  "green-lace-shrimp": "489207837087",
+  "gold-spotted-shrimp": "209680ed3085",
+  "opae-ula": "fcc9d1c67aed",
+  "cardinal-shrimp": "ecdf68e42a0e",
+  "blue-leg-poso-shrimp": "986a82b86074",
+  "red-line-shrimp": "d3af497432d3",
+  "whisker-shrimp": "9dccfc298e7f",
+  "tadpole-shrimp": "6c6c156d21fa",
+  "mystery-snail": "decc6135fcd2",
+  "nerite-snail": "e614a0281f8a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bamboo-shrimp",
+  "vampire-shrimp",
+  "green-lace-shrimp",
+  "gold-spotted-shrimp",
+  "opae-ula",
+  "cardinal-shrimp",
+  "blue-leg-poso-shrimp",
+  "red-line-shrimp",
+  "whisker-shrimp",
+  "tadpole-shrimp",
+  "mystery-snail",
+  "nerite-snail"
+ ],
+ "corrections": [
+  {
+   "id": "bamboo-shrimp",
+   "path": "aliases",
+   "current": "[\"Wood Shrimp\",\"Singapore Shrimp\",\"Asian Filter Shrimp\",\"Flower Shrimp\",\"Fan Shrimp\",\"Atyopsis spinipes\"]",
+   "proposed": "[\"Wood Shrimp\",\"Singapore Shrimp\",\"Asian Filter Shrimp\",\"Flower Shrimp\",\"Fan Shrimp\"]",
+   "reason": "Atyopsis spinipes is a separate species also sold as bamboo shrimp.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/fans-of-flow-keeping-bamboo-shrimp/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bamboo-shrimp",
+   "path": "flags",
+   "current": "[\"medication-sensitive\",\"high-oxygen\",\"wild-caught\",\"needs-cover\"]",
+   "proposed": "[\"medication-sensitive\",\"high-oxygen\",\"wild-caught\",\"needs-cover\",\"escape-artist\"]",
+   "reason": "Bamboo shrimp can climb out of uncovered aquariums, particularly when stressed.",
+   "sourceUrl": "https://aquariumbreeder.com/bamboo-shrimp-detailed-guide-care-diet-and-breeding/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "bamboo-shrimp",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Successful aquarium breeding and rearing through the marine larval stage have been documented.",
+   "sourceUrl": "https://www.garnelenhaus.de/wiki/die-nachzucht-von-atyopsis-moluccensis",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bamboo-shrimp",
+   "path": "care",
+   "current": "\"It strains food from moving water, so it needs a strong current past a perch and powdered food released upstream several times a week. If it picks at the gravel with its fans, it is starving. A tank should be at least 3 months old before you add one.\"",
+   "proposed": "\"It strains food from moving water, so it needs a strong current past a perch and small daily feeds of powdered food released upstream. Frequent gravel picking can mean too little food or current. A tank should be at least 3 months old before you add one.\"",
+   "reason": "Daily targeted feeding is recommended to prevent starvation. Occasional substrate picking alone does not establish starvation.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/top-5-freshwater-shrimp",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "vampire-shrimp",
+   "path": "flags",
+   "current": "[\"medication-sensitive\",\"high-oxygen\",\"nocturnal\",\"needs-cover\",\"wild-caught\"]",
+   "proposed": "[\"medication-sensitive\",\"high-oxygen\",\"nocturnal\",\"needs-cover\",\"wild-caught\",\"escape-artist\"]",
+   "reason": "This species is an agile climber that can escape through an uncovered tank.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/giant-fan-shrimp",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "vampire-shrimp",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Breeders have successfully raised larvae in brackish aquariums and returned juveniles to freshwater.",
+   "sourceUrl": "https://faechergarnelen.blogspot.com/2015/11/zuchtbericht-blaue-monsterfachergarnele.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "vampire-shrimp",
+   "path": "compatibility",
+   "current": "\"Despite the name it has no claws and cannot hurt cherry shrimp or small tetras. Keep it away from puffers, large barbs, botia loaches, crayfish and most cichlids, which attack it after a moult.\"",
+   "proposed": "\"Despite the name its claws are modified into feeding fans and cannot hurt cherry shrimp or small tetras. Keep it away from puffers, large barbs, botia loaches, crayfish and most cichlids, which may attack it after a moult.\"",
+   "reason": "The feeding fans are modified claws called chelae.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/giant-fan-shrimp",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "green-lace-shrimp",
+   "path": "care",
+   "current": "\"A small powerhead or strong filter outlet over rock is not optional: this shrimp feeds only where water moves. Dose fine powder at least a few times a week, more in a new tank.\"",
+   "proposed": "\"Provide a strong current over rock for filter feeding and quieter planted areas for shrimp that sweep the bottom. Add fine powder a few times a week and use a mature tank.\"",
+   "reason": "Males commonly sweep food from the substrate. Increasing powder in a new tank risks poor water quality and cannot replace a mature setup.",
+   "sourceUrl": "https://www.theshrimpfarm.com/posts/green-lace-filter-shrimp-care-info/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "green-lace-shrimp",
+   "path": "sexing",
+   "current": "\"Hard to tell without a female carrying eggs. Nobody has reported raising the larvae at home, as they need seawater.\"",
+   "proposed": "\"Adult females have broad feeding fans. Males have smaller, brush-tipped pincers. The larvae need seawater to develop.\"",
+   "reason": "Research documents distinct feeding appendages in mature males and females, allowing identification without eggs.",
+   "sourceUrl": "https://www.mdpi.com/2073-4441/17/5/639",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "opae-ula",
+   "path": "sexing",
+   "current": "\"Not possible by eye until a female carries her cluster of 14 to 18 dark red eggs. Larvae drift for about a month without needing food.\"",
+   "proposed": "\"Females tend to have broader, more curved bellies and may show a saddle before carrying 14 to 18 dark red eggs. Larvae drift for about a month without needing food.\"",
+   "reason": "Mature females can sometimes be identified by abdominal shape or a visible ovarian saddle before carrying eggs.",
+   "sourceUrl": "https://aquariumbreeder.com/opae-ula-shrimp-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cardinal-shrimp",
+   "path": "origin",
+   "current": "\"Lake Matano, Sulawesi; not seen in the wild since 2013\"",
+   "proposed": "\"Lake Matano, Sulawesi, where a critically endangered wild population survives\"",
+   "reason": "Researchers rediscovered the shrimp in 2019 and documented surviving wild populations through 2026.",
+   "sourceUrl": "https://sulawesikeepers.org/the-truth-about-caridina-dennerli-in-2026/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cardinal-shrimp",
+   "path": "care",
+   "current": "\"Heat to 27 to 30 C at pH near 8, using RO water with a Sulawesi mineral salt and GH 6 to 8. Let the tank grow algae and biofilm on rocks for 2 to 4 months first. Buy captive-bred animals only: the wild population may be gone.\"",
+   "proposed": "\"Heat to 27 to 30 C at pH near 8, using RO water with a Sulawesi mineral salt and GH 6 to 8. Let the tank grow algae and biofilm on rocks for 2 to 4 months first. Buy captive-bred animals only: the wild population is critically endangered.\"",
+   "reason": "Recent field observations confirm that wild shrimp survive and remain threatened by predation and collection.",
+   "sourceUrl": "https://sulawesikeepers.org/the-truth-about-caridina-dennerli-in-2026/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blue-leg-poso-shrimp",
+   "path": "compatibility",
+   "current": "\"Pair it with one or two rabbit snails. Neocaridina and bee shrimp are a poor match because they need water several degrees cooler.\"",
+   "proposed": "\"Pair it with one or two rabbit snails. Bee shrimp prefer cooler, softer water. Cherry shrimp tolerate the temperature but usually prefer cooler water.\"",
+   "reason": "Neocaridina davidi can live at 25 to 28 C, overlapping the entire stated temperature range.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/cherry-shrimp-care",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-line-shrimp",
+   "path": "origin",
+   "current": "\"Lake Matano and nearby lakes, Sulawesi\"",
+   "proposed": "\"Lakes Towuti and Mahalona, Sulawesi\"",
+   "reason": "The original scientific description records Caridina striata in Towuti and Mahalona. Lake Matano is outside its documented distribution.",
+   "sourceUrl": "https://aquapiter.com/sites/default/files/57rbz343-452.pdf#page=72",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-line-shrimp",
+   "path": "sexing",
+   "current": "\"Females carry up to 30 eggs that hatch as miniature adults. Without eggs, go by the female's larger size.\"",
+   "proposed": "\"Females can carry up to 38 eggs that hatch as miniature adults. Without eggs, look for the female's fuller body.\"",
+   "reason": "The species description records egg counts of 17 to 38 in examined females.",
+   "sourceUrl": "https://aquapiter.com/sites/default/files/57rbz343-452.pdf#page=72",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "whisker-shrimp",
+   "path": "aliases",
+   "current": "[\"Indian Whisker Shrimp\",\"Long-arm Shrimp\",\"Riceland Prawn\",\"Macrobrachium lamarrei\"]",
+   "proposed": "[\"Asian Glass Shrimp\",\"Long-arm Shrimp\",\"Riceland Prawn\"]",
+   "reason": "The Indian whisker shrimp, Macrobrachium lamarrei, is a separate species commonly confused with M. lanchesteri.",
+   "sourceUrl": "https://www.theshrimpfarm.com/posts/whisker-shrimp-care/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "whisker-shrimp",
+   "path": "flags",
+   "current": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"territorial\",\"conspecific-aggression\",\"nocturnal\",\"species-only\",\"medication-sensitive\"]",
+   "proposed": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"territorial\",\"conspecific-aggression\",\"nocturnal\",\"species-only\",\"medication-sensitive\",\"jumper\",\"escape-artist\"]",
+   "reason": "Whisker shrimp jump when startled and can climb out of aquariums. Two care guides recommend a lid.",
+   "sourceUrl": "https://www.theshrimpfarm.com/posts/whisker-shrimp-care/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tadpole-shrimp",
+   "path": "aliases",
+   "current": "[\"Triops\",\"Shield Shrimp\",\"Dinosaur Shrimp\",\"Triops cancriformis\"]",
+   "proposed": "[\"Triops\",\"Shield Shrimp\",\"Dinosaur Shrimp\"]",
+   "reason": "Triops cancriformis is a distinct species with different adult size and temperature preferences.",
+   "sourceUrl": "https://mytriops.com/articles/triops-intro/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tadpole-shrimp",
+   "path": "groupNote",
+   "current": "\"One or two adults per 10 L. Hatchmates eat each other as soon as sizes differ or food runs short.\"",
+   "proposed": "\"One or two adults per 10 L. Larger hatchmates may eat smaller ones, especially when food runs short.\"",
+   "reason": "Cannibalism is a documented risk but does not inevitably begin with any size difference.",
+   "sourceUrl": "https://animaldiversity.org/accounts/Triops_longicaudatus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mystery-snail",
+   "path": "aliases",
+   "current": "[\"Apple Snail\",\"Spike-topped Apple Snail\",\"Pomacea bridgesii\"]",
+   "proposed": "[\"Apple Snail\",\"Spike-topped Apple Snail\",\"Pomacea bridgesii diffusa\"]",
+   "reason": "Genetic studies distinguish P. bridgesii from P. diffusa. The historical subspecies name correctly identifies this snail.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Spike-topped-Applesnail.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nerite-snail",
+   "path": "aliases",
+   "current": "[\"Zebra Nerite\",\"Tiger Nerite\",\"Neritina natalensis\",\"Vittina semiconica\",\"Vittina waigiensis\",\"Neritina reclivata\"]",
+   "proposed": "[\"Zebra Nerite\",\"Neritina natalensis\"]",
+   "reason": "Vittina semiconica and V. waigiensis are distinct species. Tiger nerite commonly refers to V. semiconica, and Neritina reclivata is a synonym of Vitta usnea.",
+   "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Vittina",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nerite-snail",
+   "path": "origin",
+   "current": "\"Coastal streams, mangroves and estuaries: East Africa for the zebra form, the Indo-Pacific and Caribbean for others\"",
+   "proposed": "\"Coastal lagoons, mangroves and estuaries of East Africa\"",
+   "reason": "The Indo-Pacific and Caribbean ranges belong to other nerite species combined into this record.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/zebra-snail",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nerite-snail",
+   "path": "compatibility",
+   "current": "\"Suits almost any peaceful tank, including cherry shrimp, bettas, guppies and small rainbowfish. Loaches, puffers, larger cichlids, crayfish and assassin snails will kill it.\"",
+   "proposed": "\"Suits almost any peaceful tank, including cherry shrimp, bettas, guppies and small rainbowfish. Snail-eating loaches, puffers, larger cichlids, crayfish and assassin snails can kill it.\"",
+   "reason": "Some loaches, including kuhli loaches, are generally safe with snails. Predation is not inevitable across the entire group.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/care-guide-for-kuhli-loaches",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nerite-snail",
+   "path": "care",
+   "current": "\"It eats green spot and film algae that other snails leave, then starves once the glass is clean, so add wafers. It cannot turn itself over easily: set it down foot first. White sesame-like eggs dot the hardscape but do not hatch in fresh water.\"",
+   "proposed": "\"It eats green spot and film algae. Keep algae growing on rocks and offer wafers if natural food runs low. Set it down foot first. White sesame-like egg capsules dot the hardscape but rarely hatch in fresh water.\"",
+   "reason": "Nerites can graze beyond the glass and healthy individuals can right themselves. The white deposits are capsules containing multiple eggs.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/nerite-snail-care",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "vampire-shrimp",
+   "note": "Starvation is a recognized risk, but I found no reliable evidence that it accounts for most captive deaths."
+  },
+  {
+   "id": "gold-spotted-shrimp",
+   "note": "Captive lifespan and larval salinity requirements remain poorly documented. The listed estimates are plausible."
+  },
+  {
+   "id": "opae-ula",
+   "note": "GH 10 to 30 is inconsistent with typical marine salt mixes at SG 1.010 to 1.013. I found no defensible species-specific GH replacement. Use salinity as the controlling parameter."
+  },
+  {
+   "id": "tadpole-shrimp",
+   "note": "I could not establish a reliable species-specific GH range or confirm the full list of vertebrate prey."
+  }
+ ]
+}

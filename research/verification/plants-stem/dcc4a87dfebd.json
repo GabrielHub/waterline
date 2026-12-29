@@ -1,0 +1,169 @@
+{
+ "file": "plants-stem",
+ "ids": [
+  "alternanthera-reineckii-mini",
+  "egeria-densa",
+  "egeria-najas",
+  "elodea-canadensis",
+  "lagarosiphon-major",
+  "heteranthera-zosterifolia",
+  "guppy-grass",
+  "didiplis-diandra",
+  "proserpinaca-palustris",
+  "mayaca-fluviatilis",
+  "micranthemum-umbrosum",
+  "creeping-jenny"
+ ],
+ "hashes": {
+  "alternanthera-reineckii-mini": "72808924ae01",
+  "egeria-densa": "0f60199712e6",
+  "egeria-najas": "216804107712",
+  "elodea-canadensis": "1012e066535c",
+  "lagarosiphon-major": "0e20cc7a04a1",
+  "heteranthera-zosterifolia": "25ad7ea32da3",
+  "guppy-grass": "8311fcda00da",
+  "didiplis-diandra": "9f2bda91c4b6",
+  "proserpinaca-palustris": "1f34e6a342ed",
+  "mayaca-fluviatilis": "04a916dcab7c",
+  "micranthemum-umbrosum": "12d0a3593030",
+  "creeping-jenny": "da13d3195c8f"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "alternanthera-reineckii-mini",
+  "egeria-densa",
+  "egeria-najas",
+  "elodea-canadensis",
+  "lagarosiphon-major",
+  "heteranthera-zosterifolia",
+  "guppy-grass",
+  "didiplis-diandra",
+  "proserpinaca-palustris",
+  "mayaca-fluviatilis",
+  "micranthemum-umbrosum",
+  "creeping-jenny"
+ ],
+ "corrections": [
+  {
+   "id": "egeria-najas",
+   "path": "problems",
+   "current": "\"Untidy and quick to take over, so trim it often. Like its relatives it should never go into outdoor water. Its leaves have clearly visible teeth, which helps tell it from Egeria densa.\"",
+   "proposed": "\"Untidy and quick to take over, so trim it often. California lists it as a noxious weed. Check local rules and never release it outdoors. Its clearly toothed leaves help distinguish it from Egeria densa.\"",
+   "reason": "California explicitly lists Egeria najas as a noxious weed. The existing warning omits its regulated status.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/california/3-CCR-4500",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "elodea-canadensis",
+   "path": "propagation",
+   "current": "\"Any fragment with a few leaf rings grows into a new plant.\"",
+   "proposed": "\"Stem fragments with several leaf rings can grow into new plants. Tips regrow most reliably.\"",
+   "reason": "Experimental research found variable regrowth among fragments, with shoot tips generally producing more new growth.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1002/rra.3952",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "elodea-canadensis",
+   "path": "problems",
+   "current": "\"A poor choice for heated tropical tanks. Goldfish eat it readily. Its close relative Elodea nuttallii is on the EU invasive species list and is often sold under this name, so check what you are buying.\"",
+   "proposed": "\"A poor choice for heated tropical tanks. Goldfish eat it readily. Alaska prohibits its sale and import. Elodea nuttallii, often sold under this name, is on the EU invasive species list. Check local rules.\"",
+   "reason": "Canadian waterweed itself is subject to invasive plant restrictions in Alaska, in addition to the restrictions on its relative.",
+   "sourceUrl": "https://plants.alaska.gov/pdf/AquaticInvasiveIDflyer.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lagarosiphon-major",
+   "path": "propagation",
+   "current": "\"Plant or float any cut piece.\"",
+   "proposed": "\"Plant or float a stem cutting, preferably one with a growing tip.\"",
+   "reason": "Research shows that some fragments fail to regrow and that growing tips generally establish more reliably.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1002/rra.3952",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "heteranthera-zosterifolia",
+   "path": "problems",
+   "current": "\"It shows shortages early. Clear, wilting leaves suggest low nitrate and a darker green suggests low phosphate. Without trimming it shades its own base.\"",
+   "proposed": "\"Clear, wilting leaves suggest low nitrate and darker green suggests low phosphate. Without trimming it shades its own base. It is targeted for eradication on the New South Wales North Coast, so check local rules.\"",
+   "reason": "The regional weed management plan identifies this species for eradication and advises against buying, keeping or growing it.",
+   "sourceUrl": "https://www.lls.nsw.gov.au/__data/assets/pdf_file/0006/722760/North-Coast-Regional-Strategic-Weed-Management-Plan-2023-2027.pdf#page=57",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "guppy-grass",
+   "path": "propagation",
+   "current": "\"Pull off a piece and let it drift or weigh it down. Every fragment grows.\"",
+   "proposed": "\"Pull off a stem piece with a leaf node and let it drift or weigh it down.\"",
+   "reason": "Vegetative propagation occurs through stem fragments with growing points. The guarantee that every fragment grows is too broad.",
+   "sourceUrl": "https://www.smmflowers.org/mobile/ANF-descriptions/Najas_guadalupensis_guadalupensis_UCLA_SantaMonicas.pdf#page=1",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "guppy-grass",
+   "path": "problems",
+   "current": "\"The stems are brittle and loose bits turn up everywhere, so avoid it in tidy planted layouts. It clogs filter intakes if left to spread.\"",
+   "proposed": "\"Brittle stems spread everywhere and can clog filter intakes. New Zealand prohibits its propagation, distribution, release and sale. Check local rules.\"",
+   "reason": "New Zealand designates southern naiad as an unwanted organism with nationwide restrictions.",
+   "sourceUrl": "https://www.conservationauckland.nz/protect-and-restore-our-environment/pests-in-auckland/pest-search/najgua/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "didiplis-diandra",
+   "path": "propagation",
+   "current": "\"Cut tops and side shoots and plant them in a tight clump.\"",
+   "proposed": "\"Cut tops and side shoots and plant them slightly apart.\"",
+   "reason": "Tightly packed cuttings shade the lower leaves and encourage stem deterioration. Species-specific planting guidance recommends spacing them apart.",
+   "sourceUrl": "https://buceplant.com/products/didiplis-diandra",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mayaca-fluviatilis",
+   "path": "propagation",
+   "current": "\"Replant cut tops in bunches.\"",
+   "proposed": "\"Replant cut tops individually, slightly apart.\"",
+   "reason": "Both Tropica and Aquarium Co-Op recommend separating the stems so their roots have space to develop.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/mayaca-fluviatilis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mayaca-fluviatilis",
+   "path": "problems",
+   "current": "\"Tips turn almost white when iron runs low, often before other plants show it. The soft leaves hold debris and are easily damaged.\"",
+   "proposed": "\"Tips turn almost white when iron runs low. The soft leaves hold debris and are easily damaged. Queensland prohibits keeping, selling, giving away or releasing this invasive plant.\"",
+   "reason": "Queensland classifies Mayaca fluviatilis as a category 3 and 5 restricted invasive plant.",
+   "sourceUrl": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/invasive/restricted/bog-moss",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "creeping-jenny",
+   "path": "problems",
+   "current": "\"Fades and thins out in warm tropical tanks. Growth stops when nitrate is close to zero.\"",
+   "proposed": "\"Fades and thins out in warm tropical tanks. Growth stops when nitrate is close to zero. Wisconsin restricts this invasive plant but exempts the Aurea cultivar. Check local rules.\"",
+   "reason": "Wisconsin regulates creeping Jenny as an invasive species and explicitly exempts Aurea.",
+   "sourceUrl": "https://dnr.wisconsin.gov/topic/Invasives/fact/Moneywort",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "egeria-densa",
+   "note": "Kew accepts Elodea densa, while Tropica and Flowgrow retain Egeria densa. Both names are already present, so I have left their order unchanged."
+  },
+  {
+   "id": "egeria-najas",
+   "note": "Kew accepts Elodea najas, while US Fish and Wildlife follows Elodea naias and aquarium references retain Egeria najas. The preferred scientific spelling depends on the taxonomic authority."
+  }
+ ]
+}

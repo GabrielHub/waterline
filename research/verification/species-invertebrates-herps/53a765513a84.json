@@ -1,0 +1,267 @@
+{
+ "file": "species-invertebrates-herps",
+ "ids": [
+  "military-helmet-snail",
+  "bumblebee-horn-snail",
+  "clithon-sowerianum-var-pink-lady",
+  "ramshorn-snail",
+  "colombian-giant-ramshorn-snail",
+  "zebra-apple-snail",
+  "bladder-snail",
+  "great-pond-snail",
+  "assassin-snail",
+  "malaysian-trumpet-snail",
+  "japanese-trapdoor-snail",
+  "rabbit-snail"
+ ],
+ "hashes": {
+  "military-helmet-snail": "95eb2ec0643b",
+  "bumblebee-horn-snail": "a076589ae02a",
+  "clithon-sowerianum-var-pink-lady": "179086658384",
+  "ramshorn-snail": "f14d62aca6a1",
+  "colombian-giant-ramshorn-snail": "50ad97ec867d",
+  "zebra-apple-snail": "ef53ea458203",
+  "bladder-snail": "3aa35ab7778c",
+  "great-pond-snail": "2442c7ed482e",
+  "assassin-snail": "757bf38dbcbd",
+  "malaysian-trumpet-snail": "e853db39f857",
+  "japanese-trapdoor-snail": "8f62e212a940",
+  "rabbit-snail": "a44daf86dd1c"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "military-helmet-snail",
+  "bumblebee-horn-snail",
+  "clithon-sowerianum-var-pink-lady",
+  "ramshorn-snail",
+  "colombian-giant-ramshorn-snail",
+  "zebra-apple-snail",
+  "bladder-snail",
+  "great-pond-snail",
+  "assassin-snail",
+  "malaysian-trumpet-snail",
+  "japanese-trapdoor-snail",
+  "rabbit-snail"
+ ],
+ "corrections": [
+  {
+   "id": "military-helmet-snail",
+   "path": "origin",
+   "current": "\"Fast coastal rivers from East Africa across the Indo-Pacific\"",
+   "proposed": "\"Fast coastal rivers of the Indo-Pacific\"",
+   "reason": "A molecular taxonomic revision separated several previously confused species and found that the East African distribution of N. pulligera remains unproven.",
+   "sourceUrl": "https://borea.mnhn.fr/sites/default/files/pdfs/Abdou%20et%20al.2017_Revision%20of%20the%20species%20complex%20%E2%80%98Neritina%20pulligera%25u2019.pdf#page=12",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "military-helmet-snail",
+   "path": "flow",
+   "current": "\"low\"",
+   "proposed": "\"high\"",
+   "reason": "Species-specific care guidance recommends fast currents and high oxygen. The existing care text also contradicts the low-flow category.",
+   "sourceUrl": "https://aquariumbreeder.com/neritina-pulligera-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "military-helmet-snail",
+   "path": "sexing",
+   "current": "\"No outward difference. Eggs laid on stones will not hatch without brackish water.\"",
+   "proposed": "\"No obvious outward difference. Eggs can hatch in fresh water, but the larvae need brackish or marine water to develop.\"",
+   "reason": "Free-swimming larvae hatch from egg capsules and drift downstream into brackish or marine water. Hatching and subsequent larval development are separate stages.",
+   "sourceUrl": "https://www.wirbellose.de/artendatenbank/neritina-pulligera-stahlhelm-schnecke/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bumblebee-horn-snail",
+   "path": "aliases",
+   "current": "[\"Horned Nerite\",\"Bumblebee Nerite\",\"Antler Snail\",\"Thorn Snail\",\"Clithon diadema\"]",
+   "proposed": "[\"Horned Nerite\",\"Bumblebee Nerite\",\"Antler Snail\",\"Thorn Snail\"]",
+   "reason": "WoRMS recognizes Clithon diadema and Clithon corona as separate accepted species.",
+   "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Clithon",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "clithon-sowerianum-var-pink-lady",
+   "path": "scientific",
+   "current": "\"Clithon sowerianum\"",
+   "proposed": "\"Clithon sowerbianum\"",
+   "reason": "The accepted species name is Clithon sowerbianum. Aquarium Glaser also identifies the Pink Lady colour form under that spelling.",
+   "sourceUrl": "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Clithon",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "clithon-sowerianum-var-pink-lady",
+   "path": "groupNote",
+   "current": "\"Three or four in 40 L make a visible group without running short of algae.\"",
+   "proposed": "\"Start with one or two in 40 L. Add more only if there is enough algae and biofilm.\"",
+   "reason": "Species-specific guidance recommends roughly one per 20 to 40 L under ordinary conditions. Three or four can exhaust the available food, especially when wild-caught snails refuse prepared food.",
+   "sourceUrl": "https://www.b-aqua.com/pages/fiche.aspx?id=27",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "clithon-sowerianum-var-pink-lady",
+   "path": "care",
+   "current": "\"Little is published on this species, so treat it like the horned nerites it is related to: hard, alkaline water and an established tank with film algae. Check the shell tip for white erosion, the first sign of water that is too soft.\"",
+   "proposed": "\"Little is published on this species, so give it hard, alkaline water and an established tank with film algae. If the shell tip shows white erosion, check pH and hardness.\"",
+   "reason": "White erosion can reflect acidic water or previous shell damage. It does not establish that the current water is too soft.",
+   "sourceUrl": "https://www.aquahome.app/snail-care-shell-erosion",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "ramshorn-snail",
+   "path": "aliases",
+   "current": "[\"Seminole Ramshorn\",\"Pest Ramshorn\",\"Planorbarius corneus\",\"Great Ramshorn\"]",
+   "proposed": "[\"Seminole Ramshorn\",\"Pest Ramshorn\"]",
+   "reason": "The great ramshorn, Planorbarius corneus, is a separate, substantially larger species with different temperature preferences.",
+   "sourceUrl": "https://www.aquariumglaser.de/fischarchiv/planorbella-duryi/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ramshorn-snail",
+   "path": "flags",
+   "current": "[\"medication-sensitive\"]",
+   "proposed": "[\"medication-sensitive\",\"air-breather\"]",
+   "reason": "Planorbella duryi is a pulmonate snail that breathes atmospheric air.",
+   "sourceUrl": "https://www.aquariumglaser.de/fischarchiv/planorbella-duryi/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "zebra-apple-snail",
+   "path": "flags",
+   "current": "[\"snail-eater\",\"air-breather\",\"nocturnal\",\"medication-sensitive\",\"invasive-regulated\"]",
+   "proposed": "[\"snail-eater\",\"air-breather\",\"nocturnal\",\"burrower\",\"medication-sensitive\",\"invasive-regulated\"]",
+   "reason": "Daytime burial in the substrate is a characteristic behaviour of this species.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Asolene-spixii.pdf#page=2",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "zebra-apple-snail",
+   "path": "care",
+   "current": "\"Active at night and often buried by day, so do not assume it has died. Feed it well: hungry ones graze Cryptocoryne and frogbit. US federal rules restrict moving apple snails other than Pomacea diffusa between states, so buy from a seller who can explain the paperwork.\"",
+   "proposed": "\"Active at night and often buried by day, so do not assume it has died. Feed it well as hungry ones graze Cryptocoryne and frogbit. US federal rules prohibit interstate movement of this species for the aquarium trade. Check local rules before buying in your state.\"",
+   "reason": "USDA APHIS permits interstate movement of this apple snail only for research into an inspected containment facility. Ordinary aquarium sellers cannot obtain paperwork allowing interstate hobby sales.",
+   "sourceUrl": "https://www.aphis.usda.gov/organism-soil-imports/snails-slugs",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "assassin-snail",
+   "path": "flags",
+   "current": "[\"snail-eater\",\"burrower\",\"fine-sand\",\"medication-sensitive\"]",
+   "proposed": "[\"snail-eater\",\"burrower\",\"fine-sand\",\"medication-sensitive\",\"invasive-regulated\"]",
+   "reason": "Australia prohibits importing and trading assassin snails because of their potential impact on native freshwater species.",
+   "sourceUrl": "https://www.daf.qld.gov.au/__data/assets/pdf_file/0006/1443804/ipa-assassin-snail.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "assassin-snail",
+   "path": "groupNote",
+   "current": "\"Three to five clear a 75 L tank of pest snails over some weeks. Mixed sexes will breed, but slowly.\"",
+   "proposed": "\"Three to five can reduce pest snails in 75 L. Results depend on prey numbers and species. Mixed sexes will breed, but slowly.\"",
+   "reason": "Controlled studies show that consumption varies with prey species and abundance. A fixed number of predators cannot reliably clear an unspecified infestation within weeks.",
+   "sourceUrl": "https://seer.ufu.br/index.php/biosciencejournal/article/download/62710/35497/306027#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "malaysian-trumpet-snail",
+   "path": "flags",
+   "current": "[\"burrower\",\"nocturnal\"]",
+   "proposed": "[\"burrower\",\"nocturnal\",\"invasive-regulated\"]",
+   "reason": "The US Fish and Wildlife Service documents restrictions on this species in at least five US states and classifies its invasion risk as high.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/2025-01/ecological-risk-screening-summary-red-rim-melania.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "malaysian-trumpet-snail",
+   "path": "origin",
+   "current": "\"Northern Africa and southern Asia; introduced through most of the tropics\"",
+   "proposed": "\"Much of tropical and subtropical Africa and southern Asia, introduced through most of the tropics\"",
+   "reason": "The native African range extends well beyond northern Africa.",
+   "sourceUrl": "https://www.fws.gov/sites/default/files/documents/2025-01/ecological-risk-screening-summary-red-rim-melania.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "japanese-trapdoor-snail",
+   "path": "aliases",
+   "current": "[\"Trapdoor Snail\",\"Chinese Mystery Snail\",\"Heterogen japonica\",\"Cipangopaludina chinensis\",\"Viviparus malleattus\",\"Black Snail\"]",
+   "proposed": "[\"Trapdoor Snail\",\"Japanese Mystery Snail\",\"Heterogen japonica\",\"Viviparus japonicus\",\"Black Snail\"]",
+   "reason": "The Chinese mystery snail is genetically distinct from the Japanese species. The malleata name belongs with the Chinese taxon. Viviparus japonicus is a documented synonym of the Japanese species.",
+   "sourceUrl": "https://invasions.si.edu/nemesis/calnemo/species_summary/-493",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "japanese-trapdoor-snail",
+   "path": "origin",
+   "current": "\"Ponds, rice fields and slow rivers in Japan, China and Korea\"",
+   "proposed": "\"Ponds, rice fields and slow rivers in Japan, Korea and Taiwan\"",
+   "reason": "The Smithsonian identifies Japan, Korea and Taiwan as the confirmed native range and highlights historical confusion with the Chinese mystery snail.",
+   "sourceUrl": "https://invasions.si.edu/nemesis/calnemo/species_summary/-493",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "japanese-trapdoor-snail",
+   "path": "compatibility",
+   "current": "\"One of the few large snails for unheated tanks with white cloud minnows, medaka or dojo loaches. It leaves shrimp and plants alone. Goldfish and cichlids nip it, and assassin snails attack smaller ones.\"",
+   "proposed": "\"One of the few large snails for unheated tanks with white cloud minnows or medaka. It leaves shrimp and plants alone. Dojo loaches may eat young snails. Goldfish and cichlids nip it, and assassin snails attack smaller ones.\"",
+   "reason": "Loaches Online documents snail predation by dojo loaches, particularly on small snails. Unqualified compatibility puts juveniles at risk.",
+   "sourceUrl": "https://www.loaches.com/articles/weather-report",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "rabbit-snail",
+   "path": "aliases.4",
+   "current": "\"Tylomelania zemis\"",
+   "proposed": "\"Tylomelania zeamais\"",
+   "reason": "The taxonomic literature uses Tylomelania zeamais. The spelling zemis appears in aquarium trade listings.",
+   "sourceUrl": "https://www.mapress.com/zootaxa/2008/f/zt01852p049.pdf#page=11",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rabbit-snail",
+   "path": "sexing",
+   "current": "\"No visible difference. Females release one young at a time, already 1 to 2 cm long, in a white egg case that dissolves.\"",
+   "proposed": "\"No visible difference. Females usually release one young at a time, about 3 to 18 mm long depending on species, in a white egg case that dissolves.\"",
+   "reason": "Practical Fishkeeping reports newborn lengths of 2.8 to 17.5 mm across the genus. Several species produce young substantially smaller than 1 cm.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/snails-from-sulawesi",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "bumblebee-horn-snail",
+   "note": "Sources disagree about whether eggs hatch in fresh water. Larvae require saline water to complete development."
+  },
+  {
+   "id": "clithon-sowerianum-var-pink-lady",
+   "note": "Species-specific evidence for long-term freshwater tolerance, lifespan and precise water ranges remains limited."
+  },
+  {
+   "id": "zebra-apple-snail",
+   "note": "Reports of hydra consumption vary, and some may concern hybrids with Marisa cornuarietis."
+  },
+  {
+   "id": "assassin-snail",
+   "note": "Genetic studies indicate that several distinct Anentome lineages are sold under this name. The exact species of aquarium stock cannot be assumed."
+  }
+ ]
+}

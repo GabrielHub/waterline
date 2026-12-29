@@ -1,0 +1,127 @@
+{
+ "file": "species-tetras-1",
+ "ids": [
+  "copes-tetra",
+  "costas-tetra",
+  "costello-tetra",
+  "darter-tetra",
+  "diamond-tetra",
+  "discus-tetra",
+  "ember-tetra",
+  "emperor-tetra",
+  "fire-ant-tetra",
+  "flame-tetra",
+  "glowlight-tetra",
+  "gold-tetra"
+ ],
+ "hashes": {
+  "copes-tetra": "05384174efed",
+  "costas-tetra": "ea4bac880424",
+  "costello-tetra": "e6cf93dd972b",
+  "darter-tetra": "f2afe2dfb9c0",
+  "diamond-tetra": "43dd4f8cd143",
+  "discus-tetra": "b2c0a0535348",
+  "ember-tetra": "3c72305f67e1",
+  "emperor-tetra": "0c814cefa59e",
+  "fire-ant-tetra": "c78f16df0e2a",
+  "flame-tetra": "bd5ec65d96f9",
+  "glowlight-tetra": "450150924bd8",
+  "gold-tetra": "c8890021f008"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "copes-tetra",
+  "costas-tetra",
+  "costello-tetra",
+  "darter-tetra",
+  "diamond-tetra",
+  "discus-tetra",
+  "ember-tetra",
+  "emperor-tetra",
+  "fire-ant-tetra",
+  "flame-tetra",
+  "glowlight-tetra",
+  "gold-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "costas-tetra",
+   "path": "flags",
+   "current": "[\"fin-nipper\"]",
+   "proposed": "[\"fin-nipper\",\"jumper\"]",
+   "reason": "Species-specific care guides warn that Costa's tetras are prone to jumping and recommend a secure lid.",
+   "sourceUrl": "https://www.aqua-imports.com/product/costae-tetra/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "costello-tetra",
+   "path": "compatibility",
+   "current": "\"Very mild: good with apistos, corydoras, pencilfish and small rasboras. Barbs and large tetras push it off its food.\"",
+   "proposed": "\"Very mild: good with apistos, corydoras, pencilfish and small rasboras. Boisterous barbs and large tetras can push it off its food.\"",
+   "reason": "Seriously Fish explicitly includes smaller barbs among suitable companions. The blanket warning against barbs is inaccurate.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hemigrammus-hyanuary/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "diamond-tetra",
+   "path": "care",
+   "current": "\"Shop juveniles are plain silver; the glittering scales need about a year, a dark planted tank and low nitrate. Regular frozen food speeds it up.\"",
+   "proposed": "\"Shop juveniles are plain silver. The glittering scales develop as they mature. A dark planted tank shows them off well. Keep nitrate low and offer regular frozen food.\"",
+   "reason": "The reflective scales develop with maturity. A planted tank enhances their appearance but is not required for development, and the claimed acceleration from frozen food is unverified.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/makunaima-pittieri",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "fire-ant-tetra",
+   "path": "groupNote",
+   "current": "\"Eight at least and 10 or more is better. Buy a mix of red and yellow fish to get both sexes.\"",
+   "proposed": "\"Eight at least and 10 or more is better. Choose red and yellow adults to get both sexes.\"",
+   "reason": "Juveniles of both sexes are pale yellow. Colour distinguishes the sexes reliably only in adults.",
+   "sourceUrl": "https://agencia.fapesp.br/new-species-of-fish-displays-striking-color-difference-between-males-and-females/26903",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flame-tetra",
+   "path": "origin",
+   "current": "\"Coastal rivers of Rio de Janeiro and Sao Paulo states, Brazil\"",
+   "proposed": "\"Coastal rivers of Rio de Janeiro, Brazil, and the upper Tiete basin in Sao Paulo, where it was probably introduced\"",
+   "reason": "The São Paulo records are from the inland upper Tietê drainage. The species redescription identifies aquarium introductions as their likely origin.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/rrdttd7pW9NDZTpCByWQVkN/?ilang=pt_BR&lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "flame-tetra",
+   "path": "compatibility",
+   "current": "\"A gentle classic for corydoras, hatchetfish, small plecos, rams and other small tetras. Avoid large boisterous fish and known fin nippers.\"",
+   "proposed": "\"A gentle classic for corydoras, hatchetfish, small plecos, Bolivian rams and other small tetras. Avoid large boisterous fish and known fin nippers.\"",
+   "reason": "The common German blue ram generally needs 27 to 30 °C, above the flame tetra's stated range. Bolivian rams share suitable temperatures at 24 to 26 °C.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/mikrogeophagus-ramirezi/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "copes-tetra",
+   "note": "Several sources report about 6 cm total length and some recommend larger shoals and tanks. Evidence is insufficient to rule out the stated minimum for eight fish."
+  },
+  {
+   "id": "darter-tetra",
+   "note": "Practical Fishkeeping supports six, while Fishkeeper recommends twelve. Frequent misidentification of imported Characidium complicates species-specific guidance."
+  },
+  {
+   "id": "ember-tetra",
+   "note": "Adult cherry shrimp compatibility is supported, but I could not verify the precise 1 cm mouth-width threshold for predators."
+  },
+  {
+   "id": "fire-ant-tetra",
+   "note": "Published captive lifespan information is limited. Available care guides suggest around three to five years."
+  }
+ ]
+}

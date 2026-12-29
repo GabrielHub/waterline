@@ -1,0 +1,181 @@
+{
+ "file": "species-labyrinth",
+ "ids": [
+  "chameleon-fish",
+  "burmese-red-badis",
+  "scarlet-badis",
+  "black-tiger-badis",
+  "flame-red-dario",
+  "gangetic-leaffish",
+  "sunda-leaffish",
+  "indonesian-leaf-fish",
+  "african-leaf-fish",
+  "south-american-leaf-fish",
+  "dwarf-snakehead",
+  "rainbow-snakehead"
+ ],
+ "hashes": {
+  "chameleon-fish": "f0926aa32073",
+  "burmese-red-badis": "c34b967c0d1b",
+  "scarlet-badis": "d8071c572e9b",
+  "black-tiger-badis": "23251a02bf1f",
+  "flame-red-dario": "b49fd2d4af5d",
+  "gangetic-leaffish": "4b9e69107548",
+  "sunda-leaffish": "a12b3aa3e465",
+  "indonesian-leaf-fish": "08114de21865",
+  "african-leaf-fish": "daec4bb68f1d",
+  "south-american-leaf-fish": "c5dc6687a432",
+  "dwarf-snakehead": "f627dcf0a9c6",
+  "rainbow-snakehead": "5eb6fccabba0"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "chameleon-fish",
+  "burmese-red-badis",
+  "scarlet-badis",
+  "black-tiger-badis",
+  "flame-red-dario",
+  "gangetic-leaffish",
+  "sunda-leaffish",
+  "indonesian-leaf-fish",
+  "african-leaf-fish",
+  "south-american-leaf-fish",
+  "dwarf-snakehead",
+  "rainbow-snakehead"
+ ],
+ "corrections": [
+  {
+   "id": "gangetic-leaffish",
+   "path": "sexing",
+   "current": "\"No reliable external difference; ripe females are fuller.\"",
+   "proposed": "\"Breeding females are generally larger and fuller with shorter dorsal and anal fins. Males are brighter.\"",
+   "reason": "A study of 187 specimens documented external differences during the breeding season, also reported by Fishkeeper.",
+   "sourceUrl": "https://nieindia.org/Journal/index.php/ijees/article/download/2306/642#page=3",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "sunda-leaffish",
+   "path": "groupNote",
+   "current": "\"Solitary by nature; several similar-sized fish ignore one another if each has a hide.\"",
+   "proposed": "\"Keep singly or as a pair. Multiple males may fight and need a large tank with many hides.\"",
+   "reason": "Practical Fishkeeping reports aggression between males and recommends at least 90 cm for multiple pairs. Hides alone do not ensure peaceful coexistence.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/bornean-leaffish-nandus-nebulosus",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "sunda-leaffish",
+   "path": "compatibility",
+   "current": "\"Gentle with anything it cannot swallow, but that limit is about half its own length. Kuhli loaches of full size and small plecos are usually ignored.\"",
+   "proposed": "\"Can swallow fish about two-thirds of its own length. Choose peaceful tankmates too large to swallow.\"",
+   "reason": "Practical Fishkeeping reports predation on fish roughly two-thirds its length. Aquarium Glaser describes half-length prey as easily swallowed, which does not establish a safe upper limit.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/bornean-leaffish-nandus-nebulosus",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "sunda-leaffish",
+   "path": "sexing",
+   "current": "\"Cannot be sexed by eye.\"",
+   "proposed": "\"Difficult, but females generally have shorter dorsal and anal fins.\"",
+   "reason": "Practical Fishkeeping describes visible differences in fin length between the sexes.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/bornean-leaffish-nandus-nebulosus",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "indonesian-leaf-fish",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "The Southeast Asian Fisheries Development Center and two independent stomach-content studies identify this species as omnivorous. Plants and insects are major dietary components.",
+   "sourceUrl": "https://repository.seafdec.id/handle/20.500.14277/86",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "indonesian-leaf-fish",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Aquatic plants are documented as a major natural food. Dense planting can provide cover, but the species cannot safely be classified as entirely plant-safe.",
+   "sourceUrl": "https://repository.seafdec.id/handle/20.500.14277/86",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "indonesian-leaf-fish",
+   "path": "care",
+   "current": "\"Grows quickly past the 5 cm sale size, so start in the adult tank. Plant densely and feed meaty frozen food, treating pellets as a supplement only.\"",
+   "proposed": "\"Grows quickly past the 5 cm sale size, so start in the adult tank. Provide dense cover and offer both plant foods and meaty frozen foods.\"",
+   "reason": "The feeding advice omits a substantial part of the natural diet. Stomach analysis found plant material and insects were the principal foods.",
+   "sourceUrl": "https://jom.unri.ac.id/index.php/JOMFAPERIKA/article/view/27817",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "indonesian-leaf-fish",
+   "path": "compatibility",
+   "current": "\"Large rainbowfish, Synodontis, hoplo catfish and big plecos are the proven tankmates. Small fish are ambushed, while large cichlids bully it.\"",
+   "proposed": "\"A species tank is best. Some keepers report success with large rainbowfish, Synodontis, hoplo catfish and big plecos. Small fish are prey.\"",
+   "reason": "Fishkeeper explicitly describes these combinations as reports from individual aquarists and recommends a species tank. Calling them proven overstates the evidence.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/indonesian-leaf-fish",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "indonesian-leaf-fish",
+   "path": "sexing",
+   "current": "\"No external difference described.\"",
+   "proposed": "\"Females become rounder when breeding and may show an ovipositor just before spawning.\"",
+   "reason": "Fishkeeper describes both external signs. An Indonesian fisheries study also describes females as having a more rounded body.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/indonesian-leaf-fish",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "south-american-leaf-fish",
+   "path": "lifespanYears",
+   "current": "[3,6]",
+   "proposed": "[5,9]",
+   "reason": "Practical Fishkeeping reports an expected lifespan of 8 to 9 years with proper care. Other aquarium references report 5 to 8 years or longer, making the current estimate unusually short.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/predators-the-leaf-fish/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "rainbow-snakehead",
+   "path": "sexing",
+   "current": "\"Females grow larger and heavier. Colour does not separate the sexes.\"",
+   "proposed": "\"Females are often fuller. Breeding males develop a distinct black spot at the rear of the dorsal fin.\"",
+   "reason": "A reproductive biology study identified a seasonal black dorsal-fin spot in males and substantial overlap in male and female body measurements.",
+   "sourceUrl": "https://thebioscan.com/index.php/pub/article/download/284/268/518#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "scarlet-badis",
+   "note": "Starvation is a documented risk, but I could not establish that it is the most common cause of death. Some individuals accept dry food."
+  },
+  {
+   "id": "flame-red-dario",
+   "note": "Competition from larger fish is well supported. I could not verify that a single honey gourami invariably outcompetes it."
+  },
+  {
+   "id": "indonesian-leaf-fish",
+   "note": "The 6 to 10 year lifespan lacks reliable species-specific evidence. Commercial and experimental spawning are documented, but home aquarium breeding remains unclear."
+  },
+  {
+   "id": "african-leaf-fish",
+   "note": "FishBase and Seriously Fish recommend pH 6 to 6.5, while other husbandry references allow 7.0. Species-specific medication sensitivity and longevity are poorly documented."
+  },
+  {
+   "id": "dwarf-snakehead",
+   "note": "The broad distribution is supported for the historical species complex. Genetic research assigns eastern populations to Channa limbata, and reliable captive longevity data are scarce."
+  }
+ ]
+}

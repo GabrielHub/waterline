@@ -1,0 +1,199 @@
+{
+ "file": "species-american-cichlids",
+ "ids": [
+  "redhead-tapajos-eartheater",
+  "winemillers-eartheater",
+  "threadfin-acara",
+  "threespot-eartheater",
+  "silver-saum-green-terror",
+  "ringtail-pike-cichlid",
+  "yellow-firemouth",
+  "port-acara",
+  "true-parrot-cichlid",
+  "paraguay-eartheater",
+  "silver-cichlid",
+  "mayan-cichlid"
+ ],
+ "hashes": {
+  "redhead-tapajos-eartheater": "eca309adaf6d",
+  "winemillers-eartheater": "33062ae59db1",
+  "threadfin-acara": "1ffb60c0cb84",
+  "threespot-eartheater": "129cf225157b",
+  "silver-saum-green-terror": "4b5a243d8064",
+  "ringtail-pike-cichlid": "d217fdc8270f",
+  "yellow-firemouth": "28454f237653",
+  "port-acara": "8074d3f33339",
+  "true-parrot-cichlid": "45b29b11b8fd",
+  "paraguay-eartheater": "8d5c6af60014",
+  "silver-cichlid": "0b4eeb2b5132",
+  "mayan-cichlid": "6ff19927d038"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "redhead-tapajos-eartheater",
+  "winemillers-eartheater",
+  "threadfin-acara",
+  "threespot-eartheater",
+  "silver-saum-green-terror",
+  "ringtail-pike-cichlid",
+  "yellow-firemouth",
+  "port-acara",
+  "true-parrot-cichlid",
+  "paraguay-eartheater",
+  "silver-cichlid",
+  "mayan-cichlid"
+ ],
+ "corrections": [
+  {
+   "id": "winemillers-eartheater",
+   "path": "care",
+   "current": "\"Needs warmer and softer water than farmed altifrons. Many fish sold under this name are other species, so buy from a specialist if the identity matters to you.\"",
+   "proposed": "\"Needs warm, soft water. Other species are sometimes sold under this name, so buy from a specialist if the identity matters to you.\"",
+   "reason": "Seriously Fish recommends 26 to 32 C and ideally 0 to 5 dGH for altifrons. Its recommendations for winemilleri do not establish a need for warmer or softer water.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/geophagus-altifrons/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "threespot-eartheater",
+   "path": "care",
+   "current": "\"The hardest common eartheater: keep pH at 6 or below, almost no hardness, and near-zero nitrate, or its fins and head erode. Offer several small feeds a day so it stays full-bellied.\"",
+   "proposed": "\"Keep pH at 6 or below, hardness very low and nitrate near zero. Poor water quality increases the risk of head and lateral line erosion. Offer several small feeds a day.\"",
+   "reason": "Poor maintenance increases disease risk. Fin and head erosion are not inevitable consequences of exceeding these water targets.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/satanoperca-daemon/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "silver-saum-green-terror",
+   "path": "care",
+   "current": "\"Wild water here is hard and alkaline, so do not soften it. Tell it from the common green terror by the white, not orange, edge on the dorsal and tail fins.\"",
+   "proposed": "\"Wild water here is hard and alkaline, so do not soften it. Look for pale scale centres with dark edges. The common green terror has the reverse pattern and can also have white fin edges.\"",
+   "reason": "A taxonomic study documents white-edged rivulatus. The contrasting scale pattern distinguishes the living species more reliably.",
+   "sourceUrl": "https://pfeil-verlag.de/wp-content/uploads/2015/05/ief23_2_05.pdf#page=18",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ringtail-pike-cichlid",
+   "path": "scientific",
+   "current": "\"Crenicichla saxatilis\"",
+   "proposed": "\"Saxatilia saxatilis\"",
+   "reason": "The 2023 revision of pike cichlids transferred this species to Saxatilia. The German Cichlid Society and Cichlid Room Companion follow that classification.",
+   "sourceUrl": "https://dcg-online.de/cichliden-von-a-z-suedamerika-gattung-saxatilia-varella-kullander-menezes-oliveira-lopez-fernandez-2023/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "ringtail-pike-cichlid",
+   "path": "aliases.1",
+   "current": "\"Saxatilia saxatilis\"",
+   "proposed": "\"Crenicichla saxatilis\"",
+   "reason": "Retain the former scientific combination as a searchable alias after updating the genus.",
+   "sourceUrl": "https://www.fishbase.se/summary/Crenicichla-saxatilis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "ringtail-pike-cichlid",
+   "path": "compatibility",
+   "current": "\"Anything torpedo-shaped under 10 cm is prey. Deep fish such as severums, silver dollars and large Geophagus are usually ignored if they were in the tank first.\"",
+   "proposed": "\"Smaller fish are potential prey. Choose robust companions at least as large as the pike, such as adult severums or large Geophagus, and introduce them first.\"",
+   "reason": "Pike cichlids can attack fish only slightly smaller than themselves. A fixed 10 cm cutoff and deep body shape do not reliably protect tankmates.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/pike-cichlid",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "true-parrot-cichlid",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "A peer-reviewed digestive tract study identifies Hoplarchus psittacus as an omnivore. Aquarium Glaser also recommends substantial vegetable food.",
+   "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0033997",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "true-parrot-cichlid",
+   "path": "flags",
+   "current": "[\"blackwater\",\"territorial\",\"wild-caught\",\"needs-cover\",\"predator\"]",
+   "proposed": "[\"blackwater\",\"territorial\",\"wild-caught\",\"needs-cover\",\"predator\",\"jumper\"]",
+   "reason": "The species can jump from open aquariums. Fishkeeper specifically recommends tight-fitting covers.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/parrot-cichlid",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "true-parrot-cichlid",
+   "path": "care",
+   "current": "\"Very soft acidic water, warmth and near-zero nitrate are essential, and skin pitting follows if they slip. Give small feeds at least three times a day to young fish.\"",
+   "proposed": "\"Keep the water warm, very soft and acidic, with nitrate near zero. Poor water quality increases the risk of head erosion. Give young fish small feeds at least three times a day.\"",
+   "reason": "This species is susceptible to hole-in-the-head disease, but pitting is not an inevitable response to changes in water parameters.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/25-perchlike-fishes/25e-perchlike-fishes-5-remaining-cichlids-from-south-and-central-america/hoplarchus_psittacus_en/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "paraguay-eartheater",
+   "path": "compatibility",
+   "current": "\"Cool-water shoalers such as Buenos Aires tetras are the right partners. Males will not tolerate other cichlids, and warm-water Geophagus do not share its climate.\"",
+   "proposed": "\"Cool-water shoalers such as Buenos Aires tetras are the right partners. Males can be intolerant of other cichlids, and warm-water Geophagus do not share its climate.\"",
+   "reason": "Male aggression varies. Seriously Fish warns of possible intolerance, while other husbandry accounts describe successful housing with calm cichlids.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/gymnogeophagus-balzanii/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "silver-cichlid",
+   "path": "scientific",
+   "current": "\"Vieja argentea\"",
+   "proposed": "\"Maskaheros argenteus\"",
+   "reason": "The 2015 taxonomic revision established Maskaheros with this species as its type. FishBase and NCBI recognize the updated combination.",
+   "sourceUrl": "https://www.mapress.com/zootaxa/2015/f/zt03999p234.pdf#page=7",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "silver-cichlid",
+   "path": "aliases.0",
+   "current": "\"Maskaheros argenteus\"",
+   "proposed": "\"Vieja argentea\"",
+   "reason": "Preserve the original scientific name as an alias when updating the accepted name.",
+   "sourceUrl": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=318736",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "winemillers-eartheater",
+   "note": "Seriously Fish reports no external sex differences before spawning, while Fishkeeper and the Nordic Cichlid Society describe differences in mature fish."
+  },
+  {
+   "id": "threespot-eartheater",
+   "note": "Group housing and avoiding aggressive bottom dwellers are supported. I could not substantiate inevitable feeding refusal in lone fish or weight loss with every competing cichlid."
+  },
+  {
+   "id": "ringtail-pike-cichlid",
+   "note": "FishBase retains the older genus and includes Trinidad in the range. The identity of Trinidad populations remains disputed."
+  },
+  {
+   "id": "yellow-firemouth",
+   "note": "Hard alkaline water is appropriate, but I found no convincing evidence that it requires harder water than the common firemouth."
+  },
+  {
+   "id": "port-acara",
+   "note": "Breeding territoriality is documented, but reliable sources do not establish that every spawning pair attacks the entire tank."
+  },
+  {
+   "id": "true-parrot-cichlid",
+   "note": "Sources differ on keeping adult groups. Some permit them in exceptionally large aquariums, while others advise separating breeding pairs."
+  },
+  {
+   "id": "mayan-cichlid",
+   "note": "Fishkeeper calls it omnivorous, while the Florida Museum and field studies support primarily animal prey with possibly incidental plant consumption. I retained carnivore."
+  }
+ ]
+}

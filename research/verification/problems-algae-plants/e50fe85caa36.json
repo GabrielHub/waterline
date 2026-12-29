@@ -1,0 +1,196 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "filter-stopped",
+  "filter-weak-flow",
+  "noisy-filter",
+  "canister-filter-leak",
+  "tank-leak",
+  "power-cut",
+  "air-pump-back-siphon",
+  "co2-overdose",
+  "co2-cylinder-empty"
+ ],
+ "hashes": {
+  "filter-stopped": "261adb5c3450",
+  "filter-weak-flow": "35939a35e29e",
+  "noisy-filter": "b18cb6eda61e",
+  "canister-filter-leak": "fcb432f12b97",
+  "tank-leak": "ad1311f70dfc",
+  "power-cut": "615c825cd3a4",
+  "air-pump-back-siphon": "8e94ca430e8f",
+  "co2-overdose": "6e18312c2d0d",
+  "co2-cylinder-empty": "6a145e2258ee"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "filter-stopped",
+  "filter-weak-flow",
+  "noisy-filter",
+  "canister-filter-leak",
+  "tank-leak",
+  "power-cut",
+  "air-pump-back-siphon",
+  "co2-overdose",
+  "co2-cylinder-empty"
+ ],
+ "corrections": [
+  {
+   "id": "filter-stopped",
+   "path": "firstSteps.2",
+   "current": "\"Check the hoses, taps and intake, then refill and prime.\"",
+   "proposed": "\"Check the hoses, taps and intake, then prime as the maker directs.\"",
+   "reason": "Some canisters must be assembled empty and filled by priming. Fluval explicitly prohibits prefilling its 07 series.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2019/02/07-SERIES-Manual_5L_WEB.pdf#page=12",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "noisy-filter",
+   "path": "treatment",
+   "current": "\"Replace a chipped impeller, a bent shaft or missing rubber bushes. Refill the canister to the top before closing it. Put a soft mat under the filter and keep it from touching the cabinet walls. If it still grinds, stop using it before it seizes.\"",
+   "proposed": "\"Replace a chipped impeller, a bent shaft or missing rubber bushes. Fill and prime the canister as the maker directs. Put a soft mat under the filter and keep it from touching the cabinet walls. If it still grinds, stop using it before it seizes.\"",
+   "reason": "Filling to the top before closing contradicts the instructions for several common canisters, including the Fluval 07 series.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2019/02/07-SERIES-Manual_5L_WEB.pdf#page=12",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "noisy-filter",
+   "path": "cautions.1",
+   "current": "\"Constant fine bubbles from the outlet mean an air leak, which can harm fish.\"",
+   "proposed": "\"Constant fine bubbles can mean an air leak or air drawn in near the intake. Check both, as excess dissolved gas can harm fish.\"",
+   "reason": "A nearby air stone or compacted media can also introduce bubbles. An air leak is not the only explanation.",
+   "sourceUrl": "https://fluvalaquatics.com/uk/faqs/07-series",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "canister-filter-leak",
+   "path": "firstSteps.0",
+   "current": "\"Unplug the filter with dry hands.\"",
+   "proposed": "\"If the plug or socket is wet, switch off the circuit breaker before unplugging. Otherwise unplug with dry hands.\"",
+   "reason": "Dry hands do not make a wet electrical connection safe to handle. The manufacturer requires isolating the circuit first.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/instructions/filtration/aq_canisterfilter-instructions_sep16_hq-pdf.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tank-leak",
+   "path": "firstSteps.0",
+   "current": "\"Switch off and unplug everything near the water with dry hands.\"",
+   "proposed": "\"From a dry place, switch off the breaker before touching wet equipment. Never stand in water to reach it.\"",
+   "reason": "A leaking tank can energise standing water and wet electrical fittings. Handling plugs first risks electrocution.",
+   "sourceUrl": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tank-leak",
+   "path": "firstSteps.3",
+   "current": "\"Move the fish, filter media and heater into a tub or spare tank with an air stone.\"",
+   "proposed": "\"Move the fish and filter media into a tub or spare tank with an air stone.\"",
+   "reason": "Moving a hot heater or immediately powering it in different-temperature water risks damage and burns. Aqueon recommends 30 minutes for cooling and another 30 minutes before restarting.",
+   "sourceUrl": "https://www.aqueon.com/articles/fish-tank-heater-tips-for-cold-weather",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "power-cut",
+   "path": "firstSteps.4",
+   "current": "\"Wrap the tank in blankets, leaving a gap at the top for air.\"",
+   "proposed": "\"If the water is cooling, wrap the tank in blankets, leaving a gap at the top for air.\"",
+   "reason": "Insulation is appropriate during cooling. During hot weather it can trap excess heat while oxygen availability is already reduced.",
+   "sourceUrl": "https://cvm.ncsu.edu/news/dealing-with-aquariums-and-ponds-during-power-outages/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "power-cut",
+   "path": "cautions.2",
+   "current": "\"Never run a generator, camp stove or charcoal indoors. The carbon monoxide can kill you.\"",
+   "proposed": "\"Never run a generator, camp stove or charcoal indoors or in a garage. Keep portable generators outdoors at least 6.1 m from windows, doors and vents. Carbon monoxide can kill you.\"",
+   "reason": "An outdoor generator close to an opening can still cause fatal indoor carbon monoxide poisoning. CDC specifies a minimum separation of 20 feet.",
+   "sourceUrl": "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-during-a-power-outage.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "air-pump-back-siphon",
+   "path": "firstSteps",
+   "current": "[\"Lift the airline out of the water to break the siphon.\",\"Switch off the socket and unplug the pump with dry hands.\",\"Mop up and check nearby plugs and power strips.\"]",
+   "proposed": "[\"Switch off power at the breaker from a dry place before touching wet equipment or water.\",\"Unplug the pump and lift the airline out of the water to break the siphon.\",\"Mop up and have wet plugs, sockets and power strips checked before reuse.\"]",
+   "reason": "The pump may contain water while still connected to mains power. The manufacturer's electrical safety instructions require isolation before handling wet connections.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/A851-4_AirPump_Manual_NA_Dec%2030_20_AP-WEB.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "air-pump-back-siphon",
+   "path": "cautions.0",
+   "current": "\"If air does not flow, the valve is fitted backwards.\"",
+   "proposed": "\"If air does not flow, check the valve direction, tubing, air stone and pump.\"",
+   "reason": "Blocked tubing, clogged air stones and failed pump diaphragms can also stop airflow. Reversing a correctly fitted valve would defeat its protection.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/A851-4_AirPump_Manual_NA_Dec%2030_20_AP-WEB.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2-overdose",
+   "path": "firstSteps",
+   "current": "[\"Turn the CO2 off at the cylinder.\",\"Point the filter outlet at the surface and run an air stone at full power.\",\"Change about 50% of the water with dechlorinated water at the same temperature.\",\"Open a window if the cylinder itself is leaking.\"]",
+   "proposed": "[\"If CO2 is leaking into the room, leave immediately, keep others out and call emergency services from outside.\",\"If the room is safe, turn the CO2 off at the cylinder.\",\"Point the filter outlet at the surface and run an air stone at full power.\",\"Change about 50% of the water with dechlorinated water at the same temperature.\"]",
+   "reason": "A leaking cylinder can rapidly produce a dangerous atmosphere. Opening a window and remaining in the room to treat the aquarium can expose people to fatal CO2 concentrations.",
+   "sourceUrl": "https://ors.od.nih.gov/sr/ds/Documents/carbon-dioxide-safety-poster.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2-overdose",
+   "path": "prevention",
+   "current": "\"Keep CO2 at or below about 30 mg/L, or 15 mg/L in low-energy tanks. Run it on a timer that stops before lights out, and keep the surface rippling. Replace the cylinder before it is empty, or use a two-stage regulator.\"",
+   "proposed": "\"Keep CO2 at or below about 30 mg/L, or 15 mg/L in low-energy tanks. Run it on a timer that stops before lights out, and keep the surface rippling. Swap refillable cylinders early or use a two-stage regulator. Follow the maker's instructions for disposable cylinders.\"",
+   "reason": "Some disposable cylinders must be completely empty before removal. Early replacement advice needs to distinguish them from refillable cylinders.",
+   "sourceUrl": "https://www.jbl.de/it-it/productsv2/download_instruction_manual_pdf/25029418#page=6",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2-cylinder-empty",
+   "path": "firstSteps.1",
+   "current": "\"Close the cylinder valve if the pressure is well below its usual reading.\"",
+   "proposed": "\"Shut off CO2 immediately if the bubble rate surges or cylinder pressure falls sharply. If fish gasp, start strong aeration.\"",
+   "reason": "A single-stage regulator can release excess gas as the cylinder empties. A surge requires immediate action even before the pressure reading is assessed.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2-cylinder-empty",
+   "path": "treatment",
+   "current": "\"Swap or refill the cylinder, fit a new washer if your regulator uses one, and test the joints with soapy water. Reset the bubble rate from low and bring it up over a few days while watching the fish.\"",
+   "proposed": "\"Close the refillable cylinder valve and release regulator pressure as directed until both gauges read zero before removing it. Swap or refill the cylinder, replace the washer if needed and test joints with soapy water. Restart low and increase slowly while watching the fish.\"",
+   "reason": "Closing the cylinder valve alone leaves trapped pressure in the regulator. The manufacturer requires depressurisation before disconnecting it.",
+   "sourceUrl": "https://www.jbl.de/it-it/productsv2/download_instruction_manual_pdf/25029418#page=6",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2-cylinder-empty",
+   "path": "prevention",
+   "current": "\"Note the date of each refill and swap before the gauge drops. A two-stage regulator holds its output steady as the cylinder empties.\"",
+   "proposed": "\"Note the date of each refill and swap refillable cylinders early. Follow the maker's instructions for disposable cylinders, which may need to be completely empty before removal. A two-stage regulator keeps the output steadier.\"",
+   "reason": "Some disposable cylinders cannot safely be disconnected while they still contain CO2. The blanket instruction to swap early is unsafe for these systems.",
+   "sourceUrl": "https://www.jbl.de/de-ch/productsv2/download_instruction_manual_pdf/25000340#page=13",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "filter-stopped",
+   "note": "Oxygen depletion within hours is documented, but I could not establish a reliable timeframe for the onset of bacterial death across aquarium filters."
+  }
+ ]
+}

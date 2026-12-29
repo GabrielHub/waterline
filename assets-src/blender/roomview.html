@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- WebGL check of a finished room. Serve the project root:  python -m http.server 8791
+     then open /assets-src/blender/roomview.html?room=study&day=1&evening=0&glow=0.4&pos=0,.45,1.6&target=0,.28,0&fov=45 -->
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+const q = new URLSearchParams(location.search), num = (k, d) => (q.has(k) ? +q.get(k) : d), vec = (k, d) => new THREE.Vector3(...(q.get(k) ?? d).split(",").map(Number));
+const id = q.get("room") ?? "study", base = `/public/assets/rooms/${id}/`;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(innerWidth, innerHeight); r.setPixelRatio(num("dpr", 1));
+r.toneMapping = THREE.AgXToneMapping; r.toneMappingExposure = num("exposure", 1.6);
+document.body.append(r.domElement);
+const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(num("fov", 45), innerWidth / innerHeight, .03, 60);
+cam.position.copy(vec("pos", "0,.45,1.6"));
+const ctl = new OrbitControls(cam, r.domElement); ctl.target.copy(vec("target", "0,.28,0")); ctl.update();
+const tl = new THREE.TextureLoader(), 
+  // python's http.server refuses connections when many files are asked for at once, so try again
+  load = async (u) => { for (let k = 0; ; k++) try { return await tl.loadAsync(u); } catch (e) { if (k > 7) throw e; await new Promise((ok) => setTimeout(ok, 150 * (k + 1))); } };
+const mix = { day: num("day", 1), evening: num("evening", 0), glow: num("glow", 0) };
+const [day, evening, glow, index, gltf] = await Promise.all([load(base + "day.webp"), load(base + "evening.webp"), load(base + "glow.webp"),
+  fetch("/public/assets/materials/index.json").then((x) => x.json()), new GLTFLoader().loadAsync(base + "room.glb")]);
+for (const t of [day, evening, glow]) { t.flipY = false; t.colorSpace = THREE.NoColorSpace; t.channel = 1; t.anisotropy = 4; }
+// panoramas: decode (8 v^2.2) and mix into one float environment
+const px = async (n) => { const b = await createImageBitmap(await (await fetch(base + n)).blob()), c = new OffscreenCanvas(b.width, b.height).getContext("2d"); c.drawImage(b, 0, 0); return c.getImageData(0, 0, b.width, b.height); };
+const [ed, ee] = await Promise.all([px("env-day.webp"), px("env-evening.webp")]);
+const f = new Float32Array(ed.width * ed.height * 4), dec = Array.from({ length: 256 }, (_, i) => 8 * (i / 255) ** 2.2);
+for (let y = 0; y < ed.height; y++) for (let x = 0; x < ed.width; x++) { const a = (y * ed.width + x) * 4, b = ((ed.height - 1 - y) * ed.width + x) * 4; for (let k = 0; k < 3; k++) f[b + k] = dec[ed.data[a + k]] * mix.day + dec[ee.data[a + k]] * mix.evening; f[b + 3] = 1; }
+const env = new THREE.DataTexture(f, ed.width, ed.height, THREE.RGBAFormat, THREE.FloatType); env.mapping = THREE.EquirectangularReflectionMapping; env.magFilter = env.minFilter = THREE.LinearFilter; env.needsUpdate = true;
+scene.environment = new THREE.PMREMGenerator(r).fromEquirectangular(env).texture;
+const maps = {};
+const shared = async (mid) => (maps[mid] ??= (async () => {
+  const i = index.find((m) => m.id === mid), d = `/public/assets/materials/${mid}/`;
+  const [a, n, o] = await Promise.all(["albedo", "normal", "orm"].map((x) => load(d + x + ".webp")));
+  for (const t of [a, n, o]) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.setScalar(1 / i.metersPerTile); t.anisotropy = 8; t.flipY = false; }
+  a.colorSpace = THREE.SRGBColorSpace;
+  return new THREE.MeshPhysicalMaterial({ map: a, normalMap: n, roughnessMap: o, metalnessMap: o, roughness: 1, metalness: 1, clearcoat: i.clearcoat, clearcoatRoughness: .12 });
+})());
+const jobs = [];
+gltf.scene.traverse((o) => { if (!o.isMesh) return; jobs.push((async () => {
+  let m = o.material; const name = m.name;
+  if (name.startsWith("mat:")) { m = (await shared(name.slice(4))).clone(); m.name = name; }
+  if (name !== "own:window-glass") {
+    m.lightMap = day; m.lightMapIntensity = 1;
+    m.onBeforeCompile = (s) => {
+      s.uniforms.lmE = { value: evening }; s.uniforms.lmG = { value: glow }; s.uniforms.lmMix = { value: new THREE.Vector3(mix.day, mix.evening, mix.glow) };
+      s.fragmentShader = s.fragmentShader.replace("#include <common>", "#include <common>\nuniform sampler2D lmE, lmG; uniform vec3 lmMix; vec3 lmDec(vec4 t){return 8.*pow(t.rgb,vec3(2.2));}")
+        .replace("#include <lights_fragment_maps>", THREE.ShaderChunk.lights_fragment_maps
+          .replace("lightMapTexel.rgb * lightMapIntensity", "lmDec(lightMapTexel)*lmMix.x + lmDec(texture2D(lmE, vLightMapUv))*lmMix.y + lmDec(texture2D(lmG, vLightMapUv))*lmMix.z")
+          .replace("irradiance += getIBLIrradiance( geometryNormal );", "")          // the lightmap already holds all diffuse light
+          // reflections are dimmed where little light arrives, a cheap stand-in for local reflection probes
+          + "\n#ifdef USE_LIGHTMAP\n float so = clamp(dot(lightMapIrradiance, vec3(.33)) * 2.2, .12, 1.); radiance *= so;\n #ifdef USE_CLEARCOAT\n clearcoatRadiance *= so;\n #endif\n#endif\n");
+    };
+  }
+  o.material = m;
+})()); });
+await Promise.all(jobs);
+scene.add(gltf.scene);
+r.render(scene, cam); r.render(scene, cam);
+document.title = "ready"; window.info = r.info.render;
+r.setAnimationLoop(() => r.render(scene, cam));
+</script></body></html>

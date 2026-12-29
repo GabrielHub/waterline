@@ -1,0 +1,135 @@
+{
+ "file": "materials",
+ "ids": [
+  "bronze",
+  "galvanised-steel",
+  "iron-mild-steel",
+  "aluminium",
+  "lead-weights",
+  "titanium",
+  "pvc",
+  "silicone-sealant",
+  "epoxy-putty",
+  "super-glue-gel",
+  "polyurethane-foam",
+  "concrete",
+  "seashells",
+  "coral-skeleton"
+ ],
+ "hashes": {
+  "bronze": "dfe67cccc0ef",
+  "galvanised-steel": "6f4edb7bcbb0",
+  "iron-mild-steel": "df917a3e3be4",
+  "aluminium": "d58807f1dfc9",
+  "lead-weights": "507b9b04d19a",
+  "titanium": "c98cf9159876",
+  "pvc": "5e4911728e6a",
+  "silicone-sealant": "437e73e5229c",
+  "epoxy-putty": "128fce420b1c",
+  "super-glue-gel": "b067459ee35f",
+  "polyurethane-foam": "5ae6e75b37ef",
+  "concrete": "6e57c6c92bcd",
+  "seashells": "49e9fdeda053",
+  "coral-skeleton": "02234c292616"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bronze",
+  "galvanised-steel",
+  "iron-mild-steel",
+  "aluminium",
+  "lead-weights",
+  "titanium",
+  "pvc",
+  "silicone-sealant",
+  "epoxy-putty",
+  "super-glue-gel",
+  "polyurethane-foam",
+  "concrete",
+  "seashells",
+  "coral-skeleton"
+ ],
+ "corrections": [
+  {
+   "id": "bronze",
+   "path": "avoidWhen",
+   "current": "\"Always avoid it in the water. Bronze is mostly copper, and the green patina on old pieces washes off as copper salts. A clear lacquer is not a dependable barrier.\"",
+   "proposed": "\"Always avoid it in the water. Bronze is mostly copper and can release copper into the water as it corrodes. A clear lacquer is not a dependable barrier.\"",
+   "reason": "Green bronze patinas can be stable and firmly attached. They do not necessarily wash off as stated.",
+   "sourceUrl": "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/metal-objects.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "galvanised-steel",
+   "path": "avoidWhen",
+   "current": "\"You have shrimp, snails or soft, acidic water. Zinc comes off the coating, and the US guideline for aquatic life is only 0.12 mg/L at a hardness of 100 mg/L. Coins and plated screws release zinc too.\"",
+   "proposed": "\"You have shrimp, snails or soft, acidic water. Zinc comes off the coating, and the US guideline for aquatic life is only 0.12 mg/L at a hardness of 100 mg/L. Some coins and zinc-plated screws release zinc too.\"",
+   "reason": "Coin and plating compositions vary. US pennies contain zinc, while nickels, dimes and quarters contain copper and nickel.",
+   "sourceUrl": "https://www.usmint.gov/content/usmint/us/en/learn/coins-and-medals/circulating-coins/coin-specifications.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "silicone-sealant",
+   "path": "avoidWhen",
+   "current": "\"The tube says mould-resistant, anti-fungal, kitchen or bathroom. Those types contain biocides that can kill fish. It also grips acrylic and wet surfaces poorly.\"",
+   "proposed": "\"The tube says mould-resistant or anti-fungal. Kitchen and bathroom sealants can contain biocides that harm fish, so use only aquarium-safe products. Silicone grips acrylic and wet surfaces poorly.\"",
+   "reason": "Some kitchen silicones are explicitly approved for aquarium construction and contain no fungicides.",
+   "sourceUrl": "https://www.pronova-dichtstoffe.de/int/products/silikon-dichtstoffe/kitchen-and-aquarium-silicone",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "silicone-sealant",
+   "path": "prep",
+   "current": "\"Use 100 percent silicone sold for aquariums. Clean the glass with alcohol and work dry. It cures about 2 mm a day, so wait at least 2 days for thin beads and a full week for tank seams, until the vinegar smell has gone.\"",
+   "proposed": "\"Use 100 percent silicone sold for aquariums. Clean the glass with alcohol and work dry. Follow the maker's full curing time before filling and adding animals. Some products require 2 weeks before adding fish. Rinse before use.\"",
+   "reason": "Bostik specifies up to a week before filling and at least two weeks before introducing aquatic life. The stated waiting periods can be too short.",
+   "sourceUrl": "https://www.bostik.com/assets/bostik/TDS_Aqua%20Silicone_en_ZA.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "polyurethane-foam",
+   "path": "prep",
+   "current": "\"Use pond and waterfall foam. Let it cure for several days, carve it, coat it fully, then fill, soak and drain the tank a few times before adding fish. Bond it well, because it pushes upward with great force.\"",
+   "proposed": "\"Use pond and waterfall foam. Let it cure fully, carve it and apply an aquarium-safe coating. Let the coating cure fully before soaking. For cement, change the water until pH stays safe and stable. Bond it well, because it pushes upward with great force.\"",
+   "reason": "The recommended cement coating can release calcium hydroxide for weeks. A few rinses cannot establish that the water is safe for fish.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-to-make-your-own-live-rock/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "concrete",
+   "path": "prep",
+   "current": "\"Cure for about 30 days. Then soak in water that you change every few days until pH stays level for a week. Sealing with potable-water epoxy shortens the job. Test pH daily after adding it.\"",
+   "proposed": "\"Cure for about 30 days. Then soak in water that you change every few days until pH stays within the safe range for your fish for a week. Sealing with fully cured potable-water epoxy can shorten the job. Test pH daily after adding it.\"",
+   "reason": "A stable pH can still be dangerously high. New concrete can raise water to pH 12, so preparation must establish a safe pH as well as stability.",
+   "sourceUrl": "https://conservationhandbooks.com/waterways-wetlands-introduction/artificial-linings/concrete-linings/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seashells",
+   "path": "avoidWhen",
+   "current": "\"You keep soft-water fish, Caridina shrimp or an acidic planted tank. Also avoid varnished, dyed or scented craft shells.\"",
+   "proposed": "\"You keep soft-water fish, soft-water Caridina shrimp or an acidic planted tank. Also avoid varnished, dyed or scented craft shells.\"",
+   "reason": "Caridina includes Sulawesi species that require alkaline water. The blanket warning incorrectly groups them with acidic-water bee shrimp.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/an-introduction-to-shrimp/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "lead-weights",
+   "note": "I could not verify the cited Aquarium Co-Op ceramic anchor page. Its accessible plant-weight listing describes tin weights."
+  },
+  {
+   "id": "seashells",
+   "note": "The density of 2.7 kg/L is reasonable for shell material. Bulk density of loose whole shells depends heavily on shape and packing."
+  }
+ ]
+}

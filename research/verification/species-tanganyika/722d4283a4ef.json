@@ -1,0 +1,247 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "hap-nyererei",
+  "hap-vc10",
+  "hippo-point-salmon-cichlid",
+  "hornet-tilapia",
+  "jewel-cichlid",
+  "masked-julie",
+  "red-fin-caudopunctatus",
+  "cylindricus-cichlid",
+  "lemon-cichlid",
+  "marksmiths-julie",
+  "marliers-julie",
+  "mocquardi-lamprologus"
+ ],
+ "hashes": {
+  "hap-nyererei": "edc76e1e4faa",
+  "hap-vc10": "12129cd5e488",
+  "hippo-point-salmon-cichlid": "0047eae16db5",
+  "hornet-tilapia": "2242af88ba5a",
+  "jewel-cichlid": "ab914f36a7e3",
+  "masked-julie": "c9d51f636e02",
+  "red-fin-caudopunctatus": "fdda4337e7ba",
+  "cylindricus-cichlid": "4d032590e436",
+  "lemon-cichlid": "8467fc447b43",
+  "marksmiths-julie": "173bdc13faed",
+  "marliers-julie": "35e014146ea4",
+  "mocquardi-lamprologus": "fcead845e556"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hap-nyererei",
+  "hap-vc10",
+  "hippo-point-salmon-cichlid",
+  "hornet-tilapia",
+  "jewel-cichlid",
+  "masked-julie",
+  "red-fin-caudopunctatus",
+  "cylindricus-cichlid",
+  "lemon-cichlid",
+  "marksmiths-julie",
+  "marliers-julie",
+  "mocquardi-lamprologus"
+ ],
+ "corrections": [
+  {
+   "id": "hippo-point-salmon-cichlid",
+   "path": "minGroup",
+   "current": "6",
+   "proposed": "3",
+   "reason": "The species profile supports one male with at least two females, matching the record's own group note. Six is a reasonable preferred group.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/african-cichlids/hippo-point-salmon-hap",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "hornet-tilapia",
+   "path": "scientific",
+   "current": "\"Heterotilapia buttikoferi\"",
+   "proposed": "\"Heterotilapia buettikoferi\"",
+   "reason": "FishBase and Eschmeyer's Catalog accept the corrected spelling buettikoferi, derived from Büttikofer.",
+   "sourceUrl": "https://www.fishbase.se/summary/Heterotilapia-buettikoferi.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "jewel-cichlid",
+   "path": "scientific",
+   "current": "\"Hemichromis guttatus\"",
+   "proposed": "\"Rubricatochromis guttatus\"",
+   "reason": "The current taxonomic revision confirms Rubricatochromis guttatus as the accepted name.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/11/9/531",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "jewel-cichlid",
+   "path": "aliases.0",
+   "current": "\"Rubricatochromis guttatus\"",
+   "proposed": "\"Hemichromis guttatus\"",
+   "reason": "Retain the former scientific combination as an alias after updating the accepted name.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/11/9/531",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "jewel-cichlid",
+   "path": "origin",
+   "current": "\"Slow rivers, swamps and lagoons along the West African coast\"",
+   "proposed": "\"Rivers, swamps and lagoons across West and North Africa, including inland waters and Lake Turkana in Kenya\"",
+   "reason": "The 2026 revision documents a much wider distribution, including inland populations previously assigned to separate species.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/11/9/531",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "masked-julie",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "1",
+   "reason": "A single fish is an established husbandry option, as the group note already states.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/masked-julie",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "masked-julie",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Multiple specialist profiles classify this species as omnivorous. It eats small invertebrates and also consumes algae.",
+   "sourceUrl": "https://aquainfo.nl/en/article/julidochromis-transcriptus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "masked-julie",
+   "path": "sexing",
+   "current": "\"Females tend to be larger. The male has a longer, more pointed vent papilla.\"",
+   "proposed": "\"Size varies between pairs, and males are often larger. The male has a more pointed vent papilla.\"",
+   "reason": "A comparative study found males significantly larger than their mates. Other observations show that either sex can be larger, so female-biased size is unreliable.",
+   "sourceUrl": "https://www.reed.edu/biology/renn/assets/publications/Schumer_etal_2011.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cylindricus-cichlid",
+   "path": "compatibility",
+   "current": "\"Do not keep it with the lemon cichlid, which has the same shape and habits and may cross with it. Altolamprologus, Julidochromis marlieri and adult Cyprichromis can cope. Shell dwellers become targets.\"",
+   "proposed": "\"Do not keep it with the lemon cichlid, which has the same shape and habits and may cross with it. Altolamprologus and adult Cyprichromis can cope in a large tank. Julies risk territorial fights, and shell dwellers become targets.\"",
+   "reason": "Specialist guidance warns against similarly shaped rock dwellers, explicitly including Julidochromis. The existing recommendation understates the aggression risk.",
+   "sourceUrl": "https://www.tanganyika.si/Tanganjika/Neolamprologus/Neolamprologus%20cylindricus/slides/Neolamprologus%20cylindricus.html",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "lemon-cichlid",
+   "path": "compatibility",
+   "current": "\"Its bright colour stands out beside Cyprichromis, Altolamprologus calvus and mid-sized julies. It bullies shell dwellers and attacks other yellow, slim cichlids such as N. cylindricus. Watch it closely if you add a second pair.\"",
+   "proposed": "\"Its bright colour stands out beside Cyprichromis, Altolamprologus calvus and mid-sized julies. It bullies shell dwellers. Avoid N. cylindricus because the two may fight or cross. A second pair needs a very large tank.\"",
+   "reason": "N. cylindricus is normally dark-barred. The conflict arises from similar shape and habits, and hybridisation is also possible. Seriously Fish recommends only one pair except in very large tanks.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/lamp-cylindricus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "lemon-cichlid",
+   "path": "flags",
+   "current": "[\"territorial\",\"conspecific-aggression\",\"hard-water\",\"needs-cover\"]",
+   "proposed": "[\"territorial\",\"conspecific-aggression\",\"hard-water\",\"needs-cover\",\"hybridises\"]",
+   "reason": "Hybridisation with N. cylindricus is documented in husbandry guidance, and crosses with N. longior are also reported.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/lamp-cylindricus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "marksmiths-julie",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "This species eats invertebrates along with substantial amounts of algae. Both Tanganyika.si and Fishkeeper classify it as omnivorous.",
+   "sourceUrl": "https://www.tanganyika.si/Tanganjika/Julidochromis/Julidochromis%20marksmithi/slides/Julidochromis%20marksmithi%20%27Kipili%27.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marksmiths-julie",
+   "path": "care",
+   "current": "\"It was named as its own species in 2014, so older labels still read regani Kipili. Set rock with long horizontal cracks on a base of sand, as it lives where the two meet. Keep changes small and steady, since it dislikes swings in water quality.\"",
+   "proposed": "\"It was named as its own species in 2014, so older labels still read regani Kipili. Set rocks with long horizontal cracks on a firm base, then add sand around them. Keep changes small and steady, since it dislikes swings in water quality.\"",
+   "reason": "Digging can undermine rocks supported by sand, causing a collapse that may crush fish or crack the aquarium.",
+   "sourceUrl": "https://www.aqueon.com/articles/designing-an-african-rift-lake-cichlid-aquarium",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marliers-julie",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Specialist profiles describe an omnivore that favours animal foods but also consumes algae and benefits from vegetable matter.",
+   "sourceUrl": "https://aquainfo.nl/en/article/julidochromis-marlieri/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mocquardi-lamprologus",
+   "path": "care",
+   "current": "\"Treat it as a river fish, not a lake fish, although its closest cousins live in Tanganyika. Use strong flow, rounded boulders and soft to medium water near neutral. Care data are thin, so these figures lean on its better known relative L. congoensis.\"",
+   "proposed": "\"Treat it as a river fish. Its closest known relatives live in the Congo basin. Use strong flow, rounded boulders and soft to medium water near neutral. Care data are thin, so these figures lean on its better known relative L. congoensis.\"",
+   "reason": "Phylogenomic research places L. mocquardi closest to Congo basin species including L. tumbanus and L. congoensis.",
+   "sourceUrl": "https://academic.oup.com/sysbio/article/74/4/600/8129685",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mocquardi-lamprologus",
+   "path": "sexing",
+   "current": "\"Not well recorded. In related Congo species the male is larger and may grow a forehead hump.\"",
+   "proposed": "\"Mature males are larger than females but do not develop a forehead hump.\"",
+   "reason": "The species revision explicitly describes larger males without a nuchal hump, so extrapolating this feature from L. congoensis is misleading.",
+   "sourceUrl": "https://www.researchgate.net/publication/281078796_Revision_of_the_Congo_River_Lamprologus_Schilthuis_1891_Teleostei_Cichlidae_with_descriptions_of_two_new_species",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "hap-nyererei",
+   "note": "Sources support numerous females and abundant cover, but I could not verify the specific 180 cm and 20-fish threshold for multiple males."
+  },
+  {
+   "id": "hap-vc10",
+   "note": "Specialist guidance supports one male unless the tank is very large. I could not establish 1000 L as a reliable cutoff."
+  },
+  {
+   "id": "hippo-point-salmon-cichlid",
+   "note": "Fishkeeper describes an assertive species, while the NSW Cichlid Society reports comparatively mild aggression and susceptibility to bullying. The exact lifespan is poorly documented."
+  },
+  {
+   "id": "red-fin-caudopunctatus",
+   "note": "Pair and group housing are supported, but the specific eight-fish, 150 cm threshold and compatibility with adult ornamental shrimp lack strong evidence."
+  },
+  {
+   "id": "cylindricus-cichlid",
+   "note": "I could not establish a fixed 60 cm territory or a species-specific jumping tendency. Keeping a cover remains sensible."
+  },
+  {
+   "id": "lemon-cichlid",
+   "note": "Distribution references disagree about the southern extent of the range, partly because older accounts include N. longior."
+  },
+  {
+   "id": "marksmiths-julie",
+   "note": "The lifespan estimate and claim that juvenile hybrids cannot be distinguished from pure fish lack strong species-specific evidence."
+  },
+  {
+   "id": "marliers-julie",
+   "note": "Published hobby lifespan estimates vary considerably. Adult frontosa compatibility depends on the size of the individual julie and available shelter."
+  },
+  {
+   "id": "mocquardi-lamprologus",
+   "note": "FishBase confirms current-loving, pair-bonding cave spawning. Captive water ranges, lifespan, tank minimum and specific tankmate recommendations remain largely extrapolated from L. congoensis."
+  }
+ ]
+}

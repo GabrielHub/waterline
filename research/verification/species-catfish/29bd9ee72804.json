@@ -1,0 +1,245 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "striped-raphael-catfish",
+  "spotted-raphael-catfish",
+  "chocolate-talking-catfish",
+  "marbled-talking-catfish",
+  "giant-talking-catfish",
+  "ripsaw-catfish",
+  "mouse-catfish",
+  "banjo-catfish",
+  "banded-banjo-catfish",
+  "pictus-catfish",
+  "ornate-pim",
+  "four-line-pim"
+ ],
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "striped-raphael-catfish",
+  "spotted-raphael-catfish",
+  "chocolate-talking-catfish",
+  "marbled-talking-catfish",
+  "giant-talking-catfish",
+  "ripsaw-catfish",
+  "mouse-catfish",
+  "banjo-catfish",
+  "banded-banjo-catfish",
+  "pictus-catfish",
+  "ornate-pim",
+  "four-line-pim"
+ ],
+ "corrections": [
+  {
+   "id": "striped-raphael-catfish",
+   "path": "origin",
+   "current": "\"Amazon, Orinoco, Tocantins and Parnaiba basins\"",
+   "proposed": "\"Parana and Paraguay basins\"",
+   "reason": "Current taxonomy restricts P. armatulus to the Parana system. Amazon and Orinoco specimens have been reassigned, and the Parnaiba fish is P. brachylecis.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/platydoras-armatulus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chocolate-talking-catfish",
+   "path": "origin",
+   "current": "\"Lower Amazon and coastal rivers of the Guianas\"",
+   "proposed": "\"Amazon basin and coastal rivers of the Guianas\"",
+   "reason": "The distribution extends upstream into Peru, Colombia and Bolivia.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/acanthodoras_cataphractus.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chocolate-talking-catfish",
+   "path": "sexing",
+   "current": "\"Females are rounder. In the wild pairs are reported to guard eggs laid in a pit.\"",
+   "proposed": "\"Females are rounder. In aquaria both parents have guarded eggs laid in a pit.\"",
+   "reason": "The documented observation of parents digging a pit and guarding eggs was made in captivity.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/acanthodoras_cataphractus.htm",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "marbled-talking-catfish",
+   "path": "origin",
+   "current": "\"Amazon, Orinoco and Essequibo basins, in quiet vegetated water\"",
+   "proposed": "\"Upper Amazon basin in Peru, in quiet vegetated water\"",
+   "reason": "FishBase and specialist accounts place A. nauticus in the upper Amazon. The wider distribution reflects historical identification problems.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/amblydoras_nauticus.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marbled-talking-catfish",
+   "path": "compatibility",
+   "current": "\"The best talking catfish for a modest community. Adult tetras, corydoras, dwarf cichlids and small plecos are all safe, but fry are not.\"",
+   "proposed": "\"The best talking catfish for a modest community. Medium-sized tetras, corydoras, dwarf cichlids and small plecos are suitable. Tiny fish and fry are at risk.\"",
+   "reason": "Some adult tetras are small enough to be eaten. Seriously Fish specifically warns about very small fish.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/amblydoras-nauticus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "giant-talking-catfish",
+   "path": "sexing",
+   "current": "\"Not known externally.\"",
+   "proposed": "\"Mature females tend to be larger and fuller-bodied. The genital papillae also differ.\"",
+   "reason": "External differences are documented, including body proportions and genital papillae.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/megalodoras-uranoscopus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ripsaw-catfish",
+   "path": "care",
+   "current": "\"It sifts substrate all day, so use deep, smooth sand and no gravel. The sharp row of side thorns tears skin and nets. Leave this species to public aquaria and heated indoor ponds.\"",
+   "proposed": "\"It sifts substrate for food, often at night, so use deep, smooth sand and no gravel. The sharp row of side thorns tears skin and nets. Leave this species to public aquaria and heated indoor ponds.\"",
+   "reason": "Activity varies with age and circumstances. Captive individuals may remain hidden throughout daylight hours.",
+   "sourceUrl": "https://animaldiversity.org/accounts/Oxydoras_niger/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mouse-catfish",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"fine-sand\",\"medication-sensitive\",\"high-oxygen\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"needs-cover\",\"fine-sand\",\"medication-sensitive\",\"high-oxygen\",\"slow-eater\",\"wild-caught\",\"nocturnal\"]",
+   "reason": "Fishkeeper and ScotCat describe primarily evening and nighttime activity, with daytime hiding.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/threespot-mouse-catfish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mouse-catfish",
+   "path": "sexing",
+   "current": "\"Not documented.\"",
+   "proposed": "\"Mature males may develop a long, thin extension to the dorsal fin spine.\"",
+   "reason": "The 2014 taxonomic redescription documents this difference in a mature male and an egg-bearing female. Its reliability across individuals remains uncertain.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/tenellus_trimaculatus.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "banded-banjo-catfish",
+   "path": "breeding",
+   "current": "\"advanced\"",
+   "proposed": "\"not-in-aquaria\"",
+   "reason": "Specialist sources report that imported females have carried eggs that subsequently hatched, but successful aquarium spawning has not been documented.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/platystacus-cotylephorus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "banded-banjo-catfish",
+   "path": "care",
+   "current": "\"Keep the water hard and slightly alkaline, and add a little marine salt if it looks slimy or stops eating. The female carries her eggs stuck to her belly on small stalks.\"",
+   "proposed": "\"Keep the water hard and slightly alkaline. Check water quality if it looks slimy or stops eating. Salt is optional. The female carries her eggs stuck to her belly on small stalks.\"",
+   "reason": "Excess mucus and appetite loss do not establish a need for salt. Poor water quality can cause these signs, and this species can live in freshwater.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/2017/1/17/dont-make-these-fishkeeping-mistakes",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "pictus-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"venomous\",\"high-oxygen\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"venomous\",\"high-oxygen\",\"jumper\"]",
+   "reason": "Pictus catfish can jump through gaps in aquarium covers, particularly when startled.",
+   "sourceUrl": "https://www.coralrealm.com/pictus-catfish-guide-habitat-history-and-care/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "ornate-pim",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"high-oxygen\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"high-oxygen\",\"wild-caught\",\"nocturnal\",\"jumper\",\"venomous\"]",
+   "reason": "Fishkeeper documents nighttime activity and jumping. Aquarium Glaser, ScotCat and Seriously Fish document painful toxin-bearing fin spines.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/10-catfishes/pimelodus-ornatus-2/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ornate-pim",
+   "path": "groupNote",
+   "current": "\"Tolerates others of its size in a very large tank. One is realistic for most homes.\"",
+   "proposed": "\"Can be kept singly, but prefers a group of its own kind in a very large tank. Lone fish often hide by day.\"",
+   "reason": "This is a naturally shoaling species. Several specialist accounts describe better activity and confidence in groups.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pimelodus-ornatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ornate-pim",
+   "path": "care",
+   "current": "\"It never stops cruising, so length matters more than height. Fit a lid and a heater guard, and feed every other day because it overeats.\"",
+   "proposed": "\"It needs plenty of swimming length and hides by day, especially when alone. Fit a tight lid and a heater guard. Feed adults every other day because they overeat.\"",
+   "reason": "These fish rest under cover, particularly when kept singly. The reduced feeding frequency is recommended for adults.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pimelodus-ornatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "four-line-pim",
+   "path": "origin",
+   "current": "\"Orinoco basin and rivers of Guyana and Suriname\"",
+   "proposed": "\"Amazon, Orinoco, upper Corantijn and Sipaliwini basins\"",
+   "reason": "FishBase and ScotCat include the Amazon basin in the species' native range.",
+   "sourceUrl": "https://www.fishbase.se/summary/Pimelodus-albofasciatus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "four-line-pim",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"venomous\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"venomous\",\"wild-caught\",\"nocturnal\"]",
+   "reason": "Species-specific husbandry accounts describe evening and nighttime activity and daytime sheltering.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/pimelodus-albofasciatus-vierstreifenpimelodus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "four-line-pim",
+   "path": "sources.0",
+   "current": "{\"title\":\"Fishkeeper (Maidenhead Aquatics): Four lined pimelodus\",\"url\":\"https://www.fishkeeper.co.uk/fish/freshwater/catfish/four-lined-pimelodus\"}",
+   "proposed": "{\"title\":\"ScotCat: Pimelodus albofasciatus\",\"url\":\"https://www.scotcat.com/pimelodidae/pimelodus_albofasciatus.htm\"}",
+   "reason": "The cited Fishkeeper page explicitly describes Pimelodus blochii, a different species with a larger reported adult size.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/four-lined-pimelodus",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "marbled-talking-catfish",
+   "note": "Specialist profiles report no documented captive spawning, but a more recent hobbyist report of egg collection leaves the breeding category uncertain."
+  },
+  {
+   "id": "mouse-catfish",
+   "note": "The five-fish recommendation is supported. I could not verify that solitary individuals specifically stop eating, the exact lifespan or the upper GH limit."
+  },
+  {
+   "id": "giant-talking-catfish",
+   "note": "Sources agree that groups are preferable but do not establish a mandatory minimum or a reliable captive lifespan range."
+  },
+  {
+   "id": "banded-banjo-catfish",
+   "note": "Reliable species-specific captive longevity data were insufficient to settle the proposed 5 to 10 years."
+  },
+  {
+   "id": "pictus-catfish",
+   "note": "Medication sensitivity is well supported, but tolerance of particular copper and formalin formulations varies. The blanket full-dose claim remains uncertain."
+  },
+  {
+   "id": "ornate-pim",
+   "note": "Reliable species-specific lifespan evidence was insufficient to confirm the 8 to 15 year range."
+  },
+  {
+   "id": "four-line-pim",
+   "note": "Both species use the four-line trade name. Sources disagree on adult grouping, and evidence for the exact lifespan and upper GH limit is limited."
+  }
+ ]
+}

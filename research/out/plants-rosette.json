@@ -1,0 +1,6097 @@
+[
+  {
+    "id": "amazon-sword",
+    "name": "Amazon Sword (Broadleaf)",
+    "scientific": "Echinodorus grisebachii 'Bleherae'",
+    "aliases": [
+      "Echinodorus bleheri",
+      "Echinodorus bleherae",
+      "Echinodorus paniculatus (trade name)",
+      "Broadleaf Amazon sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      30,
+      60
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Flower stalks carry plantlets. Hold the stalk under water, then cut the young plants off and replant them once they have roots.",
+    "care": "Give it the back or centre of a large tank and at least 10 cm of substrate. It feeds heavily through its roots, so push root tabs in near the crown every few months.",
+    "problems": "Pale new leaves usually mean it is short of iron. It is often sold small and then shades out a tank under about 50 cm tall. Established plants cope with many cichlids, but goldfish and heavy diggers can shred or uproot them.",
+    "priceUsd": [
+      6,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus grisebachii 'Bleherae' - Broadleaved Amazon Swordplant - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-grisebachii-bleherae"
+      },
+      {
+        "title": "Echinodorus grisebachii 'Bleherae' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-grisebachii-Bleherae"
+      },
+      {
+        "title": "Echinodorus grisebachii - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Echinodorus_grisebachii"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "amazon-sword-narrow",
+    "name": "Narrow-Leaf Amazon Sword",
+    "scientific": "Echinodorus grisebachii 'Amazonicus'",
+    "aliases": [
+      "Echinodorus amazonicus",
+      "Echinodorus brevipedicellatus (old trade name)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      30,
+      45
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Plantlets form along flower stalks that trail under the surface. Separate them when each has several leaves and roots.",
+    "care": "Treat it like the broadleaf Amazon sword: deep, nutrient-rich substrate and room to spread. A healthy plant adds one or two leaves a week, so feed it steadily.",
+    "problems": "Most plants sold under this name are shorter, broader forms of the same species that stop near 40 cm. Yellowing young leaves point to low iron, and digging fish loosen it.",
+    "priceUsd": [
+      7,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus grisebachii 'Amazonicus' - Amazon Sword - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-grisebachii-amazonicus"
+      },
+      {
+        "title": "Echinodorus grisebachii 'Amazonicus' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-grisebachii-Amazonicus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "black-amazon-sword",
+    "name": "Black Amazon Sword",
+    "scientific": "Echinodorus grisebachii 'Parviflorus'",
+    "aliases": [
+      "Echinodorus parviflorus",
+      "Echinodorus peruensis"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      20,
+      35
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Remove rooted plantlets from the flower stalk, or divide a large rhizome.",
+    "care": "This is the better Amazon sword for a medium tank because it usually stays near 30 cm. Moderate light is enough if the substrate holds nutrients.",
+    "problems": "The dark veins on young leaves fade as they age, which is normal. Holes and yellow patches in older leaves suggest it needs feeding at the roots.",
+    "priceUsd": [
+      7,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus grisebachii 'Parviflorus' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-grisebachii-parviflorus"
+      },
+      {
+        "title": "Echinodorus grisebachii 'Parviflorus' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-grisebachii-Parviflorus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "echinodorus-tropica",
+    "name": "Echinodorus 'Tropica'",
+    "scientific": "Echinodorus grisebachii 'Tropica'",
+    "aliases": [
+      "Echinodorus parviflorus 'Tropica'",
+      "Dwarf Amazon sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      90
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      5,
+      15
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Divide the rhizome. Plantlets on flower stalks are uncommon under water.",
+    "care": "One of the few true swords for the front of a small tank. Use an iron-rich substrate and give it open light, since taller neighbours soon shade its low rosette.",
+    "problems": "It grows far more slowly than other Amazon swords, so algae can settle on old leaves. Trim those off and avoid moving the plant.",
+    "priceUsd": [
+      7,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus grisebachii 'Tropica' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-grisebachii-tropica"
+      },
+      {
+        "title": "Echinodorus grisebachii 'Tropica' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-grisebachii-Tropica"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "radican-sword",
+    "name": "Radican Sword",
+    "scientific": "Echinodorus cordifolius",
+    "aliases": [
+      "Creeping burhead",
+      "Spade-leaf sword",
+      "Aquarius cordifolius",
+      "Echinodorus radicans",
+      "Echinodorus cordifolius 'Fluitans'"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      30,
+      45
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      16
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "The arching flower stalk sinks and roots plantlets along its length. Cut them free when rooted.",
+    "care": "Best in a tall or open-topped tank. Look for the 'Fluitans' form if you want it to stay under water, because it is slower to grow out of the tank.",
+    "problems": "Under strong light and long days most forms send leaves above the surface and drop the underwater ones. Cut long-stalked leaves early and keep the light period moderate.",
+    "priceUsd": [
+      7,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus cordifolius - Creeping burhead - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-cordifolius"
+      },
+      {
+        "title": "Echinodorus cordifolius 'Fluitans' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-cordifolius-Fluitans"
+      },
+      {
+        "title": "Aquarius cordifolius - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aquarius_cordifolius"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "marble-queen-sword",
+    "name": "Marble Queen Sword",
+    "scientific": "Echinodorus cordifolius 'Tropica Marble Queen'",
+    "aliases": [
+      "Echinodorus 'Marble Queen'",
+      "Variegated radican sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      25,
+      50
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "propagation": "Plantlets on the flower stalk keep the marbled pattern. Rhizome pieces also regrow.",
+    "care": "Grow it as a single feature plant in a tall tank with good light and root feeding. Keep it away from water lilies.",
+    "problems": "The marbling fades on leaves grown under water and big plants soon push leaves out of the tank. The cultivar is reported to carry a virus that can slow water lilies and other floating-leaved plants nearby.",
+    "priceUsd": [
+      8,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus cordifolius 'Tropica Marble Queen' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-cordifolius-tropica-marble-queen"
+      },
+      {
+        "title": "Echinodorus cordifolius 'Tropica Marble Queen' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-cordifolius-Tropica-Marble-Queen"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "palifolius-sword",
+    "name": "Echinodorus Palifolius",
+    "scientific": "Echinodorus palifolius",
+    "aliases": [
+      "Echinodorus palaefolius",
+      "Echinodorus rigidifolius (trade name)",
+      "Echinodorus argentinensis (trade name)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      50
+    ],
+    "widthCm": [
+      25,
+      40
+    ],
+    "tempC": [
+      22,
+      29
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Plantlets form on overhanging flower stalks. Side shoots on the rhizome also grow into new plants once cut.",
+    "care": "A fast, forgiving sword for large or open-topped tanks that handles warm water well. Rich substrate keeps it growing.",
+    "problems": "Strong plants grow out of the water and lose their underwater leaves. Remove the longest stalks and trim the roots now and then to hold it back.",
+    "priceUsd": [
+      7,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus palifolius - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-palifolius"
+      },
+      {
+        "title": "Echinodorus palifolius - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-palifolius"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "uruguay-sword",
+    "name": "Uruguay Sword",
+    "scientific": "Echinodorus uruguayensis",
+    "aliases": [
+      "Aquarius uruguayensis",
+      "Echinodorus horemanii",
+      "Echinodorus africanus",
+      "Echinodorus osiris (in part)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      70
+    ],
+    "widthCm": [
+      20,
+      50
+    ],
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut side shoots from the creeping rhizome, or take plantlets from the flower stalk.",
+    "care": "Suits unheated or cooler tanks better than most swords and stays fully under water. Feed the roots well and allow plenty of width.",
+    "problems": "It grows best at about 18 to 24 °C and loses vigour in hot tanks. Red and near-black forms turn dull green when iron is short, and large forms outgrow average aquariums.",
+    "priceUsd": [
+      7,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus uruguayensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-uruguayensis"
+      },
+      {
+        "title": "Echinodorus uruguayensis 'africanus' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-uruguayensis-africanus"
+      },
+      {
+        "title": "Aquarius uruguayensis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aquarius_uruguayensis"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ruffled-sword",
+    "name": "Ruffled Sword",
+    "scientific": "Echinodorus major",
+    "aliases": [
+      "Echinodorus martii (trade name)",
+      "Echinodorus leopoldina (trade name)",
+      "Echinodorus maior"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      35,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      30,
+      50
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Keep the flower stalk submerged and plantlets develop along it. Shoots on the rhizome can also be split off.",
+    "care": "Its wavy, see-through leaves never leave the water, so it works in covered tanks. Dose iron and trace elements regularly and feed the roots.",
+    "problems": "It gets too big for most medium tanks. Lifting it, trimming the roots and removing old leaves slows it for a while.",
+    "priceUsd": [
+      7,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus major - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-major"
+      },
+      {
+        "title": "Echinodorus major - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-major"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "ozelot-sword",
+    "name": "Ozelot Sword",
+    "scientific": "Echinodorus 'Ozelot'",
+    "aliases": [
+      "Red ozelot sword",
+      "Ocelot sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Divide the rhizome. Flower stalks with plantlets are rare on submerged plants.",
+    "care": "A forgiving spotted sword for beginners. Good light and root tabs bring out the red-brown base colour, but the spots remain in lower light.",
+    "problems": "Leaves shift from red-brown to olive green as they age, which is not a fault. Emersed-grown leaves from the shop die back while underwater leaves replace them.",
+    "priceUsd": [
+      7,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Ozelot' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-ozelot"
+      },
+      {
+        "title": "Echinodorus 'Ozelot' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Ozelot"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "ozelot-green-sword",
+    "name": "Green Ozelot Sword",
+    "scientific": "Echinodorus 'Ozelot Green'",
+    "aliases": [
+      "Echinodorus 'Ozelot Grün'"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      25,
+      40
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "propagation": "Split the rhizome of a large plant with a sharp blade. Each piece needs leaves and roots.",
+    "care": "Plant it with space around it in a tank at least 50 cm tall. It accepts a wide range of water and does well with nutrients in the substrate.",
+    "problems": "It fills a 50 cm tall tank to the top. Remove the outer leaves at the base when they shade smaller plants.",
+    "priceUsd": [
+      7,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Ozelot Grün' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-ozelot-grun"
+      },
+      {
+        "title": "Echinodorus 'Ozelot Green' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Ozelot-Green"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "rose-sword",
+    "name": "Rose Sword",
+    "scientific": "Echinodorus 'Rosé'",
+    "aliases": [
+      "Echinodorus 'Rose'",
+      "Pink sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      25,
+      40
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Take plantlets from flower stalks or divide the rhizome.",
+    "care": "One of the easier coloured swords. New leaves open pink and turn green with age, so steady iron and root feeding keep the colour coming.",
+    "problems": "Weak colour in new leaves points to low light or low iron. Expect the first leaves to die back if the plant was grown out of water.",
+    "priceUsd": [
+      7,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Rosé' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-rose"
+      },
+      {
+        "title": "Echinodorus 'Rosé' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Rose"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "red-diamond-sword",
+    "name": "Red Diamond Sword",
+    "scientific": "Echinodorus 'Red Diamond'",
+    "aliases": [],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      30
+    ],
+    "widthCm": [
+      20,
+      30
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Divide the rhizome once the plant has formed more than one crown.",
+    "care": "Compact enough to be the single red focus of a smaller tank. Good light, rich substrate and added CO2 give the deepest colour.",
+    "problems": "In dim or poorly fed tanks new leaves come out brown-green and small. Protect it from fish that dig.",
+    "priceUsd": [
+      9,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Red Diamond' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-red-diamond"
+      },
+      {
+        "title": "Echinodorus 'Red Diamond' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Red-Diamond"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "red-rubin-sword",
+    "name": "Red Rubin Sword",
+    "scientific": "Echinodorus 'Rubin'",
+    "aliases": [
+      "Red rubin",
+      "Ruby sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      25,
+      45
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Plantlets on flower stalks, or division of the rhizome.",
+    "care": "Give it the back of a large tank and heavy root feeding. It grows in soft or hard water and does not depend on added CO2.",
+    "problems": "A well-fed plant can approach 1 m, so it is a poor choice for tanks under about 200 litres. Only young leaves are bright red and older ones turn dark olive.",
+    "priceUsd": [
+      7,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Rubin' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-rubin"
+      },
+      {
+        "title": "Echinodorus 'Rubin' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Rubin"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "reni-sword",
+    "name": "Reni Sword",
+    "scientific": "Echinodorus 'Reni'",
+    "aliases": [],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Divide the rhizome or detach plantlets from a flower stalk.",
+    "care": "Starts small enough for the front third of a tank and keeps dark red-brown leaves. Bright light and root feeding matter more than CO2.",
+    "problems": "After months at around 10 to 15 cm it can suddenly stretch to 35 cm or more. Leave space behind it or plan to move it.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Reni' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-reni"
+      },
+      {
+        "title": "Echinodorus 'Reni' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Reni"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "red-flame-sword",
+    "name": "Red Flame Sword",
+    "scientific": "Echinodorus 'Red Flame'",
+    "aliases": [
+      "Red flame ozelot"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      35
+    ],
+    "widthCm": [
+      20,
+      35
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Split the rhizome, or replant rooted plantlets from the flower stalk.",
+    "care": "A dense, red-spotted sword that stays near 30 cm, so it also fits the back of smaller tanks. Water chemistry matters little if roots are fed.",
+    "problems": "The leafy crown traps debris and shades its own lower leaves. Remove old outer leaves at the base to keep water moving through it.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Red Flame' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-red-flame"
+      },
+      {
+        "title": "Echinodorus 'Red Flame' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Red-Flame"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "red-devil-sword",
+    "name": "Red Devil Sword",
+    "scientific": "Echinodorus 'Red Devil'",
+    "aliases": [],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      25
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Rhizome division is the reliable method. Plantlets appear on flower stalks now and then.",
+    "care": "Pick this one for a small tank that needs a red sword, since it holds at about 20 cm. Medium to strong light and root tabs keep new growth red.",
+    "problems": "Shop plants usually carry green, long-stalked leaves grown in air. The narrow red leaves only appear after some weeks under water.",
+    "priceUsd": [
+      8,
+      17
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Red Devil' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-red-devil"
+      },
+      {
+        "title": "Echinodorus 'Red Devil' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Red-Devil"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "double-red-osiris-sword",
+    "name": "Double Red Osiris Sword",
+    "scientific": "Echinodorus x barthii",
+    "aliases": [
+      "Echinodorus osiris 'Double Red'",
+      "Echinodorus barthii"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      19,
+      27
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Plantlets on flower stalks, or cut the rhizome into rooted sections.",
+    "care": "A spreading red sword that prefers moderate rather than hot water. Leave open space around it and feed the roots.",
+    "problems": "Only the newest leaves are deep red. If they open green, raise the light a little and check iron.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus × barthii - Double Red Osiris - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-barthii"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "mini-radican-sword",
+    "name": "Schlueter's Sword",
+    "scientific": "Echinodorus x schlueteri",
+    "aliases": [
+      "Echinodorus cordifolius 'Mini'",
+      "Echinodorus schlueteri",
+      "Mini radican sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      25
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Side shoots on the rhizome and plantlets on the low flower stalk both root easily.",
+    "care": "A small, light green sword with rounded leaves for tanks where a normal radican would take over. Easy in average water with a nutrient-rich substrate.",
+    "problems": "Leaves grown in air are taller, up to about 30 cm, so new plants shrink as they adapt. Oddly twisted roots are normal for this plant.",
+    "priceUsd": [
+      8,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus × schlueteri - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-schlueteri"
+      },
+      {
+        "title": "Echinodorus schlueteri - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-schlueteri"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "kleiner-baer-sword",
+    "name": "Kleiner Bär Sword",
+    "scientific": "Echinodorus 'Kleiner Bär'",
+    "aliases": [
+      "Echinodorus 'Kleiner Baer'",
+      "Echinodorus 'Dschungelstar Nr. 2'",
+      "Little bear sword"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      30
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Divide the rhizome or replant plantlets from the flower stalk.",
+    "care": "A mid-sized red-brown sword that keeps to about 30 cm. Flowgrow lists it among plants that stand up to cichlids once rooted.",
+    "problems": "Hard to find in North America. As with other red swords, colour fades when light or iron is low.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus Dschungelstar Nr. 2 'Kleiner Bär' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-dschungelstar-nr-2-kleiner-bar"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "aflame-sword",
+    "name": "Aflame Sword",
+    "scientific": "Echinodorus 'Aflame'",
+    "aliases": [],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "high",
+    "par": [
+      60,
+      120
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "propagation": "Rhizome division, or plantlets from the flower stalk.",
+    "care": "The darkest of the common red swords, close to purple-black. It needs strong light to hold that colour, and CO2 speeds it up.",
+    "problems": "The plant looks tall and green in the shop because it was grown in air. Under water it often settles near 20 cm, and shaded leaves lose their colour.",
+    "priceUsd": [
+      10,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Echinodorus 'Aflame' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/echinodorus-aflame"
+      },
+      {
+        "title": "Echinodorus 'Aflame' - Aquasabi",
+        "url": "https://www.aquasabi.com/Echinodorus-Aflame"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "chain-sword-broadleaf",
+    "name": "Broadleaf Chain Sword",
+    "scientific": "Helanthium bolivianum 'Latifolius'",
+    "aliases": [
+      "Echinodorus latifolius",
+      "Echinodorus bolivianus",
+      "Echinodorus magdalenensis (trade name)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners produce new plants without help. Cut and move the extras.",
+    "care": "Plant small groups a few centimetres apart and let runners fill the gaps. It does well without CO2 if light is moderate and iron is dosed.",
+    "problems": "Runners wander into neighbouring plants, so thin it every few weeks. Pale new leaves are the usual sign of low iron.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Helanthium bolivianum 'latifolius' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/helanthium-bolivianum-latifolius"
+      },
+      {
+        "title": "Helanthium bolivianum 'Latifolius' - Aquasabi",
+        "url": "https://www.aquasabi.com/Helanthium-bolivianum-Latifolius"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "chain-sword-quadricostatus",
+    "name": "Dwarf Chain Sword",
+    "scientific": "Helanthium bolivianum 'Quadricostatus'",
+    "aliases": [
+      "Echinodorus quadricostatus",
+      "Echinodorus xinguensis",
+      "Helanthium quadricostatum"
+    ],
+    "form": "carpet",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      90
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      5,
+      15
+    ],
+    "widthCm": [
+      6,
+      12
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Spreads by runners that root as they go.",
+    "care": "Makes a loose, bright green lawn faster than most carpeting plants. Good light keeps it short, and CO2 thickens it.",
+    "problems": "Several forms share this name, and some reach 20 cm. New leaves turn pale quickly when iron runs low.",
+    "priceUsd": [
+      6,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Helanthium bolivianum 'quadricostatus' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/helanthium-bolivianum-quadricostatus"
+      },
+      {
+        "title": "Helanthium bolivianum 'quadricostatus' - Aquasabi",
+        "url": "https://www.aquasabi.com/Helanthium-bolivianum-quadricostatus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "narrow-chain-sword",
+    "name": "Narrow-Leaf Chain Sword",
+    "scientific": "Helanthium bolivianum 'Angustifolius'",
+    "aliases": [
+      "Echinodorus angustifolius",
+      "Helanthium angustifolium"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners. Lift unwanted young plants before they root deeply.",
+    "care": "A soft-water alternative to narrow Vallisneria, with ribbon leaves only 3 to 4 mm wide. Best in tanks taller than 50 cm.",
+    "problems": "It spreads hard once settled and needs regular thinning. Yellow new growth clears up with an iron or trace fertiliser.",
+    "priceUsd": [
+      6,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Helanthium bolivianum 'Angustifolius' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/helanthium-bolivianum-angustifolius"
+      },
+      {
+        "title": "Helanthium bolivianum 'Angustifolius' - Aquasabi",
+        "url": "https://www.aquasabi.com/Helanthium-bolivianum-Angustifolius"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "vesuvius-sword",
+    "name": "Vesuvius Sword",
+    "scientific": "Helanthium bolivianum 'Vesuvius'",
+    "aliases": [
+      "Corkscrew sword",
+      "Echinodorus 'Vesuvius'",
+      "Echinodorus angustifolius 'Vesuvius'"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners. Replant the young plants in a finer substrate so they hold.",
+    "care": "Tightly twisted leaves make it look like corkscrew Vallisneria, but it prefers softer water. Use sand, fine gravel or aquasoil rather than coarse stones.",
+    "problems": "Thin roots pull out easily, so keep it away from digging fish. It can sulk without CO2 in hard, alkaline water.",
+    "priceUsd": [
+      7,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Helanthium bolivianum 'Vesuvius' - Corkscrew sword - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/helanthium-bolivianum-vesuvius"
+      },
+      {
+        "title": "Helanthium bolivianum 'Vesuvius' - Aquasabi",
+        "url": "https://www.aquasabi.com/Helanthium-bolivianum-Vesuvius"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-wendtii-green",
+    "name": "Cryptocoryne Wendtii Green",
+    "scientific": "Cryptocoryne wendtii 'Green'",
+    "aliases": [
+      "Green crypt",
+      "Wendt's water trumpet",
+      "Crypt wendtii"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "foreground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners give new plants. Cut them from the parent once they have several leaves and roots.",
+    "care": "Plant it once and leave it alone. It accepts low light, hard or soft water and no added CO2, and a root tab near the crown helps it spread.",
+    "problems": "Leaves can turn to mush after planting or a sudden change in light, water or dosing. Keep the roots in place and new leaves normally appear within a few weeks.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne wendtii 'grün' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-grun"
+      },
+      {
+        "title": "Cryptocoryne wendtii 'Green' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-wendtii-Green"
+      },
+      {
+        "title": "Cryptocoryne wendtii 'Green' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/cryptocoryne-wendtii-green-109"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cryptocoryne-wendtii-brown",
+    "name": "Cryptocoryne Wendtii Brown",
+    "scientific": "Cryptocoryne wendtii 'Brown'",
+    "aliases": [
+      "Brown crypt",
+      "Crypt wendtii brown"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "foreground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Separate rooted runner plants and replant them a few centimetres apart.",
+    "care": "Give it a rich substrate or root tabs and stable conditions. More light keeps it low and brown, while shade makes it taller and greener.",
+    "problems": "Crypt melt after a move is common and rarely fatal. Remove the dead leaves so they do not foul the water, and do not dig up the roots.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne wendtii 'braun' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-braun"
+      },
+      {
+        "title": "Cryptocoryne wendtii 'brown' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-wendtii-brown"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-wendtii-tropica",
+    "name": "Cryptocoryne Wendtii Tropica",
+    "scientific": "Cryptocoryne wendtii 'Tropica'",
+    "aliases": [
+      "Cryptocoryne wendtii 'Bronze'",
+      "Bronze crypt",
+      "Cryptocoryne bullosa (misapplied)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      20
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Divide runners from the parent plant, or split an old clump.",
+    "care": "Its dark, dimpled leaves lie almost flat when it has open space, so leave a gap around it. It suits small tanks and hard tap water.",
+    "problems": "Fast neighbours cover it easily because it stays low. Expect some melt after planting, then regrowth from the roots.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne wendtii 'Tropica' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-tropica"
+      },
+      {
+        "title": "Cryptocoryne wendtii 'Tropica' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-wendtii-Tropica"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-wendtii-mi-oya",
+    "name": "Cryptocoryne Wendtii Mi Oya",
+    "scientific": "Cryptocoryne wendtii 'Mi Oya'",
+    "aliases": [
+      "Mi Oya crypt"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      35
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      21,
+      30
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Runners appear regularly. Replant them once rooted.",
+    "care": "One of the taller wendtii forms and a good choice for warm tanks, since it comes from a warm river. A nutrient-rich substrate speeds it up.",
+    "problems": "It is less prone to melting than other wendtii forms, but a big change can still cost it some leaves. In strong light it spreads outward and needs more floor space.",
+    "priceUsd": [
+      7,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne wendtii 'Mi Oya' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-mi-oya"
+      },
+      {
+        "title": "Cryptocoryne wendtii 'Mi Oya' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-wendtii-Mi-Oya"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-wendtii-green-gecko",
+    "name": "Cryptocoryne Wendtii Green Gecko",
+    "scientific": "Cryptocoryne wendtii 'Green Gecko'",
+    "aliases": [
+      "Green Gecko crypt"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      5,
+      20
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "propagation": "Detach runner plants with their roots and replant them.",
+    "care": "Grow it like any wendtii: root feeding, modest light, little disturbance. Slightly brighter light sharpens the brown centre on the lime-green leaf.",
+    "problems": "In shade the leaf pattern becomes muddy and stalks lengthen. New plants often melt back before settling.",
+    "priceUsd": [
+      8,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne wendtii 'Green Gecko' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-green-gecko"
+      },
+      {
+        "title": "Cryptocoryne wendtii 'Green Gecko' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-wendtii-Green-Gecko"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-flamingo",
+    "name": "Cryptocoryne Flamingo",
+    "scientific": "Cryptocoryne wendtii 'Flamingo'",
+    "aliases": [
+      "Pink Panther crypt",
+      "Cryptocoryne sp. 'Flamingo'",
+      "Pink flamingo crypt"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      8,
+      20
+    ],
+    "widthCm": [
+      10,
+      15
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Runners form slowly. Wait until the young plants have several leaves before cutting them.",
+    "care": "Needs brighter light than other wendtii forms to turn pink. Rich substrate and steady CO2 help, because its pale leaves hold little chlorophyll.",
+    "problems": "In weak light it goes brown or flesh-coloured. Growth is slow enough that algae on the leaves is the main risk.",
+    "priceUsd": [
+      10,
+      22
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne wendtii 'Flamingo' - Flamingo water trumpet - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-wendtii-flamingo"
+      },
+      {
+        "title": "Cryptocoryne wendtii 'Flamingo' ('Pink Panther') - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-wendtii-Flamingo-Pink-Panther"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-beckettii",
+    "name": "Cryptocoryne Beckettii",
+    "scientific": "Cryptocoryne beckettii",
+    "aliases": [
+      "Beckett's water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "foreground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      25
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "New plants grow on runners and on the rhizome itself. Cut and replant either.",
+    "care": "A tough brown-green crypt for beginners that copes with hard water and low light. Feeding the roots makes a dense clump much sooner.",
+    "problems": "It may melt after a move. It has escaped into warm waterways in the southern United States, so put trimmings in the bin and never in a pond or stream.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne beckettii - Beckett's water trumpet - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-beckettii"
+      },
+      {
+        "title": "Cryptocoryne beckettii - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-beckettii"
+      },
+      {
+        "title": "Cryptocoryne beckettii - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cryptocoryne_beckettii"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cryptocoryne-petchii",
+    "name": "Cryptocoryne Petchii",
+    "scientific": "Cryptocoryne beckettii 'Petchii'",
+    "aliases": [
+      "Cryptocoryne petchii",
+      "Petch's water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      20
+    ],
+    "widthCm": [
+      10,
+      15
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Cut runner plants from the rhizome and replant.",
+    "care": "Narrow, wavy brown leaves and a compact size make it useful in smaller tanks. It manages in dim light but thickens up in moderate light.",
+    "problems": "Leaves may dissolve after big changes to water or light. Leave the rootstock where it is and trim only what has gone soft.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne beckettii 'Petchii' - Petch's water trumpet - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-beckettii-petchii"
+      },
+      {
+        "title": "Cryptocoryne beckettii 'Petchii' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-beckettii-Petchii"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-willisii",
+    "name": "Cryptocoryne Willisii",
+    "scientific": "Cryptocoryne x willisii 'Nevillii'",
+    "aliases": [
+      "Cryptocoryne nevillii (trade name)",
+      "Willis' water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      5,
+      20
+    ],
+    "widthCm": [
+      5,
+      12
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners slowly knit it into a low lawn. Lift and split thick patches.",
+    "care": "A good low-light substitute for a carpet. Plant small pieces 3 to 5 cm apart in rich substrate and allow several months.",
+    "problems": "Plants grown in air can be 25 cm tall in the shop and look quite different once adapted. It is easy to confuse with the smaller Cryptocoryne parva.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne × willisii 'nevillii' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-willisii-nevillii"
+      },
+      {
+        "title": "Cryptocoryne x willisii 'nevillii' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-x-willisii-nevillii"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-lucens",
+    "name": "Cryptocoryne Lucens",
+    "scientific": "Cryptocoryne x willisii 'Lucens'",
+    "aliases": [
+      "Cryptocoryne lucens"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      20
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Divide runners and side shoots from the clump.",
+    "care": "Narrow, plain green leaves make tidy bushes between foreground and midground. Treat it like wendtii, with root feeding and modest light.",
+    "problems": "Old clumps push their rhizomes upward out of the substrate. Cut them back hard and replant the tops.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne × willisii 'lucens' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-willisii-lucens"
+      },
+      {
+        "title": "Cryptocoryne x willisii 'lucens' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-x-willisii-lucens"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-lutea",
+    "name": "Cryptocoryne Lutea",
+    "scientific": "Cryptocoryne walkeri 'Lutea'",
+    "aliases": [
+      "Cryptocoryne lutea",
+      "Cryptocoryne walkeri",
+      "Yellow water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "foreground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      20
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant runner plants once they have their own roots.",
+    "care": "A neat, upright crypt that takes hard water and shade. CO2 is optional, but root nutrients make a clear difference.",
+    "problems": "Shops sell several similar plants as lutea, and some have brown or striped leaves. As with other crypts, stable conditions prevent most melting.",
+    "priceUsd": [
+      6,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne walkeri 'lutea' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-walkeri-lutea"
+      },
+      {
+        "title": "Cryptocoryne walkeri - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-walkeri"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-undulata",
+    "name": "Cryptocoryne Undulata",
+    "scientific": "Cryptocoryne undulata",
+    "aliases": [
+      "Cryptocoryne undulatus (trade spelling)",
+      "Cryptocoryne undulata 'Broad Leaves'",
+      "Cryptocoryne axelrodii",
+      "Wavy water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "foreground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      25
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Runners are frequent in rich substrate. Cut them free and space them out.",
+    "care": "Bright light and a rich substrate keep it short, brown and quick to spread. In dim tanks it still grows, only taller and slower.",
+    "problems": "Crowded plants shade each other, so leave a few centimetres between them. Expect melt when it is moved.",
+    "priceUsd": [
+      6,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne undulata - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-undulata"
+      },
+      {
+        "title": "Cryptocoryne undulata 'Broad Leaves' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-undulata-Broad-Leaves"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-balansae",
+    "name": "Cryptocoryne Balansae",
+    "scientific": "Cryptocoryne crispatula var. balansae",
+    "aliases": [
+      "Cryptocoryne balansae",
+      "Cryptocoryne crispatula 'Balansae'",
+      "Crinkled crypt"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      25,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6.2,
+      8.2
+    ],
+    "gh": [
+      4,
+      22
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Underground runners surface some distance away. Cut and move them when rooted.",
+    "care": "A tall ribbon-leaved crypt from limestone streams, so hard water suits it. Medium light brings out the crinkled leaf texture.",
+    "problems": "Long leaves lie along the surface in shallow tanks and shade everything below. It can sit still for weeks after planting before it grows.",
+    "priceUsd": [
+      8,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne crispatula var. balansae - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-crispatula-var-balansae"
+      },
+      {
+        "title": "Cryptocoryne crispatula var. balansae - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-crispatula-var-balansae"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-retrospiralis",
+    "name": "Cryptocoryne Retrospiralis (trade)",
+    "scientific": "Cryptocoryne crispatula var. flaccidifolia",
+    "aliases": [
+      "Cryptocoryne retrospiralis (trade name)",
+      "Cryptocoryne tonkinensis (trade name)",
+      "Cryptocoryne crispatula"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      25,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6.2,
+      8.2
+    ],
+    "gh": [
+      4,
+      22
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Spreads by runners into a loose thicket. Thin it by lifting whole young plants.",
+    "care": "Leaves only 5 to 12 mm wide give a softer backdrop than balansae. It likes moderate to bright light and copes with hard water.",
+    "problems": "Most plants sold as retrospiralis or tonkinensis are this variety. Shade makes it sparse and leggy.",
+    "priceUsd": [
+      8,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne crispatula var. flaccidifolia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-crispatula-var-flaccidifolia"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-spiralis",
+    "name": "Cryptocoryne Spiralis",
+    "scientific": "Cryptocoryne spiralis",
+    "aliases": [
+      "Spiral water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      25,
+      75
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      30
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Produces many runners. Side plants at the base need a careful cut because the roots are strong.",
+    "care": "The form sold today is easy without added CO2 in all but very hard water. Allow it as much width as height.",
+    "problems": "Its strong roots make it hard to move once settled, so choose the spot first. Named for its twisted flower, not its leaves, which are flat.",
+    "priceUsd": [
+      7,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne spiralis var. spiralis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-spiralis"
+      },
+      {
+        "title": "Cryptocoryne spiralis - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-spiralis"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-usteriana",
+    "name": "Cryptocoryne Usteriana",
+    "scientific": "Cryptocoryne usteriana",
+    "aliases": [
+      "Cryptocoryne usteriana 'Green'",
+      "Cryptocoryne usteriana 'Red'"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      70
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      6,
+      21
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Cut rooted runner plants from the parent, or divide the rhizome.",
+    "care": "One of the few rooted plants recommended for hard-water African cichlid tanks. Provide a deep, rich substrate and a tank at least 50 cm tall.",
+    "problems": "Slow to settle and too large for small tanks. It is threatened in the wild in the Philippines, so buy nursery-grown stock.",
+    "priceUsd": [
+      9,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne usteriana - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-usteriana"
+      },
+      {
+        "title": "Cryptocoryne usteriana - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-usteriana"
+      },
+      {
+        "title": "Cryptocoryne usteriana - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cryptocoryne_usteriana"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cryptocoryne-aponogetifolia",
+    "name": "Cryptocoryne Aponogetifolia",
+    "scientific": "Cryptocoryne aponogetifolia",
+    "aliases": [
+      "Cryptocoryne usteriana (misapplied)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      40,
+      100
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      6,
+      21
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Once established it sends out strong runners that can be cut and moved.",
+    "care": "The giant of the group, with long hammered leaves that trail in the current. It suits big, hard-water cichlid tanks because fish leave the leaves alone.",
+    "problems": "It needs some months to establish before it grows well. Leaves can pass one metre, so it swamps ordinary tanks.",
+    "priceUsd": [
+      10,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne aponogetifolia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-aponogetifolia"
+      },
+      {
+        "title": "Cryptocoryne aponogetifolia - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cryptocoryne_aponogetifolia"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-affinis",
+    "name": "Cryptocoryne Affinis",
+    "scientific": "Cryptocoryne affinis",
+    "aliases": [
+      "Cryptocoryne haerteliana",
+      "Haertel's water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "foreground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      50
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6.2,
+      7.8
+    ],
+    "gh": [
+      3,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners root nearby and can be lifted once they carry several leaves.",
+    "care": "An old favourite with dark, silky leaves and often wine-red undersides. It thrives in low light, and spacing plants out keeps them near 10 cm.",
+    "problems": "Dense groups in shade can reach 40 cm. The true plant is scarce, and wendtii is sometimes sold under this name.",
+    "priceUsd": [
+      8,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne affinis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-affinis"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-pontederiifolia",
+    "name": "Cryptocoryne Pontederiifolia",
+    "scientific": "Cryptocoryne pontederiifolia",
+    "aliases": [
+      "Cryptocoryne pontederifolia"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      35
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners form a small group over time. Cut and replant young plants.",
+    "care": "Broad, heart-shaped leaves give an Anubias look in a rooted plant. More light and CO2 keep it bushy, while low light makes tall stalks.",
+    "problems": "Allow several weeks before it starts to grow. It melts less readily than most crypts.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne pontederiifolia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-pontederiifolia"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-albida",
+    "name": "Cryptocoryne Albida",
+    "scientific": "Cryptocoryne albida",
+    "aliases": [
+      "Cryptocoryne costata",
+      "Cryptocoryne albida 'Brown'",
+      "White water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      75
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      20
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Divide runners from the parent plant.",
+    "care": "Thin, spiky leaves in green or red-brown give contrast near the front. Good light brings out the dark striping on the brown form.",
+    "problems": "Growth is slow, so keep faster plants from closing over it. It can lose leaves after a move.",
+    "priceUsd": [
+      8,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne albida - White water trumpet - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-albida"
+      },
+      {
+        "title": "Cryptocoryne albida 'Brown' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-albida-Brown"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-cordata",
+    "name": "Cryptocoryne Cordata",
+    "scientific": "Cryptocoryne cordata var. siamensis",
+    "aliases": [
+      "Cryptocoryne blassii",
+      "Cryptocoryne siamensis",
+      "Cryptocoryne cordata 'Rosanervig'"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      50
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      25
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.2
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Runners and side shoots. Move them only when well rooted.",
+    "care": "Rounded olive leaves with red undersides for shaded spots. This variety comes from chalky streams, so moderate hardness is fine.",
+    "problems": "Expect it to sit near 10 cm for months before it gains height. Other varieties of the species need softer, more acidic water, so check the label.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne cordata var. siamensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-cordata-var-siamensis"
+      },
+      {
+        "title": "Cryptocoryne cordata var. siamensis - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-cordata-var-siamensis"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-ciliata",
+    "name": "Cryptocoryne Ciliata",
+    "scientific": "Cryptocoryne ciliata",
+    "aliases": [
+      "Fringed water trumpet"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      25,
+      60
+    ],
+    "widthCm": [
+      20,
+      35
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      4,
+      22
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "One variety makes long runners. The other grows short side shoots that snap off and root.",
+    "care": "A stiff, upright marsh plant from tidal river mouths that suits tall or open tanks and tolerates slightly brackish water. Feed the roots.",
+    "problems": "It is a bog plant first and grows slowly when fully submerged. In air it can reach 90 cm.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne ciliata - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-ciliata"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cryptocoryne-hudoroi",
+    "name": "Cryptocoryne Hudoroi",
+    "scientific": "Cryptocoryne hudoroi",
+    "aliases": [],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      23,
+      29
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut rooted runners from the parent.",
+    "care": "Deeply dimpled leaves like a smaller aponogetifolia. It comes from limestone rivers in Borneo, so it does not need soft water.",
+    "problems": "Rarely stocked, so the supply is mostly other hobbyists. Give it time to settle and avoid moving it.",
+    "priceUsd": [
+      10,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne hudoroi - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-hudoroi"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "cryptocoryne-nurii",
+    "name": "Cryptocoryne Nurii Raubensis",
+    "scientific": "Cryptocoryne nurii var. raubensis",
+    "aliases": [
+      "Cryptocoryne nurii (trade name)",
+      "Raub nurii",
+      "Cryptocoryne nurii 'Rosen Maiden'"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      60
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      5,
+      20
+    ],
+    "widthCm": [
+      20,
+      30
+    ],
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "propagation": "Underground runners. Separate them once they have their own roots.",
+    "care": "A flat rosette with dark cross-bands and pale veins. It is much easier than the true blackwater form because it grows over limestone in the wild.",
+    "problems": "The plain species name often hides which variety you are buying. The original form needs very soft, acidic water and often fails in tap water.",
+    "priceUsd": [
+      12,
+      30
+    ],
+    "sources": [
+      {
+        "title": "Cryptocoryne nurii var. raubensis 'Rosen Maiden' - Aquasabi",
+        "url": "https://www.aquasabi.com/Cryptocoryne-nurii-var-raubensis-Rosen-Maiden"
+      },
+      {
+        "title": "Cryptocoryne melt and recovery - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/cryptocoryne"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "lagenandra-meeboldii-red",
+    "name": "Lagenandra Meeboldii Red",
+    "scientific": "Lagenandra meeboldii 'Red'",
+    "aliases": [
+      "Lagenandra meeboldii 'Pink' (similar trade form)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      75
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Cut the creeping rhizome into rooted pieces a few centimetres long. It makes no runners.",
+    "care": "Looks like a broad, coppery crypt and feeds through its roots. Rich substrate matters most, and CO2 helps a slow plant along.",
+    "problems": "It stays near 10 cm for months before gaining height. The taller 'Pink' form can reach 45 cm, so confirm which one you have.",
+    "priceUsd": [
+      8,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Lagenandra meeboldii 'Rot' ('Red') - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/lagenandra-meeboldii-rot-red"
+      },
+      {
+        "title": "Lagenandra meeboldii 'Pink' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/lagenandra-meeboldii-pink"
+      },
+      {
+        "title": "Lagenandra meeboldii 'Red' - Aquasabi",
+        "url": "https://www.aquasabi.com/Lagenandra-meeboldii-Red"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "vallisneria-spiralis",
+    "name": "Straight Vallisneria",
+    "scientific": "Vallisneria spiralis",
+    "aliases": [
+      "Italian vallisneria",
+      "Italian val",
+      "Tape grass",
+      "Eelgrass",
+      "Straight val"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      6.5,
+      8.5
+    ],
+    "gh": [
+      4,
+      25
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners. A single plant can line the back wall within months, and you can cut and move the young ones.",
+    "care": "A classic for hard, alkaline tap water that needs no added CO2. Plant with the white crown just above the substrate and wait for runners.",
+    "problems": "Often sheds its leaves in the first weeks. Strong doses of liquid carbon can melt the leaves, though the roots survive. Goldfish and other grazers may eat it, so let it establish first.",
+    "priceUsd": [
+      5,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Vallisneria spiralis - Tape grass - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/vallisneria-spiralis"
+      },
+      {
+        "title": "Vallisneria spiralis - Aquasabi",
+        "url": "https://www.aquasabi.com/Vallisneria-spiralis"
+      },
+      {
+        "title": "Vallisneria spiralis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vallisneria_spiralis"
+      },
+      {
+        "title": "Tapegrass, Eelgrass, or Wild Celery (Vallisneria americana) - UF/IFAS Extension",
+        "url": "https://ask.ifas.ufl.edu/publication/AG437/pdf"
+      },
+      {
+        "title": "Flourish Excel product notes - Seachem",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "Vallisneria care - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/vallisneria"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "vallisneria-corkscrew",
+    "name": "Corkscrew Vallisneria",
+    "scientific": "Vallisneria spiralis 'Tortifolia'",
+    "aliases": [
+      "Vallisneria tortifolia",
+      "Vallisneria torta",
+      "Contortion vallisneria",
+      "Corkscrew val"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      10,
+      15
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      4,
+      25
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners. Thin the patch by pulling whole young plants.",
+    "care": "Fine sand and medium-hard to hard water suit it. Its twisted leaves stay shorter than straight Vallisneria, so it works in tanks around 40 cm tall.",
+    "problems": "Slightly fussier than the straight form and more likely to melt in soft water. Avoid overdosing liquid carbon products.",
+    "priceUsd": [
+      5,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Vallisneria spiralis 'Tortifolia' - Corkscrew vallisneria - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/vallisneria-spiralis-tortifolia"
+      },
+      {
+        "title": "Vallisneria spiralis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vallisneria_spiralis"
+      },
+      {
+        "title": "Flourish Excel product notes - Seachem",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "vallisneria-giant",
+    "name": "Jungle Vallisneria",
+    "scientific": "Vallisneria australis",
+    "aliases": [
+      "Giant vallisneria",
+      "Vallisneria gigantea (trade name)",
+      "Vallisneria americana 'Gigantea'",
+      "Jungle val"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      100
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      50,
+      150
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      16,
+      28
+    ],
+    "ph": [
+      6.5,
+      8.5
+    ],
+    "gh": [
+      4,
+      25
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Vigorous runners. Expect to remove young plants every month once settled.",
+    "care": "Only for large tanks. It is among the better rooted plants for big cichlids and cool-water goldfish because of its size and fast regrowth.",
+    "problems": "Leaves trail across the surface and cut the light to everything beneath. Keen plant eaters still graze it, and heavy liquid carbon doses can melt it.",
+    "priceUsd": [
+      6,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Vallisneria australis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/vallisneria-australis"
+      },
+      {
+        "title": "Vallisneria australis - Aquasabi",
+        "url": "https://www.aquasabi.com/Vallisneria-australis"
+      },
+      {
+        "title": "Tapegrass, Eelgrass, or Wild Celery (Vallisneria americana) - UF/IFAS Extension",
+        "url": "https://ask.ifas.ufl.edu/publication/AG437/pdf"
+      },
+      {
+        "title": "Flourish Excel product notes - Seachem",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "Vallisneria care - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/vallisneria"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "vallisneria-nana",
+    "name": "Vallisneria Nana",
+    "scientific": "Vallisneria gracilis",
+    "aliases": [
+      "Vallisneria nana (trade name)",
+      "Narrow-leaf vallisneria",
+      "Dwarf vallisneria"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      21,
+      29
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      4,
+      25
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Chains of young plants form on runners and can be cut apart.",
+    "care": "Thread-like leaves make a fine curtain in planted layouts. It wants more light than other Vallisneria, and iron plus CO2 thickens it.",
+    "problems": "Despite the dwarf name it can reach 80 cm. Crowding or dim light makes it stretch further and shade its neighbours.",
+    "priceUsd": [
+      7,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Vallisneria gracilis - Narrow Leaf Eelgrass - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/vallisneria-nana"
+      },
+      {
+        "title": "Flourish Excel product notes - Seachem",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "vallisneria-tiger",
+    "name": "Tiger Vallisneria",
+    "scientific": "Vallisneria nana 'Tiger'",
+    "aliases": [
+      "Vallisneria spiralis 'Tiger'",
+      "Leopard vallisneria",
+      "Vallisneria 'Marmor'"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      3,
+      22
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "propagation": "Runners, produced freely.",
+    "care": "Dark brown bars on ribbon leaves add pattern to an easy backdrop. It grows in most light and water conditions.",
+    "problems": "Keepers report leaves up to 1 m that shade a tank quickly. The striping is weaker in low light.",
+    "priceUsd": [
+      7,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Vallisneria nana 'Tiger' - Aquasabi",
+        "url": "https://www.aquasabi.com/Vallisneria-nana-Tiger"
+      },
+      {
+        "title": "Vallisneria nana 'Tiger' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/vallisneria-nana-tiger"
+      },
+      {
+        "title": "Flourish Excel product notes - Seachem",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "vallisneria-asiatica",
+    "name": "Vallisneria Asiatica",
+    "scientific": "Vallisneria asiatica var. biwaensis",
+    "aliases": [
+      "Vallisneria americana var. biwaensis",
+      "Lake Biwa vallisneria",
+      "Vallisneria natans var. biwaensis"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      40
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6.5,
+      8
+    ],
+    "gh": [
+      4,
+      25
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners. Separate young plants with roots attached.",
+    "care": "A shorter, spiral-leaved Vallisneria that suits small tanks. Give it at least medium light and some nutrition in the substrate.",
+    "problems": "Trade plants under this name vary, and some have wider leaves than the true Lake Biwa form. Like its relatives it can melt after planting or heavy liquid carbon use.",
+    "priceUsd": [
+      6,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Vallisneria asiatica var. biwaensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/vallisneria-asiatica-var-biwaensis"
+      },
+      {
+        "title": "Vallisneria sp. 'asiatica' - Aquasabi",
+        "url": "https://www.aquasabi.com/Vallisneria-sp-asiatica"
+      },
+      {
+        "title": "Flourish Excel product notes - Seachem",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "sagittaria-platyphylla",
+    "name": "Broadleaf Sagittaria",
+    "scientific": "Sagittaria platyphylla",
+    "aliases": [
+      "Delta arrowhead",
+      "Broad-leaved arrowhead",
+      "Sagittaria graminea (trade name)"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      16,
+      25
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      3,
+      22
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Underground runners and corms.",
+    "care": "A sturdy, strap-leaved plant for cool to moderate tanks. It prefers water at or below 25 °C and nutrients at the roots.",
+    "problems": "Warm tropical tanks weaken it. It is a declared weed in Australia, so never release it and check local rules before buying.",
+    "priceUsd": [
+      6,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Sagittaria platyphylla - Delta arrowhead - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/sagittaria-platyphylla"
+      },
+      {
+        "title": "Sagittaria platyphylla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sagittaria_platyphylla"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "aponogeton-crispus",
+    "name": "Aponogeton Crispus",
+    "scientific": "Aponogeton crispus",
+    "aliases": [
+      "Crinkled aponogeton",
+      "Ruffled aponogeton",
+      "Wavy-edged swordplant",
+      "Aponogeton bulb (mixed hybrids)"
+    ],
+    "form": "bulb",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      50
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      22,
+      30
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      16
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Split the rhizome, or brush pollen between flowers and grow the seeds on.",
+    "care": "The easiest aponogeton. Rest the tuber on the substrate with its growing tip up, feed the roots, and it grows without CO2 or a forced rest.",
+    "problems": "Leaves can reach the surface and spread over it. Cheap bulbs are often sterile hybrids, and soft or smelly tubers will not sprout.",
+    "priceUsd": [
+      4,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Aponogeton crispus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/aponogeton-crispus"
+      },
+      {
+        "title": "Aponogeton crispus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aponogeton_crispus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "aponogeton-ulvaceus",
+    "name": "Aponogeton Ulvaceus",
+    "scientific": "Aponogeton ulvaceus",
+    "aliases": [
+      "Compact aponogeton"
+    ],
+    "form": "bulb",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      30,
+      50
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      16
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Seed from flower spikes that reach the surface.",
+    "care": "One tuber can carry more than 40 wavy, see-through leaves, so give it the centre of a large tank. Feed it well while it is growing.",
+    "problems": "Many plants need a yearly rest and lose all their leaves. Keep the tuber cool and moist, about 15 °C, for that period and replant it shallowly so it does not rot.",
+    "priceUsd": [
+      8,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Aponogeton ulvaceus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/aponogeton-ulvaceus"
+      },
+      {
+        "title": "Aponogeton ulvaceus - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/Aponogetonulvaceus(086KN)/4533"
+      },
+      {
+        "title": "Aponogeton ulvaceus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aponogeton_ulvaceus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "aponogeton-boivinianus",
+    "name": "Aponogeton Boivinianus",
+    "scientific": "Aponogeton boivinianus",
+    "aliases": [],
+    "form": "bulb",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      30,
+      50
+    ],
+    "tempC": [
+      19,
+      26
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      4,
+      20
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Seed, or splitting a large plant that has formed side growth.",
+    "care": "Long, deeply dimpled leaves for the back of a tall tank. It does better in cooler water than most tropical plants.",
+    "problems": "It may stop growing and drop its leaves for a rest. Leave the firm tuber in place or store it cool and damp until it sprouts.",
+    "priceUsd": [
+      8,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Aponogeton boivinianus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/aponogeton-boivinianus"
+      },
+      {
+        "title": "Aponogeton boivinianus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aponogeton_boivinianus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "madagascar-lace-plant",
+    "name": "Madagascar Lace Plant",
+    "scientific": "Aponogeton madagascariensis",
+    "aliases": [
+      "Lace plant",
+      "Aponogeton fenestralis",
+      "Aponogeton henkelianus"
+    ],
+    "form": "bulb",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "advanced",
+    "heightCm": [
+      30,
+      65
+    ],
+    "widthCm": [
+      30,
+      50
+    ],
+    "tempC": [
+      18,
+      24
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Seed from self-pollinated flowers in the forms that set seed.",
+    "care": "Keep it cool, clean and gently flowing, at or below 24 °C. Use a lean substrate, leave the top of the tuber uncovered, and dose liquid nutrients and CO2.",
+    "problems": "Warm water slows it and an over-rich substrate causes spreading brown patches. Without enough CO2 and food it lives off its tuber for months, then dies.",
+    "priceUsd": [
+      12,
+      35
+    ],
+    "sources": [
+      {
+        "title": "Aponogeton madagascariensis var. madagascariensis - Madagascar lace plant - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/aponogeton-madagascariensis-var-madagascariensis"
+      },
+      {
+        "title": "Aponogeton madagascariensis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aponogeton_madagascariensis"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "aponogeton-longiplumulosus",
+    "name": "Aponogeton Longiplumulosus",
+    "scientific": "Aponogeton longiplumulosus",
+    "aliases": [],
+    "form": "bulb",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      25,
+      40
+    ],
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      5.8,
+      7.2
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Seed from the flower spikes.",
+    "care": "Narrow, ruffled olive leaves make a loose fountain shape. Softer water and medium to bright light suit it best.",
+    "problems": "Expect a rest of a few weeks when leaves thin out. Do not dig up a firm tuber during that time.",
+    "priceUsd": [
+      8,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Aponogeton longiplumulosus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/aponogeton-longiplumulosus"
+      },
+      {
+        "title": "Aponogeton longiplumulosus - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/Aponogetonlongiplumulosus(089DKN)/4536"
+      },
+      {
+        "title": "Aponogeton longiplumulosus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aponogeton_longiplumulosus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "aponogeton-rigidifolius",
+    "name": "Aponogeton Rigidifolius",
+    "scientific": "Aponogeton rigidifolius",
+    "aliases": [
+      "Stiff-leaved aponogeton"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      100
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "advanced",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      25,
+      40
+    ],
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Divide the long, branching rhizome.",
+    "care": "Unlike its relatives it has a rhizome instead of a tuber and needs no rest. Provide good light, moving water and CO2.",
+    "problems": "Slow and demanding, and it sulks after replanting. Rarely stocked, so check the plant has firm roots before buying.",
+    "priceUsd": [
+      10,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Aponogeton rigidifolius - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/aponogeton-rigidifolius"
+      },
+      {
+        "title": "Aponogeton rigidifolius - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aponogeton_rigidifolius"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "red-tiger-lotus",
+    "name": "Red Tiger Lotus",
+    "scientific": "Nymphaea lotus 'Red'",
+    "aliases": [
+      "Nymphaea zenkeri 'Red'",
+      "Nymphaea lotus 'Rot'",
+      "Tiger lotus"
+    ],
+    "form": "bulb",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      110
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      25,
+      50
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Runners from the tuber make new plants. Seed forms only if some floating leaves and flowers are allowed.",
+    "care": "Set the tuber so its shoot sits just above a rich substrate and give it open light. Cut off every leaf that heads for the surface to keep it low.",
+    "problems": "Once it reaches the surface it makes mostly floating leaves and darkens the tank. Growing it in a pot limits its size. A firm tuber that drops its leaves is resting, not dead.",
+    "priceUsd": [
+      6,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Nymphaea lotus 'rot' - Red tiger lotus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphaea-lotus-rot"
+      },
+      {
+        "title": "Nymphaea lotus - Aquasabi",
+        "url": "https://www.aquasabi.com/Nymphaea-lotus"
+      },
+      {
+        "title": "Nymphaea lotus - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/nymphaea-lotus"
+      },
+      {
+        "title": "Nymphaea lotus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nymphaea_lotus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "green-tiger-lotus",
+    "name": "Green Tiger Lotus",
+    "scientific": "Nymphaea lotus 'Green'",
+    "aliases": [
+      "Nymphaea zenkeri 'Green'",
+      "Nymphaea lotus 'Grün'"
+    ],
+    "form": "bulb",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      110
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      25,
+      50
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Runners, or seed from a plant allowed to flower.",
+    "care": "Light green leaves with brown flecks and the same needs as the red form. Give it space, strong light and nutrients at the roots.",
+    "problems": "Crowding or shade makes overlong stalks. Remove the biggest leaves often to delay floating pads.",
+    "priceUsd": [
+      6,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Nymphaea lotus 'grün' - green tiger lotus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphaea-lotus-grun"
+      },
+      {
+        "title": "Nymphaea lotus - Aquasabi",
+        "url": "https://www.aquasabi.com/Nymphaea-lotus"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "dwarf-aquarium-lily",
+    "name": "Dwarf Aquarium Lily",
+    "scientific": "Nymphaea nouchali",
+    "aliases": [
+      "Nymphaea stellata",
+      "Dwarf water lily",
+      "Blue star water lily",
+      "Nymphaea sp. 'Sri Lanka'"
+    ],
+    "form": "bulb",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      110
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Mostly seed, from flowers that open above the surface by day.",
+    "care": "Usually sold as a dry bulb. Rest it on the substrate until it roots, then keep it low by trimming leaves that climb.",
+    "problems": "Shop bulbs under this name may turn out to be the larger Nymphaea rubra. Discard any bulb that goes soft or smells, because it will foul the water.",
+    "priceUsd": [
+      5,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Nymphaea nouchali 'Sri Lanka' - Blue star water lily - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphaea-nouchali-sri-lanka"
+      },
+      {
+        "title": "Nymphaea nouchali - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nymphaea_nouchali"
+      },
+      {
+        "title": "Nymphaea rubra - Aquasabi",
+        "url": "https://www.aquasabi.com/Nymphaea-rubra"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "nymphaea-rubra",
+    "name": "Red Water Lily",
+    "scientific": "Nymphaea rubra",
+    "aliases": [
+      "Indian red water lily",
+      "Nymphaea stellata (misapplied)"
+    ],
+    "form": "bulb",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      110
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      70
+    ],
+    "widthCm": [
+      30,
+      60
+    ],
+    "tempC": [
+      21,
+      30
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Split off side tubers if an old plant forms them.",
+    "care": "A big, red-brown lily for large tanks. Plant it in a bright, open spot with a rich substrate, or in a pot to limit it.",
+    "problems": "Strong plants soon send up floating pads 20 cm or more across on long stalks. Cut them early or accept a shaded tank.",
+    "priceUsd": [
+      6,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Nymphaea rubra - Red waterlily - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphaea-rubra"
+      },
+      {
+        "title": "Nymphaea rubra - Aquasabi",
+        "url": "https://www.aquasabi.com/Nymphaea-rubra"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "nymphaea-micrantha",
+    "name": "Spotted Micrantha Lily",
+    "scientific": "Nymphaea micrantha 'Gefleckt'",
+    "aliases": [
+      "Tri-coloured lotus",
+      "Nymphaea micrantha",
+      "Nymphaea 'Tricolor'"
+    ],
+    "form": "bulb",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      110
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      35
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      23,
+      29
+    ],
+    "ph": [
+      6.5,
+      7.8
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "propagation": "Plantlets form where the leaf meets its stalk. Float a leaf until the plantlet roots, then plant it.",
+    "care": "Red-brown and dark spots on green pads make a strong accent. Warm water, good light and a rich substrate keep it colourful.",
+    "problems": "It is rarely sold and size depends heavily on root space. Trim leaves that reach for the surface.",
+    "priceUsd": [
+      10,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Nymphaea micrantha 'Gefleckt' - Tri-coloured lotus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphaea-micrantha-gefleckt"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "nymphaea-glandulifera",
+    "name": "Nymphaea Glandulifera",
+    "scientific": "Nymphaea glandulifera",
+    "aliases": [
+      "Nymphaea blanda"
+    ],
+    "form": "bulb",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      80
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      5,
+      15
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Spreads by runners, which can be cut and replanted.",
+    "care": "A small lily with rounded, shiny leaves that suits the front of a tank. Plain sand is enough, though a richer base gives more leaves.",
+    "problems": "Hard to find for sale. Floating pads are uncommon, but remove any that appear unless you want flowers.",
+    "priceUsd": [
+      10,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Nymphaea glandulifera - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphaea-glandulifera"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "banana-plant",
+    "name": "Banana Plant",
+    "scientific": "Nymphoides aquatica",
+    "aliases": [
+      "Banana lily",
+      "Big floating heart",
+      "Water banana"
+    ],
+    "form": "bulb",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      8,
+      20
+    ],
+    "widthCm": [
+      8,
+      20
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6.5,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Float a cut leaf until roots and small leaves form at its base, then plant it.",
+    "care": "Rest the banana-shaped tubers on top of the substrate, or bury only their tips. It holds them in place itself once roots grow.",
+    "problems": "Buried tubers rot. The tubers may shrink away as roots take over, which is fine if new leaves keep coming. Snip floating leaves that block light.",
+    "priceUsd": [
+      5,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Banana Plant care - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/banana-plant"
+      },
+      {
+        "title": "Nymphoides aquatica - Banana plant - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphoides-aquatica"
+      },
+      {
+        "title": "Nymphoides aquatica - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nymphoides_aquatica"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "taiwan-lily",
+    "name": "Taiwan Lily",
+    "scientific": "Nymphoides sp. 'Taiwan'",
+    "aliases": [
+      "Nymphoides sp. 'Flipper'",
+      "Flipper lotus",
+      "Nymphoides cristata (probable species)",
+      "Nymphoides hydrophylla",
+      "Crested floating heart"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      1,
+      20
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Plantlets grow on leaf stalks just under the blade. Cut the leaf, float it, and plant the young rosette.",
+    "care": "Bright green, heart-shaped underwater leaves with no need for CO2. Remove the oldest long-stalked leaves every week or two.",
+    "problems": "It grows fast enough to shade its neighbours. It is probably crested floating heart, which is an invasive weed in Florida and may be restricted where you live, so check first and bin all trimmings.",
+    "priceUsd": [
+      6,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Nymphoides sp. 'Taiwan' ('Flipper') - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/nymphoides-sp-taiwan-flipper"
+      },
+      {
+        "title": "Nymphoides sp. 'Taiwan' - Aquasabi",
+        "url": "https://www.aquasabi.com/Nymphoides-sp-Taiwan"
+      },
+      {
+        "title": "Nymphoides hydrophylla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nymphoides_hydrophylla"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "barclaya-longifolia",
+    "name": "Orchid Lily",
+    "scientific": "Barclaya longifolia",
+    "aliases": [
+      "Barclaya",
+      "Barclaya longifolia 'Red'",
+      "Barclaya longifolia 'Green'"
+    ],
+    "form": "bulb",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      110
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      25,
+      40
+    ],
+    "tempC": [
+      24,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      2,
+      16
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Flowers often set seed by themselves. Rinse the seeds, sow them on sand, and protect the seedlings from snails.",
+    "care": "Give it steady warmth of at least 24 °C, good light and plenty of room. It suits tanks of about 250 litres and up.",
+    "problems": "Snails target its soft leaves and leave holes. It sometimes drops every leaf and rests for some weeks before regrowing, and cool water makes that worse.",
+    "priceUsd": [
+      10,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Barclaya longifolia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/barclaya-longifolia"
+      },
+      {
+        "title": "Barclaya longifolia - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barclaya_longifolia"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "crinum-calamistratum",
+    "name": "African Onion Plant",
+    "scientific": "Crinum calamistratum",
+    "aliases": [
+      "Crinum natans 'Crispus'",
+      "Curly crinum",
+      "Crinkled onion plant"
+    ],
+    "form": "bulb",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      25,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      40,
+      100
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      16
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Old plants make side bulbs. Detach them once they have roots and leaves of their own.",
+    "care": "Plant the bulb with its upper part showing in at least 8 cm of rich substrate, then never move it. Strong flow makes the crinkled leaves sway and seems to help growth.",
+    "problems": "Moving it can stall growth for months. Buried bulbs rot, and long leaves trail across tanks under 50 cm tall.",
+    "priceUsd": [
+      12,
+      30
+    ],
+    "sources": [
+      {
+        "title": "Crinum calamistratum - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/crinum-calamistratum"
+      },
+      {
+        "title": "Crinum calamistratum - Aquasabi",
+        "url": "https://www.aquasabi.com/Crinum-calamistratum"
+      },
+      {
+        "title": "Crinum calamistratum - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/crinum-calamistratum-094a"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "crinum-natans",
+    "name": "Crinum Natans",
+    "scientific": "Crinum natans",
+    "aliases": [
+      "Floating crinum",
+      "African water onion"
+    ],
+    "form": "bulb",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      25,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      60,
+      140
+    ],
+    "widthCm": [
+      30,
+      60
+    ],
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Seed is more dependable than side bulbs, which are rare.",
+    "care": "Wide, wavy leaves up to 1.4 m that need a very large tank with strong flow. Use at least 10 cm of coarse, nutrient-rich substrate.",
+    "problems": "Leaves must be free to float along the surface, so expect heavy shade. Avoid disturbing the bulb once rooted.",
+    "priceUsd": [
+      15,
+      40
+    ],
+    "sources": [
+      {
+        "title": "Crinum natans - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/crinum-natans"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "crinum-thaianum",
+    "name": "Thai Onion Plant",
+    "scientific": "Crinum thaianum",
+    "aliases": [
+      "Water onion",
+      "Thai water onion"
+    ],
+    "form": "bulb",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      70
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      60,
+      150
+    ],
+    "widthCm": [
+      25,
+      50
+    ],
+    "tempC": [
+      22,
+      29
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      16
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Side bulbs or seed.",
+    "care": "Undemanding and tough enough for big cichlid tanks. Use at least 8 cm of substrate and bury only the lowest third of the bulb.",
+    "problems": "Leaves grow 60 to 200 cm long and cover the surface. It is threatened by habitat loss in its native rivers in Thailand, so choose farmed bulbs.",
+    "priceUsd": [
+      10,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Crinum thaianum - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/crinum-thaianum"
+      },
+      {
+        "title": "Crinum thaianum - Aquasabi",
+        "url": "https://www.aquasabi.com/Crinum-thaianum"
+      },
+      {
+        "title": "Crinum thaianum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crinum_thaianum"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "blyxa-japonica",
+    "name": "Blyxa Japonica",
+    "scientific": "Blyxa japonica",
+    "aliases": [
+      "Japanese blyxa"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      45,
+      110
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      7,
+      20
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      6.8
+    ],
+    "gh": [
+      1,
+      9
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Snip side shoots at the base and replant them. They are buoyant, so push them in deep or weigh them down.",
+    "care": "Looks like a grassy rosette but is really a very short stem plant. Soft water, good light, CO2 and a nutrient-rich soil give tight, golden tufts.",
+    "problems": "Dim light makes it tall, loose and green. Hard water and lean gravel lead to slow decline, and digging fish uproot it easily.",
+    "priceUsd": [
+      8,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Blyxa japonica var. japonica - Japanese Blyxa - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/blyxa-japonica-var-japonica"
+      },
+      {
+        "title": "Blyxa japonica - Aquasabi",
+        "url": "https://www.aquasabi.com/Blyxa-japonica"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "blyxa-aubertii",
+    "name": "Blyxa Aubertii",
+    "scientific": "Blyxa aubertii",
+    "aliases": [
+      "Blyxa echinosperma"
+    ],
+    "form": "rosette",
+    "placement": [
+      "background",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      120
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      40
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Divide a full-grown plant. Seed also works: sow it in a bright, undisturbed spot and move seedlings at 4 to 6 cm.",
+    "care": "A single, grass-like fountain for a bright planted tank. Rich substrate and CO2 keep it full.",
+    "problems": "It is an annual in nature and can be short-lived, so keep young plants coming. The leaves are fragile and tear in strong flow or among boisterous fish.",
+    "priceUsd": [
+      8,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Blyxa aubertii - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/blyxa-aubertii"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "eriocaulon-cinereum",
+    "name": "Eriocaulon Cinereum",
+    "scientific": "Eriocaulon cinereum",
+    "aliases": [
+      "Ashy pipewort"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground"
+    ],
+    "light": "high",
+    "par": [
+      80,
+      150
+    ],
+    "co2": "required",
+    "growth": "slow",
+    "difficulty": "advanced",
+    "heightCm": [
+      3,
+      8
+    ],
+    "widthCm": [
+      4,
+      10
+    ],
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      5,
+      6.8
+    ],
+    "gh": [
+      1,
+      6
+    ],
+    "feeding": "roots",
+    "richSubstrate": true,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Lift a multi-crowned plant, cut the join with a sharp blade, and ease the halves apart.",
+    "care": "Needs soft water, strong light, 20 to 30 mg/L of CO2 and an active planted-tank soil. Its roots run about three times as deep as its leaves are long.",
+    "problems": "It does badly in hard water or without CO2. Growth is slow, so algae on the fine leaves is a constant risk.",
+    "priceUsd": [
+      8,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Eriocaulon cinereum - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/eriocaulon-cinereum"
+      },
+      {
+        "title": "Eriocaulon cinereum - Aquasabi",
+        "url": "https://www.aquasabi.com/Eriocaulon-cinereum"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "java-fern-narrow",
+    "name": "Narrow-Leaf Java Fern",
+    "scientific": "Microsorum pteropus 'Narrow'",
+    "aliases": [
+      "Leptochilus pteropus 'Narrow'",
+      "Microsorum 'Minor'"
+    ],
+    "form": "fern",
+    "placement": [
+      "midground",
+      "background",
+      "hardscape"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      50
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      10,
+      25
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      8
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Cut the rhizome into pieces with several leaves each, or attach the plantlets that form on old leaves.",
+    "care": "Fix it to wood or rock with thread or glue and keep the rhizome in open water. It asks for little light and is fed from the water.",
+    "problems": "Rot follows if the rhizome is buried. Sold side by side with needle-leaf forms, which are thinner still.",
+    "priceUsd": [
+      8,
+      17
+    ],
+    "sources": [
+      {
+        "title": "Microsorum pteropus 'Narrow' - Narrow leaf Java fern - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/microsorum-pteropus-narrow"
+      },
+      {
+        "title": "Microsorum pteropus 'Narrow' - Aquasabi",
+        "url": "https://www.aquasabi.com/Microsorum-pteropus-Narrow"
+      },
+      {
+        "title": "Java Fern care - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/java-fern"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "java-fern-needle-leaf",
+    "name": "Needle-Leaf Java Fern",
+    "scientific": "Microsorum pteropus 'Needle Leaf'",
+    "aliases": [
+      "Microsorum pteropus 'True Needle Leaf'",
+      "Microsorum pteropus 'Taiwan'",
+      "Microsorum sp. 'Mini'"
+    ],
+    "form": "fern",
+    "placement": [
+      "midground",
+      "foreground",
+      "hardscape"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      50
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      25
+    ],
+    "widthCm": [
+      8,
+      20
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.5
+    ],
+    "gh": [
+      1,
+      13
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Divide the rhizome. Plantlets on old leaves are slower to size up.",
+    "care": "Leaves as little as 3 to 5 mm wide suit small rock and wood layouts. Attach it, dose a little liquid fertiliser, and be patient.",
+    "problems": "The slowest of the Java ferns, so algae can cover it in bright tanks. Its thin leaves tear more easily than those of the standard form.",
+    "priceUsd": [
+      10,
+      22
+    ],
+    "sources": [
+      {
+        "title": "Microsorum pteropus 'Needle Leaf' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/microsorum-pteropus-needle-leaf"
+      },
+      {
+        "title": "Microsorum pteropus 'True Needle Leaf' - Aquasabi",
+        "url": "https://www.aquasabi.com/Microsorum-pteropus-True-Needle-Leaf"
+      },
+      {
+        "title": "Java Fern care - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/java-fern"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "java-fern-philippine",
+    "name": "Philippine Java Fern",
+    "scientific": "Microsorum pteropus 'Philippine'",
+    "aliases": [
+      "Philippine fern"
+    ],
+    "form": "fern",
+    "placement": [
+      "midground",
+      "background",
+      "hardscape"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      50
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      10,
+      25
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6.6,
+      8
+    ],
+    "gh": [
+      10,
+      20
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Split the rhizome or grow on plantlets from old leaves.",
+    "care": "The Java fern for hard water. Aim for 10 dGH or more and a pH above 6.6, and attach it to stone or wood.",
+    "problems": "In very soft, acidic water its dimpled leaves develop black spots and holes. It also handles mildly brackish tanks, where most plants fail.",
+    "priceUsd": [
+      9,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Microsorum pteropus 'Philippine' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/microsorum-pteropus-philippine"
+      },
+      {
+        "title": "Java Fern care - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/java-fern"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "java-fern-tropica",
+    "name": "Java Fern 'Tropica'",
+    "scientific": "Microsorum pteropus 'Tropica'",
+    "aliases": [
+      "Leptochilus pteropus 'Tropica'"
+    ],
+    "form": "fern",
+    "placement": [
+      "midground",
+      "background",
+      "hardscape"
+    ],
+    "light": "low",
+    "par": [
+      15,
+      50
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      40
+    ],
+    "widthCm": [
+      20,
+      35
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      8
+    ],
+    "gh": [
+      1,
+      15
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Cut the rhizome into sections with three or more leaves.",
+    "care": "A large form with deeply notched leaves up to 15 cm wide. Give it a big branch or stone at the back and leave the rhizome bare.",
+    "problems": "It gets too broad for small tanks. Very strong light can scorch the leaves or coat them in algae.",
+    "priceUsd": [
+      9,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Microsorum pteropus 'Tropica' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/microsorum-pteropus-tropica"
+      },
+      {
+        "title": "Java Fern care - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/java-fern"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "mini-bolbitis",
+    "name": "Mini Bolbitis",
+    "scientific": "Bolbitis heteroclita 'Difformis'",
+    "aliases": [
+      "Bolbitis difformis",
+      "Bolbitis sp. 'Baby Leaf'",
+      "Edanyoa difformis",
+      "Dwarf water fern"
+    ],
+    "form": "fern",
+    "placement": [
+      "foreground",
+      "midground",
+      "hardscape"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      60
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      3,
+      10
+    ],
+    "widthCm": [
+      5,
+      12
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Divide the creeping rhizome and tie each piece to stone.",
+    "care": "A tiny parsley-like fern for detail on lava rock in small tanks. Low light, CO2 and clean water suit it, and it grows even better in a humid terrarium.",
+    "problems": "Under water it grows extremely slowly and its leaves come out smaller and coarser. Other small ferns are sold under the same name and may not survive submerged.",
+    "priceUsd": [
+      10,
+      22
+    ],
+    "sources": [
+      {
+        "title": "Bolbitis heteroclita 'difformis' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/bolbitis-heteroclita-difformis"
+      },
+      {
+        "title": "Bolbitis heteroclita 'difformis' - Aquasabi",
+        "url": "https://www.aquasabi.com/Bolbitis-heteroclita-difformis"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "water-sprite",
+    "name": "Water Sprite",
+    "scientific": "Ceratopteris thalictroides",
+    "aliases": [
+      "Indian fern",
+      "Water hornfern",
+      "Ceratopteris siliquosa",
+      "Oriental water fern"
+    ],
+    "form": "fern",
+    "placement": [
+      "background",
+      "midground",
+      "floating"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      100
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.8
+    ],
+    "gh": [
+      1,
+      20
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Plantlets sprout on older leaves. Float a detached leaf until they are large enough to plant.",
+    "care": "Plant it or let it float. Either way it soaks up nitrate, shelters fry, and gives gouramis and bettas something to anchor bubble nests to.",
+    "problems": "Potted plants often arrive with few roots and drift loose, so float them until roots grow. Pale new leaves mean it has run out of nutrients, and goldfish will eat it.",
+    "priceUsd": [
+      5,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Ceratopteris thalictroides - Water sprite - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ceratopteris-thalictroides"
+      },
+      {
+        "title": "Ceratopteris thalictroides - Aquasabi",
+        "url": "https://www.aquasabi.com/Ceratopteris-thalictroides"
+      },
+      {
+        "title": "Ceratopteris thalictroides - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ceratopteris_thalictroides"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "broadleaf-water-sprite",
+    "name": "Broadleaf Water Sprite",
+    "scientific": "Ceratopteris cornuta",
+    "aliases": [
+      "African water sprite",
+      "Ceratopteris thalictroides f. cornuta",
+      "Floating fern"
+    ],
+    "form": "fern",
+    "placement": [
+      "midground",
+      "background",
+      "floating"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      100
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.8
+    ],
+    "gh": [
+      1,
+      20
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Old leaves carry many plantlets that break off and grow alone.",
+    "care": "Coarser leaves than the common water sprite and at its most useful as a floating nutrient sponge. Tolerates hard water and moderate light.",
+    "problems": "A floating mat blocks light and surface movement, so thin it weekly. Plants in poor water turn pale and stop growing.",
+    "priceUsd": [
+      5,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Ceratopteris cornuta - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ceratopteris-cornuta"
+      },
+      {
+        "title": "Ceratopteris cornuta - Aquasabi",
+        "url": "https://www.aquasabi.com/Ceratopteris-cornuta"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "floating-antler-fern",
+    "name": "Floating Antler Fern",
+    "scientific": "Ceratopteris pteridoides",
+    "aliases": [
+      "Floating antlerfern",
+      "Parkeria pteridoides"
+    ],
+    "form": "floating",
+    "placement": [
+      "floating"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      120
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      2,
+      10
+    ],
+    "widthCm": [
+      15,
+      35
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.8
+    ],
+    "gh": [
+      1,
+      20
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Young plants bud from the notches of older leaves and drift away.",
+    "care": "A true floater with swollen leaf stalks, and it will not grow under water. Feed the water well and leave an air gap under the lid.",
+    "problems": "Large rosettes soon cover a small tank. Swap big plants for their own plantlets, and look for low nutrients if new leaves are pale.",
+    "priceUsd": [
+      6,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Ceratopteris pteridoides - Floating antler fern - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ceratopteris-pteridoides"
+      },
+      {
+        "title": "Ceratopteris pteridoides - Aquasabi",
+        "url": "https://www.aquasabi.com/Ceratopteris-pteridoides"
+      },
+      {
+        "title": "PAR for Planted Tanks - Aquarium Co-Op",
+        "url": "https://aquariumcoop.com/blogs/aquarium/par-for-planted-tanks"
+      }
+    ],
+    "confidence": "medium"
+  }
+]

@@ -1,0 +1,2020 @@
+[
+  {
+    "id": "nitrogen-cycle",
+    "title": "The nitrogen cycle in an aquarium",
+    "category": "water",
+    "summary": "Fish release ammonia, which is toxic. Microbes in the filter turn it into nitrite, also toxic, and then into nitrate, which is far less harmful. A tank is cycled when those microbes can clear a full day's waste.",
+    "tags": [
+      "cycling",
+      "ammonia",
+      "nitrite",
+      "nitrate",
+      "filter bacteria",
+      "new tank"
+    ],
+    "questions": [
+      "What is the nitrogen cycle in a fish tank?",
+      "How long does a new tank take to cycle?",
+      "Where do the good bacteria live?",
+      "Why did my ammonia go up after I cleaned the filter?",
+      "How do I know my aquarium is cycled?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Order of events",
+        "value": "Ammonia, then nitrite, then nitrate"
+      },
+      {
+        "label": "Typical time to establish a filter",
+        "value": "4 to 8 weeks from scratch"
+      },
+      {
+        "label": "Cycled tank readings",
+        "value": "Ammonia 0, nitrite 0, nitrate rising slowly"
+      },
+      {
+        "label": "KH below which nitrifiers stop working",
+        "value": "About 20 mg/L CaCO3 (1 dKH)"
+      },
+      {
+        "label": "pH where nitrification starts to slow",
+        "value": "Below about 6.8"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What happens to fish waste",
+        "body": "Fish burn protein for energy and release the leftover nitrogen as ammonia, mostly through the gills. Uneaten food, dead leaves and dead animals add more as they rot. Even an unfed fish produces some ammonia, so the supply never stops.\n\nIn a river that ammonia is diluted. In a glass box it builds up within days. Two groups of microbes deal with it. The first oxidises ammonia to nitrite. The second oxidises nitrite to nitrate. Ammonia and nitrite are both dangerous to fish at low levels. Nitrate is much less so, and it leaves the tank through water changes and plant growth.\n\nThat chain is what keepers mean by the cycle. Every filter you buy is mainly a home for these microbes, with water pushed past them."
+      },
+      {
+        "heading": "Where the microbes live",
+        "body": "Nitrifying microbes grow as a thin film on surfaces that get a steady supply of oxygen and ammonia. Filter sponge and ceramic media suit them best, because water is forced through all day. Gravel, wood, rock and plant leaves hold some as well. Very few float in the water, so a water change does not remove your cycle.\n\nOlder books name Nitrosomonas and Nitrobacter. Surveys of working aquarium filters tell a different story. In one study of 38 freshwater filters, a group of Nitrospira that can carry ammonia all the way to nitrate was found in every tank and was the leading ammonia oxidiser in 30 of them.\n\nFor the keeper the lesson is the same either way. Protect the media, keep it wet and keep water moving through it."
+      },
+      {
+        "heading": "What a new tank looks like on a test kit",
+        "body": "In a new tank the numbers move in a set order.\n\n- Weeks 1 to 3: ammonia climbs. Nitrite is zero or just appearing.\n- Weeks 2 to 5: ammonia falls while nitrite climbs, often higher than ammonia did.\n- Weeks 4 to 8: nitrite drops, sometimes within a couple of days, and nitrate builds.\n\nThe nitrite stage often feels stuck. It ends when the second group of microbes catches up. Warm water near 27 C shortens the whole process, and cool water stretches it. Moving mature filter media from a healthy tank can cut it to days or a couple of weeks.\n\nA tank is ready when a normal daily load of ammonia is gone within 24 hours and nitrite also reads zero. A calendar date alone proves nothing."
+      },
+      {
+        "heading": "What the microbes need",
+        "body": "Nitrifiers grow slowly, so they are easier to keep than to replace. They need four things:\n\n- Oxygen. A clogged or switched-off filter starves them. After a power cut of several hours, rinse the media in tank water before restarting and test ammonia for a few days.\n- Alkalinity, measured as KH. They consume it as they work, and they stall when it falls to around 20 mg/L CaCO3, or 1 dKH.\n- A pH that is not too low. Activity drops noticeably below about 6.8 and is slight near 6.\n- Food. A filter only carries as many microbes as the waste supports, so it needs time to grow after you add fish.\n\nChlorine kills them, which is why media should be rinsed in old tank water. Some antibiotics harm them too, so test ammonia and nitrite more often during treatment."
+      },
+      {
+        "heading": "Keeping the cycle steady",
+        "body": "Most crashes in an established tank come from a sudden change. The common ones are replacing all the filter media at once, washing it under the tap, adding many fish in one day, or overfeeding.\n\nChange or deep-clean only part of the media at a time and leave a few weeks between rounds. Add fish in small groups, then test ammonia and nitrite two or three days later. If either appears, stop adding fish, feed less and change water until both are back to zero.\n\nLive plants help by taking up ammonia directly, and a heavily planted tank may show almost no ammonia or nitrite while it matures. Plants do not remove the need to test. Any reading above zero for ammonia or nitrite in a stocked tank means the system is out of balance."
+      }
+    ],
+    "related": [
+      "fishless-cycling",
+      "fish-in-cycling",
+      "seeding-a-filter",
+      "ammonia-toxicity",
+      "gh-kh-and-buffering"
+    ],
+    "sources": [
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Comammox Nitrospira among dominant ammonia oxidizers within aquarium biofilter microbial communities",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267875/"
+      },
+      {
+        "title": "SRAC 4502: How to Start a Biofilter",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/4502%20How%20to%20Start%20a%20Biofilter.pdf"
+      },
+      {
+        "title": "CWEA: How Alkalinity Affects Nitrification",
+        "url": "https://www.cwea.org/news/how-alkalinity-affects-nitrification/"
+      },
+      {
+        "title": "Seriously Fish: Cycling an Aquarium",
+        "url": "https://seriouslyfish.com/cycling-an-aquarium/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "fishless-cycling",
+    "title": "Fishless cycling with ammonia, step by step",
+    "category": "water",
+    "summary": "Feed an empty tank with bottled ammonia until the filter can clear 2 mg/L of ammonia to nitrate in 24 hours. No fish are exposed to toxins, and the filter is ready for a sensible first stocking.",
+    "tags": [
+      "cycling",
+      "ammonia dosing",
+      "new tank",
+      "ammonium chloride",
+      "nitrite"
+    ],
+    "questions": [
+      "How do I cycle a tank without fish?",
+      "How much ammonia do I add for a fishless cycle?",
+      "My nitrite is stuck, what do I do?",
+      "When is a fishless cycle finished?",
+      "Why has my fishless cycle stalled?",
+      "Can I cycle a tank with plants in it?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Ammonia dose",
+        "value": "2 mg/L (ppm)"
+      },
+      {
+        "label": "Never exceed",
+        "value": "5 mg/L ammonia or nitrite, measured as nitrogen"
+      },
+      {
+        "label": "Ammonium chloride for 2 mg/L nitrogen",
+        "value": "About 0.76 g per 100 L"
+      },
+      {
+        "label": "10% ammonia solution for about 2 mg/L",
+        "value": "About 2 ml per 100 L"
+      },
+      {
+        "label": "Finished when",
+        "value": "2 mg/L clears to 0 ammonia and 0 nitrite in 24 hours"
+      },
+      {
+        "label": "Usual duration",
+        "value": "4 to 8 weeks, less with mature media"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What you need",
+        "body": "Set the tank up fully first: substrate, hardscape, filter, heater and dechlorinated water. Then collect:\n\n- A pure ammonia source. Ammonium chloride sold for aquariums is the simplest. Plain household ammonia works only if it has no perfume, dye or detergent. Shake the bottle, and if foam lingers, do not use it.\n- Liquid tests for ammonia, nitrite, nitrate, pH and KH.\n- A syringe or a small scale.\n\nSet the heater to about 27 C and run the filter day and night with the surface moving, because the microbes need oxygen. Check KH before you start. If it is under about 4 dKH, raise it with sodium bicarbonate, since the process uses KH up. Around 3 g per 100 L adds 1 dKH.\n\nHandle ammonia with gloves in a ventilated room, and never mix it with bleach."
+      },
+      {
+        "heading": "Steps 1 to 3: start the first stage",
+        "body": "Step 1. Dose ammonia to 2 mg/L. That takes about 0.76 g of ammonium chloride per 100 L, or about 2 ml of a 10% ammonia solution per 100 L. Count the real water volume, not the size printed on the box. Wait an hour, test, and correct if needed. Write down the dose.\n\nStep 2. Add mature filter media or a bottled culture now if you have one. Skip any conditioner that binds ammonia once dosing has begun, because it can confuse readings.\n\nStep 3. Test ammonia and nitrite every two or three days. For the first week or two very little may happen. When ammonia starts to fall and nitrite appears, the first stage is working. Top ammonia back up to 2 mg/L only when it has dropped below about 0.5 mg/L."
+      },
+      {
+        "heading": "Steps 4 to 6: get through the nitrite stage",
+        "body": "Step 4. Once nitrite is clearly present, cut each ammonia dose to a quarter or a half, given every few days. This feeds the first group of microbes without piling up nitrite for the second.\n\nStep 5. Keep nitrite below 5 mg/L measured as nitrogen, which is about 16 mg/L on a kit that reads nitrite itself. Many hobby kits stop at 5, so a reading at the top colour means you cannot tell how high it is. Dilute the sample with distilled water to find out, or change half the water.\n\nStep 6. Test pH and KH weekly. If pH slides below 7, or KH below about 3 dKH, change 25% of the water or add bicarbonate. Falling KH is the most common reason a cycle stops moving.\n\nNitrite then tends to drop quickly over a few days."
+      },
+      {
+        "heading": "Step 7: prove it, then stock",
+        "body": "Dose the full 2 mg/L and test 24 hours later. If ammonia and nitrite both read zero, repeat the next day. Two passes in a row mean the filter is ready.\n\nNitrate will be high by then. Change 80 to 90% of the water, match the new water to the temperature your fish need, and dechlorinate it. Test nitrate again and aim for under 20 mg/L before fish go in.\n\nAdd the first group of fish within a day or so of the last dose. If you have to wait, keep feeding the filter 1 to 2 mg/L of ammonia every day or two. Do not dose ammonia once animals are in the tank.\n\nA 2 mg/L pass supports a moderate first stocking. It does not mean the tank can take its full population on one day. Test every day for the first week."
+      },
+      {
+        "heading": "If it stalls",
+        "body": "Work through these in order:\n\n- KH or pH too low. Raise KH to 4 dKH or more and look for movement within a few days.\n- Ammonia or nitrite too high. Above 5 mg/L as nitrogen, either one can hold the microbes back. Change water to bring it down.\n- Chlorine or chloramine in top-up water. Treat every addition.\n- Cold water. Below about 20 C growth is slow.\n- Weak flow or a filter that is off at night.\n- Missing phosphate. Very pure water in a bare tank may have none. A small pinch of fish food supplies it.\n\nClouds in the water during the first weeks are usually a harmless bacterial bloom. Brown film on glass and wood is also normal. Neither one tells you whether the filter is ready. Only the 24-hour test does that."
+      }
+    ],
+    "related": [
+      "nitrogen-cycle",
+      "seeding-a-filter",
+      "fish-in-cycling",
+      "reading-test-results",
+      "cloudy-water"
+    ],
+    "sources": [
+      {
+        "title": "DrTim's Aquatics: Fishless Cycling",
+        "url": "https://www.drtimsaquatics.com/resources/fishless-cycling/"
+      },
+      {
+        "title": "Seriously Fish: Cycling an Aquarium",
+        "url": "https://seriouslyfish.com/cycling-an-aquarium/"
+      },
+      {
+        "title": "SRAC 4502: How to Start a Biofilter",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/4502%20How%20to%20Start%20a%20Biofilter.pdf"
+      },
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "CWEA: How Alkalinity Affects Nitrification",
+        "url": "https://www.cwea.org/news/how-alkalinity-affects-nitrification/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "fish-in-cycling",
+    "title": "Fish-in cycling: keeping fish safe in an uncycled tank",
+    "category": "water",
+    "summary": "If fish are already in a new tank, test every day and change water often enough to keep ammonia and nitrite near zero while the filter matures. Expect four to eight weeks of close attention.",
+    "tags": [
+      "cycling",
+      "new tank syndrome",
+      "ammonia",
+      "nitrite",
+      "emergency",
+      "water changes"
+    ],
+    "questions": [
+      "I already bought fish and my tank isn't cycled, what do I do?",
+      "How often should I change water during a fish-in cycle?",
+      "Is my new tank killing my fish?",
+      "How much ammonia is safe with fish in the tank?",
+      "Will water changes stop my tank from cycling?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Test ammonia and nitrite",
+        "value": "Every day"
+      },
+      {
+        "label": "Change water when",
+        "value": "Ammonia or nitrite reads 0.25 mg/L or more"
+      },
+      {
+        "label": "Usual change size",
+        "value": "25 to 50%, daily if needed"
+      },
+      {
+        "label": "Chloride to protect against nitrite",
+        "value": "About 100 mg/L (16 g plain salt per 100 L)"
+      },
+      {
+        "label": "Typical duration",
+        "value": "4 to 8 weeks"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "When this applies",
+        "body": "Cycling with fish exposes them to the toxins the filter has not yet learned to remove, so cycling an empty tank first is the better plan. But many people find out about the cycle after the fish are home, and a tank can also lose its filter bacteria later on.\n\nIf a shop will take the fish back or hold them for a few weeks, that is the kindest answer. A friend with a mature tank is the next best. If neither is possible, you can get most fish through with daily work.\n\nThe aim is simple. Keep ammonia and nitrite low enough to avoid harm, while leaving the filter running and undisturbed so it can grow. Low readings do not starve it. The microbes live on surfaces and use ammonia as the fish produce it, so water changes slow the cycle very little."
+      },
+      {
+        "heading": "The daily routine",
+        "body": "Do this at about the same time every day until both tests have read zero for two weeks:\n\n- Test ammonia and nitrite. Write the results down.\n- If either is 0.25 mg/L or higher, change 25 to 50% of the water. If either is above 1 mg/L, change 50% and test again an hour later.\n- Match the new water to the tank within about 2 C and treat it with a conditioner that handles chlorine and chloramine.\n- Look at the fish. Fast gill movement, hanging at the surface, clamped fins or red gills mean change water now.\n\nFeed lightly, once a day or every other day, and remove what is not eaten in a few minutes. Healthy adult fish cope well with small meals. Less food means less ammonia, and overfeeding is one of the main reasons these tanks go wrong."
+      },
+      {
+        "heading": "Extra protection",
+        "body": "Some conditioners bind ammonia for a time. Seachem states that Prime holds it for up to 48 hours and can be used at up to five times the normal dose in an emergency. Treat this as cover between water changes, not a replacement for them. Your test may still show ammonia afterwards, because most kits measure the bound form too.\n\nAgainst nitrite, chloride is the proven help. Plain salt at about 16 g per 100 L gives roughly 100 mg/L chloride, a very mild level that most fish and plants accept. Dissolve it first, and replace only what you remove in water changes.\n\nKeep the surface moving well. Ammonia and nitrite both make breathing harder, so good oxygen buys time. The best help of all is a piece of mature sponge from a healthy tank, placed in or beside your filter."
+      },
+      {
+        "heading": "What not to do",
+        "body": "- Do not add more fish until ammonia and nitrite have been zero for two weeks.\n- Do not replace or wash the filter media. If flow drops, swish it gently in a bucket of tank water.\n- Do not raise the pH. More of the ammonia turns toxic as pH climbs, about ten times more at pH 8 than at pH 7.\n- Do not rely on bottled bacteria alone. Some products help, but keep testing as if you had added nothing.\n- Do not medicate because fish look unwell in a new tank. Test the water first. Some medicines also harm the filter.\n\nIf your tap water contains chloramine, treated tap water will itself show a small ammonia reading. Test the tap so you know the starting point. A reading of 0.25 to 0.5 mg/L straight after a change may come from there."
+      },
+      {
+        "heading": "Knowing when you are through",
+        "body": "You will usually see ammonia peak first, then nitrite, then a steady rise in nitrate. The nitrite stage often lasts longest and is the most dangerous part for the fish, so do not relax when ammonia falls.\n\nThe filter is keeping up when both tests read zero for a week with no water change needed to hold them there. Move to one water change a week, still testing twice weekly. After two clean weeks you can add another small group, no more than about a quarter of the fish you already have. Then test daily for a week again.\n\nFish that have lived through high ammonia may stay prone to illness for some weeks because their gills need time to heal. Keep the water clean and conditions steady, and hold off on new arrivals that could bring disease."
+      }
+    ],
+    "related": [
+      "nitrogen-cycle",
+      "ammonia-toxicity",
+      "nitrite-and-chloride",
+      "seeding-a-filter",
+      "chlorine-and-chloramine"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a Home for Fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      },
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "SRAC 4502: How to Start a Biofilter",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/4502%20How%20to%20Start%20a%20Biofilter.pdf"
+      },
+      {
+        "title": "Seachem: Prime product page and directions",
+        "url": "https://www.seachem.com/prime.php"
+      },
+      {
+        "title": "Nitrite Poisoning or Brown Blood Disease (Auburn/Alabama Extension, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Nitrite-Poisoning-or-Brown-Blood-Disease-A-Preventable-Problem.pdf"
+      },
+      {
+        "title": "Seriously Fish: Cycling an Aquarium",
+        "url": "https://seriouslyfish.com/cycling-an-aquarium/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "seeding-a-filter",
+    "title": "Seeding a filter with mature media",
+    "category": "water",
+    "summary": "Moving filter media from a healthy, established tank is the fastest dependable way to start a new filter. Keep it wet, move it quickly, and only take it from a tank you trust.",
+    "tags": [
+      "cycling",
+      "filter media",
+      "mature media",
+      "bottled bacteria",
+      "quarantine"
+    ],
+    "questions": [
+      "Can I use old filter media to cycle a new tank?",
+      "How do I transfer beneficial bacteria?",
+      "Does bottled bacteria work?",
+      "How long can filter media survive without water flow?",
+      "Does old tank water help cycle a new tank?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Best thing to move",
+        "value": "Used sponge or ceramic media from a running filter"
+      },
+      {
+        "label": "Useful amount",
+        "value": "10% or more of the new filter's media"
+      },
+      {
+        "label": "Safe amount to take from a donor",
+        "value": "Up to about a third"
+      },
+      {
+        "label": "Keep it",
+        "value": "Wet, at tank temperature, moved within an hour or two"
+      },
+      {
+        "label": "Old tank water",
+        "value": "Carries very few nitrifiers"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why it works",
+        "body": "The microbes that process ammonia live in a film stuck to surfaces. They multiply slowly, so growing them from almost nothing takes weeks. Media from a running filter brings a finished community with it.\n\nTrials in fish farming systems show the effect clearly. In one comparison, a system that had 10% of its new media swapped for used media began processing ammonia almost at once. A system started with a few fish took about ten weeks, and one started with a commercial culture was slower still. The seeded system still went through a nitrite peak about three weeks later, so seeding shortens the job and does not always remove it.\n\nThe more media you move compared with the number of fish going in, the shorter the gap. A whole mature filter moved with its own fish may show no spike."
+      },
+      {
+        "heading": "How to move it",
+        "body": "Have the new tank running, warm and dechlorinated before you touch the donor filter.\n\n- Turn off the donor filter and lift out the sponge, ceramic rings or floss. Dirty is good.\n- Put it in a bag or tub with enough tank water to keep it wet. Leave some air in, and do not let it dry, overheat or sit in the sun.\n- Get it into the new filter within an hour or two. For longer trips, use a battery air pump in the tub.\n- Place it so water passes through it. If shapes do not match, cut a sponge to fit or hang it in the flow.\n- Leave it there for at least six weeks so the new media can colonise.\n\nIf you cannot take media, squeezing a dirty sponge into the new filter's intake helps a little. It looks awful and clears in a day."
+      },
+      {
+        "heading": "Protecting the donor tank",
+        "body": "Take no more than about a third of the media from a working tank, and less if it is heavily stocked. Fill the gap with new media. Feed that tank lightly for a week and test ammonia and nitrite every other day, since its filter has lost part of its capacity.\n\nA good habit is to run a spare sponge in an established filter all the time. It is ready whenever you need a quarantine tank or want to help a friend, and removing it does not hurt the main tank much.\n\nNever move media from a tank with sick fish, unexplained deaths, snails you do not want, or recent medication. Parasites, bacteria and pest eggs travel with the media and the water around it. Extension guidance for fish farms gives the same warning about any method that brings in bacteria from another system."
+      },
+      {
+        "heading": "Bottled bacteria, soil and old water",
+        "body": "Bottled cultures vary. A survey of aquarium filters noted that most products supply types of ammonia oxidisers that are rare in mature freshwater tanks, where other groups dominate. Some keepers and trials still report faster starts with fresh, properly stored products. Extension advice is that they are optional and can shorten the wait. Check the date, keep the bottle cool, and never assume the tank is ready because you poured it in.\n\nOld tank water holds few nitrifiers, so it does little. Moving gravel, wood and plants from a mature tank helps more, because they carry the film too.\n\nWhatever you use, the proof is the same. The filter is ready when it clears a measured dose of ammonia, or the waste of the fish you have, with ammonia and nitrite at zero 24 hours later."
+      }
+    ],
+    "related": [
+      "nitrogen-cycle",
+      "fishless-cycling",
+      "fish-in-cycling",
+      "reading-test-results"
+    ],
+    "sources": [
+      {
+        "title": "Global Seafood Alliance: Biofilter inoculation in recirculating aquaculture systems",
+        "url": "https://www.globalseafood.org/advocate/biofilter-inoculation-in-recirculating-aquaculture-systems/"
+      },
+      {
+        "title": "SRAC 4502: How to Start a Biofilter",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/4502%20How%20to%20Start%20a%20Biofilter.pdf"
+      },
+      {
+        "title": "Comammox Nitrospira among dominant ammonia oxidizers within aquarium biofilter microbial communities",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267875/"
+      },
+      {
+        "title": "Seriously Fish: Cycling an Aquarium",
+        "url": "https://seriouslyfish.com/cycling-an-aquarium/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "reading-test-results",
+    "title": "How to read your water test results",
+    "category": "water",
+    "summary": "What each test tells you, how to run it so the number is real, and what to do at each level. Ammonia and nitrite should be zero. Nitrate, pH, GH and KH are read against your own tap water and your fish.",
+    "tags": [
+      "water testing",
+      "test kit",
+      "ammonia",
+      "nitrite",
+      "nitrate",
+      "units"
+    ],
+    "questions": [
+      "What should my aquarium water parameters be?",
+      "How often should I test my fish tank water?",
+      "Why is my nitrate test always zero?",
+      "What does 0.25 ppm ammonia mean?",
+      "Are test strips accurate?",
+      "Is ppm the same as mg/L?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Ammonia, cycled tank",
+        "value": "0 mg/L"
+      },
+      {
+        "label": "Nitrite, cycled tank",
+        "value": "0 mg/L"
+      },
+      {
+        "label": "Nitrate",
+        "value": "Under 40 mg/L, under 20 for delicate species"
+      },
+      {
+        "label": "Units",
+        "value": "1 ppm = 1 mg/L in fresh water"
+      },
+      {
+        "label": "Nitrate-nitrogen to nitrate",
+        "value": "Multiply by 4.4"
+      },
+      {
+        "label": "Nitrite-nitrogen to nitrite",
+        "value": "Multiply by 3.3"
+      },
+      {
+        "label": "1 degree of hardness (dGH or dKH)",
+        "value": "17.9 mg/L as CaCO3"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What each number is telling you",
+        "body": "- Ammonia: is the filter coping right now? Zero is the only good answer in a stocked tank.\n- Nitrite: is the second stage of the filter coping? Again zero.\n- Nitrate: how much waste has built up since the last water changes? It rises steadily and shows whether your routine is big enough.\n- KH: how much acid can the water absorb before pH drops? Falling KH is an early warning.\n- pH: how acidic or alkaline the water is, and how toxic any ammonia will be.\n- GH: how much calcium and magnesium is present. This is about matching fish to water, not about cleanliness.\n- Temperature: check it with a thermometer, not the heater dial.\n\nTest your tap water once as well. Without it you cannot tell whether nitrate, pH or hardness came from the tank or from the pipe."
+      },
+      {
+        "heading": "Getting a true reading",
+        "body": "Small errors change the result a lot.\n\n- Rinse the tube with tank water, then fill to the line with the bottom of the curve on the mark.\n- Hold dropper bottles straight up and down so the drops are equal in size.\n- Follow the wait time. Reading early or late shifts the colour.\n- Compare in daylight, with the tube against the white part of the card.\n- Check the expiry date.\n\nThe nitrate test is the one people get wrong. In the common two-bottle kit, the second bottle settles out. Shake it hard for at least 30 seconds, then shake the filled tube for a full minute, then wait five minutes. Skip that and it can read near zero in a tank full of nitrate.\n\nStrips are quick and good for spotting trends. Confirm anything worrying with a liquid test."
+      },
+      {
+        "heading": "Units that cause confusion",
+        "body": "In fresh water, ppm and mg/L mean the same thing.\n\nSome kits and most scientific papers report only the nitrogen part of the molecule, written as NO3-N, NO2-N or NH3-N. Most hobby kits report the whole molecule. To convert, multiply nitrate-nitrogen by 4.4 and nitrite-nitrogen by 3.3. So 10 mg/L nitrate-nitrogen is about 44 mg/L nitrate. Check your kit's leaflet before comparing with a number you read online.\n\nHardness comes in degrees or in mg/L as calcium carbonate. One degree is 17.9 mg/L. A strip showing 180 for GH means about 10 dGH.\n\nAmmonia kits report total ammonia, which is the toxic and the mostly harmless form added together. How much of it is dangerous depends on pH and temperature."
+      },
+      {
+        "heading": "What to do at each level",
+        "body": "Ammonia or nitrite:\n- 0: fine.\n- 0.25 mg/L: retest, feed less, change 25% and find the cause.\n- 0.5 to 1 mg/L: change 50% today and test daily.\n- Above 1 mg/L: change 50%, repeat within a day, and add air.\n\nNitrate:\n- Under 20 mg/L: suits almost everything.\n- 20 to 40: acceptable for most community fish.\n- 40 to 80: increase water changes.\n- Above 80: bring it down over a week or two with several moderate changes.\n\nKH:\n- 4 dKH or more: stable for most tanks.\n- 2 to 4: check monthly.\n- Under 2: pH can fall suddenly.\n\npH: compare with last month and with your tap. A drop of 0.5 or more below the tap deserves attention even if the number itself looks normal."
+      },
+      {
+        "heading": "How often to test",
+        "body": "In a new tank, or after any change to the filter, stock or medication, test ammonia and nitrite daily until they have been zero for two weeks.\n\nIn a settled tank:\n- Weekly: nitrate and a quick look at pH. Add ammonia and nitrite if anything seems off.\n- Monthly: KH and GH, plus the full set.\n- At once: whenever a fish is sick, gasping or dies. Test before you reach for medicine, because poor water is the most common cause of trouble.\n\nWrite results down with the date. One reading tells you little. A line of readings shows nitrate creeping up, KH sliding or a filter losing ground weeks before the fish show it. If a number looks odd, repeat the test before you act on it, and check that a kit still works by testing your tap water."
+      },
+      {
+        "heading": "Readings that do not make sense",
+        "body": "- Ammonia shows 0.25 all the time but fish are well and nitrite is zero. This may be the kit's lowest colour being hard to judge, or ammonia released from chloramine in tap water. Test the tap and compare.\n- Ammonia looks very high after using a conditioner. Kits based on the Nessler method give false readings with ammonia binders and formalin. Salicylate kits, which turn green, are less affected.\n- pH sits at the end of the scale. The low-range kit stops at 7.6 and at 6.0, so the real value may be beyond it. Use the high-range test.\n- Nitrate is zero in a tank with fish. Either the plants are using it all, the tank is still cycling, or the second bottle was not shaken enough.\n- pH differs between morning and evening. Plants and carbon dioxide cause that, and it is normal."
+      }
+    ],
+    "related": [
+      "ammonia-toxicity",
+      "nitrite-and-chloride",
+      "nitrate-targets",
+      "ph-and-stability",
+      "gh-kh-and-buffering"
+    ],
+    "sources": [
+      {
+        "title": "UF/IFAS Shellfish Extension: Freshwater water quality testing activity (API kit directions)",
+        "url": "https://shellfish.ifas.ufl.edu/wp-content/uploads/Activity_Aquarium_Testing-water-quality.pdf"
+      },
+      {
+        "title": "That Fish Place: API nitrate liquid test kit directions",
+        "url": "https://www.thatpetplace.com/fresh-marine-nitrate-liquid-test-kit-90-tests"
+      },
+      {
+        "title": "Merck Veterinary Manual: Summary of Water Quality Tests",
+        "url": "https://www.merckvetmanual.com/multimedia/table/a-summary-of-water-quality-tests-and-recommended-use"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "Practical Fishkeeping: How to avoid old tank syndrome",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-avoid-old-tank-syndrome/"
+      },
+      {
+        "title": "Virginia Cooperative Extension 442-659: Nitrate in household water",
+        "url": "https://pubs.ext.vt.edu/442/442-659/442-659.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ammonia-toxicity",
+    "title": "Ammonia toxicity, pH and temperature",
+    "category": "water",
+    "summary": "Your kit measures total ammonia, but only part of it is the highly toxic form. That share grows about tenfold for each full step up in pH and also rises with temperature, so the same reading can be mild in one tank and deadly in another.",
+    "tags": [
+      "ammonia",
+      "pH",
+      "temperature",
+      "toxicity",
+      "emergency",
+      "water testing"
+    ],
+    "questions": [
+      "Is 1 ppm ammonia dangerous?",
+      "Why is ammonia more toxic at high pH?",
+      "How do I calculate toxic ammonia?",
+      "My fish are gasping and ammonia is high, what do I do?",
+      "Does temperature make ammonia worse?",
+      "What is the difference between ammonia and ammonium?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Damage begins at",
+        "value": "About 0.05 mg/L un-ionised ammonia (NH3)"
+      },
+      {
+        "label": "Deadly for many fish at",
+        "value": "About 2 mg/L NH3"
+      },
+      {
+        "label": "Toxic share at 25 C, pH 7.0",
+        "value": "0.6%"
+      },
+      {
+        "label": "Toxic share at 25 C, pH 7.5",
+        "value": "1.8%"
+      },
+      {
+        "label": "Toxic share at 25 C, pH 8.0",
+        "value": "5.4%"
+      },
+      {
+        "label": "Toxic share at 25 C, pH 8.5",
+        "value": "15%"
+      },
+      {
+        "label": "Target in any stocked tank",
+        "value": "0 mg/L total ammonia"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Two forms, one test",
+        "body": "Ammonia in water exists as two forms that swap back and forth. Un-ionised ammonia, NH3, has no charge and passes easily into fish through the gills. Ionised ammonium, NH4+, has a charge and enters far less easily. The first is roughly 100 times more toxic.\n\nHobby kits measure both together and call the result ammonia. So the number on the card is not the danger level. You need pH and temperature as well.\n\nHarm begins at about 0.05 mg/L of the un-ionised form. Gills thicken and swell, fish breathe harder, grow poorly and catch infections more easily. Near 2 mg/L many fish die. Some species suffer well below these figures, so treat 0.05 as the point where damage is expected, not as a safe allowance."
+      },
+      {
+        "heading": "How much is toxic: the table",
+        "body": "Share of total ammonia that is in the toxic form, in fresh water:\n\n- pH 6.5: 0.1% at 20 C, 0.2% at 25 C, 0.3% at 30 C\n- pH 7.0: 0.4% at 20 C, 0.6% at 25 C, 0.8% at 30 C\n- pH 7.5: 1.2% at 20 C, 1.8% at 25 C, 2.5% at 30 C\n- pH 8.0: 3.8% at 20 C, 5.4% at 25 C, 7.4% at 30 C\n- pH 8.5: 11% at 20 C, 15% at 25 C, 20% at 30 C\n- pH 9.0: 28% at 20 C, 36% at 25 C, 45% at 30 C\n\nMultiply your total ammonia reading by the percentage. A reading of 1 mg/L at pH 8.0 and 25 C gives 1 x 0.054, or 0.054 mg/L of toxic ammonia, which is already harmful. The same reading at pH 7.0 gives 0.006 mg/L.\n\npH matters much more than temperature. One full pH step changes the share about tenfold. A rise of 10 C roughly doubles it."
+      },
+      {
+        "heading": "Total ammonia that reaches the harm line",
+        "body": "At 25 C, un-ionised ammonia hits 0.05 mg/L when total ammonia, measured as nitrogen, is about:\n\n- 28 mg/L at pH 6.5\n- 9 mg/L at pH 7.0\n- 2.8 mg/L at pH 7.5\n- 0.9 mg/L at pH 8.0\n- 0.3 mg/L at pH 8.5\n\nThese figures explain why a neglected soft-water tank can hold a lot of ammonia with living fish, and why a hard-water cichlid tank can lose fish at a reading that looks small.\n\nThey are not permission to leave ammonia in acidic water. The balance shifts the moment pH rises, which is what happens during a large water change with alkaline tap water, or in a planted tank on a bright afternoon. High total ammonia also makes it harder for fish to get rid of their own waste. Zero is the target at every pH."
+      },
+      {
+        "heading": "What to do right now",
+        "body": "If ammonia is present and fish are in trouble:\n\n- Stop feeding for a day or two. Healthy adult fish manage easily.\n- Test pH, temperature and ammonia, then work out the toxic share.\n- Change 50% of the water with dechlorinated water at the same temperature. If tank pH is below 7 and ammonia is above about 5 mg/L, do not do one big change with alkaline tap water. The pH jump could turn the ammonia toxic. Use an ammonia-binding conditioner first, then several smaller changes over the day, or move the fish to clean water that matches the tank.\n- Add an air stone or point the filter outlet at the surface.\n- Do not add anything that raises pH.\n- Retest after an hour and again the next morning.\n\nFast breathing, red or dark gills, and fish lying on the bottom or hanging at the top all fit ammonia poisoning, but low oxygen and nitrite look much the same. Test for each."
+      },
+      {
+        "heading": "Finding the cause",
+        "body": "Ammonia in an established tank always has a reason:\n\n- A filter that was off, washed under the tap, or had all its media replaced.\n- A dead fish or snail out of sight.\n- Overfeeding, or a new batch of fish.\n- Medication that harmed the filter.\n- KH used up, so the filter microbes have stalled.\n- Chloramine in tap water, which leaves ammonia behind when it is neutralised.\n\nFix the cause as well as the reading. Until the filter recovers, treat the tank as if it were new: test daily, feed lightly, and change water whenever ammonia or nitrite shows.\n\nKeep a spare sponge running in the filter. It is the quickest repair when something goes wrong. An ammonia-binding conditioner is worth having for emergencies, though it only buys time and does not remove the nitrogen from the tank."
+      }
+    ],
+    "related": [
+      "reading-test-results",
+      "nitrogen-cycle",
+      "old-tank-syndrome",
+      "hard-water-tanks",
+      "chlorine-and-chloramine"
+    ],
+    "sources": [
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "Seachem: Prime product page and directions",
+        "url": "https://www.seachem.com/prime.php"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "nitrite-and-chloride",
+    "title": "Nitrite poisoning and how chloride protects fish",
+    "category": "water",
+    "summary": "Nitrite gets into fish through the gills and stops blood carrying oxygen. Chloride from plain salt competes for the same entry point, so a small dose protects fish while you bring nitrite down.",
+    "tags": [
+      "nitrite",
+      "salt",
+      "chloride",
+      "brown blood",
+      "emergency",
+      "cycling"
+    ],
+    "questions": [
+      "What level of nitrite is dangerous for fish?",
+      "How much salt do I add for nitrite poisoning?",
+      "Why are my fish gasping when oxygen is fine?",
+      "Is aquarium salt safe for corydoras and plants?",
+      "How do I lower nitrite fast?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Target",
+        "value": "0 mg/L"
+      },
+      {
+        "label": "Harm possible from",
+        "value": "About 0.1 mg/L nitrite-nitrogen (0.33 mg/L nitrite)"
+      },
+      {
+        "label": "Chloride to nitrite ratio",
+        "value": "At least 10 to 1 by weight"
+      },
+      {
+        "label": "Emergency salt dose",
+        "value": "16 g plain salt per 100 L gives about 100 mg/L chloride"
+      },
+      {
+        "label": "Protects against",
+        "value": "Up to about 10 mg/L nitrite at 100 mg/L chloride"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What nitrite does",
+        "body": "Fish take up chloride from the water through special cells in their gills, because fresh water is always short of it. Nitrite is close enough in size and charge to go in by the same route. A fish can end up with far more nitrite in its blood than there is in the water around it.\n\nOnce inside, nitrite changes haemoglobin into methaemoglobin, which cannot carry oxygen. Blood turns from red to brown, and so do the gills. The fish suffocates in water full of oxygen.\n\nSigns are gasping at the surface, fast gill movement, listless hovering, and sudden deaths, often of the larger or more active fish first. Affected fish may recover over a day or two once nitrite is gone and oxygen is high."
+      },
+      {
+        "heading": "How much is too much",
+        "body": "Tolerance varies hugely between species. In 96-hour tests, the level that killed half the fish was under 1 mg/L nitrite-nitrogen for some trout and about 140 for largemouth bass. Catfish are among the sensitive ones. Few ornamental species have been tested, so assume yours are sensitive.\n\n- 0: normal for a working filter.\n- 0.25 mg/L: feed less, test daily, change 25 to 50% of the water.\n- 0.5 to 1 mg/L: change 50% today and add salt.\n- Above 1 mg/L: change 50%, add salt, add air, and repeat the next day.\n\nVeterinary tables list trouble from 0.1 mg/L measured as nitrogen, which is about 0.33 mg/L on a kit that reads nitrite. Warm water makes nitrite worse because it holds less oxygen while fish need more. Low chloride makes it worse too, so soft-water tanks are at the greatest risk."
+      },
+      {
+        "heading": "Using salt",
+        "body": "Plain sodium chloride, sold as aquarium salt or as cooking salt without additives, is about 60% chloride. At least 10 mg/L of chloride for each 1 mg/L of nitrite blocks most of the uptake. Some studies suggest a higher ratio gives fuller protection, so round up.\n\nA simple dose is 16 g per 100 L, which gives about 100 mg/L chloride. That covers nitrite readings up to about 10 mg/L.\n\n- Weigh the salt. Spoon measures vary with grain size.\n- Dissolve it in a jug of tank water and pour it in slowly near the filter outlet over half an hour.\n- After a water change, replace only the salt that left with the old water.\n- Salt does not evaporate. It leaves only through water changes.\n\nAt 0.16 g per litre this is far weaker than the salt baths used for parasites, and most fish and plants accept it. Salt can still harm shrimp, snails, loaches, catfish, elephantnose fish, wild Amazon fish and some plants. For these, rely on water changes."
+      },
+      {
+        "heading": "Bringing nitrite down",
+        "body": "Salt shields the fish. It does not remove nitrite. Do these as well:\n\n- Change 50% of the water, then test again. Repeat daily until nitrite is under 0.25 mg/L.\n- Cut feeding to a small amount every second day.\n- Add an air stone. Fish with damaged blood need as much oxygen as they can get.\n- Leave the filter media alone and keep it running.\n- Check KH and pH. The microbes that clear nitrite stall when KH is used up.\n- Add mature media from a healthy tank if you can get it.\n\nDo not add fish, and do not medicate for a disease you have not confirmed. Gasping in a tank that is a few weeks old is nitrite or ammonia until a test says otherwise. When nitrite has stayed at zero for two weeks, let normal water changes carry the salt out."
+      }
+    ],
+    "related": [
+      "fish-in-cycling",
+      "nitrogen-cycle",
+      "ammonia-toxicity",
+      "reading-test-results"
+    ],
+    "sources": [
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "Nitrite Poisoning or Brown Blood Disease (Auburn/Alabama Extension, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Nitrite-Poisoning-or-Brown-Blood-Disease-A-Preventable-Problem.pdf"
+      },
+      {
+        "title": "Global Seafood Alliance: Nitrite toxicity by species and conditions",
+        "url": "https://www.globalseafood.org/advocate/nitrite-toxicity-affected-by-species-susceptibility-environmental-conditions/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "nitrate-targets",
+    "title": "Nitrate: what level to aim for",
+    "category": "water",
+    "summary": "Nitrate is the end product of filtration and the best gauge of whether your water changes keep pace. Aim for under 40 mg/L in most community tanks and under 20 mg/L for sensitive fish, fry and shrimp.",
+    "tags": [
+      "nitrate",
+      "water changes",
+      "plants",
+      "water testing",
+      "algae"
+    ],
+    "questions": [
+      "What nitrate level is safe for fish?",
+      "How do I lower nitrates in my fish tank?",
+      "Is 80 ppm nitrate dangerous?",
+      "Why is my nitrate high after a water change?",
+      "Can plants remove nitrate?",
+      "My tap water has nitrate, what can I do?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Community target",
+        "value": "Under 40 mg/L nitrate (NO3)"
+      },
+      {
+        "label": "Sensitive fish, fry and shrimp",
+        "value": "Under 20 mg/L"
+      },
+      {
+        "label": "Lower it soon if above",
+        "value": "80 mg/L"
+      },
+      {
+        "label": "Listed as toxic in veterinary tables from",
+        "value": "70 mg/L nitrate-nitrogen (about 310 mg/L nitrate)"
+      },
+      {
+        "label": "US tap water limit",
+        "value": "10 mg/L nitrate-nitrogen (about 45 mg/L nitrate)"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How harmful is it?",
+        "body": "Nitrate is far less toxic than ammonia or nitrite, and the evidence on exact limits is mixed. A veterinary reference gives a normal freshwater range of under 20 mg/L and lists clear toxicity from about 310 mg/L. Extension sources warn about levels above 250 mg/L in closed systems. In one trial, young tilapia showed no severe effects over 30 days at levels far higher than any home tank should reach.\n\nTilapia are tough, though, and 30 days is short. Reviews of wild species find that fish eggs, fry and some invertebrates are harmed at much lower levels over long exposure, and few aquarium species have been studied at all.\n\nSo the usual targets are cautious on purpose. Under 40 mg/L is sensible for general community fish. Under 20 mg/L is better for discus, many wild-caught fish, fry and shrimp. These are care targets, not poison thresholds."
+      },
+      {
+        "heading": "What the number really tells you",
+        "body": "Nitrate rises with every meal. That makes it a useful stand-in for everything else that builds up between water changes and that you cannot test for easily, such as dissolved organic waste.\n\nTwo readings tell you most of what you need. Test just before a water change, then again just before the next one. The difference, after allowing for the change itself, is your weekly rise.\n\n- A rise of 5 mg/L a week: light stocking or many plants.\n- 10 to 20 mg/L a week: a typical community tank.\n- 30 mg/L or more: heavy stocking, heavy feeding, or dirt trapped in the filter and gravel.\n\nA very low reading in a tank with fish can mean strong plant growth. It can also mean the test was not shaken enough, which is a common mistake."
+      },
+      {
+        "heading": "Lowering it",
+        "body": "Water changes are the reliable method. A 50% change halves nitrate if the tap water has none. If nitrate is above 80 mg/L, bring it down over one to two weeks with changes of 25 to 30% every two or three days. Fish that have lived in old water for months are adapted to it, and other things such as pH and hardness have usually drifted too.\n\nTo slow the rise:\n\n- Feed less. This is the quickest win in most tanks.\n- Clean mechanical sponges in tank water every few weeks, and siphon loose dirt from the gravel.\n- Grow fast plants. Floating plants and quick stems take up the most.\n- Reconsider the number of fish.\n\nResins that absorb nitrate work but need regular recharging or replacing. They suit problem tap water better than an overstocked tank."
+      },
+      {
+        "heading": "When the tap water is the problem",
+        "body": "Test your tap. In the US, public supplies may contain up to 10 mg/L nitrate-nitrogen, which is about 45 mg/L on a hobby kit. Private wells in farming areas can be higher and are not routinely checked. If you have a well, test it for your own household too, because nitrate is a risk for infants.\n\nWater changes cannot take the tank below the tap level. Your options are:\n\n- Mix tap water with reverse osmosis water, which has little nitrate, and add minerals back as needed.\n- Use a nitrate resin on the tap water before it goes in.\n- Lean on fast-growing plants.\n\nBoiling does not help. It drives off water and leaves the nitrate behind at a higher concentration. Ordinary carbon and sediment filters do not remove it either.\n\nJudge your routine by the gap between tank and tap. A tank more than 40 mg/L above the tap needs larger or more frequent changes."
+      }
+    ],
+    "related": [
+      "water-change-sizing",
+      "reading-test-results",
+      "nitrogen-cycle",
+      "ro-water-and-remineralising",
+      "old-tank-syndrome"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "The Fish Site: Chronic exposure to high nitrate in juvenile Nile tilapia",
+        "url": "https://thefishsite.com/articles/chronic-exposure-to-high-nitrate-concentration-reduces-growth-and-affects-health-of-juvenile-nile-tilapia-in-ras"
+      },
+      {
+        "title": "Virginia Cooperative Extension 442-659: Nitrate in household water",
+        "url": "https://pubs.ext.vt.edu/442/442-659/442-659.html"
+      },
+      {
+        "title": "Practical Fishkeeping: How to avoid old tank syndrome",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-avoid-old-tank-syndrome/"
+      },
+      {
+        "title": "That Fish Place: API nitrate liquid test kit directions",
+        "url": "https://www.thatpetplace.com/fresh-marine-nitrate-liquid-test-kit-90-tests"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "ph-and-stability",
+    "title": "pH and why stability matters more than a perfect number",
+    "category": "water",
+    "summary": "Most freshwater fish live well anywhere from about 6.5 to 8.0 if the value holds steady. Chasing a target with bottled acids and bases causes more harm than a pH that is slightly off.",
+    "tags": [
+      "pH",
+      "KH",
+      "stability",
+      "acclimation",
+      "carbon dioxide"
+    ],
+    "questions": [
+      "What pH should my fish tank be?",
+      "How do I lower the pH in my aquarium?",
+      "Why does my pH keep changing?",
+      "Is pH 8 too high for tetras?",
+      "Do pH up and pH down products work?",
+      "How fast can pH change without hurting fish?"
+    ],
+    "keyFacts": [
+      {
+        "label": "General range for freshwater fish",
+        "value": "6.5 to 8.0 for mixed tanks, up to 9.0 for hard-water species"
+      },
+      {
+        "label": "Harmful swing",
+        "value": "2 units or more in a short time"
+      },
+      {
+        "label": "Aim to keep changes under",
+        "value": "About 0.3 units a day"
+      },
+      {
+        "label": "Normal daily swing with plants",
+        "value": "0.2 to 0.5 units"
+      },
+      {
+        "label": "What holds pH steady",
+        "value": "KH, ideally 4 dKH or more"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What pH measures",
+        "body": "pH shows how acidic or alkaline water is, on a scale where 7 is neutral. Each whole step is a tenfold change, so pH 6 is ten times more acidic than pH 7.\n\nIn a tank, pH is the result of other things rather than a setting. Three matter most:\n\n- KH, the bicarbonate in the water, pushes pH up and holds it there.\n- Carbon dioxide, from fish, microbes and injected gas, pushes it down.\n- Acids from the filter process, wood, peat and leaves use up KH and bring pH down over weeks.\n\nThis is why pH products often disappoint. An acid added to water with plenty of KH drops the reading for a few hours, then it climbs back as carbon dioxide leaves. The fish get two swings and the pH ends up almost where it began."
+      },
+      {
+        "heading": "What fish need",
+        "body": "Veterinary references give 6.5 to 9.0 as the general range for freshwater fish, with outer survival limits around 4 and 10. Within that range each species has a comfortable band, listed on its page in this app.\n\nTank-bred fish from soft-water species are usually fine at pH 7.5 to 8. Wild-caught fish, and fish you want to breed, are less flexible. In many of those cases hardness matters more than pH itself. Eggs of soft-water fish can fail in hard water even when the adults look well.\n\nIf your tap water is 7.8 and stable, choose fish that suit it. That is cheaper, safer and less work than changing the water for ever. If you have your heart set on soft-water species that will not accept your tap water, change hardness first, using reverse osmosis water. pH will follow."
+      },
+      {
+        "heading": "Swings: what is normal and what is not",
+        "body": "Planted tanks move by 0.2 to 0.5 units a day. Plants take in carbon dioxide under light, so pH is highest in the late afternoon and lowest before dawn. Healthy fish handle this. Many natural waters swing further.\n\nSudden jumps are different. Guidance for fish ponds describes a quick change of 2 units or more as harmful, above all to fry. Laboratory studies disagree on smaller jumps, and much of what is called pH shock may be due to changes in mineral content, temperature or ammonia at the same moment.\n\nFor the keeper the safe practice does not depend on settling that argument. Match new water to the tank, make changes of moderate size, and bring new fish across gradually. If you must shift pH on purpose, move it by no more than about 0.3 units a day."
+      },
+      {
+        "heading": "Changing pH safely, if you need to",
+        "body": "To raise it and keep it up:\n\n- Add crushed coral or aragonite to the filter or substrate. It dissolves slowly and lifts KH, GH and pH together.\n- Use sodium bicarbonate for a measured increase. About 3 g per 100 L adds 1 dKH. Dissolve it first and add no more than 1 to 2 dKH a day.\n- Increase surface movement if carbon dioxide is high.\n\nTo lower it:\n\n- Reduce KH by mixing in reverse osmosis water. Without this step, little else works for long.\n- Then use wood, peat or leaf litter for a gentle drop.\n\nNever raise pH while ammonia is present. The toxic share grows about tenfold for each full step. Test ammonia first, and if it is above zero, fix that before touching pH."
+      },
+      {
+        "heading": "Reading a pH problem",
+        "body": "- Slowly falling over months: KH is being used up. Change more water, more often, and test KH.\n- Lower than the tap by 0.5 or more: the same cause, or carbon dioxide building up from poor surface movement. Leave a glass of tank water out overnight with an air stone in it. If its pH rises by a lot, carbon dioxide is the reason.\n- Higher than the tap: tap water often holds extra carbon dioxide under pressure, so let a glass stand for a day and test again. If the tank is still higher, look for limestone, coral or shells.\n- Stuck at the end of the colour chart: the kit has run out of range. The low-range test cannot show anything above 7.6.\n\nIf the fish look well and the value has not changed for months, leave it alone."
+      }
+    ],
+    "related": [
+      "gh-kh-and-buffering",
+      "ammonia-toxicity",
+      "old-tank-syndrome",
+      "tannins-and-blackwater",
+      "hard-water-tanks"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "SRAC 464: Interactions of pH, Carbon Dioxide, Alkalinity and Hardness in Fish Ponds",
+        "url": "https://srac-aquaponics.tamu.edu/fact-sheets/serve/4"
+      },
+      {
+        "title": "Aquarium Science: Rapid thermal and pH shifts (summary of studies)",
+        "url": "https://aquariumscience.org/index.php/4-8-1-rapid-thermal-and-ph-shifts"
+      },
+      {
+        "title": "Practical Fishkeeping: FAQs on lowering hardness",
+        "url": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-lowering-hardness/"
+      },
+      {
+        "title": "Practical Fishkeeping: How to avoid old tank syndrome",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-avoid-old-tank-syndrome/"
+      },
+      {
+        "title": "UF/IFAS Shellfish Extension: Freshwater water quality testing activity (API kit directions)",
+        "url": "https://shellfish.ifas.ufl.edu/wp-content/uploads/Activity_Aquarium_Testing-water-quality.pdf"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "gh-kh-and-buffering",
+    "title": "GH, KH and buffering explained",
+    "category": "water",
+    "summary": "GH is the calcium and magnesium your animals and plants use. KH is the bicarbonate that keeps pH from falling. They often come together from limestone, but they do different jobs and can be changed separately.",
+    "tags": [
+      "GH",
+      "KH",
+      "hardness",
+      "alkalinity",
+      "buffering",
+      "pH"
+    ],
+    "questions": [
+      "What is the difference between GH and KH?",
+      "How do I raise KH in my aquarium?",
+      "What GH do my fish need?",
+      "Why does my pH crash?",
+      "How much baking soda should I add to raise KH?",
+      "Is my tap water hard or soft?"
+    ],
+    "keyFacts": [
+      {
+        "label": "1 dGH or 1 dKH",
+        "value": "17.9 mg/L as CaCO3"
+      },
+      {
+        "label": "Soft / moderately hard / hard / very hard",
+        "value": "0 to 3.4 / 3.4 to 6.7 / 6.7 to 10 / over 10 dGH"
+      },
+      {
+        "label": "Good KH for most tanks",
+        "value": "4 to 8 dKH"
+      },
+      {
+        "label": "Filter microbes stop near",
+        "value": "1 dKH"
+      },
+      {
+        "label": "Baking soda for +1 dKH",
+        "value": "About 3 g per 100 L"
+      },
+      {
+        "label": "KH used per 10 mg/L nitrate produced",
+        "value": "About 0.9 dKH"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "GH: the minerals animals use",
+        "body": "General hardness counts calcium and magnesium. Fish use calcium for bones, scales, nerves and for keeping salts in their bodies. Snails and shrimp need it for shells. Plants need both.\n\nWater with almost no hardness is risky. Veterinary tables link hardness under 20 mg/L, about 1 dGH, with sudden deaths, and the usual cause is filling a tank with distilled or reverse osmosis water without adding minerals.\n\nRough groups:\n\n- 1 to 6 dGH: many tetras, rasboras, discus, dwarf cichlids from South America, and most bee shrimp.\n- 4 to 12 dGH: most community fish, cherry shrimp, corydoras and plants.\n- 10 to 20 dGH: livebearers, rift lake cichlids and most snails.\n\nThese bands overlap. Tank-bred fish usually accept water a few degrees outside their band when it is steady."
+      },
+      {
+        "heading": "KH: the acid absorber",
+        "body": "Carbonate hardness is a measure of alkalinity, mostly bicarbonate. When acid enters the water, bicarbonate reacts with it and pH barely moves. When the bicarbonate is gone, the next bit of acid makes pH fall sharply.\n\nAcid enters every tank, all the time, because the filter makes it. Turning 1 mg/L of ammonia-nitrogen into nitrate uses about 7 mg/L of alkalinity, or 0.4 dKH. Put in a form you can test, each 10 mg/L rise in nitrate uses up to 0.9 dKH. Plants and some microbes give part of it back, so the true loss is often smaller.\n\nA tank with 3 dKH and nitrate climbing 20 mg/L a week could lose most of its buffer within two weeks if no water is changed. The same tank at 8 dKH has far more room. Regular water changes refill KH as well as removing waste."
+      },
+      {
+        "heading": "How the two differ",
+        "body": "Limestone puts calcium and bicarbonate into water together, so GH and KH are often similar in tap water. They can also separate:\n\n- High GH, low KH: water with gypsum or added calcium chloride. Plenty of minerals but little protection from a pH drop.\n- Low GH, high KH: water from a household softener, or a tank dosed with baking soda. Softeners swap calcium and magnesium for sodium, so this water is a poor choice for fish.\n- KH above GH in nature: Lake Tanganyika and Lake Malawi both show this, because their bicarbonate is balanced partly by sodium.\n\nA pH kit cannot tell you either value. Two tanks can both read 7.4 while one is stable for months and the other is a week from trouble. Test KH and GH directly with drop kits. Count the drops until the colour changes. Usually each drop is one degree."
+      },
+      {
+        "heading": "How much KH to aim for",
+        "body": "- Under 2 dKH: only for deliberate soft-water setups with light stocking, frequent small water changes and close testing.\n- 2 to 4 dKH: workable for soft-water fish and planted tanks. Check monthly.\n- 4 to 8 dKH: a comfortable range for most community tanks.\n- 8 dKH and up: suits livebearers, goldfish and rift lake cichlids.\n\nVeterinary guidance calls alkalinity of 100 to 250 mg/L moderate and good for most fish. That is about 6 to 14 dKH. It counts anything under 50 mg/L, about 3 dKH, as low.\n\nTwo cautions apply when KH is low. The filter works less well, and copper medicines become much more dangerous. Copper sulphate should not be used below 50 mg/L alkalinity."
+      },
+      {
+        "heading": "Raising and lowering them",
+        "body": "Raise KH only: sodium bicarbonate, about 3 g per 100 L for 1 dKH. Dissolve it first, and add no more than 1 to 2 dKH a day because pH rises with it.\n\nRaise GH only: a mineral mix made for this purpose. Seachem Equilibrium, for example, adds about 3 dGH at 20 g per 100 L and does not affect KH.\n\nRaise both: crushed coral, aragonite sand or limestone. They dissolve faster in acidic water and slow down as the water hardens, so they are hard to overdo.\n\nLower both: mix in reverse osmosis or clean rainwater. For half the hardness, use half pure water. Peat has a small softening effect that is hard to control.\n\nDo not use water from a household softener, and do not try to remove hardness with acid. Acid lowers KH and pH but leaves GH where it was."
+      },
+      {
+        "heading": "Making changes without stress",
+        "body": "Fish control the salt balance in their bodies against the water around them, so a sharp change in minerals is hard work for them. Change hardness through several water changes spread over one to three weeks, aiming for no more than 2 or 3 degrees a week in a stocked tank.\n\nMix and test the new water in a bucket before it goes in. Once you find a recipe that works, write it down and use it every time. A steady 5 dKH does more good than a perfect 6 that varies from week to week.\n\nTest KH and GH monthly, and after you add rock, substrate or wood. If KH in the tank is 2 degrees or more below what you put in, your water changes are not keeping up with the acid being made. Increase their size or frequency before you reach for a powder."
+      }
+    ],
+    "related": [
+      "ph-and-stability",
+      "ro-water-and-remineralising",
+      "hard-water-tanks",
+      "old-tank-syndrome",
+      "tds-and-conductivity"
+    ],
+    "sources": [
+      {
+        "title": "USGS Water Science School: Hardness of Water",
+        "url": "https://www.usgs.gov/special-topic/water-science-school/science/hardness-water"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "CWEA: How Alkalinity Affects Nitrification",
+        "url": "https://www.cwea.org/news/how-alkalinity-affects-nitrification/"
+      },
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "Practical Fishkeeping: FAQs on lowering hardness",
+        "url": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-lowering-hardness/"
+      },
+      {
+        "title": "Seachem: Equilibrium product page and directions",
+        "url": "https://www.seachem.com/equilibrium.php"
+      },
+      {
+        "title": "SRAC 464: Interactions of pH, Carbon Dioxide, Alkalinity and Hardness in Fish Ponds",
+        "url": "https://srac-aquaponics.tamu.edu/fact-sheets/serve/4"
+      },
+      {
+        "title": "The Cichlid Fishes of Lake Malawi: Chemical composition of lake water",
+        "url": "https://www.malawicichlids.com/mw01011.htm"
+      },
+      {
+        "title": "Practical Fishkeeping: How to avoid old tank syndrome",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-avoid-old-tank-syndrome/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tds-and-conductivity",
+    "title": "TDS and conductivity: what the meter can and cannot tell you",
+    "category": "water",
+    "summary": "A TDS meter estimates everything dissolved in the water from how well it conducts electricity. It is excellent for spotting change and checking pure water, but it cannot say what the dissolved material is.",
+    "tags": [
+      "TDS",
+      "conductivity",
+      "shrimp",
+      "RO water",
+      "testing"
+    ],
+    "questions": [
+      "What should TDS be in a fish tank?",
+      "Is high TDS bad for fish?",
+      "What is the difference between TDS and GH?",
+      "Why does my TDS keep going up?",
+      "Do I need a TDS meter for shrimp?"
+    ],
+    "keyFacts": [
+      {
+        "label": "What the meter measures",
+        "value": "Electrical conductivity, converted to ppm"
+      },
+      {
+        "label": "Usual conversion",
+        "value": "ppm = microsiemens x 0.5 to 0.7, depending on the meter"
+      },
+      {
+        "label": "Fresh RO water",
+        "value": "0 to 10 ppm"
+      },
+      {
+        "label": "1 dGH of calcium and magnesium",
+        "value": "17.9 mg/L as CaCO3"
+      },
+      {
+        "label": "Lake Malawi / Lake Tanganyika conductivity",
+        "value": "About 215 / 610 microsiemens"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What is being measured",
+        "body": "TDS stands for total dissolved solids: minerals, salts, nitrate, fertiliser and a little organic matter. The pocket meter does not weigh any of it. It passes a small current through the water, reads the conductivity and multiplies by a fixed factor.\n\nThat factor is a guess. Many cheap meters use 0.5. Natural waters mostly fall between 0.55 and 0.75, and unusual waters go well outside that. The US Geological Survey notes there is no single conversion that fits all water. Two meters can therefore give different ppm for the same glass.\n\nThe fix is easy. Use one meter, stick to it, and compare readings only with your own earlier ones. If a guide gives a target in ppm, check which factor it assumes, or compare in microsiemens, which needs no conversion."
+      },
+      {
+        "heading": "What it cannot tell you",
+        "body": "A reading of 200 ppm could be healthy hard water, soft water with a lot of nitrate, or water with table salt in it. The meter gives the same number for all three.\n\nIt also misses some of the most important things. Ammonia and nitrite at dangerous levels add only a point or two, so they are lost in the noise. Chlorine does not show. Most tannins and dissolved organic waste carry little charge and barely register.\n\nSo a good TDS reading never means the water is safe. Ammonia, nitrite, nitrate, KH and GH still need their own tests. Treat the TDS meter as a smoke alarm. It tells you something changed, and the drip tests tell you what."
+      },
+      {
+        "heading": "Where it earns its keep",
+        "body": "- Checking reverse osmosis water. A reading that climbs above about 10 ppm, or above 5 to 10% of your tap reading, means the membrane or resin needs attention.\n- Mixing water. Once you have a recipe that tests well for GH and KH, note its TDS. You can then repeat it in seconds.\n- Shrimp keeping. Shrimp moult badly when minerals swing, so keepers track TDS to hold water steady between changes.\n- Matching new arrivals. Compare the bag water with the tank. A big gap calls for a slower introduction.\n- Watching for creep. If TDS rises week after week, minerals are building up from evaporation, fertiliser, food or dissolving rock.\n\nRinse the probe in pure water after use, keep it capped, and check it against a calibration solution a few times a year."
+      },
+      {
+        "heading": "Sensible ranges and dealing with creep",
+        "body": "There is no single healthy value. As rough guides on a meter with a 0.5 factor:\n\n- Soft-water fish and bee shrimp: 80 to 180 ppm\n- Most community fish and cherry shrimp: 150 to 300 ppm\n- Livebearers and Malawi cichlids: 200 to 450 ppm\n\nStability matters more than the exact figure. Fish that have lived in 350 ppm water for a year are better left there than dropped into 150 in one afternoon.\n\nWhen TDS creeps up, first ask why. Topping up evaporation with tap water is the usual cause. Switch top-ups to pure water, change a little more water each week, and look for limestone or shell in the tank. Bring the number down over several changes. Aim to move it by no more than about 10 to 15% at a time, especially with shrimp."
+      }
+    ],
+    "related": [
+      "gh-kh-and-buffering",
+      "ro-water-and-remineralising",
+      "topping-up-and-evaporation",
+      "reading-test-results"
+    ],
+    "sources": [
+      {
+        "title": "USGS: Specific Conductance (Techniques and Methods 9-A6.3)",
+        "url": "https://pubs.usgs.gov/publication/tm9A6.3"
+      },
+      {
+        "title": "PlanetCalc: Electrical conductivity and total dissolved solids",
+        "url": "https://planetcalc.com/9427/"
+      },
+      {
+        "title": "USGS Water Science School: Hardness of Water",
+        "url": "https://www.usgs.gov/special-topic/water-science-school/science/hardness-water"
+      },
+      {
+        "title": "The Cichlid Fishes of Lake Malawi: Chemical composition of lake water",
+        "url": "https://www.malawicichlids.com/mw01011.htm"
+      },
+      {
+        "title": "Seachem: Equilibrium product page and directions",
+        "url": "https://www.seachem.com/equilibrium.php"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "chlorine-and-chloramine",
+    "title": "Making tap water safe: chlorine and chloramine",
+    "category": "water",
+    "summary": "The disinfectant that keeps tap water safe for people damages gills and kills filter microbes. Treat every litre of new tap water, and find out whether your supplier uses chlorine or chloramine, because standing water only removes one of them.",
+    "tags": [
+      "chlorine",
+      "chloramine",
+      "tap water",
+      "conditioner",
+      "dechlorinator",
+      "water changes"
+    ],
+    "questions": [
+      "Do I need water conditioner for tap water?",
+      "Can I just let tap water sit overnight?",
+      "How do I know if my water has chloramine?",
+      "What happens if I forget dechlorinator?",
+      "How much water conditioner should I use?",
+      "Does boiling remove chlorine?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Chlorine harm to fish begins at",
+        "value": "About 0.02 mg/L"
+      },
+      {
+        "label": "Deaths reported from",
+        "value": "About 0.04 mg/L"
+      },
+      {
+        "label": "US limit in tap water",
+        "value": "4 mg/L, about 100 to 200 times the harmful level"
+      },
+      {
+        "label": "Ammonia released from 2 mg/L chloramine",
+        "value": "About 0.4 mg/L as nitrogen"
+      },
+      {
+        "label": "Standing for 24 hours removes",
+        "value": "Most chlorine, not chloramine"
+      },
+      {
+        "label": "Seachem Prime standard dose",
+        "value": "5 ml per 200 L"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why it matters",
+        "body": "Water suppliers add a disinfectant so that water stays safe to drink all the way to your tap. In the US the legal limit is 4 mg/L. Fish begin to suffer at about 0.02 mg/L and can die at about 0.04 mg/L, so ordinary tap water can carry a hundred times more than they can stand.\n\nChlorine burns gill tissue and skin. A large untreated change can kill within hours. Small untreated changes do quieter damage: cloudy eyes, extra slime, fast breathing and fish that keep falling ill. It also kills the microbes in your filter, which leads to ammonia a day or two later.\n\nThe right level in an aquarium is zero. Private well water usually has no disinfectant, but it can hold metals, nitrate or a lot of carbon dioxide, so test it before use."
+      },
+      {
+        "heading": "Chlorine or chloramine?",
+        "body": "Chlorine is a dissolved gas. It leaves water within about a day, faster with an air stone.\n\nChloramine is made by joining chlorine and ammonia. Suppliers like it because it lasts longer in the pipes. That also means it does not leave a bucket overnight. More than one in five people in the US get water treated this way, and suppliers can switch between the two at certain times of year.\n\nTo find out which you have, read the annual water report on your supplier's website or phone them. At home, use a pool or aquarium kit that shows both free and total chlorine. If total is clearly higher than free, chloramine is present. An ammonia test on fresh tap water that reads 0.25 to 1 mg/L is another hint.\n\nIf you do not know, assume chloramine."
+      },
+      {
+        "heading": "Using a conditioner properly",
+        "body": "Most conditioners use a thiosulfate-type chemical that neutralises chlorine in seconds. With chloramine, the chlorine part is destroyed and the ammonia part is set free. At 2 mg/L of chloramine that is about 0.4 mg/L of ammonia-nitrogen. A healthy filter clears it within hours. In a new tank, or one at high pH, it can do harm, so choose a product that also binds ammonia.\n\n- Filling from buckets: dose for the volume of the bucket, stir, wait a minute or two, then pour.\n- Filling straight from a hose: put the conditioner in first and dose for the whole tank volume, not just the new water, because untreated water is entering all the time.\n- Follow the label. Prime, for example, uses 5 ml for 200 L of new water. Its maker allows up to five times that in an emergency.\n\nDo not overdose for no reason. These chemicals can use up some oxygen."
+      },
+      {
+        "heading": "Other ways to remove it",
+        "body": "- Standing or aerating for 24 hours works for chlorine only. Confirm with a test.\n- Activated carbon removes both if water passes slowly through enough of it. Small, old or fast-flowing cartridges let chloramine through.\n- Reverse osmosis units use carbon ahead of the membrane, because chlorine ruins most membranes. Replace that carbon on schedule. On chloramine supplies, use a cartridge rated for it.\n- Boiling drives off chlorine but is slow and wasteful, and it concentrates nitrate.\n\nWhichever method you choose, test treated water for total chlorine now and then. It should read zero.\n\nSuppliers sometimes raise the dose after heavy rain, pipe repairs or in hot weather. If the tap smells strongly of pool water, test it, and dose for the higher level or wait a few days before a large change."
+      },
+      {
+        "heading": "If you forgot",
+        "body": "Act at once, even if the fish look fine.\n\n- Add conditioner now, dosed for the full tank volume. It works within a minute or two.\n- Turn up the air. Damaged gills need more oxygen.\n- Do not change more water until you have checked what is coming out of the tap.\n- Keep the lights low and do not feed that day.\n\nWatch for gasping, darting, pale or bleeding gills, and slime coming away from the skin. Some fish that survive the first hours develop infections over the next week, so keep the water very clean and avoid adding anything new.\n\nTest ammonia and nitrite every day for a week. Part of the filter may have died. If either shows, treat the tank as new: light feeding, 25 to 50% changes with treated water, and patience."
+      }
+    ],
+    "related": [
+      "water-change-sizing",
+      "fish-in-cycling",
+      "ro-water-and-remineralising",
+      "ammonia-toxicity"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a Home for Fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      },
+      {
+        "title": "US EPA: Chloramines in Drinking Water",
+        "url": "https://www.epa.gov/dwreginfo/chloramines-drinking-water"
+      },
+      {
+        "title": "40 CFR 141.65: Maximum residual disinfectant levels",
+        "url": "https://www.law.cornell.edu/cfr/text/40/141.65"
+      },
+      {
+        "title": "Water Quality Association: Chloramine fact sheet",
+        "url": "https://wqa.org/wp-content/uploads/2022/09/2014_Chloramine.pdf"
+      },
+      {
+        "title": "UF/IFAS FA171: Chlorine, Friend or Foe?",
+        "url": "https://ask.ifas.ufl.edu/publication/FA171/pdf"
+      },
+      {
+        "title": "Seachem: Prime product page and directions",
+        "url": "https://www.seachem.com/prime.php"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ro-water-and-remineralising",
+    "title": "RO water and how to remineralise it",
+    "category": "water",
+    "summary": "Reverse osmosis water is nearly pure, which makes it a blank page. Mix it with tap water or add minerals to a measured GH and KH before it goes in the tank. Never use it alone for water changes.",
+    "tags": [
+      "RO water",
+      "remineralising",
+      "soft water",
+      "GH",
+      "KH",
+      "shrimp"
+    ],
+    "questions": [
+      "Can I use RO water in my aquarium?",
+      "How do I remineralise RO water?",
+      "How much RO should I mix with tap water?",
+      "Is distilled water safe for fish?",
+      "Do I need RO water for discus or shrimp?",
+      "Can I use water from my water softener?"
+    ],
+    "keyFacts": [
+      {
+        "label": "RO water content",
+        "value": "GH 0, KH 0, TDS about 0 to 10 ppm"
+      },
+      {
+        "label": "Waste water, WaterSense-labelled home units",
+        "value": "Up to 2.3 L drained per litre made"
+      },
+      {
+        "label": "Tap share needed",
+        "value": "Target hardness divided by tap hardness"
+      },
+      {
+        "label": "Seachem Equilibrium",
+        "value": "20 g per 100 L adds about 3 dGH, no KH"
+      },
+      {
+        "label": "Baking soda",
+        "value": "3 g per 100 L adds about 1 dKH"
+      },
+      {
+        "label": "Lowest safe hardness",
+        "value": "Keep above about 1 dGH (20 mg/L)"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What RO is and who needs it",
+        "body": "A reverse osmosis unit pushes tap water through a membrane that holds back most dissolved material. What comes through is close to pure: no hardness, no buffer, very little nitrate. Distilled and deionised water are similar and can be treated the same way.\n\nMost keepers do not need it. If your tap water suits your fish, use the tap. RO makes sense when:\n\n- your tap is very hard and you want wild soft-water fish, or want to breed them;\n- you keep bee shrimp or other animals with narrow needs;\n- your tap has high nitrate, copper or other contaminants;\n- evaporation is heavy and hardness keeps climbing.\n\nUnits also waste water. Older extension figures put it at 80 to 90% of what goes in. Home units with a WaterSense label drain no more than about 2.3 L for each litre kept."
+      },
+      {
+        "heading": "Why you must add minerals back",
+        "body": "Fish lose salts to pure water faster than they can replace them. Veterinary tables link water under 20 mg/L of hardness, about 1 dGH, with sudden death, and name distilled water as a usual cause.\n\nThe other danger is pH. With no KH there is nothing to absorb acid from the filter, so pH can drop within days and the filter microbes can stop working.\n\nThere is one normal exception. Topping up evaporated water should be done with pure water, because the minerals from the lost water are still in the tank.\n\nWater from a household softener is not a substitute. It has had calcium and magnesium replaced by sodium. Take aquarium water from a tap ahead of the softener."
+      },
+      {
+        "heading": "Method 1: blend with tap water",
+        "body": "This is the cheapest and simplest way. Tap water brings the minerals, and RO dilutes them.\n\nShare of tap water = target hardness divided by tap hardness.\n\nExample: the tap is 16 dGH and you want 6. Then 6 divided by 16 is 0.375, so use 37.5% tap and 62.5% RO. For 40 L, that is 15 L of tap and 25 L of RO.\n\nKH falls by the same proportion. If the tap has 10 dKH, this mix has 3.75 dKH. Check that you are happy with both numbers before you commit.\n\nTreat the tap portion for chlorine and chloramine. Nitrate is diluted as well, which is a bonus where tap nitrate is high. Blending cannot change the ratio of GH to KH. If you need them apart, use minerals."
+      },
+      {
+        "heading": "Method 2: add minerals to pure RO",
+        "body": "Choose the product by what you need:\n\n- GH only: a calcium, magnesium and potassium mix. Good for planted tanks and bee shrimp on active soil. Seachem Equilibrium gives about 3 dGH at 20 g per 100 L.\n- GH and KH together: products made for cherry shrimp or community tanks, which raise both in a fixed ratio.\n- KH only: sodium bicarbonate, 3 g per 100 L for 1 dKH.\n\nWork in a clean bucket. Weigh the dose, dissolve it with a pump or by stirring, and wait until it clears. A light haze for 15 to 30 minutes is normal. Test GH, KH and TDS, then adjust. Write down the grams per litre and the TDS. From then on you only need to weigh it and check the TDS.\n\nBring the bucket to tank temperature before use."
+      },
+      {
+        "heading": "Starting points and switching over",
+        "body": "Reasonable first targets:\n\n- Soft-water community, wild tetras, dwarf cichlids: 3 to 6 dGH, 1 to 3 dKH.\n- Mixed community and planted tanks: 5 to 8 dGH, 3 to 5 dKH.\n- Cherry shrimp: 6 to 10 dGH, 2 to 5 dKH.\n- Bee shrimp on active soil: 4 to 6 dGH, 0 to 1 dKH. The soil controls pH here, so do not add KH.\n\nDo not switch an established tank in one go. Move over three to six weeks by raising the share of RO at each water change, and test before and after.\n\nLook after the unit. Change sediment and carbon cartridges every 6 to 12 months, or sooner with heavy use, because chlorine that gets past the carbon damages the membrane. A membrane often lasts around two years. When output TDS passes about 5 to 10% of the tap value, replace the membrane."
+      }
+    ],
+    "related": [
+      "gh-kh-and-buffering",
+      "tds-and-conductivity",
+      "topping-up-and-evaporation",
+      "tannins-and-blackwater",
+      "chlorine-and-chloramine"
+    ],
+    "sources": [
+      {
+        "title": "Practical Fishkeeping: FAQs on lowering hardness",
+        "url": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-lowering-hardness/"
+      },
+      {
+        "title": "Seachem: Equilibrium product page and directions",
+        "url": "https://www.seachem.com/equilibrium.php"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "Virginia Cooperative Extension 442-659: Nitrate in household water",
+        "url": "https://pubs.ext.vt.edu/442/442-659/442-659.html"
+      },
+      {
+        "title": "ESP Water Products: Understanding reverse osmosis",
+        "url": "https://www.espwaterproducts.com/understanding-ro"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "water-change-sizing",
+    "title": "Water changes: how much and how often",
+    "category": "water",
+    "summary": "Work out your water change from how fast nitrate rises. The level just before each change settles at your tap nitrate plus the weekly rise divided by the fraction you change. For many tanks that means 25 to 50% a week.",
+    "tags": [
+      "water changes",
+      "nitrate",
+      "maintenance",
+      "schedule",
+      "calculator"
+    ],
+    "questions": [
+      "How much water should I change each week?",
+      "How often should I change my aquarium water?",
+      "Can I change too much water at once?",
+      "Do planted tanks need water changes?",
+      "How do I work out water changes from nitrate?",
+      "Can I do a water change with fish in the tank?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Good starting point",
+        "value": "25 to 30% a week, tested against nitrate"
+      },
+      {
+        "label": "Peak nitrate formula",
+        "value": "Tap nitrate + weekly rise / fraction changed"
+      },
+      {
+        "label": "Example: rise of 10 mg/L a week, 25% change",
+        "value": "Peak 40 mg/L"
+      },
+      {
+        "label": "Same tank, 50% change",
+        "value": "Peak 20 mg/L"
+      },
+      {
+        "label": "Temperature match",
+        "value": "Within about 2 C"
+      },
+      {
+        "label": "Large tank changes when tank matches the tap",
+        "value": "50% or more is fine"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What a water change does",
+        "body": "A filter changes waste into nitrate. It does not remove it. Water changes do three things no filter can:\n\n- take out nitrate, dissolved organic waste and leftover medicine or fertiliser;\n- put back KH, calcium, magnesium and trace minerals that the tank has used;\n- keep the tank close to your tap water, so any future emergency change is safe.\n\nThe third point is easy to miss. A tank that drifts for a year becomes very different from the tap, and then a big change can shock the fish. A tank changed every week can take a 50% change on any day.\n\nHeavily planted tanks with few fish may keep nitrate near zero. They still benefit from smaller changes, because minerals run down and organic matter builds up."
+      },
+      {
+        "heading": "The arithmetic",
+        "body": "Take out half the water and you take out half the nitrate. The rise during the week then adds to what is left. Do this for a few months and the level settles into a steady pattern. The highest point, just before each change, is:\n\nPeak = tap nitrate + weekly rise / fraction changed\n\nWith no nitrate in the tap:\n\n- Rise of 5 mg/L a week: 10% gives a peak of 50, 25% gives 20, 50% gives 10.\n- Rise of 10 mg/L a week: 10% gives 100, 25% gives 40, 50% gives 20.\n- Rise of 20 mg/L a week: 25% gives 80, 40% gives 50, 50% gives 40.\n\nIf your tap contains 20 mg/L, add 20 to every figure. The table shows why a token 10% change does so little. It also shows that one bigger change beats several tiny ones for the same number of buckets."
+      },
+      {
+        "heading": "Finding your own number",
+        "body": "- Test nitrate right after a water change.\n- Do nothing different for seven days, then test again. The difference is your weekly rise.\n- Test your tap.\n- Decide on the highest level you accept. Under 40 mg/L suits a community tank, and under 20 mg/L suits sensitive fish.\n- Fraction to change each week = weekly rise / (highest level you accept minus tap nitrate).\n\nExample: nitrate goes from 15 to 27 in a week, a rise of 12. The tap has 5 and you want no more than 35. Then 12 / (35 - 5) = 0.4, so change 40% a week.\n\nIf the answer is above 60 to 70%, the tank is overstocked, overfed or dirty. Fix that rather than carrying more buckets. Hobby nitrate kits are rough, so measure over two or three weeks and use the average."
+      },
+      {
+        "heading": "Doing it without upsetting the fish",
+        "body": "- Switch off the heater first. A heater exposed to air can crack or overheat.\n- Siphon the dirt from open gravel as the water drains.\n- Match the new water to within about 2 C. As a general rule, fish should not go through more than about 1 C of change an hour, so do not pour in cold water to save time.\n- Treat for chlorine and chloramine.\n- Pour gently onto a plate or your hand to protect plants and sand.\n- Restart the filter and heater, and check both are working before you walk away.\n\nFish can stay in the tank. Catching them is more stressful than the change itself.\n\nDo not wash all the filter media on the same day as a big change. Alternate them, so the tank never loses filter capacity and stable water together."
+      },
+      {
+        "heading": "When to go bigger or smaller",
+        "body": "Bigger, today: ammonia or nitrite above zero, a medicine overdose, something toxic in the water, or fish gasping for no clear reason. A 50% change is the best first response to most emergencies.\n\nSmaller and more often: a tank that has been neglected for months. Its pH and KH may be far below the tap. Change 10 to 15% a day or every second day until pH and hardness are close to the tap, then move to your normal size. Test ammonia first, because raising pH makes ammonia more toxic.\n\nAlso smaller: tanks with sensitive shrimp, or when the new water differs from the tank on purpose, such as a blackwater setup. Mix the new water to match before you use it.\n\nSkipping a week now and then does no harm in a lightly stocked tank. Skipping months does."
+      }
+    ],
+    "related": [
+      "nitrate-targets",
+      "old-tank-syndrome",
+      "chlorine-and-chloramine",
+      "reading-test-results",
+      "topping-up-and-evaporation"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Providing a Home for Fish",
+        "url": "https://www.merckvetmanual.com/all-other-pets/fish/providing-a-home-for-fish"
+      },
+      {
+        "title": "Practical Fishkeeping: How to avoid old tank syndrome",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-avoid-old-tank-syndrome/"
+      },
+      {
+        "title": "Tropical Fish Hobbyist: Old Tank Syndrome, Problems and Solutions",
+        "url": "https://www.tfhmagazine.com/articles/freshwater/old-tank-syndrome-problems-solutions"
+      },
+      {
+        "title": "That Fish Place: API nitrate liquid test kit directions",
+        "url": "https://www.thatpetplace.com/fresh-marine-nitrate-liquid-test-kit-90-tests"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "temperature-oxygen-and-gas-exchange",
+    "title": "Temperature, oxygen and surface movement",
+    "category": "water",
+    "summary": "Warm water holds less oxygen just as fish need more of it. Oxygen gets in and carbon dioxide gets out at the surface, so a moving, uncovered surface is what keeps a warm or busy tank breathing.",
+    "tags": [
+      "temperature",
+      "oxygen",
+      "aeration",
+      "surface agitation",
+      "heat wave",
+      "air stone"
+    ],
+    "questions": [
+      "Why are my fish gasping at the surface?",
+      "Do I need an air stone in my fish tank?",
+      "How do I cool down my aquarium in summer?",
+      "How much oxygen do fish need?",
+      "What temperature is too hot for tropical fish?",
+      "What do I do for my fish in a power cut?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Good oxygen level",
+        "value": "Above 5 mg/L"
+      },
+      {
+        "label": "Fish in distress at",
+        "value": "2 to 4 mg/L"
+      },
+      {
+        "label": "Full saturation, fresh water at sea level",
+        "value": "9.1 mg/L at 20 C, 8.3 at 25 C, 7.6 at 30 C"
+      },
+      {
+        "label": "Safe rate of temperature change",
+        "value": "About 1 C per hour"
+      },
+      {
+        "label": "Carbon dioxide reference",
+        "value": "Below 12 mg/L"
+      },
+      {
+        "label": "Lowest oxygen of the day",
+        "value": "Just before lights on"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why heat and oxygen are linked",
+        "body": "Oxygen dissolves in water, and less of it fits as the water warms. At sea level, fresh water holds about 9.1 mg/L at 20 C, 8.3 at 25 C and 7.6 at 30 C. At high altitude it holds less again.\n\nAt the same time, warmth speeds up a fish's body. It breathes faster, digests faster and uses more oxygen. The microbes in the filter speed up too. So on a hot day supply falls while demand rises.\n\nThose figures are the most the water can hold. A crowded tank with a still surface may sit well below them. Oxygen above 5 mg/L is a sound target for fish. Most species are distressed at 2 to 4 mg/L, and below 2 deaths are likely. Large fish usually show trouble before small ones."
+      },
+      {
+        "heading": "How gas gets in and out",
+        "body": "Almost all exchange happens at the surface. Oxygen goes in there and carbon dioxide leaves there. Still water quickly forms a layer in balance with the air, and the water beneath gets little. Movement replaces that layer.\n\n- Surface area counts. A long, shallow tank breathes better than a tall one of the same volume.\n- Ripples are enough. You do not need splashing.\n- Bubbles help mostly by lifting deep water to the top and breaking the surface. The gas that passes in from each bubble is a smaller part.\n- An oily film slows exchange. Skim it with a paper towel, aim the filter outlet slightly upward, or fit a surface skimmer.\n- Floating plants block it. Keep at least a third of the surface clear.\n- A tight glass lid is fine if there is a gap for air."
+      },
+      {
+        "heading": "Plants, carbon dioxide and the early morning low",
+        "body": "Under light, plants release oxygen and take in carbon dioxide. In the dark they do the opposite, along with the fish and microbes. Oxygen is therefore highest in the evening and lowest just before the lights come on. If fish gasp at dawn and look fine by noon, this is why.\n\nIn a densely planted or heavily stocked tank, run an air stone at night on a timer set opposite the lights.\n\nIf you inject carbon dioxide, turn it off about an hour before the lights go out. Too much of it stops fish getting rid of their own, even when oxygen is good. A veterinary reference lists under 12 mg/L as normal and signs of poisoning above 40. Planted tanks often run between those, so watch the fish. If they breathe fast or gather at the top in the afternoon, cut the gas and add air at once."
+      },
+      {
+        "heading": "Holding a steady temperature",
+        "body": "Each species page gives a range. Pick a value that suits every fish in the tank, near the middle of the overlap and not at the hot end. Running a tank warmer than needed shortens lives and lowers oxygen for no benefit.\n\nQuick changes weaken fish even when both temperatures are safe. A general limit is about 1 C per hour, and white spot often follows a sudden chill. Usual causes are a cold water change, a failed heater, a window left open, or a stuck thermostat.\n\n- Use a separate thermometer and look at it daily.\n- Two smaller heaters are safer than one large one. If one sticks on, it cannot cook the tank. If one dies, the other slows the fall.\n- Leave the heater plugged in during summer. A working thermostat keeps it off until it is needed."
+      },
+      {
+        "heading": "Heat waves",
+        "body": "Many tropical fish cope with 28 to 30 C for a few days if oxygen is high. Cool-water species such as goldfish and white clouds struggle sooner.\n\n- Add an air stone or raise the filter outlet first. This does the most good.\n- Turn the lights off or shorten the day, and draw the curtains.\n- Open the lid and point a fan across the surface. Evaporation can lower the tank by a couple of degrees. Cover the gap with mesh if you keep jumpers, and top up the loss with pure water.\n- Float a sealed bottle of cold water and swap it as it warms. Aim for no more than 1 C an hour.\n- Feed less. Digesting food uses oxygen.\n- Skip big filter cleans and new fish until it passes.\n\nNever put ice straight into the tank."
+      },
+      {
+        "heading": "Gasping fish and power cuts",
+        "body": "Fish hanging at the top and gulping need air now, whatever the cause.\n\n- Point the filter at the surface, add an air stone, and change 30 to 50% of the water with treated water at the same temperature.\n- Test ammonia and nitrite. Both cause gasping when oxygen is fine.\n- Think about what changed: new medicine, too much carbon dioxide, a dead fish, a stopped filter, a heat wave.\n\nSome fish, such as bettas, gouramis and corydoras, take gulps of air as part of normal life. A single quick trip is fine. Constant hanging is not.\n\nIn a power cut, oxygen runs short well before temperature or ammonia does. A battery air pump solves it. Without one, scoop up water and pour it back from a height every so often. Wrap the tank in blankets if the room is cold, leaving the top open, and do not feed."
+      }
+    ],
+    "related": [
+      "ammonia-toxicity",
+      "nitrite-and-chloride",
+      "water-change-sizing",
+      "topping-up-and-evaporation"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "UF/IFAS FA002: Dissolved Oxygen for Fish Production",
+        "url": "https://ask.ifas.ufl.edu/publication/FA002/pdf"
+      },
+      {
+        "title": "Engineering Toolbox: Oxygen solubility in fresh and sea water",
+        "url": "https://www.engineeringtoolbox.com/oxygen-solubility-water-d_841.html"
+      },
+      {
+        "title": "USGS Water Science School: Dissolved Oxygen and Water",
+        "url": "https://www.usgs.gov/special-topic/water-science-school/science/dissolved-oxygen-and-water"
+      },
+      {
+        "title": "Aquarium Co-Op: Aquarium aeration",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/aquarium-aeration"
+      },
+      {
+        "title": "Practical Fishkeeping: What temperature should my aquarium be?",
+        "url": "https://www.practicalfishkeeping.co.uk/features/what-temperature-should-my-aquarium-be-and-why-is-it-important/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tannins-and-blackwater",
+    "title": "Tannins and blackwater tanks",
+    "category": "water",
+    "summary": "Wood, leaves and peat stain water brown and release mild acids. The colour is harmless and many forest fish show their best in it, but real blackwater also means very soft water, and that needs closer attention.",
+    "tags": [
+      "tannins",
+      "blackwater",
+      "driftwood",
+      "catappa leaves",
+      "pH",
+      "soft water"
+    ],
+    "questions": [
+      "Why is my aquarium water brown?",
+      "Is brown water from driftwood bad for fish?",
+      "How do I set up a blackwater aquarium?",
+      "Do Indian almond leaves lower pH?",
+      "How do I get rid of tannins?",
+      "Which fish like blackwater?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Tea-coloured water from wood or leaves",
+        "value": "Harmless to most fish"
+      },
+      {
+        "label": "Starting dose of catappa leaves",
+        "value": "1 leaf of 10 to 18 cm per 20 to 75 L"
+      },
+      {
+        "label": "How long a leaf lasts",
+        "value": "1 to 2 months"
+      },
+      {
+        "label": "pH effect",
+        "value": "Small or none above about 4 dKH"
+      },
+      {
+        "label": "Rio Negro organic carbon",
+        "value": "5 to 35 mg/L"
+      },
+      {
+        "label": "Clearing the colour",
+        "value": "Activated carbon or Purigen, plus water changes"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What the brown colour is",
+        "body": "When leaves, wood and peat break down in water they release tannins and larger humic and fulvic acids. Together they turn water anything from pale straw to dark tea. New bogwood does this for weeks or months.\n\nThe colour is not dirt and does not mean the water is unsafe. Clear water can hold ammonia, and brown water can be perfectly clean. Test it like any other.\n\nOne check is useful. Tannin-stained water is brown but transparent. If the water is brown and cloudy, or smells bad, something is rotting. Look for a dead animal, a soft patch on the wood, or a deep pile of leaves with no flow through it."
+      },
+      {
+        "heading": "What it does for fish",
+        "body": "About 8% of all freshwater fish species live in the blackwaters of the Rio Negro basin, in water so acidic and low in minerals that most fish would die there. Research on why they survive points partly to the dissolved organic matter itself. It acts on the gills, helping fish hold on to sodium at low pH, and it reduces the toxicity of some metals. In one experiment, organic matter from the upper Rio Negro protected zebrafish, which are not blackwater fish, during a short exposure to pH 4.\n\nClaims about disease are weaker. Leaf and humic extracts can slow some fungi and bacteria, and breeders use them around eggs, but good trials in home aquariums are scarce. Treat leaves as a helpful part of the habitat, not as medicine.\n\nThe dimmer light and cover also calm shy fish, and their colours often deepen."
+      },
+      {
+        "heading": "How to add tannins",
+        "body": "- Dried catappa leaves: start with one leaf of 10 to 18 cm per 20 to 75 L. They float for up to a week, then sink. Replace them as they turn to lace, after a month or two. Leaving the remains in place feeds shrimp.\n- Oak or beech leaves: collect them brown and dry in autumn, well away from roads and sprayed land. Rinse them well.\n- Alder cones: small and strong. Begin with one per 10 L.\n- Bogwood: soaks out slowly. Boiling or soaking it first reduces the colour.\n- Peat: use only plain aquarium or untreated garden peat, in a bag in the filter.\n\nAdd a little, wait a week, then add more. Too much at once uses up oxygen as it rots, and heavy tannin can irritate gills. If fish gasp soon after you add a lot of leaves, take them out and change half the water."
+      },
+      {
+        "heading": "Colour is easy, chemistry is not",
+        "body": "Leaves will not turn hard tap water into the Rio Negro. KH absorbs the acids they release. Above roughly 4 dKH the water goes brown and pH hardly moves. That is fine, and it is the right choice for most keepers. You get the look and the shelter with stable water.\n\nTrue blackwater needs very soft water first: reverse osmosis water with 1 to 3 dGH and 0 to 1 dKH. Then leaves and wood can bring pH to 5.5 to 6.5. At that point there is almost no buffer. Filter microbes slow down below about pH 6.8 and do little near 6. Any ammonia stays mostly in its less toxic form, but it can build up unseen.\n\nSo keep such tanks lightly stocked, change 10 to 20% a week with water mixed to the same recipe, and never do a large change with alkaline tap water."
+      },
+      {
+        "heading": "Which fish suit it, and removing it",
+        "body": "Good candidates include many tetras, pencilfish, hatchetfish, rasboras, wild bettas, chocolate gouramis, Apistogramma, discus and many corydoras. Livebearers, goldfish and rift lake cichlids need hard, alkaline water and should not be kept in true blackwater. They will not be hurt by a little colour from new wood in hard water.\n\nTannins cut the light that reaches plants. Choose shade plants such as Anubias, Java fern, Cryptocoryne and floating species, or use a brighter light.\n\nIf you do not like the colour, put fresh activated carbon or a resin such as Purigen in the filter. The water usually clears within a few days. Water changes help as well. Wood goes on releasing colour until it runs out, so expect to replace the carbon every few weeks for a while."
+      }
+    ],
+    "related": [
+      "ph-and-stability",
+      "gh-kh-and-buffering",
+      "ro-water-and-remineralising",
+      "hard-water-tanks",
+      "cloudy-water"
+    ],
+    "sources": [
+      {
+        "title": "Morris et al. 2021: Physiology of fish in acidic waters rich in dissolved organic carbon",
+        "url": "https://www.zoology.ubc.ca/~woodcm/Woodblog/wp-content/uploads/2021/05/Morris-et-al..2021.JEZ_.pdf"
+      },
+      {
+        "title": "Duarte et al. 2016: Rio Negro dissolved organic carbon protects zebrafish at low pH",
+        "url": "https://www.nature.com/articles/srep20377"
+      },
+      {
+        "title": "Aquarium Co-Op: Indian almond leaves",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/indian-almond-leaves"
+      },
+      {
+        "title": "Tropical Fish Hobbyist: Leaf litter and more, how to naturally lower aquarium pH",
+        "url": "https://tfhmagazine.com/articles/aquarium-basics/leaf-litter-and-more-how-to-naturally-lower-aquarium-ph"
+      },
+      {
+        "title": "CWEA: How Alkalinity Affects Nitrification",
+        "url": "https://www.cwea.org/news/how-alkalinity-affects-nitrification/"
+      },
+      {
+        "title": "Practical Fishkeeping: FAQs on lowering hardness",
+        "url": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-lowering-hardness/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "hard-water-tanks",
+    "title": "Keeping a hard-water aquarium",
+    "category": "water",
+    "summary": "Hard, alkaline tap water is an advantage if you choose fish that come from it. It holds a steady pH and suits livebearers, rift lake cichlids, many rainbowfish and snails. The one thing to watch is ammonia, which is far more toxic at high pH.",
+    "tags": [
+      "hard water",
+      "African cichlids",
+      "livebearers",
+      "high pH",
+      "GH",
+      "KH"
+    ],
+    "questions": [
+      "What fish can live in hard water?",
+      "My tap water is very hard, what should I keep?",
+      "Is pH 8.2 too high for fish?",
+      "What water do African cichlids need?",
+      "Can plants grow in hard water?",
+      "How do I make my water harder for cichlids?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Very hard water",
+        "value": "Over 180 mg/L as CaCO3 (10 dGH)"
+      },
+      {
+        "label": "Lake Malawi",
+        "value": "pH 8.5 to 8.6, about 7 dKH, 3 to 5 dGH"
+      },
+      {
+        "label": "Lake Tanganyika",
+        "value": "pH 8.7 to 9.1, about 17 to 19 dKH, 10 to 13 dGH"
+      },
+      {
+        "label": "Workable for tank-bred rift cichlids",
+        "value": "pH 7.6 to 8.6, KH 6 dKH or more"
+      },
+      {
+        "label": "Ammonia at pH 8 against pH 7",
+        "value": "About ten times the toxic share"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Why hard water is not a problem",
+        "body": "Water with plenty of calcium, magnesium and bicarbonate has two real benefits. It holds pH steady, so sudden drops are rare, and it supplies minerals that fish, snails and plants use.\n\nThe trouble starts when keepers fight it. Adding acid to water with high KH gives a pH that drops and bounces back, which is harder on fish than the high value was. If your tap is hard, start with fish that belong in it. You will spend less and lose fewer.\n\nMany popular soft-water fish have been bred in hard water for generations and live well at 10 to 15 dGH. The exceptions are wild-caught fish, breeding projects, and species whose page in this app shows a narrow, soft range. For those, use reverse osmosis water instead of chemicals."
+      },
+      {
+        "heading": "Fish that suit it",
+        "body": "- Livebearers: guppies, platies, mollies and swordtails. Mollies in particular decline in soft water.\n- Lake Malawi cichlids: mbuna, peacocks and haps.\n- Lake Tanganyika cichlids: shell dwellers, Julidochromis, Tropheus and others.\n- Many rainbowfish, and goldfish.\n- Several Central American cichlids.\n- Nerite, mystery and rabbit snails, whose shells stay sound.\n\nDo not mix lakes and rivers only because the water matches. Rift lake cichlids are mostly territorial, and mbuna will bully peaceful community fish. Diets differ as well.\n\nAvoid wild soft-water specialists such as chocolate gouramis, wild discus and most wild Apistogramma. Bee shrimp also do badly in hard water, while cherry shrimp usually accept it up to about 12 dGH or a little more."
+      },
+      {
+        "heading": "What the rift lakes are really like",
+        "body": "The two big lakes are often lumped together, but the water is quite different.\n\nLake Malawi is alkaline without being very hard: pH about 8.5, alkalinity near 120 mg/L, which is about 7 dKH, and only 3 to 5 dGH. Lake Tanganyika is stronger: pH 8.7 to 9.1, 17 to 19 dKH and 10 to 13 dGH.\n\nIn both, KH is higher than GH. Part of the bicarbonate is balanced by sodium, not calcium. So a tank can match them well without very high GH.\n\nYou do not have to copy the numbers. Tank-bred fish do well at pH 7.6 to 8.6 when it holds steady, and experienced breeders report good results near 7.5. KH of 6 dKH or more matters more than the exact pH."
+      },
+      {
+        "heading": "Making soft water harder",
+        "body": "If your tap is soft and you want hard-water fish:\n\n- Use crushed coral or aragonite as substrate, or put a bag of it in the filter. It dissolves slowly, raises GH, KH and pH, and slows by itself as pH climbs. It works faster in the filter than on the bottom.\n- Use limestone or ocean rock for decor.\n- Add sodium bicarbonate, 3 g per 100 L for each 1 dKH, to new water at every water change.\n- Add a GH mineral mix, or a rift lake salt that covers both.\n\nMix it into the new water in a bucket, not straight into the tank. Raise an established tank by no more than 1 or 2 degrees a day.\n\nTest after a week and again after a month. Coral gets coated with film and slows down, so rinse or replace it once or twice a year."
+      },
+      {
+        "heading": "Ammonia, plants and scale",
+        "body": "At pH 8.0 and 25 C, about 5.4% of ammonia is in the toxic form, against 0.6% at pH 7. At pH 8.5 it is 15%. A total reading of 0.5 mg/L, which might pass unnoticed in soft water, can injure fish in a rift lake tank. Stock slowly, filter generously, and treat any ammonia as urgent.\n\nMany plants grow well in hard water. Vallisneria, Java fern, Anubias, hornwort, many Cryptocoryne and most swords cope. Some take carbon from bicarbonate, which leaves a white crust on the leaves. Digging and grazing cichlids are a bigger threat than the water.\n\nWhite scale on glass and lids is calcium carbonate. Wipe it with a cloth dipped in white vinegar, off the tank, and rinse. Clean heater tubes and pump rotors the same way, because scale makes them run hot."
+      }
+    ],
+    "related": [
+      "gh-kh-and-buffering",
+      "ammonia-toxicity",
+      "ph-and-stability",
+      "ro-water-and-remineralising",
+      "tannins-and-blackwater"
+    ],
+    "sources": [
+      {
+        "title": "The Cichlid Fishes of Lake Malawi: Chemical composition of lake water",
+        "url": "https://www.malawicichlids.com/mw01011.htm"
+      },
+      {
+        "title": "MIT cichlid pages: Rift lake water chemistry",
+        "url": "https://www.mit.edu/%7Elxs/cichlids/water.html"
+      },
+      {
+        "title": "USGS Water Science School: Hardness of Water",
+        "url": "https://www.usgs.gov/special-topic/water-science-school/science/hardness-water"
+      },
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Seachem: Equilibrium product page and directions",
+        "url": "https://www.seachem.com/equilibrium.php"
+      },
+      {
+        "title": "Practical Fishkeeping: FAQs on lowering hardness",
+        "url": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-lowering-hardness/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "old-tank-syndrome",
+    "title": "Old tank syndrome",
+    "category": "water",
+    "summary": "After months of too little maintenance, KH runs out, pH sinks and the filter stalls. The fish adapt slowly and look fine until new water or new fish expose the problem. Fix it with many small changes, not one big one.",
+    "tags": [
+      "old tank syndrome",
+      "pH crash",
+      "KH",
+      "maintenance",
+      "ammonia",
+      "water changes"
+    ],
+    "questions": [
+      "What is old tank syndrome?",
+      "Why did my fish die after a water change?",
+      "Why do new fish die but my old ones are fine?",
+      "My pH dropped below 6, what do I do?",
+      "I haven't changed my water in months, how do I start again?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Typical signs",
+        "value": "pH under 6, KH near 0, high ammonia and nitrate"
+      },
+      {
+        "label": "Total ammonia can exceed",
+        "value": "20 mg/L"
+      },
+      {
+        "label": "Warning sign",
+        "value": "pH 0.5 or more below your tap"
+      },
+      {
+        "label": "Safe recovery pace",
+        "value": "10 to 15% a day until pH is close to the tap"
+      },
+      {
+        "label": "Filter recovery time",
+        "value": "About 6 weeks"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "How it builds up",
+        "body": "The filter makes acid as it turns ammonia into nitrate. KH soaks the acid up. If water changes are small or rare, KH is not replaced, and one day there is none left. Then pH falls, often to between 5 and 6.\n\nLow pH and a lack of bicarbonate both slow the filter microbes. Ammonia stops being processed and collects. At that pH nearly all of it is in the less toxic form, so the fish live on in water that would test as shocking. A veterinary reference notes total ammonia above 20 mg/L in such tanks.\n\nAll this happens over months. Resident fish adjust a little at a time. They may be dull, eat less and catch infections, but the tank does not look like an emergency."
+      },
+      {
+        "heading": "How it shows itself",
+        "body": "Two events usually reveal it:\n\n- New fish die within hours or days while the old ones carry on. The newcomers came from ordinary water and could not adapt.\n- Fish die soon after a large, well-meant water change. Fresh water raises pH, and stored ammonia turns into its toxic form within minutes.\n\nOther clues are pH below the bottom of your test scale, KH of 0 or 1, very high nitrate, thick mulm in the gravel, and snail shells that are pitted or dissolving.\n\nCompare tank and tap. pH that is 0.5 or more below the tap, KH more than a couple of degrees lower, or nitrate more than 40 mg/L higher all say the tank is drifting. If the tap itself has very little KH, a tank can get into trouble even with regular changes."
+      },
+      {
+        "heading": "Recovering safely",
+        "body": "Test ammonia, pH, KH and nitrate before you do anything.\n\nIf ammonia is present and pH is under 7, avoid a big change. Work like this:\n\n- Stop feeding for two days, then feed very lightly.\n- Add an ammonia-binding conditioner at the dose for the full tank.\n- Change 10 to 15% each day with treated water at the same temperature. Pour slowly.\n- Test ammonia and pH after each change. If pH rises more than about 0.3 in a day, make the next change smaller.\n- Remove a little dirt from the gravel each time, one section only. Do not clean the filter media yet.\n- Run an air stone throughout.\n\nDo not add baking soda or pH products to speed things up. A sharp rise is the danger.\n\nIf ammonia is zero, 20 to 25% every second day is reasonable.\n\nIf fish are already dying, move them to clean water that matches the tank's pH and temperature."
+      },
+      {
+        "heading": "After pH recovers",
+        "body": "Once KH is back, the filter has to rebuild, and that takes about six weeks. Expect ammonia and nitrite to appear as it does. Test every day at first and treat the tank as if it were newly set up. Mature media from a healthy tank speeds this up.\n\nWhen pH is within about 0.3 of the tap and ammonia and nitrite are zero, move to a normal routine. Use your nitrate rise to set the size. For many tanks that is 25 to 30% a week.\n\nNow clean the rest of the gravel in sections and rinse the filter media in tank water, a part at a time over several weeks.\n\nHold off on new fish for at least a month after the readings settle."
+      },
+      {
+        "heading": "Preventing it",
+        "body": "- Change water every week or two, in an amount that keeps nitrate in range. Topping up is not a water change.\n- Test KH and pH monthly, and write them down. KH falls well before pH does, so it gives you the warning.\n- Siphon open gravel regularly, and rinse mechanical sponges in tank water.\n- If your tap has less than about 3 dKH, add a small bag of crushed coral to the filter or a measured dose of bicarbonate to new water.\n- Remove dead leaves and uneaten food.\n- Review stocking once a year. Fish grow, and a tank that was balanced with juveniles may not be with adults.\n\nIf you take over a tank from someone else, assume it has this problem until your tests show otherwise."
+      }
+    ],
+    "related": [
+      "gh-kh-and-buffering",
+      "ph-and-stability",
+      "water-change-sizing",
+      "ammonia-toxicity",
+      "nitrate-targets"
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      },
+      {
+        "title": "Merck Veterinary Manual: Common Environmental Hazards for Fish",
+        "url": "https://www.merckvetmanual.com/multimedia/table/common-environmental-hazards-for-fish"
+      },
+      {
+        "title": "Tropical Fish Hobbyist: Old Tank Syndrome, Problems and Solutions",
+        "url": "https://www.tfhmagazine.com/articles/freshwater/old-tank-syndrome-problems-solutions"
+      },
+      {
+        "title": "Practical Fishkeeping: How to avoid old tank syndrome",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-avoid-old-tank-syndrome/"
+      },
+      {
+        "title": "CWEA: How Alkalinity Affects Nitrification",
+        "url": "https://www.cwea.org/news/how-alkalinity-affects-nitrification/"
+      },
+      {
+        "title": "Ammonia in Aquatic Systems (UF/IFAS FA16, Texas A&M copy)",
+        "url": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/Ammonia-in-Aquatic-Systems.pdf"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cloudy-water",
+    "title": "Cloudy water: what the colour tells you",
+    "category": "water",
+    "summary": "White haze in a new tank is usually bacteria and clears alone. Grey dust comes from substrate, green water is algae, and brown but clear water is tannin. Test ammonia first, because the cause matters more than the look.",
+    "tags": [
+      "cloudy water",
+      "bacterial bloom",
+      "green water",
+      "new tank",
+      "algae",
+      "clarity"
+    ],
+    "questions": [
+      "Why is my fish tank cloudy?",
+      "How long does a bacterial bloom last?",
+      "How do I get rid of green water?",
+      "Is cloudy water harmful to fish?",
+      "My tank went cloudy after a water change, why?",
+      "Should I change the water if it is cloudy?"
+    ],
+    "keyFacts": [
+      {
+        "label": "New-tank bacterial bloom",
+        "value": "Usually clears in 1 to 2 weeks"
+      },
+      {
+        "label": "Substrate dust",
+        "value": "Clears in 1 to 3 days with fine filter floss"
+      },
+      {
+        "label": "Haze after adding minerals",
+        "value": "15 to 30 minutes"
+      },
+      {
+        "label": "Green water",
+        "value": "Free-floating algae, fed by light and nutrients"
+      },
+      {
+        "label": "First test to run",
+        "value": "Ammonia"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Identify it first",
+        "body": "Fill a clear glass with tank water and hold it against white paper.\n\n- White or milky, tank under two months old: a bacterial bloom.\n- White or milky, older tank: also bacteria, set off by something new, such as overfeeding, a hidden dead fish, or an over-cleaned filter.\n- Grey or sandy, just after filling or moving things: substrate dust. It settles in the glass within hours.\n- Green: algae floating in the water.\n- Brown but clear: tannins from wood or leaves. Harmless.\n- White haze right after adding salts or a large dose of buffer: minerals that have not dissolved yet, or have come out of solution.\n\nThen test ammonia and nitrite. Cloudiness seldom harms fish by itself, but the thing behind it can."
+      },
+      {
+        "heading": "White haze: bacterial bloom",
+        "body": "These are not the microbes that run your filter. They are fast-growing types that feed on dissolved organic matter and multiply in open water. New wood, fresh soil, plant melt and spare food give them plenty.\n\nIn a new tank, leave it alone. It usually clears within one to two weeks as the food runs out and other life takes over. Water changes thin it for a day, but it usually returns until the food source is gone.\n\nWhat does help:\n\n- Feed less, or not at all if there are no fish.\n- Keep the surface moving. A thick bloom uses oxygen.\n- Leave the filter media alone.\n- In an older tank, find the cause. Count your fish, lift the wood and check behind the filter.\n\nThe exception is ammonia or nitrite above zero with fish in the tank. Then water changes come first, bloom or not."
+      },
+      {
+        "heading": "Dust and haze after work in the tank",
+        "body": "New sand and gravel carry fine dust. Rinse inert substrates in a bucket until the water runs nearly clear. Do not rinse planted-tank soils, because they fall apart.\n\nTo fill without stirring it up, pour onto a plate, a plastic bag or bubble wrap laid on the substrate. If the tank is already cloudy, pack fine filter floss into the filter and change it daily. Most dust is gone in one to three days. A clarifier product clumps the particles so the filter can catch them. Follow the label, use it once, and add air while it works.\n\nHaze after a water change can also be tiny air bubbles from cold, pressurised tap water. They cling to glass and plants and vanish in a few hours. If fish are covered in bubbles or their eyes bulge, aerate strongly at once, because gas-loaded water can injure them."
+      },
+      {
+        "heading": "Green water",
+        "body": "Green water is millions of single algae cells. It is not toxic, and fry and Daphnia do well in it, but it blocks the view and shades plants. Oxygen can run low at night in a dense bloom.\n\nWater changes alone rarely clear it, because the remaining cells multiply within days. Go after the light and the food:\n\n- Keep direct sun off the tank.\n- Cut lighting to six to eight hours a day.\n- Feed less and remove waste.\n- Add fast or floating plants to compete.\n\nFor a quick result, a UV steriliser of the right size clears most cases in a few days. A blackout is the other choice: lights off and the tank covered for three to four days, with an air stone running. Change half the water afterwards to remove the dead cells, and test ammonia, because the die-off releases it."
+      },
+      {
+        "heading": "When it keeps coming back",
+        "body": "Repeated cloudiness means there is more organic matter than the tank can handle. Check these:\n\n- Food. Everything should be eaten within two or three minutes.\n- Filter size and flow. A clogged sponge can halve the flow.\n- Mechanical media. Fine floss catches what coarse sponge misses. Change it weekly.\n- Deep dirt in the gravel, stirred up by digging fish.\n- Too much cleaning at once. Washing all the media in one go knocks back the useful microbes and lets the others take over.\n- Rotting wood or bulbs. Pull them out and smell them.\n\nVery clear water is not proof of good water, and slightly hazy water is not proof of bad. Let your tests decide. If ammonia and nitrite are zero, fish behave normally and the haze is fading, waiting is the right treatment."
+      }
+    ],
+    "related": [
+      "nitrogen-cycle",
+      "fishless-cycling",
+      "reading-test-results",
+      "tannins-and-blackwater",
+      "water-change-sizing"
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: How to identify and fix cloudy aquarium water",
+        "url": "https://bulkreefsupply.com/content/post/how-to-identify-and-fix-cloudy-aquarium-water"
+      },
+      {
+        "title": "Chewy Education: Why Is My Fish Tank Cloudy?",
+        "url": "https://www.chewy.com/education/fish/general/why-is-my-fish-tank-cloudy"
+      },
+      {
+        "title": "Seachem: Equilibrium product page and directions",
+        "url": "https://www.seachem.com/equilibrium.php"
+      },
+      {
+        "title": "Merck Veterinary Manual: Environmental Diseases in Aquatic Systems",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "topping-up-and-evaporation",
+    "title": "Topping up and evaporation",
+    "category": "water",
+    "summary": "Only pure water evaporates. Minerals, nitrate and salt stay behind and get stronger. Replace lost water with pure water where you can, and remember that topping up is not a water change.",
+    "tags": [
+      "evaporation",
+      "top up",
+      "hardness",
+      "RO water",
+      "maintenance",
+      "lid"
+    ],
+    "questions": [
+      "Is topping up the same as a water change?",
+      "What water should I use to top up my aquarium?",
+      "How much water evaporates from a fish tank?",
+      "Why does my water get harder over time?",
+      "Do I need to dechlorinate top-up water?",
+      "How can I reduce evaporation?"
+    ],
+    "keyFacts": [
+      {
+        "label": "Litres lost per cm of drop",
+        "value": "Length x width in cm / 1000"
+      },
+      {
+        "label": "Example: 80 x 35 cm tank, 1.5 cm a week",
+        "value": "4.2 L a week"
+      },
+      {
+        "label": "Best top-up water",
+        "value": "RO or distilled"
+      },
+      {
+        "label": "Tap water top-ups",
+        "value": "Fine in soft-water areas with weekly changes"
+      },
+      {
+        "label": "Settled hardness with tap top-ups",
+        "value": "Tap x (1 + weekly top-up / weekly change)"
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What leaves and what stays",
+        "body": "When water evaporates it leaves as pure vapour. Calcium, magnesium, bicarbonate, nitrate, fertiliser and any salt you added all stay. The tank level drops, and everything left in it becomes a little stronger.\n\nReplace the loss with pure water and you are back where you started. Replace it with tap water and you add another helping of minerals each time. Nothing you see changes, but GH, KH and TDS climb week by week.\n\nThis is why topping up is not a water change. Topping up removes nothing. A tank that is only ever topped up collects nitrate and minerals without limit, while KH may still fall as the filter uses it. You need both: top-ups for the level, and water changes to take waste out."
+      },
+      {
+        "heading": "How much you lose",
+        "body": "Measure it once and you will know.\n\n- Mark the water line with tape after a water change.\n- After seven days, measure the drop in centimetres.\n- Length x width x drop, all in centimetres, divided by 1000, gives litres.\n\nAn 80 x 35 cm tank that drops 1.5 cm in a week has lost 4.2 L. In a tank holding 90 L of water, that is nearly 5%.\n\nOpen tanks, warm water, dry heated rooms, fans, strong surface movement and air stones all raise the figure. A lid cuts it sharply. Expect the rate to change with the seasons, and check again in winter if you heat your home.\n\nA sudden rise in top-ups with no change in weather may be a leak. Check the floor, the stand and the filter hoses."
+      },
+      {
+        "heading": "Which water to use",
+        "body": "Best: reverse osmosis, distilled or deionised water. It replaces exactly what left. This is the one time pure water needs no added minerals, and mineral products such as Equilibrium carry a warning not to dose for evaporated water.\n\nFine for many tanks: treated tap water, if it is soft or if you change 25% or more each week. The build-up then levels off. A handy estimate is:\n\nSettled hardness = tap hardness x (1 + weekly top-up / weekly water change)\n\nWith 5% topped up and 25% changed, the tank settles about 20% harder than the tap. Tap water at 10 dGH gives about 12. With only 10% changed, it settles near 15.\n\nNot suitable: water from a household softener, because of the sodium.\n\nTap water used for topping up needs conditioner, just like a water change. Small amounts of chlorine still harm."
+      },
+      {
+        "heading": "How to top up well",
+        "body": "- Do it little and often. Once or twice a week suits most tanks. Every day is better for small tanks under about 40 L, where a few hundred millilitres is a large share.\n- Bring the water to room temperature or warmer, and pour it slowly near the filter outlet.\n- Keep the heater covered. Most have a minimum water line. A drop below it can crack the glass or make the heater read wrongly.\n- Keep the filter outlet and intake at their proper depth. A falling level makes some filters noisy and can run a pump dry.\n- Before a water change, top up to the mark first, then take out the planned amount. Otherwise you remove less than you think.\n\nIf you have dosed salt, never add more salt with a top-up. It did not evaporate."
+      },
+      {
+        "heading": "Cutting evaporation, and automatic top-up",
+        "body": "A glass or acrylic lid is the simplest fix. It also keeps jumping fish in and saves heating costs, because evaporation carries heat away. Leave a gap for air and cables.\n\nOther steps: lower the water temperature a degree if your fish allow it, turn an air stone down at times when it is not needed, and keep the tank away from radiators and fans. In a heat wave, though, evaporation is your friend, since it cools the water.\n\nAn automatic top-up uses a sensor and a small pump to hold the level. It is useful for open, small or heavily planted tanks. Use pure water in the reservoir. Keep the reservoir small enough that a stuck sensor could not overflow the tank, leave some space below the rim, and wipe the sensor monthly so snails and algae do not fool it."
+      }
+    ],
+    "related": [
+      "water-change-sizing",
+      "tds-and-conductivity",
+      "ro-water-and-remineralising",
+      "gh-kh-and-buffering"
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi wiki: Refilling evaporated water",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_aquarium_refilling-evaporated-water"
+      },
+      {
+        "title": "Seachem: Equilibrium product page and directions",
+        "url": "https://www.seachem.com/equilibrium.php"
+      },
+      {
+        "title": "Practical Fishkeeping: FAQs on lowering hardness",
+        "url": "https://www.practicalfishkeeping.co.uk/features/frequently-asked-questions-on-lowering-hardness/"
+      },
+      {
+        "title": "MIT cichlid pages: Rift lake water chemistry",
+        "url": "https://www.mit.edu/%7Elxs/cichlids/water.html"
+      }
+    ],
+    "confidence": "high"
+  }
+]

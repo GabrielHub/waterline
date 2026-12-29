@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sim-lab",
+      "runtimeExecutable": "vp",
+      "runtimeArgs": ["dev", "--config", "lab/vite.config.ts", "--bypass-lock"],
+      "port": 5230
+    }
+  ]
+}

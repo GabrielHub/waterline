@@ -1,0 +1,137 @@
+{
+ "file": "plants-stem",
+ "ids": [
+  "limnophila-aquatica",
+  "pogostemon-stellatus",
+  "pogostemon-octopus",
+  "pogostemon-erectus",
+  "myriophyllum-mattogrossense",
+  "myriophyllum-tuberculatum",
+  "parrots-feather",
+  "myriophyllum-guyana",
+  "ammannia-gracilis",
+  "ammannia-crassicaulis",
+  "ammannia-pedicellata",
+  "alternanthera-reineckii-pink"
+ ],
+ "hashes": {
+  "limnophila-aquatica": "b5e73ec22483",
+  "pogostemon-stellatus": "3f6a43a30600",
+  "pogostemon-octopus": "c0f358984802",
+  "pogostemon-erectus": "2876e00ad17f",
+  "myriophyllum-mattogrossense": "ec561af10c92",
+  "myriophyllum-tuberculatum": "5c5bb821a876",
+  "parrots-feather": "2d961a48cad0",
+  "myriophyllum-guyana": "2e47bf65b4d1",
+  "ammannia-gracilis": "20e9c4ca9fe5",
+  "ammannia-crassicaulis": "a56ea67c7698",
+  "ammannia-pedicellata": "535f3964e79f",
+  "alternanthera-reineckii-pink": "2f6dd9c5c587"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "limnophila-aquatica",
+  "pogostemon-stellatus",
+  "pogostemon-octopus",
+  "pogostemon-erectus",
+  "myriophyllum-mattogrossense",
+  "myriophyllum-tuberculatum",
+  "parrots-feather",
+  "myriophyllum-guyana",
+  "ammannia-gracilis",
+  "ammannia-crassicaulis",
+  "ammannia-pedicellata",
+  "alternanthera-reineckii-pink"
+ ],
+ "corrections": [
+  {
+   "id": "pogostemon-octopus",
+   "path": "scientific",
+   "current": "\"Pogostemon stellatus 'Octopus'\"",
+   "proposed": "\"Pogostemon quadrifolius\"",
+   "reason": "The aquarium plant sold as Octopus was identified as a separate species in 2013. Flowgrow and Dennerle confirm the identification.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/pogostemon-quadrifolius",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "myriophyllum-mattogrossense",
+   "path": "propagation",
+   "current": "\"Take cuttings from the many side shoots or replant tops.\"",
+   "proposed": "\"Take cuttings from side shoots or replant tops where legal. New Hampshire bans the sale and propagation of all milfoils.\"",
+   "reason": "New Hampshire rule Env-Wq 1303.02(t) prohibits sale and propagation of all Myriophyllum species. The record lacks a regulatory warning.",
+   "sourceUrl": "https://gc.nh.gov/rules/state_agencies/env-wq1300.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "myriophyllum-tuberculatum",
+   "path": "propagation",
+   "current": "\"Replant the strong tops and throw away old bases, which are slow to resprout.\"",
+   "proposed": "\"Where legal, replant strong tops and discard old bases, which resprout slowly. New Hampshire bans the sale and propagation of all milfoils.\"",
+   "reason": "New Hampshire rule Env-Wq 1303.02(t) covers the entire Myriophyllum genus, including this species.",
+   "sourceUrl": "https://gc.nh.gov/rules/state_agencies/env-wq1300.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "parrots-feather",
+   "path": "propagation",
+   "current": "\"Any cut stem roots. Replant tops or let them float.\"",
+   "proposed": "\"Stem fragments can root, especially those with growing tips. Propagate only where legal.\"",
+   "reason": "A controlled study found that only 31.25% of 5 cm fragments without growing tips survived. Successful establishment is not guaranteed.",
+   "sourceUrl": "https://academic.oup.com/jpe/article/17/6/rtae085/7753506",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "myriophyllum-guyana",
+   "path": "problems",
+   "current": "\"There is little reported experience in hard water, so treat it as a soft-water plant. Its tight growth collects debris.\"",
+   "proposed": "\"It tolerates hard water. Its tight growth collects debris, so keep the water clean.\"",
+   "reason": "The 2Hr Aquarist explicitly reports hard-water tolerance, and Tropica lists suitability from very soft to hard water.",
+   "sourceUrl": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-myriophyllum-guyana",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "myriophyllum-guyana",
+   "path": "propagation",
+   "current": "\"Replant tops or middle sections of stem.\"",
+   "proposed": "\"Replant tops or middle sections of stem where legal. New Hampshire bans the sale and propagation of all milfoils.\"",
+   "reason": "New Hampshire rule Env-Wq 1303.02(t) covers all Myriophyllum species, including plants sold under provisional trade names.",
+   "sourceUrl": "https://gc.nh.gov/rules/state_agencies/env-wq1300.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ammannia-pedicellata",
+   "path": "scientific",
+   "current": "\"Ammannia pedicellata\"",
+   "proposed": "\"Ammannia pedicellata 'Golden'\"",
+   "reason": "The golden foliage described belongs to a distinct cultivated selection. Florida Aquatic Nurseries, which introduced it, distinguishes it from the ordinary green-leaved species.",
+   "sourceUrl": "https://floridaaquatic.com/ammannia-pedicellata-1",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "myriophyllum-mattogrossense",
+   "note": "Sources agree it is easy to grow, but I could not establish that it is the easiest tropical milfoil."
+  },
+  {
+   "id": "myriophyllum-tuberculatum",
+   "note": "Aquasabi recommends soft water, while other growers report success in harder water. The absolute hard-water exclusion remains uncertain."
+  },
+  {
+   "id": "ammannia-pedicellata",
+   "note": "The cultivar has golden-yellow foliage. I could not establish whether the existing colour vocabulary offers a closer category than bronze."
+  },
+  {
+   "id": "alternanthera-reineckii-pink",
+   "note": "Flowgrow supports its popularity in Dutch aquariums, but I could not verify the broader claim that it is the most widely grown true red plant."
+  }
+ ]
+}

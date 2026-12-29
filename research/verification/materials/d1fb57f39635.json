@@ -1,0 +1,155 @@
+{
+ "file": "materials",
+ "ids": [
+  "magnolia-leaves",
+  "guava-leaves",
+  "mulberry-leaves",
+  "coconut-shell",
+  "seed-pods",
+  "lotus-pods",
+  "peat-moss",
+  "terracotta",
+  "glazed-ceramic",
+  "resin-ornament",
+  "glass",
+  "stainless-steel",
+  "copper",
+  "brass"
+ ],
+ "hashes": {
+  "magnolia-leaves": "5ddc41b13072",
+  "guava-leaves": "63e17d7120ae",
+  "mulberry-leaves": "2056d12aafb6",
+  "coconut-shell": "2a44e7009335",
+  "seed-pods": "5e6a1287c6bb",
+  "lotus-pods": "31676d30c3e2",
+  "peat-moss": "9127eae896fb",
+  "terracotta": "658a7f612a10",
+  "glazed-ceramic": "b162607355e7",
+  "resin-ornament": "2018b3cf9def",
+  "glass": "acd5b29a232c",
+  "stainless-steel": "403b8a843060",
+  "copper": "6a6623550000",
+  "brass": "602664df7cae"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "magnolia-leaves",
+  "guava-leaves",
+  "mulberry-leaves",
+  "coconut-shell",
+  "seed-pods",
+  "lotus-pods",
+  "peat-moss",
+  "terracotta",
+  "glazed-ceramic",
+  "resin-ornament",
+  "glass",
+  "stainless-steel",
+  "copper",
+  "brass"
+ ],
+ "corrections": [
+  {
+   "id": "peat-moss",
+   "path": "bestFor",
+   "current": "\"Softening and acidifying water for blackwater fish and egg-layers from soft water. Peat trades acids for calcium and carbonate hardness, so it lowers KH, GH and pH together.\"",
+   "proposed": "\"Softening and acidifying water for blackwater fish and egg-layers from soft water. Peat binds calcium and magnesium, lowering GH. Its acids can lower KH and pH.\"",
+   "reason": "Peat exchanges ions with calcium and magnesium. Its acids separately consume carbonate buffering, which can initially resist a fall in pH.",
+   "sourceUrl": "https://www.drak.biz/black-peat-granules-standard-0.5-liters",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "resin-ornament",
+   "path": "safeForBottomDwellers",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Suckermouth catfish can rasp potentially harmful paint from artificial ornaments, even when the coating initially appears intact.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-masterclass/practical-fishkeeping-diploma-week-5-day-3/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "resin-ornament",
+   "path": "bestFor",
+   "current": "\"Caves, castles, ruins and artificial wood or stone that never change the water or rot.\"",
+   "proposed": "\"Caves, castles, ruins and artificial wood or stone made from aquarium-safe resin. Avoid painted ornaments with fish that rasp surfaces.\"",
+   "reason": "The guarantee that ornaments never affect water is unsafe. Some artificial decorations contain harmful paints that grazing fish can remove.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-masterclass/practical-fishkeeping-diploma-week-5-day-3/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "glass",
+   "path": "prep",
+   "current": "\"Wash in hot water and check the edges with a fingertip. Rub colour coatings hard before you trust them. Rinse bottles many times and leave the neck wide open or blocked so that no fish gets trapped.\"",
+   "proposed": "\"Wash in warm water and inspect for chips, cracks and sharp edges without touching them. Avoid painted or coated glass. Rinse bottles well and make sure the opening is too wide to trap fish or securely blocked.\"",
+   "reason": "Rubbing cannot establish whether coatings leach lead or cadmium. Testing potentially sharp glass with a bare fingertip also risks cuts.",
+   "sourceUrl": "https://www.plymouth.ac.uk/news/toxic-substances-found-in-the-glass-and-decoration-of-alcoholic-beverage-bottles",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "stainless-steel",
+   "path": "bestFor",
+   "current": "\"Screws for fixing wood to slate, mesh for moss, tools and pipe guards. Use grade 304 or better in fresh water and 316 in brackish water.\"",
+   "proposed": "\"Screws for fixing wood to slate, mesh for moss, tools and pipe guards. Use grade 304 or 316 in ordinary fresh water. Even 316 can corrode in brackish water.\"",
+   "reason": "The British Stainless Steel Association warns that chloride concentrations in brackish water can cause crevice corrosion even in grade 316.",
+   "sourceUrl": "https://bssa.org.uk/bssa_articles/selection-of-316-304-and-303-types-of-stainless-steels-for-seawater-applications/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "copper",
+   "path": "avoidWhen",
+   "current": "\"Always avoid it in aquariums. Shrimp, crabs and snails die at very low levels: about 0.03 mg/L killed half of one freshwater prawn species in four days. Fish medicines work at 0.15 to 0.2 mg/L, and some fish cannot take even that. Soft, low-alkalinity water makes copper more toxic.\"",
+   "proposed": "\"Always avoid copper objects in aquariums. Shrimp, crabs and snails are sensitive to copper. About 0.03 mg/L killed half of one freshwater prawn species in four days. Copper medicine doses depend on the product and water chemistry. Low alkalinity increases the toxicity of copper sulfate.\"",
+   "reason": "The cited 0.15 to 0.2 mg/L treatment range applies to free copper in marine systems. Freshwater treatment depends on the formulation and alkalinity.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA165/pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "copper",
+   "path": "prep",
+   "current": "\"Run the tap for a minute before filling if your house has copper pipes. If a copper object got in, remove it, change water, add fresh activated carbon and test. Wait for 0.01 mg/L or less before returning invertebrates.\"",
+   "proposed": "\"Flush the cold tap until the water runs cold and test it if you have copper pipes. Remove any copper object, change water and use copper-removing filter media. Before returning invertebrates, confirm copper stays undetectable with a sensitive test.\"",
+   "reason": "The 0.01 mg/L threshold comes from marine guidance. Freshwater mussels showed substantial acute effects at 0.0099 mg/L in some waters. A fixed flushing time also cannot guarantee low copper.",
+   "sourceUrl": "https://www.usgs.gov/publications/evaluation-acute-copper-toxicity-juvenile-freshwater-mussels-fatmucket-lampsilis",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "magnolia-leaves",
+   "note": "Several months of durability is supported, but routine survival for 6 to 12 months and the exact bulk density remain uncertain."
+  },
+  {
+   "id": "guava-leaves",
+   "note": "The bulk density lacks species-specific measurements. Small aquarium packs can cost substantially more than $300/kg."
+  },
+  {
+   "id": "mulberry-leaves",
+   "note": "The feeding and replacement guidance is supported, but the exact loose-leaf bulk density remains unverified."
+  },
+  {
+   "id": "coconut-shell",
+   "note": "About 1.1 kg/L is supported for shell material. Bulk density of hollow caves varies with shape and packing, and residual tannins can slightly lower pH."
+  },
+  {
+   "id": "seed-pods",
+   "note": "The different pod species vary in tannin release and packing density. A single bulk density and price range could not be established."
+  },
+  {
+   "id": "lotus-pods",
+   "note": "Sources disagree on tannin intensity. Several months of durability is plausible, but the precise six-month lifespan and bulk density are unverified."
+  },
+  {
+   "id": "resin-ornament",
+   "note": "Resin density depends on formulation, mineral fillers and hollow construction. I could not establish a representative bulk density of 1.4 kg/L."
+  }
+ ]
+}

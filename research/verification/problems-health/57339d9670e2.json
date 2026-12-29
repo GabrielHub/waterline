@@ -1,0 +1,121 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "ich",
+  "velvet",
+  "fin-rot",
+  "columnaris",
+  "dropsy",
+  "swim-bladder-disorder",
+  "hexamita-spironucleus",
+  "hole-in-the-head",
+  "skin-and-gill-flukes"
+ ],
+ "hashes": {
+  "ich": "7ab855989c01",
+  "velvet": "19c934f1b05f",
+  "fin-rot": "617ff06996b5",
+  "columnaris": "98c9b0fcc681",
+  "dropsy": "24be9fa771bf",
+  "swim-bladder-disorder": "27040db04674",
+  "hexamita-spironucleus": "f31a27ede4e3",
+  "hole-in-the-head": "e0de55a292c4",
+  "skin-and-gill-flukes": "d82151f40366"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "ich",
+  "velvet",
+  "fin-rot",
+  "columnaris",
+  "dropsy",
+  "swim-bladder-disorder",
+  "hexamita-spironucleus",
+  "hole-in-the-head",
+  "skin-and-gill-flukes"
+ ],
+ "corrections": [
+  {
+   "id": "ich",
+   "path": "firstSteps.0",
+   "current": "\"Treat the whole tank, not only the spotted fish, because every fish has been exposed.\"",
+   "proposed": "\"Treat all exposed fish with a medicine that is safe for every species present, especially scaleless fish, shrimp and snails.\"",
+   "reason": "Some ich medicines require a reduced dose for scaleless fish and can harm invertebrates. Whole-tank treatment needs a compatibility check.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-liquid-super-ick-cure",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ich",
+   "path": "treatment",
+   "current": "\"Medicine only kills the free-swimming stage, so one dose never clears it. At 24 to 26 C the life cycle takes about 3 to 6 days, and treatment is repeated daily for at least 3 to 5 doses. At about 16 C, space at least five doses 3 to 5 days apart. Shop medicines based on formalin and malachite green work; follow the product label exactly. In a tank without plants, invertebrates or salt-sensitive fish, plain salt at 4 to 5 g per litre for 7 to 10 days at 24 to 26 C is an alternative. Add salt in stages. Keep treating until spots and deaths have stopped, and vacuum every other day.\"",
+   "proposed": "\"Medicine targets the free-swimming stage, so repeated treatment is needed. Use a separate treatment tank if needed. At 24 to 26 C the life cycle takes about 3 to 6 days and is longer in cooler water. Medicines based on formalin and malachite green work. Follow the product label for dosing intervals and the full course, including treatment after spots disappear. In a tank without plants, invertebrates or salt-sensitive fish, plain salt at 4 to 5 g per litre for 7 to 10 days at 24 to 26 C is an alternative. Add salt in stages. Vacuum every other day.\"",
+   "reason": "The extension schedules are reasonable for certain treatments but cannot be applied across commercial products. Rid Ich Plus requires treatment for at least three days after visible signs disappear. Other products use different dosing intervals.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/chemical-preventatives-and-treatments-2/rid-ich",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "velvet",
+   "path": "firstSteps.4",
+   "current": "\"Move invertebrates to another tank if you plan to use copper.\"",
+   "proposed": "\"Keep shrimp, snails and other invertebrates out of tanks treated with copper or chloroquine.\"",
+   "reason": "Chloroquine is also toxic to invertebrates. The current warning covers only one of the two recommended medicines.",
+   "sourceUrl": "https://zfin.atlassian.net/wiki/plugins/viewsource/viewpagesrc.action?pageId=413697232",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "velvet",
+   "path": "treatment",
+   "current": "\"Velvet kills quickly, so start treatment the same day. Veterinary sources name chloroquine at 10 mg/L as a long bath, prescribed by a vet, and copper sulfate as the most effective options. In shops, choose a product whose label lists velvet or Oodinium and complete the full course. Lowering the light helps but does not cure it.\"",
+   "proposed": "\"Velvet kills quickly, so start treatment the same day. A fish vet may recommend chloroquine or copper sulfate and should determine the dose. In shops, choose a freshwater product whose label lists velvet or Oodinium and complete the full course. Lowering the light helps but does not cure it.\"",
+   "reason": "The cited 10 mg/L chloroquine bath is documented for marine Amyloodinium. Its effectiveness at that dose against freshwater Piscinoodinium is less certain.",
+   "sourceUrl": "https://zfin.atlassian.net/wiki/plugins/viewsource/viewpagesrc.action?pageId=413697232",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "velvet",
+   "path": "cautions.2",
+   "current": "\"Test copper with a kit during treatment. The gap between a working dose and a harmful one is small.\"",
+   "proposed": "\"Test copper daily with a kit suited to the copper product. Monitor ammonia and nitrite during and after treatment because copper can harm filter bacteria.\"",
+   "reason": "Copper test kits must measure the form being used. Copper can also damage biological filtration and cause prolonged ammonia and nitrite spikes.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "dropsy",
+   "path": "firstSteps.1",
+   "current": "\"Move the fish to a clean, heated and aerated hospital tank to reduce stress.\"",
+   "proposed": "\"Move the fish to a clean, aerated hospital tank at a stable temperature suitable for its species.\"",
+   "reason": "Routine heating is inappropriate for some coldwater fish. Excess warmth increases stress and reduces dissolved oxygen.",
+   "sourceUrl": "https://cafishvet.com/fish-care/how-to-keep-your-fish-cool/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "swim-bladder-disorder",
+   "path": "cautions.2",
+   "current": "\"A fish that floats and also has raised scales, sores or fast breathing has a different and more serious problem.\"",
+   "proposed": "\"Seek prompt veterinary help for raised scales, sores or fast breathing. Fish stuck at the surface can develop sores from exposure to air.\"",
+   "reason": "Sores can result directly from prolonged floating and do not necessarily indicate a separate disease.",
+   "sourceUrl": "https://cafishvet.com/fish-health-disease/swim-bladder-disease/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "skin-and-gill-flukes",
+   "path": "firstSteps.1",
+   "current": "\"Increase aeration.\"",
+   "proposed": "\"Increase aeration immediately. Seek same-day help if fish are gasping, breathing heavily or dying.\"",
+   "reason": "Severe gill infestations can cause respiratory distress and death. The general act-this-week urgency needs an exception for these signs.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA033/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

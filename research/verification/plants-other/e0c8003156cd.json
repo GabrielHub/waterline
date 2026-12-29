@@ -1,0 +1,123 @@
+{
+ "file": "plants-other",
+ "ids": [
+  "micro-sword",
+  "pygmy-chain-sword",
+  "dwarf-sagittaria",
+  "cryptocoryne-parva",
+  "staurogyne-repens",
+  "waterwort",
+  "downoi",
+  "hydrocotyle-japan",
+  "pearl-weed",
+  "duckweed",
+  "dotted-duckweed",
+  "giant-duckweed"
+ ],
+ "hashes": {
+  "micro-sword": "7aa58a8b6d71",
+  "pygmy-chain-sword": "ee93c0266cbe",
+  "dwarf-sagittaria": "d65032a29d13",
+  "cryptocoryne-parva": "afc5e0bee0c4",
+  "staurogyne-repens": "007ac6e7f3b6",
+  "waterwort": "3e9622d6075a",
+  "downoi": "21a96a6ccc58",
+  "hydrocotyle-japan": "a5061014e15c",
+  "pearl-weed": "588e80cdf32a",
+  "duckweed": "eb354656f2a2",
+  "dotted-duckweed": "3c4cbddef6e5",
+  "giant-duckweed": "00260bdf7768"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "micro-sword",
+  "pygmy-chain-sword",
+  "dwarf-sagittaria",
+  "cryptocoryne-parva",
+  "staurogyne-repens",
+  "waterwort",
+  "downoi",
+  "hydrocotyle-japan",
+  "pearl-weed",
+  "duckweed",
+  "dotted-duckweed",
+  "giant-duckweed"
+ ],
+ "corrections": [
+  {
+   "id": "micro-sword",
+   "path": "care",
+   "current": "\"Plant small tufts in an open spot with no shade from taller plants. Strong light gives a short lawn, while low light only keeps it alive.\"",
+   "proposed": "\"Plant small tufts in an open spot with no shade from taller plants. Strong light gives a dense, short lawn. It can grow slowly in low light.\"",
+   "reason": "The USDA weed risk assessment documents growth under dim lighting. Strong light is needed for a dense lawn.",
+   "sourceUrl": "https://www.aphis.usda.gov/media/document/85790/file#page=14",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "pygmy-chain-sword",
+   "path": "aliases.2",
+   "current": "\"Helanthium tenellum 'Green'\"",
+   "proposed": "\"Alisma tenellum\"",
+   "reason": "‘Green’ is a distinct cultivar that stays green even under intense light. Alisma tenellum is a botanical synonym of the species recognized by Kew.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A118649-2",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "dwarf-sagittaria",
+   "path": "care",
+   "current": "\"Plant it in open substrate with root tabs and let it run. It tolerates hard water and does not need CO2.\"",
+   "proposed": "\"Plant it in open substrate with root tabs and let it run. It tolerates hard water and does not need CO2. Victoria, Australia, regulates all Sagittaria species as noxious weeds.\"",
+   "reason": "Victoria's official noxious weed list covers the entire genus, including S. subulata. Planting and propagation require permission there.",
+   "sourceUrl": "https://agriculture.vic.gov.au/__data/assets/pdf_file/0003/538149/Victorian-noxious-weeds-list-by-scientific-name.pdf#page=6",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "waterwort",
+   "path": "problems",
+   "current": "\"It uproots easily and is quickly overrun by algae. Loaches, corydoras and digging fish will undo the planting.\"",
+   "proposed": "\"It uproots easily and is quickly overrun by algae. Loaches, corydoras and other digging fish can dislodge newly planted plugs.\"",
+   "reason": "Uprooting is a risk, particularly during establishment. Corydoras do not invariably destroy plantings, and loach behaviour varies.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/can-i-stop-my-fish-digging-up-my-plants/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "pearl-weed",
+   "path": "aliases.2",
+   "current": "\"Hemianthus sp. 'Amano Pearl Grass'\"",
+   "proposed": "\"Manatee mudflower\"",
+   "reason": "Flowgrow distinguishes Amano pearl grass from H. glomeratus by its leaf arrangement and growth habit. Manatee mudflower is a documented common name for H. glomeratus.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/hemianthus-glomeratus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dotted-duckweed",
+   "path": "care",
+   "current": "\"Treat it like common duckweed and thin it weekly. The slightly larger fronds are a little easier to net out.\"",
+   "proposed": "\"Treat it like common duckweed and thin it weekly. The slightly larger fronds are a little easier to net out. It is invasive in some regions. Texas prohibits possession without authorisation.\"",
+   "reason": "Texas Parks and Wildlife explicitly lists Landoltia punctata as a prohibited or controlled exotic aquatic plant.",
+   "sourceUrl": "https://tpwd.texas.gov/huntwild/wild/species/exotic/prohibited_aquatic.phtml",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "waterwort",
+   "note": "Flowgrow questions whether the aquarium stock sold as Elatine hydropiper has been botanically confirmed."
+  },
+  {
+   "id": "hydrocotyle-japan",
+   "note": "Tropica identifies it as H. tripartita, while Flowgrow considers the identification provisional. An older Puerto Rico restriction also remains unconfirmed."
+  },
+  {
+   "id": "giant-duckweed",
+   "note": "An older International Waterlily and Water Gardening Society list reports restrictions in Puerto Rico, but I could not confirm a current official restriction."
+  }
+ ]
+}

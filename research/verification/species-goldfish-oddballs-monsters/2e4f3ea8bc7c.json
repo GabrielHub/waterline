@@ -1,0 +1,223 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "common-goldfish",
+  "fantail-goldfish",
+  "veiltail-goldfish",
+  "oranda-goldfish",
+  "lionhead-goldfish",
+  "black-moor",
+  "pearlscale-goldfish",
+  "celestial-eye-goldfish",
+  "koi",
+  "golden-orfe",
+  "golden-rudd",
+  "golden-tench"
+ ],
+ "hashes": {
+  "common-goldfish": "92ef1af0fced",
+  "fantail-goldfish": "2b634465c1ec",
+  "veiltail-goldfish": "648862e8df64",
+  "oranda-goldfish": "2391607a8eaa",
+  "lionhead-goldfish": "a6387ae85386",
+  "black-moor": "b948564c8267",
+  "pearlscale-goldfish": "326d3b71f51a",
+  "celestial-eye-goldfish": "a645393123ec",
+  "koi": "43a516208d58",
+  "golden-orfe": "c45f1e9f0803",
+  "golden-rudd": "437bc685c09c",
+  "golden-tench": "07b310dc9c82"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "common-goldfish",
+  "fantail-goldfish",
+  "veiltail-goldfish",
+  "oranda-goldfish",
+  "lionhead-goldfish",
+  "black-moor",
+  "pearlscale-goldfish",
+  "celestial-eye-goldfish",
+  "koi",
+  "golden-orfe",
+  "golden-rudd",
+  "golden-tench"
+ ],
+ "corrections": [
+  {
+   "id": "common-goldfish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"plant-eater\",\"digger\",\"shrimp-eater\",\"hybridises\"]",
+   "proposed": "[\"cool-water\",\"plant-eater\",\"digger\",\"shrimp-eater\",\"hybridises\",\"invasive-regulated\"]",
+   "reason": "Minnesota explicitly classifies Carassius auratus as a regulated invasive species. Ownership is permitted, but release is prohibited.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fantail-goldfish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"long-fins\",\"plant-eater\",\"digger\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"long-fins\",\"plant-eater\",\"digger\",\"shrimp-eater\",\"invasive-regulated\"]",
+   "reason": "Minnesota regulates Carassius auratus as an invasive species, including domestic varieties.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "veiltail-goldfish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"long-fins\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"long-fins\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\",\"invasive-regulated\"]",
+   "reason": "Minnesota regulates Carassius auratus as an invasive species, including domestic varieties.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "veiltail-goldfish",
+   "path": "origin",
+   "current": "\"Line-bred in the United States from Japanese ryukin\"",
+   "proposed": "\"Developed in the United States by crossing Japanese ryukin with Chinese telescope goldfish\"",
+   "reason": "The Philadelphia strain was established by crossing a Japanese fringetail ryukin with a short-tailed Chinese telescope goldfish.",
+   "sourceUrl": "https://goldfish.nova.org/philly_veil.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "veiltail-goldfish",
+   "path": "care",
+   "current": "\"The square-cut tail tears on rough rock and plastic plants and then gets infected, so furnish the tank with smooth items only. Keep it above 13 C and turn the filter outlet down so it does not have to fight a current.\"",
+   "proposed": "\"The square-cut tail can tear on rough rock and plastic plants, and wounds can become infected, so furnish the tank with smooth items only. Keep it above 13 C and turn the filter outlet down so it does not have to fight a current.\"",
+   "reason": "A torn fin can heal without infection. Veterinary guidance distinguishes physical damage from secondary fin rot.",
+   "sourceUrl": "https://cafishvet.com/fish-health-disease/fin-rot-in-pet-fish/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "oranda-goldfish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"long-fins\",\"slow-eater\",\"plant-eater\",\"digger\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"long-fins\",\"slow-eater\",\"plant-eater\",\"digger\",\"shrimp-eater\",\"invasive-regulated\"]",
+   "reason": "Minnesota regulates Carassius auratus as an invasive species, including domestic varieties.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "oranda-goldfish",
+   "path": "care",
+   "current": "\"The raspberry-like head growth (wen) and the nose tufts trap bacteria and tear on rough decor, so keep nitrate low and ornaments smooth. If the wen grows over the eyes, let a fish vet or experienced keeper trim it.\"",
+   "proposed": "\"The raspberry-like head growth (wen) and the nose tufts trap bacteria and tear on rough decor, so keep nitrate low and ornaments smooth. If the wen grows over the eyes, have a fish vet assess and trim it if needed.\"",
+   "reason": "Wen trimming is surgery requiring anaesthesia and precautions against eye damage and infection. Recommending an experienced hobbyist risks serious injury.",
+   "sourceUrl": "https://www.whwildgoose.com/overgrown-wen-in-goldfish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lionhead-goldfish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\",\"invasive-regulated\"]",
+   "reason": "Minnesota regulates Carassius auratus as an invasive species, including domestic varieties.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-moor",
+   "path": "flags",
+   "current": "[\"cool-water\",\"long-fins\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"long-fins\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\",\"invasive-regulated\"]",
+   "reason": "Minnesota regulates Carassius auratus as an invasive species, including domestic varieties.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-moor",
+   "path": "care",
+   "current": "\"It sees badly, so feed in the same place each day and check that every fish gets a share. Leave out sharp rock, plastic plants and spiky wood, since an injured eye rarely recovers.\"",
+   "proposed": "\"It sees badly, so feed in the same place each day and check that every fish gets a share. Leave out sharp rock, plastic plants and spiky wood, since the protruding eyes are easily injured.\"",
+   "reason": "Eye injuries can heal, particularly superficial abrasions in clean water. Permanent damage depends on the severity of the injury.",
+   "sourceUrl": "https://cafishvet.com/fish-health-disease/fish-cloudy-eyes/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "pearlscale-goldfish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\"]",
+   "proposed": "[\"cool-water\",\"slow-eater\",\"plant-eater\",\"shrimp-eater\",\"invasive-regulated\"]",
+   "reason": "Minnesota regulates Carassius auratus as an invasive species, including domestic varieties.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "celestial-eye-goldfish",
+   "path": "flags",
+   "current": "[\"cool-water\",\"slow-eater\",\"species-only\",\"plant-eater\"]",
+   "proposed": "[\"cool-water\",\"slow-eater\",\"species-only\",\"plant-eater\",\"invasive-regulated\"]",
+   "reason": "Minnesota regulates Carassius auratus as an invasive species, including domestic varieties.",
+   "sourceUrl": "https://www.dnr.state.mn.us/invasives/aquaticanimals/goldfish.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "koi",
+   "path": "aliases",
+   "current": "[\"Nishikigoi\",\"Koi carp\",\"Cyprinus carpio\",\"Ornamental carp\",\"Ghost carp\"]",
+   "proposed": "[\"Nishikigoi\",\"Koi carp\",\"Cyprinus carpio\",\"Ornamental carp\"]",
+   "reason": "Ghost carp are specifically crosses between koi and common or mirror carp. The name is not a general synonym for koi.",
+   "sourceUrl": "https://www.southstaffs.ac.uk/rodbaston-aquaculture/species/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "golden-orfe",
+   "path": "flags",
+   "current": "[\"cool-water\",\"jumper\",\"high-oxygen\",\"predator\",\"shrimp-eater\",\"medication-sensitive\",\"not-recommended\"]",
+   "proposed": "[\"cool-water\",\"jumper\",\"high-oxygen\",\"predator\",\"shrimp-eater\",\"medication-sensitive\",\"not-recommended\",\"invasive-regulated\",\"hybridises\"]",
+   "reason": "Michigan prohibits Leuciscus idus, explicitly including golden orfe. A [peer-reviewed review](https://fishlarvae.org/wp-content/uploads/2021/02/Rohtla-et-al.-2020_Review-and-Meta-Analysis.pdf#page=10) also documents hybridisation with rudd and other carp relatives.",
+   "sourceUrl": "https://www.michigan.gov/invasives/id-report/fish/ide",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-rudd",
+   "path": "flags",
+   "current": "[\"cool-water\",\"plant-eater\",\"jumper\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\",\"hybridises\"]",
+   "proposed": "[\"cool-water\",\"plant-eater\",\"jumper\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\",\"hybridises\",\"medication-sensitive\"]",
+   "reason": "NT Labs expressly excludes rudd from its formaldehyde pond treatment. Its potassium permanganate and FMG treatments carry the same warning.",
+   "sourceUrl": "https://www.ntlabs.co.uk/browse-products/outdoor/koi-care/formaldehyde/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "golden-tench",
+   "path": "flags",
+   "current": "[\"cool-water\",\"digger\",\"nocturnal\",\"needs-cover\",\"snail-eater\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"cool-water\",\"digger\",\"nocturnal\",\"needs-cover\",\"snail-eater\",\"shrimp-eater\",\"not-recommended\",\"invasive-regulated\",\"medication-sensitive\"]",
+   "reason": "NT Labs excludes tench from several pond medicines, including formaldehyde. [Michigan also prohibits Tinca tinca](https://www.michigan.gov/invasives/id-report/fish/tench).",
+   "sourceUrl": "https://www.ntlabs.co.uk/browse-products/outdoor/koi-care/formaldehyde/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "golden-orfe",
+   "note": "Sources support keeping a shoal to reduce stress, but I could not substantiate the specific claim that solitary orfe hit pond walls."
+  },
+  {
+   "id": "golden-rudd",
+   "note": "Research supports increasing plant consumption in warm water, but the precise 18 C threshold for a predominantly plant diet and routine consumption of its own fry remain uncertain."
+  },
+  {
+   "id": "golden-tench",
+   "note": "General husbandry sources support pH 6.5, but a published review reports high juvenile mortality below pH 7. Evidence differs by life stage."
+  }
+ ]
+}

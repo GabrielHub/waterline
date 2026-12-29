@@ -1,0 +1,331 @@
+/* The parts of the plan that are drawn: the scales of the water, the chart across the water and the tank bottom.
+   Everything else is made of the utilities. Colours are those of the band around them. */
+@layer components {
+  /* Scales on the glass. The layer that suits the tank has the same place on each of them, so side by side the layers
+     run into one another. On narrow screens the scales lie down, and the layer becomes a lane through all rows. */
+  .plan-gauges {
+    --line: 2.875rem;
+    --suits: color-mix(in srgb, var(--fern) 24%, transparent);
+  }
+  .plan-scale {
+    position: relative;
+    height: 3.25rem;
+    container-type: inline-size;
+  }
+  .plan-layer {
+    position: absolute;
+    inset-block: 0;
+    left: calc(var(--low) * 100%);
+    right: calc((1 - var(--high)) * 100%);
+    background: var(--suits);
+  }
+  .plan-layer[data-layer="clash"] {
+    background: repeating-linear-gradient(
+      -45deg,
+      color-mix(in srgb, var(--amber) 26%, transparent) 0 5px,
+      transparent 5px 11px
+    );
+  }
+  .plan-line {
+    position: absolute;
+    top: calc(50% - 1px);
+    height: 2px;
+    left: calc(var(--from) * 100%);
+    right: 0;
+    border-radius: 2px;
+    background: var(--rim);
+  }
+  .plan-tick {
+    position: absolute;
+    top: 50%;
+    left: calc(var(--at) * 100%);
+    width: 1px;
+    height: 7px;
+    background: var(--rim);
+  }
+  .plan-edge {
+    position: absolute;
+    top: calc(50% + 0.5rem);
+    left: calc(var(--at) * 100%);
+    transform: translateX(-50%);
+  }
+  .plan-mark {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    translate: calc(var(--at) * 100cqw) 0;
+    transition: translate 900ms var(--spring-float);
+  }
+  .plan-drop {
+    position: absolute;
+    left: -9px;
+    top: -9px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--ink);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--shallow, var(--paper)) 70%, transparent);
+  }
+  .plan-drop[data-planned] {
+    background: transparent;
+    border: 2.5px solid var(--silt);
+    box-shadow: none;
+  }
+  .plan-setter {
+    display: none;
+  }
+
+  @media (width >= 80rem) {
+    .plan-gauges {
+      display: grid;
+      grid-template-columns: 1.42fr 1fr 1fr 1fr 1.42fr 1.22fr 1.42fr;
+      grid-template-rows: auto 23rem auto;
+    }
+    .plan-gauge {
+      display: grid;
+      grid-row: span 3;
+      grid-template-rows: subgrid;
+    }
+    .plan-scale {
+      height: auto;
+      container-type: size;
+    }
+    .plan-layer {
+      inset-inline: 0;
+      top: calc((1 - var(--high)) * 100%);
+      bottom: calc(var(--low) * 100%);
+      background: var(--suits);
+    }
+    .plan-line {
+      left: calc(var(--line) - 1px);
+      right: auto;
+      width: 2px;
+      height: auto;
+      top: 0;
+      bottom: calc(var(--from) * 100%);
+    }
+    .plan-tick {
+      top: auto;
+      left: var(--line);
+      bottom: calc(var(--at) * 100%);
+      width: 7px;
+      height: 1px;
+    }
+    .plan-edge {
+      top: auto;
+      left: 0;
+      width: calc(var(--line) - 1rem);
+      text-align: right;
+      bottom: calc(var(--at) * 100%);
+      transform: translateY(50%);
+    }
+    .plan-mark {
+      top: auto;
+      bottom: 0;
+      left: var(--line);
+      translate: 0 calc(var(--at) * -100cqh);
+    }
+    .plan-setter {
+      display: block;
+      position: absolute;
+      right: 0.75rem;
+      bottom: calc(var(--at) * 100%);
+      transform: translateY(var(--shift));
+    }
+  }
+  @media (forced-colors: active) {
+    .plan-layer {
+      border: 1px solid;
+    }
+    .plan-line,
+    .plan-tick,
+    .plan-drop {
+      forced-color-adjust: none;
+      background: CanvasText;
+    }
+  }
+}
+
+/* The figures of the axis stand in the margin, and the lines end where the text does: 40 px and 12 px are the room that
+   LineChart leaves at its sides. */
+@layer components {
+  .plan-chart > div:has(> svg) {
+    margin-inline: -2.5rem -0.75rem;
+  }
+  @media (width < 48rem) {
+    .plan-chart > div:has(> svg) {
+      margin-inline: -1rem -0.75rem;
+    }
+  }
+}
+
+/* Equipment. What the tank has hangs in the water, and what it lacks waits above it, hardly seen. */
+@layer components {
+  .plan-gear {
+    position: relative;
+    transition:
+      translate 760ms var(--spring-float),
+      opacity 220ms;
+  }
+  .plan-gear-out {
+    translate: 0 -1.75rem;
+    opacity: 0.42;
+    transition:
+      translate 380ms var(--spring-settle),
+      opacity 300ms;
+  }
+  /* What the tank needs, on the scale of what it has. The thumb of a slider is inset by its own radius. */
+  .plan-need-layer {
+    --inset: 11px;
+    position: absolute;
+    bottom: calc(1.125rem - 9px);
+    height: 18px;
+    left: calc(var(--inset) + var(--low) / 100 * (100% - 2 * var(--inset)));
+    right: calc(var(--inset) + (100 - var(--high)) / 100 * (100% - 2 * var(--inset)));
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--fern) 38%, transparent);
+  }
+  @media (width < 48rem) or (pointer: coarse) {
+    .plan-need-layer {
+      bottom: calc(1.375rem - 9px);
+    }
+  }
+}
+
+/* The planting in section. It runs from one side of the window to the other and may be longer than that. */
+@layer components {
+  .plan-bank {
+    margin-inline: calc(var(--gutter) * -1);
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    /* The track is a piece of the ground that it lies on. */
+    scrollbar-width: thin;
+    scrollbar-color: rgb(226 240 230 / 0.6) color-mix(in oklab, var(--ground) 45%, black);
+  }
+  .plan-place {
+    width: 13.5rem;
+    min-width: 0;
+    max-width: 24rem;
+    margin-right: 2rem;
+    transition:
+      translate 520ms var(--spring-settle),
+      width 520ms var(--spring-settle),
+      flex-grow 520ms var(--spring-settle),
+      margin 520ms var(--spring-settle);
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+  .plan-group {
+    transition: height 520ms var(--spring-settle);
+  }
+  /* The words are set as wide as they will be, even while their place opens. */
+  .plan-label {
+    min-width: 13.5rem;
+    transition: opacity 260ms;
+  }
+  /* The plant is pulled out where it stands, and the others move together behind it. */
+  .plan-place-gone {
+    width: 0;
+    flex-grow: 0;
+    margin-right: 0;
+    transition-delay: 160ms;
+    & > .plan-label {
+      position: absolute;
+      bottom: 100%;
+      opacity: 0;
+      transition-duration: 100ms;
+    }
+  }
+  .plan-planted {
+    @starting-style {
+      width: 0;
+      flex-grow: 0;
+      margin-right: 0;
+    }
+    & > .plan-label {
+      transition-delay: 160ms;
+      @starting-style {
+        opacity: 0;
+      }
+    }
+  }
+  .plan-bed {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 5;
+    pointer-events: none;
+    background-size:
+      auto,
+      18rem auto;
+    background-position: 0 100%;
+    transition: clip-path 520ms var(--spring-settle);
+  }
+  /* The bed goes on below, without a seam and without dunes, down to the bottom pane of the tank. */
+  .plan-ground {
+    margin-top: -1px;
+  }
+  .plan-ground::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 0.625rem;
+    background: linear-gradient(
+      rgb(228 248 238),
+      rgb(150 200 182) 14%,
+      rgb(96 152 134) 60%,
+      rgb(170 214 198) 88%,
+      rgb(40 76 66)
+    );
+  }
+  .plan-ground > .wl-ground {
+    inset: 0;
+    clip-path: none;
+    background-image:
+      linear-gradient(rgb(20 14 10 / 0.5), rgb(20 14 10 / 0.72) 7rem), var(--substrate);
+    background-size:
+      auto,
+      18rem auto;
+  }
+  .plan-plant {
+    position: absolute;
+    bottom: 0;
+    transform-origin: 50% 100%;
+    transform: translateX(-50%) scaleX(var(--flip));
+    transition:
+      transform 420ms var(--spring-press),
+      opacity 120ms;
+  }
+  .plan-planted .plan-plant:not(.plan-plant-gone) {
+    @starting-style {
+      transform: translate(-50%, -4.5rem) scaleX(var(--flip));
+      opacity: 0;
+    }
+  }
+  .plan-plant-gone {
+    transform: translate(-50%, -4.5rem) scaleX(var(--flip));
+    opacity: 0;
+    transition:
+      transform 420ms var(--spring-settle),
+      opacity 200ms 160ms;
+  }
+}
+
+/* How much of the money goes into one thing. */
+@layer components {
+  .plan-share {
+    position: absolute;
+    inset: 0;
+    border-radius: 99px;
+    background: var(--ink);
+    transition: translate 620ms var(--spring-settle);
+  }
+  @media (forced-colors: active) {
+    .plan-share {
+      forced-color-adjust: none;
+      background: CanvasText;
+    }
+  }
+}

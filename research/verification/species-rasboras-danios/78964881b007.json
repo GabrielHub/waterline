@@ -1,0 +1,143 @@
+{
+ "file": "species-rasboras-danios",
+ "ids": [
+  "panther-danio",
+  "yoma-danio",
+  "moustached-danio",
+  "giant-danio",
+  "bengal-danio",
+  "blue-moon-danio",
+  "fireline-danio",
+  "giraffe-danio",
+  "barred-danio",
+  "inle-danio",
+  "blue-spotted-hill-trout",
+  "dadio"
+ ],
+ "hashes": {
+  "panther-danio": "bc42a5fdc91d",
+  "yoma-danio": "3b64fb05933e",
+  "moustached-danio": "26dc82928cc1",
+  "giant-danio": "78e85caab647",
+  "bengal-danio": "e9a7ea4c58db",
+  "blue-moon-danio": "9f9c5ff218de",
+  "fireline-danio": "5604cacc621f",
+  "giraffe-danio": "96cd9c20bcde",
+  "barred-danio": "898a91a52867",
+  "inle-danio": "3a021d8158c8",
+  "blue-spotted-hill-trout": "97b5ce985933",
+  "dadio": "12c46f51b7f4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "panther-danio",
+  "yoma-danio",
+  "moustached-danio",
+  "giant-danio",
+  "bengal-danio",
+  "blue-moon-danio",
+  "fireline-danio",
+  "giraffe-danio",
+  "barred-danio",
+  "inle-danio",
+  "blue-spotted-hill-trout",
+  "dadio"
+ ],
+ "corrections": [
+  {
+   "id": "panther-danio",
+   "path": "flags",
+   "current": "[\"jumper\"]",
+   "proposed": "[\"jumper\",\"high-oxygen\"]",
+   "reason": "Seriously Fish and Maidenhead Aquatics both specifically recommend well-oxygenated water for this stream species.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cyprinids/panther-danio",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "yoma-danio",
+   "path": "groupNote",
+   "current": "\"Ten or more; males spar constantly but rarely hurt each other in a crowd.\"",
+   "proposed": "\"Ten or more. Dominant males can injure lower-ranking fish, so provide plenty of space and cover.\"",
+   "reason": "Seriously Fish reports frequent fin damage among subordinate fish and occasional fatalities. A larger group reduces this risk but does not eliminate it.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/danio-feegradei/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "yoma-danio",
+   "path": "flags",
+   "current": "[\"jumper\",\"fin-nipper\",\"high-oxygen\"]",
+   "proposed": "[\"jumper\",\"fin-nipper\",\"high-oxygen\",\"conspecific-aggression\"]",
+   "reason": "Both Seriously Fish and Maidenhead Aquatics document aggression by dominant males toward members of their own species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/danio-feegradei/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "moustached-danio",
+   "path": "aliases",
+   "current": "[\"Danio meghalayensis\",\"Meghalaya danio\",\"Shillong danio\",\"Mustached danio\"]",
+   "proposed": "[\"Mustached danio\"]",
+   "reason": "Kullander's 2015 taxonomic revision restored Danio meghalayensis as a distinct species. Meghalaya danio and Shillong danio refer to that species.",
+   "sourceUrl": "https://svenkullander.se/publications/Kullander_Chain_Danio_2015.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "moustached-danio",
+   "path": "sexing",
+   "current": "\"Females are heavier with a white edge to the anal fin; males have a red anal fin.\"",
+   "proposed": "\"Females are heavier with a white edge to the anal fin. Males have a red edge.\"",
+   "reason": "The distinguishing red colour is confined to the anal-fin margin. The fin itself has other colours and markings.",
+   "sourceUrl": "https://www.fischlexikon.eu/fischlexikon/fische-suchen.php?fisch_id=0000002758",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "giant-danio",
+   "path": "aliases.3",
+   "current": "\"Devario aequipinnatus\"",
+   "proposed": "\"Devario aequipinnatus (common trade misidentification)\"",
+   "reason": "Devario aequipinnatus is a distinct species whose name has been widely misapplied to commercially bred Devario malabaricus.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/devario-aequipinnatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "giraffe-danio",
+   "path": "bodyShape",
+   "current": "\"standard\"",
+   "proposed": "\"deep\"",
+   "reason": "Collins's examination of aquarium-trade specimens explicitly describes a deep, bulky body.",
+   "sourceUrl": "https://fileserver-az.core.ac.uk/download/pdf/35466484.pdf#page=178",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "inle-danio",
+   "path": "care",
+   "current": "\"Lake fish, not stream fish: clear, hard, alkaline water near 22 C with dense plants and gentle flow. Sudden movement sends it upward, so the lid must be tight.\"",
+   "proposed": "\"Found in Lake Inle and nearby streams. Provide clear, hard, alkaline water near 22 C with dense plants and gentle flow. Sudden movement sends it upward, so the lid must be tight.\"",
+   "reason": "The original species description records populations in streams and rivers as well as the lake. Practical Fishkeeping and Maidenhead Aquatics confirm this distribution.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/inlecypris-auropurpurea",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "giraffe-danio",
+   "note": "Its precise identity, collection locality, usual source of aquarium stock and captive lifespan remain poorly documented."
+  },
+  {
+   "id": "inle-danio",
+   "note": "FishBase accepts Devario auropurpureus, while Eschmeyer's Catalog and Seriously Fish use Inlecypris auropurpurea. Both combinations have published support."
+  },
+  {
+   "id": "blue-spotted-hill-trout",
+   "note": "Reliable species-specific lifespan data are scarce. Spawning has been reported, but successful aquarium rearing of fry remains unconfirmed."
+  }
+ ]
+}

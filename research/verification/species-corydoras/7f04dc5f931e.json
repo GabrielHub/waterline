@@ -1,0 +1,90 @@
+{
+ "file": "species-corydoras",
+ "ids": [
+  "undulatus-corydoras",
+  "barred-tail-corydoras",
+  "false-bandit-corydoras",
+  "six-ray-corydoras",
+  "porthole-catfish",
+  "brown-hoplo",
+  "cascarudo"
+ ],
+ "hashes": {
+  "undulatus-corydoras": "0f90aad63efd",
+  "barred-tail-corydoras": "4b7e1233f781",
+  "false-bandit-corydoras": "d675f0c8b4b4",
+  "six-ray-corydoras": "8d018ef4f4a6",
+  "porthole-catfish": "32fd5eee3e34",
+  "brown-hoplo": "d15c7ba88e86",
+  "cascarudo": "f61d48314e9d"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "undulatus-corydoras",
+  "barred-tail-corydoras",
+  "false-bandit-corydoras",
+  "six-ray-corydoras",
+  "porthole-catfish",
+  "brown-hoplo",
+  "cascarudo"
+ ],
+ "corrections": [
+  {
+   "id": "undulatus-corydoras",
+   "path": "origin",
+   "current": "\"Lower Parana basin and coastal rivers of southern Brazil, Paraguay and Argentina\"",
+   "proposed": "\"Parana, Paraguay and Uruguay river basins and the Laguna dos Patos system in southern Brazil\"",
+   "reason": "The peer-reviewed redescription documents populations in all four drainage systems, including Uruguay. The current description misrepresents the inland Paraguayan distribution.",
+   "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211352",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "porthole-catfish",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"venomous\",\"nocturnal\",\"wild-caught\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"venomous\",\"nocturnal\",\"wild-caught\",\"digger\"]",
+   "reason": "Fishkeeper specifically describes digging and recommends securing aquarium structures because of it.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/porthole-catfish",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "cascarudo",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "The University of the West Indies identifies this species as omnivorous. Adults consume plant matter alongside fish and invertebrates, also documented by the US Fish and Wildlife Service.",
+   "sourceUrl": "https://sta.uwi.edu/fst/lifesciences/sites/default/files/lifesciences/images/Callichthys_callichthys%20-%20Flat-head%20Cascadu%20or%20Chato.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "undulatus-corydoras",
+   "note": "A [2026 histological study](https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/) found no pectoral venom glands in sampled Gastrodermus. Species-specific confirmation is lacking."
+  },
+  {
+   "id": "false-bandit-corydoras",
+   "note": "Sources confirm confusion with both Sands's and masked corys. I could not establish that Sands's is the most frequent confusion or that separation is necessary."
+  },
+  {
+   "id": "six-ray-corydoras",
+   "note": "The [2026 gland study](https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/) questions the venomous flag for Gastrodermus. Breeding difficulty and longevity estimates also vary considerably."
+  },
+  {
+   "id": "porthole-catfish",
+   "note": "The [2026 study](https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/) questions the earlier identification of venom glands. Reports of captive-bred commercial stock remain unverified."
+  },
+  {
+   "id": "brown-hoplo",
+   "note": "The [2026 study](https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/) calls for re-examination of the reported venom glands."
+  },
+  {
+   "id": "cascarudo",
+   "note": "The [2026 study](https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/) calls for re-examination of the reported venom glands."
+  }
+ ]
+}

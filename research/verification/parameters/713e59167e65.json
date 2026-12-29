@@ -1,0 +1,161 @@
+{
+ "file": "parameters",
+ "ids": [
+  "surface-area-pot-scrubber",
+  "substrate-nitrification-capacity",
+  "nitrification-carbon-reduction",
+  "nob-free-ammonia-inhibition",
+  "biofilter-maturation-time",
+  "biofilter-minimum-oxygen-saturation",
+  "ammonia-pka-constant-a",
+  "ammonia-pka-constant-b",
+  "ammonia-pka-25c",
+  "un-ionised-ammonia-chronic-limit",
+  "un-ionised-ammonia-harm-threshold",
+  "un-ionised-ammonia-lethal-level",
+  "nitrite-chronic-limit",
+  "nitrite-chloride-protection-ratio",
+  "nitrate-target-fish",
+  "nitrate-upper-limit-fish",
+  "nitrate-target-shrimp",
+  "nitrite-n-to-nitrite",
+  "nitrate-n-to-nitrate",
+  "maximum-temperature-change-rate",
+  "co2-comfort-limit-fish",
+  "co2-danger-level-fish",
+  "co2-atmospheric",
+  "co2-henry-constant-25c"
+ ],
+ "hashes": {
+  "surface-area-pot-scrubber": "495138d01c04",
+  "substrate-nitrification-capacity": "be2c9459de8d",
+  "nitrification-carbon-reduction": "01e0f388f018",
+  "nob-free-ammonia-inhibition": "df9a67827802",
+  "biofilter-maturation-time": "22f4ebb952a5",
+  "biofilter-minimum-oxygen-saturation": "e4b357b8844d",
+  "ammonia-pka-constant-a": "ec16eaab1fac",
+  "ammonia-pka-constant-b": "e9be9e622fe5",
+  "ammonia-pka-25c": "b429b3d7fbba",
+  "un-ionised-ammonia-chronic-limit": "9a10058f938c",
+  "un-ionised-ammonia-harm-threshold": "5e9495e8711b",
+  "un-ionised-ammonia-lethal-level": "cbc601a36f81",
+  "nitrite-chronic-limit": "db7c2e05db21",
+  "nitrite-chloride-protection-ratio": "ad73bb462a7a",
+  "nitrate-target-fish": "66dcb2da3cc2",
+  "nitrate-upper-limit-fish": "57f8928d7dc6",
+  "nitrate-target-shrimp": "480d510cd19a",
+  "nitrite-n-to-nitrite": "c82cf7d41050",
+  "nitrate-n-to-nitrate": "7155c1a1c218",
+  "maximum-temperature-change-rate": "774ef752c1b4",
+  "co2-comfort-limit-fish": "8aeaa089d2ea",
+  "co2-danger-level-fish": "3af9cb1c5583",
+  "co2-atmospheric": "aaa0dcc93c15",
+  "co2-henry-constant-25c": "7b48454495c3"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "surface-area-pot-scrubber",
+  "substrate-nitrification-capacity",
+  "nitrification-carbon-reduction",
+  "nob-free-ammonia-inhibition",
+  "biofilter-maturation-time",
+  "biofilter-minimum-oxygen-saturation",
+  "ammonia-pka-constant-a",
+  "ammonia-pka-constant-b",
+  "ammonia-pka-25c",
+  "un-ionised-ammonia-chronic-limit",
+  "un-ionised-ammonia-harm-threshold",
+  "un-ionised-ammonia-lethal-level",
+  "nitrite-chronic-limit",
+  "nitrite-chloride-protection-ratio",
+  "nitrate-target-fish",
+  "nitrate-upper-limit-fish",
+  "nitrate-target-shrimp",
+  "nitrite-n-to-nitrite",
+  "nitrate-n-to-nitrate",
+  "maximum-temperature-change-rate",
+  "co2-comfort-limit-fish",
+  "co2-danger-level-fish",
+  "co2-atmospheric",
+  "co2-henry-constant-25c"
+ ],
+ "corrections": [
+  {
+   "id": "ammonia-pka-constant-b",
+   "path": "low",
+   "current": "2727.92",
+   "proposed": "2729.92",
+   "reason": "The published equation uses the fixed coefficient 2729.92 K. The R package documentation contains a typo, and its actual source code uses 2729.92.",
+   "sourceUrl": "https://rdrr.io/cran/AmmoniaConcentration/src/R/ammonia.R",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "un-ionised-ammonia-chronic-limit",
+   "path": "low",
+   "current": "0.0075",
+   "proposed": "0.0091",
+   "reason": "At pH 7 and 20 C, 1.9 mg TAN-N/L gives 0.00749 mg NH3-N/L. Multiplying by 17/14 gives 0.0091 mg NH3/L in the record's stated units.",
+   "sourceUrl": "https://floridadep.gov/sites/default/files/unnh3sop.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "un-ionised-ammonia-chronic-limit",
+   "path": "derivation",
+   "current": "\"The older US EPA criterion was 0.02 mg/L, and trout gill lesions were common from 0.04, or from 0.02 in fish with heavy parasite loads. Merck and UF/IFAS use 0.05 as the level where harm begins. The low bound is the 2013 US EPA chronic criterion of 1.9 mg/L total ammonia at pH 7 and 20 C, converted to NH3-N. Freshwater mussels drive that criterion.\"",
+   "proposed": "\"The older US EPA criterion was 0.02 mg/L, and trout gill lesions were common from 0.04, or from 0.02 in fish with heavy parasite loads. Merck and UF/IFAS use 0.05 as the level where harm begins. The low bound is the 2013 US EPA chronic criterion of 1.9 mg TAN-N/L at pH 7 and 20 C, converted to 0.0091 mg NH3/L. Freshwater mussels drive that criterion.\"",
+   "reason": "The conversion must express un-ionised ammonia as NH3 to match the record's unit.",
+   "sourceUrl": "https://floridadep.gov/sites/default/files/unnh3sop.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nitrate-target-fish",
+   "path": "sources.2.url",
+   "current": "\"https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/89304\"",
+   "proposed": "\"https://hero.epa.gov/reference/91873/\"",
+   "reason": "HERO record 89304 identifies a different 2006 paper. Record 91873 is the cited 2005 nitrate review and supports the 10 mg NO3-N/L finding.",
+   "sourceUrl": "https://hero.epa.gov/reference/91873/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nitrate-upper-limit-fish",
+   "path": "sources.0.url",
+   "current": "\"https://hero.epa.gov/hero/index.cfm/reference/details/reference_id/89304\"",
+   "proposed": "\"https://hero.epa.gov/reference/91873/\"",
+   "reason": "The cited 2005 nitrate toxicity review is HERO record 91873. The current URL identifies a different paper.",
+   "sourceUrl": "https://hero.epa.gov/reference/91873/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "surface-area-pot-scrubber",
+   "note": "The hobby source and unit conversion check out. Independent measurements supporting the usable area range were unavailable."
+  },
+  {
+   "id": "substrate-nitrification-capacity",
+   "note": "The calculation checks out, but Harwanto measured fluidized sand. The capacity of a passive aquarium bed remains unverified."
+  },
+  {
+   "id": "nitrification-carbon-reduction",
+   "note": "The published carbon loading reductions agree. Their application to clogged aquarium sponges and the effect of rinsing remain unverified."
+  },
+  {
+   "id": "biofilter-minimum-oxygen-saturation",
+   "note": "The study confirms 60% at the fixed-bed filter outlet. Applying that threshold to inlet oxygen remains unverified."
+  },
+  {
+   "id": "un-ionised-ammonia-harm-threshold",
+   "note": "Merck and UF/IFAS confirm 0.05 mg/L. I could not verify the specific 30-day carp experiment at 0.1 mg/L."
+  },
+  {
+   "id": "nitrate-target-shrimp",
+   "note": "The Pacific white shrimp result and conversion check out. Direct evidence establishing the proposed range for Neocaridina and Caridina remains unavailable."
+  }
+ ]
+}

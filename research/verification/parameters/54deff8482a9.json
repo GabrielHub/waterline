@@ -1,0 +1,177 @@
+{
+ "file": "parameters",
+ "ids": [
+  "co2-henry-temperature-term",
+  "co2-equilibrium-25c",
+  "carbonic-acid-pk1-25c",
+  "dkh-to-alkalinity",
+  "kh-ph-co2-factor",
+  "plant-n-uptake-per-dry-mass",
+  "plant-n-uptake-low-light",
+  "plant-n-uptake-medium-light",
+  "plant-n-uptake-high-light",
+  "floating-plant-n-uptake",
+  "algae-peak-n-uptake",
+  "plant-critical-tissue-nitrogen",
+  "plant-ammonium-preference",
+  "plant-oxygen-production",
+  "plant-respiration-fraction",
+  "substrate-denitrification-inert",
+  "substrate-denitrification-soil",
+  "evaporation-open-tank",
+  "evaporation-covered-tank",
+  "latent-heat-of-evaporation",
+  "heat-loss-coefficient-glass",
+  "heat-loss-coefficient-acrylic",
+  "thermal-conductivity-glass",
+  "thermal-conductivity-acrylic"
+ ],
+ "hashes": {
+  "co2-henry-temperature-term": "2a45298158b2",
+  "co2-equilibrium-25c": "20bbc886ff20",
+  "carbonic-acid-pk1-25c": "866c8254e77d",
+  "dkh-to-alkalinity": "513203934a9b",
+  "kh-ph-co2-factor": "88d71cdb0bae",
+  "plant-n-uptake-per-dry-mass": "2b8a0cbbac19",
+  "plant-n-uptake-low-light": "d47ad91c1d03",
+  "plant-n-uptake-medium-light": "23f9b0619e06",
+  "plant-n-uptake-high-light": "5e5b964efe5e",
+  "floating-plant-n-uptake": "ab6f29830acf",
+  "algae-peak-n-uptake": "360ee95b1cb9",
+  "plant-critical-tissue-nitrogen": "36a8a37a6f8c",
+  "plant-ammonium-preference": "e86ced871c08",
+  "plant-oxygen-production": "29b2f9717b1a",
+  "plant-respiration-fraction": "29239348f3d9",
+  "substrate-denitrification-inert": "e482ceb96874",
+  "substrate-denitrification-soil": "5a8a6faa95db",
+  "evaporation-open-tank": "90dd0de659ee",
+  "evaporation-covered-tank": "58cc8b90d129",
+  "latent-heat-of-evaporation": "6c0cc74aa60d",
+  "heat-loss-coefficient-glass": "b084609671ac",
+  "heat-loss-coefficient-acrylic": "6154629f3aff",
+  "thermal-conductivity-glass": "01bb4baae5c1",
+  "thermal-conductivity-acrylic": "aa2529f2599a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "co2-henry-temperature-term",
+  "co2-equilibrium-25c",
+  "carbonic-acid-pk1-25c",
+  "dkh-to-alkalinity",
+  "kh-ph-co2-factor",
+  "plant-n-uptake-per-dry-mass",
+  "plant-n-uptake-low-light",
+  "plant-n-uptake-medium-light",
+  "plant-n-uptake-high-light",
+  "floating-plant-n-uptake",
+  "algae-peak-n-uptake",
+  "plant-critical-tissue-nitrogen",
+  "plant-ammonium-preference",
+  "plant-oxygen-production",
+  "plant-respiration-fraction",
+  "substrate-denitrification-inert",
+  "substrate-denitrification-soil",
+  "evaporation-open-tank",
+  "evaporation-covered-tank",
+  "latent-heat-of-evaporation",
+  "heat-loss-coefficient-glass",
+  "heat-loss-coefficient-acrylic",
+  "thermal-conductivity-glass",
+  "thermal-conductivity-acrylic"
+ ],
+ "corrections": [
+  {
+   "id": "plant-n-uptake-high-light",
+   "path": "derivation",
+   "current": "\"Derived as standing plant dry mass x uptake per g. I assume 250 g dry mass per m2 and 0.8 mg per g per day, which gives 200. That stays below the 237 to 538 mg per m2 per day measured for floating plants outdoors in nutrient-rich water.\"",
+   "proposed": "\"Derived as standing plant dry mass x uptake per g. I assume 250 g dry mass per m2 and 0.8 mg per g per day, which gives 200. That stays below the peak rates of 237 and 538 mg N per m2 per day measured for floating plants in sunlit laboratory trials.\"",
+   "reason": "The cited study reports separate species maxima from 24-hour laboratory experiments using nutrient-enriched water. The comparison describes them as outdoor measurements.",
+   "sourceUrl": "https://www.scielo.br/j/rbbio/a/KZYxQDLmkjjCg8nSgm6S5gg/?lang=en",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "floating-plant-n-uptake",
+   "path": "derivation",
+   "current": "\"Outdoor measurements reached 237 for Salvinia and 538 for water hyacinth. Aquarium lights are weaker than sun and nitrogen is lower, so I reduce the default.\"",
+   "proposed": "\"Sunlit laboratory trials reached 237 for Salvinia and 538 for water hyacinth per m2 of flask surface. I reduce the default to allow for lower light and nitrogen in aquariums.\"",
+   "reason": "The study calculated maximum uptake from nutrient depletion over 24 hours using flask surface area. It did not measure uptake per square metre of outdoor plant cover.",
+   "sourceUrl": "https://www.scielo.br/j/rbbio/a/KZYxQDLmkjjCg8nSgm6S5gg/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "plant-critical-tissue-nitrogen",
+   "path": "usedFor",
+   "current": "\"Nitrogen deficiency check and lower bound for nitrogen stored in new growth.\"",
+   "proposed": "\"Nitrogen deficiency check and minimum tissue nitrogen for maximum growth.\"",
+   "reason": "The original study defines the critical concentration as the minimum associated with maximum growth. Plants can still grow more slowly below that concentration.",
+   "sourceUrl": "https://aslopubs.onlinelibrary.wiley.com/doi/10.4319/lo.1966.11.4.0529",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "plant-ammonium-preference",
+   "path": "usedFor",
+   "current": "\"Splitting plant uptake between ammonia and nitrate. Plants take ammonia first.\"",
+   "proposed": "\"Splitting plant uptake between ammonium and nitrate. Many plants prefer ammonium but can take up both at once.\"",
+   "reason": "Experiments with submerged aquatic plants demonstrate simultaneous uptake of both nitrogen forms. A higher ammonium uptake rate does not establish a strict uptake order.",
+   "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0168945207001707",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "plant-oxygen-production",
+   "path": "derivation",
+   "current": "\"The 1956 aquarium paper derives about 2 mg per hour for Vallisneria and quotes 1.3 to 7 for other aquatic plants. These are values in strong light with enough CO2, so low-tech tanks will sit at the bottom of the range.\"",
+   "proposed": "\"The 1956 aquarium paper derives about 2 mg per hour for Vallisneria and quotes 1.3 to 7 for other aquatic plants. These values assume strong light and enough CO2. Low-tech tanks can fall below this range.\"",
+   "reason": "Submerged Luronium leaves at ambient CO2 produced 0.48 micromol O2 per m2 per second, equivalent to 0.55 mg per 100 cm2 per hour. The stated lower bound is therefore unreliable for low-tech tanks.",
+   "sourceUrl": "https://pure.au.dk/ws/files/40577960/Hyldgaard_B._2011_Aquatic_Bot._94_Plasticity_in_carbon_acquisition_of_the_heterophyllous_Luronium_natans_An_endangered_freshwater_species_in_Europe.pdf#page=5",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "plant-n-uptake-per-dry-mass",
+   "note": "The published Egeria rates match. The mixed-nitrogen default at ordinary aquarium concentrations remains an extrapolation."
+  },
+  {
+   "id": "plant-n-uptake-low-light",
+   "note": "The arithmetic and effect of light are supported. The assumed biomass and aquarium uptake range lack direct validation."
+  },
+  {
+   "id": "plant-n-uptake-medium-light",
+   "note": "The calculation is correct, but the assumed biomass and range lack direct aquarium measurements."
+  },
+  {
+   "id": "plant-n-uptake-high-light",
+   "note": "The calculation and dense-stand biomass are plausible. The specific CO2-injected aquarium range remains unverified."
+  },
+  {
+   "id": "floating-plant-n-uptake",
+   "note": "The experimental maxima are confirmed. The aquarium default and conversion to projected plant cover remain estimates."
+  },
+  {
+   "id": "plant-oxygen-production",
+   "note": "Independent research supports the approximate rate, but I could not access the 1956 paper to verify its exact figures."
+  },
+  {
+   "id": "plant-respiration-fraction",
+   "note": "Independent submerged-plant measurements support approximately 10%. I could not verify the original 1956 attribution or exact bounds."
+  },
+  {
+   "id": "substrate-denitrification-inert",
+   "note": "The lake averages convert correctly. The assumed fraction for clean aquarium gravel lacks direct validation."
+  },
+  {
+   "id": "substrate-denitrification-soil",
+   "note": "The lake average and quarter-rate calculation are correct. The aquarium soil and deep-sand range remains an extrapolation."
+  },
+  {
+   "id": "evaporation-covered-tank",
+   "note": "Cover studies support substantial evaporation reductions, but the assumed 15% residual rate and aquarium bounds remain unverified."
+  }
+ ]
+}

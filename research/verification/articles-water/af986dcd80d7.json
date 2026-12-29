@@ -1,0 +1,146 @@
+{
+ "file": "articles-water",
+ "ids": [
+  "gh-kh-and-buffering",
+  "tds-and-conductivity",
+  "chlorine-and-chloramine"
+ ],
+ "hashes": {
+  "gh-kh-and-buffering": "986893aa0736",
+  "tds-and-conductivity": "3611c2c5bf43",
+  "chlorine-and-chloramine": "e2acb1921322"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "gh-kh-and-buffering",
+  "tds-and-conductivity",
+  "chlorine-and-chloramine"
+ ],
+ "corrections": [
+  {
+   "id": "gh-kh-and-buffering",
+   "path": "keyFacts.3.label",
+   "current": "\"Filter microbes stop near\"",
+   "proposed": "\"Filter microbes may struggle near\"",
+   "reason": "Low alkalinity can impair nitrification, but there is no universal stopping point. Researchers measured continued nitrification at just 10 mg/L alkalinity, about 0.56 dKH.",
+   "sourceUrl": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=316391",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gh-kh-and-buffering",
+   "path": "sections.1.body",
+   "current": "\"Carbonate hardness is a measure of alkalinity, mostly bicarbonate. When acid enters the water, bicarbonate reacts with it and pH barely moves. When the bicarbonate is gone, the next bit of acid makes pH fall sharply.\\n\\nAcid enters every tank, all the time, because the filter makes it. Turning 1 mg/L of ammonia-nitrogen into nitrate uses about 7 mg/L of alkalinity, or 0.4 dKH. Put in a form you can test, each 10 mg/L rise in nitrate uses up to 0.9 dKH. Plants and some microbes give part of it back, so the true loss is often smaller.\\n\\nA tank with 3 dKH and nitrate climbing 20 mg/L a week could lose most of its buffer within two weeks if no water is changed. The same tank at 8 dKH has far more room. Regular water changes refill KH as well as removing waste.\"",
+   "proposed": "\"Carbonate hardness is a measure of alkalinity, mostly bicarbonate. When acid enters the water, bicarbonate reacts with it and pH barely moves. When the bicarbonate is gone, the next bit of acid makes pH fall sharply.\\n\\nAcid enters every tank, all the time, because the filter makes it. Turning 1 mg/L of ammonia-nitrogen into nitrate uses about 7 mg/L of alkalinity, or 0.4 dKH. Each 10 mg/L of nitrate produced uses about 0.9 dKH. Plants and some microbes remove nitrate and give back some alkalinity, so a nitrate test alone cannot tell you how much KH was lost.\\n\\nA tank with 3 dKH and nitrate climbing 20 mg/L a week could lose most of its buffer within two weeks if no water is changed. The same tank at 8 dKH has far more room. Regular water changes refill KH as well as removing waste.\"",
+   "reason": "The calculation is correct for nitrate produced. A measured nitrate increase does not establish an upper limit on KH consumption because denitrification restores only part of the alkalinity consumed during nitrification.",
+   "sourceUrl": "https://dnr.wisconsin.gov/sites/default/files/topic/OpCert/StudyGuideNutrientRemovalTotalNitrogen.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gh-kh-and-buffering",
+   "path": "sections.3.body",
+   "current": "\"- Under 2 dKH: only for deliberate soft-water setups with light stocking, frequent small water changes and close testing.\\n- 2 to 4 dKH: workable for soft-water fish and planted tanks. Check monthly.\\n- 4 to 8 dKH: a comfortable range for most community tanks.\\n- 8 dKH and up: suits livebearers, goldfish and rift lake cichlids.\\n\\nVeterinary guidance calls alkalinity of 100 to 250 mg/L moderate and good for most fish. That is about 6 to 14 dKH. It counts anything under 50 mg/L, about 3 dKH, as low.\\n\\nTwo cautions apply when KH is low. The filter works less well, and copper medicines become much more dangerous. Copper sulphate should not be used below 50 mg/L alkalinity.\"",
+   "proposed": "\"- Under 2 dKH: only for deliberate soft-water setups with light stocking, frequent small water changes and close testing.\\n- 2 to 4 dKH: workable for soft-water fish and planted tanks. Check weekly until you know how quickly KH falls.\\n- 4 to 8 dKH: a comfortable range for most community tanks.\\n- 8 dKH and up: suits livebearers, goldfish and rift lake cichlids.\\n\\nVeterinary guidance calls alkalinity of 100 to 250 mg/L moderate and good for most fish. That is about 6 to 14 dKH. It counts anything under 50 mg/L, about 3 dKH, as low.\\n\\nTwo cautions apply when KH is low. The filter works less well, and copper medicines become much more dangerous. Copper sulphate should not be used below 50 mg/L alkalinity.\"",
+   "reason": "Monthly testing can miss complete buffer depletion in a low-KH tank. The article's own example allows depletion within two weeks. API recommends weekly KH testing.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-kh-carbonate-hardness-test-kit",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tds-and-conductivity",
+   "path": "keyFacts.1.value",
+   "current": "\"ppm = microsiemens x 0.5 to 0.7, depending on the meter\"",
+   "proposed": "\"ppm = conductivity in µS/cm x 0.5 to 0.7, depending on the meter\"",
+   "reason": "The conversion uses conductivity in microsiemens per centimetre. Microsiemens alone measures conductance.",
+   "sourceUrl": "https://knowledge.hannainst.com/en/knowledge/ec-tds-what-is-the-relationship-between-tds-and-ec",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "tds-and-conductivity",
+   "path": "keyFacts.4.value",
+   "current": "\"About 215 / 610 microsiemens\"",
+   "proposed": "\"About 215 / 610 µS/cm\"",
+   "reason": "Both numerical approximations are reasonable. The conductivity unit needs the length denominator.",
+   "sourceUrl": "https://pubs.usgs.gov/of/2003/0442/ofr20030442.pdf#page=20",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "tds-and-conductivity",
+   "path": "sections.0.body",
+   "current": "\"TDS stands for total dissolved solids: minerals, salts, nitrate, fertiliser and a little organic matter. The pocket meter does not weigh any of it. It passes a small current through the water, reads the conductivity and multiplies by a fixed factor.\\n\\nThat factor is a guess. Many cheap meters use 0.5. Natural waters mostly fall between 0.55 and 0.75, and unusual waters go well outside that. The US Geological Survey notes there is no single conversion that fits all water. Two meters can therefore give different ppm for the same glass.\\n\\nThe fix is easy. Use one meter, stick to it, and compare readings only with your own earlier ones. If a guide gives a target in ppm, check which factor it assumes, or compare in microsiemens, which needs no conversion.\"",
+   "proposed": "\"TDS stands for total dissolved solids: minerals, salts, nitrate, fertiliser and a little organic matter. The pocket meter does not weigh any of it. It passes a small current through the water, reads the conductivity and multiplies by a fixed factor.\\n\\nThat factor is a guess. Many cheap meters use 0.5. Natural waters mostly fall between 0.55 and 0.75, and unusual waters go well outside that. The US Geological Survey notes there is no single conversion that fits all water. Two meters can therefore give different ppm for the same glass.\\n\\nThe fix is easy. Use one meter, stick to it, and compare readings only with your own earlier ones. If a guide gives a target in ppm, check which factor it assumes, or compare conductivity in µS/cm at 25 °C, which needs no TDS conversion.\"",
+   "reason": "Conductivity is expressed in µS/cm and depends on temperature. Readings should be compared at the same reference temperature.",
+   "sourceUrl": "https://pubs.usgs.gov/of/2003/0442/ofr20030442.pdf#page=20",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "tds-and-conductivity",
+   "path": "sections.2.body",
+   "current": "\"- Checking reverse osmosis water. A reading that climbs above about 10 ppm, or above 5 to 10% of your tap reading, means the membrane or resin needs attention.\\n- Mixing water. Once you have a recipe that tests well for GH and KH, note its TDS. You can then repeat it in seconds.\\n- Shrimp keeping. Shrimp moult badly when minerals swing, so keepers track TDS to hold water steady between changes.\\n- Matching new arrivals. Compare the bag water with the tank. A big gap calls for a slower introduction.\\n- Watching for creep. If TDS rises week after week, minerals are building up from evaporation, fertiliser, food or dissolving rock.\\n\\nRinse the probe in pure water after use, keep it capped, and check it against a calibration solution a few times a year.\"",
+   "proposed": "\"- Checking reverse osmosis water. Compare the output with your tap reading and the membrane's rated rejection. Working DI resin should give 0 ppm.\\n- Mixing water. Once you have a recipe that tests well for GH and KH, note its TDS. You can then repeat it in seconds.\\n- Shrimp keeping. Shrimp moult badly when minerals swing, so keepers track TDS to hold water steady between changes.\\n- Matching new arrivals. A big TDS gap calls for care. Avoid prolonged acclimation in opened shipping bags because ammonia can become toxic as pH rises.\\n- Watching for creep. If TDS rises week after week, minerals are building up from evaporation, fertiliser, food or dissolving rock.\\n\\nRinse the probe in pure water after use, keep it capped, and check it against a calibration solution a few times a year.\"",
+   "reason": "Slow acclimation in opened shipping bags can expose fish to toxic ammonia. Separately, Aquatic Life confirms that healthy RO membranes can produce over 10 ppm with mineral-rich tap water, while functioning DI resin should produce zero.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/faqs/how-to-acclimate-new-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "chlorine-and-chloramine",
+   "path": "keyFacts.4.value",
+   "current": "\"Most chlorine, not chloramine\"",
+   "proposed": "\"Some free chlorine, no reliable chloramine removal. Test before use.\"",
+   "reason": "Free chlorine loss varies with conditions. Standing water can require several days to become safe, and 24 hours does not reliably remove most of the residual.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/water-conditioner-for-fish",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "chlorine-and-chloramine",
+   "path": "sections.1.body",
+   "current": "\"Chlorine is a dissolved gas. It leaves water within about a day, faster with an air stone.\\n\\nChloramine is made by joining chlorine and ammonia. Suppliers like it because it lasts longer in the pipes. That also means it does not leave a bucket overnight. More than one in five people in the US get water treated this way, and suppliers can switch between the two at certain times of year.\\n\\nTo find out which you have, read the annual water report on your supplier's website or phone them. At home, use a pool or aquarium kit that shows both free and total chlorine. If total is clearly higher than free, chloramine is present. An ammonia test on fresh tap water that reads 0.25 to 1 mg/L is another hint.\\n\\nIf you do not know, assume chloramine.\"",
+   "proposed": "\"Free chlorine in tap water is mainly hypochlorous acid and hypochlorite. It can take several days to disappear, less with an air stone. Test before use.\\n\\nChloramine is made by joining chlorine and ammonia. Suppliers like it because it lasts longer in the pipes. That also means it does not leave a bucket overnight. More than one in five people in the US get water treated this way, and suppliers can switch between the two at certain times of year.\\n\\nTo find out which you have, read the annual water report on your supplier's website or phone them. At home, use a pool or aquarium kit that shows both free and total chlorine. If total is clearly higher than free, chloramine is present. An ammonia test on fresh tap water that reads 0.25 to 1 mg/L is another hint.\\n\\nIf you do not know, assume chloramine.\"",
+   "reason": "Free chlorine at normal tap-water pH is predominantly hypochlorous acid and hypochlorite. FAO guidance reports that passive removal can take more than 48 hours.",
+   "sourceUrl": "https://www.uprm.edu/edpac/wp-content/uploads/sites/13/2024/05/Somerville-et-al.-2014-_FAO_-Small-Scale-Aquaponic_-English-version.pdf#page=52",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "chlorine-and-chloramine",
+   "path": "sections.2.body",
+   "current": "\"Most conditioners use a thiosulfate-type chemical that neutralises chlorine in seconds. With chloramine, the chlorine part is destroyed and the ammonia part is set free. At 2 mg/L of chloramine that is about 0.4 mg/L of ammonia-nitrogen. A healthy filter clears it within hours. In a new tank, or one at high pH, it can do harm, so choose a product that also binds ammonia.\\n\\n- Filling from buckets: dose for the volume of the bucket, stir, wait a minute or two, then pour.\\n- Filling straight from a hose: put the conditioner in first and dose for the whole tank volume, not just the new water, because untreated water is entering all the time.\\n- Follow the label. Prime, for example, uses 5 ml for 200 L of new water. Its maker allows up to five times that in an emergency.\\n\\nDo not overdose for no reason. These chemicals can use up some oxygen.\"",
+   "proposed": "\"Most conditioners use a thiosulfate-type chemical that neutralises chlorine quickly. With chloramine, the chlorine part is destroyed and the ammonia part is set free. At 2 mg/L of chloramine that is about 0.4 mg/L of ammonia-nitrogen. A healthy filter clears it within hours. In a new tank, or one at high pH, it can do harm, so choose a product that also binds ammonia.\\n\\n- Filling from buckets: dose for the volume of the bucket, stir and allow the contact time on the label before pouring.\\n- Filling straight from a hose: put the conditioner in first and follow its direct dosing instructions. Prime requires a dose for the whole tank volume.\\n- Follow the label. Prime uses 5 ml for 200 L of new water. Its maker allows a double dose for unusually high chloramine and up to five times the dose for ammonia or nitrite emergencies.\\n\\nDo not overdose for no reason. These chemicals can use up some oxygen.\"",
+   "reason": "Seachem distinguishes exceptionally high chloramine from ammonia or nitrite emergencies. The unrestricted fivefold emergency wording could encourage unnecessary overdosing. Contact times and direct dosing instructions also vary by product.",
+   "sourceUrl": "https://www.seachem.com/prime.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "chlorine-and-chloramine",
+   "path": "sections.3.body",
+   "current": "\"- Standing or aerating for 24 hours works for chlorine only. Confirm with a test.\\n- Activated carbon removes both if water passes slowly through enough of it. Small, old or fast-flowing cartridges let chloramine through.\\n- Reverse osmosis units use carbon ahead of the membrane, because chlorine ruins most membranes. Replace that carbon on schedule. On chloramine supplies, use a cartridge rated for it.\\n- Boiling drives off chlorine but is slow and wasteful, and it concentrates nitrate.\\n\\nWhichever method you choose, test treated water for total chlorine now and then. It should read zero.\\n\\nSuppliers sometimes raise the dose after heavy rain, pipe repairs or in hot weather. If the tap smells strongly of pool water, test it, and dose for the higher level or wait a few days before a large change.\"",
+   "proposed": "\"- Standing or aerating can remove free chlorine. Standing may take several days. Confirm zero total chlorine before use.\\n- Activated carbon removes both if water passes slowly through enough of it. Small, old or fast-flowing cartridges let chloramine through.\\n- Reverse osmosis units use carbon ahead of the membrane, because chlorine ruins most membranes. Replace that carbon on schedule. On chloramine supplies, use a cartridge rated for it.\\n- Boiling drives off chlorine but is slow and wasteful, and it concentrates nitrate.\\n\\nWhichever method you choose, test treated water for total chlorine now and then. It should read zero.\\n\\nSuppliers sometimes raise the dose after heavy rain, pipe repairs or in hot weather. If the tap smells strongly of pool water, test it, and dose for the higher level or wait a few days before a large change.\"",
+   "reason": "Passive standing and vigorous aeration have different removal times. Aquarium Co-Op gives one to five days for standing and 12 to 24 hours for aeration, with testing before use.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/water-conditioner-for-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "gh-kh-and-buffering",
+   "note": "The exact limits of 1 to 2 dKH daily and 2 to 3 degrees weekly appear to be conservative hobby guidelines. I could not establish universal biological limits."
+  },
+  {
+   "id": "tds-and-conductivity",
+   "note": "The suggested 10 to 15% maximum TDS change is plausible precautionary advice, but I could not verify that exact threshold across species."
+  },
+  {
+   "id": "chlorine-and-chloramine",
+   "note": "I could not establish a predictable one-to-two-day delay before ammonia rises after chlorine damages a biofilter. The timing depends on exposure and surviving filtration."
+  }
+ ]
+}

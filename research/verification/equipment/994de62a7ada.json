@@ -1,0 +1,145 @@
+{
+ "file": "equipment",
+ "ids": [
+  "remineraliser-shrimp",
+  "remineraliser-gh",
+  "buffer-carbonate",
+  "ro-di-unit",
+  "fertiliser-all-in-one",
+  "fertiliser-root-tabs",
+  "fertiliser-dry-salts",
+  "fertiliser-iron",
+  "fertiliser-potassium",
+  "fertiliser-liquid-carbon",
+  "food-flakes",
+  "food-micro-pellets",
+  "food-sinking-wafers",
+  "food-algae-wafers"
+ ],
+ "hashes": {
+  "remineraliser-shrimp": "0d302bfccbe9",
+  "remineraliser-gh": "3c5b0ec5aaf7",
+  "buffer-carbonate": "e1bd9f6572a0",
+  "ro-di-unit": "2f7e59d9cf36",
+  "fertiliser-all-in-one": "8e58aea23603",
+  "fertiliser-root-tabs": "f082d7120567",
+  "fertiliser-dry-salts": "a3a80800f43b",
+  "fertiliser-iron": "c2b8ee5d091c",
+  "fertiliser-potassium": "e9dc35d7fd12",
+  "fertiliser-liquid-carbon": "b9c9e34eb57b",
+  "food-flakes": "d9438b514298",
+  "food-micro-pellets": "de4629ce109b",
+  "food-sinking-wafers": "30fac0fc4b10",
+  "food-algae-wafers": "1b4d592180eb"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "remineraliser-shrimp",
+  "remineraliser-gh",
+  "buffer-carbonate",
+  "ro-di-unit",
+  "fertiliser-all-in-one",
+  "fertiliser-root-tabs",
+  "fertiliser-dry-salts",
+  "fertiliser-iron",
+  "fertiliser-potassium",
+  "fertiliser-liquid-carbon",
+  "food-flakes",
+  "food-micro-pellets",
+  "food-sinking-wafers",
+  "food-algae-wafers"
+ ],
+ "corrections": [
+  {
+   "id": "buffer-carbonate",
+   "path": "summary",
+   "current": "\"A carbonate powder that raises KH and holds pH steady. Versions for African lakes keep pH at about 7.8 to 8.4.\"",
+   "proposed": "\"A carbonate powder that raises KH and holds pH steady. Malawi and Victoria versions keep pH at about 7.8 to 8.4, and Tanganyika versions at 9.0 to 9.4.\"",
+   "reason": "Seachem specifies different pH ranges for its African lake buffers. The stated range excludes its Tanganyika formulation.",
+   "sourceUrl": "https://www.seachem.com/tanganyika-buffer.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "buffer-carbonate",
+   "path": "drawbacks",
+   "current": "\"It does not raise GH. Fast changes in pH stress fish and make any ammonia present more toxic.\"",
+   "proposed": "\"It does not raise GH. Fast changes in pH stress fish. Raising pH makes any ammonia present more toxic.\"",
+   "reason": "Ammonia toxicity increases with rising pH, regardless of how quickly it rises. Falling pH reduces the toxic fraction.",
+   "sourceUrl": "https://extension.rwfm.tamu.edu/wp-content/uploads/sites/8/2013/09/SRAC-Publication-No.-463-Ammonia-in-Fish-Ponds.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ro-di-unit",
+   "path": "maintenance",
+   "current": "\"Change the sediment and carbon cartridges every 6 to 12 months and the membrane every 2 to 4 years. Check the output with a TDS meter.\"",
+   "proposed": "\"Change the sediment and carbon cartridges every 6 to 12 months and the membrane every 2 to 4 years. Replace the DI resin when output TDS rises above zero.\"",
+   "reason": "The maintenance instructions omit replacement of exhausted DI resin. Depleted resin can release captured contaminants, including ammonia from chloramine-treated water.",
+   "sourceUrl": "https://www.bulkreefsupply.com/75gpd-4-stage-value-ro-di-system-bulk-reef-supply.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fertiliser-all-in-one",
+   "path": "priceUsd",
+   "current": "[23,28]",
+   "proposed": "[15,28]",
+   "reason": "The manufacturers list 500 mL bottles of Easy Green at $14.99 and NilocG Thrive at $17.99. Both fall substantially below the current minimum.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/easy-green-all-in-one-fertilizer",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fertiliser-potassium",
+   "path": "maintenance",
+   "current": "\"Review the need monthly. A 50 percent water change resets the level if you lose track.\"",
+   "proposed": "\"Review the need monthly. A 50 percent water change removes half the dissolved potassium before you refill.\"",
+   "reason": "A half-volume change dilutes accumulated potassium but cannot restore a known concentration when the starting level is unknown.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/brackish-aquarium",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fertiliser-liquid-carbon",
+   "path": "sizing",
+   "current": "\"Use 5 mL per 40 L after a large water change, then 5 mL per 200 L daily or every other day. Never exceed the label dose.\"",
+   "proposed": "\"For Flourish Excel, use 5 mL per 40 L initially or after changing more than 40 percent of the water, then 5 mL per 200 L daily or every other day. Follow the label for other brands.\"",
+   "reason": "The higher dose applies specifically to Flourish Excel after a change exceeding 40 percent. Other formulations have substantially lower maximum doses, so applying this schedule generally risks overdosing.",
+   "sourceUrl": "https://www.seachem.com/flourish-excel.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "food-sinking-wafers",
+   "path": "sizing",
+   "current": "\"Start with one small wafer for every 3 to 4 Corydoras, 3 to 5 evenings a week, beside their share of other food. Remove what is left after 2 to 3 hours.\"",
+   "proposed": "\"Start with one small wafer for every 3 to 4 Corydoras, 3 to 5 evenings a week, beside their share of other food. For Hikari Sinking Wafers, remove leftovers after 20 minutes.\"",
+   "reason": "Hikari directs keepers to remove uneaten sinking wafers after 20 minutes to prevent water quality problems. The stated interval is six to nine times longer.",
+   "sourceUrl": "https://www.hikariusa.com/tropical_folder/sinking_wafers.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "food-algae-wafers",
+   "path": "maintenance",
+   "current": "\"Buy a size you will finish in one to three months. Store it closed, cool and dry, and write the opening date on the lid. Remove uneaten pieces the next morning at the latest.\"",
+   "proposed": "\"Buy a size you will finish in one to three months. Store it closed, cool and dry, and write the opening date on the lid. Remove uneaten wafers after the label's feeding period, about 2 hours for Hikari.\"",
+   "reason": "Hikari specifies a two-hour feeding period followed by removal of leftovers. Leaving uneaten wafers overnight can degrade water quality.",
+   "sourceUrl": "https://www.hikariusa.com/tropical_folder/algae_wafers.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fertiliser-dry-salts",
+   "note": "The one-year estimate for 450 g depends heavily on tank volume and dosing intensity. Standard high-light schedules can exhaust potassium nitrate sooner."
+  },
+  {
+   "id": "food-flakes",
+   "note": "The estimated life of a 30 g tub cannot be established from tank volume alone without knowing fish numbers and sizes."
+  }
+ ]
+}

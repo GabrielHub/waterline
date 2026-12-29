@@ -1,0 +1,147 @@
+{
+ "file": "species-corydoras",
+ "ids": [
+  "bronze-corydoras",
+  "sterbas-corydoras",
+  "panda-corydoras",
+  "pepper-corydoras",
+  "pygmy-corydoras",
+  "dwarf-cory",
+  "hasbrosus-corydora",
+  "three-stripe-corydoras",
+  "julii-corydoras",
+  "adolfos-corydoras",
+  "duplicate-cory",
+  "bandit-corydoras"
+ ],
+ "hashes": {
+  "bronze-corydoras": "4d1dd589d266",
+  "sterbas-corydoras": "f8a106afd295",
+  "panda-corydoras": "d85c063207f1",
+  "pepper-corydoras": "fb4581be6b2f",
+  "pygmy-corydoras": "22b8b412724f",
+  "dwarf-cory": "511d595dff3a",
+  "hasbrosus-corydora": "6910ef796083",
+  "three-stripe-corydoras": "d8271e831d93",
+  "julii-corydoras": "a2f1b47f723a",
+  "adolfos-corydoras": "b0dd311166bd",
+  "duplicate-cory": "458363aead4c",
+  "bandit-corydoras": "e7dbcb192636"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bronze-corydoras",
+  "sterbas-corydoras",
+  "panda-corydoras",
+  "pepper-corydoras",
+  "pygmy-corydoras",
+  "dwarf-cory",
+  "hasbrosus-corydora",
+  "three-stripe-corydoras",
+  "julii-corydoras",
+  "adolfos-corydoras",
+  "duplicate-cory",
+  "bandit-corydoras"
+ ],
+ "corrections": [
+  {
+   "id": "sterbas-corydoras",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"hybridises\"]",
+   "reason": "Captive hybridisation with the three-stripe cory has been reported in specialist aquarium literature.",
+   "sourceUrl": "https://www.suedamerikafans.de/aquaristik-fachmagazin-april-mai-2018-wels-presseschau/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "panda-corydoras",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"hybridises\"]",
+   "reason": "The Catfish Study Group documented captive crosses between panda and Weitzman's corys that produced fertile offspring.",
+   "sourceUrl": "https://www.catfishstudygroup.org/pdf/journal/2016_4.pdf#page=24",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "pygmy-corydoras",
+   "path": "origin",
+   "current": "\"Rio Madeira basin, Brazil\"",
+   "proposed": "\"Amazon basin in Brazil, Colombia, Ecuador and Peru\"",
+   "reason": "The Madeira is the type locality, but documented populations also occur outside that basin, including the Rio Nanay in Peru and Rio Aguarico in Ecuador.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/gastrodermus-hastatus-formerly-corydoras-hastatus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "three-stripe-corydoras",
+   "path": "care",
+   "current": "\"This is the fish most shops sell as a julii cory; the netted head pattern gives it away. It is hardy, but coarse or dirty gravel still costs it its barbels.\"",
+   "proposed": "\"This is the fish most shops sell as a julii cory. Its head usually has a netted pattern, but some individuals have separate spots. It is hardy, but coarse or dirty gravel can damage its barbels.\"",
+   "reason": "Spotted three-stripe corys are documented, so head markings alone cannot reliably distinguish the two species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hoplisoma-trilineatum/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "julii-corydoras",
+   "path": "care",
+   "current": "\"True julii corys are rare imports with separate fine dots on the head instead of a net of lines, so check the head before paying extra. Give wild fish a settled tank with soft to medium water.\"",
+   "proposed": "\"True julii corys are rare imports with fine dots on the head. Some three-stripe corys also have dots, so check the collection locality before paying extra. Give wild fish a settled tank with soft to medium water.\"",
+   "reason": "Both species can have spotted heads. Collection locality helps resolve identification when markings overlap.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hoplisoma-julii/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "adolfos-corydoras",
+   "path": "care",
+   "current": "\"Soft, slightly acidic water and low nitrate are what set it apart from hardier corys. Many fish sold under this name are duplicate corys; the real one has a narrower black back stripe.\"",
+   "proposed": "\"Soft, slightly acidic water and low nitrate are what set it apart from hardier corys. Many fish sold under this name are duplicate corys. Adolfo's usually has a narrower black back stripe, but stripe width alone is unreliable.\"",
+   "reason": "The two species overlap in dorsal band width. Some duplicate corys also have narrow stripes.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hoplisoma-adolfoi/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "duplicate-cory",
+   "path": "care",
+   "current": "\"The very wide black band along the back separates it from Adolfo's cory. Farmed fish take ordinary tap water, but soft acidic water brings out the orange nape and is needed for viable eggs.\"",
+   "proposed": "\"The black back band is usually wider than in Adolfo's cory, but the markings overlap. Farmed fish take ordinary tap water, but soft acidic water brings out the orange nape and is needed for viable eggs.\"",
+   "reason": "Seriously Fish, Maidenhead Aquatics and ScotCat agree that dorsal band width varies and cannot reliably separate these species.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/duplicate-cory",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bandit-corydoras",
+   "path": "care",
+   "current": "\"Prefers moderate warmth, not tropical heat, so aim for 23 to 24 C. The dark back stripe stops cleanly at the tail base; if it runs down the lower edge you have the false bandit.\"",
+   "proposed": "\"Prefers moderate warmth, not tropical heat, so aim for 23 to 24 C. The dark back stripe stops at the tail base. Both the false bandit and Sands' cory have stripes that extend into the lower tail fin.\"",
+   "reason": "Hoplisoma davidsandsi also has a stripe extending into the lower tail fin, so that feature does not uniquely identify the false bandit.",
+   "sourceUrl": "https://www.scotcat.com/callichthyidae/hoplisoma_davidsandsi.htm",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "bronze-corydoras",
+   "note": "The traditional South American range is disputed. Recent taxonomic treatments restrict the native range, while FishBase retains the broader distribution."
+  },
+  {
+   "id": "panda-corydoras",
+   "note": "The recommended temperature range is supported, but I could not verify a specific lifespan reduction above 25 C or how frequently shop stock is weak."
+  },
+  {
+   "id": "dwarf-cory",
+   "note": "Several specialist sources also list Uruguay, although the detailed Seriously Fish distribution stops farther north."
+  },
+  {
+   "id": "hasbrosus-corydora",
+   "note": "Several sources recommend gentle flow, while experienced breeders report success with stronger currents. Adult shrimp are suitable companions, but newborn shrimp may be eaten."
+  }
+ ]
+}

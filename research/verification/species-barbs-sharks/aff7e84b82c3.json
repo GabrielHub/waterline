@@ -1,0 +1,134 @@
+{
+ "file": "species-barbs-sharks",
+ "ids": [
+  "boomerang-barb",
+  "lined-barb",
+  "striped-barb",
+  "bigspot-barb",
+  "everetts-barb",
+  "spanner-barb",
+  "barilioides-barb",
+  "african-butterfly-barb",
+  "jae-barb",
+  "clipper-barb",
+  "dwarf-amber-barb"
+ ],
+ "hashes": {
+  "boomerang-barb": "0160f914fa68",
+  "lined-barb": "a010fc697ee1",
+  "striped-barb": "b34e37ddc1d8",
+  "bigspot-barb": "24bea867b72b",
+  "everetts-barb": "8c6db58f2b1f",
+  "spanner-barb": "b2bdd88afc9d",
+  "barilioides-barb": "5c9f95c9724d",
+  "african-butterfly-barb": "8a816f77b0be",
+  "jae-barb": "a63850881c32",
+  "clipper-barb": "dd02786b980a",
+  "dwarf-amber-barb": "ab80ca8a52d3"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "boomerang-barb",
+  "lined-barb",
+  "striped-barb",
+  "bigspot-barb",
+  "everetts-barb",
+  "spanner-barb",
+  "barilioides-barb",
+  "african-butterfly-barb",
+  "jae-barb",
+  "clipper-barb",
+  "dwarf-amber-barb"
+ ],
+ "corrections": [
+  {
+   "id": "everetts-barb",
+   "path": "care",
+   "current": "\"The true clown barb of older books, but most shop clown barbs are the more colourful bigspot barb. It likes warm, clean, moving water and shaded edges.\"",
+   "proposed": "\"Older books often misidentified the more colourful bigspot barb as this species. True Everett's barbs are rare in shops. They like warm, clean, moving water and shaded edges.\"",
+   "reason": "Seriously Fish, Aquarium Glaser and Tropical Fish Hobbyist confirm that older aquarium literature commonly misidentified B. dunckeri as B. everetti.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/barbodes-everetti",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "barilioides-barb",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"blackwater\"]",
+   "proposed": "[\"needs-cover\",\"blackwater\",\"high-oxygen\"]",
+   "reason": "FishBase, Seriously Fish and Fishkeeper all describe a preference for oxygen-rich water despite the gentle current.",
+   "sourceUrl": "https://www.fishbase.se/summary/Enteromius-fasciolatus.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "african-butterfly-barb",
+   "path": "flags",
+   "current": "[\"blackwater\",\"needs-cover\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"blackwater\",\"needs-cover\",\"slow-eater\",\"wild-caught\",\"jumper\"]",
+   "reason": "A Potomac Valley Aquarium Society breeding report documents young adults jumping through very small openings.",
+   "sourceUrl": "https://www.pvas.com/forum-group-page/breeders-award-program/discussion/69e97977-79f9-42e3-971f-774b9d27fdd1",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "clipper-barb",
+   "path": "flags",
+   "current": "[\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"shrimp-eater\",\"wild-caught\",\"jumper\"]",
+   "reason": "Zoopet and AquaInfo both identify this species as a good jumper and recommend covering the aquarium.",
+   "sourceUrl": "https://www.zoopet.com/fiskar/fisk.php?NR=2521",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "dwarf-amber-barb",
+   "path": "breeding",
+   "current": "\"moderate\"",
+   "proposed": "\"advanced\"",
+   "reason": "Successful captive breeding is rare. Raising the exceptionally small larvae is difficult, and reliable breeding methods remain poorly documented.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/barboides-gracilis/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-amber-barb",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"slow-eater\"]",
+   "proposed": "[\"needs-cover\",\"slow-eater\",\"wild-caught\"]",
+   "reason": "Most aquarium specimens are wild-caught imports, and newly imported fish are often in poor condition.",
+   "sourceUrl": "https://aquariumbreeder.com/barboides-gracilis-detailed-guide-care-diet-and-breeding/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "dwarf-amber-barb",
+   "path": "sources.1.url",
+   "current": "\"https://wetspottropicalfish.com/product/puntius-titteya\"",
+   "proposed": "\"https://www.wetspottropicalfish.com/size/extra-extra-small-25-to-5/\"",
+   "reason": "The existing link is for the cherry barb. The replacement Wet Spot listing explicitly shows Barboides gracilis at $9.99 and $14.99.",
+   "sourceUrl": "https://www.wetspottropicalfish.com/size/extra-extra-small-25-to-5/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "boomerang-barb",
+   "note": "The giant sixbanded barb alias and precise captive lifespan lack strong independent confirmation."
+  },
+  {
+   "id": "everetts-barb",
+   "note": "The true species is rarely traded, making its captive lifespan and breeding difficulty difficult to verify independently of B. dunckeri."
+  },
+  {
+   "id": "african-butterfly-barb",
+   "note": "Wild imports are documented, but the proportion of commercially available fish that are wild-caught is unclear."
+  },
+  {
+   "id": "clipper-barb",
+   "note": "Published tank minimums vary from 80 to 200 L. The stated 110 L is defensible, but lifespan and shrimp compatibility have limited direct evidence."
+  }
+ ]
+}

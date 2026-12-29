@@ -1,0 +1,151 @@
+{
+ "file": "species-loaches",
+ "ids": [
+  "blue-zebra-borneo-sucker",
+  "bloody-mary-hillstream-loach",
+  "katibas-sucker-loach",
+  "mottled-hillstream-loach",
+  "spotted-borneo-sucker",
+  "zebra-borneo-sucker",
+  "saddle-back-loach",
+  "red-gecko-loach",
+  "green-lizard-loach",
+  "crimson-loach",
+  "galaxy-loach",
+  "zodiac-loach"
+ ],
+ "hashes": {
+  "blue-zebra-borneo-sucker": "c4097d205610",
+  "bloody-mary-hillstream-loach": "8aba405a6d52",
+  "katibas-sucker-loach": "e73f7223aac8",
+  "mottled-hillstream-loach": "e5ffe17b8d60",
+  "spotted-borneo-sucker": "b820ac22656a",
+  "zebra-borneo-sucker": "521ce4f9c3b7",
+  "saddle-back-loach": "e9e3d0bb8716",
+  "red-gecko-loach": "60faae9ea5a4",
+  "green-lizard-loach": "d06da554268b",
+  "crimson-loach": "c500003a863d",
+  "galaxy-loach": "58f4d01724a8",
+  "zodiac-loach": "a904950e215c"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blue-zebra-borneo-sucker",
+  "bloody-mary-hillstream-loach",
+  "katibas-sucker-loach",
+  "mottled-hillstream-loach",
+  "spotted-borneo-sucker",
+  "zebra-borneo-sucker",
+  "saddle-back-loach",
+  "red-gecko-loach",
+  "green-lizard-loach",
+  "crimson-loach",
+  "galaxy-loach",
+  "zodiac-loach"
+ ],
+ "corrections": [
+  {
+   "id": "bloody-mary-hillstream-loach",
+   "path": "sexing",
+   "current": "\"Females are broader and fuller, seen from above.\"",
+   "proposed": "\"The sexes look alike. Males can turn almost black during courtship.\"",
+   "reason": "Aquarium Glaser observed courting specimens and reported slightly slimmer females, contradicting the suggested identification method.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/gastromyzon-sp-bloody-mary-2/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "spotted-borneo-sucker",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "reason": "This species has 59 to 62 lateral-line scales. Its abdomen lacks scales.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/gastromyzon-ctenocephalus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "zebra-borneo-sucker",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"territorial\",\"cool-water\",\"wild-caught\"]",
+   "reason": "The species diagnosis records 58 to 62 lateral-line scales and a scaleless abdomen.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/gastromyzon-zebrinus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "saddle-back-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"needs-cover\",\"cool-water\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"needs-cover\",\"cool-water\",\"wild-caught\"]",
+   "reason": "This species has distinctive keeled scales and 61 to 70 lateral-line scales.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/homaloptera-orthogoniata",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-gecko-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"needs-cover\",\"cool-water\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"needs-cover\",\"cool-water\",\"wild-caught\"]",
+   "reason": "The rounded keels on its scales are a documented identification feature.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/homaloptera-confuzona",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "green-lizard-loach",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"scaleless\",\"slow-eater\",\"needs-cover\",\"wild-caught\"]",
+   "proposed": "[\"high-oxygen\",\"escape-artist\",\"medication-sensitive\",\"slow-eater\",\"needs-cover\",\"wild-caught\"]",
+   "reason": "Published descriptions record 34 to 37 pored lateral-line scales. Loaches Online also describes its textured scales.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/homalopteroides-tweediei",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "galaxy-loach",
+   "path": "flags",
+   "current": "[\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"needs-cover\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"needs-cover\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "The original taxonomic treatment describes a scaled body and illustrates a scale from M. guentheri in figure 11.",
+   "sourceUrl": "https://biblioteca-digitala.ro/reviste/Travaux-Museum-Histoire-Naturelle-Antipa/023_Travaux-Museum-Histoire-Naturelle-Antipa_XXIII_1981.pdf#page=199",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "zodiac-loach",
+   "path": "flags",
+   "current": "[\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"needs-cover\",\"shrimp-eater\",\"scaleless\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"needs-cover\",\"shrimp-eater\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "The original diagnosis of Mesonoemacheilus specifies a scaled body and designates M. triangularis as its type species.",
+   "sourceUrl": "https://biblioteca-digitala.ro/reviste/Travaux-Museum-Histoire-Naturelle-Antipa/023_Travaux-Museum-Histoire-Naturelle-Antipa_XXIII_1981.pdf#page=199",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "blue-zebra-borneo-sucker",
+   "note": "The SK03 identification and care ranges are plausible, but its scale coverage and captive lifespan lack species-specific confirmation."
+  },
+  {
+   "id": "bloody-mary-hillstream-loach",
+   "note": "The trade form remains undescribed. Exact scale coverage, lifespan and the claim that dark stones intensify its red markings remain uncertain."
+  },
+  {
+   "id": "katibas-sucker-loach",
+   "note": "The original description and FishBase support its identity, size and conservation status. Species-specific captive husbandry, lifespan and scale coverage remain unverified."
+  },
+  {
+   "id": "mottled-hillstream-loach",
+   "note": "SK02 is documented as the red-tail form, but the generic mottled trade name, scale coverage and lifespan lack firm confirmation."
+  },
+  {
+   "id": "crimson-loach",
+   "note": "The undescribed trade form has documented husbandry guidance, but its precise scale coverage and captive lifespan remain uncertain."
+  }
+ ]
+}

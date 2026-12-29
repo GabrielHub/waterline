@@ -1,0 +1,153 @@
+{
+ "file": "species-invertebrates-herps",
+ "ids": [
+  "spanish-ribbed-newt",
+  "musk-turtle",
+  "razorback-musk-turtle",
+  "african-side-neck-turtle",
+  "fly-river-turtle",
+  "red-eared-slider"
+ ],
+ "hashes": {
+  "spanish-ribbed-newt": "ec67ed5c850f",
+  "musk-turtle": "a6bd54462d85",
+  "razorback-musk-turtle": "efabb3790488",
+  "african-side-neck-turtle": "cb5f577e12fc",
+  "fly-river-turtle": "3b2d5bb66ab2",
+  "red-eared-slider": "d0421604d67b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "spanish-ribbed-newt",
+  "musk-turtle",
+  "razorback-musk-turtle",
+  "african-side-neck-turtle",
+  "fly-river-turtle",
+  "red-eared-slider"
+ ],
+ "corrections": [
+  {
+   "id": "spanish-ribbed-newt",
+   "path": "flags",
+   "current": "[\"predator\",\"species-only\",\"cool-water\",\"scaleless\",\"medication-sensitive\",\"shrimp-eater\",\"snail-eater\",\"escape-artist\",\"needs-cover\"]",
+   "proposed": "[\"predator\",\"species-only\",\"cool-water\",\"scaleless\",\"medication-sensitive\",\"shrimp-eater\",\"snail-eater\",\"escape-artist\",\"needs-cover\",\"venomous\",\"air-breather\"]",
+   "reason": "The projecting ribs deliver toxic skin secretions through puncture wounds. Adults also breathe air using lungs, as documented in a [respiratory study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10901355/).",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/azo.12375",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "musk-turtle",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Common musk turtles are predominantly animal-eating omnivores. The Royal Veterinary College recommends including 20 to 30 percent plant material in their captive diet.",
+   "sourceUrl": "https://www.rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Musk-turtle-care-and-advice-Dec-2022-jh.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "razorback-musk-turtle",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Field research classifies this species as an omnivore and documents substantial seed consumption alongside mollusks, insects and crayfish.",
+   "sourceUrl": "https://www.herpconbio.org/Volume_8/Issue_3/Atkinson_2013.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "razorback-musk-turtle",
+   "path": "care",
+   "current": "\"Basks more than the common musk turtle, so the dry platform, heat lamp and UVB tube are required, not optional. Give 30 cm or more of filtered water with branches to rest on. The steep keeled shell flattens a little with age.\"",
+   "proposed": "\"Basks more than the common musk turtle, so the dry platform, heat lamp and UVB tube are required, not optional. Adults can use 30 cm or more of filtered water with branches to rest on. Start hatchlings in 10 to 12 cm with easy access to the surface. The steep keeled shell flattens a little with age.\"",
+   "reason": "The unrestricted minimum depth creates a drowning risk for hatchlings. The Tortoise Trust recommends shallow water and climbing supports for young musk turtles.",
+   "sourceUrl": "https://www.tortoisetrust.org/articles/musk.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "african-side-neck-turtle",
+   "path": "aliases",
+   "current": "[\"African Sideneck\",\"West African Mud Turtle\",\"East African Black Mud Turtle\",\"Pelusios subniger\",\"African Helmeted Turtle\",\"Pelomedusa subrufa\"]",
+   "proposed": "[\"African Sideneck\",\"West African Mud Turtle\"]",
+   "reason": "Pelusios subniger and Pelomedusa subrufa are distinct species with their own common names. Neither is a synonym of Pelusios castaneus.",
+   "sourceUrl": "https://reptilesmagazine.com/west-african-mud-turtle-care-sheet/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-side-neck-turtle",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "The IUCN specialist group describes Pelusios castaneus as omnivorous with a strong preference for animal foods.",
+   "sourceUrl": "https://iucn-tftsg.org/cbftt/species-accounts/pelusios-castaneus-095/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-side-neck-turtle",
+   "path": "flags",
+   "current": "[\"predator\",\"species-only\",\"semi-aquatic\",\"air-breather\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"escape-artist\",\"digger\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"species-only\",\"semi-aquatic\",\"air-breather\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"escape-artist\",\"digger\",\"not-recommended\",\"conspecific-aggression\"]",
+   "reason": "Males can persistently harass females and inflict serious neck bites. Aggression between members of this species is a documented housing risk.",
+   "sourceUrl": "https://theturtleroom.org/species-profile/pelusios-castaneus-castaneus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "african-side-neck-turtle",
+   "path": "groupNote",
+   "current": "\"One in 450 L. Each extra adult needs about 200 L more and its own basking spot.\"",
+   "proposed": "\"One in 450 L. Each extra adult needs about 200 L more, its own basking spot and hiding places. Be ready to separate them if males harass or bite females.\"",
+   "reason": "Extra space and basking spots alone do not address documented injuries from persistent mating aggression.",
+   "sourceUrl": "https://theturtleroom.org/species-profile/pelusios-castaneus-castaneus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fly-river-turtle",
+   "path": "flags",
+   "current": "[\"not-recommended\",\"predator\",\"species-only\",\"air-breather\",\"plant-eater\",\"snail-eater\",\"shrimp-eater\",\"conspecific-aggression\",\"territorial\",\"fine-sand\",\"wild-caught\"]",
+   "proposed": "[\"not-recommended\",\"predator\",\"species-only\",\"air-breather\",\"plant-eater\",\"snail-eater\",\"shrimp-eater\",\"conspecific-aggression\",\"territorial\",\"fine-sand\",\"wild-caught\",\"jumper\",\"escape-artist\"]",
+   "reason": "Captive Fly River turtles can jump out of the water, and a juvenile has been observed jumping between adjacent tanks. Escape precautions are necessary.",
+   "sourceUrl": "https://www.austinsturtlepage.com/Care/caresheet-fly_river_turtle.htm",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-eared-slider",
+   "path": "aliases",
+   "current": "[\"Red-eared Terrapin\",\"RES\",\"Slider Turtle\",\"Yellow-bellied Slider\",\"Cumberland Slider\"]",
+   "proposed": "[\"Red-eared Terrapin\",\"RES\",\"Slider Turtle\"]",
+   "reason": "The yellow-bellied slider is Trachemys scripta scripta and the Cumberland slider is Trachemys scripta troostii. Both are separate subspecies from T. s. elegans.",
+   "sourceUrl": "https://reptifiles.com/red-eared-slider/care-guide/trachemys-scripta-subspecies",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "spanish-ribbed-newt",
+   "note": "Exact GH limits are poorly documented. US import restrictions apply to Pleurodeles because of disease risk, but whether that warrants the invasive-regulated flag depends on its intended scope."
+  },
+  {
+   "id": "musk-turtle",
+   "note": "Fish predation is possible, but I could not verify the specific claim about routinely biting sleeping plecos and goldfish."
+  },
+  {
+   "id": "razorback-musk-turtle",
+   "note": "Animal Diversity Web and AnAge report a documented captive maximum near 29 years, while Zoo Med gives 30 to 50 years. The upper lifespan estimate remains uncertain."
+  },
+  {
+   "id": "african-side-neck-turtle",
+   "note": "Reliable sources support large enclosures but do not establish the exact additional 200 L allowance or species-specific GH limits."
+  },
+  {
+   "id": "fly-river-turtle",
+   "note": "Specialist sources recommend hard, alkaline water, sometimes 18 to 25 dGH. I could not establish whether 6 dGH is safe for long-term captivity."
+  }
+ ]
+}

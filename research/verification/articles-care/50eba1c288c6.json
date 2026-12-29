@@ -1,0 +1,78 @@
+{
+ "file": "articles-care",
+ "ids": [
+  "schooling-and-group-size",
+  "mixing-temperaments",
+  "reading-fish-behaviour"
+ ],
+ "hashes": {
+  "schooling-and-group-size": "4ae54b8b9874",
+  "mixing-temperaments": "8b58024e7f6d",
+  "reading-fish-behaviour": "48afb67ed1fc"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "schooling-and-group-size",
+  "mixing-temperaments",
+  "reading-fish-behaviour"
+ ],
+ "corrections": [
+  {
+   "id": "schooling-and-group-size",
+   "path": "sections.1.body",
+   "current": "\"A study published in 2010 tested four popular species in different group sizes in small tanks. Neon tetras and white cloud mountain minnows were kept alone, in pairs, in fives and in tens. As groups grew, both species fought less, darted less and shoaled more. Groups of ten did best, and ten was the largest group tested, so the ideal may be higher.\\n\\nTiger barbs and angelfish shoaled more in larger groups, but aggression did not fall. The groups tested were eight and five at most, which the authors thought may have been too few to see an effect.\\n\\nGoldfish show a similar pattern. They spend less time looking for food when alone or in pairs than in groups of five or more.\\n\\nThe practical message is that five or six is the point where a shoaling fish begins to cope. It is not the number at which it does well. If you have to choose, keep one species in a group of twelve instead of two species in sixes.\"",
+   "proposed": "\"A study published in 2010 tested four popular species in different group sizes in small tanks. Neon tetras and white cloud mountain minnows were kept alone, in pairs, in fives and in tens. As groups grew, both species fought less, darted less and shoaled more. Groups of ten did best, and ten was the largest group tested, so the ideal may be higher.\\n\\nTiger barbs and angelfish shoaled more in larger groups, but aggression did not fall. The groups tested were eight and five at most, which the authors thought may have been too few to see an effect.\\n\\nGoldfish show a similar pattern. They spend less time looking for food when alone or in pairs than in groups of five or more.\\n\\nThe practical message is that group size matters, but the minimum varies by species. Many shoaling fish do better in groups larger than five or six. If you have to choose, keep one species in a group of twelve instead of two species in sixes.\"",
+   "reason": "The study explicitly found species-specific responses. It did not establish five or six as a universal threshold for coping or thriving.",
+   "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0168159110001292",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mixing-temperaments",
+   "path": "keyFacts.0.value",
+   "current": "\"If it fits in the mouth, it will be eaten sooner or later\"",
+   "proposed": "\"If it fits in the mouth, it is at risk of being eaten\"",
+   "reason": "Mouth size indicates predation risk, but predation is not inevitable. Aqueon describes exceptions even among predatory fish.",
+   "sourceUrl": "https://www.aqueon.com/articles/fish-compatibility",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mixing-temperaments",
+   "path": "sections.1.body",
+   "current": "\"Most fighting is over something specific: a cave, a flat stone, a patch of floor, a mate, or young. The amount of cover changes how that plays out. In an open tank, a chased fish stays in view and the chase goes on. Where rocks, wood and plants block the view, the chaser soon loses interest.\\n\\nBuild at least three separate zones with barriers between them that reach mid-height or higher. For cave users such as bristlenose catfish and many dwarf cichlids, provide more caves than fish, with entrances that face different ways.\\n\\nWater volume helps only if the footprint is large. Territories are measured on the floor. For most small cichlids, one male in an 80 cm tank is the sensible limit.\\n\\nExpect a sharp change when a pair breeds. A mild cichlid pair can clear half of a tank to guard eggs. Have somewhere to move either the pair or everyone else.\"",
+   "proposed": "\"Most fighting is over something specific: a cave, a flat stone, a patch of floor, a mate, or young. The amount of cover changes how that plays out. In an open tank, a chased fish stays in view and the chase goes on. Where rocks, wood and plants block the view, the chaser soon loses interest.\\n\\nBuild at least three separate zones with barriers between them that reach mid-height or higher. For cave users such as bristlenose catfish and many dwarf cichlids, provide more caves than fish, with entrances that face different ways.\\n\\nFloor space matters most for bottom dwellers, but some fish defend territories higher in the water. For most small cichlids, one male in an 80 cm tank is the sensible limit.\\n\\nExpect a sharp change when a pair breeds. A mild cichlid pair can clear half of a tank to guard eggs. Have somewhere to move either the pair or everyone else.\"",
+   "reason": "Fish territories can extend well into the water column. Their boundaries and the useful dimensions of the aquarium depend on the species.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/understanding-territories/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mixing-temperaments",
+   "path": "sections.4.body",
+   "current": "\"Watch for ten minutes before acting. Short chases that end when one fish turns away are how a ranking is kept. A problem looks different: one fish is hunted across the whole tank, fins are torn, a fish hides behind the heater or hangs at the surface, or it stops eating.\\n\\nThen work through these steps.\\n1. Separate the attacker or the victim the same day. A divider or a breeding box will do for a night.\\n2. Test the water. Poor water and heat make fish short-tempered.\\n3. Add tall cover and move the hardscape to erase territories.\\n4. Correct the numbers. A nipper may need a larger group of its own kind. A harassed female needs more females beside her.\\n5. Return the aggressor last, after a week away.\\n\\nSome individuals never settle, whatever the species profile says. Rehoming one fish is fairer than keeping six in hiding.\"",
+   "proposed": "\"Watch brief chases, but separate fish immediately if one is being bitten, injured or relentlessly pursued. Short chases that end when one fish turns away are how a ranking is kept. Other warning signs include torn fins, hiding behind the heater, hanging at the surface or refusing food.\\n\\nThen work through these steps.\\n1. Keep the attacker and victim apart. Use a divider or a suitable separate tank.\\n2. Test the water. Poor water and heat make fish short-tempered.\\n3. Add tall cover and move the hardscape to erase territories.\\n4. Correct the numbers. A nipper may need a larger group of its own kind. For livebearers, more females can spread the males' attention.\\n5. Only try returning the aggressor if the cause has been addressed. Watch closely and be ready to separate them again.\\n\\nSome individuals never settle, whatever the species profile says. Rehoming one fish is fairer than keeping six in hiding.\"",
+   "reason": "Severe attacks can cause injury within minutes. The cited betta experiment stopped trials early after repeated bites to prevent injury. Adding females and returning an aggressor after a fixed interval are also unsafe as universal remedies.",
+   "sourceUrl": "https://www.cambridge.org/core/journals/animal-welfare/article/life-in-a-fishbowl-space-and-environmental-enrichment-affect-behaviour-of-betta-splendens/2A9DD22C6BC2D833EAC4F03508A8E3B4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "reading-fish-behaviour",
+   "path": "sections.3.body",
+   "current": "\"- Gasping at the surface by fish that do not usually breathe air. Suspect low oxygen, ammonia or nitrite, and act at once.\\n- Corydoras surfacing every minute or so, instead of now and then.\\n- Fast gill movement at rest, or one gill cover held shut.\\n- Fins held tight against the body.\\n- Rubbing on sand, wood or plants more than once or twice.\\n- A shoaling fish that stays apart from its group.\\n- Refusing food for more than two days in a fish that usually eats well.\\n- Tilting, sinking, floating or swimming in circles.\\n\\nOne of these in one fish suggests illness, injury or bullying in that fish. The same sign in several fish at once nearly always means the water. Test ammonia, nitrite, pH and temperature before you reach for any medicine.\"",
+   "proposed": "\"- Gasping at the surface by fish that do not usually breathe air. Suspect low oxygen, ammonia or nitrite, and act at once.\\n- Corydoras surfacing every minute or so, instead of now and then.\\n- Fast gill movement at rest, or one gill cover held shut.\\n- Fins held tight against the body.\\n- Rubbing on sand, wood or plants more than once or twice.\\n- A shoaling fish that stays apart from its group.\\n- Refusing food for more than two days in a fish that usually eats well.\\n- Tilting, sinking, floating or swimming in circles.\\n\\nOne of these in one fish suggests illness, injury or bullying in that fish. If several fish show the same sign, check the water immediately, but consider infectious disease too. Test ammonia, nitrite, pH and temperature before you reach for any medicine.\"",
+   "reason": "Contagious diseases such as ich can spread rapidly and cause rubbing, reduced activity and appetite loss before visible spots develop. Attributing shared symptoms almost exclusively to water quality could delay urgent treatment.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA006.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "reading-fish-behaviour",
+   "note": "The activity scale is an app convention. I found no validated evidence for the one-to-two-point compatibility cutoff or guaranteed feeding dominance across a three-point gap."
+  }
+ ]
+}

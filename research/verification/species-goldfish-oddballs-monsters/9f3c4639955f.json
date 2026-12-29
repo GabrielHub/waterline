@@ -1,0 +1,32 @@
+{
+ "file": "species-goldfish-oddballs-monsters",
+ "ids": [
+  "red-tailed-freshwater-barracuda"
+ ],
+ "hashes": {
+  "red-tailed-freshwater-barracuda": "1c703647e6dc"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "red-tailed-freshwater-barracuda"
+ ],
+ "corrections": [
+  {
+   "id": "red-tailed-freshwater-barracuda",
+   "path": "flags",
+   "current": "[\"predator\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\",\"conspecific-aggression\",\"not-recommended\"]",
+   "proposed": "[\"predator\",\"jumper\",\"high-oxygen\",\"shrimp-eater\",\"wild-caught\",\"conspecific-aggression\",\"not-recommended\",\"invasive-regulated\"]",
+   "reason": "Hawaii explicitly prohibits all species of Acestrorhynchus under its non-domestic animal regulations.",
+   "sourceUrl": "https://dab.hawaii.gov/wp-content/uploads/2019/08/List-of-Prohibited-Animals.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "red-tailed-freshwater-barracuda",
+   "note": "Captive lifespan estimates vary considerably, and reliable longevity data are scarce. The stated 5 to 10 years remains plausible."
+  }
+ ]
+}

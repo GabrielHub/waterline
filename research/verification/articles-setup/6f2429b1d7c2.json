@@ -1,0 +1,93 @@
+{
+ "file": "articles-setup",
+ "ids": [
+  "photoperiod-and-timers",
+  "co2-and-drop-checkers",
+  "fertilising-and-estimative-index"
+ ],
+ "hashes": {
+  "photoperiod-and-timers": "cebaf98096ba",
+  "co2-and-drop-checkers": "9e617813678b",
+  "fertilising-and-estimative-index": "f3d048287a92"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "photoperiod-and-timers",
+  "co2-and-drop-checkers",
+  "fertilising-and-estimative-index"
+ ],
+ "corrections": [
+  {
+   "id": "photoperiod-and-timers",
+   "path": "sections.1.body",
+   "current": "\"Plants and fish both settle into a daily rhythm. A plug-in timer costs a few dollars and does the job better than a person can. Put the hours where you will enjoy them. If you are home in the evening, run the light from 14:00 to 22:00 and leave the morning dark apart from room light.\\n\\nIf your light has sunrise and sunset ramps, count only the part above about half power as photoperiod. A one-hour ramp at each end is easier on the fish, which startle when a bright light snaps on in a dark room. Without a ramp, switch on a room lamp a few minutes before the tank light, and leave it on for a while after the tank goes dark.\\n\\nSet CO2 on a separate timer so it starts one to two hours before the light.\"",
+   "proposed": "\"Plants and fish both settle into a daily rhythm. A plug-in timer costs a few dollars and does the job better than a person can. Put the hours where you will enjoy them. If you are home in the evening, run the light from 14:00 to 22:00 and leave the morning dark apart from room light.\\n\\nIf your light has sunrise and sunset ramps, include them in the photoperiod, though dimmer light contributes less to photosynthesis. A one-hour ramp at each end is easier on the fish, which startle when a bright light snaps on in a dark room. Without a ramp, switch on a room lamp a few minutes before the tank light, and leave it on for a while after the tank goes dark.\\n\\nSet CO2 on a separate timer so it starts one to two hours before the light.\"",
+   "reason": "Plants can perceive very low light levels. There is no universal half-power threshold for photoperiod, and different lamps produce very different intensities at half power.",
+   "sourceUrl": "https://www.canr.msu.edu/uploads/resources/pdfs/whatisyourphotoperiod.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "co2-and-drop-checkers",
+   "path": "sections.2.body",
+   "current": "\"Do the first setting on a day when you are at home throughout, ideally before fish go in.\\n\\n- Measure pH before the gas comes on, using water that has stood in a glass overnight.\\n- Start at about one bubble per second for a tank of 60 to 100 litres. Bubble counts differ between counters, so they only help you repeat your own setting.\\n- Measure pH again when the lights come on and two hours later.\\n- Raise the rate a little each day until the pH in lit hours is about 0.8 to 1.0 lower than the standing sample.\\n\\nA fall of one pH unit means about ten times as much CO2. If the resting water holds around 3 mg/L, that gives roughly 30. With hard water, the older formula also works: CO2 in mg/L is 3 times dKH times 10 to the power of (7 minus pH). At 4 dKH and pH 6.6 it gives 30. Tannins, aquasoil and other acids make this chart read too high.\"",
+   "proposed": "\"Do the first setting on a day when you are at home throughout, ideally before fish go in.\\n\\n- Take a sample of tank water and aerate it until the pH stops rising. Measure this as your baseline.\\n- Start at about one bubble per second for a tank of 60 to 100 litres. Bubble counts differ between counters, so they only help you repeat your own setting.\\n- Measure pH again when the lights come on and two hours later.\\n- Raise the rate a little each day towards a pH drop of 0.8 to 1.0. Stop increasing it if fish show any distress.\\n\\nA fall of one pH unit means about ten times as much CO2 if other conditions stay the same. If the baseline water holds around 3 mg/L, that gives roughly 30. Where carbonate is the main buffer, the older formula also works: CO2 in mg/L is 3 times dKH times 10 to the power of (7 minus pH). At 4 dKH and pH 6.6 it gives 30. Tannins, aquasoil and other acids make this chart read too high.\"",
+   "reason": "Standing overnight does not reliably remove excess CO2. The source measured 5 mg/L even after 24 hours, which would give about 50 mg/L after a one-unit pH drop. The formula also depends on carbonate buffering, rather than general water hardness.",
+   "sourceUrl": "https://www.2hraquarist.com/blogs/choosing-co2-why/co2-fine-tuning-3-techniques",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2-and-drop-checkers",
+   "path": "sections.3.body",
+   "current": "\"A drop checker holds a small amount of indicator fluid above an air gap. CO2 leaves the tank water, crosses the gap and changes the colour. It must contain 4 dKH reference solution, not tank water, or the reading means nothing.\\n\\n- Blue: too little CO2\\n- Dark to mid green: heading into the useful range\\n- Lime green: about 30 mg/L\\n- Yellow: too much, act now if fish are present\\n\\nRead the colour against a white background and aim for a clear green rather than yellow-green. Green covers a wide band, and one source puts its beginning near 10 mg/L, so treat it as a warning light, not a meter. The fluid also trails the tank by one to three hours. Set the rate by pH and plant response, then use the checker to spot drift. Place it on the opposite side from the diffuser and change the fluid about once a month.\"",
+   "proposed": "\"A drop checker holds a small amount of indicator fluid above an air gap. CO2 leaves the tank water, crosses the gap and changes the colour. Use a reference solution of known carbonate hardness. The colours below assume 4 dKH solution.\\n\\n- Blue: too little CO2\\n- Dark to mid green: heading into the useful range\\n- Lime green: about 30 mg/L\\n- Yellow: too much, act now if fish are present\\n\\nRead the colour against a white background and aim for a clear green rather than yellow-green. Green covers a wide band, and one source puts its beginning near 10 mg/L, so treat it as a warning light, not a meter. The fluid also trails the tank by one to three hours. Set the rate by pH and plant response, then use the checker to spot drift. Place it on the opposite side from the diffuser and change the fluid about once a month.\"",
+   "reason": "4 dKH is standard but other calibrated reference solutions work. CO2Art explicitly describes a 5 dKH solution, and Aquasabi documents indicators calibrated for either 20 or 30 mg/L.",
+   "sourceUrl": "https://support.co2art.eu/kb/articles/7-things-you-need-to-know-about-drop-checkers",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "co2-and-drop-checkers",
+   "path": "sections.4.body",
+   "current": "\"The Merck Veterinary Manual lists CO2 above 40 mg/L as a hazard to fish. Sensitive species, warm water and low oxygen all bring that figure down. Loaches, large tetras and fish already short of oxygen show it first. Fish that seem to cope may still be under stress, so 30 mg/L is a limit to respect and 20 is a comfortable target.\\n\\nSigns, in order: fish turn dull and stop eating, then hang at the surface breathing fast, then lose balance.\\n\\nIf you see them:\\n- Switch the gas off\\n- Point the filter outlet up and run an airstone\\n- Change 40 to 50% of the water, dechlorinated and at the same temperature\\n- Do not restart until the fish have behaved normally for a day, then use a lower rate\\n\\nAlways switch CO2 off at night. Plants stop using it in the dark and take up oxygen instead. Never raise CO2 on a day you are leaving the house.\"",
+   "proposed": "\"The Merck Veterinary Manual lists CO2 above 40 mg/L as a hazard to fish. Sensitive species and low oxygen can bring that figure down. The effect of temperature varies by species. Fish from oxygen-rich streams may be especially sensitive. Fish that seem to cope may still be under stress, so 30 mg/L is a limit to respect and 20 is a more cautious target.\\n\\nWarning signs include sluggish behaviour, loss of appetite, rapid breathing, gasping at the surface and loss of balance.\\n\\nIf you see them:\\n- Switch the gas off\\n- Point the filter outlet up and run an airstone\\n- Change 40 to 50% of the water, dechlorinated and at the same temperature\\n- Do not restart until the fish have behaved normally for a day, then use a lower rate\\n\\nAlways switch CO2 off at night. Plants stop using it in the dark and take up oxygen instead. Never raise CO2 on a day you are leaving the house.\"",
+   "reason": "The cited USGS study found that warmer water increased CO2 sensitivity in fathead minnows but decreased it in bluegill. Susceptibility varies considerably between species, and a fixed order of affected fish or symptoms is unreliable for detecting an overdose.",
+   "sourceUrl": "https://www.usgs.gov/publications/toxicity-carbon-dioxide-freshwater-fishes-implications-aquatic-invasive-species",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fertilising-and-estimative-index",
+   "path": "sections.1.body",
+   "current": "\"The estimative index, or EI, was popularised by Tom Barr. You add slightly more of everything than the plants can use, then reset the tank with a large weekly water change so nothing builds up. Testing is hardly needed. It was designed for strong light and stable injected CO2.\\n\\nTypical weekly additions, in mg/L:\\n- Nitrate 20\\n- Potassium 30\\n- Phosphate 3\\n- Magnesium 10\\n- Iron 0.5, from a chelated trace mix\\n\\nSplit the salts over three days and the trace mix over three other days, because iron and phosphate can react and drop out when mixed. Day seven is the 50% water change.\\n\\nThe arithmetic shows why the change matters. With a 50% change every week, a nutrient the plants ignore levels off at twice the weekly dose, so nitrate stops at about 40 mg/L. Skip the changes and it climbs without limit.\"",
+   "proposed": "\"The estimative index, or EI, was popularised by Tom Barr. You add slightly more of everything than the plants can use, then reset the tank with a large weekly water change to limit buildup. Testing is hardly needed. It was designed for strong light and stable injected CO2.\\n\\nTypical weekly additions, in mg/L:\\n- Nitrate 20\\n- Potassium 30\\n- Phosphate 3\\n- Magnesium 10\\n- Iron 0.5, from a chelated trace mix\\n\\nSplit the salts over three days and the trace mix over three other days, because iron and phosphate can react and drop out when mixed. Day seven is the 50% water change.\\n\\nThe arithmetic shows why the change matters. With a 50% change every week and no uptake, the fertiliser contribution levels off at twice the weekly dose before each change. That is about 40 mg/L of nitrate, plus any nitrate from replacement water and fish waste. Skip the changes and unused nutrients keep building up.\"",
+   "reason": "Twice the weekly dose is the limiting contribution from fertiliser alone. The total nitrate concentration can exceed 40 mg/L when replacement water contains nitrate or livestock produce additional waste.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-often-should-i-change-my-water/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fertilising-and-estimative-index",
+   "path": "sections.2.body",
+   "current": "\"Dry salts cost far less than bottled products. These weights supply one week of EI for 100 litres of actual water. Divide each by three for a single dose.\\n\\n- Potassium nitrate: 3.3 g gives 20 mg/L nitrate and about 13 mg/L potassium\\n- Monopotassium phosphate: 0.43 g gives 3 mg/L phosphate\\n- Potassium sulphate: 3.6 g gives the remaining 16 mg/L potassium\\n- Magnesium sulphate (Epsom salt): 10 g gives 10 mg/L magnesium. Leave it out if your tap water is hard.\\n- Chelated trace mix: follow the supplier's figure for 0.5 mg/L iron\\n\\nUse a scale that reads to 0.01 g, since teaspoons vary. Dissolve the salts in a cup of tank water first and keep the trace in its own bottle. Work from true water volume, which is often 10 to 20% less than the size printed on the tank. Label the containers and store them away from children and damp.\"",
+   "proposed": "\"Dry salts cost far less than bottled products. These weights supply one week of EI for 100 litres of actual water. Divide each by three for a single dose.\\n\\n- Potassium nitrate: 3.3 g gives 20 mg/L nitrate and about 13 mg/L potassium\\n- Monopotassium phosphate: 0.43 g gives 3 mg/L phosphate\\n- Potassium sulphate: 3.6 g gives the remaining 16 mg/L potassium\\n- Magnesium sulphate (Epsom salt): 10 g gives 10 mg/L magnesium. Leave it out if your tap water already supplies enough magnesium.\\n- Chelated trace mix: follow the supplier's figure for 0.5 mg/L iron\\n\\nUse a scale that reads to 0.01 g, since teaspoons vary. Dissolve the salts in a cup of tank water first and keep the trace in its own bottle. Work from true water volume, which is often 10 to 20% less than the size printed on the tank. Label the containers and store them away from children and damp.\"",
+   "reason": "General hardness measures calcium and magnesium together. Hard water can contain mostly calcium and insufficient magnesium for plants. The salt weights themselves are correct.",
+   "sourceUrl": "https://www.2hraquarist.com/en-au/blogs/ph-kh-gh-tds/gh-explained",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fertilising-and-estimative-index",
+   "path": "sections.4.body",
+   "current": "\"New aquasoil already releases ammonia and other nutrients, so Tropica advises little or no liquid fertiliser for the first three to four weeks. In inert sand or gravel, begin at a quarter dose after the first week, when roots are forming.\\n\\nJudge the result by new leaves only, since damaged old leaves do not repair themselves. Give each change two weeks. If algae appears, resist cutting all fertiliser. Starved plants leak sugars and lose ground, and the algae carries on. Reduce light, remove what you can by hand, change water and restore steady growth.\\n\\nRoot tabs hold most of their contents near the plant. Push them 3 to 5 cm deep, one for every 10 to 15 cm of bed around heavy feeders, and renew them every three to nine months depending on the product. Do not dig them up again, because the contents cloud the water and release ammonium.\"",
+   "proposed": "\"Some new aquasoils release ammonia and other nutrients. Tropica advises little or no liquid fertiliser for the first three to four weeks because new plants have nutrient reserves from the nursery. In inert sand or gravel, begin at a quarter dose after the first week, when roots are forming.\\n\\nJudge the result by new leaves only, since damaged old leaves do not repair themselves. Give each change two weeks. If algae appears, resist cutting all fertiliser. Starved plants leak sugars and lose ground, and the algae carries on. Reduce light, remove what you can by hand, change water and restore steady growth.\\n\\nRoot tabs hold most of their contents near the plant. Push them 3 to 5 cm deep, one for every 10 to 15 cm of bed around heavy feeders, and renew them according to the product instructions. Avoid digging them up, because some products can cloud the water or release ammonium.\"",
+   "reason": "Aquarium Co-Op's root tabs contain no ammonia-based ingredients and are renewed monthly. Both composition and replacement intervals vary. Aquasoils also differ in ammonia release, and Tropica's growing-in guide attributes its initial fertiliser advice to nursery nutrient reserves.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/easy-root-tabs",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": []
+}

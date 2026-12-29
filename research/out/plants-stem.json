@@ -1,0 +1,4936 @@
+[
+  {
+    "id": "rotala-rotundifolia",
+    "name": "Dwarf Rotala",
+    "scientific": "Rotala rotundifolia",
+    "aliases": [
+      "Roundleaf toothcup",
+      "Pink rotala",
+      "Rotala indica (wrong trade name)"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      130
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      60
+    ],
+    "widthCm": [
+      2,
+      5
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Cut the top 10 cm of a stem and replant it, stripping the lowest leaves. The rooted stump sends out several side shoots.",
+    "care": "The easiest rotala and a good first stem plant. It stays green to pale pink in modest light and turns red only with strong light, steady iron and restrained nitrate. Trim often so light still reaches the lower leaves.",
+    "problems": "Bare lower stems mean the group is too dense or the light too weak. It has escaped into waterways in southern Florida, so never dump trimmings outdoors.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Rotala rotundifolia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/rotala-rotundifolia"
+      },
+      {
+        "title": "Rotala rotundifolia - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4447/4447"
+      },
+      {
+        "title": "Rotala rotundifolia - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/rotala-rotundifolia"
+      },
+      {
+        "title": "Rotala rotundifolia - UF/IFAS Plant Directory",
+        "url": "https://plant-directory.ifas.ufl.edu/plant-directory/rotala-rotundifolia/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rotala-hra",
+    "name": "Rotala H'Ra",
+    "scientific": "Rotala rotundifolia 'H'Ra'",
+    "aliases": [
+      "Rotala Gia Lai",
+      "Rotala Hra",
+      "Rotala sp. 'H'Ra'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      150
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      60
+    ],
+    "widthCm": [
+      2,
+      5
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5,
+      7.2
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant cut tops, or trim the whole group as a hedge and let the stumps branch.",
+    "care": "An orange to red form of dwarf rotala from Vietnam that arches over and creeps when light is strong. Added CO2 is not essential for survival but makes the difference between thin and dense growth.",
+    "problems": "Weak light gives green, upright, widely spaced leaves. After several hard trims the old bases weaken, so replant fresh tops.",
+    "priceUsd": [
+      7,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Rotala rotundifolia H'Ra - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/rotala-rotundifolia-h-ra-gia-lai"
+      },
+      {
+        "title": "Rotala rotundifolia 'H'ra' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/19550/19550"
+      },
+      {
+        "title": "Rotala H'ra - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/products/rotala-hra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rotala-green",
+    "name": "Green Rotala",
+    "scientific": "Rotala rotundifolia 'Green'",
+    "aliases": [
+      "Rotala sp. 'Green'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      130
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      2,
+      5
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5,
+      7.5
+    ],
+    "gh": [
+      1,
+      16
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops. Trimmed stumps branch freely and thicken the bush.",
+    "care": "A bright green rotala whose tips rise and then hang over, which suits sloped background bushes. It adapts to most water and does well in medium light with regular liquid fertiliser.",
+    "problems": "Grows fast enough to shade its own base, which then goes bare. Thin the group before the lower stems yellow.",
+    "priceUsd": [
+      6,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Rotala rotundifolia 'Green' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/rotala-rotundifolia-green"
+      },
+      {
+        "title": "Rotala rotundifolia 'Green' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/22545/22545"
+      },
+      {
+        "title": "How to grow: Green rotala - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-grow-green-rotala/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rotala-macrandra",
+    "name": "Giant Red Rotala",
+    "scientific": "Rotala macrandra",
+    "aliases": [
+      "Rotala macrandra Japan",
+      "Red rotala"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "medium",
+    "difficulty": "advanced",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      3,
+      6
+    ],
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5,
+      6.8
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant healthy tops about 10 cm long with a gap between stems. Handle them gently because the soft stems bruise.",
+    "care": "Needs strong light, stable CO2 and soft water with low carbonate hardness. A rich substrate with light water dosing is safer than heavy liquid dosing, especially where KH is above about 5.",
+    "problems": "Stunted, twisted tips usually follow a swing in CO2 or heavy dosing in hard water. It also resents sudden cold water changes, and lower leaves drop when stems are packed together.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Rotala macrandra - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/rotala-macrandra"
+      },
+      {
+        "title": "Rotala macrandra - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/Rotalamacrandra(032TC)/4445"
+      },
+      {
+        "title": "How to grow Rotala macrandra and its varietals - The 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-rotala-macrandra"
+      },
+      {
+        "title": "Rotala macrandra - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/rotala-macrandra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rotala-wallichii",
+    "name": "Whorly Rotala",
+    "scientific": "Rotala wallichii",
+    "aliases": [
+      "Rotala wallichii red",
+      "Bottle brush rotala"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "medium",
+    "difficulty": "advanced",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      2,
+      3
+    ],
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5,
+      6.8
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant cut tops in small groups of three to five. They root quickly in fine substrate.",
+    "care": "A soft, needle-leaved rotala with pink to red tips for soft, slightly acidic water. Keep nitrate present but modest, never let phosphate or iron run out, and hold CO2 steady.",
+    "problems": "Blackened or shrunken tips point to unstable CO2 or a missing nutrient. The fine leaves trap debris and algae, so keep flow and cleaning regular.",
+    "priceUsd": [
+      7,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Rotala wallichii - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/rotala-wallichii"
+      },
+      {
+        "title": "Rotala wallichii - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/18748/18748"
+      },
+      {
+        "title": "Rotala wallichii - Aquasabi",
+        "url": "https://www.aquasabi.de/Rotala-wallichii_1"
+      },
+      {
+        "title": "Rotala wallichii - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/rotala-wallichii"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "rotala-indica-bonsai",
+    "name": "Bonsai Rotala",
+    "scientific": "Rotala indica 'Bonsai'",
+    "aliases": [
+      "Ammannia sp. 'Bonsai'",
+      "Indian toothcup",
+      "True Rotala indica"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      5,
+      20
+    ],
+    "widthCm": [
+      1.5,
+      3
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut and replant tops. Growth is slow, so take cuttings from the strongest stems and leave the rest to branch.",
+    "care": "A small, stiff, upright rotala with rounded leaves for nano tanks and the edge between foreground and midground. Good light keeps it compact and reddens the tips.",
+    "problems": "Low light gives larger leaves and a loose shape. It is easily overgrown by faster neighbours. Many plants sold as Rotala indica are really Rotala rotundifolia, which grows much taller.",
+    "priceUsd": [
+      7,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Rotala indica - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/rotala-indica"
+      },
+      {
+        "title": "Rotala indica 'Bonsai' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4451/4451"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "rotala-nanjenshan",
+    "name": "Rotala Nanjenshan",
+    "scientific": "Rotala sp. 'Nanjenshan'",
+    "aliases": [
+      "Rotala Nanjean",
+      "Mayaca sellowiana (wrong trade name)"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      50
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5,
+      7.2
+    ],
+    "gh": [
+      1,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops. Cutting back the group makes it branch and thicken.",
+    "care": "A fine-leaved rotala from Taiwan that looks like Rotala wallichii but is easier to keep. Soft water, good light and added CO2 bring out reddish tips on light green stems.",
+    "problems": "Stunting and blackened growth show up when fertilising is irregular. Dose little and often.",
+    "priceUsd": [
+      7,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Rotala sp. 'Nanjenshan' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/rotala-sp-nanjenshan"
+      },
+      {
+        "title": "Rotala sp. Nanjenshan - Aquasabi",
+        "url": "https://aquasabi.com/rotala-sp-nanjenshan"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "ludwigia-repens",
+    "name": "Creeping Ludwigia",
+    "scientific": "Ludwigia repens",
+    "aliases": [
+      "Red ludwigia",
+      "Creeping primrose-willow",
+      "Ludwigia natans",
+      "Ludwigia repens 'Rubin'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      140
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant cut tops or side shoots. The stump left in the substrate sprouts several new shoots.",
+    "care": "One of the most forgiving reddish stem plants, happy in ordinary tap water without CO2. The leaves are olive on top and red beneath, and colour deepens with stronger light and iron. The darker Rubin form wants the same care.",
+    "problems": "Lower leaves fall when light is short. White new growth points to a lack of iron.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia repens - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-repens"
+      },
+      {
+        "title": "Ludwigia repens 'Rubin' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4450/4450"
+      },
+      {
+        "title": "The lovely Ludwigia - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/the-lovely-ludwigia-a-staple-stem-plant-for-every-planted-aquarium/"
+      },
+      {
+        "title": "Ludwigia repens - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/ludwigia-repens"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ludwigia-super-red",
+    "name": "Super Red Ludwigia",
+    "scientific": "Ludwigia palustris 'Super Red'",
+    "aliases": [
+      "Ludwigia sp. 'Super Red'",
+      "Ludwigia Mini Super Red",
+      "Ludwigia natans Super Red"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      3,
+      7
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant tops of about 8 cm. Side shoots are plentiful after each trim.",
+    "care": "The easiest plant for a strong red accent because it colours in moderate light. Small leaves suit nano tanks. Iron, steady nutrients and CO2 deepen the red but are not needed to keep it alive.",
+    "problems": "Shaded stems go bare and brownish. Trim the outer stems so light reaches the centre.",
+    "priceUsd": [
+      7,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia palustris 'Super Red' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-palustris-super-red"
+      },
+      {
+        "title": "Ludwigia palustris 'Super Red' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4453/4453"
+      },
+      {
+        "title": "The lovely Ludwigia - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/the-lovely-ludwigia-a-staple-stem-plant-for-every-planted-aquarium/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ludwigia-palustris",
+    "name": "Marsh Ludwigia",
+    "scientific": "Ludwigia palustris",
+    "aliases": [
+      "Water purslane",
+      "Marsh seedbox",
+      "Ludwigia palustris 'Green'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      140
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      3,
+      7
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Replant tops or side shoots. The remaining stem produces many new shoots.",
+    "care": "A variable marsh plant found across much of the world, sold in green and reddish forms. It needs decent light to stay compact and copes with a wide spread of temperature and hardness.",
+    "problems": "In weak light it turns thin and greenish. It is often confused with Ludwigia repens and hybrids of the two, but care is the same.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia palustris - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-palustris"
+      },
+      {
+        "title": "The lovely Ludwigia - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/the-lovely-ludwigia-a-staple-stem-plant-for-every-planted-aquarium/"
+      },
+      {
+        "title": "Ludwigia palustris - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/ludwigia-palustris"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ludwigia-arcuata",
+    "name": "Needle Leaf Ludwigia",
+    "scientific": "Ludwigia arcuata",
+    "aliases": [
+      "Piedmont primrose-willow"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      70,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5,
+      7.2
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Take tops or side shoots and plant them in groups of at least six stems.",
+    "care": "A thin-leaved ludwigia that forms a dense orange to red bush. Light is the deciding factor, followed by regular trace elements. CO2 speeds it up and thickens it.",
+    "problems": "Sparse, green stems mean too little light. Ludwigia brevipes looks almost the same under water and is often sold under this name.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia arcuata - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-arcuata"
+      },
+      {
+        "title": "Ludwigia arcuata - Aquasabi",
+        "url": "https://www.aquasabi.com/Ludwigia-arcuata"
+      },
+      {
+        "title": "How to grow: Ludwigia arcuata - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/how-to-grow-ludwigia-arcuata/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ludwigia-glandulosa",
+    "name": "Dark Red Ludwigia",
+    "scientific": "Ludwigia glandulosa",
+    "aliases": [
+      "Ludwigia peruensis",
+      "Ludwigia perennis (wrong trade name)",
+      "Cylindricfruit primrose-willow"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "slow",
+    "difficulty": "advanced",
+    "heightCm": [
+      15,
+      50
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      22,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "propagation": "Cut the growing tip to force side shoots, then replant the top. It seldom branches by itself.",
+    "care": "Grown for deep red-purple leaves on straight, rarely branched stems. It needs very strong light, CO2 and constant iron, but unlike many red plants it does not need low nitrate to stay red.",
+    "problems": "Leaves go green and drop as soon as light falls short, and some loss of lower leaves is normal even in bright tanks. Hide the bases behind a shorter plant.",
+    "priceUsd": [
+      7,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia glandulosa - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-glandulosa"
+      },
+      {
+        "title": "The lovely Ludwigia - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/the-lovely-ludwigia-a-staple-stem-plant-for-every-planted-aquarium/"
+      },
+      {
+        "title": "Ludwigia glandulosa - Aquasabi",
+        "url": "https://www.aquasabi.com/Ludwigia-glandulosa"
+      },
+      {
+        "title": "Ludwigia glandulosa - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/ludwigia-glandulosa"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ludwigia-inclinata-cuba",
+    "name": "Cuba Ludwigia",
+    "scientific": "Ludwigia inclinata var. verticillata 'Cuba'",
+    "aliases": [
+      "Ludwigia sp. 'Cuba'",
+      "Ludwigia Cuba"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "fast",
+    "difficulty": "advanced",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      6,
+      12
+    ],
+    "tempC": [
+      23,
+      29
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant the tops and discard the old bases, since cut stumps often blacken and die.",
+    "care": "A large, star-shaped orange stem plant for roomy, soft-water tanks with strong light and CO2. Keep a little nitrate and phosphate in the water at all times and dose iron generously.",
+    "problems": "Pale or white new tips signal a trace element shortage. It dislikes repeated hard trimming and can crowd a small tank.",
+    "priceUsd": [
+      8,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia inclinata var. verticillata 'Cuba' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-inclinata-var-verticillata-cuba"
+      },
+      {
+        "title": "The lovely Ludwigia - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/the-lovely-ludwigia-a-staple-stem-plant-for-every-planted-aquarium/"
+      },
+      {
+        "title": "Ludwigia inclinata var. verticillata 'Cuba' - Aquasabi",
+        "url": "https://www.aquasabi.com/Ludwigia-inclinata-var-verticillata-Cuba"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ludwigia-senegalensis",
+    "name": "African Red Ludwigia",
+    "scientific": "Ludwigia senegalensis",
+    "aliases": [
+      "Ludwigia sp. 'Guinea'",
+      "Ludwigia Guinea"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "medium",
+    "difficulty": "advanced",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      5,
+      6.8
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant tops and the many side shoots, leaving clear space between stems.",
+    "care": "Brick-red leaves with a net of pale veins make this a showpiece for experienced keepers. It wants soft water, very strong light, CO2 and more trace elements than most stem plants.",
+    "problems": "Blackened tips are the usual sign of missing trace elements. Crowded groups shrink and lose lower leaves, and unstable water can make it melt.",
+    "priceUsd": [
+      9,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia senegalensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-senegalensis"
+      },
+      {
+        "title": "Ludwigia senegalensis - Dennerle Plants",
+        "url": "https://dennerleplants.com/en/plants/plantdetails/Ludwigia-senegalensis-(30310)/27900"
+      },
+      {
+        "title": "How to grow Ludwigia senegalensis - The 2Hr Aquarist",
+        "url": "https://2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-ludwigia-senegalensis"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ludwigia-ovalis",
+    "name": "Oval Ludwigia",
+    "scientific": "Ludwigia ovalis",
+    "aliases": [
+      "Ludwigia ovalis Pink"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      20,
+      27
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Replant tops or side shoots.",
+    "care": "A slightly leaning stem plant with round, alternate leaves in copper, pink or orange. It asks less than most plants of this colour, but needs iron and at least medium light. Best in soft to moderately hard water.",
+    "problems": "Colour fades to green in weak light. Growth stalls if trace elements run out.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Ludwigia ovalis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ludwigia-ovalis"
+      },
+      {
+        "title": "Oval Ludwigia - Aquasabi",
+        "url": "https://aquasabi.com/Ludwigia-ovalis"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "hygrophila-polysperma",
+    "name": "Dwarf Hygrophila",
+    "scientific": "Hygrophila polysperma",
+    "aliases": [
+      "Dwarf hygro",
+      "Indian swampweed",
+      "East Indian hygrophila",
+      "Miramar weed"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      120
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      18,
+      29
+    ],
+    "ph": [
+      5.5,
+      8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant any cut top or side shoot. Even small pieces with a node will root.",
+    "care": "About as close to foolproof as a stem plant gets. It grows in low light, soft or hard water and without CO2, and soaks up spare nutrients in a new tank. Expect to trim every two to three weeks.",
+    "problems": "It can smother slower plants. It is a federal noxious weed in the United States and prohibited in Florida, so check whether you may legally buy or move it, and bin trimmings.",
+    "priceUsd": [
+      5,
+      9
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila polysperma - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-polysperma"
+      },
+      {
+        "title": "Hygrophila polysperma - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/Hygrophila-polysperma-(050)/4483"
+      },
+      {
+        "title": "Hygrophila polysperma - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/hygrophila-polysperma"
+      },
+      {
+        "title": "Hygrophila polysperma - UF/IFAS Plant Directory",
+        "url": "https://plant-directory.ifas.ufl.edu/plant-directory/hygrophila-polysperma/"
+      },
+      {
+        "title": "Federal Noxious Weed List (UF/IFAS copy)",
+        "url": "https://plant-directory.ifas.ufl.edu/site/assets/files/3195/federalnoxiousweedlist.pdf"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hygrophila-rosanervig",
+    "name": "Sunset Hygro",
+    "scientific": "Hygrophila polysperma 'Rosanervig'",
+    "aliases": [
+      "Hygrophila Sunset",
+      "Tropical Sunset hygro",
+      "Rosanervig"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      150
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      40
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "propagation": "Replant cut tops. Regular topping keeps it bushy.",
+    "care": "A pink and white veined form of dwarf hygrophila. It survives in modest light but only turns properly pink in strong light with enough iron. The pale veins are thought to come from a harmless plant virus, not a deficiency.",
+    "problems": "Colour washes out to near white when iron is short. The species is a federal noxious weed in the United States, so check the rules where you live.",
+    "priceUsd": [
+      6,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila polysperma 'Sunset' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-polysperma-sunset-rosanervig"
+      },
+      {
+        "title": "Hygrophila polysperma 'Rosanervig' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/hygrophila-polysperma-rosanervig"
+      },
+      {
+        "title": "Hygrophila polysperma 'Rosanervig' - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/hygrophila-polysperma-rosanervig"
+      },
+      {
+        "title": "Federal Noxious Weed List (UF/IFAS copy)",
+        "url": "https://plant-directory.ifas.ufl.edu/site/assets/files/3195/federalnoxiousweedlist.pdf"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "water-wisteria",
+    "name": "Water Wisteria",
+    "scientific": "Hygrophila difformis",
+    "aliases": [
+      "Wisteria",
+      "Synnema triflorum"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      120
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops or side shoots. Loose leaves left floating can also grow new plantlets.",
+    "care": "A large, lacy, fast plant that is excellent for soaking up ammonia and nitrate in a new tank. It can be rooted or left floating. Leaves are finely cut in bright light and broader in dim light.",
+    "problems": "Shop plants are often grown in air and shed those leaves within weeks before underwater growth takes over. Pale new leaves mean iron or trace elements are low. It is too big for small tanks unless trimmed hard.",
+    "priceUsd": [
+      6,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila difformis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-difformis"
+      },
+      {
+        "title": "Hygrophila difformis - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/Hygrophiladifformis(051BDT)/4485"
+      },
+      {
+        "title": "Water Wisteria - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/products/water-wisteria"
+      },
+      {
+        "title": "Hygrophila difformis - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/hygrophila-difformis"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hygrophila-corymbosa",
+    "name": "Giant Hygrophila",
+    "scientific": "Hygrophila corymbosa",
+    "aliases": [
+      "Temple plant",
+      "Giant hygro",
+      "Nomaphila stricta",
+      "Hygrophila stricta"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      25,
+      60
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      20,
+      29
+    ],
+    "ph": [
+      5.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut a tall stem in half and replant the top. The base branches and makes a bush.",
+    "care": "A big, sturdy background plant with broad leaves for tanks of about 100 litres and up. It takes ordinary water and moderate light but is hungry, so give root tabs or a rich substrate.",
+    "problems": "Pinholes in old leaves usually mean low potassium. Yellowing old leaves suggest low nitrate, and pale new ones low iron. Leaves grown in air fall off after planting. Large digging fish can pull it up before it roots.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila corymbosa - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-corymbosa"
+      },
+      {
+        "title": "Hygrophila corymbosa - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4490/4490"
+      },
+      {
+        "title": "Hygrophila corymbosa - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/hygrophila-corymbosa"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hygrophila-siamensis-53b",
+    "name": "Hygrophila Siamensis 53B",
+    "scientific": "Hygrophila corymbosa 'Siamensis 53B'",
+    "aliases": [
+      "Hygrophila siamensis",
+      "Siamensis 53B",
+      "Nomaphila siamensis"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      20,
+      29
+    ],
+    "ph": [
+      5.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops or any of the many side shoots.",
+    "care": "A narrower, bushier form of giant hygrophila that branches without much help. It manages without CO2 and suits medium tanks where the full species would be too tall.",
+    "problems": "Yellow leaves with green veins point to missing iron. Slow growth in a lightly stocked tank usually means it needs feeding.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila corymbosa 'Siamensis' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-corymbosa-siamensis"
+      },
+      {
+        "title": "Hygrophila corymbosa 'Siamensis 53B' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/hygrophila-corymbosa-siamensis-53b-053b"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hygrophila-compact",
+    "name": "Compact Hygrophila",
+    "scientific": "Hygrophila corymbosa 'Compact'",
+    "aliases": [
+      "Hygrophila Kompakt",
+      "Hygrophila Dwarf"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      130
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      8,
+      20
+    ],
+    "widthCm": [
+      10,
+      15
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      16
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Separate rooted side shoots, or cut and replant a top.",
+    "care": "A dwarf form with leaves stacked so tightly that it looks like a rosette. It fits the front or middle of the tank. Moderate to strong light keeps it short, and root feeding helps.",
+    "problems": "Stems stretch in poor light. Holes in old leaves suggest low potassium. Growth is slow enough for algae to settle on old leaves.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila corymbosa 'Kompakt' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-corymbosa-kompakt"
+      },
+      {
+        "title": "Hygrophila corymbosa 'Compact' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/hygrophila-corymbosa-compact"
+      },
+      {
+        "title": "Hygrophila 'Compact' article - Tropica",
+        "url": "https://tropica.com/en/articles/hygrophila-compact/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hygrophila-angustifolia",
+    "name": "Narrow Leaf Temple Plant",
+    "scientific": "Hygrophila corymbosa 'Angustifolia'",
+    "aliases": [
+      "Hygrophila angustifolia (trade name)",
+      "Willow hygro"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      140
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      20,
+      40
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      16
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops or side shoots. Repeated topping makes it bushier.",
+    "care": "Long ribbon-like leaves up to about 20 cm give a willow effect at the back of a large tank, especially in gentle current. It eats a lot, so match strong light with full fertilising.",
+    "problems": "Black specks that become holes suggest low potassium. Yellow old leaves mean low nitrate, and nearly white new leaves mean low iron.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila corymbosa 'Angustifolia' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-corymbosa-angustifolia"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "hygrophila-costata",
+    "name": "Glush Weed",
+    "scientific": "Hygrophila costata",
+    "aliases": [
+      "Gulf swampweed",
+      "Hygrophila guianensis",
+      "Lake hygrophila"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      140
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      25,
+      60
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops or side shoots.",
+    "care": "An American hygrophila with willow-shaped leaves for the back of the tank. Medium light keeps the lower stem leafy. CO2 is optional but speeds growth.",
+    "problems": "Sources differ on how hard the water can be, so watch new growth in very hard water. It has become a weed in Australia after release from aquariums.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila costata - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-costata"
+      },
+      {
+        "title": "Hygrophila costata - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4489/4489"
+      },
+      {
+        "title": "Hygrophila guianensis - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/hygrophila-guianensis"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "hygrophila-pinnatifida",
+    "name": "Fern Leaf Hygrophila",
+    "scientific": "Hygrophila pinnatifida",
+    "aliases": [
+      "Indian fern hygro"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "hardscape"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      150
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      10,
+      25
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Use the creeping side runners, which already carry roots. Tie or glue one to wood or rock. Plain cut tops take longer to settle.",
+    "care": "Jagged olive-brown leaves with a wine-red underside. It creeps and grips wood or stone, so it can be grown like an epiphyte. Pinch out upright shoots to keep it low, and give CO2 and liquid fertiliser for steady growth.",
+    "problems": "Pinholes in older leaves are the classic sign of low potassium, which this plant shows early. Growth nearly stops in dim, lean tanks.",
+    "priceUsd": [
+      8,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila pinnatifida - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-pinnatifida"
+      },
+      {
+        "title": "Hygrophila pinnatifida - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/hygrophila-pinnatifida-051a"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "hygrophila-araguaia",
+    "name": "Hygrophila Araguaia",
+    "scientific": "Hygrophila lancea 'Araguaia'",
+    "aliases": [
+      "Hygrophila sp. 'Araguaia'",
+      "Hygrophila lancea"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "high",
+    "par": [
+      80,
+      200
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      8,
+      20
+    ],
+    "widthCm": [
+      6,
+      15
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Cut rooted sections of the creeping stem and replant them.",
+    "care": "A low, creeping plant with narrow leaves that turn red-brown to purple in good light. It does best in soft water with CO2 and a nutrient-rich substrate. Keep taller plants from shading it.",
+    "problems": "In weak light it turns green, stretches and slows down.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Hygrophila lancea 'Araguaia' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hygrophila-lancea-araguaia"
+      },
+      {
+        "title": "Hygrophila lancea 'Araguaia' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4758/4758"
+      },
+      {
+        "title": "Hygrophila 'Araguaia' article - Tropica",
+        "url": "https://tropica.com/en/articles/hygrophila-araguaia/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "bacopa-caroliniana",
+    "name": "Lemon Bacopa",
+    "scientific": "Bacopa caroliniana",
+    "aliases": [
+      "Giant bacopa",
+      "Blue water hyssop",
+      "Bacopa amplexicaulis"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      30,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      3,
+      6
+    ],
+    "tempC": [
+      19,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops or side shoots. Runners from the base can also be separated.",
+    "care": "A stiff, upright plant with thick round leaves that smell of lemon when crushed. It lives in low light but looks far better in medium light, where tips turn bronze. No CO2 needed.",
+    "problems": "Lower leaves drop when light does not reach them. Goldfish tend to leave the leaves alone but can uproot fresh cuttings, so weigh them down until rooted.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Bacopa caroliniana - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/bacopa-caroliniana"
+      },
+      {
+        "title": "Bacopa caroliniana article - Tropica",
+        "url": "https://tropica.com/en/articles/bacopa-caroliniana/"
+      },
+      {
+        "title": "Bacopa caroliniana - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/bacopa-caroliniana"
+      },
+      {
+        "title": "Goldfish and Aquarium Plants",
+        "url": "https://about-goldfish.com/aquarium-plants.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "bacopa-monnieri",
+    "name": "Moneywort",
+    "scientific": "Bacopa monnieri",
+    "aliases": [
+      "Water hyssop",
+      "Brahmi",
+      "Bacopa monnieri 'Compact'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      30,
+      140
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      5.5,
+      8.5
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops, side shoots or the runners that form at the base.",
+    "care": "A very hardy plant with small, fleshy leaves on straight stems. It takes hard, alkaline and even faintly salty water, which makes it a good match for livebearers. The Compact form stays short in bright tanks.",
+    "problems": "Stem bases rot in dim corners. Without CO2 or strong light the Compact form grows taller and looser.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Bacopa monnieri - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/bacopa-monnieri"
+      },
+      {
+        "title": "Bacopa monnieri 'Compact' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/bacopa-monnieri-compact-044a"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "bacopa-australis",
+    "name": "Southern Bacopa",
+    "scientific": "Bacopa australis",
+    "aliases": [],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      140
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      18,
+      29
+    ],
+    "ph": [
+      5.5,
+      8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cuttings of the tops. They root and branch quickly.",
+    "care": "A soft, light green, bushy bacopa that creeps when light is strong and grows upright in medium light. It handles both cool and warm tanks and needs no special substrate.",
+    "problems": "Dense cushions rot from below because light cannot get in. Thin them before that happens.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Bacopa australis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/bacopa-australis"
+      },
+      {
+        "title": "Bacopa australis - Aquasabi",
+        "url": "https://www.aquasabi.com/Bacopa-australis"
+      },
+      {
+        "title": "Stem plants - Buce Plant",
+        "url": "https://buceplant.com/collections/stem-plants-available"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "bacopa-salzmannii",
+    "name": "Purple Bacopa",
+    "scientific": "Bacopa salzmannii",
+    "aliases": [
+      "Bacopa salzmannii 'Purple'",
+      "Bacopa sp. 'Araguaia'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "propagation": "Replant tops or side shoots, which appear freely with or without trimming.",
+    "care": "A smaller relative of lemon bacopa with a reddish midrib, or full purple tones in the Purple form. Medium to strong light brings out the colour. CO2 helps but is not essential.",
+    "problems": "Leaves stay plain green in low light or when trace elements are short.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Bacopa salzmannii - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/bacopa-salzmannii"
+      },
+      {
+        "title": "Bacopa salzmannii 'Purple' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/Bacopasalzmanni'Purple'(043B)/30171"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "cabomba-caroliniana",
+    "name": "Green Cabomba",
+    "scientific": "Cabomba caroliniana",
+    "aliases": [
+      "Carolina fanwort",
+      "Fanwort",
+      "Washington grass"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      160
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      5,
+      8
+    ],
+    "tempC": [
+      18,
+      27
+    ],
+    "ph": [
+      6,
+      7.4
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops about 15 cm long. The stumps are slow to branch.",
+    "care": "Feathery, quick-growing and good at pulling nutrients from the water. Light matters more than anything else, and it does best in soft to medium water that is not too warm.",
+    "problems": "Drops its needles and turns to mush in dim, very alkaline or overheated tanks. It cannot be sold or kept in the EU because it is on the invasive species list, and it is a serious weed in Australia.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Cabomba caroliniana - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cabomba-caroliniana-var-caroliniana"
+      },
+      {
+        "title": "Cabomba caroliniana - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/cabomba-caroliniana"
+      },
+      {
+        "title": "Fresh water plant PAR levels - Seneye",
+        "url": "https://answers.seneye.com/en/Aquarium_help/fresh_water_plant_PAR_levels"
+      },
+      {
+        "title": "List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cabomba-furcata",
+    "name": "Red Cabomba",
+    "scientific": "Cabomba furcata",
+    "aliases": [
+      "Cabomba piauhyensis",
+      "Purple cabomba"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "fast",
+    "difficulty": "advanced",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      4,
+      7
+    ],
+    "tempC": [
+      24,
+      29
+    ],
+    "ph": [
+      5,
+      6.8
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant tops. The base left behind usually sends up one new shoot from its highest node.",
+    "care": "A delicate red to purple cabomba for warm, soft, acidic water. It needs strong light, CO2 and a rich substrate, plus steady nitrate, phosphate and trace elements in the water.",
+    "problems": "Weak light or missing nutrients makes stems darken, stretch and fall apart. Fine leaves clog with debris, so avoid messy or digging fish.",
+    "priceUsd": [
+      8,
+      14
+    ],
+    "sources": [
+      {
+        "title": "Cabomba furcata - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cabomba-furcata"
+      },
+      {
+        "title": "Cabomba furcata - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/cabomba-furcata"
+      },
+      {
+        "title": "Cabomba furcata - Aquasabi",
+        "url": "https://www.aquasabi.de/Cabomba-furcata-piauhyensis_1"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "cabomba-aquatica",
+    "name": "Giant Cabomba",
+    "scientific": "Cabomba aquatica",
+    "aliases": [
+      "Yellow cabomba"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      170
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      6,
+      10
+    ],
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops in loose groups.",
+    "care": "The largest cabomba in the trade, with bright green fans up to about 9 cm across. It suits tall tanks with soft water and clean, gentle flow. CO2 is a real help.",
+    "problems": "Struggles in hard water and dim tanks, where stems go bare and break up. Sources disagree on difficulty, so treat it as fussier than green cabomba.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Cabomba aquatica - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cabomba-aquatica"
+      },
+      {
+        "title": "Cabomba aquatica - Tropica Aquarium Plants",
+        "url": "https://tropica.com/de/pflanzen/pflanzen/Cabombacaroliniana(015BDT)/4431"
+      },
+      {
+        "title": "Cabomba aquatica - Buce Plant",
+        "url": "https://buceplant.com/products/cabomba-aquatica"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "hornwort",
+    "name": "Hornwort",
+    "scientific": "Ceratophyllum demersum",
+    "aliases": [
+      "Coontail",
+      "Rigid hornwort"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      150
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      100
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      10,
+      28
+    ],
+    "ph": [
+      6,
+      8.5
+    ],
+    "gh": [
+      5,
+      22
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "propagation": "Snap or cut a stem anywhere. Every piece grows on.",
+    "care": "A rootless plant that lives off nutrients in the water, so float it or weigh it down instead of planting it. It is one of the best plants for new tanks, fry, goldfish and algae control, in cool or tropical water.",
+    "problems": "Sheds needles after a move or a sudden change, then recovers. It shades everything below if left to spread. Loose needles can clog filter intakes.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Ceratophyllum demersum - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ceratophyllum-demersum"
+      },
+      {
+        "title": "Ceratophyllum demersum - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/ceratophyllum-demersum"
+      },
+      {
+        "title": "Allelopathic activity of Ceratophyllum demersum L. and Najas marina ssp. intermedia",
+        "url": "https://kops.uni-konstanz.de/entities/publication/c250a0fe-7ef7-4f23-a0dc-268ea9fe9f95"
+      },
+      {
+        "title": "Ceratophyllum demersum - phosphorus interactions in nutrient enriched aquaria - Hydrobiologia",
+        "url": "https://link.springer.com/article/10.1023/A%3A1025461604808"
+      },
+      {
+        "title": "Consumption of submerged aquatic macrophytes by rudd in New Zealand - Hydrobiologia",
+        "url": "https://link.springer.com/article/10.1023/A:1015689432289"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "limnophila-sessiliflora",
+    "name": "Ambulia",
+    "scientific": "Limnophila sessiliflora",
+    "aliases": [
+      "Asian marshweed",
+      "Dwarf ambulia"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      4,
+      7
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops. Stumps and runners send up new stems.",
+    "care": "Looks like cabomba but copes with much less light, which makes it the better choice for ordinary tanks. It grows fast without CO2 and strips nutrients from the water. Tips can redden in strong light.",
+    "problems": "Turns leggy in poor light and needs frequent trimming. It is a federal noxious weed in the United States and prohibited in Florida, so check local law before buying.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Limnophila sessiliflora - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/limnophila-sessiliflora"
+      },
+      {
+        "title": "Limnophila sessiliflora - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4472/4472"
+      },
+      {
+        "title": "Limnophila sessiliflora - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/limnophila-sessiliflora"
+      },
+      {
+        "title": "Limnophila sessiliflora - UF/IFAS Plant Directory",
+        "url": "https://plant-directory.ifas.ufl.edu/plant-directory/limnophila-sessiliflora/"
+      },
+      {
+        "title": "Federal Noxious Weed List (UF/IFAS copy)",
+        "url": "https://plant-directory.ifas.ufl.edu/site/assets/files/3195/federalnoxiousweedlist.pdf"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "limnophila-aromatica",
+    "name": "Rice Paddy Herb",
+    "scientific": "Limnophila aromatica",
+    "aliases": [
+      "Ngo om",
+      "Limnophila aromaticoides"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      80,
+      200
+    ],
+    "co2": "required",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      5,
+      9
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "propagation": "Cut at a node and replant the top. It tolerates dense planting and many trims before the group needs renewing.",
+    "care": "An upright plant with scented leaves, green to purple depending on form and light. Give it strong light, CO2 and a rich substrate. Lower nitrate with ample iron deepens the colour.",
+    "problems": "Weak light gives green, thin stems. Many plants sold under this name are Limnophila hippuridoides, which has more leaves in each ring.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Limnophila aromatica - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/limnophila-aromatica"
+      },
+      {
+        "title": "How to grow Limnophila aromatica - The 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-limnophila-aromatica"
+      },
+      {
+        "title": "Limnophila aromatica - Aquasabi",
+        "url": "https://www.aquasabi.de/Limnophila-aromatica_1"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "limnophila-hippuridoides",
+    "name": "Purple Limnophila",
+    "scientific": "Limnophila hippuridoides",
+    "aliases": [
+      "Limnophila hippuroides",
+      "Limnophila aromatica (wrong trade name)"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      80,
+      200
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      6,
+      10
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "propagation": "Replant tops with room between them so they do not shade each other. Topped stems branch well.",
+    "care": "Rings of six to eight leaves turn deep purple-red in strong light. It roots heavily, so a nutrient-rich substrate pays off, along with CO2 and iron.",
+    "problems": "Reverts to green in medium light. Low trace elements dull the colour first and then slow growth.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Limnophila hippuridoides - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/limnophila-hippuridoides"
+      },
+      {
+        "title": "Limnophila hippuridoides - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4474/4474"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "limnophila-aquatica",
+    "name": "Giant Ambulia",
+    "scientific": "Limnophila aquatica",
+    "aliases": [],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      170
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      25,
+      60
+    ],
+    "widthCm": [
+      10,
+      14
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops or separate runners.",
+    "care": "A big, feathery background plant whose rings can pass 10 cm across, so it belongs in larger tanks. CO2 and a rich substrate turn it into a fast, dense wall of light green.",
+    "problems": "Lower leaves drop when stems crowd each other. Fine leaves collect debris in dirty water.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Limnophila aquatica - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/limnophila-aquatica"
+      },
+      {
+        "title": "Limnophila aquatica - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4471/4471"
+      },
+      {
+        "title": "Limnophila aquatica - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/limnophila-aquatica"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "pogostemon-stellatus",
+    "name": "Water Star",
+    "scientific": "Pogostemon stellatus",
+    "aliases": [
+      "Eusteralis stellata",
+      "Pogostemon stellata",
+      "Dysophylla stellata"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "medium",
+    "difficulty": "advanced",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      6,
+      14
+    ],
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      3,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "propagation": "Replant strong tops or side shoots. Replace old stems rather than cutting them again and again.",
+    "care": "Star-shaped rings in purple, orange and green on tall stems. It needs strong light, steady CO2 and stable nutrients. Stability matters more than hitting an exact nitrate or phosphate figure.",
+    "problems": "Growth can stop without warning after a change in conditions, leaving a crippled tip and side shoots. Yellow or white leaves mean low iron or trace elements.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Pogostemon stellatus - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/pogostemon-stellatus"
+      },
+      {
+        "title": "Pogostemon stellatus - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/pogostemon-stellatus"
+      },
+      {
+        "title": "What is a good level of GH in a planted aquarium? - The 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/ph-kh-gh-tds/gh-explained"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "pogostemon-octopus",
+    "name": "Pogostemon Octopus",
+    "scientific": "Pogostemon stellatus 'Octopus'",
+    "aliases": [
+      "Octopus plant",
+      "PSO"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      25,
+      60
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      21,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      3,
+      16
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops. Trimmed stems send up several new shoots.",
+    "care": "The easy member of its group. Long, narrow, wavy leaves trail like tentacles, and it grows in low to medium light without CO2 as long as it is fed. Best at the back of a medium or large tank.",
+    "problems": "Shop plants raised in air have wider leaves that drop off after planting. It quickly reaches the surface and shades its neighbours.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Pogostemon Stellatus 'Octopus' - Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/products/pogostemon-stellatus-octopus"
+      },
+      {
+        "title": "Pogostemon Stellatus Octopus tips - Aquarium Co-Op Forum",
+        "url": "https://forum.aquariumcoop.com/topic/9545-pogostemon-stellatus-octopus-tipstricks/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "pogostemon-erectus",
+    "name": "Pogostemon Erectus",
+    "scientific": "Pogostemon deccanensis",
+    "aliases": [
+      "Rotala verticillaris (wrong trade name)"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      70,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops. Each trimmed stem splits into many, so the bush thickens fast.",
+    "care": "Forms neat, light green spires like tiny conifers. Strong light and CO2 keep it dense, and a rich substrate with light water dosing works even in moderately hard water.",
+    "problems": "Heavy liquid dosing in hard water can stunt the tips. Old groups pack so tightly that the inside dies, so thin them.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Pogostemon deccanensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/pogostemon-deccanensis"
+      },
+      {
+        "title": "Pogostemon deccanensis - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4497/4497"
+      },
+      {
+        "title": "How to grow Rotala macrandra and its varietals - The 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-rotala-macrandra"
+      },
+      {
+        "title": "Pogostemon Erectus - Buce Plant",
+        "url": "https://buceplant.com/products/pogostemon-erectus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "myriophyllum-mattogrossense",
+    "name": "Green Milfoil",
+    "scientific": "Myriophyllum mattogrossense",
+    "aliases": [
+      "Matogrosso milfoil",
+      "Myriophyllum mattogrossense 'Green'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      150
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      20,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Take cuttings from the many side shoots or replant tops.",
+    "care": "Feathery bright green leaves on reddish stems. It is the easiest milfoil for tropical tanks and does fine without CO2 in medium light, though CO2 makes the plumes larger.",
+    "problems": "White tips mean it needs iron and trace elements. Fine leaves trap dirt, so keep the water clear. It needs very frequent trimming.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Myriophyllum mattogrossense - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/myriophyllum-mattogrossense"
+      },
+      {
+        "title": "Myriophyllum mattogrossense - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4454/4454"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "myriophyllum-tuberculatum",
+    "name": "Red Milfoil",
+    "scientific": "Myriophyllum tuberculatum",
+    "aliases": [
+      "Red foxtail",
+      "Red myrio"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      100,
+      220
+    ],
+    "co2": "required",
+    "growth": "fast",
+    "difficulty": "advanced",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      5,
+      10
+    ],
+    "tempC": [
+      20,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      8
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant the strong tops and throw away old bases, which are slow to resprout.",
+    "care": "Rust-red plumes up to 10 cm wide for high-light, soft-water tanks with CO2. It uses more iron and trace elements than most stem plants, so dose them often.",
+    "problems": "Dark, shrunken stems or dying tips mean trace elements or macronutrients have run out. Hard water and dim light rule it out. Easier brownish milfoils are often sold under this name.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Myriophyllum tuberculatum - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/myriophyllum-tuberculatum"
+      },
+      {
+        "title": "Myriophyllum tuberculatum - Aquasabi",
+        "url": "https://www.aquasabi.com/Myriophyllum-tuberculatum"
+      },
+      {
+        "title": "Myriophyllum tuberculatum - Aqua Flora Canada",
+        "url": "https://aquafloracanada.ca/products/myriophyllum-tuberculatum-red"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "parrots-feather",
+    "name": "Parrot's Feather",
+    "scientific": "Myriophyllum aquaticum",
+    "aliases": [
+      "Brazilian milfoil",
+      "Myriophyllum brasiliense",
+      "Diamond milfoil"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      80
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      15,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.8
+    ],
+    "gh": [
+      3,
+      16
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Any cut stem roots. Replant tops or let them float.",
+    "care": "A vigorous feathery plant that climbs out of the water in open tanks and ponds. It accepts cool or tropical water. Good light keeps submerged stems compact.",
+    "problems": "One of the worst escaped aquarium plants. It is on the EU invasive species list and banned from sale in several US states, so check the law first and never let it reach outdoor water.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Myriophyllum aquaticum - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/myriophyllum-aquaticum-normalform"
+      },
+      {
+        "title": "Myriophyllum aquaticum - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/myriophyllum-aquaticum"
+      },
+      {
+        "title": "List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      },
+      {
+        "title": "Myriophyllum aquaticum - UF/IFAS Plant Directory",
+        "url": "https://plant-directory.ifas.ufl.edu/plant-directory/myriophyllum-aquaticum"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "myriophyllum-guyana",
+    "name": "Guyana Milfoil",
+    "scientific": "Myriophyllum sp. 'Guyana'",
+    "aliases": [
+      "Dwarf milfoil",
+      "Myriophyllum Guinea"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      5,
+      20
+    ],
+    "widthCm": [
+      2,
+      3
+    ],
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops or middle sections of stem.",
+    "care": "A miniature, light green milfoil for nano tanks. It gets by in medium light and becomes dense and bushy in strong light. It is known to do well in soft water over aquarium soil.",
+    "problems": "There is little reported experience in hard water, so treat it as a soft-water plant. Its tight growth collects debris.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Myriophyllum sp. 'Guyana' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/myriophyllum-sp-guyana"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "ammannia-gracilis",
+    "name": "Large Ammannia",
+    "scientific": "Ammannia gracilis",
+    "aliases": [
+      "Pink ammannia",
+      "Red ammannia",
+      "African hygro"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      80,
+      200
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      12,
+      18
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Cut and replant tops, or take side shoots once they are 8 cm or longer.",
+    "care": "A tall, broad plant with cognac to pink leaves for tanks of about 80 litres and up. It copes with varied water but only colours well with strong light, CO2 and good iron. Lower nitrate gives more red.",
+    "problems": "Fading leaves suggest low iron. Tips can stunt when CO2 or feeding swings, especially in hard water.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Ammannia gracilis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ammannia-gracilis"
+      },
+      {
+        "title": "Ammannia gracilis - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/ammania-gracilis"
+      },
+      {
+        "title": "How to grow softwater plants - The 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/ph-kh-gh-tds/how-to-manage-softwater-plants"
+      },
+      {
+        "title": "Stem plants - Buce Plant",
+        "url": "https://buceplant.com/collections/stem-plants?page=2"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ammannia-crassicaulis",
+    "name": "Nesaea Crassicaulis",
+    "scientific": "Ammannia crassicaulis",
+    "aliases": [],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      200
+    ],
+    "co2": "required",
+    "growth": "medium",
+    "difficulty": "advanced",
+    "heightCm": [
+      25,
+      50
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      10
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant tops with a generous gap between stems.",
+    "care": "A stately yellow-green to pale red plant for bigger, softer-water tanks. Strong light has to reach the lower leaves, so plant it loosely. CO2 and steady feeding are expected.",
+    "problems": "Lower leaves die in shade. Many plants sold as this species are really Ammannia gracilis.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Ammannia crassicaulis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ammannia-crassicaulis"
+      },
+      {
+        "title": "Ammannia crassicaulis - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/ammannia-crassicaulis"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "ammannia-pedicellata",
+    "name": "Golden Ammannia",
+    "scientific": "Ammannia pedicellata",
+    "aliases": [
+      "Golden Nesaea",
+      "Nesaea pedicellata",
+      "Ammannia pedicellata 'Golden'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      80,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "advanced",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      8,
+      15
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Replant tops or side shoots. New cuttings start slowly, so be patient and keep feeding.",
+    "care": "Yellow-gold leaves on orange to red stems. It wants rather soft water, regular nitrate and trace elements, and looks fuller with CO2.",
+    "problems": "It recovers very slowly once starved of nitrate. Some growers link high potassium doses to deformed growth, though that is not proven.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Ammannia pedicellata - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/ammannia-pedicellata"
+      },
+      {
+        "title": "Ammannia pedicellata 'Golden' - Aquasabi",
+        "url": "https://www.aquasabi.de/Ammannia-pedicellata-Golden_1"
+      },
+      {
+        "title": "How to grow softwater plants - The 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/ph-kh-gh-tds/how-to-manage-softwater-plants"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "alternanthera-reineckii-pink",
+    "name": "Alternanthera Reineckii Pink",
+    "scientific": "Alternanthera reineckii 'Pink'",
+    "aliases": [
+      "Alternanthera reineckii 'Rosaefolia'",
+      "Telanthera rosaefolia",
+      "Scarlet temple",
+      "AR Pink"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      170
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      40
+    ],
+    "widthCm": [
+      10,
+      15
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Cut and replant tops. The stump branches and thickens the group.",
+    "care": "The most widely grown true red plant, with olive to red leaves and pink to purple undersides. It tolerates lower light, but medium to strong light with CO2 is what makes it shine. Unlike many red plants it likes plenty of nitrate and phosphate.",
+    "problems": "Drops lower leaves in weak light. Leaves grow slowly enough for algae to settle on them, so keep the tank stable. Cooler water slows it down.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Alternanthera reineckii 'Rosaefolia' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/alternanthera-reineckii-rosaefolia"
+      },
+      {
+        "title": "Alternanthera reineckii 'Pink' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/alternanthera-reineckii-pink-023"
+      },
+      {
+        "title": "Alternanthera reineckii - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/alternanthera-reineckii"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "alternanthera-reineckii-mini",
+    "name": "Alternanthera Reineckii Mini",
+    "scientific": "Alternanthera reineckii 'Mini'",
+    "aliases": [
+      "AR Mini",
+      "Alternanthera reineckii 'Rosaefolia Minor'"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      70,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      5,
+      15
+    ],
+    "widthCm": [
+      5,
+      10
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Divide the bush or replant side shoots. A healthy patch takes about six weeks to double.",
+    "care": "A dwarf red plant that forms a low bush at the front or middle of the tank. Plant small pieces a few centimetres apart in fine, nutrient-rich substrate. Good light and CO2 keep it dense and deep red.",
+    "problems": "Prone to algae on older leaves because it is slow. In weak light it stretches and turns brown. Aerial roots along the stem are normal.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Alternanthera reineckii 'Mini' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/alternanthera-reineckii-mini"
+      },
+      {
+        "title": "Alternanthera reineckii 'Mini' - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4439/4439"
+      },
+      {
+        "title": "Alternanthera Reineckii 'Mini' - Buce Plant",
+        "url": "https://buceplant.com/products/alternanthera-reineckii-mini"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "egeria-densa",
+    "name": "Anacharis",
+    "scientific": "Egeria densa",
+    "aliases": [
+      "Elodea densa",
+      "Brazilian waterweed",
+      "Large-flowered waterweed"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      150
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      100
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      14,
+      25
+    ],
+    "ph": [
+      6.5,
+      8.5
+    ],
+    "gh": [
+      4,
+      20
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Break or cut a stem and plant it, weigh it down or let it float. Floating stems branch the most.",
+    "care": "A classic starter plant for cool to mild tanks and a strong competitor against algae. It likes harder water and needs no CO2 or special substrate, taking most of its food from the water.",
+    "problems": "Long spells above about 26 C weaken it, so use Egeria najas in warm tanks. Goldfish may eat it, though it often outgrows them. It is sensitive to liquid carbon products and invasive in many countries, so check local rules.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Egeria densa - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/egeria-densa"
+      },
+      {
+        "title": "Egeria densa - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/egeria-densa"
+      },
+      {
+        "title": "Egeria densa - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/egeria-densa"
+      },
+      {
+        "title": "The ecology of Egeria densa Planchon: a wetland ecosystem engineer? - Revista Chilena de Historia Natural",
+        "url": "https://doi.org/10.4067/S0716-078X2009000200010"
+      },
+      {
+        "title": "Flourish Excel - Seachem",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "egeria-najas",
+    "name": "Narrow Leaf Anacharis",
+    "scientific": "Egeria najas",
+    "aliases": [
+      "Narrow-leaf anacharis",
+      "Naiad waterweed"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      140
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      18,
+      29
+    ],
+    "ph": [
+      5.5,
+      8.5
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant or float cut tops and side shoots. They root quickly.",
+    "care": "The better waterweed for tropical tanks because it takes more warmth than Egeria densa. It lives without CO2, grows very fast and uses up spare nutrients. A lab study found it needs little light to keep growing.",
+    "problems": "Untidy and quick to take over, so trim it often. Like its relatives it should never go into outdoor water. Its leaves have clearly visible teeth, which helps tell it from Egeria densa.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Egeria najas - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/egeria-najas"
+      },
+      {
+        "title": "Egeria najas - Aquasabi",
+        "url": "https://www.aquasabi.com/Egeria-najas"
+      },
+      {
+        "title": "Effects of light on the growth and photosynthesis of Egeria najas Planchon",
+        "url": "https://www.scielo.br/j/babt/a/fm3qwf7LcxswVn44PrRcJ6p/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "elodea-canadensis",
+    "name": "Canadian Waterweed",
+    "scientific": "Elodea canadensis",
+    "aliases": [
+      "American waterweed",
+      "Canadian pondweed",
+      "Oxygen weed"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "low",
+    "par": [
+      25,
+      150
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      100
+    ],
+    "widthCm": [
+      2,
+      3
+    ],
+    "tempC": [
+      8,
+      24
+    ],
+    "ph": [
+      6.5,
+      8.5
+    ],
+    "gh": [
+      4,
+      20
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Any fragment with a few leaf rings grows into a new plant.",
+    "care": "A cold-water plant for unheated tanks and ponds. It is easy and fast in cool, reasonably hard water and pairs well with white cloud minnows and other cool-water fish.",
+    "problems": "A poor choice for heated tropical tanks. Goldfish eat it readily. Its close relative Elodea nuttallii is on the EU invasive species list and is often sold under this name, so check what you are buying.",
+    "priceUsd": [
+      4,
+      9
+    ],
+    "sources": [
+      {
+        "title": "Elodea canadensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/elodea-canadensis"
+      },
+      {
+        "title": "Ecological Risk Screening Summary: Elodea - US Fish and Wildlife Service",
+        "url": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Elodea.pdf"
+      },
+      {
+        "title": "Goldfish and Aquarium Plants",
+        "url": "https://about-goldfish.com/aquarium-plants.html"
+      },
+      {
+        "title": "List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "lagarosiphon-major",
+    "name": "Curly Waterweed",
+    "scientific": "Lagarosiphon major",
+    "aliases": [
+      "African elodea",
+      "Elodea crispa",
+      "African waterweed"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      160
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      100
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      10,
+      23
+    ],
+    "ph": [
+      6.5,
+      8.5
+    ],
+    "gh": [
+      3,
+      16
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Plant or float any cut piece.",
+    "care": "A southern African waterweed with stiff leaves that curl back along the stem. It belongs in unheated tanks and is only worth growing where it is legal.",
+    "problems": "Decays within weeks in warm tanks. It is banned from sale and keeping in the EU, and is a federal noxious weed in the United States. Choose Egeria najas or hornwort instead if either applies to you.",
+    "priceUsd": [
+      4,
+      9
+    ],
+    "sources": [
+      {
+        "title": "Lagarosiphon major - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/lagarosiphon-major"
+      },
+      {
+        "title": "List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      },
+      {
+        "title": "Federal Noxious Weed List (UF/IFAS copy)",
+        "url": "https://plant-directory.ifas.ufl.edu/site/assets/files/3195/federalnoxiousweedlist.pdf"
+      },
+      {
+        "title": "Lagarosiphon major - Global Invasive Species Database",
+        "url": "https://www.iucngisd.org/gisd/species.php?sc=403"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "heteranthera-zosterifolia",
+    "name": "Stargrass",
+    "scientific": "Heteranthera zosterifolia",
+    "aliases": [
+      "Water stargrass"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      50
+    ],
+    "widthCm": [
+      6,
+      12
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      3,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant tops or side shoots. It roots from almost every node.",
+    "care": "Bright green, star-like tips on a bushy plant that can be cut to any height. Medium light is enough, while strong light and CO2 make it very lush. It accepts soft or hard water.",
+    "problems": "It shows shortages early. Clear, wilting leaves suggest low nitrate and a darker green suggests low phosphate. Without trimming it shades its own base.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Heteranthera zosterifolia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/heteranthera-zosterifolia"
+      },
+      {
+        "title": "Heteranthera zosterifolia - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4544/4544"
+      },
+      {
+        "title": "Heteranthera zosterifolia - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/heteranthera-zosterifolia"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "guppy-grass",
+    "name": "Guppy Grass",
+    "scientific": "Najas guadalupensis",
+    "aliases": [
+      "Southern naiad",
+      "Najas grass"
+    ],
+    "form": "stem",
+    "placement": [
+      "background",
+      "floating"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      60
+    ],
+    "widthCm": [
+      2,
+      5
+    ],
+    "tempC": [
+      20,
+      29
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      2,
+      20
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Pull off a piece and let it drift or weigh it down. Every fragment grows.",
+    "care": "A tangled, very fast plant that suits fry, shrimp and livebearers. It needs no CO2, root feeding or strong light, and can be left floating as a thick refuge.",
+    "problems": "The stems are brittle and loose bits turn up everywhere, so avoid it in tidy planted layouts. It clogs filter intakes if left to spread.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Najas guadalupensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/najas-guadalupensis"
+      },
+      {
+        "title": "Najas guadalupensis - UF/IFAS Plant Directory",
+        "url": "https://plant-directory.ifas.ufl.edu/plant-directory/najas-guadalupensis/"
+      },
+      {
+        "title": "Najas guadalupensis - Aquasabi",
+        "url": "https://www.aquasabi.de/Najas-guadalupensis-1-2-GROW_1"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "didiplis-diandra",
+    "name": "Water Hedge",
+    "scientific": "Didiplis diandra",
+    "aliases": [
+      "Peplis diandra",
+      "Blood stargrass",
+      "Water purslane (US)"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      70,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      21,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut tops and side shoots and plant them in a tight clump.",
+    "care": "A fine, bushy plant with short crossed leaves that turn orange to red at the tips in strong light. It needs regular iron and trace elements, stable water and enough light at the base. CO2 speeds it up a lot.",
+    "problems": "Bases rot when light is short. Pale growth is a clear sign of low iron. Stems are delicate and float up easily after planting.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Didiplis diandra - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/didiplis-diandra"
+      },
+      {
+        "title": "Didiplis diandra - Aquasabi",
+        "url": "https://www.aquasabi.com/Didiplis-diandra"
+      },
+      {
+        "title": "Didiplis diandra - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/didiplis-diandra"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "proserpinaca-palustris",
+    "name": "Mermaid Weed",
+    "scientific": "Proserpinaca palustris",
+    "aliases": [
+      "Proserpinaca palustris 'Cuba'",
+      "Marsh mermaid weed"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      70,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "slow",
+    "difficulty": "moderate",
+    "heightCm": [
+      10,
+      40
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      20,
+      27
+    ],
+    "ph": [
+      5.5,
+      7.4
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "bronze",
+    "propagation": "Replant the cut top. The old base makes a few new shoots that can be moved later.",
+    "care": "Saw-edged leaves turn coppery orange in good light. It grows slowly and branches little, so buy enough stems for a full group. Lower nitrate with good phosphate and iron gives the best colour.",
+    "problems": "New plants need time to swap their green air-grown leaves for underwater ones. High nitrate or weak light keeps it green.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Proserpinaca palustris - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/proserpinaca-palustris"
+      },
+      {
+        "title": "Proserpinaca palustris 'Cuba' - Aquasabi",
+        "url": "https://aquasabi.com/proserpinaca-palustris-cuba-in-vitro-xl"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mayaca-fluviatilis",
+    "name": "Stream Bogmoss",
+    "scientific": "Mayaca fluviatilis",
+    "aliases": [
+      "Bog moss",
+      "Green mayaca"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      170
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      50
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5,
+      7
+    ],
+    "gh": [
+      1,
+      7
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops in bunches.",
+    "care": "Soft, mossy, light green stems from blackwater streams. It wants soft, acidic water, CO2 and regular iron, and grows fast enough to need frequent trimming when happy.",
+    "problems": "Tips turn almost white when iron runs low, often before other plants show it. The soft leaves hold debris and are easily damaged.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Mayaca fluviatilis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/mayaca-fluviatilis"
+      },
+      {
+        "title": "Mayaca fluviatilis - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/mayaca-fluviatilis"
+      },
+      {
+        "title": "Mayaca fluviatilis - Aquasabi",
+        "url": "https://www.aquasabi.de/Mayaca-fluviatilis_1"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "micranthemum-umbrosum",
+    "name": "Giant Baby Tears",
+    "scientific": "Micranthemum umbrosum",
+    "aliases": [
+      "Baby tears",
+      "Shade mudflower"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "high",
+    "par": [
+      70,
+      180
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      8,
+      20
+    ],
+    "widthCm": [
+      2,
+      4
+    ],
+    "tempC": [
+      20,
+      26
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut any stem and replant it. Rooted mats can be divided.",
+    "care": "Small round leaves on soft stems that make a bright green cushion, or creep forward in very strong light. It needs good light and grows much better with CO2. It prefers water that is not too warm.",
+    "problems": "In weak light the lower leaves drop, the stems turn brittle and pieces float away. It sometimes sulks for a while after planting.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Micranthemum umbrosum - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/micranthemum-umbrosum"
+      },
+      {
+        "title": "Micranthemum umbrosum - Tropica Aquarium Plants",
+        "url": "https://tropica.com/products/micranthemum-umbrosum"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "creeping-jenny",
+    "name": "Creeping Jenny",
+    "scientific": "Lysimachia nummularia",
+    "aliases": [
+      "Moneywort (European)",
+      "Golden creeping Jenny",
+      "Lysimachia nummularia 'Aurea'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      140
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      15,
+      25
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      3,
+      20
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant cut tops. It makes few side shoots under water, so plant several stems together.",
+    "care": "A European marsh and garden plant with coin-shaped leaves, green or gold in the Aurea form. It suits unheated and mildly heated tanks and takes hard water well.",
+    "problems": "Fades and thins out in warm tropical tanks. Growth stops when nitrate is close to zero.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Lysimachia nummularia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/lysimachia-nummularia"
+      },
+      {
+        "title": "Lysimachia nummularia 'Aurea' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/lysimachia-nummularia-aurea"
+      },
+      {
+        "title": "Lysimachia nummularia - Aquasabi",
+        "url": "https://www.aquasabi.com/Lysimachia-nummularia"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "lobelia-cardinalis",
+    "name": "Cardinal Plant",
+    "scientific": "Lobelia cardinalis",
+    "aliases": [
+      "Cardinal flower",
+      "Scarlet lobelia"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      30,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      5,
+      10
+    ],
+    "tempC": [
+      20,
+      27
+    ],
+    "ph": [
+      6,
+      7.6
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut off the top with a few leaf joints and replant it. Side shoots follow on the base.",
+    "care": "A neat, slow plant with round light green leaves, famous for the stepped rows in Dutch-style tanks. It copes with low light and no CO2, but moderate light keeps it short and full.",
+    "problems": "Leaves with purple undersides are air-grown and will be replaced by green ones. White roots along the stem are normal and can be hidden by trimming.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Lobelia cardinalis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/lobelia-cardinalis"
+      },
+      {
+        "title": "Lobelia cardinalis - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4494/4494"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "senegal-tea-plant",
+    "name": "Senegal Tea Plant",
+    "scientific": "Gymnocoronis spilanthoides",
+    "aliases": [
+      "Spadeleaf plant"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      180
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      80
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      16,
+      28
+    ],
+    "ph": [
+      5.5,
+      8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut stems, side shoots and even loose leaves will root.",
+    "care": "A large, coarse marsh plant that shoots for the surface and grows on above it. Hardness and pH matter little but light is important. Plain sand is enough, since rich substrate makes it unmanageable.",
+    "problems": "Lower leaves rot in poor light. It is on the EU invasive species list and is a serious waterway weed in Australia and New Zealand, so choose giant hygrophila instead where it is restricted.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Gymnocoronis spilanthoides - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/gymnocoronis-spilanthoides"
+      },
+      {
+        "title": "List of invasive alien species of Union concern",
+        "url": "https://en.wikipedia.org/wiki/List_of_invasive_alien_species_of_Union_concern"
+      },
+      {
+        "title": "Ecological Risk Screening Summary: Senegal Tea Plant - US Fish and Wildlife Service",
+        "url": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Senegal-Tea-Plant.pdf"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "japanese-cress",
+    "name": "Japanese Cress",
+    "scientific": "Cardamine lyrata",
+    "aliases": [
+      "Chinese ivy"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      140
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      4,
+      8
+    ],
+    "tempC": [
+      15,
+      25
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      4,
+      18
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut a length of stem with roots at the joints and replant it.",
+    "care": "Thin, winding stems with small ivy-like leaves that weave through wood and other plants. It is at its best in cool to mild water, around 18 to 23 C, where the leaves grow larger.",
+    "problems": "Above about 25 C leaves shrink and stems turn leggy, and it should never be kept above 28 C. Dim light has the same effect.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Cardamine lyrata - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/cardamine-lyrata"
+      },
+      {
+        "title": "Cardamine lyrata - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4441/4441"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tonina-fluviatilis",
+    "name": "Tonina",
+    "scientific": "Tonina fluviatilis",
+    "aliases": [],
+    "form": "stem",
+    "placement": [
+      "midground"
+    ],
+    "light": "high",
+    "par": [
+      100,
+      220
+    ],
+    "co2": "required",
+    "growth": "slow",
+    "difficulty": "advanced",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      3,
+      5
+    ],
+    "tempC": [
+      23,
+      28
+    ],
+    "ph": [
+      4.5,
+      6.5
+    ],
+    "gh": [
+      0,
+      5
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant short tops of about 5 cm. Longer cuttings grow untidy roots along the bare stem.",
+    "care": "Curled, bright green leaves on upright stems from blackwater streams. It needs very soft water, an active acidic soil, strong light and CO2. Iron matters more than heavy feeding.",
+    "problems": "Melts or stops growing in hard or alkaline water. Fast neighbours will bury it. Not a plant for a first tank.",
+    "priceUsd": [
+      9,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Tonina fluviatilis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/tonina-fluviatilis"
+      },
+      {
+        "title": "Tonina fluviatilis - Aquasabi",
+        "url": "https://www.aquasabi.com/Tonina-fluviatilis"
+      },
+      {
+        "title": "How to grow softwater plants - The 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/ph-kh-gh-tds/how-to-manage-softwater-plants"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "brazilian-pennywort",
+    "name": "Brazilian Pennywort",
+    "scientific": "Hydrocotyle leucocephala",
+    "aliases": [],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background",
+      "floating"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      130
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      50
+    ],
+    "widthCm": [
+      5,
+      10
+    ],
+    "tempC": [
+      20,
+      29
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      18
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut the vine between any two joints and replant or float the pieces.",
+    "care": "A trailing vine with round leaves that can be planted, wound around wood or left floating. It takes low light, hard or soft water and high temperatures, so it works in discus tanks.",
+    "problems": "Yellow leaf edges usually mean low iron. Floating growth quickly shades the tank, so pull some out each week.",
+    "priceUsd": [
+      5,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Hydrocotyle leucocephala - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hydrocotyle-leucocephala"
+      },
+      {
+        "title": "Hydrocotyle leucocephala - Aquasabi",
+        "url": "https://www.aquasabi.de/Hydrocotyle-leucocephala_1"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mexican-oak-leaf",
+    "name": "Mexican Oak Leaf",
+    "scientific": "Shinnersia rivularis",
+    "aliases": [
+      "Trichocoronis rivularis",
+      "Shinnersia rivularis 'Weiss-Gruen'"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      160
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      8,
+      12
+    ],
+    "tempC": [
+      19,
+      28
+    ],
+    "ph": [
+      6,
+      8
+    ],
+    "gh": [
+      3,
+      20
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 5,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant any cut top. Stems break and root easily.",
+    "care": "Lobed, oak-shaped leaves on very fast stems that reach the surface in weeks. Hardness and substrate hardly matter, but it needs plenty of light and frequent trimming.",
+    "problems": "Thin, bare stems mean too little light. The white-veined form carries a plant virus that can pass to other plants when grown out of water.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Shinnersia rivularis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/shinnersia-rivularis"
+      },
+      {
+        "title": "Shinnersia rivularis - Aqua-Fish.net",
+        "url": "https://en.aqua-fish.net/plants/shinnersia-rivularis"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "water-violet",
+    "name": "Water Violet",
+    "scientific": "Hottonia palustris",
+    "aliases": [
+      "Featherfoil",
+      "Hottonia inflata (wrong trade name)"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      60,
+      160
+    ],
+    "co2": "helpful",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      3,
+      6
+    ],
+    "tempC": [
+      15,
+      25
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Pinch out tops and replant them. The base then branches into a bush.",
+    "care": "Feathery, pale green leaves with a snowflake look. A European native that prefers cool water and steady light, with some nitrate and phosphate always present.",
+    "problems": "Declines above about 26 C and slowly dies in shade. It is protected in parts of Europe, so buy nursery stock and never collect it.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Hottonia palustris - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/hottonia-palustris"
+      },
+      {
+        "title": "Hottonia palustris - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4443/4443"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "murdannia-keisak",
+    "name": "Asian Dayflower",
+    "scientific": "Murdannia keisak",
+    "aliases": [
+      "Marsh dewflower",
+      "Wart removing herb",
+      "Asian spiderwort"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      50,
+      150
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      10,
+      30
+    ],
+    "widthCm": [
+      6,
+      12
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      14
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Cut long shoots and replant them. Stems root at the joints.",
+    "care": "Looks like a small bamboo, with narrow leaves in two neat rows. Medium light is enough, while strong light and CO2 redden the tips. Trim the longest shoots to keep it tidy.",
+    "problems": "It has become a weed in wetlands of the southeastern United States, so keep it out of ponds and streams. Growth is thin and sparse in dim tanks.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Murdannia keisak - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/murdannia-keisak"
+      },
+      {
+        "title": "Murdannia keisak - Tropica Aquarium Plants",
+        "url": "https://tropica.com/en/plants/plantdetails/4763/4763"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "potamogeton-gayi",
+    "name": "Gay's Pondweed",
+    "scientific": "Potamogeton gayi",
+    "aliases": [
+      "Slender pondweed"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      40,
+      150
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      60
+    ],
+    "widthCm": [
+      8,
+      16
+    ],
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      6,
+      7.8
+    ],
+    "gh": [
+      2,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Separate rooted shoots from the creeping runner, or replant cut stems.",
+    "care": "A grassy pondweed from southern South America with thin green to orange-brown leaves. It spreads by runners and suits unheated and mildly heated tanks.",
+    "problems": "Runners pop up among other plants, so confine it or pull strays. Not often sold, and long periods of high temperature are best avoided.",
+    "priceUsd": [
+      6,
+      11
+    ],
+    "sources": [
+      {
+        "title": "Potamogeton gayi - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/potamogeton-gayi"
+      },
+      {
+        "title": "Potamogeton gayi - Aquasabi",
+        "url": "https://www.aquasabi.com/Potamogeton-gayi"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "lagarosiphon-madagascariensis",
+    "name": "Madagascar Waterweed",
+    "scientific": "Lagarosiphon madagascariensis",
+    "aliases": [],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      80,
+      200
+    ],
+    "co2": "required",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      2,
+      3
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.8,
+      7.2
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "water-column",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant or discard the many side shoots.",
+    "care": "A fine, almost see-through waterweed for warm, soft water with CO2 and strong light. When its needs are met it grows at a remarkable rate and must be trimmed often.",
+    "problems": "Stalls and dies back quickly if CO2 or nutrients run short. Runners wander into neighbouring plants.",
+    "priceUsd": [
+      7,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Lagarosiphon madagascariensis - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/lagarosiphon-madagascariensis"
+      }
+    ],
+    "confidence": "low"
+  },
+  {
+    "id": "persicaria-sao-paulo",
+    "name": "Sao Paulo Smartweed",
+    "scientific": "Persicaria sp. 'Sao Paulo'",
+    "aliases": [
+      "Polygonum sp. 'Sao Paulo'"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      90,
+      220
+    ],
+    "co2": "required",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      15,
+      40
+    ],
+    "widthCm": [
+      5,
+      10
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": true,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "red",
+    "propagation": "Replant tops. A few stems are enough, since it grows tall and wide.",
+    "care": "Upright magenta to wine-red stems for bright tanks with CO2. Keep iron generous and phosphate present for the deepest colour, and use it as a small accent, not a mass.",
+    "problems": "Lower leaves fall off, so plant something in front. The similar 'Kawagoeanum', which is pinker and bushier, is often sold under this name.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Persicaria sp. 'Sao Paulo' - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/persicaria-sp-sao-paulo"
+      },
+      {
+        "title": "Persicaria sp. 'Sao Paulo' - Aquasabi",
+        "url": "https://aquasabi.com/Persicaria-sp-Sao-Paulo"
+      },
+      {
+        "title": "Polygonum sp. 'Kawagoeanum' - Tropical Fish Hobbyist",
+        "url": "https://tfhmagazine.com/articles/aquatic-plants/polygonum-sp-kawagoeanum"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "eichhornia-diversifolia",
+    "name": "Variable Leaf Water Hyacinth",
+    "scientific": "Eichhornia diversifolia",
+    "aliases": [
+      "Pontederia diversifolia"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "high",
+    "par": [
+      80,
+      200
+    ],
+    "co2": "helpful",
+    "growth": "fast",
+    "difficulty": "moderate",
+    "heightCm": [
+      20,
+      50
+    ],
+    "widthCm": [
+      8,
+      14
+    ],
+    "tempC": [
+      22,
+      29
+    ],
+    "ph": [
+      5.5,
+      7.2
+    ],
+    "gh": [
+      1,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "propagation": "Replant side shoots or tops.",
+    "care": "A palm-like green stem plant with leaves in two rows. It needs strong light, CO2 and constant nitrate, phosphate and iron. Trim before it reaches the surface unless you want floating leaves and blue flowers.",
+    "problems": "Lower leaves turn black and drop when nitrate or phosphate runs out, which is the usual cause of failure. Shaded leaves go transparent.",
+    "priceUsd": [
+      8,
+      13
+    ],
+    "sources": [
+      {
+        "title": "Eichhornia diversifolia - Flowgrow Aquatic Plant Database",
+        "url": "https://www.flowgrow.de/db/aquaticplants/eichhornia-diversifolia"
+      },
+      {
+        "title": "Eichhornia diversifolia - Aquasabi",
+        "url": "https://aquasabi.com/Eichhornia-diversifolia"
+      }
+    ],
+    "confidence": "medium"
+  }
+]

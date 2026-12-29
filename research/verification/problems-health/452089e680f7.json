@@ -1,0 +1,111 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "camallanus-worms",
+  "capillaria-worms",
+  "tapeworms",
+  "anchor-worm",
+  "fish-lice",
+  "fish-leeches",
+  "cotton-wool-fungus",
+  "popeye",
+  "cloudy-eye"
+ ],
+ "hashes": {
+  "camallanus-worms": "a23968446a1e",
+  "capillaria-worms": "a5bb8d8eb005",
+  "tapeworms": "8ce90689e6b1",
+  "anchor-worm": "b41a10629732",
+  "fish-lice": "91e0e07ddc53",
+  "fish-leeches": "8be01707da6d",
+  "cotton-wool-fungus": "d9c85d5320f8",
+  "popeye": "9d90d1f34844",
+  "cloudy-eye": "351a6436e03f"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "camallanus-worms",
+  "capillaria-worms",
+  "tapeworms",
+  "anchor-worm",
+  "fish-lice",
+  "fish-leeches",
+  "cotton-wool-fungus",
+  "popeye",
+  "cloudy-eye"
+ ],
+ "corrections": [
+  {
+   "id": "camallanus-worms",
+   "path": "treatment",
+   "current": "\"Fenbendazole in food at 25 mg per kg of fish for 3 to 5 days, or a levamisole bath at 2 mg/L, are the options in veterinary guidance. Get the drug and dose from a vet. Do a large water change and vacuum the bottom after treatment, because paralysed worms and larvae end up there. Repeat 2 to 3 weeks later to catch survivors.\"",
+   "proposed": "\"Fenbendazole in food at 25 mg per kg of fish daily for 3 to 5 days, or a levamisole bath at 2 mg/L for 24 hours, are the options in veterinary guidance. Get the drug and dose from a vet. Do a large water change and vacuum the bottom after treatment, because paralysed worms and larvae end up there. Repeat 2 to 3 weeks later to catch survivors.\"",
+   "reason": "The levamisole bath lacks an exposure duration. UF/IFAS specifies 24 hours at this concentration, followed by retreatment in 2 to 3 weeks.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA091/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "capillaria-worms",
+   "path": "cautions.0",
+   "current": "\"Do not use fenbendazole as a bath.\"",
+   "proposed": "\"Do not use fenbendazole as a bath. Keep snails away from medicated food, which can kill them.\"",
+   "reason": "Snail deaths have been reported even when fenbendazole was delivered in fish food.",
+   "sourceUrl": "https://dianawalstad.com/wp-content/uploads/2017/12/camallanusarticle4.pdf#page=4",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "tapeworms",
+   "path": "cautions.0",
+   "current": "\"Long droppings are often mistaken for worms. Droppings break apart, but a worm does not.\"",
+   "proposed": "\"Long droppings are often mistaken for worms. Tapeworms can shed segments, so ask a vet to examine fresh droppings.\"",
+   "reason": "Tapeworm segments can pass in fish droppings. Whether a strand breaks apart is unreliable for diagnosis.",
+   "sourceUrl": "https://www.petmd.com/fish/conditions/infectious-parasitic/worms-fish-tanks-are-they-dangerous-fish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fish-leeches",
+   "path": "treatment",
+   "current": "\"Veterinary texts describe a short dip in salt at 30 g/L for under 10 minutes to make leeches let go, with the fish taken out at once if it rolls over. Do this only for species that tolerate salt, and ideally with a vet's guidance. Eggs in the tank survive, so clean or replace the substrate and keep watching.\"",
+   "proposed": "\"A salt dip at 30 g/L for 30 seconds to 10 minutes, depending on the species, can make leeches let go. Match the tank's temperature and pH. Remove the fish immediately at any sign of distress. Use only for salt-tolerant species, ideally with a vet's guidance. Eggs in the tank survive, so clean or replace the substrate and keep watching.\"",
+   "reason": "Some species tolerate this concentration for only 30 seconds. Merck recommends matching temperature and pH and stopping at any sign of distress, which may occur before rolling over.",
+   "sourceUrl": "https://www.merckvetmanual.com/multimedia/table/dips-to-remove-ectoparasites",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cotton-wool-fungus",
+   "path": "cautions.1",
+   "current": "\"Malachite green is toxic to people and to some fish. Wear gloves, and check the label for loaches, catfish, tetras and invertebrates.\"",
+   "proposed": "\"Malachite green is toxic to people and to some fish. Wear gloves and eye protection. Check the label for fry, scaleless fish, loaches, catfish, tetras and invertebrates.\"",
+   "reason": "Manufacturer safety guidance requires eye protection as well as gloves. Some formulations also carry specific warnings for fry and scaleless fish.",
+   "sourceUrl": "https://www.kusuri.co.uk/kusuri-products/malachite-green/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "popeye",
+   "path": "firstSteps.2",
+   "current": "\"Look for tiny bubbles on the glass and in the fins, which suggest gas bubble disease.\"",
+   "proposed": "\"Look for tiny bubbles on the glass, in the fins or in the eyes.\"",
+   "reason": "Gas supersaturation can cause sudden mass deaths. Merck recommends immediate vigorous aeration and correction of the source of excess gas.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cloudy-eye",
+   "path": "firstSteps.1",
+   "current": "\"Do a partial water change with properly dechlorinated water.\"",
+   "proposed": "\"If you find chlorine, immediately treat the tank with a conditioner for chlorine and chloramine.\"",
+   "reason": "A partial water change alone can leave lethal chlorine concentrations in the tank. Merck reports adverse effects at 0.02 mg/L and deaths at 0.04 mg/L.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

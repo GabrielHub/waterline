@@ -1,0 +1,175 @@
+{
+ "file": "species-plecos",
+ "ids": [
+  "candy-striped-pleco-l015",
+  "brown-dot-pleco-l006",
+  "leopard-frog-pleco-l134",
+  "para-pleco",
+  "ghost-pleco-l141",
+  "polka-dot-pleco-l020",
+  "rubber-pleco",
+  "butterfly-pleco-l052",
+  "golden-vampire-pleco",
+  "sultan-pleco-l264",
+  "vampire-pleco",
+  "goldie-pleco-l014"
+ ],
+ "hashes": {
+  "candy-striped-pleco-l015": "6ba4eeb65fd5",
+  "brown-dot-pleco-l006": "92db261b83b9",
+  "leopard-frog-pleco-l134": "1397c09e4757",
+  "para-pleco": "e5bf7fecb304",
+  "ghost-pleco-l141": "e63f4c05adfc",
+  "polka-dot-pleco-l020": "be401bf0a369",
+  "rubber-pleco": "5754ce3d1256",
+  "butterfly-pleco-l052": "73a7436eefce",
+  "golden-vampire-pleco": "a0e4c65fefe0",
+  "sultan-pleco-l264": "3e89c39ec86d",
+  "vampire-pleco": "2a49ce2a9e93",
+  "goldie-pleco-l014": "9ef3a2b36f18"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "candy-striped-pleco-l015",
+  "brown-dot-pleco-l006",
+  "leopard-frog-pleco-l134",
+  "para-pleco",
+  "ghost-pleco-l141",
+  "polka-dot-pleco-l020",
+  "rubber-pleco",
+  "butterfly-pleco-l052",
+  "golden-vampire-pleco",
+  "sultan-pleco-l264",
+  "vampire-pleco",
+  "goldie-pleco-l014"
+ ],
+ "corrections": [
+  {
+   "id": "para-pleco",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "This species can uproot plants while digging. The existing care text already acknowledges this risk.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/catfish/para-plec-l075",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "polka-dot-pleco-l020",
+   "path": "sexing",
+   "current": "\"No outward difference has been confirmed.\"",
+   "proposed": "\"Mature males usually have broader heads and longer bristles on the gill covers and pectoral fins.\"",
+   "reason": "Adult differences in head shape and bristle development have been documented. Juveniles remain difficult to sex.",
+   "sourceUrl": "https://www.interaquaristik.de/Graugefleckter-Segelflossenharnischwels-L20-Spectracanthicus-zuanoni-Oligancistrus-sp.-L20/AKI00740",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "rubber-pleco",
+   "path": "aliases",
+   "current": "[\"L056\",\"Rubber Plec\",\"Chubby Pleco\",\"Parancistrus nigricans\"]",
+   "proposed": "[\"Rubber Plec\",\"Chubby Pleco\",\"Parancistrus nigricans\"]",
+   "reason": "L056 was originally assigned to a different catfish. Its association with Parancistrus aurantiacus is a documented identification error.",
+   "sourceUrl": "https://www.ig-bssw.org/again-and-again-l-56/?lang=en",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-vampire-pleco",
+   "path": "aliases",
+   "current": "[\"L172a\",\"L172b\",\"Golden Vampire Plec\",\"Caramel Pleco\"]",
+   "proposed": "[\"Golden Vampire Plec\",\"Caramel Pleco\"]",
+   "reason": "Specialist references identify L172a and L172b as erroneous trade labels. Leporacanthicus heterodon has no assigned L-number.",
+   "sourceUrl": "https://www.zoopet.com/fiskar/fisk.php?NR=328",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-vampire-pleco",
+   "path": "sizeCm",
+   "current": "12",
+   "proposed": "16",
+   "reason": "FishBase documents 16 cm total length. Specialist keepers report typical adults around 15 cm and larger individuals reaching 18–20 cm.",
+   "sourceUrl": "https://www.faunatropica.eu/animals/fish/loricariidae/leporacanthicus-heterodon/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "golden-vampire-pleco",
+   "path": "plantSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "ScotCat reports that its sharp teeth can shred plants, and Zoopet reports frequent uprooting.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/leporacanthicus_heterodon.htm",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "golden-vampire-pleco",
+   "path": "flags",
+   "current": "[\"nocturnal\",\"needs-cover\",\"territorial\",\"high-oxygen\",\"snail-eater\",\"wild-caught\"]",
+   "proposed": "[\"nocturnal\",\"needs-cover\",\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"snail-eater\",\"wild-caught\"]",
+   "reason": "Adult males can fight and injure each other. Specialist breeding accounts document aggression within the species.",
+   "sourceUrl": "https://www.faunatropica.eu/animals/fish/loricariidae/leporacanthicus-heterodon/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "golden-vampire-pleco",
+   "path": "groupNote",
+   "current": "\"The most sociable vampire pleco. One is fine, and a group works if each fish has a cave.\"",
+   "proposed": "\"One is fine. Groups need plenty of space and separate caves. Adult males can fight.\"",
+   "reason": "The sociability claim understates documented territorial aggression. Providing one cave per fish alone does not ensure a safe group.",
+   "sourceUrl": "https://catfishcodex.com/page-one/leporacanthicus/leporacanthicus-heterodon/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "goldie-pleco-l014",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Successful aquarium spawning and rearing have been documented, including a brood of 80 juveniles and subsequent repeated breeding in Indonesia.",
+   "sourceUrl": "https://www.l-welse.com/reviewpost/showproduct.php/product/23/cat/37",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "goldie-pleco-l014",
+   "path": "flags",
+   "current": "[\"nocturnal\",\"needs-cover\",\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"snail-eater\",\"shrimp-eater\",\"wild-caught\"]",
+   "proposed": "[\"nocturnal\",\"needs-cover\",\"territorial\",\"conspecific-aggression\",\"high-oxygen\",\"snail-eater\",\"shrimp-eater\",\"predator\",\"wild-caught\"]",
+   "reason": "Tropical Fish Hobbyist explicitly warns that this species preys on very small tetras. The existing compatibility text also acknowledges this risk.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/a-bright-and-shiny-beauty-the-sunshine-pleco",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "brown-dot-pleco-l006",
+   "note": "A published stomach-content study classified six specimens as detritivores. Regular hunting of insect larvae in the wild and the exact 30 cm allowance per additional fish remain unverified."
+  },
+  {
+   "id": "vampire-pleco",
+   "note": "Specialists disagree whether L007, L240 and L241 are geographical forms of L. galaxias or distinct undescribed species."
+  },
+  {
+   "id": "golden-vampire-pleco",
+   "note": "Several specialists recommend a 120 cm minimum tank, although another experienced breeder supports 100 cm. The precise minimum remains unsettled."
+  },
+  {
+   "id": "candy-striped-pleco-l015",
+   "note": "Specialist databases sometimes identify L015 as Peckoltia cf. vittata. The exact identification and nitrate being its usual cause of decline remain uncertain."
+  },
+  {
+   "id": "ghost-pleco-l141",
+   "note": "Species-specific longevity and general hardness limits are poorly documented."
+  },
+  {
+   "id": "polka-dot-pleco-l020",
+   "note": "FishBase records 24 cm total length, but several aquarium references support 12–15 cm for typical L020 adults. The larger L354 form complicates comparisons."
+  }
+ ]
+}

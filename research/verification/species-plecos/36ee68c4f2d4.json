@@ -1,0 +1,91 @@
+{
+ "file": "species-plecos",
+ "ids": [
+  "blue-eyed-redfin-pleco-l137",
+  "zebra-pleco-l046",
+  "king-tiger-pleco",
+  "snowball-pleco-l102",
+  "bandit-pleco-l199",
+  "colombian-zebra-pleco-l129",
+  "false-zebra-pleco-l270",
+  "orinoco-angel-pleco-l201",
+  "queen-arabesque-pleco-l260",
+  "gold-nugget-pleco",
+  "magnum-pleco-l047",
+  "snowball-baryancistrus-lda33"
+ ],
+ "hashes": {
+  "blue-eyed-redfin-pleco-l137": "8340904c819f",
+  "zebra-pleco-l046": "4a19c80e090f",
+  "king-tiger-pleco": "ff85d41d86e1",
+  "snowball-pleco-l102": "046e93f15b09",
+  "bandit-pleco-l199": "59d7972a2d7b",
+  "colombian-zebra-pleco-l129": "1201adb197e3",
+  "false-zebra-pleco-l270": "ffb6851aca0d",
+  "orinoco-angel-pleco-l201": "ce3df7e80e85",
+  "queen-arabesque-pleco-l260": "d2e64eaf9945",
+  "gold-nugget-pleco": "e439d7372d01",
+  "magnum-pleco-l047": "31ab4db154b7",
+  "snowball-baryancistrus-lda33": "cc8ea3742d02"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blue-eyed-redfin-pleco-l137",
+  "zebra-pleco-l046",
+  "king-tiger-pleco",
+  "snowball-pleco-l102",
+  "bandit-pleco-l199",
+  "colombian-zebra-pleco-l129",
+  "false-zebra-pleco-l270",
+  "orinoco-angel-pleco-l201",
+  "queen-arabesque-pleco-l260",
+  "gold-nugget-pleco",
+  "magnum-pleco-l047",
+  "snowball-baryancistrus-lda33"
+ ],
+ "corrections": [
+  {
+   "id": "zebra-pleco-l046",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "Brazil's CITES submission classifies it as an omnivore with a carnivorous tendency. Field research also documents algae, plant matter, detritus and sponges. Protein-rich aquarium foods remain appropriate.",
+   "sourceUrl": "https://cites.org/sites/default/files/documents/E-CoP19-Prop-41_0.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "colombian-zebra-pleco-l129",
+   "path": "care",
+   "current": "\"It stays under 10 cm, tolerates a wider pH than its Xingu relatives and is bred regularly. It still needs clean, oxygen-rich water and narrow hiding places it can wedge into.\"",
+   "proposed": "\"It can reach 11 cm, tolerates a wider pH than its Xingu relatives and is bred regularly. It still needs clean, oxygen-rich water and narrow hiding places it can wedge into.\"",
+   "reason": "Welsfans reports approximately 11 cm total length, and Catfish Codex reports 10 to 11 cm. The typical size of 9 cm remains reasonable.",
+   "sourceUrl": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=217",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "blue-eyed-redfin-pleco-l137",
+   "note": "FishBase documents facultative air breathing at genus level. Species-specific evidence and reliable sexing criteria remain limited."
+  },
+  {
+   "id": "snowball-pleco-l102",
+   "note": "Specialists disagree whether L102 is true Hypancistrus inspector or a distinct, closely related Rio Negro form."
+  },
+  {
+   "id": "orinoco-angel-pleco-l201",
+   "note": "Both captive-bred and wild fish are sold. I could not establish that most available fish are wild-caught or routinely arrive thin."
+  },
+  {
+   "id": "gold-nugget-pleco",
+   "note": "Published aquarium lifespan estimates vary considerably, and reliable long-term captive records are scarce."
+  },
+  {
+   "id": "snowball-baryancistrus-lda33",
+   "note": "A 2007 Amazonas spawning report is cited by specialist databases, but successful rearing remains poorly documented."
+  }
+ ]
+}

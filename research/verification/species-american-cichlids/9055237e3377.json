@@ -1,0 +1,167 @@
+{
+ "file": "species-american-cichlids",
+ "ids": [
+  "jaguar-cichlid",
+  "jurupari-eartheater",
+  "neet-cichlid",
+  "nicaragua-cichlid",
+  "peacock-bass",
+  "pearl-cichlid",
+  "rainbow-cichlid",
+  "red-devil-cichlid",
+  "red-hump-eartheater",
+  "red-terror-cichlid",
+  "red-texas-cichlid",
+  "red-tiger-motaguense"
+ ],
+ "hashes": {
+  "jaguar-cichlid": "4d2f423a99c4",
+  "jurupari-eartheater": "17477dcefe03",
+  "neet-cichlid": "9b4c53aa2eef",
+  "nicaragua-cichlid": "214f6e35438c",
+  "peacock-bass": "470a610bf9c8",
+  "pearl-cichlid": "b2b34b9e3b14",
+  "rainbow-cichlid": "48d6158105e1",
+  "red-devil-cichlid": "27acf02d02da",
+  "red-hump-eartheater": "f5f0c201f4a0",
+  "red-terror-cichlid": "ddee95f2e683",
+  "red-texas-cichlid": "38f7460d43c7",
+  "red-tiger-motaguense": "3d1cfa4bdf01"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "jaguar-cichlid",
+  "jurupari-eartheater",
+  "neet-cichlid",
+  "nicaragua-cichlid",
+  "peacock-bass",
+  "pearl-cichlid",
+  "rainbow-cichlid",
+  "red-devil-cichlid",
+  "red-hump-eartheater",
+  "red-terror-cichlid",
+  "red-texas-cichlid",
+  "red-tiger-motaguense"
+ ],
+ "corrections": [
+  {
+   "id": "jurupari-eartheater",
+   "path": "groupNote",
+   "current": "\"Six to eight at least. Kept in twos they stop feeding or single each other out.\"",
+   "proposed": "\"Six to eight at least. In smaller groups, weaker fish may be bullied or become nervous.\"",
+   "reason": "Small groups increase the risk of bullying and nervous behaviour. Feeding failure is not an inevitable outcome of keeping two fish.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/satanoperca-jurupari/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "jurupari-eartheater",
+   "path": "care",
+   "current": "\"Losses come from too little food as often as from bad water, so feed fine particles three or four times a day over soft sand. White squiggles on the head mean you have the look-alike S. leucosticta.\"",
+   "proposed": "\"Poor water and too little food can both cause losses, so feed fine particles three or four times a day over soft sand. White squiggles on the head suggest a look-alike such as S. leucosticta or S. mapiritensis.\"",
+   "reason": "S. mapiritensis also has white worm-like head markings. The markings cannot identify S. leucosticta alone. The relative frequency of deaths from underfeeding and poor water is unverified.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/satanoperca-mapiritensis",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "neet-cichlid",
+   "path": "compatibility",
+   "current": "\"Punches far above its 12 cm when guarding fry and drives off much bigger cichlids. Swift non-cichlids such as giant danios or larger barbs are mostly ignored.\"",
+   "proposed": "\"Punches far above its 12 cm when guarding fry and drives off much bigger cichlids. Swift non-cichlids are mostly ignored outside breeding, but spawning pairs can injure or kill them.\"",
+   "reason": "The Greater Chicago Cichlid Association documents breeding pairs killing fast midwater target fish and injuring others. Fishkeeper limits the claim about ignoring non-cichlids to fish outside breeding condition.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/central-american-cichlids/132-neetroplus-nematopus.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "peacock-bass",
+   "path": "aliases",
+   "current": "[\"Tucunare\",\"Butterfly peacock bass\",\"Peacock cichlid\",\"Cichla monoculus\",\"Cichla kelberi\",\"Cichla orinocensis\",\"Cichla temensis\"]",
+   "proposed": "[\"Tucunare\",\"Butterfly peacock bass\",\"Peacock cichlid\"]",
+   "reason": "The four additional scientific names belong to distinct species in the taxonomic revision of Cichla. Their adult sizes and care requirements can differ substantially.",
+   "sourceUrl": "https://svenkullander.se/publications/Kullander_Ferreira_Cichla_2006.pdf#page=4",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "peacock-bass",
+   "path": "compatibility",
+   "current": "\"Belongs only with other giants such as arowanas, large stingrays and big catfish in pond-sized indoor systems. It eats anything up to about a third of its length.\"",
+   "proposed": "\"Belongs only with other giants such as arowanas, large stingrays and big catfish in pond-sized indoor systems. It can swallow deep-bodied fish a third of its length and longer, slimmer fish.\"",
+   "reason": "Experimental research found the roughly 30 percent limit for deep-bodied prey. Mouth width and prey depth determine swallowing capacity, so longer slender tankmates can also be eaten.",
+   "sourceUrl": "https://seafwa.org/sites/default/files/journal-articles/Hill-47-56.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "rainbow-cichlid",
+   "path": "aliases.1",
+   "current": "\"Cichlasoma multispinosa\"",
+   "proposed": "\"Cichlasoma multispinosum\"",
+   "reason": "The historical combination uses the neuter ending multispinosum with Cichlasoma.",
+   "sourceUrl": "https://aquainfo.nl/en/article/herotilapia-multispinosa-rainbow-cichlid-/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-devil-cichlid",
+   "path": "flags",
+   "current": "[\"species-only\",\"territorial\",\"conspecific-aggression\",\"digger\",\"predator\",\"hybridises\"]",
+   "proposed": "[\"species-only\",\"territorial\",\"conspecific-aggression\",\"digger\",\"predator\",\"hybridises\",\"jumper\",\"high-oxygen\",\"invasive-regulated\"]",
+   "reason": "Seriously Fish recommends high dissolved oxygen and a heavy cover to prevent jumping. Fishkeeper independently confirms the jumping risk. Indonesia explicitly regulates A. labiatus under [Ministerial Regulation 19/2020](https://ppid.kkp.go.id/media/uploads/document_information_public/Permen_KKP_Nomor_19_tahun_2020_Larangan_Pemasukan_IK_MoZDDXG.pdf#page=18).",
+   "sourceUrl": "https://www.seriouslyfish.com/species/amphilophus-labiatus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-hump-eartheater",
+   "path": "aliases.2",
+   "current": "\"Geophagus magdalenae\"",
+   "proposed": "\"Geophagus magdalena\"",
+   "reason": "Eschmeyer's Catalog of Fishes identifies Geophagus magdalena as the synonym. The spelling magdalenae appeared in a quotation in the original paper and was not the intended species name.",
+   "sourceUrl": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=16498",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "red-terror-cichlid",
+   "path": "flags",
+   "current": "[\"predator\",\"territorial\",\"conspecific-aggression\",\"digger\",\"not-recommended\",\"shrimp-eater\"]",
+   "proposed": "[\"predator\",\"territorial\",\"conspecific-aggression\",\"digger\",\"not-recommended\",\"shrimp-eater\",\"jumper\"]",
+   "reason": "Fishkeeper specifically identifies this species as a powerful jumper requiring a tightly fitted, weighted hood.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/red-terror",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-tiger-motaguense",
+   "path": "sexing",
+   "current": "\"Females redden more and carry denser dark spots; males are paler and slightly greener.\"",
+   "proposed": "\"Females redden more and show stronger dark bands. Males are paler and slightly greener, with rows of spots on the body and fins.\"",
+   "reason": "The Dutch Cichlid Association describes stronger contrasting bands in mature females and rows of spots on the body and unpaired fins in males. The existing spotting distinction is reversed.",
+   "sourceUrl": "https://www.nvcweb.nl/visbeschrijvingen/midden-amerika/parachromis-motaguensis-g%C3%BCnther-1867",
+   "confidence": "medium",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "peacock-bass",
+   "note": "Captive lifespan of 8–12 years is plausible but poorly documented. Florida wildlife authorities report preliminary estimates of about six years for introduced wild fish."
+  },
+  {
+   "id": "rainbow-cichlid",
+   "note": "Several pairs may coexist in a spacious aquarium, but I could not verify the specific 300 L recommendation or the claimed rarity of injuries."
+  },
+  {
+   "id": "red-hump-eartheater",
+   "note": "Gold dust eartheaters are close relatives, but I could not confirm documented crosses with G. steindachneri."
+  },
+  {
+   "id": "red-texas-cichlid",
+   "note": "Hybrid parentage varies between breeding lines. Reliable evidence for the exact hardness range, male infertility rate and lifespan is limited."
+  }
+ ]
+}

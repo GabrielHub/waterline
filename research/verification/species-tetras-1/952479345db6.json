@@ -1,0 +1,149 @@
+{
+ "file": "species-tetras-1",
+ "ids": [
+  "blue-emperor-tetra",
+  "blue-tetra",
+  "blueberry-tetra",
+  "broken-line-tetra",
+  "bucktooth-tetra",
+  "buenos-aires-tetra",
+  "cardinal-tetra",
+  "neon-tetra",
+  "green-neon-tetra",
+  "red-cherry-tetra",
+  "coffee-bean-tetra",
+  "colombian-tetra"
+ ],
+ "hashes": {
+  "blue-emperor-tetra": "48efdceffab1",
+  "blue-tetra": "6b9fe599d028",
+  "blueberry-tetra": "09098cab1380",
+  "broken-line-tetra": "b9d2bb1afcae",
+  "bucktooth-tetra": "be2f2076b43f",
+  "buenos-aires-tetra": "090ac252fd9e",
+  "cardinal-tetra": "55ef42e660da",
+  "neon-tetra": "5386d973f6b3",
+  "green-neon-tetra": "1eac2f88a735",
+  "red-cherry-tetra": "ef8095776539",
+  "coffee-bean-tetra": "10b3d8bf1230",
+  "colombian-tetra": "a732d9146596"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "blue-emperor-tetra",
+  "blue-tetra",
+  "blueberry-tetra",
+  "broken-line-tetra",
+  "bucktooth-tetra",
+  "buenos-aires-tetra",
+  "cardinal-tetra",
+  "neon-tetra",
+  "green-neon-tetra",
+  "red-cherry-tetra",
+  "coffee-bean-tetra",
+  "colombian-tetra"
+ ],
+ "corrections": [
+  {
+   "id": "blue-tetra",
+   "path": "origin",
+   "current": "\"Upper Amazon around Iquitos, Peru, and nearby Colombia and Brazil\"",
+   "proposed": "\"Upper Amazon around Iquitos, Peru\"",
+   "reason": "Taxonomic research places this species near Iquitos. Aquarium Glaser explains that the Colombian locality historically reported was an export centre. Wild populations in Colombia and Brazil remain unconfirmed.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/knodus-borki-previously-incorrectly-identified-as-boehlkea-fredcochui/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "broken-line-tetra",
+   "path": "origin",
+   "current": "\"Rio Paraguay and middle Parana basins, Brazil, Bolivia and Argentina\"",
+   "proposed": "\"Rio Paraguay and middle Parana basins, Brazil, Bolivia, Paraguay and Argentina\"",
+   "reason": "FishBase documents multiple museum specimens collected in Paraguay in both river systems.",
+   "sourceUrl": "https://www.fishbase.net.br/museum/OccurrencesList.php?dsource=darwin_all&genus=Hemigrammus&species=ulreyi",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bucktooth-tetra",
+   "path": "compatibility",
+   "current": "\"Keep it alone. It feeds on the scales of other fish and will strip even larger silver tankmates; armoured plecos and loaches are the only company with a reasonable record.\"",
+   "proposed": "\"Keep a shoal in a species-only tank. It strips scales from even larger silver fish. Some keepers have succeeded with plecos or loaches, but neither is reliably safe.\"",
+   "reason": "The reference describes mixed-species results as unpredictable and also reports success with other fish. Even armoured catfish can suffer injuries.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/exodon-paradoxus/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cardinal-tetra",
+   "path": "compatibility",
+   "current": "\"One of the few tetras happy at discus and ram temperatures. Good with corydoras, pencilfish, apistos and Otocinclus; adult angelfish will eat it.\"",
+   "proposed": "\"One of the few tetras happy at discus and ram temperatures. Good with corydoras, pencilfish, apistos and Otocinclus. Adult angelfish may eat smaller cardinals.\"",
+   "reason": "Predation is possible, but Aquarium Co-Op specifically reports successful housing of adult cardinal tetras with angelfish.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/angelfish-care-guide",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "green-neon-tetra",
+   "path": "shrimpSafe",
+   "current": "\"yes\"",
+   "proposed": "\"caution\"",
+   "reason": "Adult dwarf shrimp are generally safe, but green neons can eat shrimplets. This is the same risk classified as caution elsewhere in these records.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/green-neon-tetra",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-cherry-tetra",
+   "path": "origin",
+   "current": "\"Mato Grosso region, Brazil; most stock is farmed\"",
+   "proposed": "\"Brazil, possibly Mato Grosso. Most stock is farmed.\"",
+   "reason": "The precise wild locality is unresolved. Fishkeeper treats Mato Grosso as a reported possibility, and Aquarium Glaser received captive-bred fish of unknown original locality.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/characins/red-cherry-tetra",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "coffee-bean-tetra",
+   "path": "origin",
+   "current": "\"Lower Amazon region of northern Brazil\"",
+   "proposed": "\"Araguari and Oyapock river basins, Brazil and French Guiana\"",
+   "reason": "The published distribution includes the Oyapock basin and French Guiana as well as northern Brazil.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/coffee-bean-tetra-hyphessobrycon-takasei/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "colombian-tetra",
+   "path": "origin",
+   "current": "\"Rio Acandi, Choco, northern Colombia\"",
+   "proposed": "\"Rio Acandi, northern Colombia, and coastal streams of San Blas, Panama\"",
+   "reason": "A 2020 taxonomic review extended the documented range into the coastal drainages of Panama.",
+   "sourceUrl": "https://www.mapress.com/zt/article/view/zootaxa.4751.3.1/0",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "colombian-tetra",
+   "path": "flags",
+   "current": "[\"fin-nipper\",\"shrimp-eater\"]",
+   "proposed": "[\"fin-nipper\",\"shrimp-eater\",\"jumper\",\"needs-cover\"]",
+   "reason": "Tropical Fish Hobbyist specifically warns of fatal jumps during feeding and reports increased jumping and stress when hiding cover is inadequate.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/hyphessobrycon-columbianus-a-tetra-of-a-different-color",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "blue-tetra",
+   "note": "The trade misidentification is confirmed, but reliable comparative husbandry information for genuine Boehlkea fredcochui is scarce."
+  },
+  {
+   "id": "red-cherry-tetra",
+   "note": "The precise wild origin, formal species identity and species-specific hardness limits remain uncertain. Published accounts identify males primarily by their larger size and longer fins."
+  }
+ ]
+}

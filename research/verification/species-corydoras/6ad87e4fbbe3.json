@@ -1,0 +1,95 @@
+{
+ "file": "species-corydoras",
+ "ids": [
+  "agassizs-corydoras",
+  "axelrods-corydoras",
+  "araguaia-cory",
+  "bearded-corydoras",
+  "black-band-corydoras",
+  "black-saddled-corydoras-cw051",
+  "blackfin-corydoras",
+  "blacksail-cory",
+  "blue-corydoras",
+  "bonita-corydoras",
+  "burgess-corydoras",
+  "colossus-cory-cw045"
+ ],
+ "hashes": {
+  "agassizs-corydoras": "b88bb65c06aa",
+  "axelrods-corydoras": "7a085418a16e",
+  "araguaia-cory": "178ba1cd1245",
+  "bearded-corydoras": "17d679ac8ad0",
+  "black-band-corydoras": "e2e36800ce1f",
+  "black-saddled-corydoras-cw051": "6f0fd1f8ba19",
+  "blackfin-corydoras": "5416e689e6e7",
+  "blacksail-cory": "75a592cecd53",
+  "blue-corydoras": "2c98aecfa9bb",
+  "bonita-corydoras": "d0b1dc31f44a",
+  "burgess-corydoras": "44faee7fd221",
+  "colossus-cory-cw045": "7941f5e06120"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "agassizs-corydoras",
+  "axelrods-corydoras",
+  "araguaia-cory",
+  "bearded-corydoras",
+  "black-band-corydoras",
+  "black-saddled-corydoras-cw051",
+  "blackfin-corydoras",
+  "blacksail-cory",
+  "blue-corydoras",
+  "bonita-corydoras",
+  "burgess-corydoras",
+  "colossus-cory-cw045"
+ ],
+ "corrections": [
+  {
+   "id": "araguaia-cory",
+   "path": "sizeCm",
+   "current": "4.5",
+   "proposed": "5.5",
+   "reason": "ScotCat reports adult males at 5.5 cm and females at 6 cm. Published specimens also exceed 4.5 cm in standard length alone, excluding the tail.",
+   "sourceUrl": "https://www.scotcat.com/callichthyidae/hoplisoma_araguaiaense.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bonita-corydoras",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"moderate\"",
+   "reason": "Ian Fuller documented repeated aquarium spawning, eggs and successfully raised fry in the Catfish Study Group journal. He described the species as relatively straightforward to breed.",
+   "sourceUrl": "https://catfishstudygroup.org/pdf/journal/2013_1.pdf#page=28",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "agassizs-corydoras",
+   "note": "Fishkeeper reports no captive breeding records. Frequent confusion with Brochis ambiacus makes the moderate breeding rating difficult to verify."
+  },
+  {
+   "id": "araguaia-cory",
+   "note": "The close relationship with Hoplisoma eversi is documented, but I could not confirm actual hybridisation between them."
+  },
+  {
+   "id": "bearded-corydoras",
+   "note": "A 2026 histological study found no specialised venom glands in examined Scleromystax species. I could not confirm this for S. barbatus specifically. The separate transport toxin warning remains justified."
+  },
+  {
+   "id": "black-band-corydoras",
+   "note": "I could not confirm a documented hybrid involving Osteogaster zygata."
+  },
+  {
+   "id": "bonita-corydoras",
+   "note": "A 2026 histological study found no specialised venom glands in examined Corydoras species, including C. pastazensis. Species-specific evidence for C. orcesi remains unclear."
+  },
+  {
+   "id": "colossus-cory-cw045",
+   "note": "Colour changes are documented, but the original description associates them partly with surroundings and substrate. A specific link to mood or shoulder fading remains unconfirmed."
+  }
+ ]
+}

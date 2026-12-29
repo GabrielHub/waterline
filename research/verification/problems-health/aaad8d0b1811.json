@@ -1,0 +1,131 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "hydrogen-sulfide-poisoning",
+  "copper-poisoning",
+  "gas-bubble-disease",
+  "household-chemical-poisoning",
+  "medication-reaction",
+  "mineral-poor-water",
+  "gasping-at-surface",
+  "flashing",
+  "clamped-fins"
+ ],
+ "hashes": {
+  "hydrogen-sulfide-poisoning": "9ac16ea0808e",
+  "copper-poisoning": "61e34a8ef107",
+  "gas-bubble-disease": "7abf6da1deb4",
+  "household-chemical-poisoning": "0a972adaac33",
+  "medication-reaction": "272003e6bf16",
+  "mineral-poor-water": "40a7b638b34d",
+  "gasping-at-surface": "1389492ac997",
+  "flashing": "32fa2949358d",
+  "clamped-fins": "53b0f4bcfe83"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hydrogen-sulfide-poisoning",
+  "copper-poisoning",
+  "gas-bubble-disease",
+  "household-chemical-poisoning",
+  "medication-reaction",
+  "mineral-poor-water",
+  "gasping-at-surface",
+  "flashing",
+  "clamped-fins"
+ ],
+ "corrections": [
+  {
+   "id": "copper-poisoning",
+   "path": "firstSteps.0",
+   "current": "\"Stop dosing and read the label for copper sulfate or chelated copper.\"",
+   "proposed": "\"Stop dosing and check the label for any form of copper.\"",
+   "reason": "Cupramine contains amine-complexed copper. Its manufacturer warns that reducing conditioners can convert it into a substantially more toxic form.",
+   "sourceUrl": "https://www.seachem.com/cupramine.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "copper-poisoning",
+   "path": "firstSteps.3",
+   "current": "\"Put fresh activated carbon or a metal-binding resin in the filter.\"",
+   "proposed": "\"Put a copper-removing resin in the filter. Activated carbon may help with some forms, but not reliably with chelated copper.\"",
+   "reason": "Activated carbon cannot reliably remove chelated copper. A suitable copper-specific resin removes both chelated and other forms of copper.",
+   "sourceUrl": "https://www.seachem.com/cuprisorb.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "copper-poisoning",
+   "path": "treatment",
+   "current": "\"Repeat water changes and replace the carbon until the test reads 0. Chelated copper is harder to remove and does not show on every kit. Substrate and decor can release copper later, so retest over several weeks before adding invertebrates.\"",
+   "proposed": "\"Repeat water changes and use copper-removing resin until a suitable test reads 0. Some kits miss chelated copper. Monitor ammonia and nitrite too. Substrate and decor can release copper later, so retest over several weeks before adding invertebrates.\"",
+   "reason": "Carbon is unreliable for chelated copper. Copper can also damage nitrifying bacteria, causing dangerous ammonia and nitrite increases after treatment.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "medication-reaction",
+   "path": "firstSteps.0",
+   "current": "\"Change about 50 percent of the water with dechlorinated water at the same temperature.\"",
+   "proposed": "\"Change about 50% of the water with safe, dechlorinated water at the same temperature.\"",
+   "reason": "Seachem warns that active reducing conditioners can make Cupramine more toxic. This interaction matters during emergency water changes as well as routine treatment.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/115000980074-FAQ-What-if-I-need-to-do-a-water-change-with-tap-water-and-use-a-dechlorinator-like-Seachem-Prime-during-the-Cupramine-treatment",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mineral-poor-water",
+   "path": "treatment",
+   "current": "\"Bring GH and KH to the range your species needs in small steps, with prepared water. Livebearers, goldfish and rift lake cichlids need hard water. Many tetras and Caridina shrimp prefer soft water, but not mineral-free water.\"",
+   "proposed": "\"Bring GH and KH to the range your species needs in small steps, with prepared water. Most common livebearers and rift lake cichlids prefer harder water. Goldfish tolerate a wider range. Many tetras and Caridina shrimp prefer soft water, but not mineral-free water.\"",
+   "reason": "Goldfish do not universally require hard water. OATA gives a range of 5 to 19 degrees GH for ordinary goldfish, including moderately soft water.",
+   "sourceUrl": "https://ornamentalfish.org/wp-content/uploads/Goldfish-in-aquaria.pdf#page=1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "mineral-poor-water",
+   "path": "prevention",
+   "current": "\"Always add minerals back to reverse osmosis water, and measure GH and KH before each water change.\"",
+   "proposed": "\"Add minerals back to reverse osmosis water used for water changes, and measure GH and KH. Use pure water to replace evaporation.\"",
+   "reason": "The instruction to always add minerals contradicts the correct evaporation caution elsewhere in the record. Repeatedly remineralising evaporation top-ups can raise hardness over time.",
+   "sourceUrl": "https://seachem.com/equilibrium.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gasping-at-surface",
+   "path": "treatment",
+   "current": "\"If all fish recover quickly with more air, find out why oxygen was low. If tests show ammonia or nitrite, treat it as poisoning. If the water is fine and only some fish gasp, suspect gill flukes, ich, velvet or bacterial gill disease and ask a vet for a gill check.\"",
+   "proposed": "\"If all fish recover quickly with more air, check for low oxygen or excess CO2. If tests show ammonia or nitrite, treat it as poisoning. If the water is fine and only some fish gasp, suspect gill flukes, ich, velvet or bacterial gill disease and ask a vet for a gill check.\"",
+   "reason": "Vigorous aeration also treats excess carbon dioxide. Improvement with aeration does not establish that oxygen was low, and overlooking excessive CO2 injection risks another episode.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "flashing",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "Repeated flashing warrants prompt water testing and investigation. It can precede visible ich spots, and severe gill infections can kill fish without visible spots. An isolated occasional rub remains normal.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/FA006/pdf#page=5",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "clamped-fins",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "Clamped fins can signal dangerous water conditions. Water should be tested when abnormal behaviour first appears. Observation over subsequent days is reasonable once immediate water problems have been excluded.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/faq/how-do-i-know-if-my-fish-are-ill",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

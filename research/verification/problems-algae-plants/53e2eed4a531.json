@@ -1,0 +1,131 @@
+{
+ "file": "problems-algae-plants",
+ "ids": [
+  "planaria",
+  "harmless-flatworms",
+  "hydra",
+  "detritus-worms",
+  "seed-shrimp",
+  "copepods-cyclops",
+  "scuds",
+  "dragonfly-nymph",
+  "damselfly-nymph"
+ ],
+ "hashes": {
+  "planaria": "de80873e7e7d",
+  "harmless-flatworms": "32aa1b153d7d",
+  "hydra": "9a94b3c8aa8e",
+  "detritus-worms": "acf56c12bb9c",
+  "seed-shrimp": "d9e654d9d79d",
+  "copepods-cyclops": "086db8062769",
+  "scuds": "72a9acd9214e",
+  "dragonfly-nymph": "d7323ac7b3b5",
+  "damselfly-nymph": "2abb38cb8d35"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "planaria",
+  "harmless-flatworms",
+  "hydra",
+  "detritus-worms",
+  "seed-shrimp",
+  "copepods-cyclops",
+  "scuds",
+  "dragonfly-nymph",
+  "damselfly-nymph"
+ ],
+ "corrections": [
+  {
+   "id": "planaria",
+   "path": "cautions.0",
+   "current": "\"Fenbendazole and betel-nut products kill nerites, mystery snails and most ornamental snails. Traces can stay in the substrate for months.\"",
+   "proposed": "\"Fenbendazole and betel-nut products can kill ornamental snails. Fenbendazole can remain in the substrate for months. Avoid dosing tanks containing fish or fish eggs, as fenbendazole can kill them.\"",
+   "reason": "The MSD Veterinary Manual reports high fish mortality with fenbendazole baths and advises against this use. Published zebrafish research also demonstrates embryo mortality.",
+   "sourceUrl": "https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "planaria",
+   "path": "cautions.1",
+   "current": "\"Never crush or cut planaria. Each piece can regrow.\"",
+   "proposed": "\"Never crush or cut planaria. In some species, even small pieces can regrow.\"",
+   "reason": "Regeneration varies substantially between planarian species. Some have little or no ability to regenerate a head.",
+   "sourceUrl": "https://www.mpg.de/20977630/why-some-worms-regenerate-and-others-do-not",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hydra",
+   "path": "treatment",
+   "current": "\"Numbers often fall once food is reduced. Gouramis, mollies and some other small fish eat hydra. In a tank without ornamental snails, fenbendazole clears them, but it has no approved aquarium dose, so take advice before using it. Small groups can be treated by syringe with hydrogen peroxide or liquid carbon while the pump is off.\"",
+   "proposed": "\"Numbers often fall once food is reduced. Gouramis, mollies and some other small fish eat hydra. In a tank without fish, fish eggs or ornamental snails, fenbendazole can clear them, but it has no approved aquarium dose, so ask a vet. Avoid unmeasured spot treatments with hydrogen peroxide or liquid carbon.\"",
+   "reason": "The syringe instructions give no concentration, dose limit or exposure time. Local overdosing can injure livestock and plants. Fenbendazole baths also pose a documented risk to fish.",
+   "sourceUrl": "https://www.aquasabi.com/aquascaping-wiki_algae_hydrogen-peroxide-treatment",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hydra",
+   "path": "cautions.2",
+   "current": "\"Fenbendazole kills nerite and apple snails, and an overdose can kill shrimp. Copper kills shrimp and snails.\"",
+   "proposed": "\"Fenbendazole can kill nerite and apple snails, fish and developing fish embryos. An overdose can kill shrimp. Copper kills shrimp and snails.\"",
+   "reason": "Fenbendazole caused lethal effects in zebrafish embryos in a controlled study. This matters particularly in the breeding tanks described in this record.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23142600/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "detritus-worms",
+   "path": "firstSteps.0",
+   "current": "\"Check that they are thin, round and wriggling. Flat gliding worms are planaria.\"",
+   "proposed": "\"Check that they are thin, round and wriggling. Flat gliding worms may be planaria or harmless flatworms.\"",
+   "reason": "Harmless rhabdocoela also glide on glass. Identifying all gliding flatworms as planaria could prompt unnecessary treatment that kills snails.",
+   "sourceUrl": "https://www.garnelio.de/mehr/blog/aquarianer-tipps/scheibenwuermer-rhabdocoela",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "detritus-worms",
+   "path": "firstSteps.2",
+   "current": "\"Vacuum the substrate and check the filter flow and air.\"",
+   "proposed": "\"Check filter flow and aeration. If fish are gasping, increase aeration immediately. Vacuum the substrate once conditions are stable.\"",
+   "reason": "Worms surfacing can indicate oxygen depletion. Gasping fish need immediate attention before routine substrate cleaning.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/what-should-i-do-if-my-fish-are-gasping/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "copepods-cyclops",
+   "path": "firstSteps.1",
+   "current": "\"Look closely to be sure they swim freely. Parasites stay attached to the fish.\"",
+   "proposed": "\"Look for jerky swimming and the typical copepod shape. Some fish parasites also swim freely.\"",
+   "reason": "Fish lice can leave their hosts and swim freely. Parasitic anchorworms also have free-living juvenile stages.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA184/pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "scuds",
+   "path": "treatment",
+   "current": "\"Trap repeatedly and clean moss and sponges. Many fish eat them. For a breeding shrimp tank, the reliable fix is to move the shrimp by hand to a new, clean tank.\"",
+   "proposed": "\"Trap repeatedly and clean moss and sponges. Many fish eat them. For a breeding shrimp tank, the reliable fix is to move the shrimp by hand to a mature, cycled tank free of scuds.\"",
+   "reason": "Moving shrimp into a newly set up clean tank risks ammonia and nitrite exposure and removes established grazing surfaces.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/seasoned-fish-tank",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "damselfly-nymph",
+   "path": "cautions.1",
+   "current": "\"Three tail fans mean damselfly. Mayfly nymphs also have three tails, but theirs are thread-like and they are harmless.\"",
+   "proposed": "\"Three leaf-shaped tail fans indicate a damselfly. Mayfly nymphs have two or three thread-like tails. Most are harmless, but some are predators.\"",
+   "reason": "Mayfly nymphs sometimes have only two tails, and a few species are carnivorous.",
+   "sourceUrl": "https://www.fairfaxcounty.gov/publicworks/sites/publicworks/files/assets/documents/pdf/publications/field-guide-fairfax-county-plants-wildlife.pdf#page=79",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": []
+}

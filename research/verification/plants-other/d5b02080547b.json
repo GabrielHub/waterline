@@ -1,0 +1,151 @@
+{
+ "file": "plants-other",
+ "ids": [
+  "java-fern-windelov",
+  "java-fern-trident",
+  "african-water-fern",
+  "monte-carlo",
+  "hc-cuba",
+  "glossostigma",
+  "dwarf-hairgrass",
+  "dwarf-hairgrass-parvula",
+  "dwarf-hairgrass-mini",
+  "marsilea-hirsuta",
+  "marsilea-minuta",
+  "utricularia-graminifolia"
+ ],
+ "hashes": {
+  "java-fern-windelov": "c2c8f17a8ba0",
+  "java-fern-trident": "27a2ad2ab50d",
+  "african-water-fern": "d5a2165ea726",
+  "monte-carlo": "0cb039d33c15",
+  "hc-cuba": "2b4395b7619e",
+  "glossostigma": "03ad7553bd15",
+  "dwarf-hairgrass": "2524829e4f20",
+  "dwarf-hairgrass-parvula": "51f3507604ab",
+  "dwarf-hairgrass-mini": "916cf35096a9",
+  "marsilea-hirsuta": "e8f734eafe84",
+  "marsilea-minuta": "5b1dd7a2d86f",
+  "utricularia-graminifolia": "8c9b3c2cf0f7"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "java-fern-windelov",
+  "java-fern-trident",
+  "african-water-fern",
+  "monte-carlo",
+  "hc-cuba",
+  "glossostigma",
+  "dwarf-hairgrass",
+  "dwarf-hairgrass-parvula",
+  "dwarf-hairgrass-mini",
+  "marsilea-hirsuta",
+  "marsilea-minuta",
+  "utricularia-graminifolia"
+ ],
+ "corrections": [
+  {
+   "id": "java-fern-trident",
+   "path": "toughAgainstFish",
+   "current": "false",
+   "proposed": "true",
+   "reason": "Aquasabi and Buce Plant specifically describe Trident as resistant to cichlids and other plant-eating fish.",
+   "sourceUrl": "https://buceplant.com/products/microsorum-pteropus-trident",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "monte-carlo",
+   "path": "care",
+   "current": "\"Plant small plugs in fine, rich substrate and give even light. CO2 makes a flat, dense carpet far more likely, and without it the plant needs more light and patience.\"",
+   "proposed": "\"Plant small plugs in fine, rich substrate and give even light. CO2 makes a flat, dense carpet far more likely, and without it the plant needs more light and patience. Bermuda prohibits keeping this invasive species.\"",
+   "reason": "Bermuda's Invasive Alien Species Act lists Micranthemum tweediei in Schedule 1, entry 90.",
+   "sourceUrl": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/2021/Invasive%20Alien%20Species%20Act%202021",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hc-cuba",
+   "path": "care",
+   "current": "\"Set tiny plugs close together in fine, nutrient-rich soil under strong light. Keep CO2 steady from the first day.\"",
+   "proposed": "\"Set tiny plugs close together in fine, nutrient-rich soil under strong light. Keep CO2 steady from the first day. Bermuda prohibits keeping this invasive species.\"",
+   "reason": "Bermuda's Invasive Alien Species Act lists both scientific names in Schedule 1, entry 81.",
+   "sourceUrl": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/2021/Invasive%20Alien%20Species%20Act%202021",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "glossostigma",
+   "path": "care",
+   "current": "\"Plant single stems at an angle in rich soil and light them well so runners stay flat. Soft water and added CO2 speed it up.\"",
+   "proposed": "\"Plant single stems at an angle in rich soil and light them well so runners stay flat. Soft water and added CO2 speed it up. Bermuda prohibits keeping this invasive species.\"",
+   "reason": "Bermuda's Invasive Alien Species Act lists Glossostigma elatinoides in Schedule 1, entry 80.",
+   "sourceUrl": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/2021/Invasive%20Alien%20Species%20Act%202021",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-hairgrass",
+   "path": "care",
+   "current": "\"Push small tufts deep into fine substrate and space them evenly. It copes with cooler tanks, and CO2 or stronger light speeds up the lawn.\"",
+   "proposed": "\"Push small tufts deep into fine substrate and space them evenly. It copes with cooler tanks, and CO2 or stronger light speeds up the lawn. Bermuda prohibits keeping this invasive species.\"",
+   "reason": "Bermuda's Invasive Alien Species Act lists Eleocharis acicularis in Schedule 1, entry 78.",
+   "sourceUrl": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/2021/Invasive%20Alien%20Species%20Act%202021",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marsilea-minuta",
+   "path": "care",
+   "current": "\"Plant small rhizome pieces across the foreground and feed the roots. It accepts poor light and warm water, though better light keeps it lower.\"",
+   "proposed": "\"Plant small rhizome pieces across the foreground and feed the roots. It accepts poor light and warm water, though better light keeps it lower. Louisiana and Oklahoma regulate it as a noxious aquatic plant.\"",
+   "reason": "Both states explicitly list Marsilea minuta among regulated invasive aquatic plants. Louisiana requires a permit for importation.",
+   "sourceUrl": "https://iwgs.org/invasive-species/regulated-and-prohibited-aquatic-plants-usa/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "utricularia-graminifolia",
+   "path": "care",
+   "current": "\"Use soft, slightly acidic water and a lean or well-aged substrate, with steady CO2. Many keepers root it above water on damp soil before flooding the tank.\"",
+   "proposed": "\"Use soft, slightly acidic water and a lean or well-aged substrate, with steady CO2. Many keepers grow this rootless plant on damp soil before flooding the tank.\"",
+   "reason": "Bladderworts lack true roots. This species spreads and anchors itself through stolons, although it can be started above water.",
+   "sourceUrl": "https://weedid.missouri.edu/weedinfo.cfm?weed_id=298",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "utricularia-graminifolia",
+   "path": "problems",
+   "current": "\"Hard water, fresh rich soil and heavy fertiliser can make it stall or melt. Its tiny traps only catch microscopic prey, so fish are safe.\"",
+   "proposed": "\"Ammonia spikes in new tanks can make it melt. It tolerates moderately hard water and rich fertilisation. Its tiny traps only catch microscopic prey, so fish are safe.\"",
+   "reason": "The 2Hr Aquarist explicitly rejects these fertiliser and hardness claims. Green Aqua's cultivation trial also found that rich soil and liquid fertilisers were tolerated, with ammonia during startup the main concern.",
+   "sourceUrl": "https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-utricularia-graminifolia",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "java-fern-trident",
+   "note": "I could not verify that its narrower leaves tear more easily than ordinary Java fern leaves."
+  },
+  {
+   "id": "african-water-fern",
+   "note": "Aquarium Co-Op and Aquasabi recommend it for cichlids, while other growers warn that large cichlids and goldfish damage its leaves."
+  },
+  {
+   "id": "dwarf-hairgrass-parvula",
+   "note": "Bermuda prohibits true Eleocharis parvula. The aquarium plant sold under that name is often E. pusilla, a distinct species."
+  },
+  {
+   "id": "marsilea-minuta",
+   "note": "Kew accepts M. crenata separately, but some taxonomies combine them and the aquarium trade has used both names for this plant."
+  },
+  {
+   "id": "utricularia-graminifolia",
+   "note": "The International Waterlily and Water Gardening Society lists all Utricularia as regulated in Puerto Rico. I could not confirm the current restriction in primary legislation."
+  }
+ ]
+}

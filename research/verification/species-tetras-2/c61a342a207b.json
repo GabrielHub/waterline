@@ -1,0 +1,135 @@
+{
+ "file": "species-tetras-2",
+ "ids": [
+  "banded-leporinus",
+  "beckfords-pencilfish",
+  "black-barred-myleus",
+  "black-winged-hatchetfish",
+  "coral-red-pencilfish",
+  "dwarf-pencilfish",
+  "hockeystick-pencilfish",
+  "purple-pencilfish",
+  "one-lined-pencilfish",
+  "three-lined-pencilfish",
+  "barred-pencilfish",
+  "giant-silver-hatchetfish"
+ ],
+ "hashes": {
+  "banded-leporinus": "13bb529291a4",
+  "beckfords-pencilfish": "b9cc53c9d326",
+  "black-barred-myleus": "7800e2234be2",
+  "black-winged-hatchetfish": "62d75ed1be33",
+  "coral-red-pencilfish": "d1ce814ac43b",
+  "dwarf-pencilfish": "6e3d99f7e404",
+  "hockeystick-pencilfish": "f148935766cf",
+  "purple-pencilfish": "4736ea4b0fbf",
+  "one-lined-pencilfish": "9e446715e81a",
+  "three-lined-pencilfish": "15efa2441619",
+  "barred-pencilfish": "7c99a44c4c5c",
+  "giant-silver-hatchetfish": "cf61049114ff"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "banded-leporinus",
+  "beckfords-pencilfish",
+  "black-barred-myleus",
+  "black-winged-hatchetfish",
+  "coral-red-pencilfish",
+  "dwarf-pencilfish",
+  "hockeystick-pencilfish",
+  "purple-pencilfish",
+  "one-lined-pencilfish",
+  "three-lined-pencilfish",
+  "barred-pencilfish",
+  "giant-silver-hatchetfish"
+ ],
+ "corrections": [
+  {
+   "id": "beckfords-pencilfish",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"jumper\",\"slow-eater\"]",
+   "proposed": "[\"needs-cover\",\"jumper\"]",
+   "reason": "A firsthand husbandry account in Tropical Fish Hobbyist describes vigorous feeding that can leave shy tankmates without food.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/freshwater/anything-but-tetras-the-joy-of-keeping-pencilfish",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-barred-myleus",
+   "path": "origin",
+   "current": "\"Middle and lower Amazon, Nanay and upper Orinoco\"",
+   "proposed": "\"Amazon and Orinoco basins in Brazil and Venezuela\"",
+   "reason": "The 2024 taxonomic revision assigns the Nanay population to Myloplus aylan and restricts M. schomburgkii to Brazil and Venezuela.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/fFG9HTqKTjCs4Z4W3MxwSLJ/?format=pdf&lang=en#page=22",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-pencilfish",
+   "path": "sexing",
+   "current": "\"Females are deeper-bodied; most males have thickened anal fin rays and stronger red.\"",
+   "proposed": "\"Females are deeper-bodied. Males are slimmer and often brighter, with thickened anal fin rays in some populations.\"",
+   "reason": "Thickened anal fin rays occur in particular geographical forms. The original taxonomic review describes males with unmodified rays.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/nannostomus-marginatus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "one-lined-pencilfish",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Mike Wise documented a surviving fry from an aquarium containing an identified adult trio in July 2022. Fishkeeper also reports successful but difficult aquarium breeding.",
+   "sourceUrl": "https://apistogramma.com/forum/threads/some-species-will-not-be-exported-from-colombia-for-a-while.24585/post-117892",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "barred-pencilfish",
+   "path": "flags",
+   "current": "[\"blackwater\",\"needs-cover\",\"jumper\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"blackwater\",\"needs-cover\",\"jumper\",\"slow-eater\",\"wild-caught\",\"conspecific-aggression\"]",
+   "reason": "Rival males regularly spar and fin damage within the shoal is common enough to warrant the same warning used for other aggressive pencilfish.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/nannostomus-espei/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "giant-silver-hatchetfish",
+   "path": "care",
+   "current": "\"The largest hatchetfish needs open surface area more than depth. A weighted, gap-free lid is essential, and nitrate should stay low because it reacts poorly to neglected water.\"",
+   "proposed": "\"This large hatchetfish needs open surface area more than depth. A weighted, gap-free lid is essential, and nitrate should stay low because it reacts poorly to neglected water.\"",
+   "reason": "FishBase lists Gasteropelecus maculatus at 7.4 cm standard length and Thoracocharax securis at 6.8 cm. The claim that this is the largest species is inaccurate.",
+   "sourceUrl": "https://fishbase.se/identification/SpeciesList.php?famcode=109",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "banded-leporinus",
+   "note": "The 20-year lifespan endpoint lacks strong documentation, although keepers report individuals reaching 17 years."
+  },
+  {
+   "id": "beckfords-pencilfish",
+   "note": "Sources disagree on dwarf shrimp safety. Adults often coexist successfully, but small shrimp and young are vulnerable."
+  },
+  {
+   "id": "black-barred-myleus",
+   "note": "The recent species split complicates older adult-size and captive-breeding reports. The stated size remains plausible."
+  },
+  {
+   "id": "black-winged-hatchetfish",
+   "note": "Published breeding accounts conflict, and I could not confirm that groups below ten often stop feeding."
+  },
+  {
+   "id": "purple-pencilfish",
+   "note": "Male aggression is documented, but I could not confirm the specific claim about competition with coral red pencilfish."
+  },
+  {
+   "id": "giant-silver-hatchetfish",
+   "note": "Reliable species-specific evidence for adult dwarf shrimp safety is limited."
+  }
+ ]
+}

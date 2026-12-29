@@ -1,0 +1,151 @@
+{
+ "file": "species-dwarf-cichlids",
+ "ids": [
+  "bolivian-ram",
+  "cameroon-kribensis",
+  "checkerboard-cichlid",
+  "discus",
+  "dwarf-flag-acara",
+  "giant-krib",
+  "golden-eyed-dwarf-cichlid",
+  "goldhead-nannacara",
+  "hongsloi-apistogramma",
+  "humphead-dwarf-acara",
+  "inca-dwarf-cichlid",
+  "keyhole-cichlid"
+ ],
+ "hashes": {
+  "bolivian-ram": "e64b88ca1873",
+  "cameroon-kribensis": "caea33d0e456",
+  "checkerboard-cichlid": "87ade3f7d604",
+  "discus": "04c249b8b7d3",
+  "dwarf-flag-acara": "2c44e35c0011",
+  "giant-krib": "d857912985ac",
+  "golden-eyed-dwarf-cichlid": "ef4e91359819",
+  "goldhead-nannacara": "479a993f584a",
+  "hongsloi-apistogramma": "3d94bcaaad49",
+  "humphead-dwarf-acara": "c1981d57bc4d",
+  "inca-dwarf-cichlid": "0f1857bc2a07",
+  "keyhole-cichlid": "02736ed9cf3b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "bolivian-ram",
+  "cameroon-kribensis",
+  "checkerboard-cichlid",
+  "discus",
+  "dwarf-flag-acara",
+  "giant-krib",
+  "golden-eyed-dwarf-cichlid",
+  "goldhead-nannacara",
+  "hongsloi-apistogramma",
+  "humphead-dwarf-acara",
+  "inca-dwarf-cichlid",
+  "keyhole-cichlid"
+ ],
+ "corrections": [
+  {
+   "id": "checkerboard-cichlid",
+   "path": "groupNote",
+   "current": "\"Buy 6 to 8 or more with extra females. It moves in loose groups over the sand and frets when alone.\"",
+   "proposed": "\"Buy 6 to 8 youngsters with extra females. They move in loose groups, but adult males need separate territories and may need separating.\"",
+   "reason": "Juveniles shoal, but mature males become territorial. Keeping several adult males together in the stated minimum tank risks aggression.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/will-checkerboard-cichlids-suit-my-set-up/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "discus",
+   "path": "aliases",
+   "current": "[\"Blue Discus\",\"Brown Discus\",\"Green Discus\",\"Symphysodon haraldi\",\"Symphysodon tarzoo\",\"Domestic Discus\"]",
+   "proposed": "[\"Blue Discus\",\"Brown Discus\",\"Symphysodon haraldi\",\"Domestic Discus\"]",
+   "reason": "FishBase and the taxonomic revision by Ready and colleagues distinguish the western green discus, Symphysodon tarzoo, from S. aequifasciatus. The former is a separate species under this classification.",
+   "sourceUrl": "https://www.fishbase.se/summary/Symphysodon-tarzoo.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "goldhead-nannacara",
+   "path": "groupNote",
+   "current": "\"Keep one male with one female, or with several females in 100 cm or more.\"",
+   "proposed": "\"Keep one male with one female. For several females, provide a much larger tank with territories about 60 cm apart.\"",
+   "reason": "Breeding females defend substantial territories and can kill other fish in cramped quarters. A 100 cm tank cannot reliably accommodate several such territories.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/goldhead-nannacara-",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "goldhead-nannacara",
+   "path": "care",
+   "current": "\"Add it only to a mature tank with soft, acidic water, since new set-ups and rising nitrate kill it. Shade from floating plants and leaf litter matches the dim creeks it comes from.\"",
+   "proposed": "\"Add it only to a mature tank with soft, acidic water, and keep nitrate low with regular water changes. Shade from floating plants and leaf litter matches the dim creeks it comes from.\"",
+   "reason": "The species is sensitive to elevated nitrate. A rise in nitrate alone is not necessarily lethal, since nitrate is a normal product of biological filtration.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/cichlids/goldhead-nannacara-",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hongsloi-apistogramma",
+   "path": "compatibility",
+   "current": "\"Keep with cardinal tetras, pencilfish or small hatchetfish over an open sandy floor. Macmaster's and viejita dwarf cichlids are close relatives that will crossbreed, so never combine them.\"",
+   "proposed": "\"Keep with cardinal tetras, pencilfish or small hatchetfish over an open sandy floor. Avoid mixing with Macmaster's or viejita dwarf cichlids because crossbreeding is possible.\"",
+   "reason": "Apistogramma specialist Mike Wise explains that Hongslo's and Macmaster's belong to different species complexes and are unlikely to cross when suitable mates are available. Crossbreeding is possible, not inevitable.",
+   "sourceUrl": "https://apistogramma.com/forum/threads/macmasteri-and-hongsloi.22949/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "humphead-dwarf-acara",
+   "path": "groupNote",
+   "current": "\"Keep a pair, or grow out 6 young fish and let two pair off.\"",
+   "proposed": "\"Keep a pair, or grow out 6 young fish and remove the others as soon as a pair forms.\"",
+   "reason": "A Greater Chicago Cichlid Association breeder documented a newly formed pair killing subordinate fish in a tank close to the stated minimum volume.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/south-american-cichlids/378-laetacara-araguaiae",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "inca-dwarf-cichlid",
+   "path": "minGroup",
+   "current": "2",
+   "proposed": "1",
+   "reason": "A single male can thrive in a community aquarium, as the record's own group note correctly states. A pair is unnecessary for routine keeping.",
+   "sourceUrl": "https://dwarfcichlid.com/apistogramma/baenschi/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "keyhole-cichlid",
+   "path": "flags",
+   "current": "[\"needs-cover\",\"shrimp-eater\"]",
+   "proposed": "[\"needs-cover\",\"shrimp-eater\",\"territorial\"]",
+   "reason": "Seriously Fish and Fishkeeper both document territorial behaviour in breeding pairs, which can defend an area roughly 60 cm across.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/cleithracara-maronii/",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "cameroon-kribensis",
+   "note": "I could verify crossing between locality forms, but could not establish that P. kribensis crosses with both P. pulcher and P. sacrimontis."
+  },
+  {
+   "id": "checkerboard-cichlid",
+   "note": "Published adult group and tank recommendations vary considerably. I could not establish a reliable minimum length for six adults or confirm that most traded fish are wild caught."
+  },
+  {
+   "id": "discus",
+   "note": "The stated origin matches broader historical treatments of discus. FishBase restricts S. aequifasciatus to the eastern Amazon, while domestic strains complicate the record's geographical scope."
+  },
+  {
+   "id": "goldhead-nannacara",
+   "note": "FishBase and Fishkeeper support smaller sizes, while experienced breeders report males around 10 cm and occasionally 12 cm. Published minimum tank lengths also differ."
+  },
+  {
+   "id": "humphead-dwarf-acara",
+   "note": "Reported adult lengths vary from approximately 5 to 8 cm. I found limited reliable species-specific evidence for medication sensitivity."
+  }
+ ]
+}

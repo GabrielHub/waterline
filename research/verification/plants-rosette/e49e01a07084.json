@@ -1,0 +1,143 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "crinum-calamistratum",
+  "crinum-natans",
+  "crinum-thaianum",
+  "blyxa-japonica",
+  "blyxa-aubertii",
+  "eriocaulon-cinereum",
+  "java-fern-narrow",
+  "java-fern-needle-leaf",
+  "java-fern-philippine",
+  "java-fern-tropica",
+  "mini-bolbitis",
+  "water-sprite"
+ ],
+ "hashes": {
+  "crinum-calamistratum": "75534efbe39a",
+  "crinum-natans": "f3e9e7f4febc",
+  "crinum-thaianum": "d1cf015a7b97",
+  "blyxa-japonica": "e6ca4758c464",
+  "blyxa-aubertii": "d034cfef66e9",
+  "eriocaulon-cinereum": "217fbabe3c15",
+  "java-fern-narrow": "329c5765b8da",
+  "java-fern-needle-leaf": "2e34621324aa",
+  "java-fern-philippine": "d8c33316ab8e",
+  "java-fern-tropica": "2dd0237c9b1b",
+  "mini-bolbitis": "3f6d22718703",
+  "water-sprite": "06f935e8a6b9"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "crinum-calamistratum",
+  "crinum-natans",
+  "crinum-thaianum",
+  "blyxa-japonica",
+  "blyxa-aubertii",
+  "eriocaulon-cinereum",
+  "java-fern-narrow",
+  "java-fern-needle-leaf",
+  "java-fern-philippine",
+  "java-fern-tropica",
+  "mini-bolbitis",
+  "water-sprite"
+ ],
+ "corrections": [
+  {
+   "id": "blyxa-japonica",
+   "path": "problems",
+   "current": "\"Dim light makes it tall, loose and green. Hard water and lean gravel lead to slow decline, and digging fish uproot it easily.\"",
+   "proposed": "\"Dim light makes it tall, loose and green. It can grow well in hard water with enough nutrients. Digging fish uproot it easily.\"",
+   "reason": "Established plants can thrive at 10 dGH or higher. Nutrient availability can explain poor growth in harder water.",
+   "sourceUrl": "https://www.2hraquarist.com/en-au/blogs/freshwater-aquarium-plants-guide/how-to-grow-blyxa-japonica",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "blyxa-aubertii",
+   "path": "aliases",
+   "current": "[\"Blyxa echinosperma\"]",
+   "proposed": "[\"Blyxa ceylanica\"]",
+   "reason": "Kew accepts Blyxa echinosperma as a separate species. Blyxa ceylanica is a documented synonym of Blyxa aubertii.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/431616-1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blyxa-aubertii",
+   "path": "problems",
+   "current": "\"It is an annual in nature and can be short-lived, so keep young plants coming. The leaves are fragile and tear in strong flow or among boisterous fish.\"",
+   "proposed": "\"It can be annual or perennial in nature and may be short-lived in aquariums, so keep young plants coming. The leaves are fragile and tear in strong flow or among boisterous fish.\"",
+   "reason": "Kew records both annual and perennial life cycles for this species.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/431616-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "eriocaulon-cinereum",
+   "path": "care",
+   "current": "\"Needs soft water, strong light, 20 to 30 mg/L of CO2 and an active planted-tank soil. Its roots run about three times as deep as its leaves are long.\"",
+   "proposed": "\"Prefers soft water but also grows well in moderately hard water. Give it strong light, 20 to 30 mg/L of CO2 and rich soil. Roots can reach three times the leaf length.\"",
+   "reason": "Tropica confirms that moderately hard water is suitable. The reported root measurement describes potential root length rather than required substrate depth.",
+   "sourceUrl": "https://tropica.com/products/eriocaulon-cinereum",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "java-fern-needle-leaf",
+   "path": "aliases",
+   "current": "[\"Microsorum pteropus 'True Needle Leaf'\",\"Microsorum pteropus 'Taiwan'\",\"Microsorum sp. 'Mini'\"]",
+   "proposed": "[\"Microsorum pteropus 'True Needle Leaf'\",\"Microsorum sp. 'Mini'\"]",
+   "reason": "Taiwan is a distinct, larger form frequently mislabeled as Needle Leaf. Its mature leaves can reach 45 cm long and 2 cm wide.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/microsorum-pteropus-taiwan",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mini-bolbitis",
+   "path": "scientific",
+   "current": "\"Bolbitis heteroclita 'Difformis'\"",
+   "proposed": "\"Bolbitis difformis\"",
+   "reason": "Kew accepts Bolbitis difformis as a separate Philippine species following its formal recognition in 2021.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77222765-1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "mini-bolbitis",
+   "path": "aliases",
+   "current": "[\"Bolbitis difformis\",\"Bolbitis sp. 'Baby Leaf'\",\"Edanyoa difformis\",\"Dwarf water fern\"]",
+   "proposed": "[\"Bolbitis heteroclita 'Difformis'\",\"Bolbitis sp. 'Baby Leaf'\",\"Edanyoa difformis\",\"Dwarf water fern\"]",
+   "reason": "Retain the familiar aquarium trade name as an alias after promoting the accepted scientific name.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/bolbitis-heteroclita-difformis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "water-sprite",
+   "path": "care",
+   "current": "\"Plant it or let it float. Either way it soaks up nitrate, shelters fry, and gives gouramis and bettas something to anchor bubble nests to.\"",
+   "proposed": "\"Plant it or let it float. It takes up nitrate, shelters fry and supports bubble nests. California lists it as a noxious weed. Check local rules and never release it outdoors.\"",
+   "reason": "California explicitly lists Ceratopteris thalictroides under its noxious weed regulation, 3 CCR § 4500.",
+   "sourceUrl": "https://www.law.cornell.edu/regulations/california/3-CCR-4500",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "crinum-natans",
+   "note": "Tropica reports a width of 20 to 30 cm. The stated 60 cm spread may include trailing leaves, but I could not verify it."
+  },
+  {
+   "id": "crinum-thaianum",
+   "note": "Published widths are generally 20 to 30 cm. I could not confirm the 50 cm upper estimate for an individual plant."
+  },
+  {
+   "id": "java-fern-needle-leaf",
+   "note": "Slow growth is documented, but I could not establish its comparative resistance to goldfish or cichlids or greater susceptibility to tearing."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "cryptocoryne-undulata",
+  "cryptocoryne-balansae",
+  "cryptocoryne-retrospiralis",
+  "cryptocoryne-spiralis",
+  "cryptocoryne-usteriana",
+  "cryptocoryne-aponogetifolia",
+  "cryptocoryne-affinis",
+  "cryptocoryne-pontederiifolia",
+  "cryptocoryne-albida",
+  "cryptocoryne-cordata",
+  "cryptocoryne-ciliata",
+  "cryptocoryne-hudoroi"
+ ],
+ "hashes": {
+  "cryptocoryne-undulata": "17003ed26bf0",
+  "cryptocoryne-balansae": "1f4ee0c4066d",
+  "cryptocoryne-retrospiralis": "f74ece4dc9c4",
+  "cryptocoryne-spiralis": "b3ce1a6d1f63",
+  "cryptocoryne-usteriana": "818a8f474d93",
+  "cryptocoryne-aponogetifolia": "6430475ff35a",
+  "cryptocoryne-affinis": "8931e4e193f5",
+  "cryptocoryne-pontederiifolia": "bcff97e3f542",
+  "cryptocoryne-albida": "7dc18fc146fe",
+  "cryptocoryne-cordata": "c1e4d0328cb5",
+  "cryptocoryne-ciliata": "b56d37566ea2",
+  "cryptocoryne-hudoroi": "3ef16df55d2e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "cryptocoryne-undulata",
+  "cryptocoryne-balansae",
+  "cryptocoryne-retrospiralis",
+  "cryptocoryne-spiralis",
+  "cryptocoryne-usteriana",
+  "cryptocoryne-aponogetifolia",
+  "cryptocoryne-affinis",
+  "cryptocoryne-pontederiifolia",
+  "cryptocoryne-albida",
+  "cryptocoryne-cordata",
+  "cryptocoryne-ciliata",
+  "cryptocoryne-hudoroi"
+ ],
+ "corrections": [
+  {
+   "id": "cryptocoryne-retrospiralis",
+   "path": "problems",
+   "current": "\"Most plants sold as retrospiralis or tonkinensis are this variety. Shade makes it sparse and leggy.\"",
+   "proposed": "\"Plants sold as retrospiralis are often this variety. The old aquarium plant called tonkinensis is var. kubotae. Shade makes it sparse and leggy.\"",
+   "reason": "The 2015 taxonomic description identifies the long-established aquarium plant sold as tonkinensis as var. kubotae.",
+   "sourceUrl": "https://www.cryptocoryneworld.org/Document%20service_files/Jacobsen2015d-kub_TFB%2043_p104-110.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cryptocoryne-spiralis",
+   "path": "problems",
+   "current": "\"Its strong roots make it hard to move once settled, so choose the spot first. Named for its twisted flower, not its leaves, which are flat.\"",
+   "proposed": "\"Its strong roots make it hard to move once settled, so choose the spot first. Named for its twisted flower. The leaves can have wavy edges.\"",
+   "reason": "The submerged leaves of commercially grown plants can be arching with distinctly wavy margins. Leaf shape varies between forms.",
+   "sourceUrl": "https://www.aquasabi.de/Cryptocoryne-spiralis_1",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "cryptocoryne-affinis",
+   "path": "care",
+   "current": "\"An old favourite with dark, silky leaves and often wine-red undersides. It thrives in low light, and spacing plants out keeps them near 10 cm.\"",
+   "proposed": "\"An old favourite with dark, silky leaves and often wine-red undersides. It thrives in low light. Stronger light and wide spacing keep it near 10 cm.\"",
+   "reason": "The compact 10 cm growth habit is associated with stronger lighting as well as spacing. Low light encourages taller growth.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/cryptocoryne-affinis",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cryptocoryne-albida",
+   "path": "scientific",
+   "current": "\"Cryptocoryne albida\"",
+   "proposed": "\"Cryptocoryne crispatula var. albida\"",
+   "reason": "Kew and EPPO accept this plant as a variety of C. crispatula. Cryptocoryne albida is the former scientific name.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77301596-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cryptocoryne-cordata",
+   "path": "scientific",
+   "current": "\"Cryptocoryne cordata var. siamensis\"",
+   "proposed": "\"Cryptocoryne siamensis var. siamensis\"",
+   "reason": "The 2023 revision restored C. siamensis to species rank. This variety includes C. blassii and the Rosanervig cultivar. Kew accepts the revised classification.",
+   "sourceUrl": "https://www.cryptocoryneworld.org/Document%20service_files/Aroideana-46N3-2023%20p1-23%20cordata.pdf#page=9",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "cryptocoryne-cordata",
+   "path": "aliases.1",
+   "current": "\"Cryptocoryne siamensis\"",
+   "proposed": "\"Cryptocoryne cordata var. siamensis\"",
+   "reason": "Preserves the former scientific name as a searchable synonym after updating the accepted name.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77110098-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cryptocoryne-ciliata",
+   "path": "propagation",
+   "current": "\"One variety makes long runners. The other grows short side shoots that snap off and root.\"",
+   "proposed": "\"Two varieties make long runners. The third, var. latifolia, grows short side shoots that snap off and root.\"",
+   "reason": "Three varieties are recognized. Both var. ciliata and var. bogneri produce long rooting runners, while var. latifolia produces short, fragile shoots.",
+   "sourceUrl": "https://www.cryptocoryneworld.org/Document%20service_files/CBO.pdf#page=6",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "cryptocoryne-undulata",
+   "note": "Tropical Fish Hobbyist recommends established plants for Rift Lake cichlids, but resistance to grazing and digging remains uncertain."
+  },
+  {
+   "id": "cryptocoryne-balansae",
+   "note": "Some expert sources recommend it for African cichlid tanks, but reliable resistance to destructive fish is less clear."
+  },
+  {
+   "id": "cryptocoryne-affinis",
+   "note": "Documented success with less destructive African cichlids does not establish general fish resistance."
+  },
+  {
+   "id": "cryptocoryne-hudoroi",
+   "note": "Its rarity is documented, but I could not verify that most available plants come from other hobbyists."
+  }
+ ]
+}

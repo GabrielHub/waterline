@@ -1,0 +1,137 @@
+{
+ "file": "species-loaches",
+ "ids": [
+  "clown-loach",
+  "banded-tiger-loach",
+  "green-tiger-loach",
+  "redfin-tiger-loach",
+  "yoyo-loach",
+  "zebra-loach",
+  "polka-dot-loach",
+  "emperor-botia",
+  "queen-loach",
+  "burmese-loach",
+  "ladder-loach",
+  "dwarf-chain-loach"
+ ],
+ "hashes": {
+  "clown-loach": "bee24841a301",
+  "banded-tiger-loach": "960d07140d1b",
+  "green-tiger-loach": "6bb438e59b39",
+  "redfin-tiger-loach": "3221c985f573",
+  "yoyo-loach": "18ba400c7285",
+  "zebra-loach": "9c710127fcd2",
+  "polka-dot-loach": "8231fe9047c5",
+  "emperor-botia": "44170d0825ba",
+  "queen-loach": "03678df35e55",
+  "burmese-loach": "d4d13a2fcf9c",
+  "ladder-loach": "53d2a8f62dfc",
+  "dwarf-chain-loach": "3fde8375d39a"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "clown-loach",
+  "banded-tiger-loach",
+  "green-tiger-loach",
+  "redfin-tiger-loach",
+  "yoyo-loach",
+  "zebra-loach",
+  "polka-dot-loach",
+  "emperor-botia",
+  "queen-loach",
+  "burmese-loach",
+  "ladder-loach",
+  "dwarf-chain-loach"
+ ],
+ "corrections": [
+  {
+   "id": "clown-loach",
+   "path": "care",
+   "current": "\"Shop fish are 4 to 6 cm, but adults reach 20 to 30 cm and can outlive a family dog, so plan a 180 x 60 cm tank for the group from the start. They catch white spot easily when chilled or moved; add them only to a mature tank and use reduced doses of medication.\"",
+   "proposed": "\"Shop fish are 4 to 6 cm, but adults reach 20 to 30 cm and can outlive a family dog, so plan a 180 x 60 cm tank for the group from the start. They catch white spot easily when chilled or moved. Add them only to a mature tank and follow the medication's dosing instructions for loaches.\"",
+   "reason": "Reduced dosing depends on the medication. Aquarium Co-Op explicitly warns that half-strength Ich-X can fail to kill the parasite. Hikari confirms its standard dose is suitable for sensitive fish.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/how-to-treat-ich-on-freshwater-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "clown-loach",
+   "path": "groupNote",
+   "current": "\"Six is the floor and ten is better. They form a pecking order led by the largest female, and a lone fish becomes withdrawn or bad tempered.\"",
+   "proposed": "\"Six is the floor and ten is better. The largest fish usually leads the group and is often female. A lone fish can become withdrawn or bad tempered.\"",
+   "reason": "Seriously Fish, Loaches Online and Practical Fishkeeping describe female leadership as common but not universal.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/chromobotia-macracanthus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "yoyo-loach",
+   "path": "groupNote",
+   "current": "\"Keep 6 or more. They squabble over rank and darken to grey while sparring, which is normal; a pair or trio leaves one fish under constant pressure.\"",
+   "proposed": "\"Keep 6 or more. They squabble over rank and fade to grey while sparring, which is normal. In a pair or trio one fish can come under constant pressure.\"",
+   "reason": "Greying out during dominance displays involves losing colour and pattern contrast, making the fish paler. Seriously Fish and Loaches Online both describe this behaviour.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/botia-almorhae/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "polka-dot-loach",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Practical Fishkeeping documented a successful home aquarium spawning in 2008. Seriously Fish also records the juvenile recovered from that aquarium. Natural breeding remains exceptionally rare.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-news/fishkeeper-breeds-botia-kubotai/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "queen-loach",
+   "path": "flags",
+   "current": "[\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\"]",
+   "proposed": "[\"fin-nipper\",\"snail-eater\",\"shrimp-eater\",\"needs-cover\",\"jumper\",\"digger\",\"fine-sand\",\"scaleless\",\"medication-sensitive\",\"high-oxygen\"]",
+   "reason": "Loaches Online documents this species nipping even much larger clown loaches. Fishkeeper and Seriously Fish also warn against long-finned tank mates. The existing compatibility text already acknowledges this risk.",
+   "sourceUrl": "https://www.loaches.com/articles/an-introduction-to-keeping-botia/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "clown-loach",
+   "note": "The scaleless flag appears throughout this batch. Botiids have tiny scales, but care guides commonly use scaleless as a medication precaution. Its intended meaning determines whether the flag needs changing."
+  },
+  {
+   "id": "banded-tiger-loach",
+   "note": "Reliable species-specific lifespan data are scarce. The stated 10 to 15 years is plausible but poorly documented."
+  },
+  {
+   "id": "green-tiger-loach",
+   "note": "Specialist sources support the care requirements, but the 15-year upper lifespan and exact 8 cm tank mate cutoff are poorly documented."
+  },
+  {
+   "id": "redfin-tiger-loach",
+   "note": "The 15-year upper lifespan lacks strong species-specific evidence."
+  },
+  {
+   "id": "yoyo-loach",
+   "note": "Seriously Fish identifies several traded forms alongside Botia lohachata and hybrids. Their relative prevalence is unresolved, so the claim that most are lohachata or hybrids is uncertain."
+  },
+  {
+   "id": "emperor-botia",
+   "note": "Species-specific longevity evidence is limited. Practical Fishkeeping supports mixing with other botias when a full group is unavailable, although same-species groups remain preferable."
+  },
+  {
+   "id": "queen-loach",
+   "note": "Several species profiles report 5 to 8 years, while some sellers report 8 to 15 years. Reliable longevity studies are lacking."
+  },
+  {
+   "id": "burmese-loach",
+   "note": "Published aquarium lifespan estimates range from about 6 years to more than 10. The stated range remains uncertain."
+  },
+  {
+   "id": "ladder-loach",
+   "note": "The traded fish often belongs to an unresolved upper Brahmaputra form. Adult size and lifespan estimates vary with identification."
+  }
+ ]
+}

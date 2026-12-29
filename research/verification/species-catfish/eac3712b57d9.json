@@ -1,0 +1,271 @@
+{
+ "file": "species-catfish",
+ "ids": [
+  "asian-sun-catfish",
+  "black-lancer-catfish",
+  "dwarf-anchor-catfish",
+  "salween-rock-catfish",
+  "bumblebee-akysis",
+  "hillstream-catfish",
+  "loach-catfish",
+  "gold-hovering-catfish",
+  "shadow-catfish",
+  "dwarf-pangasius",
+  "iridescent-shark",
+  "paroon-shark"
+ ],
+ "hashes": {
+  "asian-sun-catfish": "e143e9fbbad8",
+  "black-lancer-catfish": "8cb34b4bda78",
+  "dwarf-anchor-catfish": "4e94277f2736",
+  "salween-rock-catfish": "069145b3c2d1",
+  "bumblebee-akysis": "890335116c29",
+  "hillstream-catfish": "f889e645f619",
+  "loach-catfish": "739e2fedd15e",
+  "gold-hovering-catfish": "1f5a75fd7aea",
+  "shadow-catfish": "532334380338",
+  "dwarf-pangasius": "08f24cc99d52",
+  "iridescent-shark": "8b558c774161",
+  "paroon-shark": "8c530b21f8c4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "asian-sun-catfish",
+  "black-lancer-catfish",
+  "dwarf-anchor-catfish",
+  "salween-rock-catfish",
+  "bumblebee-akysis",
+  "hillstream-catfish",
+  "loach-catfish",
+  "gold-hovering-catfish",
+  "shadow-catfish",
+  "dwarf-pangasius",
+  "iridescent-shark",
+  "paroon-shark"
+ ],
+ "corrections": [
+  {
+   "id": "asian-sun-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"fine-sand\",\"predator\",\"shrimp-eater\",\"nocturnal\",\"venomous\"]",
+   "reason": "Wright documented paired venom glands in this species in Table 2-1, page 74. Seriously Fish and ScotCat also describe it as nocturnal.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=81",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-lancer-catfish",
+   "path": "diet",
+   "current": "\"carnivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "FishBase and ScotCat report consumption of plant detritus alongside benthic animals. Seriously Fish recommends regular vegetable-enriched food.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/bagrichthys-macracanthus/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "black-lancer-catfish",
+   "path": "foods",
+   "current": "[\"frozen bloodworm\",\"chopped earthworm\",\"mysis\",\"small sinking granules\"]",
+   "proposed": "[\"frozen bloodworm\",\"chopped earthworm\",\"mysis\",\"small sinking granules\",\"spirulina wafers\"]",
+   "reason": "The feeding guide specifically recommends regularly offering sinking foods containing vegetable matter or spirulina.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/bagrichthys-macracanthus/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bumblebee-akysis",
+   "path": "aliases.2",
+   "current": "\"Burmese Marble Cat (relatives)\"",
+   "proposed": "\"Orange-Banded Stream Catfish\"",
+   "reason": "Burmese Marble Catfish refers to Akysis prashadi. Orange-Banded Stream Catfish is an established name for Akysis vespa.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/akysis-vespa/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "bumblebee-akysis",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"burrower\",\"cool-water\",\"high-oxygen\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"nocturnal\",\"needs-cover\",\"fine-sand\",\"burrower\",\"cool-water\",\"high-oxygen\",\"slow-eater\",\"wild-caught\",\"venomous\"]",
+   "reason": "The dorsal and pectoral fin spines have venom apparatus and can inflict painful stings.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/akysis-vespa/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "bumblebee-akysis",
+   "path": "breeding",
+   "current": "\"not-in-aquaria\"",
+   "proposed": "\"advanced\"",
+   "reason": "Successful aquarium spawning and development of the fry are documented by Practical Fishkeeping, ScotCat and Seriously Fish.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/akysis-vespa/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "bumblebee-akysis",
+   "path": "minGroup",
+   "current": "4",
+   "proposed": "1",
+   "reason": "Seriously Fish explicitly reports that this species can be maintained singly or in groups. Four is not a required minimum.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/akysis-vespa/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "hillstream-catfish",
+   "path": "origin",
+   "current": "\"Hill streams of the Ganges and Indus drainages in India, Nepal, Bangladesh and Pakistan\"",
+   "proposed": "\"Hill streams of the Ganges drainage in India, with records from Nepal and Bangladesh requiring confirmation\"",
+   "reason": "The taxonomic review assigns the Indus records to Glyptothorax sufii and questions the identification of records from Nepal and Bangladesh.",
+   "sourceUrl": "https://mapress.com/zootaxa/2006f/zt01345p096.pdf#page=56",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "loach-catfish",
+   "path": "aliases",
+   "current": "[\"Torrent Catfish\",\"Crevice Cat (Amblyceps mangois)\"]",
+   "proposed": "[\"Torrent Catfish\"]",
+   "reason": "Amblyceps mangois is a separate species with diagnostic differences from Amblyceps foratum.",
+   "sourceUrl": "https://www.scotcat.com/amblycipitidae/amblyceps_mangois.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "gold-hovering-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"slow-eater\",\"wild-caught\",\"venomous\"]",
+   "reason": "Wright documented a circumferential venom gland associated with the fin spine of Rama chandramara in Table 2-1, page 66.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=81",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "shadow-catfish",
+   "path": "origin",
+   "current": "\"Peat waters of Sumatra, Borneo and the Malay Peninsula\"",
+   "proposed": "\"Peat waters of the Batang Hari drainage in Sumatra and the Mentaya basin in southern Borneo\"",
+   "reason": "FishBase, ScotCat and Seriously Fish restrict this species to Indonesia. The Malay Peninsula records concern Hyalobagrus ornatus.",
+   "sourceUrl": "https://www.scotcat.com/factsheets/hyalobagrus_flavus.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "shadow-catfish",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"blackwater\",\"slow-eater\",\"wild-caught\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"needs-cover\",\"blackwater\",\"slow-eater\",\"wild-caught\",\"venomous\"]",
+   "reason": "Wright identified posterior venom gland cells on the fin spine of Hyalobagrus flavus in Table 2-1, page 65.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=81",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "shadow-catfish",
+   "path": "breeding",
+   "current": "\"advanced\"",
+   "proposed": "\"not-in-aquaria\"",
+   "reason": "Seriously Fish reports no known captive breeding, and the Biotope Aquarium Project reports no documented spawning behaviour. Gravid females have been observed.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hyalobagrus-flavus",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "dwarf-pangasius",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"jumper\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"high-oxygen\",\"jumper\",\"venomous\"]",
+   "reason": "Wright documented paired posterior venom glands on the fin spine of Pseudeutropius brachypopterus in Table 2-1, page 72.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=81",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "iridescent-shark",
+   "path": "minTankL",
+   "current": "12000",
+   "proposed": "14580",
+   "reason": "Seriously Fish gives 14,580 L as the minimum for even one adult because confinement increases the risk of collision injuries.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pangasianodon-hypophthalmus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "iridescent-shark",
+   "path": "minTankLengthCm",
+   "current": "400",
+   "proposed": "450",
+   "reason": "Seriously Fish specifies a minimum length of 450 cm for one adult, with 180 cm width and depth.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/pangasianodon-hypophthalmus/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "iridescent-shark",
+   "path": "flags",
+   "current": "[\"scaleless\",\"medication-sensitive\",\"air-breather\",\"jumper\",\"predator\",\"shrimp-eater\",\"not-recommended\"]",
+   "proposed": "[\"scaleless\",\"medication-sensitive\",\"air-breather\",\"jumper\",\"predator\",\"shrimp-eater\",\"not-recommended\",\"venomous\"]",
+   "reason": "Wright documented paired hemispherical venom glands in Pangasianodon hypophthalmus in Table 2-1, page 71, and tested the biological activity of its venom.",
+   "sourceUrl": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/93934/jjwright_1.pdf?sequence=1#page=81",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "iridescent-shark",
+   "path": "care",
+   "current": "\"This is the food fish sold in supermarkets as swai. It reaches a metre and over 40 kg, sees poorly, and hurls itself at glass when startled. A 5 cm baby is not a community fish, so do not buy it.\"",
+   "proposed": "\"This is the food fish sold in supermarkets as swai. It reaches a metre and over 40 kg and hurls itself at glass when startled. A 5 cm baby is not a community fish, so do not buy it.\"",
+   "reason": "A peer-reviewed study of this species found relatively high visual acuity and concluded that vision is important for locating prey.",
+   "sourceUrl": "https://journals.utm.my/jurnalteknologi/article/download/6729/4455/18485#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "black-lancer-catfish",
+   "note": "Sources disagree on the range outside Sumatra. The venom study examined B. majusculus, so I could not confirm a species-specific venom flag."
+  },
+  {
+   "id": "dwarf-anchor-catfish",
+   "note": "Longer male pectoral spines are reported by some hobby sources, but ScotCat considers external sex differences unproven."
+  },
+  {
+   "id": "salween-rock-catfish",
+   "note": "The stated captive lifespan is plausible but poorly documented. Sources also disagree about aquarium breeding."
+  },
+  {
+   "id": "bumblebee-akysis",
+   "note": "Reliable species-specific lifespan data are scarce."
+  },
+  {
+   "id": "hillstream-catfish",
+   "note": "The captive lifespan and exact tank minimum are poorly documented. Much published husbandry guidance covers the whole genus."
+  },
+  {
+   "id": "loach-catfish",
+   "note": "The sting and territorial behaviour are documented, but I could not substantiate the exact lifespan or minimum tank dimensions."
+  },
+  {
+   "id": "gold-hovering-catfish",
+   "note": "I could not independently establish the captive lifespan range."
+  },
+  {
+   "id": "shadow-catfish",
+   "note": "Adult shrimp compatibility and the precise lifespan range lack strong species-specific evidence."
+  },
+  {
+   "id": "dwarf-pangasius",
+   "note": "Sources support the shoal size and tank length, but the precise lifespan and minimum volume vary."
+  },
+  {
+   "id": "paroon-shark",
+   "note": "The exact adult enclosure minimum, lifespan and species-specific venom status remain uncertain. It is federally listed as endangered in the US, but the invasive-regulated flag may imply an inappropriate invasive classification."
+  }
+ ]
+}

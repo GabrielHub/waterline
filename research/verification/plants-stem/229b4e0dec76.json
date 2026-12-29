@@ -1,0 +1,143 @@
+{
+ "file": "plants-stem",
+ "ids": [
+  "ludwigia-inclinata-cuba",
+  "ludwigia-senegalensis",
+  "ludwigia-ovalis",
+  "hygrophila-polysperma",
+  "hygrophila-rosanervig",
+  "water-wisteria",
+  "hygrophila-corymbosa",
+  "hygrophila-siamensis-53b",
+  "hygrophila-compact",
+  "hygrophila-angustifolia",
+  "hygrophila-costata",
+  "hygrophila-pinnatifida"
+ ],
+ "hashes": {
+  "ludwigia-inclinata-cuba": "68a7b6001795",
+  "ludwigia-senegalensis": "692d8dfaaa83",
+  "ludwigia-ovalis": "d606c68296e4",
+  "hygrophila-polysperma": "50a1ca18210b",
+  "hygrophila-rosanervig": "901aa0fc93b8",
+  "water-wisteria": "f27d6e29d40c",
+  "hygrophila-corymbosa": "0b64fff458fd",
+  "hygrophila-siamensis-53b": "eb2245873c82",
+  "hygrophila-compact": "f8c926207473",
+  "hygrophila-angustifolia": "a3aceddef029",
+  "hygrophila-costata": "c29e3902a89c",
+  "hygrophila-pinnatifida": "e11fe28a2795"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "ludwigia-inclinata-cuba",
+  "ludwigia-senegalensis",
+  "ludwigia-ovalis",
+  "hygrophila-polysperma",
+  "hygrophila-rosanervig",
+  "water-wisteria",
+  "hygrophila-corymbosa",
+  "hygrophila-siamensis-53b",
+  "hygrophila-compact",
+  "hygrophila-angustifolia",
+  "hygrophila-costata",
+  "hygrophila-pinnatifida"
+ ],
+ "corrections": [
+  {
+   "id": "ludwigia-inclinata-cuba",
+   "path": "problems",
+   "current": "\"Pale or white new tips signal a trace element shortage. It dislikes repeated hard trimming and can crowd a small tank.\"",
+   "proposed": "\"Pale or white new tips signal a trace element shortage. It dislikes repeated hard trimming and can crowd a small tank. Spain bans keeping and trading it as an invasive plant.\"",
+   "reason": "Spain's invasive species catalogue covers all Ludwigia species except L. palustris. Article 7 generally prohibits possession, transport and trade.",
+   "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ludwigia-senegalensis",
+   "path": "problems",
+   "current": "\"Blackened tips are the usual sign of missing trace elements. Crowded groups shrink and lose lower leaves, and unstable water can make it melt.\"",
+   "proposed": "\"Blackened tips can signal a trace element shortage. Crowded groups shrink and lose lower leaves, and unstable water can make it melt. Spain bans keeping and trading it as an invasive plant.\"",
+   "reason": "Spain's invasive species catalogue includes this Ludwigia. Article 7 generally prohibits possession, transport and trade.",
+   "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ludwigia-ovalis",
+   "path": "aliases",
+   "current": "[\"Ludwigia ovalis Pink\"]",
+   "proposed": "[\"Ludwigia palustris var. ovalis\"]",
+   "reason": "Flowgrow distinguishes 'Pink' as a separate aquarium form with different leaves. Kew lists Ludwigia palustris var. ovalis as a botanical synonym of ordinary Ludwigia ovalis.",
+   "sourceUrl": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A613400-1",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "ludwigia-ovalis",
+   "path": "problems",
+   "current": "\"Colour fades to green in weak light. Growth stalls if trace elements run out.\"",
+   "proposed": "\"Colour fades to green in weak light. Growth stalls if trace elements run out. Spain bans keeping and trading it as an invasive plant.\"",
+   "reason": "Spain's invasive species catalogue includes Ludwigia ovalis. The exception for Ludwigia palustris does not extend to this distinct accepted species.",
+   "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hygrophila-siamensis-53b",
+   "path": "aliases",
+   "current": "[\"Hygrophila siamensis\",\"Siamensis 53B\",\"Nomaphila siamensis\"]",
+   "proposed": "[\"Hygrophila 'Siamensis 53B'\",\"Siamensis 53B\",\"Tropica 053B\"]",
+   "reason": "Tropica distinguishes 53B from ordinary Siamensis by its narrower leaves and heavier branching. The unqualified names identify the broader plant rather than this selection.",
+   "sourceUrl": "https://tropica.com/products/hygrophila-corymbosa-siamensis-53b-053b",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hygrophila-costata",
+   "path": "difficulty",
+   "current": "\"easy\"",
+   "proposed": "\"moderate\"",
+   "reason": "Both Tropica and Flowgrow rate this plant as medium difficulty. The specialist cultivation literature also reports difficulty growing true H. costata submerged.",
+   "sourceUrl": "https://tropica.com/products/hygrophila-costata",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hygrophila-costata",
+   "path": "problems",
+   "current": "\"Sources differ on how hard the water can be, so watch new growth in very hard water. It has become a weed in Australia after release from aquariums.\"",
+   "proposed": "\"Sources differ on how hard the water can be, so watch new growth in very hard water. It is invasive in Australia. Queensland bans selling, giving away or releasing it.\"",
+   "reason": "Queensland officially classifies Hygrophila costata as a category 3 restricted invasive plant. The existing warning omits the legal restrictions.",
+   "sourceUrl": "https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/plants/invasive/restricted/hygrophila",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hygrophila-pinnatifida",
+   "path": "feeding",
+   "current": "\"water-column\"",
+   "proposed": "\"both\"",
+   "reason": "Aquarium Co-Op recommends liquid fertiliser and root tabs when planted in substrate. It can also grow attached to hardscape using water-column nutrients.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/hygrophila-pinnatifida-tissue-culture",
+   "confidence": "medium",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "ludwigia-inclinata-cuba",
+   "note": "Flowgrow documents slower growth without injected CO2, while Practical Fishkeeping considers injection necessary for good cultivation. The existing category is defensible for the intended appearance."
+  },
+  {
+   "id": "ludwigia-senegalensis",
+   "note": "Dennerle recommends high CO2, but The 2Hr Aquarist reports very slow growth without injection at about 22 °C. Whether CO2 is strictly required remains disputed."
+  },
+  {
+   "id": "hygrophila-costata",
+   "note": "Kew accepts H. guianensis separately, while USDA GRIN and aquarium references synonymise it with H. costata. Trade identification and submerged growth speed remain disputed."
+  }
+ ]
+}

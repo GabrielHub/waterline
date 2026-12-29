@@ -1,0 +1,156 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "neon-tetra-disease",
+  "fish-tuberculosis",
+  "costia-slime-disease",
+  "trichodina-chilodonella",
+  "tetrahymena-guppy-disease",
+  "epistylis",
+  "hemorrhagic-septicemia",
+  "goldfish-ulcer-disease",
+  "streptococcus"
+ ],
+ "hashes": {
+  "neon-tetra-disease": "bd1e779dbb0e",
+  "fish-tuberculosis": "b774b87b7697",
+  "costia-slime-disease": "c1cf9d8e2979",
+  "trichodina-chilodonella": "276d0ee02fe3",
+  "tetrahymena-guppy-disease": "0427812d26c6",
+  "epistylis": "a5c789ba962c",
+  "hemorrhagic-septicemia": "13d9d58d656d",
+  "goldfish-ulcer-disease": "13aaff85ef44",
+  "streptococcus": "6aed582aa9b4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "neon-tetra-disease",
+  "fish-tuberculosis",
+  "costia-slime-disease",
+  "trichodina-chilodonella",
+  "tetrahymena-guppy-disease",
+  "epistylis",
+  "hemorrhagic-septicemia",
+  "goldfish-ulcer-disease",
+  "streptococcus"
+ ],
+ "corrections": [
+  {
+   "id": "neon-tetra-disease",
+   "path": "aliases.4",
+   "current": "\"false neon disease\"",
+   "proposed": "\"neon disease\"",
+   "reason": "False neon disease is a distinct, potentially treatable bacterial infection. Confusing it with incurable microsporidiosis could lead to unnecessary euthanasia.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/the-a-z-of-fish-health-part-3-m-r/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "costia-slime-disease",
+   "path": "treatment",
+   "current": "\"Costia responds well to external treatment, and one course is often enough. Options are formalin at 15 to 25 mg/L with strong aeration, or salt for species that tolerate it. For home use, choose a shop product labelled for costia or skin slime and follow the label.\"",
+   "proposed": "\"Costia responds well to external treatment, and one course is often enough. A vet may use a prolonged formalin bath at 12.5 to 25 mg/L with strong aeration. Sensitive fish should receive no more than 12.5 mg/L. Salt may help species that tolerate it. At home, follow the label of a product for costia.\"",
+   "reason": "The entire stated range exceeds the recommended maximum for sensitive fish in prolonged baths. Very sick fish may also tolerate only the lower dose.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/VM061/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "costia-slime-disease",
+   "path": "cautions.0",
+   "current": "\"Formalin removes oxygen from the water and is a cancer risk to people. Use gloves and fresh air.\"",
+   "proposed": "\"Formalin lowers oxygen and can cause cancer. Only trained people should handle concentrated formalin, with gloves, eye and respiratory protection and good ventilation. Follow the product's temperature and oxygen limits.\"",
+   "reason": "Gloves and ventilation alone are inadequate protection when handling concentrated formalin. High temperatures and low dissolved oxygen also increase treatment hazards.",
+   "sourceUrl": "https://edis.ifas.ufl.edu/publication/VM061/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "costia-slime-disease",
+   "path": "cautions.2",
+   "current": "\"Any single-celled parasite can cause this film. Only a microscope can tell them apart.\"",
+   "proposed": "\"Several single-celled skin and gill parasites can cause this film. A microscope can tell them apart.\"",
+   "reason": "Many single-celled parasites infect internal organs and do not cause an external mucus film.",
+   "sourceUrl": "https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "trichodina-chilodonella",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "Chilodonella can multiply rapidly, damage the gills and cause suffocation. The listed signs include respiratory distress, making a delay of several days unsafe.",
+   "sourceUrl": "https://ifm.org.uk/wp-content/uploads/2021/08/Chilodonella.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "trichodina-chilodonella",
+   "path": "cautions.0",
+   "current": "\"Copper kills invertebrates and is unsafe in water with alkalinity below 50 mg/L.\"",
+   "proposed": "\"Copper can kill invertebrates, plants and sensitive fish. Check species tolerance and measure total alkalinity before using copper sulfate. Avoid it below 50 mg/L and monitor ammonia and nitrite during treatment.\"",
+   "reason": "Copper toxicity varies with species and alkalinity. Copper can also damage the biological filter and cause dangerous ammonia and nitrite increases.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish?client=vin",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "trichodina-chilodonella",
+   "path": "cautions.1",
+   "current": "\"If medicine helps for a few days and signs return, the cause is still in the water.\"",
+   "proposed": "\"If signs return, recheck water quality and have the fish examined. Parasites may have survived on the fish.\"",
+   "reason": "A single treatment can leave parasites on the fish. Recurrence does not establish that the source is in the water.",
+   "sourceUrl": "https://www.vt.edu/content/pubs_ext_vt_edu/en/600/600-205/600-205.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tetrahymena-guppy-disease",
+   "path": "treatment",
+   "current": "\"External infections can respond to thorough cleaning plus a product for external parasites. Once the parasite is inside the body no treatment works, and badly affected fish should be put to sleep humanely with a vet's guidance.\"",
+   "proposed": "\"External infections can respond to thorough cleaning plus a product for external parasites. There is no established cure for internal infection. Ask a fish vet promptly about treatment and humane euthanasia for badly affected fish.\"",
+   "reason": "Experimental oral treatment significantly reduced mortality in infected guppies. No established home cure exists, but the claim that no treatment works is too absolute.",
+   "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2761.2010.01143.x",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tetrahymena-guppy-disease",
+   "path": "cautions.0",
+   "current": "\"It is often mistaken for ich or columnaris. If ich medicine does nothing within a few days, get a microscope check.\"",
+   "proposed": "\"It is often mistaken for ich or columnaris. Get a microscope check promptly, especially if fish are dying. Do not wait several days for ich medicine to work.\"",
+   "reason": "Heavy Tetrahymena infections can kill guppies within 24 hours. Waiting several days risks losing affected fish before diagnosis.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/the-a-z-of-fish-health-part-4-s-z/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "epistylis",
+   "path": "firstSteps.0",
+   "current": "\"Look from the side. Ich spots are even and nearly flat. Epistylis sticks out and is fuzzy.\"",
+   "proposed": "\"Look from the side. Epistylis can form fuzzy tufts, but ich spots can be raised too. Confirm with a microscope.\"",
+   "reason": "Freshwater ich produces raised white nodules of varying sizes. Using flatness to distinguish it from Epistylis can delay necessary ich treatment.",
+   "sourceUrl": "https://www.maine.gov/ifw/docs/Fish%20Health%20Issues-ebook.pdf#page=8",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "goldfish-ulcer-disease",
+   "path": "cautions.1",
+   "current": "\"Ulcers with deaths in koi can also mean a reportable virus. Do not move fish until this is ruled out.\"",
+   "proposed": "\"Ulcers with deaths in koi can mean koi herpesvirus. Do not move fish. Contact a fish vet immediately and follow local reporting rules.\"",
+   "reason": "Koi herpesvirus can cause ulceration and mass deaths. Suspected outbreaks require immediate reporting in some jurisdictions, so the record's general weekly urgency is insufficient in this situation.",
+   "sourceUrl": "https://www.gov.uk/government/publications/koi-herpesvirus-khv/koi-herpesvirus-khv",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "streptococcus",
+   "note": "The erythromycin course is supported, but I could not verify the specific claim that fish which stop eating rarely recover."
+  }
+ ]
+}

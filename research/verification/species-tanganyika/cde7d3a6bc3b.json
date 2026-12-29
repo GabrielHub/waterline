@@ -1,0 +1,225 @@
+{
+ "file": "species-tanganyika",
+ "ids": [
+  "zebra-obliquidens",
+  "christmas-fulu",
+  "kyoga-flameback",
+  "zebra-nyererei",
+  "rock-kribensis",
+  "pinstripe-damba",
+  "blood-red-jewel-cichlid",
+  "african-jewelfish",
+  "five-star-general",
+  "guntheri-cichlid",
+  "slender-blockhead-cichlid",
+  "nile-tilapia"
+ ],
+ "hashes": {
+  "zebra-obliquidens": "10f8cfbd00f4",
+  "christmas-fulu": "f0b0f05a86bf",
+  "kyoga-flameback": "586d20795ae4",
+  "zebra-nyererei": "7d6b25f23d23",
+  "rock-kribensis": "4f669b6207f1",
+  "pinstripe-damba": "2a811dfa3d6b",
+  "blood-red-jewel-cichlid": "b7ae178ed9d4",
+  "african-jewelfish": "0577e8b32038",
+  "five-star-general": "9d32ae4f5654",
+  "guntheri-cichlid": "935a882691f8",
+  "slender-blockhead-cichlid": "016c42fea0a4",
+  "nile-tilapia": "7cee81d96f23"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "zebra-obliquidens",
+  "christmas-fulu",
+  "kyoga-flameback",
+  "zebra-nyererei",
+  "rock-kribensis",
+  "pinstripe-damba",
+  "blood-red-jewel-cichlid",
+  "african-jewelfish",
+  "five-star-general",
+  "guntheri-cichlid",
+  "slender-blockhead-cichlid",
+  "nile-tilapia"
+ ],
+ "corrections": [
+  {
+   "id": "christmas-fulu",
+   "path": "flags",
+   "current": "[\"territorial\",\"one-male\",\"hybridises\",\"plant-eater\"]",
+   "proposed": "[\"territorial\",\"one-male\",\"hybridises\",\"plant-eater\",\"digger\"]",
+   "reason": "Breeding accounts consistently describe enthusiastic digging and males excavating spawning pits.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/victorian-cichlids/169-xystichromis-phytophagus.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "zebra-nyererei",
+   "path": "compatibility",
+   "current": "\"It is larger and rougher than P. nyererei, and the two cross, so choose one. Strong mbuna in a 150 cm tank take the pressure off the females.\"",
+   "proposed": "\"It can grow larger than P. nyererei, but male P. nyererei are generally more aggressive. The two can cross, so choose one. Give females plenty of rocky hiding places.\"",
+   "reason": "Controlled studies found the opposite aggression pattern. Male P. nyererei more often defeat P. pundamilia in contests. Adding aggressive mbuna is unreliable protection for females.",
+   "sourceUrl": "https://www.aqua.iee.unibe.ch/e60752/e378332/e378348/e378403/e378408/files378410/Dijkstra_et_al-2013-Journal_of_Fish_Biology_eng.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rock-kribensis",
+   "path": "compatibility",
+   "current": "\"Despite the name it is no relation in care to the West African kribensis and should not share its soft-water tank. Peacocks and easy mbuna are reasonable company. Nerites and mystery snails are food.\"",
+   "proposed": "\"Despite the name it is no relation in care to the West African kribensis and should not share its soft-water tank. Peacocks and easy mbuna are reasonable company. Snails may be at risk.\"",
+   "reason": "The historical snail specialist called H. sauvagei was subsequently described as H. fischeri. True Rock Kribensis populations vary in feeding anatomy, so inevitable predation on these snails is overstated.",
+   "sourceUrl": "https://www.dcg-encyclopedia.de/wp-content/uploads/2010/11/2009-06-Seite-120-154.pdf#page=34",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rock-kribensis",
+   "path": "care",
+   "current": "\"Use hard water, rock mounds and a sand floor. It plucks snails from their shells, so some shelled food keeps it busy. Sudden drops in rank dull a male, so avoid moving rockwork around him.\"",
+   "proposed": "\"Use hard water, rock mounds and a sand floor. It picks small invertebrates and algae from rocks. Offer varied pellets and frozen insect larvae. Sudden drops in rank dull a male, so avoid moving rockwork around him.\"",
+   "reason": "Field observations and stomach analyses of true Rock Kribensis document rock grazing and insect feeding. The specialist shelling behaviour belongs to a historically misidentified species.",
+   "sourceUrl": "https://faunafri.africamuseum.be/cloffa/table/taxon2/view?idtaxon%3Aint=3309",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "rock-kribensis",
+   "path": "sexing",
+   "current": "\"Males show red and yellow flanks with a dark stripe. Females may be plain or blotched.\"",
+   "proposed": "\"Males often show a red chest and yellow flanks. Females are usually golden yellow with dark stripes or a checkerboard pattern.\"",
+   "reason": "The characteristic yellow female coloration and dark markings are documented in field descriptions and captive breeding accounts.",
+   "sourceUrl": "https://www.gcca.net/art-pics/cichlid-profiles-list/victorian-cichlids/164-paralabidochromis-sauvagei.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "blood-red-jewel-cichlid",
+   "path": "scientific",
+   "current": "\"Hemichromis lifalili\"",
+   "proposed": "\"Rubricatochromis stellifer\"",
+   "reason": "The 2026 integrative taxonomic revision places R. lifalili in synonymy with R. stellifer using genetic, morphological and coloration evidence.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/11/9/531",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blood-red-jewel-cichlid",
+   "path": "diet",
+   "current": "\"omnivore\"",
+   "proposed": "\"carnivore\"",
+   "reason": "Seriously Fish and AquaInfo describe this species as primarily carnivorous, feeding mainly on aquatic invertebrates. Vegetable supplements remain appropriate.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/hemichromis-lifalili/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "blood-red-jewel-cichlid",
+   "path": "care",
+   "current": "\"Count the spots: this species has two on the side, and the common jewel fish of older books has three. Soft, slightly acidic water brings out the deepest red. Provide wood, broad leaves and flat stones near the floor.\"",
+   "proposed": "\"Spot counts alone cannot identify this species, since the spot near the tail can appear or disappear. Provide soft, slightly acidic water, wood, broad leaves and flat stones near the floor.\"",
+   "reason": "The revised species description explicitly records a variable tail-base spot that changes with behaviour. The old two-versus-three identification rule is unreliable.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/11/9/531",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "african-jewelfish",
+   "path": "scientific",
+   "current": "\"Hemichromis letourneuxi\"",
+   "proposed": "\"Rubricatochromis guttatus\"",
+   "reason": "The 2026 taxonomic revision synonymizes R. letourneuxi with R. guttatus after examining genetic and morphological evidence across its range.",
+   "sourceUrl": "https://www.mdpi.com/2410-3888/11/9/531",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "five-star-general",
+   "path": "origin",
+   "current": "\"Rivers and lagoons of West and Central Africa\"",
+   "proposed": "\"Lower Guinea coastal rivers from Cameroon to the Republic of the Congo, and the Dja River\"",
+   "reason": "The systematic revision restricts confirmed H. elongatus to these drainages. Older West African records involve unresolved identifications or related species.",
+   "sourceUrl": "https://faunafri.africamuseum.be/cloffa/table/taxon2/view?idtaxon%3Aint=3434",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nile-tilapia",
+   "path": "diet",
+   "current": "\"herbivore\"",
+   "proposed": "\"omnivore\"",
+   "reason": "FAO classifies Nile tilapia as an omnivorous grazer that consumes plants, plankton, small invertebrates, bottom fauna and detritus.",
+   "sourceUrl": "https://www.fao.org/fi/static-media/FI/CDrom/aquaculture/I1129m/file/en/en_niletilapia.htm",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nile-tilapia",
+   "path": "compatibility",
+   "current": "\"Big catfish and other large tilapias are the only sensible partners. It eats fry and small fish as well as every soft plant.\"",
+   "proposed": "\"Large catfish and robust African or Central American cichlids can share an enormous tank. It eats small fish and aquatic plants and becomes territorial when breeding.\"",
+   "reason": "Seriously Fish explicitly reports successful combinations with other large African and Central American cichlids. The exclusive tankmate restriction is incorrect.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/oreochromis-niloticus/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "nile-tilapia",
+   "path": "care",
+   "current": "\"This is a food fish that can pass 45 cm, and home filters cannot keep up with it. It is a serious invader where released. Florida lists it as a conditional species that needs a permit in most cases, and other states differ.\"",
+   "proposed": "\"This food fish can pass 45 cm and needs heavy filtration. It is a serious invader where released. Florida requires a possession permit in its Northwest region, but no permit in its other four regions. Check local rules.\"",
+   "reason": "Florida FWC explicitly exempts possession of Nile tilapia from permitting in four of its five regions. Large aquariums can also accommodate the filtration load with sufficient equipment.",
+   "sourceUrl": "https://myfwc.com/license/commercial/aquaponics/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "zebra-obliquidens",
+   "note": "The four-fish harem is supported, but I could not establish an exact 150 cm threshold for keeping two males."
+  },
+  {
+   "id": "christmas-fulu",
+   "note": "The precise yellow lab pairing, 150 cm multi-male threshold and lifespan lack strong species-specific evidence."
+  },
+  {
+   "id": "kyoga-flameback",
+   "note": "Trade identities vary. Sources disagree on aggression, mbuna compatibility and how strongly plant-based the diet should be."
+  },
+  {
+   "id": "zebra-nyererei",
+   "note": "The exact captive lifespan and the claim that a second male is unsuitable in all home aquariums remain uncertain."
+  },
+  {
+   "id": "rock-kribensis",
+   "note": "Some northern populations have snail-crushing teeth. A universal snail-eater flag and the stated lifespan remain uncertain."
+  },
+  {
+   "id": "pinstripe-damba",
+   "note": "Ich susceptibility is documented, but I could not confirm unusual medication sensitivity or the specific Central American tankmate claim."
+  },
+  {
+   "id": "blood-red-jewel-cichlid",
+   "note": "The exact captive lifespan and the identification of aquarium strains under the revised taxonomy remain uncertain."
+  },
+  {
+   "id": "african-jewelfish",
+   "note": "Florida establishment is confirmed. The precise 5 cm transition from shoaling to fighting and captive lifespan remain uncertain."
+  },
+  {
+   "id": "five-star-general",
+   "note": "Reliable species-specific evidence for the 8 to 12 year lifespan was limited."
+  },
+  {
+   "id": "guntheri-cichlid",
+   "note": "The male mouthbrooding behaviour is confirmed. I could not independently establish the suggested lifespan."
+  },
+  {
+   "id": "slender-blockhead-cichlid",
+   "note": "The precise lifespan and claim that common blockheads consistently displace this species from caves remain uncertain."
+  }
+ ]
+}

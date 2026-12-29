@@ -1,0 +1,151 @@
+{
+ "file": "problems-health",
+ "ids": [
+  "hiding",
+  "not-eating",
+  "aggression-and-bullying",
+  "fin-nipping",
+  "glass-surfing",
+  "lying-on-the-bottom",
+  "erratic-swimming",
+  "jumping",
+  "colour-loss"
+ ],
+ "hashes": {
+  "hiding": "8c51230ac147",
+  "not-eating": "7ea26a981ebf",
+  "aggression-and-bullying": "798ecee61487",
+  "fin-nipping": "7d32a297af3a",
+  "glass-surfing": "117f154a068b",
+  "lying-on-the-bottom": "43b32d7a6b48",
+  "erratic-swimming": "d83aa1ae6e60",
+  "jumping": "560100e2cc12",
+  "colour-loss": "287407028d1e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hiding",
+  "not-eating",
+  "aggression-and-bullying",
+  "fin-nipping",
+  "glass-surfing",
+  "lying-on-the-bottom",
+  "erratic-swimming",
+  "jumping",
+  "colour-loss"
+ ],
+ "corrections": [
+  {
+   "id": "not-eating",
+   "path": "treatment",
+   "current": "\"Most healthy adult fish can manage several days without food, so there is no need to force it. If the fish does not eat for more than about a week, loses weight or shows other signs, contact a fish vet while medicated food may still be an option.\"",
+   "proposed": "\"Most healthy adult fish can manage several days without food, so there is no need to force it. Contact a fish vet if the fish refuses food for 3 days, or sooner if it loses weight or shows other signs. Medicated food only works if the fish eats it.\"",
+   "reason": "An aquatic veterinarian recommends assessment after three days without eating. Waiting a week can leave a sick fish too weak to recover.",
+   "sourceUrl": "https://cafishvet.com/fish-health-disease/behavioral-signs-of-disease-in-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "not-eating",
+   "path": "cautions.2",
+   "current": "\"Mouthbrooding females stop eating while they hold eggs or young.\"",
+   "proposed": "\"Many mouthbrooding females stop eating while they hold eggs or young, but some species continue to feed.\"",
+   "reason": "Feeding during mouthbrooding varies by species. Some females continue to feed themselves as well as their young.",
+   "sourceUrl": "https://faculty.lsu.edu/maruskalab/files/publications/30_food_deprivation_explains_effects_of_mouthbrooding_on_ovaries.pdf#page=2",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fin-nipping",
+   "path": "cautions.1",
+   "current": "\"Ragged, reddened or shrinking edges mean fin rot, not nipping.\"",
+   "proposed": "\"Ragged, reddened or shrinking edges can mean fin rot. Nipped fins can also become infected.\"",
+   "reason": "Fin injuries and infection can look similar, and fin rot commonly develops after trauma. These signs cannot rule out nipping.",
+   "sourceUrl": "https://cafishvet.com/fish-health-disease/fin-rot-in-pet-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "glass-surfing",
+   "path": "firstSteps.1",
+   "current": "\"Check for reflections by dimming the room or covering one pane.\"",
+   "proposed": "\"Check for reflections by dimming the tank light while keeping the room lit, or covering one pane.\"",
+   "reason": "Darkening the room while the aquarium remains bright can make reflections more visible to the fish.",
+   "sourceUrl": "https://articles.hepper.com/betta-fish-glass-surfing/",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "lying-on-the-bottom",
+   "path": "urgency",
+   "current": "\"act-this-week\"",
+   "proposed": "\"act-today\"",
+   "reason": "Marked lethargy and poor responsiveness can indicate acute ammonia poisoning or other rapidly fatal water problems. Water testing should begin immediately when these signs appear.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA055/pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lying-on-the-bottom",
+   "path": "firstSteps.2",
+   "current": "\"Look at the breathing. Fast breathing means act now.\"",
+   "proposed": "\"Check breathing and water circulation. If breathing is fast or fish are gasping, increase aeration immediately.\"",
+   "reason": "Low oxygen can kill fish quickly. Emergency aeration is an important immediate action missing from the instructions.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA002.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "lying-on-the-bottom",
+   "path": "treatment",
+   "current": "\"If the water is off, correct it with partial water changes and watch for a day. If the water is good and the fish is still weak, move it to a hospital tank and contact a fish vet.\"",
+   "proposed": "\"Correct water problems promptly and retest. If pH is below 7 and total ammonia is very high, move fish to clean water matched for pH and temperature before raising pH. If the fish remains weak, contact a fish vet promptly.\"",
+   "reason": "Water changes that raise pH in acidic water with very high total ammonia can suddenly increase toxic ammonia. Persistent severe weakness also warrants prompt assessment.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "erratic-swimming",
+   "path": "firstSteps.0",
+   "current": "\"Unplug the equipment before putting your hands in the water.\"",
+   "proposed": "\"Switch off power before touching the water, at the circuit breaker if a plug or socket is wet.\"",
+   "reason": "Unplugging a wet plug can cause electric shock. Aquarium equipment manufacturers explicitly require disconnecting the circuit first.",
+   "sourceUrl": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/kits/cresent-kit-5-manual.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "erratic-swimming",
+   "path": "firstSteps.2",
+   "current": "\"Change about 50 percent of the water with dechlorinated, matched water, unless pH is below 7 and ammonia is high.\"",
+   "proposed": "\"Change about 50% of the water with clean, dechlorinated water, matched for pH and temperature.\"",
+   "reason": "The existing exception leaves fish in potentially dangerous water without an alternative. Merck recommends transfer to matched clean water when total ammonia nitrogen exceeds 5 mg/L at pH below 7.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "erratic-swimming",
+   "path": "treatment",
+   "current": "\"When many species react at once, think of poisoning or electricity. Clean water and fresh carbon are the first treatment. When fish of one species spin and have red patches or bulging eyes, think of streptococcus and call a vet.\"",
+   "proposed": "\"When many species react at once, check for poisoning, low oxygen or electrical faults. Remove the cause and provide safe, aerated water. Fresh carbon can remove some chemicals but cannot remove ammonia or nitrite. If fish spin and have red patches or bulging eyes, consider streptococcus and call a vet.\"",
+   "reason": "Activated carbon is ineffective against ammonia and nitrite. Presenting it as a general treatment for poisoning can delay effective intervention.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/articles/be-clear-about-carbon",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "jumping",
+   "path": "firstSteps.0",
+   "current": "\"If the fish still moves its gills or mouth, wet your hands and put it straight back into its own tank.\"",
+   "proposed": "\"With wet hands, gently return the fish to well-aerated tank water at once, even if its gills do not move.\"",
+   "reason": "An escaped fish with no visible breathing may still recover. Waiting for gill movement before immersion can cost its life, and an incapacitated fish is vulnerable to tank mates.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/how-to-solve-a-problem-like-resuscitating-an-escaped-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

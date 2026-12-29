@@ -1,0 +1,83 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "amazon-sword",
+  "amazon-sword-narrow",
+  "black-amazon-sword",
+  "echinodorus-tropica",
+  "radican-sword",
+  "marble-queen-sword",
+  "palifolius-sword",
+  "uruguay-sword",
+  "ruffled-sword",
+  "ozelot-sword",
+  "ozelot-green-sword",
+  "rose-sword"
+ ],
+ "hashes": {
+  "amazon-sword": "583d1e05cad6",
+  "amazon-sword-narrow": "78dd606cbaed",
+  "black-amazon-sword": "fa8d20ea3208",
+  "echinodorus-tropica": "3382e4329a90",
+  "radican-sword": "437fc9e208fc",
+  "marble-queen-sword": "b5f3f87b50aa",
+  "palifolius-sword": "cce32414e785",
+  "uruguay-sword": "a3daadafdcf0",
+  "ruffled-sword": "3e83003446a8",
+  "ozelot-sword": "d3f9e5003286",
+  "ozelot-green-sword": "75464a656479",
+  "rose-sword": "3e33d16139aa"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "amazon-sword",
+  "amazon-sword-narrow",
+  "black-amazon-sword",
+  "echinodorus-tropica",
+  "radican-sword",
+  "marble-queen-sword",
+  "palifolius-sword",
+  "uruguay-sword",
+  "ruffled-sword",
+  "ozelot-sword",
+  "ozelot-green-sword",
+  "rose-sword"
+ ],
+ "corrections": [
+  {
+   "id": "radican-sword",
+   "path": "care",
+   "current": "\"Best in a tall or open-topped tank. Look for the 'Fluitans' form if you want it to stay under water, because it is slower to grow out of the tank.\"",
+   "proposed": "\"Best in a tall or open-topped tank. Look for the 'Fluitans' form if you want it to stay under water, because it is slower to grow out of the tank. South Africa lists this species as invasive.\"",
+   "reason": "Echinodorus cordifolius is listed as an invasive plant in South Africa. The record omits this restriction.",
+   "sourceUrl": "https://www.gov.za/sites/default/files/gcis_document/202009/43726gon1003.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marble-queen-sword",
+   "path": "care",
+   "current": "\"Grow it as a single feature plant in a tall tank with good light and root feeding. Keep it away from water lilies.\"",
+   "proposed": "\"Grow it as a single feature plant in a tall tank with good light and root feeding. Keep it away from water lilies. South Africa lists Echinodorus cordifolius as invasive.\"",
+   "reason": "Marble Queen is a cultivar of Echinodorus cordifolius, a species on South Africa's invasive plant list.",
+   "sourceUrl": "https://www.gov.za/sites/default/files/gcis_document/202009/43726gon1003.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "marble-queen-sword",
+   "note": "I could verify the virus report but could not establish that all flower-stalk plantlets retain the marbled pattern."
+  },
+  {
+   "id": "palifolius-sword",
+   "note": "Removing long-stalked leaves is supported. I could not verify routine root trimming specifically for this species."
+  },
+  {
+   "id": "ozelot-green-sword",
+   "note": "Rhizome division is supported, but I could not confirm that every cutting must already have both leaves and roots."
+  }
+ ]
+}

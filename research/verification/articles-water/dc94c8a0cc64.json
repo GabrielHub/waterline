@@ -1,0 +1,93 @@
+{
+ "file": "articles-water",
+ "ids": [
+  "seeding-a-filter",
+  "reading-test-results",
+  "ammonia-toxicity"
+ ],
+ "hashes": {
+  "seeding-a-filter": "5ca3a80fa69e",
+  "reading-test-results": "1aad9ceca49b",
+  "ammonia-toxicity": "91d1ca58f717"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "seeding-a-filter",
+  "reading-test-results",
+  "ammonia-toxicity"
+ ],
+ "corrections": [
+  {
+   "id": "seeding-a-filter",
+   "path": "sections.0.body",
+   "current": "\"The microbes that process ammonia live in a film stuck to surfaces. They multiply slowly, so growing them from almost nothing takes weeks. Media from a running filter brings a finished community with it.\\n\\nTrials in fish farming systems show the effect clearly. In one comparison, a system that had 10% of its new media swapped for used media began processing ammonia almost at once. A system started with a few fish took about ten weeks, and one started with a commercial culture was slower still. The seeded system still went through a nitrite peak about three weeks later, so seeding shortens the job and does not always remove it.\\n\\nThe more media you move compared with the number of fish going in, the shorter the gap. A whole mature filter moved with its own fish may show no spike.\"",
+   "proposed": "\"The microbes that process ammonia live in a film stuck to surfaces. They multiply slowly, so growing them from almost nothing takes weeks. Media from a running filter brings a finished community with it.\\n\\nIn one fish farming trial, a system that had 10% of its new media swapped for used media began processing ammonia almost at once. Nitrite peaked after three weeks, but ammonia kept rising until after week 11. The system started with a few fish completed cycling in ten weeks. The commercial culture was slower. Seeding can give a head start without making the filter ready sooner.\\n\\nThe more media you move compared with the number of fish going in, the shorter the gap. A whole mature filter moved with its own fish may show no spike.\"",
+   "reason": "The trial compared the onset of nitrification in the seeded system with completion in the fish-stocked system. The seeded system still had about 20 mg/L ammonia-nitrogen at the end of the trial.",
+   "sourceUrl": "https://www.globalseafood.org/advocate/biofilter-inoculation-in-recirculating-aquaculture-systems/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "reading-test-results",
+   "path": "sections.0.body",
+   "current": "\"- Ammonia: is the filter coping right now? Zero is the only good answer in a stocked tank.\\n- Nitrite: is the second stage of the filter coping? Again zero.\\n- Nitrate: how much waste has built up since the last water changes? It rises steadily and shows whether your routine is big enough.\\n- KH: how much acid can the water absorb before pH drops? Falling KH is an early warning.\\n- pH: how acidic or alkaline the water is, and how toxic any ammonia will be.\\n- GH: how much calcium and magnesium is present. This is about matching fish to water, not about cleanliness.\\n- Temperature: check it with a thermometer, not the heater dial.\\n\\nTest your tap water once as well. Without it you cannot tell whether nitrate, pH or hardness came from the tank or from the pipe.\"",
+   "proposed": "\"- Ammonia: is the filter coping right now? Zero is the only good answer in a stocked tank.\\n- Nitrite: is the second stage of the filter coping? Again zero.\\n- Nitrate: how much waste has built up since the last water changes? It often rises, but plants can lower it and fertilisers can raise it.\\n- KH: how much acid can the water absorb before pH drops? Falling KH is an early warning.\\n- pH: how acidic or alkaline the water is, and how toxic any ammonia will be.\\n- GH: how much calcium and magnesium is present. This is about matching fish to water, not about cleanliness.\\n- Temperature: check it with a thermometer, not the heater dial.\\n\\nTest your tap water once as well. Without it you cannot tell whether nitrate, pH or hardness came from the tank or from the pipe.\"",
+   "reason": "Nitrate can remain steady or fall in planted aquariums. Fertilisers also contribute nitrate independently of accumulated fish waste.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/nitrate",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "reading-test-results",
+   "path": "sections.3.body",
+   "current": "\"Ammonia or nitrite:\\n- 0: fine.\\n- 0.25 mg/L: retest, feed less, change 25% and find the cause.\\n- 0.5 to 1 mg/L: change 50% today and test daily.\\n- Above 1 mg/L: change 50%, repeat within a day, and add air.\\n\\nNitrate:\\n- Under 20 mg/L: suits almost everything.\\n- 20 to 40: acceptable for most community fish.\\n- 40 to 80: increase water changes.\\n- Above 80: bring it down over a week or two with several moderate changes.\\n\\nKH:\\n- 4 dKH or more: stable for most tanks.\\n- 2 to 4: check monthly.\\n- Under 2: pH can fall suddenly.\\n\\npH: compare with last month and with your tap. A drop of 0.5 or more below the tap deserves attention even if the number itself looks normal.\"",
+   "proposed": "\"Ammonia or nitrite:\\n- 0: fine.\\n- 0.25 mg/L: retest, feed less, change 25% and find the cause.\\n- 0.5 to 1 mg/L: change 50% today and test daily.\\n- Above 1 mg/L: change 50%, retest promptly, repeat as needed and add air.\\n\\nUse dechlorinated water of similar temperature and pH. If pH is below 7 and total ammonia exceeds 5 mg/L, move fish to clean water matched for pH and temperature before raising the tank pH. A sudden rise can make the ammonia deadly.\\n\\nNitrate:\\n- Under 20 mg/L: suits almost everything.\\n- 20 to 40: acceptable for most community fish.\\n- 40 to 80: increase water changes.\\n- Above 80: bring it down over a week or two with several moderate changes.\\n\\nKH:\\n- 4 dKH or more: stable for most tanks.\\n- 2 to 4: check monthly.\\n- Under 2: pH can fall suddenly.\\n\\npH: compare with last month and with your tap. A drop of 0.5 or more below the tap deserves attention even if the number itself looks normal.\"",
+   "reason": "The blanket 50% water-change instruction can cause acute ammonia poisoning in acidic tanks with very high total ammonia. Severe readings can also require further changes before the next day.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "reading-test-results",
+   "path": "sections.4.body",
+   "current": "\"In a new tank, or after any change to the filter, stock or medication, test ammonia and nitrite daily until they have been zero for two weeks.\\n\\nIn a settled tank:\\n- Weekly: nitrate and a quick look at pH. Add ammonia and nitrite if anything seems off.\\n- Monthly: KH and GH, plus the full set.\\n- At once: whenever a fish is sick, gasping or dies. Test before you reach for medicine, because poor water is the most common cause of trouble.\\n\\nWrite results down with the date. One reading tells you little. A line of readings shows nitrate creeping up, KH sliding or a filter losing ground weeks before the fish show it. If a number looks odd, repeat the test before you act on it, and check that a kit still works by testing your tap water.\"",
+   "proposed": "\"In a new tank, or after any change to the filter, stock or medication, test ammonia and nitrite daily until they have been zero for two weeks.\\n\\nIn a settled tank:\\n- Weekly: nitrate and a quick look at pH. Add ammonia and nitrite if anything seems off.\\n- Monthly: KH and GH, plus the full set.\\n- At once: whenever a fish is sick, gasping or dies. Test before you reach for medicine, because poor water is the most common cause of trouble.\\n\\nWrite results down with the date. One reading tells you little. A line of readings shows nitrate creeping up, KH sliding or a filter losing ground weeks before the fish show it. If a number looks odd, repeat the test before you act on it, and check that the kit still works with a reference sample of known concentration.\"",
+   "reason": "Tap water of unknown composition cannot establish whether a kit works. A failed reagent can give a plausible zero reading in both samples.",
+   "sourceUrl": "https://www.seachem.com/multitest-nitrite.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "reading-test-results",
+   "path": "sections.5.body",
+   "current": "\"- Ammonia shows 0.25 all the time but fish are well and nitrite is zero. This may be the kit's lowest colour being hard to judge, or ammonia released from chloramine in tap water. Test the tap and compare.\\n- Ammonia looks very high after using a conditioner. Kits based on the Nessler method give false readings with ammonia binders and formalin. Salicylate kits, which turn green, are less affected.\\n- pH sits at the end of the scale. The low-range kit stops at 7.6 and at 6.0, so the real value may be beyond it. Use the high-range test.\\n- Nitrate is zero in a tank with fish. Either the plants are using it all, the tank is still cycling, or the second bottle was not shaken enough.\\n- pH differs between morning and evening. Plants and carbon dioxide cause that, and it is normal.\"",
+   "proposed": "\"- Ammonia shows 0.25 all the time but fish are well and nitrite is zero. This may be the kit's lowest colour being hard to judge, or ammonia released from chloramine in tap water. Test the tap and compare.\\n- Ammonia looks very high after using a conditioner. Kits based on the Nessler method give false readings with ammonia binders and formalin. Salicylate kits, which turn green, are less affected.\\n- pH sits at the end of the scale. At 7.6, use the high-range test. At 6.0, use a test that measures below 6.0.\\n- Nitrate is zero in a tank with fish. Either the plants are using it all, the tank is still cycling, or the second bottle was not shaken enough.\\n- pH differs between morning and evening. Plants and carbon dioxide cause that, and it is normal.\"",
+   "reason": "The API high-range test measures pH 7.4 to 8.8. It cannot resolve a reading at or below the low-range test's lower limit.",
+   "sourceUrl": "https://shellfish.ifas.ufl.edu/wp-content/uploads/Activity_Aquarium_Testing-water-quality.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "ammonia-toxicity",
+   "path": "sections.1.body",
+   "current": "\"Share of total ammonia that is in the toxic form, in fresh water:\\n\\n- pH 6.5: 0.1% at 20 C, 0.2% at 25 C, 0.3% at 30 C\\n- pH 7.0: 0.4% at 20 C, 0.6% at 25 C, 0.8% at 30 C\\n- pH 7.5: 1.2% at 20 C, 1.8% at 25 C, 2.5% at 30 C\\n- pH 8.0: 3.8% at 20 C, 5.4% at 25 C, 7.4% at 30 C\\n- pH 8.5: 11% at 20 C, 15% at 25 C, 20% at 30 C\\n- pH 9.0: 28% at 20 C, 36% at 25 C, 45% at 30 C\\n\\nMultiply your total ammonia reading by the percentage. A reading of 1 mg/L at pH 8.0 and 25 C gives 1 x 0.054, or 0.054 mg/L of toxic ammonia, which is already harmful. The same reading at pH 7.0 gives 0.006 mg/L.\\n\\npH matters much more than temperature. One full pH step changes the share about tenfold. A rise of 10 C roughly doubles it.\"",
+   "proposed": "\"Share of total ammonia that is in the toxic form, in fresh water:\\n\\n- pH 6.5: 0.1% at 20 C, 0.2% at 25 C, 0.3% at 30 C\\n- pH 7.0: 0.4% at 20 C, 0.6% at 25 C, 0.8% at 30 C\\n- pH 7.5: 1.2% at 20 C, 1.8% at 25 C, 2.5% at 30 C\\n- pH 8.0: 3.8% at 20 C, 5.4% at 25 C, 7.4% at 30 C\\n- pH 8.5: 11% at 20 C, 15% at 25 C, 20% at 30 C\\n- pH 9.0: 28% at 20 C, 36% at 25 C, 45% at 30 C\\n\\nIf your kit reports total ammonia as nitrogen, multiply by 1.216 first to express it as NH3. Then multiply by the percentage. A reading of 1 mg/L as NH3 at pH 8.0 and 25 C gives 1 x 0.054, or 0.054 mg/L of toxic ammonia, which is already harmful. The same reading at pH 7.0 gives 0.006 mg/L.\\n\\npH matters much more than temperature. One full pH step changes the share about tenfold at lower pH. A rise of 10 C roughly doubles it.\"",
+   "reason": "Multiplying total ammonia-nitrogen by the fraction gives un-ionised ammonia-nitrogen. Expressing the result as NH3 requires the molecular mass conversion of approximately 1.216. The percentage table itself is accurate.",
+   "sourceUrl": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=30000I7U.TXT",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "ammonia-toxicity",
+   "path": "sections.2.body",
+   "current": "\"At 25 C, un-ionised ammonia hits 0.05 mg/L when total ammonia, measured as nitrogen, is about:\\n\\n- 28 mg/L at pH 6.5\\n- 9 mg/L at pH 7.0\\n- 2.8 mg/L at pH 7.5\\n- 0.9 mg/L at pH 8.0\\n- 0.3 mg/L at pH 8.5\\n\\nThese figures explain why a neglected soft-water tank can hold a lot of ammonia with living fish, and why a hard-water cichlid tank can lose fish at a reading that looks small.\\n\\nThey are not permission to leave ammonia in acidic water. The balance shifts the moment pH rises, which is what happens during a large water change with alkaline tap water, or in a planted tank on a bright afternoon. High total ammonia also makes it harder for fish to get rid of their own waste. Zero is the target at every pH.\"",
+   "proposed": "\"At 25 C, un-ionised ammonia hits 0.05 mg/L as NH3 when total ammonia, measured as nitrogen, is about:\\n\\n- 23 mg/L at pH 6.5\\n- 7.3 mg/L at pH 7.0\\n- 2.3 mg/L at pH 7.5\\n- 0.77 mg/L at pH 8.0\\n- 0.27 mg/L at pH 8.5\\n\\nThese figures explain why a neglected soft-water tank can hold a lot of ammonia with living fish, and why a hard-water cichlid tank can lose fish at a reading that looks small.\\n\\nThey are not permission to leave ammonia in acidic water. The balance shifts the moment pH rises, which is what happens during a large water change with alkaline tap water, or in a planted tank on a bright afternoon. High total ammonia also makes it harder for fish to get rid of their own waste. Zero is the target at every pH.\"",
+   "reason": "The original calculation omits the conversion between NH3 mass and nitrogen mass. For a threshold of 0.05 mg/L NH3, total ammonia-nitrogen equals 0.05 divided by the un-ionised fraction and multiplied by 0.8224. The original thresholds overestimate the concentrations required for harm.",
+   "sourceUrl": "https://iaac-aeic.gc.ca/050/documents/p80101/136801E.pdf#page=41",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": []
+}

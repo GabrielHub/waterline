@@ -1,0 +1,79 @@
+{
+ "file": "plants-rosette",
+ "ids": [
+  "vesuvius-sword",
+  "cryptocoryne-wendtii-green",
+  "cryptocoryne-wendtii-brown",
+  "cryptocoryne-wendtii-tropica",
+  "cryptocoryne-wendtii-mi-oya",
+  "cryptocoryne-wendtii-green-gecko",
+  "cryptocoryne-flamingo",
+  "cryptocoryne-beckettii",
+  "cryptocoryne-petchii",
+  "cryptocoryne-willisii",
+  "cryptocoryne-lucens",
+  "cryptocoryne-lutea"
+ ],
+ "hashes": {
+  "vesuvius-sword": "1601aae4f936",
+  "cryptocoryne-wendtii-green": "1462a5653379",
+  "cryptocoryne-wendtii-brown": "e8891def9040",
+  "cryptocoryne-wendtii-tropica": "cf134a632c45",
+  "cryptocoryne-wendtii-mi-oya": "b6561fbeb6ab",
+  "cryptocoryne-wendtii-green-gecko": "73089a6c1ada",
+  "cryptocoryne-flamingo": "0a6898ce1424",
+  "cryptocoryne-beckettii": "2f5259523d14",
+  "cryptocoryne-petchii": "d7fcb725350d",
+  "cryptocoryne-willisii": "9a32a918795d",
+  "cryptocoryne-lucens": "020e30f0f0bd",
+  "cryptocoryne-lutea": "9ea1750c596e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "vesuvius-sword",
+  "cryptocoryne-wendtii-green",
+  "cryptocoryne-wendtii-brown",
+  "cryptocoryne-wendtii-tropica",
+  "cryptocoryne-wendtii-mi-oya",
+  "cryptocoryne-wendtii-green-gecko",
+  "cryptocoryne-flamingo",
+  "cryptocoryne-beckettii",
+  "cryptocoryne-petchii",
+  "cryptocoryne-willisii",
+  "cryptocoryne-lucens",
+  "cryptocoryne-lutea"
+ ],
+ "corrections": [
+  {
+   "id": "cryptocoryne-beckettii",
+   "path": "problems",
+   "current": "\"It may melt after a move. It has escaped into warm waterways in the southern United States, so put trimmings in the bin and never in a pond or stream.\"",
+   "proposed": "\"It may melt after a move. It has escaped into southern US waterways and is prohibited in landscaped areas in Richmond, Texas. Bin trimmings and never release them outdoors.\"",
+   "reason": "The escape warning is accurate, but Richmond's development code also prohibits this species in all landscaped areas. This is a local landscaping restriction.",
+   "sourceUrl": "https://online.encodeplus.com/regs/richmond-tx/export2doc.aspx?pdf=1&tocid=001.010.001.001#page=8",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "cryptocoryne-petchii",
+   "path": "problems",
+   "current": "\"Leaves may dissolve after big changes to water or light. Leave the rootstock where it is and trim only what has gone soft.\"",
+   "proposed": "\"Leaves may dissolve after big changes to water or light. Leave the rootstock in place and trim soft leaves. This species is prohibited in landscaped areas in Richmond, Texas. Never release it outdoors.\"",
+   "reason": "Kew recognizes Cryptocoryne petchii as a synonym of Cryptocoryne beckettii, which Richmond lists as prohibited in landscaped areas.",
+   "sourceUrl": "https://online.encodeplus.com/regs/richmond-tx/export2doc.aspx?pdf=1&tocid=001.010.001.001#page=8",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "vesuvius-sword",
+   "note": "Fine substrate and the alkaline-water caution are supported, but I could not confirm that unusually thin roots make this cultivar especially easy to uproot."
+  },
+  {
+   "id": "cryptocoryne-lutea",
+   "note": "University of Florida rates C. walkeri as a high invasion risk, but I could not establish a legal restriction on this species."
+  }
+ ]
+}

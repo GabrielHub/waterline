@@ -1,0 +1,139 @@
+{
+ "file": "species-corydoras",
+ "ids": [
+  "fowlers-cory",
+  "fullers-cory",
+  "gold-laser-cory-cw010",
+  "gosses-cory",
+  "gray-cory",
+  "green-gold-cory",
+  "green-laser-cory-cw009",
+  "guapore-cory",
+  "hog-nosed-brochis",
+  "hoplo-catfish",
+  "horsemans-cory",
+  "icana-cory-c001"
+ ],
+ "hashes": {
+  "fowlers-cory": "c380e43458a6",
+  "fullers-cory": "93d6cbb70965",
+  "gold-laser-cory-cw010": "c6f4a338b926",
+  "gosses-cory": "5ff90a0e1d5b",
+  "gray-cory": "51a55d33a062",
+  "green-gold-cory": "7a61b9a1c86f",
+  "green-laser-cory-cw009": "3e0848a2b92f",
+  "guapore-cory": "18cd8312b4fe",
+  "hog-nosed-brochis": "7906d3003393",
+  "hoplo-catfish": "0717bca2a611",
+  "horsemans-cory": "b6621dc195d2",
+  "icana-cory-c001": "00358232654d"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fowlers-cory",
+  "fullers-cory",
+  "gold-laser-cory-cw010",
+  "gosses-cory",
+  "gray-cory",
+  "green-gold-cory",
+  "green-laser-cory-cw009",
+  "guapore-cory",
+  "hog-nosed-brochis",
+  "hoplo-catfish",
+  "horsemans-cory",
+  "icana-cory-c001"
+ ],
+ "corrections": [
+  {
+   "id": "fowlers-cory",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"wild-caught\",\"conspecific-aggression\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"wild-caught\",\"conspecific-aggression\"]",
+   "reason": "A 2026 histological study found no venom-associated pectoral spine glands in Corydoras sensu stricto. Sharp spines and defensive secretions remain a handling risk.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/?lang=en",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "fullers-cory",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\"]",
+   "reason": "A 2026 histological study found no venom-associated pectoral spine glands in the genus Corydoras. The fish still has defensive spines.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/?lang=en",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "guapore-cory",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"venomous\",\"wild-caught\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"medication-sensitive\",\"wild-caught\"]",
+   "reason": "A 2026 histological study found no venom-associated pectoral spine glands in Gastrodermus. The separate defensive glands do not establish venom delivery.",
+   "sourceUrl": "https://www.scielo.br/j/ni/a/S5R5LLscXVTBXKXCnWYpYYg/?lang=en",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "hoplo-catfish",
+   "path": "flags",
+   "current": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"venomous\",\"predator\",\"shrimp-eater\",\"nocturnal\",\"digger\"]",
+   "proposed": "[\"fine-sand\",\"air-breather\",\"needs-cover\",\"venomous\",\"predator\",\"shrimp-eater\",\"nocturnal\",\"digger\",\"jumper\"]",
+   "reason": "Hoplos can jump when startled or defending a nest. A secure lid with access to air is recommended.",
+   "sourceUrl": "https://www.aquariumglaser.de/en/fisharchive/megalechis-thoracata-formerly-hoplosternum-thoracatum/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "icana-cory-c001",
+   "path": "minTankLengthCm",
+   "current": "80",
+   "proposed": "100",
+   "reason": "Specialist profiles recommend a tank 100 to 120 cm long for a group. This relatively large, long-snouted cory needs more floor space.",
+   "sourceUrl": "https://www.fischlexikon.eu/fischlexikon/fische-suchen.php?fisch_id=0000003228",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "icana-cory-c001",
+   "path": "minTankL",
+   "current": "80",
+   "proposed": "110",
+   "reason": "Seriously Fish recommends a 120 × 30 cm base or equivalent, approximately 108 litres, for this species.",
+   "sourceUrl": "https://www.seriouslyfish.com/species/brochis-incolicana",
+   "confidence": "medium",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "gold-laser-cory-cw010",
+   "note": "The relationship to bronze and green laser corys is established, but I could not verify the specific hybrid crosses."
+  },
+  {
+   "id": "gray-cory",
+   "note": "I could not substantiate the 8 cm tankmate cutoff or the claim that a single shipment prevents mixing look-alikes."
+  },
+  {
+   "id": "green-gold-cory",
+   "note": "Nitrate sensitivity is documented, but the comparison with bronze corys and the hybridisation flag remain unverified."
+  },
+  {
+   "id": "green-laser-cory-cw009",
+   "note": "Close relationship to other laser corys is supported, but specific hybridisation evidence remains uncertain."
+  },
+  {
+   "id": "hoplo-catfish",
+   "note": "FishBase lists this species as harmless. I could not establish whether Megalechis thoracata possesses functional venom glands."
+  },
+  {
+   "id": "horsemans-cory",
+   "note": "Misidentification with Venezuelan and bronze corys is documented, but hybridisation remains unverified."
+  },
+  {
+   "id": "icana-cory-c001",
+   "note": "Adult size reports vary from 6 to 8 cm. The supplied 6 cm is supported by Fishkeeper, although several specialists report larger adults."
+  }
+ ]
+}

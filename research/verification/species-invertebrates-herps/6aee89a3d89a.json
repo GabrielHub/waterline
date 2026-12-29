@@ -1,0 +1,219 @@
+{
+ "file": "species-invertebrates-herps",
+ "ids": [
+  "chopstick-snail",
+  "brotia-pagodula-snail",
+  "lava-snail",
+  "thai-micro-crab",
+  "freshwater-spider-crab",
+  "pom-pom-crab",
+  "watermelon-crab",
+  "red-claw-crab",
+  "vampire-crab",
+  "panther-crab",
+  "matano-crab",
+  "fiddler-crab"
+ ],
+ "hashes": {
+  "chopstick-snail": "8b6bceecac00",
+  "brotia-pagodula-snail": "797bfb25f05c",
+  "lava-snail": "aa356ed94ee4",
+  "thai-micro-crab": "4b6d03a8cab4",
+  "freshwater-spider-crab": "5af86e9fdadc",
+  "pom-pom-crab": "0399483b158e",
+  "watermelon-crab": "18c8e96713a1",
+  "red-claw-crab": "b8de3acfceb7",
+  "vampire-crab": "50793012759b",
+  "panther-crab": "ba8c18f7a90c",
+  "matano-crab": "7b71670b0561",
+  "fiddler-crab": "a09ffb5a527e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "chopstick-snail",
+  "brotia-pagodula-snail",
+  "lava-snail",
+  "thai-micro-crab",
+  "freshwater-spider-crab",
+  "pom-pom-crab",
+  "watermelon-crab",
+  "red-claw-crab",
+  "vampire-crab",
+  "panther-crab",
+  "matano-crab",
+  "fiddler-crab"
+ ],
+ "corrections": [
+  {
+   "id": "chopstick-snail",
+   "path": "care",
+   "current": "\"Give 5 cm of soft sand so the long shell can plough through it, and expect new cuttings to be pushed over. It is not an algae eater, so feed sinking food once or twice a week. Pick live-looking ones, since dead shells are easy to miss when buried.\"",
+   "proposed": "\"Give 5 cm of soft sand so the long shell can plough through it, and expect new cuttings to be pushed over. It grazes algae and detritus, but offer sinking food once or twice a week. Pick live-looking ones, since dead shells are easy to miss when buried.\"",
+   "reason": "Several independent care guides report algae grazing alongside detritus and biofilm consumption, although it is an unreliable choice for algae control.",
+   "sourceUrl": "https://aquariumbreeder.com/chopstick-snail-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "chopstick-snail",
+   "path": "flags",
+   "current": "[\"burrower\",\"fine-sand\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"burrower\",\"fine-sand\",\"medication-sensitive\",\"wild-caught\",\"nocturnal\"]",
+   "reason": "Multiple husbandry sources describe this snail as nocturnal, often buried during daylight.",
+   "sourceUrl": "https://my-fish.org/my-fishothek/stenomelania-cf-torulosa-langnasenschnecke/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "brotia-pagodula-snail",
+   "path": "compatibility",
+   "current": "\"Suits a river tank with hillstream loaches, danios, and Amano or bamboo shrimp. Assassin snails, crabs and crayfish crack or bore into it.\"",
+   "proposed": "\"Suits a river tank with hillstream loaches, danios, and Amano or bamboo shrimp. Assassin snails attack through the shell opening, while crabs and crayfish can crack the shell.\"",
+   "reason": "Published observations show assassin snails subdue prey with their foot and feed through the existing shell opening.",
+   "sourceUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0264996",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "brotia-pagodula-snail",
+   "path": "flags",
+   "current": "[\"high-oxygen\",\"medication-sensitive\",\"wild-caught\",\"hard-water\"]",
+   "proposed": "[\"high-oxygen\",\"medication-sensitive\",\"wild-caught\",\"hard-water\",\"nocturnal\"]",
+   "reason": "Care accounts describe pagoda snails as primarily active at night.",
+   "sourceUrl": "https://aquariumbreeder.com/brotia-pagodula-snail-detailed-guide-care-diet-and-breeding/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "pom-pom-crab",
+   "path": "sexing",
+   "current": "\"Only males have the fluffy tufts on the claws. Females have small bare claws and a wide belly flap.\"",
+   "proposed": "\"Males have large claws with dense tufts. Females have smaller claws with few or no bristles and a wide belly flap.\"",
+   "reason": "Aquarium observations report that larger females can have sparse, inconspicuous bristles. The belly flap is a more dependable distinction.",
+   "sourceUrl": "https://aquariumbreeder.com/pom-pom-crab-detailed-guide-care-diet-and-breeding/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "watermelon-crab",
+   "path": "scientific",
+   "current": "\"Ptychognathus sp.\"",
+   "proposed": "\"Brachyura indet.\"",
+   "reason": "Watermelon crab is documented as a name for the fiddler crab Paraleptuca splendida. The trade name alone cannot establish the genus Ptychognathus.",
+   "sourceUrl": "https://intertidalsafari.hk-sea.org/species/splendid-fiddler-crab",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "watermelon-crab",
+   "path": "care",
+   "current": "\"Watermelon crab is a shop name with no confirmed species behind it. The figures here are borrowed from the pom pom crab. Ask the seller for the scientific name and whether it needs land or salt, and offer an emergent rock until you know.\"",
+   "proposed": "\"Watermelon crab can mean a fiddler crab such as Paraleptuca splendida. Confirm the species before buying. Fiddler crabs need brackish water and a sandy beach. Do not rely on the pom pom crab figures or an emergent rock alone.\"",
+   "reason": "The name is used for an intertidal fiddler crab inhabiting estuaries, mangroves and mudflats. A freshwater aquarium with a single exposed rock could leave it without suitable habitat.",
+   "sourceUrl": "https://intertidalsafari.hk-sea.org/species/splendid-fiddler-crab",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "red-claw-crab",
+   "path": "scientific",
+   "current": "\"Perisesarma bidens\"",
+   "proposed": "\"Parasesarma bidens\"",
+   "reason": "Catalogue of Life accepts Parasesarma bidens and lists Perisesarma bidens as an earlier combination.",
+   "sourceUrl": "https://www.gbif.org/taxon/L2K4Z",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-claw-crab",
+   "path": "aliases",
+   "current": "[\"Red-clawed Crab\",\"Mini Crab\",\"Sesarma bidens\",\"Pseudosesarma moeshi\"]",
+   "proposed": "[\"Red-clawed Crab\",\"Mini Crab\",\"Sesarma bidens\",\"Perisesarma bidens\"]",
+   "reason": "Pseudosesarma moeschii, often misspelled moeshi, is a separate species frequently sold under the wrong scientific name. Perisesarma bidens is a genuine former combination.",
+   "sourceUrl": "https://link.springer.com/article/10.1186/s41200-017-0135-9",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-claw-crab",
+   "path": "origin",
+   "current": "\"Mangrove shores of the Indo-West Pacific\"",
+   "proposed": "\"Estuaries and mangroves of southern Korea, Japan and the Ryukyu Islands\"",
+   "reason": "A 2023 revision separated the former species complex into six species and restricted true Parasesarma bidens to this northern range.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/37671171/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "red-claw-crab",
+   "path": "flags",
+   "current": "[\"semi-aquatic\",\"brackish\",\"escape-artist\",\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"one-male\",\"digger\",\"species-only\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"semi-aquatic\",\"brackish\",\"escape-artist\",\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"one-male\",\"digger\",\"species-only\",\"medication-sensitive\",\"wild-caught\",\"nocturnal\"]",
+   "reason": "Red claw crabs are primarily nocturnal and commonly shelter during daylight.",
+   "sourceUrl": "https://aquariumbreeder.com/red-claw-crabs-detailed-guide-care-diet-and-breeding/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "vampire-crab",
+   "path": "aliases",
+   "current": "[\"Purple Vampire Crab\",\"Red Devil Crab\",\"Geosesarma hagen\",\"Carnival Crab\"]",
+   "proposed": "[\"Purple Vampire Crab\",\"Carnival Crab\"]",
+   "reason": "Geosesarma hagen, sold as the Red Devil Crab, was formally described as a separate species alongside Geosesarma dennerle.",
+   "sourceUrl": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/63rbz003-013.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "panther-crab",
+   "path": "flags",
+   "current": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"escape-artist\",\"digger\",\"species-only\",\"medication-sensitive\",\"wild-caught\"]",
+   "proposed": "[\"predator\",\"shrimp-eater\",\"snail-eater\",\"plant-eater\",\"territorial\",\"conspecific-aggression\",\"escape-artist\",\"digger\",\"species-only\",\"medication-sensitive\",\"wild-caught\",\"nocturnal\"]",
+   "reason": "Independent care accounts describe this crab as most active at night, when resting fish are particularly vulnerable.",
+   "sourceUrl": "https://www.fishkeeper.co.uk/fish/freshwater/crustaceans/panther-crab",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "matano-crab",
+   "path": "origin",
+   "current": "\"Lake Matano and nearby Malili lakes, Sulawesi\"",
+   "proposed": "\"Lake Matano, Sulawesi\"",
+   "reason": "The taxonomic revision restricts Syntripsa matannensis to Lake Matano. The related Syntripsa flavichela inhabits Lakes Mahalona and Towuti.",
+   "sourceUrl": "https://decapoda.nhm.org/pdfs/28153/28153.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "brotia-pagodula-snail",
+   "note": "Starvation and poor survival are documented concerns, but I could not verify that most specimens starve within one or two years."
+  },
+  {
+   "id": "thai-micro-crab",
+   "note": "Rare reports describe young in aquariums, but consistent captive rearing remains poorly documented. The exact three-month tank age is a precaution."
+  },
+  {
+   "id": "freshwater-spider-crab",
+   "note": "Natural history and direct development are documented. Captive water ranges, group size, tank minimum and shrimp safety remain estimates."
+  },
+  {
+   "id": "pom-pom-crab",
+   "note": "A 2025 revision reassigned many Asian P. barbatus records to P. dajie. Aquarium stock identity and long-term salinity requirements remain uncertain."
+  },
+  {
+   "id": "watermelon-crab",
+   "note": "The actual species is unresolved. The borrowed size, water ranges, group size, flags, lifespan and compatibility should not be treated as verified husbandry guidance."
+  },
+  {
+   "id": "red-claw-crab",
+   "note": "Trade misidentification makes it uncertain how much published aquarium husbandry applies specifically to true Parasesarma bidens."
+  },
+  {
+   "id": "fiddler-crab",
+   "note": "Minuca pugnax is Atlantic coastal. Gold Fiddler Crab and Uca spp. are ambiguous trade labels, and the cited captive parameters cover several fiddler species."
+  }
+ ]
+}
