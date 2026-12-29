@@ -41,7 +41,7 @@ export class Post {
     this.dof = t();
     this.mDown = pass(
       `uniform sampler2D tI; uniform vec2 uT; uniform float uFirst; varying vec2 vUv;
-       vec3 s(vec2 o){ vec3 c = texture2D(tI, vUv + o * uT).rgb; return uFirst > .5 ? min(c, vec3(24.)) / (1. + dot(min(c, vec3(24.)), vec3(.2126,.7152,.0722)) * .25) : c; }
+       vec3 s(vec2 o){ vec3 c = texture2D(tI, vUv + o * uT).rgb; return uFirst > .5 ? min(c, vec3(24.)) / (1. + dot(min(c, vec3(24.)), vec3(.2126,.7152,.0722)) * .1) : c; }
        void main(){ vec3 a = s(vec2(0.)) * .125; a += (s(vec2(-1.,-1.)) + s(vec2(1.,-1.)) + s(vec2(-1.,1.)) + s(vec2(1.,1.))) * .125;
        a += (s(vec2(-2.,0.)) + s(vec2(2.,0.)) + s(vec2(0.,-2.)) + s(vec2(0.,2.))) * .0625; a += (s(vec2(-2.,-2.)) + s(vec2(2.,-2.)) + s(vec2(-2.,2.)) + s(vec2(2.,2.))) * .03125; gl_FragColor = vec4(max(a, 0.), 1.); }`,
       { tI: { value: null }, uT: { value: new Vector2() }, uFirst: { value: 0 } },
@@ -59,7 +59,19 @@ export class Post {
        float lin(float z){ return uNF.x * uNF.y / (uNF.y - z * (uNF.y - uNF.x)); }
        void main(){ vec2 px = 1. / vec2(textureSize(tD, 0)); float d = 1.;
        for (int i = 0; i < 9; i++) d = min(d, textureLod(tD, vUv + (vec2(float(i % 3), float(i / 3)) - 1.) * px, 0.).r);
-       float z = lin(d); float c = (z - uFocus) / max(z, .02); c = sign(c) * max(abs(c) - .2, 0.); gl_FragColor = vec4(min(texture2D(tI, vUv).rgb, vec3(30.)), clamp(c * uK, -14., 22.)); }`,
+       float z = lin(d); float c = (z - uFocus) / max(z, .02); c = sign(c) * max(abs(c) - .2, 0.);
+       vec4 scene = texture2D(tI, vUv);
+       // Fin depth is correct for the rays, but clear tissue also transmits the
+       // background. Estimate its blur from beyond the edge of the membrane.
+       if (scene.a < 0. && abs(c) < .2) {
+         float farZ = d;
+         for (int i = 0; i < 8; i++) {
+           float a = float(i) * .785398;
+           farZ = max(farZ, textureLod(tD, vUv + vec2(cos(a), sin(a)) * px * (5. * uK), 0.).r);
+         }
+         c = max(c, max(0., .8 - uFocus / lin(farZ)) * (1. + scene.a));
+       }
+       gl_FragColor = vec4(min(scene.rgb, vec3(30.)), clamp(c * uK, -14., 22.)); }`,
       {
         tI: { value: null },
         tD: { value: null },
@@ -80,6 +92,7 @@ export class Post {
     );
     this.mFinal = pass(
       `uniform sampler2D tI; uniform sampler2D tB; uniform sampler2D tDof; uniform float uDof; uniform float uBloom; uniform float uExp; uniform float uTime; uniform float uWet; uniform vec2 uRes; varying vec2 vUv;
+       uniform sampler2D tDepth; uniform vec2 uNF; uniform float uFocus;
        // Uchimura's tone curve: a straight mid section with a soft toe and shoulder keeps fish colours saturated.
        vec3 tone(vec3 x){ const float P = 1., a = 1., m = .22, l = .4, c = 1.25, b = 0.; float l0 = ((P - m) * l) / a, S0 = m + l0, S1 = m + a * l0, C2 = (a * P) / (P - S1), CP = -C2 / P;
          vec3 w0 = 1. - smoothstep(vec3(0.), vec3(m), x), w2 = step(vec3(m + l0), x), w1 = 1. - w0 - w2; return (m * pow(x / m, vec3(c)) + b) * w0 + (m + a * (x - m)) * w1 + (P - (P - S1) * exp(CP * (x - S0))) * w2; }
@@ -87,18 +100,34 @@ export class Post {
        float hash(vec2 p){ vec3 q = fract(vec3(p.xyx) * .1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }
        void main(){ vec2 q = vUv - .5; vec2 uv = vUv;
          if (uWet > 0.) uv += uWet * .0016 * vec2(sin(uv.y * 22. + uTime * .9), cos(uv.x * 19. + uTime * .7));
-         vec3 c = texture2D(tI, uv).rgb;
-         if (uDof > .5) { vec2 t = 2. / uRes; vec4 d = texture2D(tDof, uv) * .4 + (texture2D(tDof, uv + t * vec2(.7, .7)) + texture2D(tDof, uv + t * vec2(-.7, .7)) + texture2D(tDof, uv + t * vec2(.7, -.7)) + texture2D(tDof, uv + t * vec2(-.7, -.7))) * .15; c = mix(c, d.rgb, d.a); }
-         c = mix(c, texture2D(tB, uv).rgb, uBloom);
+         vec4 scene = texture2D(tI, uv);
+         vec3 c = scene.rgb;
+         if (uDof > .5) {
+           vec2 t = 2. / uRes;
+           vec4 d = texture2D(tDof, uv) * .4 + (texture2D(tDof, uv + t * vec2(.7, .7)) + texture2D(tDof, uv + t * vec2(-.7, .7)) + texture2D(tDof, uv + t * vec2(.7, -.7)) + texture2D(tDof, uv + t * vec2(-.7, -.7))) * .15;
+           float membrane = 0.;
+           if (scene.a < 0.) {
+             float invZ = mix(1. / uNF.x, 1. / uNF.y, textureLod(tDepth, uv, 0.).r);
+             membrane = smoothstep(0., .52, -scene.a) * (1. - smoothstep(.2, .4, abs(1. - uFocus * invZ)));
+           }
+           c = mix(c, d.rgb, d.a * (1. - membrane));
+         }
+         vec3 spread = texture2D(tB, uv).rgb;
+         c = mix(c, spread, uBloom);
+         // Only the light above the shoulder blooms beyond the ordinary lens scatter.
+         c += spread * (uBloom * 2.4 * smoothstep(.5, 1.65, dot(spread, vec3(.2126,.7152,.0722)) * uExp));
          c *= uExp * (1. - dot(q, q) * .42);
          c = mix(vec3(dot(c, vec3(.2126, .7152, .0722))), c, 1.06);
          vec3 t = tone(max(c, 0.)); vec3 lum = vec3(max(max(c.r, c.g), c.b)); t = mix(t, c / max(lum, 1e-4) * tone(lum), .35);
-         t = srgb(t); t += (hash(gl_FragCoord.xy + fract(uTime) * 91.7) - .5) * (1.6 / 255.);
+         t = srgb(t); t += (hash(gl_FragCoord.xy) - .5) * (1.6 / 255.);
          gl_FragColor = vec4(t, 1.); }`,
       {
         tI: { value: null },
         tB: { value: null },
         tDof: { value: null },
+        tDepth: this.mCoc.uniforms.tD,
+        uNF: this.mCoc.uniforms.uNF,
+        uFocus: this.mCoc.uniforms.uFocus,
         uDof: { value: 1 },
         uBloom: { value: 0.05 },
         uExp: { value: 1 },
@@ -158,9 +187,8 @@ export class Post {
       drawQuad(r, this.mCoc, this.coc);
       this.coc.texture.minFilter = LinearFilter;
       this.mDof.uniforms.tI.value = this.coc.texture;
-      (this.mDof.uniforms.uT.value as Vector2)
-        .set(1 / this.coc.width, 1 / this.coc.height)
-        .multiplyScalar(this.h / 1080);
+      // The circle of confusion is already scaled to the capture height by uK.
+      (this.mDof.uniforms.uT.value as Vector2).set(1 / this.coc.width, 1 / this.coc.height);
       drawQuad(r, this.mDof, this.dof);
     }
     const u = this.mFinal.uniforms;

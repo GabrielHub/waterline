@@ -55,6 +55,7 @@ export function updateShoals(sc: Scene, dt: number): void {
     s.count = 0;
   }
   for (let i = 0; i < h.count; i++) {
+    if (h.wait[i] > 0) continue;
     const s = shoals[h.stockIndex[i]];
     const t = traits[h.stockIndex[i]];
     s.count++;

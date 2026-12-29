@@ -2,13 +2,19 @@ import {
   BufferAttribute,
   BufferGeometry,
   Color,
+  CustomBlending,
   DoubleSide,
   Group,
   InstancedBufferAttribute,
+  InstancedInterleavedBuffer,
   InstancedMesh,
+  InterleavedBufferAttribute,
   Matrix4,
   MeshPhysicalMaterial,
+  OneFactor,
+  ReverseSubtractEquation,
   Vector3,
+  ZeroFactor,
   type Material,
   type Mesh,
   type MeshStandardMaterial,
@@ -17,35 +23,47 @@ import { MeshoptSimplifier } from "three/examples/jsm/libs/meshopt_simplifier.mo
 import { aquaMaterial, shadowMaterial, type AquaMesh, type AquaOptions } from "../gl/material";
 import type { Shared } from "../gl/shared";
 import { meshes, type Folder, type Library } from "../world/library";
+import { measureFish, spine, type FishProfile } from "./spine";
 
 const PARS = /* glsl */ `
-attribute vec4 iSwim; attribute vec4 iTint; attribute float iBeat; varying vec4 vTint; varying float vPart; varying float vU;
-uniform float uLong; uniform float uStroke;
-float aqSpine(float u, float g, float lag){
-  float e = .016 - .055 * u + .142 * u * u;
-  float z = iSwim.y * (e + g * .022) * sin(iSwim.x - 5.8 * u - lag * g);
-  float c = u - .38; z += iSwim.z * c * c * (.62 + .25 * g);
-  return z + uLong * g * g * (.035 * sin(uTime * 1.9 + u * 7. + iTint.w * 20. - g * 2.2) + .02 * sin(uTime * 3.1 + aqP0y * 9. + iTint.w * 11.));
-}`;
+attribute vec4 iSwim; attribute vec4 iTint; varying vec4 vTint; varying float vPart;
+uniform float uLong; uniform float uStroke;`;
+
+const SPINE = /* glsl */ `
+attribute float iBeat;
+attribute vec4 iHead; attribute vec4 iMiddle; attribute vec4 iTail;`;
 
 /** Body undulation with the amplitude growing to the tail, fins trailing behind the body, pectorals sculling. */
 const SWIM = /* glsl */ `
 {
-  float u = aData.r, g = aData.g; int part = int(aData.b * 10. + .5); vTint = iTint; vPart = float(part); vU = u;
+  float u = aData.r, g = aData.g; int part = int(aData.b * 10. + .5); vTint = iTint; vPart = float(part);
   if (part == 8 || part == 9) { float s = part == 8 ? 1. : -1.; float fl = sin(iBeat + iTint.w * 6.28 + s * .5) * (.2 + .8 * iSwim.w); aqP.z += sign(aqP.z + 1e-5) * g * .055 * fl; aqP.x -= g * .035 * (.5 + .5 * fl); }
   if (part == 6 || part == 7) aqP.z += sign(aqP.z + 1e-5) * g * .012 * sin(uTime * 2.3 + iTint.w * 9.);
   if (part == 10) { aqP.z += g * g * .03 * sin(uTime * 1.6 + aqP.x * 6. + iTint.w * 13.); aqP.y += g * g * .02 * sin(uTime * 1.3 + iTint.w * 7.); }
-  float lag = part == 4 ? 1.25 : .7;
-  float z0 = aqSpine(u, g, lag), z1 = aqSpine(u + .02, g, lag);
-  float slope = -(z1 - z0) / .02;
-  float a = atan(slope), c = cos(a), s = sin(a), w = aqP.z;
-  aqP.x -= s * w; aqP.z = z0 + c * w;
-  aqN = vec3(c * aqN.x - s * aqN.z, aqN.y, s * aqN.x + c * aqN.z);
+  // Flex only the free membrane. Roots ride the same curve as the body.
+  if (g > 0.) {
+    float trail = (part == 4 ? .038 : .014) * iSwim.y * sin(iSwim.x - 6.1 * u - g);
+    float flutter = .035 * sin(uTime * 1.9 + u * 7. + iTint.w * 20. - g * 2.2)
+                  + .02 * sin(uTime * 3.1 + position.y * 9. + iTint.w * 11.);
+    aqP.z += g * g * (trail + uLong * flutter);
+  }
+  // Quadratic B-spline through the links, with straight extensions at both ends.
+  // Its tangent rotates each cross-section and the corresponding skin normals.
+  vec2 joints[9] = vec2[9](2. * iHead.xy - iHead.zw, iHead.xy, iHead.zw,
+    iMiddle.xy, vec2(0.), iMiddle.zw, iTail.xy, iTail.zw, 2. * iTail.zw - iTail.xy);
+  float along = u * 6. + .5, t = fract(along);
+  int j = int(along);
+  vec2 a = joints[j] - joints[j + 1], b = joints[j + 1] - joints[j + 2];
+  vec2 centre = joints[j + 1] + .5 * ((1. - t) * (1. - t) * a - t * t * b);
+  vec2 axis = normalize(mix(a, b, t));
+  mat2 frame = mat2(axis, vec2(-axis.y, axis.x));
+  aqP.xz = centre + frame * vec2(aqP.x - (.5 - u), aqP.z);
+  aqN.xz = frame * aqN.xz;
 }`;
 
 const LIMBS = /* glsl */ `
 {
-  float u = aData.r, g = aData.g; int part = int(aData.b * 10. + .5); vTint = iTint; vPart = float(part); vU = u;
+  float u = aData.r, g = aData.g; int part = int(aData.b * 10. + .5); vTint = iTint; vPart = float(part);
   float ph = aData.a * 6.2831 + iSwim.x;
   if (part == 2) { aqP.x += g * uStroke * iSwim.y * sin(ph); aqP.y += g * uStroke * .6 * iSwim.y * max(cos(ph), 0.); }
   if (part == 3) { aqP.x += g * .03 * sin(uTime * 7. + aData.a * 6.28 + u * 4.) * (.35 + .65 * iSwim.w); aqP.y += g * .01 * sin(uTime * 2. + aData.a * 9.); }
@@ -55,13 +73,14 @@ const LIMBS = /* glsl */ `
   if (part == 7) aqP.y += g * .006 * sin(uTime * 2.4 - u * 12.);
   if (part == 8) {
     // A wave runs back along the rim of a ray. At rest only the edge ripples.
-    float beat = iSwim.x * .8 - aData.a * 9., lift = g * g * (.012 + .075 * iSwim.y);
-    aqP.y += max(lift * sin(beat), -aqP.y * step(iSwim.y, .15));
+    // 51 complete rim cycles per 64-cycle phase wrap, with no jump at the seam.
+    float beat = iSwim.x * (51. / 64.) - aData.a * 9., lift = g * g * (.012 + .075 * iSwim.y);
+    aqP.y += max(lift * sin(beat), -aqP.y);
     aqN = normalize(aqN + vec3(lift * 6. * cos(beat), 0., 0.));
   }
 }`;
 
-const FRAG_PARS = "varying vec4 vTint; varying float vPart; varying float vU;";
+const FRAG_PARS = "varying vec4 vTint; varying float vPart;";
 const SKIN = /* glsl */ `
 if (vPart > .5 && vPart < 1.5) { roughnessFactor = .06; metalnessFactor *= .3; }
 diffuseColor.rgb = mix(diffuseColor.rgb, diffuseColor.rgb * vTint.rgb, step(vPart, .5) + step(1.5, vPart));
@@ -99,6 +118,7 @@ interface Drawn {
   meshes: InstancedMesh[];
   /** Rowing phase of the pectoral fins, advanced a little each frame because its speed changes. */
   beat: InstancedBufferAttribute;
+  joints: InstancedInterleavedBuffer | null;
   swim: InstancedBufferAttribute;
   tint: InstancedBufferAttribute;
   start: number;
@@ -144,16 +164,19 @@ export class Animals {
     this.shared = shared;
   }
 
-  async set(shoals: Shoal[]): Promise<void> {
+  async set(shoals: Shoal[]): Promise<(FishProfile | undefined)[]> {
     const models = await Promise.all(shoals.map((s) => this.lib.model(s.folder, s.asset)));
     await MeshoptSimplifier.ready;
     this.clear();
     let start = 0;
-    shoals.forEach((shoal, si) => {
+    const profiles = shoals.map((shoal, si) => {
       const model = models[si];
       const swim = new InstancedBufferAttribute(new Float32Array(shoal.count * 4), 4);
       const tint = new InstancedBufferAttribute(new Float32Array(shoal.count * 4), 4);
       const beat = new InstancedBufferAttribute(new Float32Array(shoal.count), 1);
+      const joints = shoal.crawls
+        ? null
+        : new InstancedInterleavedBuffer(new Float32Array(shoal.count * 12), 12);
       const c = new Color(shoal.tint ?? "#ffffff");
       for (let i = 0; i < shoal.count; i++) {
         const r = Math.abs(Math.sin((i + 1) * 78.233 + si * 12.9898) * 43758.5453) % 1;
@@ -172,6 +195,8 @@ export class Animals {
         const mat = new MeshPhysicalMaterial({
           map: b.map,
           normalMap: b.normalMap,
+          aoMap: b.aoMap,
+          aoMapIntensity: b.aoMapIntensity,
           roughnessMap: b.roughnessMap,
           metalnessMap: b.metalnessMap,
           color: b.color,
@@ -181,12 +206,21 @@ export class Animals {
           side: see ? DoubleSide : b.side,
           transparent: see,
           forceSinglePass: true,
-          depthWrite: !fins,
-          alphaTest: see ? 0.02 : 0,
+          // The lens and water march need the membrane's depth, not the rear pane's.
+          // Discard the clear margin before writing depth. Surviving rays still blend.
+          depthWrite: true,
+          alphaTest: fins ? 0.08 : see ? 0.02 : 0,
           envMapIntensity: 1.6,
           specularIntensity: 0.9,
         });
-        if (!fins && !shoal.crawls) {
+        if (fins) {
+          // The HDR target has signed alpha. Reserve negative coverage for the
+          // lens so that cutout leaves and other translucent objects stay distinct.
+          mat.blending = CustomBlending;
+          mat.blendEquationAlpha = ReverseSubtractEquation;
+          mat.blendSrcAlpha = OneFactor;
+          mat.blendDstAlpha = ZeroFactor;
+        } else if (!shoal.crawls) {
           mat.iridescence = 0.3;
           mat.iridescenceIOR = 1.7;
           mat.iridescenceThicknessMinimum = 180;
@@ -194,7 +228,7 @@ export class Animals {
         }
         const o: AquaOptions = {
           key: shoal.crawls ? "limbs" : "swim",
-          vertexPars: `#define aqP0y position.y\n${PARS}`,
+          vertexPars: shoal.crawls ? PARS : PARS + SPINE,
           deform: shoal.crawls ? LIMBS : SWIM,
           fragmentPars: FRAG_PARS,
           surface: SKIN,
@@ -210,7 +244,12 @@ export class Animals {
         const geo = (src.geometry as BufferGeometry).clone();
         geo.setAttribute("iSwim", swim);
         geo.setAttribute("iTint", tint);
-        geo.setAttribute("iBeat", beat);
+        if (joints) {
+          geo.setAttribute("iBeat", beat);
+          geo.setAttribute("iHead", new InterleavedBufferAttribute(joints, 4, 0));
+          geo.setAttribute("iMiddle", new InterleavedBufferAttribute(joints, 4, 4));
+          geo.setAttribute("iTail", new InterleavedBufferAttribute(joints, 4, 8));
+        }
         // Fins let most of the light through, so only the body casts a shadow.
         const shadow = fins ? null : shadowMaterial(mat, this.shared, o);
         const add = (g: BufferGeometry, group?: InstancedMesh[]) => {
@@ -232,13 +271,20 @@ export class Animals {
         swim,
         tint,
         beat,
+        joints,
         start,
         count: shoal.count,
         drop: shoal.drop,
       });
       start += shoal.count;
+      if (!joints || !all.length) return undefined;
+      return measureFish(
+        all.map((m) => m.geometry as BufferGeometry),
+        shoal.longFins,
+      );
     });
     this.setFar(false);
+    return profiles;
   }
 
   /** Swaps to the simple bodies for reflections and slower machines. */
@@ -267,11 +313,17 @@ export class Animals {
         m.setPosition(p);
         for (const mesh of d.meshes) mesh.setMatrixAt(i, m);
         d.swim.setXYZW(i, a.phase[k], a.amplitude[k], a.bend[k], a.pectoral[k]);
-        d.beat.setX(i, (d.beat.getX(i) + dt * (4 + 7 * a.pectoral[k])) % (Math.PI * 2));
+        if (d.joints) {
+          spine(d.joints.array as Float32Array, 12 * i, a.phase[k], a.amplitude[k], a.bend[k]);
+          d.beat.setX(i, (d.beat.getX(i) + dt * (4 + 7 * a.pectoral[k])) % (Math.PI * 2));
+        }
       }
       for (const mesh of d.meshes) mesh.instanceMatrix.needsUpdate = true;
       d.swim.needsUpdate = true;
-      d.beat.needsUpdate = true;
+      if (d.joints) {
+        d.joints.needsUpdate = true;
+        d.beat.needsUpdate = true;
+      }
     }
   }
 

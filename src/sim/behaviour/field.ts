@@ -43,6 +43,7 @@ export class Field {
   private readonly cellStart: Int32Array;
   private readonly cellItems: Int32Array;
   private readonly seen: Int32Array;
+  private readonly plants = new Map<number, number[]>();
   private query = 0;
 
   constructor(world: World) {
@@ -78,11 +79,16 @@ export class Field {
     const cells = this.nx * this.ny * this.nz;
     this.cellStart = new Int32Array(cells + 1);
     // Two passes: count the rocks touching each cell, then fill the flat list.
-    this.eachRockCell((cell) => this.cellStart[cell + 1]++);
+    this.eachCell(this.rocks, (cell) => this.cellStart[cell + 1]++);
     for (let c = 0; c < cells; c++) this.cellStart[c + 1] += this.cellStart[c];
     this.cellItems = new Int32Array(this.cellStart[cells]);
     const next = this.cellStart.slice();
-    this.eachRockCell((cell, rock) => (this.cellItems[next[cell]++] = rock));
+    this.eachCell(this.rocks, (cell, rock) => (this.cellItems[next[cell]++] = rock));
+    this.eachCell(this.cover, (cell, plant) => {
+      const list = this.plants.get(cell);
+      if (list) list.push(4 * plant);
+      else this.plants.set(cell, [4 * plant]);
+    });
   }
 
   private cellX(x: number): number {
@@ -98,12 +104,17 @@ export class Field {
     return c < 0 ? 0 : c >= this.nz ? this.nz - 1 : c;
   }
 
-  private eachRockCell(visit: (cell: number, rock: number) => void): void {
-    for (let i = 0; i < this.rockCount; i++) {
-      const x = this.rocks[i * 4];
-      const y = this.rocks[i * 4 + 1];
-      const z = this.rocks[i * 4 + 2];
-      const r = this.rocks[i * 4 + 3];
+  /** Nearby offsets into cover. Foliage bends, so it never enters a solid collision query. */
+  foliage(x: number, y: number, z: number) {
+    return this.plants.get((this.cellZ(z) * this.ny + this.cellY(y)) * this.nx + this.cellX(x));
+  }
+
+  private eachCell(spheres: Float32Array, visit: (cell: number, index: number) => void): void {
+    for (let i = 0; i < Math.floor(spheres.length / 4); i++) {
+      const x = spheres[i * 4];
+      const y = spheres[i * 4 + 1];
+      const z = spheres[i * 4 + 2];
+      const r = spheres[i * 4 + 3];
       for (let cz = this.cellZ(z - r); cz <= this.cellZ(z + r); cz++)
         for (let cy = this.cellY(y - r); cy <= this.cellY(y + r); cy++)
           for (let cx = this.cellX(x - r); cx <= this.cellX(x + r); cx++)

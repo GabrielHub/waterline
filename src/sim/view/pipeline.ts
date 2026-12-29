@@ -76,6 +76,7 @@ type Wall = (typeof WALLS)[number];
 export class Pipeline {
   readonly post = new Post();
   readonly color = { value: null as Texture | null };
+  readonly depth = { value: null as Texture | null };
   readonly mirror = { value: null as Texture | null };
   readonly res = { value: new Vector2(1, 1) };
   readonly dye = { value: null as Texture | null };
@@ -141,6 +142,7 @@ export class Pipeline {
       magFilter: LinearFilter,
     });
     this.color.value = this.main.texture;
+    this.depth.value = depth;
     this.mirror.value = this.under.texture;
     shared.uShadowMap.value = this.shadow.texture;
     shared.uShadowTexel.value.set(1 / tier.shadow[0], 1 / tier.shadow[1]);
@@ -199,6 +201,7 @@ export class Pipeline {
       silt,
       tier.volumeSteps,
       tier.siltSteps,
+      tier.contactSamples,
     );
     this.blend = new ShaderMaterial({
       uniforms: {
@@ -524,6 +527,8 @@ export class Pipeline {
     r.clear();
     (march.uRes.value as Vector2).set(this.volume.width, this.volume.height);
     march.tDepth.value = main.depthTexture;
+    march.tScene.value = main.texture;
+    march.uFocal.value = cam.projectionMatrix.elements[5] * 0.5;
     march.uDyeOn.value = this.dyeOn ? 1 : 0;
     march.uShaft.value = this.shafts;
     s.uClip.value = 1;

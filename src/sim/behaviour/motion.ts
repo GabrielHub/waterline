@@ -1,3 +1,4 @@
+import { spine } from "../life/spine.ts";
 import type { Field } from "./field.ts";
 import type { Herd } from "./herd.ts";
 import { Mode } from "./herd.ts";
@@ -122,6 +123,45 @@ function avoid(h: Herd, i: number, t: Traits, f: Field, flat: boolean): void {
   }
 
   const reach = look + L * 0.5;
+  // Veer around the dense part of a bush when cruising. Small fish can pass
+  // among leaves, and animals actively seeking cover or food can still enter.
+  const mood = h.mood[i];
+  if (
+    !flat &&
+    f.coverCount &&
+    (mood === Mood.schooling ||
+      mood === Mood.exploring ||
+      mood === Mood.patrolling ||
+      mood === Mood.swimming ||
+      mood === Mood.curious)
+  ) {
+    const ahead = Math.min(look * 0.55, 0.06);
+    const x = noseX + fx * ahead,
+      y = noseY + fy * ahead,
+      z = noseZ + fz * ahead;
+    const nearby = f.foliage(x, y, z);
+    if (nearby) {
+      // Use only the deepest overlap. Closely planted stems shouldn't form an impenetrable wall.
+      let strongest = 0,
+        side = 0,
+        lift = 0;
+      for (const o of nearby) {
+        const dx = x - f.cover[o],
+          dy = y - f.cover[o + 1],
+          dz = z - f.cover[o + 2];
+        const q = 1 - length3(dx, dy, dz) / f.cover[o + 3];
+        if (q <= strongest) continue;
+        strongest = q;
+        side = Math.sign(dz * fx - dx * fz) || (h.boldness[i] < 0.5 ? -1 : 1);
+        lift = dy / f.cover[o + 3];
+      }
+      const push = strongest * Math.min(1.2, L * (t.side + t.top) * 32);
+      want[0] -= fz * side * push;
+      want[2] += fx * side * push;
+      want[1] += lift * push;
+      open = Math.min(open, 1 - push * 0.35);
+    }
+  }
   const n = f.gather(px, py, pz, reach);
   const girth = L * (0.1 + (t.top + t.side) * 0.5);
   for (let j = 0; j < n; j++) {
@@ -142,7 +182,7 @@ function avoid(h: Herd, i: number, t: Traits, f: Field, flat: boolean): void {
     const q = (1 - off / clearance) * (1 - clamp((along - r) / reach, 0, 1));
     if (off < clearance * 0.12) {
       // Dead ahead: pass on the side the body already leans to.
-      const s2 = h.turn[i] < 0 || h.boldness[i] < 0.5 ? -1 : 1;
+      const s2 = Math.abs(h.turn[i]) > 0.05 ? Math.sign(h.turn[i]) : h.boldness[i] < 0.5 ? -1 : 1;
       ax = fz * s2;
       ay = 0;
       az = -fx * s2;
@@ -544,148 +584,245 @@ export function cling(
   animate(h, i, t, dt);
 }
 
-/**
- * The hard guarantee behind the soft steering: the whole body, treated as an ellipsoid with its real
- * proportions, stays inside the glass, above the substrate, below the surface and out of the rocks.
- * Corrections follow the smooth change of the pose, so they read as brushing past, not as jumps.
- */
+// Scratch values for one animal. The seven joint centres are relative to its
+// origin, so a contact pass can move the whole pose without building it again.
+const links = new Float32Array(12);
+const joints = new Float64Array(21);
+const below = new Float64Array(7);
+const rightAxis = new Float64Array(18);
+const widths = new Float64Array(6);
+const heights = new Float64Array(6);
+const depths = new Float64Array(6);
+
+/** Project the posed body out of glass, gravel, the surface and nearby solids. */
 export function contain(h: Herd, i: number, t: Traits, f: Field, dt: number): void {
   const k = i * 3;
   const L = h.size[i];
-  const fx = h.forward[k];
-  const fy = h.forward[k + 1];
-  const fz = h.forward[k + 2];
-  const ux = h.up[k];
-  const uy = h.up[k + 1];
-  const uz = h.up[k + 2];
-  const rx = fy * uz - fz * uy;
-  const ry = fz * ux - fx * uz;
-  const rz = fx * uy - fy * ux;
-  const a = 0.5 * L;
-  const top = t.top * L;
-  const belly = t.belly * L;
-  const c = t.side * L;
+  const fx = h.forward[k],
+    fy = h.forward[k + 1],
+    fz = h.forward[k + 2];
+  const ux = h.up[k],
+    uy = h.up[k + 1],
+    uz = h.up[k + 2];
+  const rx = fy * uz - fz * uy,
+    ry = fz * ux - fx * uz,
+    rz = fx * uy - fy * ux;
+  const a = 0.5 * L,
+    top = t.top * L,
+    belly = t.belly * L,
+    c = t.side * L;
   const offset = t.footed ? top : 0;
-  const clinging = h.mode[i] === Mode.cling;
-  let x = h.position[k];
-  let y = h.position[k + 1];
-  let z = h.position[k + 2];
+  const skin = h.mode[i] === Mode.cling ? 0.0002 : 0.002;
+  const glassX = f.halfLength - skin,
+    glassZ = f.halfWidth - skin;
+  let x = h.position[k],
+    y = h.position[k + 1],
+    z = h.position[k + 2];
 
-  if (!clinging && f.rockCount) {
-    const n = f.gather(x, y, z, a + 0.01);
-    let mx = 0;
-    let my = 0;
-    let mz = 0;
+  // A straight ellipsoid bounds the resting pose, including the head and tail.
+  const spanX = a * a * fx * fx + c * c * rx * rx;
+  const spanZ = a * a * fz * fz + c * c * rz * rz;
+  let xmax = glassX - ux * offset - Math.sqrt(spanX + ((ux > 0 ? top : belly) * ux) ** 2);
+  let xmin = -glassX - ux * offset + Math.sqrt(spanX + ((ux > 0 ? belly : top) * ux) ** 2);
+  let zmax = glassZ - uz * offset - Math.sqrt(spanZ + ((uz > 0 ? top : belly) * uz) ** 2);
+  let zmin = -glassZ - uz * offset + Math.sqrt(spanZ + ((uz > 0 ? belly : top) * uz) ** 2);
+  const up = length2((uy > 0 ? top : belly) * uy, c * ry);
+  const down = length2((uy > 0 ? belly : top) * uy, c * ry);
+  let ymax = f.waterY - 0.001 - uy * offset - length2(a * fy, up);
+
+  // The skin and fins follow this same spine in every render pass.
+  if (!t.footed) spine(links, 0, h.phase[i], h.amplitude[i], h.bend[i]);
+  for (let j = 0; j <= 6; j++) {
+    const at = (j < 3 ? j : j - 1) * 2;
+    const forward = t.footed ? ((3 - j) * L) / 6 : j === 3 ? 0 : L * links[at];
+    const right = t.footed || j === 3 ? 0 : L * links[at + 1];
+    joints[j * 3] = fx * forward + rx * right + ux * offset;
+    joints[j * 3 + 1] = fy * forward + ry * right + uy * offset;
+    joints[j * 3 + 2] = fz * forward + rz * right + uz * offset;
+  }
+
+  // Each link carries a cross-section measured on the model. For a walker or
+  // a simulation without a model, taper the species' proportions at the ends.
+  const profile = t.profile;
+  // Allow for the rounded curve between the links and small variations of
+  // gravel height between the samples in the behaviour field.
+  const margin = profile ? 0.001 : 0.0003;
+  const inverse = 6 / L;
+  below.fill(-Infinity);
+  for (let j = 0; j < 6; j++) {
+    const b = j * 3;
+    const dx = joints[b + 3] - joints[b],
+      dy = joints[b + 4] - joints[b + 1],
+      dz = joints[b + 5] - joints[b + 2];
+    const sx = (uy * dz - uz * dy) * inverse;
+    const sy = (uz * dx - ux * dz) * inverse;
+    const sz = (ux * dy - uy * dx) * inverse;
+    rightAxis[b] = sx;
+    rightAxis[b + 1] = sy;
+    rightAxis[b + 2] = sz;
+    const taper = Math.sqrt(1 - ((j - 2.5) / 3) ** 2);
+    const wide = (widths[j] = profile ? profile.side[j] * L : c * taper);
+    const high = (heights[j] = profile ? profile.top[j] * L : top * taper);
+    const low = (depths[j] = profile ? profile.bottom[j] * L : belly * taper);
+    const span = Math.abs(sx) * wide,
+      depth = Math.abs(sz) * wide;
+    xmax = Math.min(
+      xmax,
+      glassX - Math.max(joints[b], joints[b + 3]) - span - Math.max(ux * high, -ux * low),
+    );
+    xmin = Math.max(
+      xmin,
+      -glassX - Math.min(joints[b], joints[b + 3]) + span - Math.min(ux * high, -ux * low),
+    );
+    zmax = Math.min(
+      zmax,
+      glassZ - Math.max(joints[b + 2], joints[b + 5]) - depth - Math.max(uz * high, -uz * low),
+    );
+    zmin = Math.max(
+      zmin,
+      -glassZ - Math.min(joints[b + 2], joints[b + 5]) + depth - Math.min(uz * high, -uz * low),
+    );
+    ymax = Math.min(
+      ymax,
+      f.waterY -
+        0.001 -
+        Math.max(joints[b + 1], joints[b + 4]) -
+        Math.abs(sy) * wide -
+        Math.max(uy * high, -uy * low),
+    );
+    const under = Math.max(uy * low, -uy * high) + Math.abs(sy) * wide;
+    below[j] = Math.max(below[j], under - joints[b + 1]);
+    below[j + 1] = Math.max(below[j + 1], under - joints[b + 4]);
+  }
+  below[3] = Math.max(below[3], down - offset * uy);
+
+  if (xmin > xmax) xmin = xmax = -ux * offset;
+  if (zmin > zmax) zmin = zmax = -uz * offset;
+  if (
+    (x > xmax && fx > 0.3) ||
+    (x < xmin && fx < -0.3) ||
+    (z > zmax && fz > 0.3) ||
+    (z < zmin && fz < -0.3)
+  )
+    h.speed[i] *= 1 - ease(dt, 0.2);
+
+  // Project contacts successively. Summing opposing pushes lets a fish stay
+  // embedded between two rocks. Recheck tank bounds after the last correction.
+  let braking = false;
+  const reach = L * (profile?.reach ?? 0.72) + offset + margin;
+  for (let pass = 0; ; pass++) {
+    x = clamp(x, xmin, xmax);
+    z = clamp(z, zmin, zmax);
+    let ymin = -Infinity;
+    for (let j = 0; j <= 6; j++) {
+      const px = x + joints[j * 3],
+        pz = z + joints[j * 3 + 2];
+      const floor = f.floor(px, pz);
+      ymin = Math.max(ymin, floor + below[j]);
+      // A banked fish's long fins may reach uphill beyond its centreline.
+      if (profile && y < floor + L && uy > 0) {
+        const drop = Math.max(depths[Math.max(0, j - 1)], depths[Math.min(j, 5)]);
+        ymin = Math.max(ymin, f.floor(px - ux * drop, pz - uz * drop) + below[j]);
+      }
+    }
+    if (!t.footed) ymin += margin;
+    if (ymin > ymax) {
+      // Too shallow for this pose. Move towards deeper water.
+      const gx = f.floor(x + 0.02, z) - f.floor(x - 0.02, z);
+      const gz = f.floor(x, z + 0.02) - f.floor(x, z - 0.02);
+      const g = length2(gx, gz) || 1;
+      x = clamp(x - (gx / g) * 0.05 * dt, xmin, xmax);
+      z = clamp(z - (gz / g) * 0.05 * dt, zmin, zmax);
+      y = ymax;
+      break;
+    }
+    y = clamp(y, ymin, ymax);
+    if (!f.rockCount || pass === 10) break;
+    // In a gap narrower than the fins, prioritise the body core over the
+    // outer edges of the fin envelope on the last few passes.
+    const spread = pass < 6 ? 1 : 0.4;
+    let moved = false;
+    const n = f.gather(x, y, z, reach);
     for (let j = 0; j < n; j++) {
       const o = f.near[j] * 4;
       const r = f.rocks[o + 3];
-      let worst = 0;
-      let wx = 0;
-      let wy = 0;
-      let wz = 0;
-      for (let part = -1; part <= 1; part++) {
-        const at = part * 0.4 * L;
-        const dx = x + ux * offset + fx * at - f.rocks[o];
-        const dy = y + uy * offset + fy * at - f.rocks[o + 1];
-        const dz = z + uz * offset + fz * at - f.rocks[o + 2];
-        const d = Math.sqrt(dx * dx + dy * dy + dz * dz) || 1e-5;
-        if (d > r + top + c) continue;
-        const across = (dx * rx + dy * ry + dz * rz) / d;
-        const along = (dx * ux + dy * uy + dz * uz) / d;
-        // Resting on a rock the belly faces it; passing under one, the back does.
-        const tall = along > 0 ? belly : top;
-        const thick =
-          Math.sqrt(across * across * c * c + along * along * tall * tall) * (part ? 0.6 : 1);
-        const deep = r + thick - d;
+      const cx = x - f.rocks[o],
+        cy = y - f.rocks[o + 1],
+        cz = z - f.rocks[o + 2];
+      if (cx * cx + cy * cy + cz * cz > (r + reach) ** 2) continue;
+      let worst = 0,
+        wx = 0,
+        wy = 0,
+        wz = 0;
+      // Clamp the rock centre to the oriented box of each link. This also
+      // catches thin branches passing between joints and tips of tall fins.
+      for (let b = 0; b < 18; b += 3) {
+        const ax = cx + joints[b],
+          ay = cy + joints[b + 1],
+          az = cz + joints[b + 2];
+        const bx = joints[b + 3] - joints[b],
+          by = joints[b + 4] - joints[b + 1],
+          bz = joints[b + 5] - joints[b + 2];
+        const u = clamp(-(ax * bx + ay * by + az * bz) * inverse * inverse, 0, 1);
+        const sx = rightAxis[b],
+          sy = rightAxis[b + 1],
+          sz = rightAxis[b + 2];
+        const part = b / 3;
+        const side = clamp(
+          -(ax * sx + ay * sy + az * sz),
+          -widths[part] * spread,
+          widths[part] * spread,
+        );
+        const vertical = clamp(
+          -(ax * ux + ay * uy + az * uz),
+          -depths[part] * spread,
+          heights[part] * spread,
+        );
+        let dx = ax + u * bx + sx * side + ux * vertical,
+          dy = ay + u * by + sy * side + uy * vertical,
+          dz = az + u * bz + sz * side + uz * vertical;
+        const d = length3(dx, dy, dz);
+        const deep = r + margin + (profile ? L * profile.ends[part] : 0) - d;
         if (deep > worst) {
+          // A newly placed rock may cover the whole cross-section.
+          if (d < 1e-6) {
+            dx = ax + u * bx;
+            dy = ay + u * by;
+            dz = az + u * bz;
+          }
+          const len = length3(dx, dy, dz);
           worst = deep;
-          wx = dx / d;
-          wy = dy / d;
-          wz = dz / d;
+          wx = len > 1e-6 ? dx / len : ux;
+          wy = len > 1e-6 ? dy / len : uy;
+          wz = len > 1e-6 ? dz / len : uz;
         }
       }
-      mx += wx * worst;
-      my += wy * worst;
-      mz += wz * worst;
-    }
-    const pushed = Math.sqrt(mx * mx + my * my + mz * mz);
-    if (pushed > 0) {
-      if (h.mode[i] === Mode.ground) {
-        // On the substrate the only way out of a rock is sideways.
-        const level = length2(mx, mz);
-        mx = level > 1e-6 ? (mx / level) * pushed : rx * pushed;
-        mz = level > 1e-6 ? (mz / level) * pushed : rz * pushed;
-        my = 0;
+      if (worst <= 0.000001) continue;
+      // When a pane or the bed blocks the normal, use its remaining component
+      // to slide out along that boundary. Limit the leverage near a corner.
+      if (pass > 0) {
+        if ((wx < 0 && x <= xmin) || (wx > 0 && x >= xmax)) wx = 0;
+        if ((wy < 0 && y <= ymin) || (wy > 0 && y >= ymax)) wy = 0;
+        if ((wz < 0 && z <= zmin) || (wz > 0 && z >= zmax)) wz = 0;
+        const leverage = wx * wx + wy * wy + wz * wz;
+        if (leverage < 0.001 && y === ymin) {
+          // The flat top of a tail can meet the underside of a branch square
+          // on. The floor blocks every downward move, so slip out sideways.
+          const horizontal = length2(cx, cz);
+          wx = horizontal ? cx / horizontal : rx;
+          wy = 0;
+          wz = horizontal ? cz / horizontal : rz;
+        } else worst /= Math.max(0.15, leverage);
       }
-      const moving = h.speed[i] + length3(h.drift[k], h.drift[k + 1], h.drift[k + 2]);
-      // A brush is eased out gently; anything deeper is not allowed to last. Animals taking off from
-      // or landing on the rock are meant to touch it.
-      const firm = h.mood[i] === Mood.swimming ? 0 : Math.min(1, pushed / (0.5 * (c + belly)));
-      const scale = Math.min(
-        ease(dt, 0.045 - 0.035 * firm),
-        ((0.12 + 0.3 * firm + 1.3 * moving) * dt) / pushed,
-      );
-      x += mx * scale;
-      y += my * scale;
-      z += mz * scale;
-      if (mx * fx + my * fy + mz * fz < 0) h.speed[i] *= 1 - ease(dt, 0.08);
+      if (wx * fx + wy * fy + wz * fz < 0) braking = true;
+      x += wx * worst;
+      y += wy * worst;
+      z += wz * worst;
+      moved = true;
     }
+    if (!moved) break;
   }
-
-  const skin = clinging ? 0.0002 : 0.002;
-  const spanX = a * a * fx * fx + c * c * rx * rx;
-  const spanZ = a * a * fz * fz + c * c * rz * rz;
-  const eastX = (ux > 0 ? top : belly) * ux;
-  const westX = (ux > 0 ? belly : top) * ux;
-  const nearZ = (uz > 0 ? top : belly) * uz;
-  const farZ = (uz > 0 ? belly : top) * uz;
-  const overEast = x + ux * offset + Math.sqrt(spanX + eastX * eastX) - (f.halfLength - skin);
-  const overWest = -(x + ux * offset) + Math.sqrt(spanX + westX * westX) - (f.halfLength - skin);
-  if (overEast > 0 && overWest > 0) x = -ux * offset;
-  else if (overEast > 0) x -= overEast;
-  else if (overWest > 0) x += overWest;
-  const overNear = z + uz * offset + Math.sqrt(spanZ + nearZ * nearZ) - (f.halfWidth - skin);
-  const overFar = -(z + uz * offset) + Math.sqrt(spanZ + farZ * farZ) - (f.halfWidth - skin);
-  if (overNear > 0 && overFar > 0) z = -uz * offset;
-  else if (overNear > 0) z -= overNear;
-  else if (overFar > 0) z += overFar;
-  if (
-    (overEast > 0 && fx > 0.3) ||
-    (overWest > 0 && fx < -0.3) ||
-    (overNear > 0 && fz > 0.3) ||
-    (overFar > 0 && fz < -0.3)
-  ) {
-    h.speed[i] *= 1 - ease(dt, 0.2);
-  }
-
-  const cx = x + ux * offset;
-  const cy = y + uy * offset;
-  const cz = z + uz * offset;
-  const under = Math.sqrt(belly * belly * uy * uy + c * c * ry * ry);
-  let lift = f.floor(cx, cz) + under - cy;
-  lift = Math.max(
-    lift,
-    f.floor(cx + fx * 0.85 * a, cz + fz * 0.85 * a) + under * 0.4 - (cy + fy * 0.85 * a),
-  );
-  lift = Math.max(
-    lift,
-    f.floor(cx - fx * 0.85 * a, cz - fz * 0.85 * a) + under * 0.4 - (cy - fy * 0.85 * a),
-  );
-  if (lift > 0) y += Math.min(lift, (0.6 + h.speed[i]) * dt);
-
-  const over = Math.sqrt(a * a * fy * fy + top * top * uy * uy + c * c * ry * ry);
-  const breach = y + uy * offset + over - (f.waterY - 0.001);
-  if (breach > 0) {
-    y -= breach;
-    if (lift > -breach) {
-      // Too shallow here for this body: slide towards deeper water.
-      const gx = f.floor(cx + 0.02, cz) - f.floor(cx - 0.02, cz);
-      const gz = f.floor(cx, cz + 0.02) - f.floor(cx, cz - 0.02);
-      const g = length2(gx, gz) || 1;
-      x -= (gx / g) * 0.05 * dt;
-      z -= (gz / g) * 0.05 * dt;
-    }
-  }
+  if (braking) h.speed[i] *= 1 - ease(dt, 0.08);
   h.position[k] = x;
   h.position[k + 1] = y;
   h.position[k + 2] = z;

@@ -61,7 +61,11 @@ export class Caustics {
         varying vec2 vOld; varying vec2 vNew;
         void main(){
           vec2 e = position.xy * uTank.xz;
-          vec4 w = texture2D(uWaves, uv);
+          // A broad lamp averages over more of the surface with depth. Filter slopes
+          // before focusing, so tiny capillary waves cannot fold the sheet into hot pixels.
+          vec2 texels = vec2(textureSize(uWaves, 0)) / (2. * uTank.xz);
+          float footprint = (.004 + .032 * uDepth) * min(texels.x, texels.y);
+          vec4 w = textureLod(uWaves, uv, max(0., log2(footprint)));
           // Vertical light refracted by a sloped surface leans towards the crest by slope * (1 - 1/n) per metre of depth.
           vec2 s = w.yz / (1. + .5 * dot(w.yz, w.yz));
           vec2 p = e + s * uBend * uDepth;

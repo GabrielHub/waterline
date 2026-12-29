@@ -94,7 +94,13 @@ export class Room {
       let mat: MeshStandardMaterial;
       if (base.name.startsWith("mat:")) {
         mat = await this.lib.surface(base.name.slice(4).replace(/\.\d+$/, ""), [1, 1], true, true);
-        mat.normalScale.y *= -1;
+        // roomlib exports glTF V = 1 - metres. Undo that before tiling the shared
+        // bottom-up maps, leaving the baked atlas and embedded glTF materials alone.
+        for (const map of [mat.map, mat.normalMap, mat.roughnessMap]) {
+          if (!map) continue;
+          map.offset.y = map.repeat.y;
+          map.repeat.y *= -1;
+        }
         mat.side = base.side;
       } else mat = base.clone();
       const geometry = src.geometry as BufferGeometry;

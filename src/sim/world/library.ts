@@ -324,14 +324,15 @@ export class Library {
       c.needsUpdate = true;
       return c;
     };
+    const packed = tiled(orm);
     const m = new MeshPhysicalMaterial({
       map: tiled(map),
       normalMap: tiled(normal),
-      roughnessMap: tiled(orm),
-      metalnessMap: tiled(orm),
-      aoMap: null,
+      roughnessMap: packed,
+      metalnessMap: packed,
+      aoMap: packed,
       roughness: 1,
-      metalness: e ? 1 : 0,
+      metalness: packed ? 1 : 0,
       color: e ? 0xffffff : 0x8a7a66,
       clearcoat: e?.clearcoat ?? 0,
       clearcoatRoughness: 0.12,

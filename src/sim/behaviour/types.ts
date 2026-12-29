@@ -1,4 +1,5 @@
 import type { Species } from "../../data/schema.ts";
+import type { FishProfile } from "../life/spine.ts";
 
 /** Tank space in metres: origin at the floor centre, y up, +z towards the viewer. */
 export interface World {
@@ -22,6 +23,8 @@ export interface StockEntry {
   count: number;
   /** Id of the 3D model. Passed through for the renderer, not used here. */
   model: string;
+  /** Measured from the loaded mesh when it uses the articulated fish rig. */
+  profile?: FishProfile;
   locomotion: Locomotion;
 }
 

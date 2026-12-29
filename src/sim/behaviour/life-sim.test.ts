@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
+import { spine } from "../life/spine.ts";
 import type { FixtureId } from "./fixtures.ts";
 import { SPECIES, daylight, entry, openWorld, plantedWorld } from "./fixtures.ts";
 import type { Environment, Food, StockEntry, World } from "./index.ts";
@@ -110,6 +111,59 @@ const tapping = (seed: number) => {
 };
 
 describe("containment", () => {
+  it("keeps bent snouts and sweeping tails clear of a rock pile and sloped gravel", () => {
+    const world = plantedWorld();
+    const life = start(world, [entry("corydoras", 6), entry("danio", 8)]);
+    const links = new Float32Array(12);
+    const env = daylight();
+    const rocks = world.colliders;
+    let gap = Infinity;
+    for (let frame = 0; frame < 30 * 20; frame++) {
+      life.update(1 / 30, env);
+      for (let i = 0; i < life.count; i++) {
+        const [x, y, z] = at(life.position, i);
+        const [fx, fy, fz] = at(life.forward, i);
+        const [ux, uy, uz] = at(life.up, i);
+        spine(links, 0, life.phase[i], life.amplitude[i], life.bend[i]);
+        for (let j = 0; j < links.length; j += 2) {
+          const along = links[j] * life.size[i],
+            across = links[j + 1] * life.size[i];
+          const px = x + along * fx + across * (fy * uz - fz * uy);
+          const py = y + along * fy + across * (fz * ux - fx * uz);
+          const pz = z + along * fz + across * (fx * uy - fy * ux);
+          gap = Math.min(
+            gap,
+            world.halfLength - Math.abs(px),
+            world.halfWidth - Math.abs(pz),
+            py - world.floor(px, pz),
+            world.waterY - py,
+          );
+          for (let r = 0; r < rocks.length; r += 4) {
+            const d = Math.hypot(px - rocks[r], py - rocks[r + 1], pz - rocks[r + 2]);
+            gap = Math.min(gap, d - rocks[r + 3]);
+          }
+        }
+      }
+    }
+    expect(gap).toBeGreaterThanOrEqual(0);
+  });
+
+  it("clears the snout and tail when a rock approaches along the body axis", () => {
+    const world = openWorld();
+    for (const end of [-1, 1]) {
+      const life = start(world, [entry("cardinal", 1)]);
+      const radius = 0.02;
+      const centre = at(life.position, 0).map(
+        (p, a) => p + end * life.forward[a] * (radius + 0.45 * life.size[0]),
+      );
+      life.setWorld({ ...world, colliders: new Float32Array([...centre, radius]) });
+      const gap = at(life.position, 0).map(
+        (p, a) => p + end * life.forward[a] * 0.5 * life.size[0] - centre[a],
+      );
+      expect(Math.hypot(...gap)).toBeGreaterThan(radius - 1e-6);
+    }
+  });
+
   it("keeps every kind of animal inside the glass, the water and out of the rocks for ten minutes", () => {
     const world = plantedWorld();
     const stock = everyone.map(([id, n]) => entry(id, n));
@@ -354,7 +408,7 @@ describe("company", () => {
         pairs++;
       }
     });
-    expect(close / pairs).toBeLessThan(0.01);
+    expect(close / pairs).toBeLessThan(0.001);
   });
 
   it("lets cichlids square up and chase without hanging on", () => {
@@ -683,6 +737,26 @@ describe("bookkeeping", () => {
       for (let s = 1; s < n; s++) expect(force(s - 1)).toBeGreaterThanOrEqual(force(s) - 1e-9);
     });
     expect(written).toBe(4);
+  });
+
+  it("makes wakes only at the visible positions of fish already in the water", () => {
+    const world = openWorld();
+    const life = start(world, []);
+    life.setStock([entry("danio", 12)], false);
+    const out = new Float32Array(7 * life.count);
+    let wakes = 0;
+    run(life, 1, daylight(), () => {
+      const n = life.wake(out, life.count);
+      for (let j = 0; j < n; j++) {
+        const i = life.size.indexOf(out[7 * j + 6]);
+        const y = out[7 * j + 1];
+        expect(life.wait[i]).toBe(0);
+        expect(y).toBeLessThanOrEqual(world.waterY);
+        expect(y).toBeCloseTo(life.position[3 * i + 1] + life.lift[i], 6);
+        wakes++;
+      }
+    });
+    expect(wakes).toBeGreaterThan(0);
   });
 });
 

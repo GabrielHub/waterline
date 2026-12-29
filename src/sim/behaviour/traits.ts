@@ -36,6 +36,7 @@ export type Style =
 
 export interface Traits {
   style: Style;
+  profile?: StockEntry["profile"];
   /** Adult body length after fitting to the tank, metres. */
   length: number;
   /** Half extents above, below and beside the body axis, as fractions of length, fins included. */
@@ -350,6 +351,7 @@ export function deriveTraits(entry: StockEntry, longest: number, tankLength: num
 
   return {
     style,
+    profile: entry.profile,
     length,
     top,
     belly,

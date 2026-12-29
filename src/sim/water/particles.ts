@@ -63,7 +63,7 @@ export class Bubbles {
         void main(){ vec3 q = position; float wob = sin(uTime * 30. + iShape.y * 40.) * iShape.x; q.y *= 1. - iShape.x * .8 + wob * .25; q.xz *= 1. + iShape.x * .35 - wob * .12;
           vec4 w = modelMatrix * instanceMatrix * vec4(q, 1.); vP = w.xyz; vN = normalize(mat3(modelMatrix) * normal); vec3 a = aqApparent(w.xyz, cameraPosition, vC, vPath); gl_Position = projectionMatrix * viewMatrix * vec4(a, 1.); }`,
       fragmentShader: /* glsl */ `#define AQ_SHADOW_TAPS 1\n ${AQ_COMMON} ${AQ_LIGHT_FRAGMENT} ${AQ_ENV} varying vec3 vN; varying vec3 vP; varying vec3 vC; varying float vPath;
-        void main(){ vec3 v = normalize(vP - vC), n = normalize(vN); float c = clamp(-dot(v, n), 0., 1.); float rim = smoothstep(.74, .4, c); vec3 r = reflect(v, n);
+        void main(){ vec3 v = normalize(vP - vC), n = normalize(vN); float c = clamp(-dot(v, n), 0., 1.); float rim = 1. - smoothstep(.4, .74, c); vec3 r = reflect(v, n);
           vec3 up = aqEnv(r, 3.) * .6 + uLamp * .32 * smoothstep(.15, .95, r.y); float hot = pow(max(dot(n, normalize(vec3(uSlope.x, 1., uSlope.y) - v)), 0.), 90.) * 1.6 + pow(max(dot(n, normalize(-vec3(uSlope.x, 1., uSlope.y) - v)), 0.), 40.) * .5;
           vec3 col = up * rim + uLamp * hot * .8; float a = rim * .75 + .05; gl_FragColor = vec4(aqThroughWater(col, vPath) * (rim * .9 + .1) , a * .8); }`,
       transparent: true,
@@ -158,7 +158,6 @@ export class Dust {
   readonly points: Points;
   private pos: Float32Array;
   private v = new Float32Array(3);
-  private cursor = 0;
 
   private max: number;
   private count: number;
@@ -180,7 +179,10 @@ export class Dust {
       uniforms: { ...shared, uPx: { value: 1000 } },
       vertexShader: /* glsl */ `#define texture2D texture\n#define AQ_SHADOW_TAPS 1\n ${AQ_COMMON} ${AQ_LIGHT_FRAGMENT} ${AQ_REFRACT_VERTEX} attribute float aSeed; uniform float uPx; varying vec3 vCol; varying float vA;
         void main(){ vec4 w = modelMatrix * vec4(position, 1.); vec3 t = (uW2T * w).xyz; vec3 c; float len; vec3 a = aqApparent(w.xyz, cameraPosition, c, len); gl_Position = projectionMatrix * viewMatrix * vec4(a, 1.);
-          float d = max(length(a - cameraPosition), .05); float s = (.0002 + .0005 * aSeed * aSeed) * uPx / d; vA = min(1., s * .9); gl_PointSize = clamp(s, 1.4, 9.); 
+          float d = max(length(a - cameraPosition), .05); float s = (.0002 + .0005 * aSeed * aSeed) * uPx / d;
+          // Spread subpixel flecks over a soft footprint and conserve their projected area.
+          gl_PointSize = clamp(s, 2.4, 9.);
+          vA = min(1., s * s / (gl_PointSize * gl_PointSize));
           vCol = aqThroughWater(aqLampAt(t, aSeed) * .22 + uAmbTop * .3, len) * (.4 + .6 * abs(sin(uTime * (.4 + aSeed) + aSeed * 40.))); }`,
       fragmentShader: `varying vec3 vCol; varying float vA; void main(){ float d = length(gl_PointCoord - .5) * 2.; float a = (1. - smoothstep(.3, 1., d)) * vA * .5; gl_FragColor = vec4(vCol * a, a * .3); }`,
       transparent: true,
@@ -201,7 +203,6 @@ export class Dust {
   /** Spreads the motes through a tank. The full number belongs to 170 litres; a smaller tank holds fewer. */
   scale(L: number, H: number, W: number) {
     this.count = Math.ceil(this.max * Math.min(1, (L * H * W) / 0.17));
-    this.cursor = 0;
     this.points.geometry.setDrawRange(0, this.count);
     for (let i = 0; i < this.count; i++) {
       this.pos[i * 3] = (Math.random() - 0.5) * L;
@@ -211,18 +212,14 @@ export class Dust {
   }
 
   update(dt: number, L: number, H: number, W: number, flow: Flow) {
-    // A third of the particles per frame is enough for motes this slow.
-    const n = Math.ceil(this.count / 3),
-      s = dt * 3,
-      { pos: p, v } = this;
-    for (let k = 0; k < n; k++) {
-      const i = this.cursor;
-      this.cursor = (this.cursor + 1) % this.count;
+    // Advance every mote each frame so a fast current doesn't make them hop across the gravel.
+    const { pos: p, v } = this;
+    for (let i = 0; i < this.count; i++) {
       const o = i * 3;
       flow.sample(p[o], p[o + 1], p[o + 2], v);
-      p[o] += (v[0] + Math.sin(i + p[o + 1] * 20) * 0.0012) * s;
-      p[o + 1] += (v[1] - 0.0008) * s;
-      p[o + 2] += (v[2] + Math.cos(i * 1.7 + p[o] * 20) * 0.0012) * s;
+      p[o] += (v[0] + Math.sin(i + p[o + 1] * 20) * 0.0012) * dt;
+      p[o + 1] += (v[1] - 0.0008) * dt;
+      p[o + 2] += (v[2] + Math.cos(i * 1.7 + p[o] * 20) * 0.0012) * dt;
       if (Math.abs(p[o]) > L / 2 || Math.abs(p[o + 2]) > W / 2 || p[o + 1] < 0 || p[o + 1] > H) {
         p[o] = (Math.random() - 0.5) * L;
         p[o + 1] = Math.random() * H;

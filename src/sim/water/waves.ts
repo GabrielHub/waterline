@@ -5,6 +5,7 @@ import {
   InstancedBufferAttribute,
   InstancedBufferGeometry,
   BufferAttribute,
+  LinearMipmapLinearFilter,
   Mesh,
   OrthographicCamera,
   Scene,
@@ -37,6 +38,8 @@ export class Waves {
   private splatCam = new OrthographicCamera(-1, 1, 1, -1, 0, 1);
   private splats = new Float32Array(MAX_SPLATS * 4);
   private count = 0;
+  private elapsed = 0;
+  private circulation = 0;
   private attr: InstancedBufferAttribute;
   private geo: InstancedBufferGeometry;
   private mForwardZ: ShaderMaterial;
@@ -56,7 +59,8 @@ export class Waves {
     this.nz = nz;
     this.size = new Vector2(1, 0.5);
     const f32 = { type: float ? FloatType : HalfFloatType, ...nearest };
-    this.field = target(nx, nz);
+    // The lamp and grazing views see a footprint of the surface, not a single slope.
+    this.field = target(nx, nz, { generateMipmaps: true, minFilter: LinearMipmapLinearFilter });
     this.state = new PingPong(nx, nz, f32);
     this.force = target(nx, nz);
     this.fz = target(nx, nz, f32);
@@ -97,6 +101,18 @@ export class Waves {
     );
     this.mStep = pass(
       `${pre} uniform sampler2D tF; uniform sampler2D tS; uniform float dt; uniform float depth; uniform vec2 uSize; uniform float damp;
+      uniform float uClock; uniform float uCurrent;
+      // Slow changes of pressure under the surface shift the resting height of the modes.
+      // The return sets the strength. Phases are fixed per mode, independent of frame rate.
+      float equilibrium(ivec2 q, float k) {
+        if (k > 110.) return 0.;
+        vec2 phase = fract(vec2(q) * mat2(.3183, .7549, .5698, .4142));
+        phase = fract((phase + 17.37) * (phase.yx + vec2(27.83, 49.19)));
+        float band = (k - 56.) / 16.;
+        float axis = q.x == 0 || q.y == 0 ? .5 : 1.;
+        return uCurrent * axis * exp(-.5 * band * band) *
+          cos(6.2831853 * phase.x + uClock * (1.1 + 2.8 * phase.y));
+      }
       void main(){ ivec2 q = ivec2(gl_FragCoord.xy); float s = 0.; float a = PI * float(q.x) / float(NX);
         for (int i = 0; i < NX; i++) s += texelFetch(tF, ivec2(i, q.y), 0).r * cos(a * (float(i) + .5));
         s *= (q.x == 0 ? 1. : 2.) / float(NX);
@@ -105,12 +121,18 @@ export class Waves {
         if (k < 1e-4) { gl_FragColor = vec4(0.); return; }
         hv.y += s;
         float w = sqrt((9.81 * k + 7.2e-5 * k*k*k) * tanh(k * depth));
+        float rest = equilibrium(q, k);
+        hv.x -= rest;
         float c = cos(w * dt), n = sin(w * dt);
         vec2 r = vec2(hv.x * c + hv.y / w * n, hv.y * c - hv.x * w * n);
         float g = damp + 2.2e-6 * k * k + .0009 * w;
         vec2 e = vec2(q) / vec2(float(NX), float(NZ));
-        float tail = 1. - smoothstep(.72, .98, max(e.x, e.y));
-        gl_FragColor = vec4(r * exp(-g * dt) * mix(.6, 1., tail), 0., 1.); }`,
+        // Damp unresolved capillary waves per second, including on low-refresh displays.
+        float tail = smoothstep(.55, .98, max(e.x, e.y));
+        g += 30. * tail + 5. * smoothstep(100., 340., k);
+        r *= exp(-g * dt);
+        r.x += rest;
+        gl_FragColor = vec4(r, 0., 1.); }`,
       {
         tF: { value: this.fz.texture },
         tS: { value: null },
@@ -118,6 +140,8 @@ export class Waves {
         depth: { value: 0.4 },
         uSize: { value: this.size },
         damp: { value: 0.55 },
+        uClock: { value: 0 },
+        uCurrent: { value: 0 },
       },
     );
     this.mInvZ = pass(
@@ -150,7 +174,7 @@ export class Waves {
     this.splats[o + 3] = strength * this.gain;
   }
 
-  step(r: WebGLRenderer, dt: number) {
+  step(r: WebGLRenderer, dt: number, current: number) {
     const clear = r.autoClear;
     r.autoClear = true;
     this.geo.instanceCount = this.count;
@@ -162,7 +186,15 @@ export class Waves {
     r.autoClear = false;
     drawQuad(r, this.mForwardZ, this.fz);
     this.mStep.uniforms.tS.value = this.state.read.texture;
-    this.mStep.uniforms.dt.value = Math.min(dt, 1 / 20);
+    dt = Math.min(dt, 1 / 20);
+    this.elapsed += dt;
+    this.circulation += (current - this.circulation) * (1 - Math.exp(-dt * 2));
+    this.mStep.uniforms.dt.value = dt;
+    this.mStep.uniforms.uClock.value = this.elapsed;
+    // The number of excited modes grows with area. Normalise their combined RMS height.
+    this.mStep.uniforms.uCurrent.value =
+      (this.circulation * this.gain * 0.00008) /
+      Math.sqrt(Math.max(0.04, this.size.x * this.size.y));
     drawQuad(r, this.mStep, this.state.write);
     this.state.swap();
     this.mInvZ.uniforms.tS.value = this.state.read.texture;
