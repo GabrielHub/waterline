@@ -1,0 +1,12 @@
+{
+  "id": "night-lounge",
+  "name": "Night lounge",
+  "description": "A dim evening room with dark limewash, book-matched walnut and thin brass lines, and the city lights in a corner window.",
+  "sunDirection": [
+    -0.857,
+    0.446,
+    0.257
+  ],
+  "keyColour": "#ffd2a0",
+  "standSuggestion": "nero-marquina-marble"
+}

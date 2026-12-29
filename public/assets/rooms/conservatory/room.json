@@ -1,0 +1,12 @@
+{
+  "id": "conservatory",
+  "name": "The conservatory",
+  "description": "A Victorian garden room of white painted iron and old glass, with ferns, palms and terracotta on worn slate, and hazy light from the garden.",
+  "sunDirection": [
+    -0.52,
+    0.8,
+    -0.3
+  ],
+  "keyColour": "#f1efe6",
+  "standSuggestion": "reclaimed-pine"
+}

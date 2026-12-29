@@ -1,0 +1,38 @@
+[
+  {
+    "id": "study",
+    "name": "The study",
+    "description": "An antique library with mahogany panelling, green damask, full bookcases and soft grey light from tall windows.",
+    "standSuggestion": "mahogany-antique"
+  },
+  {
+    "id": "marble-hall",
+    "name": "Marble hall",
+    "description": "A calm classical gallery with book-matched Carrara, bronze trim, a sculpture niche and soft daylight from tall arched windows.",
+    "standSuggestion": "walnut"
+  },
+  {
+    "id": "oak-house",
+    "name": "Oak house",
+    "description": "White oak slats, paper screens with morning light, a low bench with linen cushions and a few handmade pots.",
+    "standSuggestion": "oak"
+  },
+  {
+    "id": "loft",
+    "name": "Brick loft",
+    "description": "An old warehouse floor in late light: reclaimed brick, board-marked concrete, steel windows, a cognac leather sofa and a wall of records.",
+    "standSuggestion": "reclaimed-pine"
+  },
+  {
+    "id": "conservatory",
+    "name": "The conservatory",
+    "description": "A Victorian garden room of white painted iron and old glass, with ferns, palms and terracotta on worn slate, and hazy light from the garden.",
+    "standSuggestion": "reclaimed-pine"
+  },
+  {
+    "id": "night-lounge",
+    "name": "Night lounge",
+    "description": "A dim evening room with dark limewash, book-matched walnut and thin brass lines, and the city lights in a corner window.",
+    "standSuggestion": "nero-marquina-marble"
+  }
+]

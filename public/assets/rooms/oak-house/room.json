@@ -1,0 +1,12 @@
+{
+  "id": "oak-house",
+  "name": "Oak house",
+  "description": "White oak slats, paper screens with morning light, a low bench with linen cushions and a few handmade pots.",
+  "sunDirection": [
+    -0.837,
+    0.419,
+    0.352
+  ],
+  "keyColour": "#f6ecdc",
+  "standSuggestion": "oak"
+}

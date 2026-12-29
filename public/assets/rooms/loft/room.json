@@ -1,0 +1,12 @@
+{
+  "id": "loft",
+  "name": "Brick loft",
+  "description": "An old warehouse floor in late light: reclaimed brick, board-marked concrete, steel windows, a cognac leather sofa and a wall of records.",
+  "sunDirection": [
+    -0.872,
+    0.274,
+    0.406
+  ],
+  "keyColour": "#ffd9ab",
+  "standSuggestion": "reclaimed-pine"
+}

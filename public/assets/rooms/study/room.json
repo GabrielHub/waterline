@@ -1,0 +1,12 @@
+{
+  "id": "study",
+  "name": "The study",
+  "description": "An antique library with mahogany panelling, green damask, full bookcases and soft grey light from tall windows.",
+  "sunDirection": [
+    -0.8,
+    0.496,
+    0.336
+  ],
+  "keyColour": "#e4e9ea",
+  "standSuggestion": "mahogany-antique"
+}
