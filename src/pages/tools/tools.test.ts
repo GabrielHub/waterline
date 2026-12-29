@@ -3,8 +3,9 @@ import type { Kb } from "../../data";
 import { nitrateTarget } from "../../domain/limits";
 import { flowNeed } from "../../domain/flow";
 import { filledWeightKg, grossLitres, waterLitres } from "../../domain/geometry";
-import { fixtureKb, runningTank } from "../../domain/planning.fixtures";
+import { fixtureKb, material, runningTank } from "../../domain/planning.fixtures";
 import { stockRows } from "../../domain/stocking";
+import { CAP_ID, DIRT_ID } from "../../domain/substrate";
 import type { Preferences, TankDesign } from "../../domain/types";
 import { bedAmount, floorLoad } from "../plan/logic/ground";
 import { bedMaterial, withKnownBed } from "../stock/logic/bed";
@@ -68,6 +69,42 @@ describe("the weight tool", () => {
 });
 
 describe("the substrate tool", () => {
+  it("buys different bag sizes for soil and sand, adding spare to both without changing the tank weight", () => {
+    const soil = material(DIRT_ID, { nutrientRich: true, densityKgPerL: 0.5 });
+    const sand = material(CAP_ID, { densityKgPerL: 1.5 });
+    const design = runningTank({ substrateId: DIRT_ID });
+    design.scene.substrate = { asset: "natural-sand", frontCm: 4, backCm: 4, sculpt: [] };
+    const materialsById = new Map([
+      [soil.id, soil],
+      [sand.id, sand],
+    ]);
+    const library = { ...kb, materialsById };
+    const ctx = contextOf(design, library);
+    const v = models.substrate.defaults(ctx);
+    const { need, layers } = substrateFor(ctx, v);
+    expect(layers).toMatchObject({ soilBags: 1, sandBags: 2, sandBagKg: 10 });
+    expect(need.bags).toBe(3);
+    const plan = bedAmount(design, library, METRIC);
+    expect(plan.layers.map((layer) => layer.bags.count)).toEqual([
+      layers?.soilBags,
+      layers?.sandBags,
+    ]);
+    expect(plan.price).toEqual(layers?.price);
+    expect(need.kg).toBeCloseTo(weightFor(ctx, models.weight.defaults(ctx)).bedKg);
+    const spare = substrateFor(ctx, { ...v, spare: true, bag: 8.5 });
+    expect(spare.layers?.soilBags).toBe(2);
+    expect(spare.layers?.baseL).toBeCloseTo(8.1 * 1.1);
+    expect(spare.layers?.capL).toBeCloseTo(8.1 * 1.1);
+    expect(spare.need.kg).toBeCloseTo(need.kg * 1.1);
+
+    design.scene.substrate.sculpt = [1, 3];
+    const hilly = contextOf(design, library, US);
+    const estimate = substrateFor(hilly, models.substrate.defaults(hilly));
+    const hillPlan = bedAmount(design, library, US);
+    expect(estimate.need.kg).toBeCloseTo(hillPlan.kg);
+    expect(estimate.layers?.sandBags).toBe(hillPlan.layers[1].bags.count);
+    expect(estimate.layers?.soilBags).toBe(layers?.soilBags);
+  });
   it("starts from the amount and the bags on the plan page", () => {
     const [soil, sand] = [true, false].map((rich) => {
       const found = kb.materials.find((m) => m.type === "substrate" && m.nutrientRich === rich);
@@ -79,7 +116,8 @@ describe("the substrate tool", () => {
         const design = { ...tank, substrateId };
         const values = models.substrate.defaults(contextOf(design, kb, prefs));
         const { need } = substrateFor(contextOf(design, kb, prefs), values);
-        const { litres, kg, bags } = bedAmount(design, kb, prefs);
+        const { litres, kg, layers } = bedAmount(design, kb, prefs);
+        const { bags } = layers[0];
         expect(need.litres).toBeCloseTo(litres);
         expect(need.kg).toBeCloseTo(kg);
         expect([need.bags, values.bag, values.bagUnit]).toEqual([

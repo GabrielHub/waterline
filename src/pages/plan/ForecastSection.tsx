@@ -2,6 +2,8 @@ import { useDeferredValue, useMemo, useState } from "react";
 import { planCopy } from "../../copy/plan";
 import type { Kb } from "../../data";
 import { plannedWaterChange, startMethod } from "../../domain/chemistry";
+import { hasBed } from "../../domain/geometry";
+import { DIRT_ID } from "../../domain/substrate";
 import { nitrateTarget } from "../../domain/limits";
 import type { ChemistryAdvice, ChemistryPoint } from "../../domain/chemistry";
 import { CLEAR_PPM } from "../../domain/toxins";
@@ -98,7 +100,15 @@ function ahead(advice: readonly ChemistryAdvice[], running: boolean): Line | und
 }
 
 /** How a new tank gets its bacteria. */
-function StartControls({ start, onChange }: { start: Start; onChange: (start: Start) => void }) {
+function StartControls({
+  start,
+  onChange,
+  dirted,
+}: {
+  start: Start;
+  onChange: (start: Start) => void;
+  dirted: boolean;
+}) {
   const now = copy.methodsNow[start.method];
   return (
     <section className="mb-10">
@@ -115,7 +125,10 @@ function StartControls({ start, onChange }: { start: Start; onChange: (start: St
         </ChoicePhrase>
         .
       </div>
-      <p className="mt-1.5 max-w-[60ch] text-silt">{copy.methodHints[start.method]}</p>
+      <p className="mt-1.5 max-w-[60ch] text-silt">
+        {dirted && `${copy.soilStart} `}
+        {dirted && start.method === "fishless" ? copy.soilTest : copy.methodHints[start.method]}
+      </p>
       <Checkbox
         className="mt-3"
         label={copy.seeded}
@@ -213,7 +226,13 @@ export function ForecastSection({
       />
       <div className="mt-10 grid gap-x-16 gap-y-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]">
         <div>
-          {!running && <StartControls start={start} onChange={setStart} />}
+          {!running && (
+            <StartControls
+              start={start}
+              onChange={setStart}
+              dirted={design.substrateId === DIRT_ID && hasBed(design)}
+            />
+          )}
           <TrialControls
             design={design}
             kb={kb}

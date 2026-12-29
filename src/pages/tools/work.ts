@@ -1,23 +1,27 @@
 /** Steps that more than one part of the tools page needs: calculators fed with knowledge base records. */
 import {
+  bagsFor,
+  bedEstimate,
   floorAdvice,
   heatLossPerDegree,
   powerUse,
   setupWeight,
   substrateNeed,
+  usualBag,
 } from "../../domain/calculators";
-import type {
-  FloorAdvice,
-  PowerInput,
-  SubstrateResult,
-  WeightResult,
-} from "../../domain/calculators";
-import { DEFAULT_SUBSTRATE_KG_PER_L, glassThicknessMm } from "../../domain/geometry";
+import type { FloorAdvice, PowerInput, WeightResult } from "../../domain/calculators";
+import {
+  bedMass,
+  DEFAULT_SUBSTRATE_KG_PER_L,
+  glassThicknessMm,
+  substrateLitres,
+} from "../../domain/geometry";
 import { listNames, pluralName } from "../../domain/names";
 import { animalsInside, toxinState } from "../../domain/readings";
 import { schedule, URGENT_CHANGE_JOB } from "../../domain/schedule";
+import { CAP_ID, DIRT_ID } from "../../domain/substrate";
 import { fmtVolume, fmtWeight } from "../../domain/units";
-import type { Material, Species } from "../../data/schema";
+import type { Species } from "../../data/schema";
 import type { Preferences, TankSpec } from "../../domain/types";
 import type { ToolContext } from "./context";
 import type * as model from "./model";
@@ -28,22 +32,38 @@ export type WeightValues = ValuesOf<typeof model.weight>;
 
 const SPARE_PERCENT = 10;
 
-export function substrateFor(
-  { kb }: ToolContext,
-  v: SubstrateValues,
-): { need: SubstrateResult; material: Material | undefined } {
+export function substrateFor({ kb, design, prefs }: ToolContext, v: SubstrateValues) {
   const material = kb?.materialsById.get(v.material);
+  const sparePercent = v.spare ? SPARE_PERCENT : 0;
   const need = substrateNeed({
     lengthCm: v.lengthCm,
     widthCm: v.widthCm,
     frontCm: v.front,
     backCm: v.back,
     densityKgPerL: material?.densityKgPerL ?? DEFAULT_SUBSTRATE_KG_PER_L,
-    sparePercent: v.spare ? SPARE_PERCENT : 0,
+    sparePercent,
     bagSize: v.bag,
     bagUnit: v.bagUnit,
   });
-  return { need, material };
+  if (v.material !== DIRT_ID || !need.litres) return { need, material, layers: null };
+  const tank = { ...design.tank, lengthCm: v.lengthCm, widthCm: v.widthCm };
+  const cap = kb?.materialsById.get(CAP_ID);
+  const layers = bedEstimate(
+    tank,
+    v.material,
+    substrateLitres(tank, v.front, v.back),
+    material,
+    cap,
+    sparePercent,
+  );
+  const soilBags = bagsFor(v.bagUnit === "l" ? layers.baseL : layers.baseKg, v.bag);
+  const sandBagKg = usualBag(cap, prefs).bagSize;
+  const sandBags = bagsFor(layers.capKg, sandBagKg);
+  return {
+    need: { ...need, kg: layers.kg, bags: soilBags + sandBags },
+    material,
+    layers: { ...layers, soilBags, sandBags, sandBagKg },
+  };
 }
 
 export const bagSize = (
@@ -53,15 +73,23 @@ export const bagSize = (
 
 export function weightFor({ design, kb }: ToolContext, v: WeightValues): WeightResult {
   const { lengthCm, widthCm, heightCm } = v;
+  const tank = { ...design.tank, lengthCm, widthCm, heightCm };
+  const { kgPerL } = bedMass(
+    tank,
+    v.material,
+    substrateLitres(tank, v.bed, v.bed),
+    kb?.materialsById.get(v.material),
+    kb?.materialsById.get(CAP_ID),
+  );
   return setupWeight({
     lengthCm,
     widthCm,
     heightCm,
     gapCm: design.tank.waterGapCm,
-    paneMm: glassThicknessMm({ ...design.tank, lengthCm, widthCm, heightCm }),
+    paneMm: glassThicknessMm(tank),
     acrylic: design.tank.glass === "acrylic",
     bedCm: v.bed,
-    bedKgPerL: kb?.materialsById.get(v.material)?.densityKgPerL ?? DEFAULT_SUBSTRATE_KG_PER_L,
+    bedKgPerL: kgPerL,
     rockKg: v.rock,
     standKg: v.stand,
   });

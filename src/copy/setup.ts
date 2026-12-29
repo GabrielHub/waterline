@@ -219,6 +219,7 @@ export const setupCopy = {
       "Substrate is the material on the bottom of your tank. Some types change the water for months. Others only anchor plants.",
     options: {
       soil: "Soil for planted tanks",
+      walstad: "Walstad method",
       sand: "Sand",
       gravel: "Gravel",
       coral: "Coral sand",
@@ -226,6 +227,11 @@ export const setupCopy = {
       any: "Not sure",
     },
     answerAny: "No preference",
+    walstad:
+      "Potting soil under sand. Plant densely from day one, without added CO2. Avoid fish that dig.",
+    walstadExisting:
+      "Potting soil under a thin cap of sand. Check for exposed soil after digging or replanting.",
+    guide: "Read the Walstad guide",
     anyHint: "The plan uses soil for dense planting and sand for most other tanks.",
     anyHintExisting: "The check-up assumes plain sand, which leaves the water unchanged.",
     bareHint:
@@ -249,6 +255,14 @@ export const setupCopy = {
   },
 
   plants: {
+    walstad: {
+      title: "How much light for your plants?",
+      intro:
+        "The Walstad method starts with dense planting. Roots feed in the soil and fast growers take up ammonium from the water.",
+      low: "Choose plants that grow well in shade. Watch for new shoots before adding animals.",
+      medium:
+        "More choice of fast growers. Thin floating plants so light reaches the leaves below.",
+    },
     title: "How many plants would you like?",
     short: "Plants",
     intro:

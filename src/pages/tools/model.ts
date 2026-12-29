@@ -15,11 +15,17 @@ import { averageRoomC, COLD_ROOM_C, DEFAULT_PRICE_PER_KWH, gearWatts } from "../
 import { plannedWaterChange } from "../../domain/chemistry";
 import { nitrateTarget } from "../../domain/limits";
 import { flowNeedOf } from "../../domain/flow";
-import { SHAPE_DIMS, substrateLitres, surfaceAreaCm2, weightInput } from "../../domain/geometry";
+import {
+  bedLitres,
+  SHAPE_DIMS,
+  substrateLitres,
+  surfaceAreaCm2,
+  weightInput,
+} from "../../domain/geometry";
 import type { TankShape } from "../../domain/geometry";
 import { newestReadings } from "../../domain/readings";
 import type { Measure } from "../../domain/readings";
-import type { EquipmentSpec } from "../../domain/types";
+import type { EquipmentSpec, TankDesign } from "../../domain/types";
 import type { ToolContext } from "./context";
 import { flag, number, oneOf, recordId } from "./params";
 import type { Spec } from "./params";
@@ -103,6 +109,15 @@ const bagFields = ({ bagSize, bagUnit }: ReturnType<typeof usualBag>) => ({
   bagUnit,
 });
 
+/** The tool has only two depths. Include sculpted hills in the average so it buys the same amount as Plan. */
+function bedDepths(design: TankDesign) {
+  const { frontCm, backCm, sculpt } = design.scene.substrate;
+  if (!sculpt.length) return { front: frontCm, back: backCm };
+  const average = (bedLitres(design) * 1000) / surfaceAreaCm2(design.tank);
+  const rise = Math.max(-average, Math.min(average, (backCm - frontCm) / 2));
+  return { front: average - rise, back: average + rise };
+}
+
 export const substrate = model({
   lengthCm: SIDE,
   widthCm: SIDE,
@@ -115,8 +130,7 @@ export const substrate = model({
 })(({ design, kb, prefs }) => ({
   lengthCm: design.tank.lengthCm,
   widthCm: design.tank.widthCm,
-  front: design.scene.substrate.frontCm,
-  back: design.scene.substrate.backCm,
+  ...bedDepths(design),
   material: design.substrateId,
   ...bagFields(usualBag(kb?.materialsById.get(design.substrateId), prefs)),
   // The plan shows the amount without extra, and both have to give the same answer.

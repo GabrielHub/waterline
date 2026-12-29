@@ -2,7 +2,8 @@ import clsx from "clsx";
 import { useMemo } from "react";
 import { setupCopy } from "../../../copy/setup";
 import type { Material } from "../../../data/schema";
-import { Combobox } from "../../../ui";
+import { DIRT_ID } from "../../../domain/substrate";
+import { Combobox, TextLink } from "../../../ui";
 import { bedMaterial, materialAsset } from "../design";
 import { MARKS } from "../form";
 import type { Bed } from "../form";
@@ -11,8 +12,8 @@ import { Pictures } from "../parts/Options";
 import type { StepProps } from "../parts/step";
 
 const copy = setupCopy.substrate;
-const NEW: readonly Bed[] = ["soil", "sand", "gravel"];
-const EXISTING: readonly Bed[] = ["soil", "sand", "gravel", "coral"];
+const NEW: readonly Bed[] = ["soil", "walstad", "sand", "gravel"];
+const EXISTING: readonly Bed[] = [...NEW, "coral"];
 /** What each kind looks like before the library is there to say which material stands for it. */
 const LOOKS_LIKE: Partial<Record<Bed, string>> = {
   soil: "aqua-soil",
@@ -57,7 +58,12 @@ function Ground({ bed, on }: { bed: Bed; on: boolean }) {
             !on && "translate-y-[26%] group-hover/picture:translate-y-[18%]",
           )}
         >
-          {look ? (
+          {bed === "walstad" ? (
+            <>
+              <Layer material="natural-sand" top={14} shift={3.8} />
+              <Layer material="aqua-soil" top={57} shift={3.8} />
+            </>
+          ) : look ? (
             <Layer material={look} top={14} shift={(EXISTING.indexOf(bed) + 1) * 1.7} />
           ) : (
             <>
@@ -94,15 +100,27 @@ export function Substrate({ form, patch, kb }: StepProps) {
       <Pictures
         legend={copy.short}
         rows
-        grid={existing ? "sm:grid-cols-3" : "sm:grid-cols-2 xl:grid-cols-4"}
+        grid={existing ? "sm:grid-cols-3" : "sm:grid-cols-2 xl:grid-cols-3"}
         value={value}
         onChange={(bed) => patch({ bed, substrateId: null })}
         options={[
-          ...kinds.map((bed) => option(bed, records.get(bed))),
+          ...kinds.map((bed) =>
+            option(
+              bed,
+              bed === "walstad"
+                ? existing
+                  ? copy.walstadExisting
+                  : copy.walstad
+                : records.get(bed),
+            ),
+          ),
           ...(existing ? [option("bare", copy.bareHint)] : []),
           option("any", existing ? copy.anyHintExisting : copy.anyHint),
         ]}
       />
+      {(value === "walstad" || named?.id === DIRT_ID) && (
+        <TextLink to="/library/articles/dirted-tank">{copy.guide}</TextLink>
+      )}
       {existing && kb && (
         <div className="max-w-lg">
           <Combobox
@@ -126,7 +144,7 @@ export function Substrate({ form, patch, kb }: StepProps) {
               <div>
                 <p className="title text-lg">{named.name}</p>
                 <p className="mt-1 text-sm">
-                  <Effects material={named} />
+                  {named.id === DIRT_ID ? copy.walstadExisting : <Effects material={named} />}
                 </p>
               </div>
             </div>

@@ -6,6 +6,7 @@ import { budget } from "../domain/budget";
 import { saltDose } from "../domain/calculators";
 import { waterChangeFor } from "../domain/chemistry";
 import { waterLitres } from "../domain/geometry";
+import { DIRT_ID } from "../domain/substrate";
 import { toxinResponse } from "../domain/toxins";
 import type { TankDesign, WaterTest } from "../domain/types";
 import { fmtLength, fmtVolume, METRIC } from "../domain/units";
@@ -338,9 +339,9 @@ describe("a tank without animals", () => {
     expect(headline).toMatch(/^Not yet\./);
   });
 
-  it("takes three zeros for a cycle that has not started", () => {
+  it("accounts for plant uptake when a fishless tank reads zero nitrate", () => {
     const answer = desk.ask("ammonia 0 nitrite 0 nitrate 0, is it cycled", cycling());
-    expect(texts(answer).join(" ")).toContain(say.water.notStarted);
+    expect(texts(answer).join(" ")).toContain(say.water.noNitrate);
   });
 });
 
@@ -800,6 +801,96 @@ describe("a material that does not belong here", () => {
     expect(texts(marble)).not.toContain(say.materials.vinegar);
     // A stone that suits the tank still comes with what to do before it goes in.
     expect(sectionOf(desk.ask("Is slate safe in my tank?"), say.materials.prep)).not.toEqual([]);
+  });
+});
+
+describe("the Walstad method", () => {
+  const fresh = communityTank({
+    substrateId: DIRT_ID,
+    status: "cycling",
+    startedAt: "2026-06-13",
+    livestock: [],
+    plantLevel: "light",
+  });
+
+  it("links the named method and the book to the dirted tank guide, even without the model", () => {
+    for (const question of [
+      "Walstad method",
+      "Ecology of the Planted Aquarium",
+      "How do I start a dirted tank?",
+    ]) {
+      for (const answer of [
+        desk.ask(question),
+        answerLocally(question, communityTank(), desk.kb, [], { prefs: METRIC, now: TODAY }),
+      ]) {
+        expect(texts(answer)).toContain(say.walstad.book);
+        expect(texts(answer)).toContain(say.walstad.existing);
+        expect(actionOf(answer, "set-substrate")).toBeUndefined();
+        expect(actionOf(answer, "open")).toMatchObject({ kind: "articles", id: "dirted-tank" });
+        expect(
+          answer.sources[0].links.some((link) =>
+            link.title.includes("Ecology of the Planted Aquarium"),
+          ),
+        ).toBe(true);
+      }
+    }
+  });
+
+  it("counts a slope as extra sand and keeps the soil layer shallow", () => {
+    const scene = {
+      ...fresh.scene,
+      substrate: { ...fresh.scene.substrate, frontCm: 4, backCm: 6, sculpt: [] },
+    };
+    const answer = desk.ask("How much substrate do I need?", { ...fresh, scene });
+    expect(texts(answer)).toContain(say.walstad.current("8.1 L", "12 L"));
+    expect(texts(answer)).toContain(say.walstad.sparse);
+    expect(texts(answer)).not.toContain(say.substrate.depthGas);
+    const imperial = answerLocally(
+      "How deep should soil be in a dirted tank?",
+      fresh,
+      desk.kb,
+      [],
+      {
+        prefs: { ...METRIC, length: "in", volume: "gal" },
+        now: TODAY,
+      },
+    );
+    expect(imperial.headline).toMatch(/in .*soil.*in .*sand/);
+    expect(texts(imperial).join(" ")).toMatch(/gal of soil.*gal of sand/);
+  });
+
+  it("keeps the fishless dosing routine off freshly flooded soil", () => {
+    for (const question of [
+      "How do I cycle my tank?",
+      "How much ammonia do I add for cycling?",
+      "Can I add fish straight away to a Walstad tank?",
+    ]) {
+      const answer = desk.ask(question, fresh);
+      expect(answer.headline, question).toBe(say.walstad.wait);
+      expect(texts(answer)).toContain(say.walstad.tests);
+    }
+    const zeros = desk.ask("ammonia 0, nitrite 0, nitrate 0", fresh);
+    expect(texts(zeros)).toContain(say.water.noNitrate);
+    expect(texts(zeros)).not.toContain(say.cycle.proof);
+    expect(texts(desk.ask("My dirted tank has 1 ppm ammonia", fresh))).not.toContain(
+      say.water.cycleEmpty,
+    );
+  });
+
+  it("keeps water-change calculations and urgent advice ahead of the method", () => {
+    expect(desk.ask("Does a Walstad tank need a filter?").headline).toBe(say.walstad.filter);
+    const changes = desk.ask("Do Walstad tanks need water changes?");
+    expect(actionOf(changes, "water-change")).toEqual(
+      actionOf(desk.ask(say.ask.waterChange), "water-change"),
+    );
+    expect(texts(changes)).toContain(say.walstad.changes);
+    const toxic = communityTank({ tests: measured({ ammonia: 1 }) });
+    expect(actionOf(desk.ask("What is the Walstad method?", toxic), "water-change")).toMatchObject({
+      percent: 50,
+    });
+    expect(desk.ask("My fish are gasping in a Walstad tank").topic.intent).toBe("health");
+    expect(desk.ask("My dirted tank has 1 ppm ammonia").topic.intent).toBe("reading");
+    expect(desk.ask("Can I add 6 tetras to my Walstad tank?").topic.intent).toBe("add");
   });
 });
 

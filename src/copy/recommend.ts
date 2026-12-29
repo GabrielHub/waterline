@@ -31,6 +31,8 @@ export const RECOMMEND_COPY = {
     soloCompany: "Your tank is set up around one species. The other animals fit in with it.",
   },
   reasons: {
+    walstad:
+      "The Walstad method uses soil under sand to feed roots. Fast-growing plants take up ammonium from waste. Plant densely from the start and keep the filter running.",
     mustHave: (animals: string) => `Your plan includes the ${animals} you chose.`,
     waterFits: (water: string, measured: boolean) =>
       measured
@@ -54,6 +56,8 @@ export const RECOMMEND_COPY = {
       `The estimated setup cost of ${total} is within your ${limit} budget.`,
   },
   cautions: {
+    cap: (animals: string) =>
+      `${animals} are left out because they dig through the sand and expose the soil.`,
     /** `reason` names the minimum that is not met, from src/copy/stocking.ts. */
     tooSmall: (reason: string) => `${reason} The plan leaves them out.`,
     /** The space has room for a larger tank, and one of the wishes would fit in it. */

@@ -4,7 +4,8 @@ import { createKb, emptyKbData } from "../data/kb";
 import { budget, equipmentFor, heaterAverageWatts } from "./budget";
 import type { BudgetLine, BudgetOptions, BudgetResult } from "./budget";
 import { heaterSize } from "./calculators";
-import { fixtureKb, runningTank } from "./planning.fixtures";
+import { fixtureKb, material, runningTank } from "./planning.fixtures";
+import { CAP_ID, DIRT_ID } from "./substrate";
 import type { TankDesign } from "./types";
 
 const kb = fixtureKb();
@@ -61,6 +62,29 @@ describe("one-off cost", () => {
     const saved = line(all.oneOff, "tank").low + line(all.oneOff, "stand").low;
     expect(all.setup.low - kept.setup.low).toBeCloseTo(saved, 5);
     expect(line(kept.oneOff, "tank").owned).toBe(true);
+  });
+
+  test("prices both layers as one purchase and preserves a dirted tank’s plants on a tight budget", () => {
+    const soil = material(DIRT_ID, {
+      nutrientRich: true,
+      densityKgPerL: 0.5,
+      priceUsdPerKg: [3, 5],
+    });
+    const cap = material(CAP_ID, { densityKgPerL: 1.5, priceUsdPerKg: [1, 2] });
+    const sand = material("pool-filter-sand", { priceUsdPerKg: [0.1, 0.2] });
+    const materialsById = new Map(kb.materialsById);
+    for (const m of [soil, cap, sand]) materialsById.set(m.id, m);
+    const design = runningTank({ ...goals(100), substrateId: DIRT_ID, livestock: [] });
+    design.scene.substrate = { asset: "natural-sand", frontCm: 4, backCm: 4, sculpt: [] };
+    const all = budget(design, { ...kb, materialsById });
+    const bed = line(all.oneOff, "substrate");
+    // The 90 × 45 cm floor takes 8.1 L of soil and the same volume of denser sand.
+    expect(bed.low).toBeCloseTo(8.1 * (0.5 * 3 + 1.5 * 1));
+    expect(bed.high).toBeCloseTo(8.1 * (0.5 * 5 + 1.5 * 2));
+    const kept = budget(design, { ...kb, materialsById }, { owned: ["substrate"] });
+    expect(all.setup.mid - kept.setup.mid).toBeCloseTo((bed.low + bed.high) / 2);
+    expect(all.monthly.some((l) => l.id === "fertiliser")).toBe(false);
+    expect(all.swaps.some((s) => s.id === "sand" || s.id === "fewer-plants")).toBe(false);
   });
 
   test("still gives an estimate when the library is empty", () => {

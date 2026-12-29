@@ -1,6 +1,7 @@
 import { advisorCopy as say } from "../../copy/advisor";
 import { terms } from "../../data/names";
 import type { Article, Equipment, KbKind } from "../../data/schema";
+import { freshSoil } from "../../domain/chemistry";
 import { checkTank, ruleOf, SHRIMP_HUNTED } from "../../domain/compatibility";
 import { grossLitres } from "../../domain/geometry";
 import { listNames, lowerName, sentence } from "../../domain/names";
@@ -26,6 +27,7 @@ import type { Gear } from "../lexicon";
 import { findPassages, SAME_QUESTION } from "../retrieve";
 import { gearName } from "./equipment";
 import { planChange, toxinsKnown, waterFirst } from "./shared";
+import { answerWalstad } from "./walstad";
 import { ownValue } from "./water";
 
 /** At this score an article answers the question, if it lists that question or has a sentence that covers it. */
@@ -199,6 +201,14 @@ const nextQuestions = ({ q, kb }: Context, article: Article, heading: string): s
 export function answerGeneral(c: Context): Draft {
   const { q, kb } = c;
   const s = say.general;
+  if (q.walstad && q.walstad !== "changes") return answerWalstad(c, q.walstad);
+  if (
+    freshSoil(c.design, c.now) &&
+    (q.meaning === "cycle-ammonia" ||
+      q.meaning === "cycle-done" ||
+      q.basic?.headline === say.basics.moreAmmonia)
+  )
+    return answerWalstad(c, "cycle");
   if (q.basic) return answerBasic(c, q.basic);
   if (BUYING.test(q.text)) {
     const gear = answerGear(c);

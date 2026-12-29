@@ -445,6 +445,35 @@ const materials = {
     "Test the stone with vinegar. Fizzing suggests that it contains lime. Even if it doesn’t fizz, soak it in a bucket of water for two weeks and check whether the water gets harder.",
 };
 
+const walstad = {
+  method: "The Walstad method pairs a thin, covered soil bed with dense planting.",
+  book: "In Ecology of the Planted Aquarium, Diana Walstad explains how growing plants help clean the water. Many absorb ammonium through their leaves before bacteria turn it into nitrite and then nitrate.",
+  layers: (soil: string, cap: string) =>
+    `One option is ${soil} of unfertilised potting soil under ${cap} of coarse sand.`,
+  amount: (soil: string, cap: string) =>
+    `A level bed like this would take about ${soil} of soil and ${cap} of sand in your tank.`,
+  current: (soil: string, cap: string) =>
+    `At the depths in your plan, you need about ${soil} of soil and ${cap} of sand.`,
+  existing: "Leave the bed in your filled tank alone. Adding fresh soil can release ammonia.",
+  planned:
+    "Your plan uses a different bed. Set up the soil and cap before you add water or animals.",
+  covered: "Your plan already includes a soil layer. Leave the cap intact when you trim plants.",
+  digging: (who: string) => `Your ${who} can dig through the cap and expose the soil.`,
+  sparse:
+    "Your plan needs more plants for this method. Cover most of the bed from day one, including fast-growing stems.",
+  dense:
+    "Your plan calls for dense planting. Watch for fresh growth before relying on the plants to take up waste.",
+  filter: "Keep gentle filtration and surface movement, especially while plants settle in.",
+  air: "Some lightly stocked tanks run without a filter. A gentle ripple helps oxygen enter the water at night. The filter bacteria can take up waste if plant growth slows.",
+  changes:
+    "Growing plants can keep nitrate low. Keep testing and changing water, especially as fresh soil settles.",
+  wait: "Keep animals out and skip ammonia doses while fresh soil settles.",
+  tests:
+    "Fresh soil can release ammonia. Test ammonia and nitrite daily and change water as needed. Never dose ammonia with animals present.",
+  stock:
+    "Keep only a few animals. Wait at least two weeks after filling, until plants are growing and ammonia and nitrite stay at zero. Check the cycle before adding animals.",
+};
+
 const substrate = {
   best: (name: string) => `${cap(name)} suits this tank best.`,
   keep: (name: string) => `Keep the ${name}. It suits your tank.`,
@@ -645,8 +674,8 @@ const water = {
     "Ammonia and nitrite should both read zero. Clear water can still hold too much of either.",
   /** Zeros in a tank without animals or with a filter that is still new. */
   unproven: "Not yet. Zeros alone don’t show that the filter is ready.",
-  notStarted: "With nitrate at zero too, cycling has not started, or nobody added ammonia.",
-  nearlyProven: "Nitrate shows that helpful bacteria are at work. A test dose will tell you more.",
+  noNitrate: "There may be little waste, or plants may be taking up ammonium before nitrate forms.",
+  nearlyProven: "Nitrate can come from filter bacteria or from your tap water.",
   filterWorks: "Zero ammonia and nitrite readings show your filter is keeping up.",
   changeNow: (percent: number, litres: string) =>
     `Change ${percent}% of the water today, about ${litres}.`,
@@ -1727,6 +1756,7 @@ export const advisorCopy = {
   suggest,
   plants,
   materials,
+  walstad,
   substrate,
   light,
   co2,

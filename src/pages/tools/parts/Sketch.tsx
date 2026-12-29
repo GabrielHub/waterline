@@ -151,6 +151,8 @@ interface TankSketchProps {
   wasCm?: number;
   /** Depth of the substrate at the left and at the right. */
   bedCm: readonly [number, number];
+  /** Depth of the potting soil under the sand, included in the bed. */
+  soilCm?: number;
   /** The texture of the substrate. */
   asset: string;
   /** How far the water has gone down, in words, beside the drawing. */
@@ -178,13 +180,14 @@ export function TankSketch({
   const id = useId();
   /** The level at which the finger took hold. */
   const grip = useRef(0);
-  const { across, tall, level, was, left, right, down } = useFollow({
+  const { across, tall, level, was, left, right, soil, down } = useFollow({
     across: sizes.acrossCm,
     tall: sizes.heightCm,
     level: sizes.levelCm,
     was: sizes.wasCm ?? sizes.levelCm,
     left: sizes.bedCm[0],
     right: sizes.bedCm[1],
+    soil: sizes.soilCm ?? 0,
     down: poured?.toCm ?? 0,
   });
   return (
@@ -209,6 +212,7 @@ export function TankSketch({
                 <path d={`M0 0H${w}V${h - 4}q0 4 -4 4H4q-4 0 -4 -4Z`} />
               </clipPath>
               <Ground id={`${id}-bed`} asset={asset} />
+              {soil > 0 && <Ground id={`${id}-soil`} asset="aqua-soil" />}
               <linearGradient id={`${id}-shade`} x2="0" y2="1">
                 <stop offset="0" stopOpacity="0" />
                 <stop offset="1" stopOpacity="0.45" />
@@ -216,9 +220,14 @@ export function TankSketch({
             </defs>
             <g clipPath={`url(#${id}-tank)`}>
               <rect y={y(level)} width={w} height={h} className={WATER} />
-              {[`url(#${id}-bed)`, `url(#${id}-shade)`].map((fill) => (
-                <path key={fill} d={`M0 ${h}V${y(left)}L${w} ${y(right)}V${h}Z`} fill={fill} />
-              ))}
+              <path d={`M0 ${h}V${y(left)}L${w} ${y(right)}V${h}Z`} fill={`url(#${id}-bed)`} />
+              {soil > 0 && (
+                <path
+                  d={`M0 ${h}V${y(Math.min(soil, left))}L${w} ${y(Math.min(soil, right))}V${h}Z`}
+                  fill={`url(#${id}-soil)`}
+                />
+              )}
+              <path d={`M0 ${h}V${y(left)}L${w} ${y(right)}V${h}Z`} fill={`url(#${id}-shade)`} />
             </g>
             {poured && (
               <>

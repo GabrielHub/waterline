@@ -142,6 +142,12 @@ export const tools = {
       name: "Substrate",
       ask: "Cover a floor of {lengthCm} by {widthCm} with {material}, {front} deep at the front and {back} at the back.",
       askBags: "Buy it {unit} in bags of {bag}, {spare}.",
+      askSoilBags: "Buy the soil {unit} in bags of {bag}, {spare}.",
+      layered: "of soil and sand",
+      buyLayers: (soil: number, size: string, sand: number, weight: string) =>
+        `For the potting soil, buy ${soil} ${soil === 1 ? "bag" : "bags"} of ${size}. For the quartz sand, buy ${sand} ${sand === 1 ? "bag" : "bags"} of ${weight}.`,
+      layers: (soil: string, sand: string) =>
+        `Average depths of ${soil} of soil under ${sand} of sand.`,
       bagUnits: { l: "by volume", kg: "by weight" },
       spares: { on: "with 10% extra", off: "with none to spare" },
       method:
@@ -165,6 +171,8 @@ export const tools = {
       backLabel: (depth: string) => `${depth} at the back`,
       rows: {
         weight: "Dry weight",
+        soil: "Potting soil",
+        sand: "Quartz sand cap",
         cost: "Usual price",
         costRange: (low: string, high: string) => `${low} to ${high}`,
         slope: "Slope",

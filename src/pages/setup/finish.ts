@@ -14,6 +14,7 @@ import { overBudget } from "../../domain/savings";
 import type { OverBudget } from "../../domain/savings";
 import { schedule, scheduleSummary } from "../../domain/schedule";
 import { stocking } from "../../domain/stocking";
+import { CAP_ID } from "../../domain/substrate";
 import type { EquipmentSpec, Issue, Preferences, TankDesign } from "../../domain/types";
 import { fmtMoney, fmtWeight, METRIC } from "../../domain/units";
 import {
@@ -33,7 +34,7 @@ export const HEAVY_KG = 240;
 const copy = setupCopy.result;
 
 export const weightOf = (design: TankDesign, kb: Kb | null): number =>
-  filledWeightKg(design, kb?.materialsById.get(design.substrateId));
+  filledWeightKg(design, kb?.materialsById.get(design.substrateId), kb?.materialsById.get(CAP_ID));
 
 /** What to say about the weight of a tank where it is going to stand, or null when there is nothing to say. */
 export function weightNote(
@@ -219,7 +220,7 @@ export function personalise(
     said.push({ id: "sun", text: dark ? setupCopy.report.sunFix : copy.sun });
   }
   if (!startsWell(design, kb)) said.push({ id: "slowStart", text: copy.slowStart });
-  if (form.light === "high" && design.equipment.co2 !== "injected")
+  if (form.bed !== "walstad" && form.light === "high" && design.equipment.co2 !== "injected")
     said.push({ id: "noGas", text: copy.noGas });
   const heavy = weightNote(form, design, kb, prefs);
   if (heavy) said.push({ id: "heavy", text: heavy });

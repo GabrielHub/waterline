@@ -6,6 +6,7 @@ import { UNHEATED_C } from "./compatibility";
 import { filledWeightKg } from "./geometry";
 import { recommend } from "./recommend";
 import type { Recommendation, SetupAnswers } from "./recommend";
+import { CAP_ID } from "./substrate";
 import type { Preferences } from "./types";
 import { fmtTemp, fmtWeight, METRIC } from "./units";
 
@@ -67,7 +68,10 @@ export function overBudget(
       ways.push({ id, ...words, saves: cheapest - total, total, answers: change });
   };
   if (paid("stand")) {
-    const weight = fmtWeight(filledWeightKg(design, substrateOf(design, kb)), prefs);
+    const weight = fmtWeight(
+      filledWeightKg(design, substrateOf(design, kb), kb.materialsById.get(CAP_ID)),
+      prefs,
+    );
     offer("stand", say.stand(weight), owning("stand"));
   }
   if (paid("tank")) offer("tank", say.tank, owning("tank"));

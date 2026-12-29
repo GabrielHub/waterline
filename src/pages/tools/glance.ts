@@ -31,8 +31,11 @@ export const GLANCE: Record<ToolId, (ctx: ToolContext) => Glance> = {
   volume: (ctx) => [fmtWater(ctx.waterL, ctx.prefs), say.volume],
   substrate: (ctx) => {
     const v = model.substrate.defaults(ctx);
-    const { need } = substrateFor(ctx, v);
-    return [items.substrate.answer(need.bags), say.substrate(bagSize(v, ctx.prefs))];
+    const { need, layers } = substrateFor(ctx, v);
+    return [
+      items.substrate.answer(need.bags),
+      layers ? items.substrate.layered : say.substrate(bagSize(v, ctx.prefs)),
+    ];
   },
   weight: (ctx) => [
     fmtWeight(weightFor(ctx, model.weight.defaults(ctx)).totalKg, ctx.prefs),

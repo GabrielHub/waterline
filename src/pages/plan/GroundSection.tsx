@@ -5,6 +5,7 @@ import type { Kb } from "../../data";
 import { hasBed } from "../../domain/geometry";
 import { sentence } from "../../domain/names";
 import { useApp } from "../../domain/store";
+import { DIRT_ID, WALSTAD_BED } from "../../domain/substrate";
 import type { Issue, Preferences, SceneSpec, TankDesign } from "../../domain/types";
 import {
   fmtLength,
@@ -19,7 +20,7 @@ import { useAssetIndex } from "../../ui/figures/assetIndex";
 import { fixesFor } from "../stock/logic/fixes";
 import { applyWithUndo } from "../stock/shared/undo";
 import { isPiece } from "./logic/conflicts";
-import { assetFor, bedAmount, bedName, floorLoad, stones } from "./logic/ground";
+import { assetFor, bagText, bedAmount, bedName, floorLoad, stones } from "./logic/ground";
 import type { Stone } from "./logic/ground";
 import { linkTo } from "./logic/places";
 import { NumberPhrase } from "./shared/NumberPhrase";
@@ -131,8 +132,8 @@ export function GroundSection({
     update((d) => ({
       scene: { ...d.scene, substrate: { ...d.scene.substrate, ...patch } },
     }));
-  const { bagSize, bagUnit, count } = bed.bags;
-  const byVolume = bagUnit === "l";
+  const [base, cap] = bed.layers;
+  const byVolume = base.bags.bagUnit === "l";
   const amount = byVolume ? fmtVolume(bed.litres, prefs) : fmtWeight(bed.kg, prefs);
   const deepest = design.tank.heightCm / 2;
   const front = fmtLength(substrate.frontCm, prefs);
@@ -150,18 +151,25 @@ export function GroundSection({
           asset: assetFor(chosen),
           // The depths that Set up starts with.
           ...(bare && { frontCm: 3, backCm: chosen.nutrientRich ? 7 : 5 }),
+          ...(id === DIRT_ID &&
+            (bare || d.substrateId !== DIRT_ID) && {
+              frontCm: WALSTAD_BED.frontCm,
+              backCm: WALSTAD_BED.backCm,
+            }),
         },
       },
     }));
   };
-  const facts: [string, string][] = [
-    [
-      copy.amount,
-      copy.bags(count, byVolume ? fmtVolume(bagSize, prefs) : fmtWeight(bagSize, prefs)),
-    ],
-    [copy.volume, fmtVolume(bed.litres, prefs)],
-    [copy.weight, fmtWeight(bed.kg, prefs)],
-  ];
+  const facts: [string, string][] = cap
+    ? bed.layers.map((layer) => [
+        `${layer.name}, ${fmtVolume(layer.litres, prefs)}`,
+        bagText(layer, prefs),
+      ])
+    : [
+        [copy.amount, bagText(base, prefs)],
+        [copy.volume, fmtVolume(bed.litres, prefs)],
+      ];
+  facts.push([copy.weight, fmtWeight(bed.kg, prefs)]);
   if (bed.price) facts.push([copy.price, fmtMoneyRange(...bed.price)]);
 
   return (
@@ -180,7 +188,9 @@ export function GroundSection({
         headline={
           bare
             ? copy.headlineBare
-            : copy.headline(amount, material ? bedName(material) : copy.substrate.toLowerCase())
+            : cap
+              ? copy.walstad
+              : copy.headline(amount, material ? bedName(material) : copy.substrate.toLowerCase())
         }
       >
         <div
@@ -230,6 +240,12 @@ export function GroundSection({
           )}
         </div>
         {!material && !bare && <p className="mt-2 text-cardinal">{copy.unknown}</p>}
+        {!bare && cap && (
+          <p className="mt-3 max-w-[62ch]">
+            {copy.layers(fmtLength(base.depth, prefs), fmtLength(cap.depth, prefs))}{" "}
+            <TextLink to="/library/articles/dirted-tank">{copy.guide}</TextLink>
+          </p>
+        )}
 
         {!bare && (
           <dl className="mt-10 grid grid-cols-2 gap-x-8 gap-y-6 md:grid-cols-4">
@@ -285,7 +301,8 @@ export function GroundSection({
                 <h3 className="text-xl">{copy.prep}</h3>
                 <p className="mt-2 max-w-[62ch]">
                   {material.prep}{" "}
-                  {material.activeMonths !== null &&
+                  {!cap &&
+                    material.activeMonths !== null &&
                     copy.lasts[material.hardness](copy.months(material.activeMonths))}
                 </p>
               </section>

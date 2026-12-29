@@ -7,9 +7,12 @@ import {
   glassPane,
   RIMLESS_MAX_CM,
   tankVolume,
+  usualBag,
 } from "../../../domain/calculators";
 import type { FloorAdvice } from "../../../domain/calculators";
+import { soilIssues } from "../../../domain/compatibility";
 import { useApp } from "../../../domain/store";
+import { DIRT_ID, WALSTAD_BED } from "../../../domain/substrate";
 import {
   fmtLength,
   fmtMoney,
@@ -200,11 +203,19 @@ export function Substrate({ ctx }: { ctx: ToolContext }) {
   const { prefs, design } = ctx;
   const state = useToolState(model.substrate.spec, model.substrate.defaults(ctx));
   const { values: v, set } = state;
-  const { need, material } = substrateFor(ctx, v);
+  const { need, material, layers } = substrateFor(ctx, v);
+  const soilCm = layers && need.litres > 0 ? (layers.baseL * need.averageCm) / need.litres : 0;
+  const cautions = layers
+    ? soilIssues(
+        design,
+        ctx.animals.map((a) => a.species),
+      )
+    : [];
   const weight = fmtWeight(need.kg, prefs);
   const planted = design.plants.length > 0;
   const barbels = namesWhere(ctx, isBottomFeeder);
-  const cost = material?.priceUsdPerKg.map((usd) => fmtMoney(Math.round(usd * need.kg)));
+  const price = layers ? layers.price : material?.priceUsdPerKg.map((usd) => usd * need.kg);
+  const cost = price?.map((usd) => fmtMoney(Math.round(usd)));
   return (
     <Workbench
       id="substrate"
@@ -239,7 +250,17 @@ export function Substrate({ ctx }: { ctx: ToolContext }) {
                 <MaterialChoice
                   ctx={ctx}
                   value={v.material}
-                  onChange={(id) => set({ material: id })}
+                  onChange={(id) => {
+                    if (id !== DIRT_ID) return set({ material: id });
+                    const { bagSize, bagUnit } = usualBag(ctx.kb?.materialsById.get(id), prefs);
+                    set({
+                      material: id,
+                      front: WALSTAD_BED.frontCm,
+                      back: WALSTAD_BED.backCm,
+                      bag: bagSize,
+                      bagUnit,
+                    });
+                  }}
                 />
               ),
               front: (
@@ -265,7 +286,7 @@ export function Substrate({ ctx }: { ctx: ToolContext }) {
             }}
           />{" "}
           <Sentence
-            text={text.askBags}
+            text={layers ? text.askSoilBags : text.askBags}
             parts={{
               unit: (
                 <Choice
@@ -300,18 +321,36 @@ export function Substrate({ ctx }: { ctx: ToolContext }) {
           />
         </>
       }
-      answer={{ value: text.answer(need.bags), rest: text.rest(bagSize(v, prefs)) }}
+      answer={{
+        value: text.answer(need.bags),
+        rest: layers ? text.layered : text.rest(bagSize(v, prefs)),
+      }}
       sentence={
-        need.litres > 0 ? text.sentence(fmtLength(need.averageCm, prefs), weight) : text.empty
+        layers
+          ? text.buyLayers(
+              layers.soilBags,
+              bagSize(v, prefs),
+              layers.sandBags,
+              fmtWeight(layers.sandBagKg, prefs),
+            )
+          : need.litres > 0
+            ? text.sentence(fmtLength(need.averageCm, prefs), weight)
+            : text.empty
       }
       notes={[
         need.slides && { severity: "warn", text: text.slides },
+        ...cautions.map(({ severity, title, detail, fix }) => ({
+          severity,
+          text: `${title}. ${fix ?? detail}`,
+        })),
         planted &&
+          v.material !== DIRT_ID &&
           v.front < PLANTED_DEPTH && {
             severity: "note",
             text: text.shallow(fmtLength(PLANTED_DEPTH, prefs)),
           },
         material &&
+          v.material !== DIRT_ID &&
           barbels !== null &&
           material.safeForBottomDwellers !== "yes" && {
             severity: material.safeForBottomDwellers === "no" ? "warn" : "note",
@@ -325,18 +364,33 @@ export function Substrate({ ctx }: { ctx: ToolContext }) {
           heightCm={design.tank.heightCm}
           levelCm={design.tank.heightCm - design.tank.waterGapCm}
           bedCm={[v.front, v.back]}
+          soilCm={soilCm}
           asset={material ? assetFor(material) : design.scene.substrate.asset}
           bedLabels={[
             text.frontLabel(fmtLength(v.front, prefs)),
             text.backLabel(fmtLength(v.back, prefs)),
           ]}
-          caption={text.caption}
+          caption={
+            layers
+              ? text.layers(fmtLength(soilCm, prefs), fmtLength(need.averageCm - soilCm, prefs))
+              : text.caption
+          }
         />
       }
       extra={
         <Rows
           rows={[
             { label: text.figure, value: fmtVolume(need.litres, prefs), strong: true },
+            layers && {
+              label: text.rows.soil,
+              value: fmtVolume(layers.baseL, prefs),
+              hint: fmtWeight(layers.baseKg, prefs),
+            },
+            layers && {
+              label: text.rows.sand,
+              value: fmtWeight(layers.capKg, prefs),
+              hint: fmtVolume(layers.capL, prefs),
+            },
             { label: text.rows.weight, value: weight },
             cost && { label: text.rows.cost, value: text.rows.costRange(cost[0], cost[1]) },
             {

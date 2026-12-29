@@ -1,4 +1,5 @@
 import type { Material } from "../data/schema";
+import { splitBed } from "./substrate";
 import type { TankDesign, TankSpec } from "./types";
 
 export type TankShape =
@@ -121,7 +122,7 @@ function pieceLitres(design: TankDesign): number {
 }
 
 /** Bulk litres of substrate in this design, including hills the user has sculpted. */
-function bedLitres(design: TankDesign): number {
+export function bedLitres(design: TankDesign): number {
   const { frontCm, backCm, sculpt } = design.scene.substrate;
   const slope = substrateLitres(design.tank, frontCm, backCm);
   if (!sculpt.length) return slope;
@@ -227,6 +228,23 @@ const ACRYLIC_KG_PER_L = 1.19;
 /** Used when the substrate is not in the knowledge base. Typical of gravel and sand. */
 export const DEFAULT_SUBSTRATE_KG_PER_L = 1.5;
 
+type Density = Pick<Material, "densityKgPerL">;
+
+/** Dry masses of the two layers. An ordinary bed has a single material and no cap. */
+export function bedMass(
+  tank: TankSpec,
+  id: string,
+  litres: number,
+  material: Density | undefined,
+  cap?: Density,
+) {
+  const { baseL, capL } = splitBed(id, litres, tank);
+  const baseKg = baseL * (material?.densityKgPerL ?? DEFAULT_SUBSTRATE_KG_PER_L);
+  const capKg = capL * (cap?.densityKgPerL ?? DEFAULT_SUBSTRATE_KG_PER_L);
+  const kg = baseKg + capKg;
+  return { baseL, capL, baseKg, capKg, kg, kgPerL: litres > 0 ? kg / litres : 0 };
+}
+
 export interface WeightInput {
   lengthCm: number;
   widthCm: number;
@@ -289,11 +307,13 @@ export const standWeightKg = (tank: TankSpec): number =>
 /** The measurements of a saved tank, with an estimated stand. */
 export function weightInput(
   design: TankDesign,
-  material: Pick<Material, "densityKgPerL"> | undefined,
+  material: Density | undefined,
+  cap?: Density,
 ): WeightInput {
   const { tank } = design;
   const { lengthCm, widthCm, heightCm } = tank;
   const floorCm2 = surfaceAreaCm2(tank);
+  const litres = bedLitres(design);
   return {
     lengthCm,
     widthCm,
@@ -301,8 +321,8 @@ export function weightInput(
     gapCm: tank.waterGapCm,
     paneMm: glassThicknessMm(tank),
     acrylic: tank.glass === "acrylic",
-    bedCm: floorCm2 > 0 ? (bedLitres(design) * CM3_PER_L) / floorCm2 : 0,
-    bedKgPerL: material?.densityKgPerL ?? DEFAULT_SUBSTRATE_KG_PER_L,
+    bedCm: floorCm2 > 0 ? (litres * CM3_PER_L) / floorCm2 : 0,
+    bedKgPerL: bedMass(tank, design.substrateId, litres, material, cap).kgPerL,
     rockKg: pieceLitres(design) * PIECE_DENSITY,
     standKg: standWeightKg(tank),
   };
@@ -311,11 +331,13 @@ export function weightInput(
 /** What a saved tank weighs, with and without an estimated stand. */
 export const tankWeight = (
   design: TankDesign,
-  material: Pick<Material, "densityKgPerL"> | undefined,
-): WeightResult => setupWeight(weightInput(design, material));
+  material: Density | undefined,
+  cap?: Density,
+): WeightResult => setupWeight(weightInput(design, material, cap));
 
 /** Weight of the filled tank without its stand: panes, water, substrate and hardscape. */
 export const filledWeightKg = (
   design: TankDesign,
-  material: Pick<Material, "densityKgPerL"> | undefined,
-): number => tankWeight(design, material).filledKg;
+  material: Density | undefined,
+  cap?: Density,
+): number => tankWeight(design, material, cap).filledKg;

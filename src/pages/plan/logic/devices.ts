@@ -30,6 +30,7 @@ const TOOLS: Readonly<Record<string, string>> = {
   feed: "food-flakes",
   fertilise: "pump-bottle",
   glass: "magnet-cleaner",
+  growth: "tool-set",
   "liquid-carbon": "pump-bottle",
   minerals: "test-kit",
   "root-tabs": "tablets",

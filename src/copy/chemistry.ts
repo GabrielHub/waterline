@@ -1,6 +1,6 @@
 /** The one test that ends a fishless start. The schedule and the compatibility check say the same. */
 export const FILTER_READY =
-  "The filter is ready when a 2 ppm dose of ammonia reads zero a day later, with zero nitrite, two days running.";
+  "With no animals in the tank, check that ammonia and nitrite both read zero a day after a 2 ppm dose of ammonia, two days running.";
 
 /** The same for a filter that is starting with animals in the tank (article fish-in-cycling). */
 export const FILTER_READY_WITH_ANIMALS =
@@ -31,11 +31,11 @@ export const CHEMISTRY_COPY = {
     nitriteStart: (ppm: string) => `Nitrite is highest at the start, near ${ppm} ppm`,
     nitriteClear: (day: number) =>
       `Nitrite should stay below 0.25 ppm, the first step on most test kits, from around day ${day}`,
-    cycled: (day: number) => `Your filter may be ready for animals around day ${day}`,
+    cycled: (day: number) => `Your tank may be ready for animals around day ${day}`,
     /** When every animal in the plan needs an older tank. */
     cycledEarly: (day: number, first: number) =>
-      `Your filter may be ready around day ${day}, but wait until around day ${first} to add animals`,
-    caughtUp: (day: number) => `From around day ${day}, your filter can handle your animals’ waste`,
+      `Your tank may finish cycling around day ${day}, but wait until around day ${first} to add animals`,
+    caughtUp: (day: number) => `From around day ${day}, your tank can process your animals’ waste`,
     notCycled: (day: number) => `On day ${day}, your filter still needs time to build up bacteria`,
     stocked: (day: number) => `By day ${day}, your tank holds all the animals in your plan`,
     notStocked: (day: number, last: number) =>

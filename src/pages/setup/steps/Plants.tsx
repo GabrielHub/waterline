@@ -25,6 +25,7 @@ const DRAWN: Record<PlantLevel, { count: number; tall: number }> = {
 const GOLDEN = 0.618;
 
 interface PatchProps {
+  dirted?: boolean;
   plants: readonly Plant[];
   level: PlantLevel;
   bed: string;
@@ -32,7 +33,7 @@ interface PatchProps {
 }
 
 /** A stretch of the tank bottom with as much growing on it as the answer means. */
-function Growth({ plants, level, bed, on }: PatchProps) {
+function Growth({ plants, level, bed, on, dirted }: PatchProps) {
   const { count, tall } = DRAWN[level];
   const drawn = Array.from({ length: plants.length ? count : 0 }, (_, i) => {
     const plant = plants[i % plants.length];
@@ -60,6 +61,7 @@ function Growth({ plants, level, bed, on }: PatchProps) {
       </span>
       <span className="absolute inset-x-0 bottom-0 h-7">
         <Layer material={bed} top={34} shift={LEVELS.indexOf(level) * 2.1} />
+        {dirted && <Layer material="aqua-soil" top={67} shift={LEVELS.indexOf(level) * 2.1} />}
       </span>
     </span>
   );
@@ -92,36 +94,47 @@ export function Plants({ form, patch, design, kb }: StepProps) {
   const copy = setupCopy.plants;
   const { plants, light } = MARKS.plants(form);
   const examples = useExamples(design, kb, light);
+  const walstad = form.bed === "walstad";
   return (
     <>
-      <Pictures
-        legend={copy.amount}
-        grid="grid-cols-2 sm:grid-cols-4"
-        value={plants}
-        onChange={(value) => patch({ plants: value })}
-        options={LEVELS.map((value) => ({
-          value,
-          title: copy.levels[value],
-          figure: (
-            <Growth
-              plants={examples.amount}
-              level={value}
-              bed={design.scene.substrate.asset}
-              on={value === plants}
-            />
-          ),
-        }))}
-      />
+      {walstad ? (
+        <Growth
+          plants={examples.amount}
+          level="heavy"
+          bed={design.scene.substrate.asset}
+          on
+          dirted
+        />
+      ) : (
+        <Pictures
+          legend={copy.amount}
+          grid="grid-cols-2 sm:grid-cols-4"
+          value={plants}
+          onChange={(value) => patch({ plants: value })}
+          options={LEVELS.map((value) => ({
+            value,
+            title: copy.levels[value],
+            figure: (
+              <Growth
+                plants={examples.amount}
+                level={value}
+                bed={design.scene.substrate.asset}
+                on={value === plants}
+              />
+            ),
+          }))}
+        />
+      )}
       {plants !== "none" && (
         <Lines
           legend={copy.effort}
           named
           value={light}
           onChange={(value) => patch({ light: value })}
-          options={LIGHTS.map((value) => ({
+          options={LIGHTS.filter((value) => !walstad || value !== "high").map((value) => ({
             value,
             title: copy.efforts[value],
-            hint: copy.effortHint[value],
+            hint: walstad && value !== "high" ? copy.walstad[value] : copy.effortHint[value],
             figure: (
               <span className="flex h-full items-end justify-end gap-1">
                 {examples.byLight.get(value)?.map((plant) => (

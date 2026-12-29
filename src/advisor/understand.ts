@@ -27,6 +27,8 @@ export interface Query extends Findings {
   follows: Topic | null;
   /** One page of the library is meant, so no rule may send the question elsewhere. */
   linked: boolean;
+  /** A question about the method itself, as distinct from an animal or a reading in such a tank. */
+  walstad?: "method" | "depth" | "filter" | "cycle" | "changes";
   /** The written answer that an everyday wording stands for. */
   basic?: Omit<Basic, "asks">;
   /** What is asked now about the illness of the answer before: "will he die", "what medicine". */
@@ -128,6 +130,35 @@ function linkedPage(raw: string, kb: Kb): Pick<Query, "intent" | "terms" | "prob
   return problem ? { intent: "health", terms: [], problems: [problem] } : null;
 }
 
+/** A named method is more specific than the model's general answers about cycling or aquasoil. */
+function walstadQuestion(q: Query): Query["walstad"] {
+  const { text, intent } = q;
+  if (q.animals.length || q.plants.length || q.problems.length || Object.keys(q.readings).length)
+    return;
+  const named = /\b(walstads?|dirted|ecology of (the )?planted aquarium)\b/.test(text);
+  if (
+    intent === "substrate" &&
+    /\b(depth|how (much|thick|deep))\b/.test(text) &&
+    (named || /\b(dirt|potting soil)\b/.test(text))
+  )
+    return "depth";
+  if (!named) return;
+  if (calledHigh(text)) return;
+  if (intent === "water-change") return "changes";
+  if (
+    (intent === "filter" || intent === "substrate") &&
+    /\b(filters?|filtration)\b/.test(text) &&
+    /\b(need|without|skip|remove|no|necessary)\b/.test(text) &&
+    !/\b(size|which|what (kind|type|filter)|flow|turnover|strong|large|big)\b/.test(text)
+  )
+    return "filter";
+  if (intent === "parameter" && /\b(affect|take up|use|absorb|remove)\b.*\bammonia\b/.test(text))
+    return "method";
+  if (intent === "cycle" || (intent === "parameter" && /\b(add|dose)\b.*\bammonia\b/.test(text)))
+    return "cycle";
+  if (intent === "general" || intent === "define" || intent === "substrate") return "method";
+}
+
 /** The record for a person who felt a current in the water. */
 export const SHOCK_ID = "electric-shock-from-tank";
 
@@ -209,6 +240,15 @@ export function understand(raw: string, design: TankDesign, kb: Kb, previous: To
   const page = shock
     ? { intent: "health" as const, terms: [], problems: [shock] }
     : linkedPage(raw, kb);
+  const walstad =
+    !page || page.terms[0]?.id === "walstad-method" ? walstadQuestion(query) : undefined;
+  if (walstad)
+    return {
+      ...query,
+      linked: true,
+      intent: walstad === "changes" ? "water-change" : "general",
+      walstad,
+    };
   if (page)
     return { ...query, ...page, linked: true, animals: [], plants: [], materials: [], thing: null };
   if (!previous) return query;

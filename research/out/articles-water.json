@@ -3,7 +3,7 @@
     "id": "nitrogen-cycle",
     "title": "The nitrogen cycle in an aquarium",
     "category": "water",
-    "summary": "Fish release ammonia, which is toxic. Microbes in the filter turn it into nitrite, also toxic, and then into nitrate, which is far less harmful. A tank is cycled when those microbes can clear a full day's waste.",
+    "summary": "Microbes turn toxic ammonia into nitrite and then nitrate. Growing plants can also take up ammonium directly. Test both ammonia and nitrite to see how your tank handles waste.",
     "tags": [
       "cycling",
       "ammonia",
@@ -21,7 +21,7 @@
     ],
     "keyFacts": [
       {
-        "label": "Order of events",
+        "label": "How nitrification works",
         "value": "Ammonia, then nitrite, then nitrate"
       },
       {
@@ -30,7 +30,7 @@
       },
       {
         "label": "Cycled tank readings",
-        "value": "Ammonia 0, nitrite 0, nitrate rising slowly"
+        "value": "Ammonia and nitrite stay at zero under the normal waste load. Nitrate can stay low in a planted tank."
       },
       {
         "label": "KH below which nitrifiers stop working",
@@ -44,7 +44,7 @@
     "sections": [
       {
         "heading": "What happens to fish waste",
-        "body": "Fish burn protein for energy and release the leftover nitrogen as ammonia, mostly through the gills. Uneaten food, dead leaves and dead animals add more as they rot. Even an unfed fish produces some ammonia, so the supply never stops.\n\nIn a river that ammonia is diluted. In a glass box it builds up within days. Two groups of microbes deal with it. The first oxidises ammonia to nitrite. The second oxidises nitrite to nitrate. Ammonia and nitrite are both dangerous to fish at low levels. Nitrate is much less so, and it leaves the tank through water changes and plant growth.\n\nThat chain is what keepers mean by the cycle. Every filter you buy is mainly a home for these microbes, with water pushed past them."
+        "body": "Fish burn protein for energy and release the leftover nitrogen as ammonia, mostly through the gills. Uneaten food, dead leaves and dead animals add more as they rot. Even an unfed fish produces some ammonia, so the supply never stops.\n\nIn a river that ammonia is diluted. In a glass box it builds up within days. Two groups of microbes deal with it. The first oxidises ammonia to nitrite. The second oxidises nitrite to nitrate. Ammonia and nitrite are both dangerous to fish at low levels. Nitrate is much less so, and you can lower it with water changes.\n\nThis chain is called nitrification. It is one part of the nitrogen cycle.\n\nIn a planted tank, some nitrogen takes a shorter route. Many plants use ammonium directly to grow new leaves and roots. In a Walstad tank with vigorous growth, you might see very little nitrate build up. You take nitrogen out of the tank each time you remove the trimmings."
       },
       {
         "heading": "Where the microbes live",
@@ -52,7 +52,7 @@
       },
       {
         "heading": "What a new tank looks like on a test kit",
-        "body": "In a new tank the numbers move in a set order.\n\n- Weeks 1 to 3: ammonia climbs. Nitrite is zero or just appearing.\n- Weeks 2 to 5: ammonia falls while nitrite climbs, often higher than ammonia did.\n- Weeks 4 to 8: nitrite drops, sometimes within a couple of days, and nitrate builds.\n\nThe nitrite stage often feels stuck. It ends when the second group of microbes catches up. Warm water near 27 C shortens the whole process, and cool water stretches it. Moving mature filter media from a healthy tank can cut it to days or a couple of weeks.\n\nA tank is ready when a normal daily load of ammonia is gone within 24 hours and nitrite also reads zero. A calendar date alone proves nothing."
+        "body": "In a new tank with few plants you may see this pattern.\n\n- Weeks 1 to 3: ammonia climbs. Nitrite is zero or just appearing.\n- Weeks 2 to 5: ammonia falls while nitrite climbs, often higher than ammonia did.\n- Weeks 4 to 8: nitrite drops, sometimes within a couple of days, and nitrate builds.\n\nThe nitrite stage often feels stuck. It ends when the second group of microbes catches up. Warm water near 27 C shortens the whole process, and cool water stretches it. Moving mature filter media from a healthy tank can cut it to days or a couple of weeks.\n\nA tank is ready when a normal daily load of ammonia is gone within 24 hours and nitrite also reads zero. A calendar date alone proves nothing."
       },
       {
         "heading": "What the microbes need",
@@ -68,7 +68,8 @@
       "fish-in-cycling",
       "seeding-a-filter",
       "ammonia-toxicity",
-      "gh-kh-and-buffering"
+      "gh-kh-and-buffering",
+      "dirted-tank"
     ],
     "sources": [
       {
@@ -94,6 +95,10 @@
       {
         "title": "Seriously Fish: Cycling an Aquarium",
         "url": "https://seriouslyfish.com/cycling-an-aquarium/"
+      },
+      {
+        "title": "Diana Walstad, Nitrogen Uptake by Aquatic Plants (PDF)",
+        "url": "https://dianawalstad.com/wp-content/uploads/2023/05/nitrogen-uptake-2023.pdf"
       }
     ],
     "confidence": "high"

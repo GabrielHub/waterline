@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import { useKb } from "../../../data";
 import type { Article, Equipment, Kb, Material, Plant, Problem, Species } from "../../../data";
+import { DIRT_ID } from "../../../domain/substrate";
 import { GENERAL_GUIDES, SPECIAL_GUIDES } from "./problemGuides";
 
 /* Which guides a page points to. The choice is made here by hand, because a text search ranks whatever shares a
@@ -66,6 +67,7 @@ const MATERIAL_GUIDES: Readonly<Record<Material["type"], readonly string[]>> = {
 
 export const guidesForMaterial = (kb: Kb, m: Material): Article[] =>
   pick(kb, [
+    m.id === DIRT_ID && "dirted-tank",
     m.tannins !== "none" && "tannins-and-blackwater",
     (m.ph !== "neutral" || m.hardness !== "neutral") && "gh-kh-and-buffering",
     ...MATERIAL_GUIDES[m.type],

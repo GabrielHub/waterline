@@ -17,6 +17,7 @@ import {
   weightInput,
 } from "./geometry";
 import type { TankShape } from "./geometry";
+import { DIRT_ID } from "./substrate";
 import { fixtureTank } from "./testing";
 
 describe("volumeOf", () => {
@@ -84,6 +85,20 @@ describe("the tank", () => {
     const substrate = { ...d.scene.substrate, sculpt: Array.from({ length: 512 }, () => 2) };
     const hilly = { ...d, scene: { ...d.scene, substrate } };
     expect(waterLitres(d) - waterLitres(hilly)).toBeCloseTo(1800 * 2 * 0.6 * 0.001);
+  });
+
+  it("counts the sand cap and sculpted hills without displacing the same water twice", () => {
+    const design = { ...d, substrateId: DIRT_ID };
+    const soil = { densityKgPerL: 0.4 };
+    const sand = { densityKgPerL: 1.6 };
+    const plain = tankWeight(design, soil, sand);
+    expect(plain.bedKg).toBeCloseTo(3.6 * 0.4 + 3.6 * 1.6);
+    expect(plain.waterKg).toBeCloseTo(waterLitres(d));
+    const substrate = { ...d.scene.substrate, sculpt: [1, 3] };
+    const hilly = { ...design, scene: { ...d.scene, substrate } };
+    const raised = tankWeight(hilly, soil, sand);
+    expect(raised.bedKg - plain.bedKg).toBeCloseTo(3.6 * 1.6);
+    expect(raised.waterKg).toBeCloseTo(waterLitres(hilly));
   });
 
   it("weighs more than its water, and acrylic weighs less than glass", () => {

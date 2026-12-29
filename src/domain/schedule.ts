@@ -6,6 +6,7 @@ import {
   evaporationLitres,
   FLUSH_PERCENT,
   forecast,
+  freshSoil,
   plannedNitrate,
   plannedWaterChange,
   startMethod,
@@ -18,6 +19,7 @@ import { countName, listNames, pluralName } from "./names";
 import { animalsPresent, arrivalDay, stockingOrder } from "./order";
 import { ADD_ANIMALS_JOB, animalsInside, newestReadings, toxinState } from "./readings";
 import { stocking } from "./stocking";
+import { DIRT_ID } from "./substrate";
 import { SMALL_CHANGE } from "./toxins";
 import type { Preferences, TankDesign, WaterTest } from "./types";
 import { fmtWater, METRIC } from "./units";
@@ -116,6 +118,7 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
   const substrate = substrateOf(design, kb);
   const bed = hasBed(design);
   const soil = substrate?.nutrientRich ?? false;
+  const dirted = substrate?.id === DIRT_ID;
   const cycling = status !== "running";
   const toxins = toxinState(design);
   // In a tank without animals ammonia is there on purpose.
@@ -237,15 +240,16 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
     const ready = points.find((p) => p.phase !== "cycling")?.day ?? null;
     // Once the tank holds water, this was done on the day it was filled. Without that day there is nothing to show.
     const filled = tasksDone["setup-fill"] ?? (inside ? null : startedAt);
-    if (status === "planning") before("setup-fill", setup.fill.title, 180, setup.fill.why, 0);
+    const fill = dirted ? setup.dirted : setup.fill;
+    if (status === "planning") before("setup-fill", fill.title, 180, fill.why, 0);
     else if (filled) {
-      once("setup-fill", setup.fill.title, 180, setup.fill.why, null);
+      once("setup-fill", fill.title, 180, fill.why, null);
       tasks[tasks.length - 1].lastDone = filled;
     }
     const filtered = equipment.filterType !== "none";
     const run = equipment.heater ? (filtered ? setup.run : setup.runHeater) : setup.runFilter;
     if (filtered || equipment.heater) before("setup-run", run.title, 20, run.why, 0);
-    before("setup-ammonia", setup.seed.title, 5, setup.seed.why, 1);
+    if (!dirted) before("setup-ammonia", setup.seed.title, 5, setup.seed.why, 1);
     if (planted) once("setup-light", setup.light.title, 2, setup.light.why, 1);
     const flushed = (litres * FLUSH_PERCENT) / 100;
     const stages = stockingOrder(design, kb);
@@ -268,7 +272,7 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
         `${ADD_ANIMALS_JOB}${i + 1}`,
         setup.addAnimals.title(listNames(names)),
         60,
-        stage.why,
+        dirted ? `${setup.growth} ${stage.why}` : stage.why,
         ready === null ? null : ready + arrivalDay(stage),
       );
     });
@@ -277,6 +281,21 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
       const test = say.cycleTestWithAnimals;
       repeat("cycle-test", test.title, 1, 5, test.why, toxinsTested);
       feed(food, startMethod(design, kb) === "fish-in");
+    } else if (dirted) {
+      const settling = freshSoil(design, now);
+      const test = settling ? say.soilTest : say.soilProof;
+      repeat("cycle-test", test.title, 1, 5, test.why, toxinsTested);
+      if (settling) {
+        const change = plannedWaterChange(design, kb);
+        const volume = (litres * change.percent) / 100;
+        repeat(
+          "water-change",
+          say.waterChange.title(change.percent),
+          change.everyDays,
+          waterChangeMinutes(volume),
+          say.soilChange(fmtWater(volume, prefs)),
+        );
+      }
     } else {
       repeat("cycle-test", say.cycleTest.title, 2, 5, say.cycleTest.why, toxinsTested);
       repeat("cycle-dose", say.cycleDose.title, 2, 1, say.cycleDose.why);
@@ -308,16 +327,18 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
     const grain = substrate?.grainMm?.[1] ?? 1;
     repeat(
       "vacuum",
-      bed ? say.vacuum.title : say.vacuum.bareTitle,
+      dirted ? say.vacuum.capTitle : bed ? say.vacuum.title : say.vacuum.bareTitle,
       soil ? 14 : stocked > 90 ? 7 : 14,
       Math.round(4 + litres / 40),
-      !bed
-        ? say.vacuum.bare
-        : soil
-          ? say.vacuum.soil
-          : grain > 2.1
-            ? say.vacuum.gravel
-            : say.vacuum.sand,
+      dirted
+        ? say.vacuum.cap
+        : !bed
+          ? say.vacuum.bare
+          : soil
+            ? say.vacuum.soil
+            : grain > 2.1
+              ? say.vacuum.gravel
+              : say.vacuum.sand,
     );
     const soft = water.kh < 3;
     repeat(
@@ -352,7 +373,8 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
   }
   if (planted) {
     const fast = equipment.co2 === "injected" || equipment.lightLevel === "high";
-    repeat("fertilise", say.fertilise.title, fast ? 2 : 7, 1, say.fertilise.why);
+    if (dirted) repeat("growth", say.growth.title, 7, 2, say.growth.why);
+    else repeat("fertilise", say.fertilise.title, fast ? 2 : 7, 1, say.fertilise.why);
     const stems = plants.some((p) => p.growth === "fast");
     const scale = { none: 0, light: 5, moderate: 10, heavy: 20 }[design.plantLevel];
     repeat(
@@ -388,7 +410,7 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
       say.minerals.why,
       testedOn((t) => t.gh !== undefined),
     );
-  if (substrate?.activeMonths && substrate.ph === "lowers")
+  if (substrate?.activeMonths && substrate.hardness === "lowers")
     once(
       "soil",
       say.soil.title,

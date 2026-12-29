@@ -1,11 +1,13 @@
 import { advisorCopy as say } from "../../copy/advisor";
 import type { Material, Species } from "../../data/schema";
-import { substrateNeed } from "../../domain/calculators";
+import { bedEstimate } from "../../domain/calculators";
 import { substrateOf } from "../../domain/chemistry";
 import { checkTank, parameterWindow, ruleOf } from "../../domain/compatibility";
+import { bedLitres } from "../../domain/geometry";
 import { listNames, lowerName, pluralName } from "../../domain/names";
+import { CAP_ID, DIRT_ID } from "../../domain/substrate";
 import type { TankDesign } from "../../domain/types";
-import { fmt, fmtLength, fmtMoney, fmtRange, fmtVolume, fmtWeight } from "../../domain/units";
+import { fmt, fmtLength, fmtMoneyRange, fmtRange, fmtVolume, fmtWeight } from "../../domain/units";
 import { movedBy } from "../../domain/water";
 import {
   citeArticles,
@@ -20,6 +22,7 @@ import {
 import type { Context, Draft } from "../context";
 import { resolveAnimal } from "../trial";
 import type { AdvisorAction, AnswerSource, Reason } from "../types";
+import { answerWalstad } from "./walstad";
 
 /** "Natural fine gravel, 2 to 5 mm" is "natural fine gravel" in a sentence. */
 const nameOf = (m: Material): string => lowerName(m.name.split(",")[0]);
@@ -277,12 +280,16 @@ function floorAsset(m: Pick<Material, "id" | "nutrientRich" | "hardness" | "grai
   return grain <= 1.6 ? "natural-sand" : "river-gravel";
 }
 
-const changeTo = (m: Material): AdvisorAction => ({
-  type: "set-substrate",
-  materialId: m.id,
-  asset: floorAsset(m),
-  label: say.actions.substrate(nameOf(m)),
-});
+// A soil layer and its cap need to be planned together before the tank is filled.
+const changeTo = (m: Material): AdvisorAction | null =>
+  m.id === DIRT_ID
+    ? null
+    : {
+        type: "set-substrate",
+        materialId: m.id,
+        asset: floorAsset(m),
+        label: say.actions.substrate(nameOf(m)),
+      };
 
 interface Needs {
   /** Animals that sift or lie on the bottom and need fine, smooth grains. */
@@ -336,19 +343,10 @@ const FAMILY: readonly (readonly [RegExp, (m: Material) => boolean])[] = [
 
 /** Litres, kilograms and price of a bed as deep as the one in the plan. */
 function bedAmount(c: Context, m: Material): { litres: number; kg: number; price: string } {
-  const { tank, scene } = c.design;
-  const { litres, kg } = substrateNeed({
-    lengthCm: tank.lengthCm,
-    widthCm: tank.widthCm,
-    frontCm: scene.substrate.frontCm,
-    backCm: scene.substrate.backCm,
-    densityKgPerL: m.densityKgPerL,
-    sparePercent: 0,
-    bagSize: 0,
-    bagUnit: "kg",
-  });
-  const [low, high] = m.priceUsdPerKg.map((usd) => fmtMoney(Math.round(usd * kg)));
-  return { litres, kg, price: low === high ? low : `${low} to ${high}` };
+  const litres = bedLitres(c.design);
+  const cap = c.kb.materialsById.get(CAP_ID);
+  const { kg, price } = bedEstimate(c.design.tank, m.id, litres, m, cap);
+  return { litres, kg, price: fmtMoneyRange(...(price ?? [kg, 3 * kg])) };
 }
 
 /** Depth of the bed for each use, cm. */
@@ -362,7 +360,7 @@ export function answerSubstrate(c: Context): Draft {
   const extra = q.animals.map((a) => resolveAnimal(c, a).species);
   const needs = needsOf(c, extra);
   const current = bedOf(c);
-  const beds = kb.materials.filter((m) => m.type === "substrate");
+  const beds = kb.materials.filter((m) => m.type === "substrate" && m.id !== DIRT_ID);
   const forPlants = /\bplants?\b/.test(q.text) && !extra.length;
   const best = (of: readonly Material[]): Material | undefined => {
     const score = (m: Material): number => bedScore(m, needs, forPlants);
@@ -379,6 +377,7 @@ export function answerSubstrate(c: Context): Draft {
   const asked = q.materials.find((m) => m.type === "substrate") ?? familyIn(q.text, beds, best);
   const measured = asked ?? current ?? best(beds);
   if (/\bhow (much|many|deep|thick)\b|\bdepth\b/.test(q.text) && measured) {
+    if (measured.id === DIRT_ID) return answerWalstad(c, "depth");
     const chosen = measured;
     const { litres, kg, price } = bedAmount(c, chosen);
     const deep = /\b(deep|thick|depth)\b/.test(q.text);
@@ -414,6 +413,7 @@ export function answerSubstrate(c: Context): Draft {
         });
   const chosen = best(named.length ? named : beds);
   if (!chosen) return { verdict: "info", headline: s.neutral, sources: articles, followUps };
+  if (chosen.id === DIRT_ID && !extra.length) return answerWalstad(c, "method");
 
   const chosenName = nameOf(chosen);
   const keeps = current?.id === chosen.id;

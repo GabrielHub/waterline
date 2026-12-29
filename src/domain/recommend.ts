@@ -39,6 +39,7 @@ import { coverOf, fillFloor, levelOfPlants, mostCover } from "./planting";
 import { schedule, scheduleSummary, stockingOrder } from "./schedule";
 import type { StockingStage } from "./schedule";
 import { capacityLitres, fitReason, litresEach, stocking, tankFit } from "./stocking";
+import { DIRT_ID, disturbsCap, WALSTAD_BED } from "./substrate";
 import type {
   EquipmentSpec,
   Experience,
@@ -86,7 +87,7 @@ export interface SetupAnswers {
     | { kind: "estimate"; hardness: "soft" | "medium" | "hard" };
   tapTreatment: WaterSpec["tapTreatment"];
   temperature: "unheated" | "cool" | "tropical" | "warm" | "any";
-  substrate: "soil" | "sand" | "gravel" | "any";
+  substrate: "soil" | "sand" | "gravel" | "walstad" | "any";
   plants: PlantLevel;
   /** How much light, and with it how much trimming and dosing, the user wants. */
   light: LightLevel;
@@ -373,6 +374,7 @@ function suggestible(s: Species, c: Context): boolean {
   const { answers } = c;
   return (
     !answers.avoid.includes(s.id) &&
+    !(answers.substrate === "walstad" && disturbsCap(s)) &&
     (s.kind === "fish" || s.kind === "shrimp" || s.kind === "snail") &&
     !NOT_SUGGESTED.some((f) => has(s, f)) &&
     (s.popular || !WITH_CARE.some((f) => has(s, f))) &&
@@ -935,6 +937,8 @@ function fillRoles(
 
 /** Bioload to aim for. New keepers get more margin, and so do people with little time. */
 function targetPercent({ answers }: Context): number {
+  // Leave room for changes in plant growth. This is a planning margin, not extra filter capacity.
+  if (answers.substrate === "walstad") return 50;
   const base = { new: 68, some: 78, seasoned: 86 }[answers.experience];
   return base - (answers.minutesPerWeek < 30 ? 8 : 0);
 }
@@ -1017,7 +1021,7 @@ function countsFor(
     if (!row) break;
     row.count -= 1;
   }
-  if (load() > capacity * 0.9) return null;
+  if (load() > capacity * (c.answers.substrate === "walstad" ? 0.6 : 0.9)) return null;
   // Room left: one larger school looks better than an extra species.
   const school = rows.filter((r) => r.flexible).sort((a, b) => a.each - b.each)[0];
   while (school && school.count < school.most && load() + school.each <= goal) school.count += 1;
@@ -1026,7 +1030,7 @@ function countsFor(
 
 /* ---------------------------------------------------------------- substrate, plants, equipment, scene */
 
-type Bed = "soil" | "sand" | "gravel" | "reef-sand";
+type Bed = Exclude<SetupAnswers["substrate"], "any"> | "reef-sand";
 
 function bedFor(theme: ThemeId, animals: readonly Species[], c: Context): Bed {
   const { substrate, plants, light } = c.answers;
@@ -1046,6 +1050,7 @@ function bedFor(theme: ThemeId, animals: readonly Species[], c: Context): Bed {
 }
 
 const BED_RULE: Record<Bed, (m: Material) => boolean> = {
+  walstad: (m) => m.id === DIRT_ID,
   soil: (m) => m.nutrientRich && m.hardness === "lowers",
   sand: (m) =>
     m.ph === "neutral" &&
@@ -1057,6 +1062,7 @@ const BED_RULE: Record<Bed, (m: Material) => boolean> = {
     m.hardness === "raises" && (m.grainMm?.[0] ?? 9) < 1 && m.safeForBottomDwellers !== "no",
 };
 const BED_ASSET: Record<Bed, readonly string[]> = {
+  walstad: [WALSTAD_BED.asset],
   soil: ["aqua-soil"],
   sand: ["natural-sand", "black-sand"],
   gravel: ["river-gravel"],
@@ -1144,7 +1150,11 @@ function plantsFor(
     let score = plantAsset(p).exact ? 1 : 0;
     score += { easy: 0.6, moderate: 0.1, advanced: -0.3 }[p.difficulty];
     if (p.co2 === "helpful" && co2 === "none") score -= zone === "front" ? 0.3 : 0.6;
-    if (p.richSubstrate && bed !== "soil") score -= 0.3;
+    if (p.richSubstrate && bed !== "soil" && bed !== "walstad") score -= 0.3;
+    if (bed === "walstad") {
+      if (p.growth === "fast") score += 1.5;
+      if (p.feeding === "roots") score += 0.6;
+    }
     // Fast growers keep a young tank clear of algae. Slow ones save time.
     score +=
       answers.minutesPerWeek < 40
@@ -1175,7 +1185,9 @@ function plantsFor(
     Math.round(((tank.lengthCm * tank.widthCm) / 1e4) * POTS[answers.plants]),
   );
   // One kind per zone first, then a second and third where the style wants them.
-  const zones = PLANTING[answers.style].map(([zone, number, share]) => ({
+  // Reserve space for rooted plants and some floating growth even in a carpet or rock layout.
+  const planting = bed === "walstad" ? PLANTING.jungle : PLANTING[answers.style];
+  const zones = planting.map(([zone, number, share]) => ({
     zone,
     number,
     share,
@@ -1359,7 +1371,10 @@ function sceneFor(
     time: "evening",
     stand: style === "classical" ? CLASSICAL_STAND : STANDS[answers.room][option % 3],
     background: { type: theme === "rift" ? "blue-gradient" : BACKGROUND[style] },
-    substrate: { asset, frontCm, backCm, sculpt: [] },
+    substrate:
+      bed === "walstad"
+        ? { asset, frontCm: WALSTAD_BED.frontCm, backCm: WALSTAD_BED.backCm, sculpt: [] }
+        : { asset, frontCm, backCm, sculpt: [] },
     lamp: {
       style:
         style === "classical"
@@ -1433,6 +1448,12 @@ function assemble(
   const bed = bedFor(theme.id, animals, c);
   const { id: substrateId, asset } = substrateFor(bed, option, kb);
   const plants = plantsFor(c, tempC, animals, equipment, bed);
+  if (
+    bed === "walstad" &&
+    (substrateId !== DIRT_ID ||
+      !plants.some((p) => kb.plantsById.get(p.plantId)?.growth === "fast"))
+  )
+    return null;
   const lid = c.tank.lid || animals.some((s) => has(s, "jumper") || has(s, "escape-artist"));
   const { scene, layout } = sceneFor(
     theme.id,
@@ -1454,6 +1475,7 @@ function assemble(
     scene,
   };
   const livestock = countsFor(state.picks, draft, c, early);
+  if (bed === "walstad" && draft.plantLevel !== "heavy") return null;
   if (!livestock) return null;
   const design = arrange({ ...draft, livestock }, layout, kb);
   const issues = checkTank(design, kb, c.prefs);
@@ -1720,6 +1742,7 @@ function reasonsFor(
   const fish = animals.filter(isFish);
   const out: Line[] = [];
   const add = (id: string, text: string): void => void out.push({ id, text });
+  if (design.substrateId === DIRT_ID) add("walstad", say.walstad);
   const wished = animals.filter((s) => answers.mustHave.includes(s.id));
   if (wished.length) add("mustHave", say.mustHave(listNames(wished.map((s) => nameIn(design, s)))));
 
@@ -1798,7 +1821,9 @@ function wishesFor(
     const name = sentence(pluralName(s.name));
     const small = fitReason(c.base, s, c.prefs);
     // A larger tank would not help an animal that needs other water.
-    if (!isWarm(s, c) || !nearlySuits(s, c))
+    if (c.answers.substrate === "walstad" && disturbsCap(s))
+      cautions.push({ id: `cap:${s.id}`, text: say.cap(name) });
+    else if (!isWarm(s, c) || !nearlySuits(s, c))
       cautions.push({ id: `unsuitable:${s.id}`, text: unsuitable(name, s, c) });
     else if (small) cautions.push({ id: `tooSmall:${s.id}`, text: say.tooSmall(small) });
     else {
@@ -1868,7 +1893,8 @@ function tanksOf(
   pool: readonly Species[],
   c: Context,
 ): Candidate[] {
-  if (theme.appeal(c) === null) return [];
+  if (theme.appeal(c) === null || (theme.id === "rift" && c.answers.substrate === "walstad"))
+    return [];
   return fillRoles(theme, wishes, pool, c)
     .filter((state) => !repeats(state, c))
     .flatMap((state) => assemble(theme, state, option, c) ?? []);
@@ -2086,6 +2112,13 @@ export function recommend(
   kb: Kb,
   { prefs = METRIC }: RecommendOptions = {},
 ): Recommendation[] {
+  if (answers.substrate === "walstad") {
+    answers = {
+      ...answers,
+      plants: "heavy",
+      light: answers.light === "high" ? "medium" : answers.light,
+    };
+  }
   const { mustHave } = answers;
   const plansWith = (wishes: string[]): Recommendation[] =>
     plansFor({ ...answers, mustHave: wishes }, kb, prefs);

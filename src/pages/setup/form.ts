@@ -22,7 +22,7 @@ export type Dims = Pick<TankSpec, "lengthCm" | "widthCm" | "heightCm">;
 export type Support = "floor" | "upstairs" | "furniture" | "unsure";
 export type Daylight = "none" | "indirect" | "direct";
 export type Hardness = "soft" | "medium" | "hard";
-export type Bed = "soil" | "sand" | "gravel" | "coral" | "bare" | "any";
+export type Bed = SetupAnswers["substrate"] | "coral" | "bare";
 export type FilterChoice = EquipmentSpec["filterType"] | "any";
 export type Flow = "any" | "gentle" | "medium" | "strong";
 export type Age = "weeks" | "months" | "year" | "years" | "unsure";
@@ -246,8 +246,13 @@ export const MARKS = {
   temperature: (f) => ({ temperature: f.temperature ?? DEFAULT_ANSWERS.temperature }),
   substrate: (f) => ({ bed: f.bed ?? (f.substrateId ? null : DEFAULT_ANSWERS.substrate) }),
   plants: (f) => ({
-    plants: f.plants ?? DEFAULT_ANSWERS.plants,
-    light: f.light ?? DEFAULT_ANSWERS.light,
+    plants: f.bed === "walstad" ? "heavy" : (f.plants ?? DEFAULT_ANSWERS.plants),
+    light:
+      f.bed === "walstad"
+        ? f.light === "low"
+          ? "low"
+          : "medium"
+        : (f.light ?? DEFAULT_ANSWERS.light),
   }),
   planted: (f) => ({
     plants: f.plants ?? (f.planted.length ? "light" : "none"),
@@ -364,10 +369,8 @@ export function answersFrom(form: SetupForm): SetupAnswers {
     tapTreatment: water.tapTreatment,
     // Animals somebody asks for by name say more about the temperature than an answer that was never given.
     temperature: form.temperature ?? (form.favourites.length ? "any" : d.temperature),
-    substrate:
-      form.bed === "soil" || form.bed === "sand" || form.bed === "gravel" ? form.bed : d.substrate,
-    plants: form.plants ?? d.plants,
-    light: form.light ?? d.light,
+    substrate: !form.bed || form.bed === "bare" || form.bed === "coral" ? d.substrate : form.bed,
+    ...MARKS.plants(form),
     looks: form.looks.length ? form.looks : d.looks,
     activity: form.activity ?? d.activity,
     mustHave: form.favourites,

@@ -10,7 +10,7 @@ import { countName, listNames, lowerName, pluralName } from "./names";
 import { animalsInside, poorReading, toxinSeverity, toxinState } from "./readings";
 import type { ToxinState } from "./readings";
 import { headroom, stocking, stockRows, tankFit } from "./stocking";
-import { findSubstrate } from "./substrate";
+import { DIRT_ID, disturbsCap, findSubstrate } from "./substrate";
 import { CLEAR_PPM, FREE_AMMONIA_LIMITS, SMALL_CHANGE, unionisedFraction } from "./toxins";
 import type { Issue, Livestock, Planting, Preferences, Severity, TankDesign } from "./types";
 import { fmt, fmtLength, fmtRange, fmtTemp, fmtVolume, fmtWater, METRIC } from "./units";
@@ -1629,11 +1629,23 @@ const cycle: Rule = (c) => {
         "warn",
         "cycle",
         speciesOf(c.rows),
-        inside ? copy.notCycledInside() : copy.notCycled({ animals: all(speciesOf(c.rows)) }),
+        inside
+          ? copy.notCycledInside()
+          : c.substrate?.id === DIRT_ID
+            ? copy.soilStart
+            : copy.notCycled({ animals: all(speciesOf(c.rows)) }),
       ),
     ];
   if (c.design.status === "planning")
-    return [issue("cycle-plan", "note", "cycle", [], copy.cyclePlan())];
+    return [
+      issue(
+        "cycle-plan",
+        "note",
+        "cycle",
+        [],
+        c.substrate?.id === DIRT_ID ? copy.soilStart : copy.cyclePlan(),
+      ),
+    ];
   const poor = poorReading(c.design, c.kb);
   // A value that the plan has taken over is judged by its own rule, which names the animals that suffer.
   const isJudged =
@@ -1783,8 +1795,21 @@ const levelCrowding: Rule = (c) => {
 /** Enough sand for most animals that bury themselves. Their care advice gives between 3 and 10 cm. */
 const BURROW_CM = 5;
 
+/** Also used to preview this material in the library before the bed changes. */
+export function soilIssues(design: TankDesign, kept: readonly Species[]): Issue[] {
+  const issues: Issue[] = [];
+  const diggers = kept.filter(disturbsCap);
+  if (diggers.length)
+    issues.push(issue("substrate-cap", "warn", "substrate", diggers, copy.soilCap(all(diggers))));
+  if (design.plantLevel !== "heavy")
+    issues.push(issue("soil-plants", "warn", "substrate", [], copy.soilPlants));
+  return issues;
+}
+
 const bottomSubstrate: Rule = (c) => {
   const { substrate, prefs } = c;
+  // Sifters touch the sand cap, not the grain size of the soil underneath.
+  if (substrate?.id === DIRT_ID) return soilIssues(c.design, speciesOf(c.rows));
   const issues: Issue[] = [];
   const burrowers = speciesOf(c.rows).filter((s) => has(s, "burrower"));
   const { frontCm, backCm } = c.design.scene.substrate;

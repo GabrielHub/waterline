@@ -8,6 +8,7 @@ import type { Stone, Wood } from "../../domain/layout";
 import { copesWith } from "../../domain/limits";
 import { DEFAULT_ANSWERS } from "../../domain/recommend";
 import { tankFit } from "../../domain/stocking";
+import { DIRT_ID, WALSTAD_BED } from "../../domain/substrate";
 import type {
   EquipmentSpec,
   LightLevel,
@@ -21,7 +22,7 @@ import type {
 } from "../../domain/types";
 import { modelFor } from "../../ui";
 import { sourceOf } from "../../domain/water";
-import { sizeOf, tapWater, testedOf } from "./form";
+import { MARKS, sizeOf, tapWater, testedOf } from "./form";
 import type { Bed, Dims, FilterChoice, Flow, RoomLook, SetupForm } from "./form";
 
 type Range = readonly [number, number];
@@ -60,12 +61,14 @@ export function temperatureRange(form: SetupForm): Range | null {
 /* ---------------------------------------------------------------- substrate */
 
 const BED_RULE: Record<Exclude<Bed, "bare" | "any">, (m: Material) => boolean> = {
+  walstad: (m) => m.id === DIRT_ID,
   soil: (m) => m.nutrientRich && m.hardness === "lowers",
   sand: (m) => m.ph === "neutral" && (m.grainMm?.[0] ?? 0) >= 0.3 && (m.grainMm?.[1] ?? 9) <= 1.6,
   gravel: (m) => m.ph === "neutral" && (m.grainMm?.[0] ?? 0) >= 1.5 && (m.grainMm?.[1] ?? 9) <= 6,
   coral: (m) => m.hardness === "raises" && (m.grainMm?.[0] ?? 9) < 1,
 };
 const BED_ASSET: Record<Bed, string> = {
+  walstad: WALSTAD_BED.asset,
   soil: "aqua-soil",
   sand: "natural-sand",
   gravel: "river-gravel",
@@ -84,6 +87,7 @@ export const bedMaterial = (bed: Bed, kb: Kb): Material | undefined =>
 
 /** The surface that looks most like a substrate picked by name. */
 export function materialAsset(m: Material): string {
+  if (m.id === DIRT_ID) return WALSTAD_BED.asset;
   if (m.ph === "lowers") return "aqua-soil";
   if (m.hardness === "raises") return "white-aragonite";
   if ((m.grainMm?.[1] ?? 0) > 2.5) return "river-gravel";
@@ -99,6 +103,7 @@ interface BedPlan {
 
 function bedPlan(form: SetupForm, level: PlantLevel, kb: Kb | null): BedPlan {
   const named = form.substrateId ? kb?.materialsById.get(form.substrateId) : undefined;
+  if (named?.id === DIRT_ID || (!named && form.bed === "walstad")) return WALSTAD_BED;
   if (named) {
     const soil = named.ph === "lowers";
     return { id: named.id, asset: materialAsset(named), frontCm: 3, backCm: soil ? 7 : 5 };
@@ -437,9 +442,7 @@ export function designFrom(form: SetupForm, kb: Kb | null, complete = false): Ta
   const tank = tankSpec({ lengthCm, widthCm, heightCm }, existing ? form.lid : false);
 
   const plantsKnown = complete || form.plants !== null || form.light !== null;
-  const level: PlantLevel =
-    form.plants ?? (existing ? (form.planted.length ? "light" : "none") : DEFAULT_ANSWERS.plants);
-  const light = form.light ?? (existing ? "low" : DEFAULT_ANSWERS.light);
+  const { plants: level, light } = existing ? MARKS.planted(form) : MARKS.plants(form);
   const bedKnown = complete || form.bed !== null || form.substrateId !== null;
   const bed = bedKnown
     ? bedPlan(form, level, kb)
@@ -460,7 +463,7 @@ export function designFrom(form: SetupForm, kb: Kb | null, complete = false): Ta
     filterStrength: "standard",
     heater: existing ? form.heater : form.temperature !== "unheated",
     airStone: form.airStone,
-    co2: (existing ? form.co2 : form.light === "high") ? "injected" : "none",
+    co2: (existing ? form.co2 : light === "high") ? "injected" : "none",
     lightLevel: light,
     lightHours: LAMP_HOURS - (form.daylight === "direct" ? SUN_HOURS : 0),
     ...filterPatch(form.filter, form.flow),

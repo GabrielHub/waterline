@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import { settled } from "../data/settled";
 import { useDesign } from "../domain/store";
+import { DIRT_ID } from "../domain/substrate";
 import { duneAt, RISE } from "./dunes";
 import { flatUrl, useAssetIndex } from "./figures/assetIndex";
 import { useNear } from "./hooks";
@@ -13,7 +14,8 @@ const DUNES = Array.from({ length: 41 }, (_, i) => {
 
 /** The bottom of your tank, in the material you chose for it. Lies under the text of a `bed`. */
 export function BedGround() {
-  const { asset } = useDesign().scene.substrate;
+  const { substrateId, scene } = useDesign();
+  const asset = substrateId === DIRT_ID ? "aqua-soil" : scene.substrate.asset;
   const swatch = useAssetIndex("materials").get(asset)?.swatch;
   const [ground, near] = useNear<HTMLDivElement>();
   const [drawn, setDrawn] = useState(false);
