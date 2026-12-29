@@ -8,7 +8,7 @@ export default defineConfig({
     port: 5230,
     strictPort: true,
     hmr: false,
-    watch: { ignored: ["**/assets-src/**", "**/research/**", "**/public/**", "**/convex/**"] },
+    watch: { ignored: ["**/assets-src/**", "**/research/**", "**/public/**", "**/worker/**"] },
   },
   optimizeDeps: { entries: ["lab/sim.html"] },
 });

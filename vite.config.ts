@@ -49,22 +49,10 @@ const styleLicences = (): Plugin => {
 // https://vite.dev/config/
 export default defineConfig({
   fmt: {
-    ignorePatterns: [
-      "src/data/kb/**",
-      "research/**",
-      "assets-src/**",
-      "public/**",
-      "convex/_generated/**",
-    ],
+    ignorePatterns: ["src/data/kb/**", "research/**", "assets-src/**", "public/**", "drizzle/**"],
   },
   lint: {
-    ignorePatterns: [
-      "assets-src/**",
-      "research/**",
-      "public/**",
-      "convex/_generated/**",
-      "scripts/**",
-    ],
+    ignorePatterns: ["assets-src/**", "research/**", "public/**", "drizzle/**", "scripts/**"],
     plugins: ["react", "typescript", "oxc"],
     rules: {
       "react/rules-of-hooks": "error",
@@ -95,5 +83,5 @@ export default defineConfig({
     // The first versions with light-dark(). Rewritten for older ones, a light text on a photo turns dark.
     cssTarget: ["chrome123", "edge123", "firefox120", "safari17.5", "ios17.5"],
   },
-  test: { include: ["src/**/*.test.ts", "src/**/*.test.tsx", "convex/**/*.test.ts"] },
+  test: { include: ["src/**/*.test.ts", "src/**/*.test.tsx", "worker/**/*.test.ts"] },
 });

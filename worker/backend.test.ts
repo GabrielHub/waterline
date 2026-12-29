@@ -1,6 +1,6 @@
-// @vitest-environment edge-runtime
-/// <reference types="vite/client" />
-import { convexTest } from "convex-test";
+import type { D1Database } from "@cloudflare/workers-types";
+import { DatabaseSync } from "node:sqlite";
+import { readFileSync, readdirSync } from "node:fs";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import { answerLocally } from "../src/advisor/engine";
 import { answerRemotely } from "../src/advisor/remote";
@@ -9,11 +9,42 @@ import { loadKb } from "../src/data";
 import { defaultDesign } from "../src/domain/defaults";
 import { encodeDesign } from "../src/domain/share";
 import { METRIC } from "../src/domain/units";
-import { internal } from "./_generated/api";
-import { LIMITS } from "./limits";
-import schema from "./schema";
+import worker from "./index";
+import { LIMITS, spend as consume } from "./limits";
+import { createShare } from "./shares";
 
-const backend = () => convexTest({ schema, modules: import.meta.glob("./**/*.ts") });
+// Run the production migration and SQL against SQLite. Wrangler exercises the real D1 binding.
+function backend() {
+  const sql = new DatabaseSync(":memory:");
+  for (const file of readdirSync("drizzle")
+    .filter((f) => f.endsWith(".sql"))
+    .sort())
+    sql.exec(readFileSync("drizzle/" + file, "utf8"));
+  const db = {
+    prepare(query: string) {
+      const statement = sql.prepare(query);
+      return {
+        bind(...args: (string | number)[]) {
+          const run = () => {
+            const results = statement.all(...args);
+            return { results, meta: { changes: sql.prepare("SELECT changes() AS n").get()?.n } };
+          };
+          return { run, first: (field: string) => run().results[0]?.[field] ?? null };
+        },
+      };
+    },
+    batch: (steps: { run: () => unknown }[]) => steps.map((step) => step.run()),
+  } as unknown as D1Database;
+  return {
+    sql,
+    db,
+    fetch: (path: string, init?: RequestInit) =>
+      worker.fetch(new Request("https://waterline.example/api" + path, init), {
+        DB: db,
+        ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY,
+      }),
+  };
+}
 type Backend = ReturnType<typeof backend>;
 
 const TANK = encodeDesign(defaultDesign());
@@ -103,6 +134,7 @@ const ANSWER =
   "verdict: no\nNo. Your tank is too small for an oscar.\n- It needs 300 L.\nsource: species/oscar";
 
 beforeEach(() => {
+  vi.stubEnv("VITE_CLAUDE", "true");
   vi.stubEnv("ANTHROPIC_API_KEY", "test-key");
   // The backend writes failures to its log. The tests look at what the reader gets.
   vi.spyOn(console, "error").mockImplementation(() => undefined);
@@ -136,7 +168,7 @@ describe("POST /ask", () => {
     );
     const response = await post(backend(), "/ask", question());
     expect(response.status).toBe(200);
-    expect(response.headers.get("Access-Control-Allow-Origin")).toBe("*");
+    expect(response.headers.has("Access-Control-Allow-Origin")).toBe(false);
     expect(await eventsOf(response)).toEqual([
       { type: "text", text: "Let me check." },
       { type: "clear" },
@@ -166,10 +198,10 @@ describe("POST /ask", () => {
       reply([{ text: ANSWER }], "end_turn"),
     );
     const claude = globalThis.fetch;
-    vi.stubEnv("VITE_CONVEX_URL", "https://tank.convex.cloud");
     vi.stubGlobal("fetch", (input: RequestInfo | URL, init?: RequestInit) => {
-      const url = new URL(input instanceof Request ? input.url : input);
-      return url.host === "tank.convex.site" ? t.fetch(url.pathname, init) : claude(input, init);
+      return typeof input === "string" && input.startsWith("/api/")
+        ? t.fetch(input.slice(4), init)
+        : claude(input, init);
     });
     const design = defaultDesign();
     const kb = await loadKb();
@@ -264,16 +296,24 @@ describe("POST /ask", () => {
     expect(Number(response.headers.get("Retry-After"))).toBeGreaterThan(3500);
   });
 
-  it("answers the question that browsers send first", async () => {
-    const response = await backend().fetch("/ask", { method: "OPTIONS" });
-    expect(response.status).toBe(204);
-    expect(response.headers.get("Access-Control-Allow-Headers")).toBe("Content-Type");
+  it("rejects writes from another origin", async () => {
+    const response = await backend().fetch("/share", {
+      method: "POST",
+      headers: { Origin: "https://elsewhere.example" },
+    });
+    expect(response.status).toBe(403);
+  });
+
+  it("keeps Claude disabled even with a secret when the build flag is off", async () => {
+    vi.stubEnv("VITE_CLAUDE", "");
+    const t = backend();
+    expect(await (await t.fetch("/status")).json()).toEqual({ ask: false });
+    expect((await post(t, "/ask", question())).status).toBe(503);
   });
 });
 
 describe("limits", () => {
-  const spend = (t: Backend, client: string): Promise<number> =>
-    t.mutation(internal.limits.spend, { purpose: "ask", client });
+  const spend = (t: Backend, client: string): Promise<number> => consume(t.db, "ask", client);
 
   it("counts clients apart, opens again after the hour and caps everyone together", async () => {
     vi.useFakeTimers({ now: new Date("2026-06-15T12:00:00Z"), toFake: ["Date"] });
@@ -296,11 +336,7 @@ describe("limits", () => {
     await spend(t, "a");
     vi.advanceTimersByTime(86_400_001);
     await spend(t, "b");
-    await t.mutation(internal.limits.clear, {});
-    const keys = await t.run(async (ctx) =>
-      (await ctx.db.query("usage").take(10)).map((u) => u.key),
-    );
-    expect(keys.toSorted()).toEqual(["ask:b", "ask:everyone"]);
+    expect(t.sql.prepare("SELECT client FROM usage").all()).toEqual([{ client: "b" }]);
     vi.useRealTimers();
   });
 });
@@ -319,7 +355,7 @@ describe("/share", () => {
   it("gives a longer code when two tanks start with the same letters", async () => {
     const t = backend();
     const create = (tank: string, digest: string): Promise<string> =>
-      t.mutation(internal.shares.create, { tank, digest });
+      createShare(t.db, tank, digest);
     expect(await create("one", "aaaaaaaabbbb")).toBe("aaaaaaaa");
     expect(await create("two", "aaaaaaaacccc")).toBe("aaaaaaaac");
     expect(await create("one", "aaaaaaaabbbb")).toBe("aaaaaaaa");

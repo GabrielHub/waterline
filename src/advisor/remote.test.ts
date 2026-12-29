@@ -2,11 +2,11 @@ import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vite
 import { METRIC } from "../domain/units";
 import { communityTank, openDesk } from "./fixtures";
 import type { Desk } from "./fixtures";
-import { answerRemotely } from "./remote";
 import type { Answer, Turn } from "./types";
 import type { AskEvent, AskRequest } from "./wire";
 import { HEADINGS } from "./written";
 
+let answerRemotely: typeof import("./remote").answerRemotely;
 let desk: Desk;
 beforeAll(async () => {
   desk = await openDesk();
@@ -23,14 +23,11 @@ interface Backend {
   status?: number;
 }
 
-let deployment = 0;
-/** Sets up a backend of its own for every test, because the app remembers whether one was ready. */
 function backend({ ready = true, events = [], status = 200 }: Backend = {}): {
   urls: string[];
   asked: AskRequest[];
 } {
-  deployment += 1;
-  vi.stubEnv("VITE_CONVEX_URL", `https://tank-${deployment}.convex.cloud`);
+  vi.stubEnv("VITE_CLAUDE", "true");
   const urls: string[] = [];
   const asked: AskRequest[] = [];
   vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
@@ -69,7 +66,9 @@ const askClaude = (
   });
 };
 
-beforeEach(() => {
+beforeEach(async () => {
+  vi.resetModules();
+  ({ answerRemotely } = await import("./remote"));
   vi.spyOn(console, "warn").mockImplementation(() => undefined);
 });
 afterEach(() => {
@@ -81,7 +80,7 @@ afterEach(() => {
 describe("without a backend", () => {
   it("contacts nobody", async () => {
     const { urls } = backend();
-    vi.stubEnv("VITE_CONVEX_URL", "");
+    vi.stubEnv("VITE_CLAUDE", "");
     expect(await askClaude()).toBeNull();
     expect(urls).toEqual([]);
   });
@@ -90,16 +89,7 @@ describe("without a backend", () => {
     const { urls } = backend({ ready: false });
     expect(await askClaude()).toBeNull();
     expect(await askClaude()).toBeNull();
-    expect(urls).toEqual([`https://tank-${deployment}.convex.site/status`]);
-  });
-
-  it("finds a deployment on this computer, and one with its own address", async () => {
-    const { urls } = backend({ ready: false });
-    vi.stubEnv("VITE_CONVEX_URL", "http://127.0.0.1:3210");
-    await askClaude();
-    vi.stubEnv("VITE_CONVEX_SITE_URL", "https://api.example.com");
-    await askClaude();
-    expect(urls).toEqual(["http://127.0.0.1:3211/status", "https://api.example.com/status"]);
+    expect(urls).toEqual(["/api/status"]);
   });
 });
 

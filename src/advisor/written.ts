@@ -2,7 +2,7 @@ import { advisorCopy } from "../copy/advisor";
 import type { Severity } from "../domain/types";
 import type { Answer, AnswerVerdict, Reason, Section } from "./types";
 
-/** An answer in the plain form that Claude writes it in. convex/lib/prompt.ts describes the form. */
+/** An answer in the plain form that Claude writes it in. worker/lib/prompt.ts describes the form. */
 export interface Written extends Pick<Answer, "verdict" | "severity" | "headline"> {
   steps: Reason[];
   reasons: Reason[];

@@ -1,5 +1,7 @@
 # Waterline
 
+[Open Waterline on ChatGPT Sites](https://waterline.gabriel-ong812792.chatgpt.site)
+
 Waterline helps you plan and run a freshwater aquarium. Answer a few questions and it models your tank: size, water, soil, equipment, animals, plants, budget and time. Then you can walk around the tank in 3D, decorate it, and ask what would happen if you added something.
 
 ## What is in it
@@ -12,7 +14,7 @@ Waterline helps you plan and run a freshwater aquarium. Answer a few questions a
 - **Library**: 1,240 animals, 229 plants, 100 materials, 126 pieces of equipment, 158 health problems and algae, 67 guides and 344 terms, with sources.
 - **Tools**: calculators for volume, water changes, temperature, dosing, substrate, weight, glass, running costs and more.
 
-Tanks are saved in the browser on the device. Nothing is sent anywhere unless the optional backend is switched on.
+Tanks are saved in the browser on the device. On ChatGPT Sites, choosing **Make a short link** saves a public copy of that plan on the server. Full-length codes and built-in answers work on the device.
 
 ## Run it
 
@@ -27,7 +29,9 @@ vp build      # writes dist/
 vp preview    # serves dist/ at http://localhost:4173
 ```
 
-`dist/` can go on any static web host. The host has to answer addresses it does not know, such as `/plan`, with `index.html`, or a reload there ends in an error. The build also writes `dist/licences.txt` with the licences of the font and the libraries in it. Keep that file with the rest.
+For the full ChatGPT Sites build with a Worker and D1, run `pnpm run build`. See [backend setup and deployment](docs/backend.md) for a local preview and migrations.
+
+The `vp build` output in `dist/` can go on any static web host. The host has to answer addresses it does not know, such as `/plan`, with `index.html`, or a reload there ends in an error. The build also writes `dist/licences.txt` with the licences of the font and the libraries in it. Keep that file with the rest.
 
 Restart `vp dev` after new files arrive in `public/assets`.
 
@@ -35,18 +39,18 @@ The repository is about 1.2 GB, because the models and textures are in it. `asse
 
 ## How it is built
 
-| Folder                | What it holds                                                                                               |
-| --------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `src/domain`          | The rules: stocking, compatibility, water chemistry, budget, schedule, recommendations. No interface code.  |
-| `src/data`            | The library (`kb/*.json`), its schema, how pages load it in parts, and the search.                          |
-| `src/advisor`         | Understands a question and answers it from the rules and the library.                                       |
-| `src/sim`             | The simulator: a renderer on plain three.js, water, light, animal behaviour, camera.                        |
-| `src/pages`, `src/ui` | The app's pages and shared components.                                                                      |
-| `src/copy`            | Every sentence the app shows.                                                                               |
-| `convex`              | Optional backend: answers written by Claude, and short share codes. See [docs/backend.md](docs/backend.md). |
-| `research`            | The collected records and the independent fact-check they went through.                                     |
-| `assets-src`          | Blender scripts that build the 3D models.                                                                   |
-| `public/assets`       | The finished models, textures and pictures.                                                                 |
+| Folder                | What it holds                                                                                              |
+| --------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `src/domain`          | The rules: stocking, compatibility, water chemistry, budget, schedule, recommendations. No interface code. |
+| `src/data`            | The library (`kb/*.json`), its schema, how pages load it in parts, and the search.                         |
+| `src/advisor`         | Understands a question and answers it from the rules and the library.                                      |
+| `src/sim`             | The simulator: a renderer on plain three.js, water, light, animal behaviour, camera.                       |
+| `src/pages`, `src/ui` | The app's pages and shared components.                                                                     |
+| `src/copy`            | Every sentence the app shows.                                                                              |
+| `worker`, `db`        | ChatGPT Sites Worker and D1 storage for short share codes. See [docs/backend.md](docs/backend.md).         |
+| `research`            | The collected records and the independent fact-check they went through.                                    |
+| `assets-src`          | Blender scripts that build the 3D models.                                                                  |
+| `public/assets`       | The finished models, textures and pictures.                                                                |
 
 The design rules are in [docs/design.md](docs/design.md), the architecture in [docs/architecture.md](docs/architecture.md), the voice of the texts in [docs/voice.md](docs/voice.md) and the rules for 3D files in [docs/assets.md](docs/assets.md).
 

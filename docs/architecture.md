@@ -1,6 +1,6 @@
 # Architecture
 
-Vite+ (`vp`), React 19, TypeScript 7 (strict, `erasableSyntaxOnly`, `verbatimModuleSyntax`: use `import type`), Tailwind 4, three.js 0.188 (WebGL2), zustand, react-router 8, minisearch, lucide-react icons, zod. Tests: Vitest through `vp test` (import from "vite-plus/test"). The app needs no backend. There is no service worker: a page that has loaded goes on working without a connection, but the first visit to each page, a reload and the 3D files need the web server. Convex adds the answers written by Claude when it is configured. It can also shorten share codes, but the app does not call that yet (see [backend.md](backend.md)).
+Vite+ (`vp`), React 19, TypeScript 7 (strict, `erasableSyntaxOnly`, `verbatimModuleSyntax`: use `import type`), Tailwind 4, three.js 0.188 (WebGL2), zustand, react-router 8, minisearch, lucide-react icons, zod. Tests: Vitest through `vp test` (import from "vite-plus/test"). The app needs no backend. There is no service worker: a page that has loaded goes on working without a connection, but the first visit to each page, a reload and the 3D files need the web server. The Sites Worker stores short share codes in D1. Claude is disabled by default (see [backend.md](backend.md)).
 
 ```
 src/
@@ -12,7 +12,8 @@ src/
   ui/          design system and shared components (tokens in src/index.css)
   copy/        user-facing strings per page
   pages/       one folder per route
-convex/        optional backend
+worker/        Sites API and React route fallback
+db/            D1 schema, with migrations in drizzle/
 ```
 
 Rules
@@ -94,7 +95,7 @@ advisor/index.ts: `ask(question, design, kb, history, options?): Promise<Answer>
 - To teach the ear a new wording, add five to ten lines under its meaning that say the same in different words, short and long, not the one sentence that failed. Then train, and run `vp test run src/advisor`. Where the answer is wrong although the meaning is right, change the meaning or its `variants` instead. A word that nobody would find in the examples belongs in ear/concepts.ts. Train again after any change to the ids, the button questions, the examples or the files in advisor/ear.
   - Two trainings on slightly different examples differ by one or two points in a hundred, so a single question can tip over. Questions that must never tip stand in the tests.
   - Judge a change by questions that nobody wrote examples from. Once a failure has been used to write examples, that question no longer measures anything.
-- `readWritten` in advisor/written.ts reads the form that convex/lib/prompt.ts asks Claude for. Change both together.
+- `readWritten` in advisor/written.ts reads the form that worker/lib/prompt.ts asks Claude for. Change both together.
 
 audio/index.ts: `createAmbience(): Ambience` with `start()`, `stop()`, `set(levels)`, `setVolume(v)`, and the one-shots `drop()`, `feed()`, `glassTap()`, `splash(blow)` and `thud(blow)`. A blow is `{ size, hard, air, pan }`, the simulator's `impact` event as it is: larger things sound louder and deeper.
 sim/behaviour/index.ts: `new LifeSim(world, seed)` with `setStock(entries)` and `update(dt, environment)`, no three.js and no DOM. The simulator draws the animals from its typed arrays. The comment at the top of the file shows the use.

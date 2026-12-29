@@ -1,13 +1,5 @@
-import type { ActionCtx } from "../_generated/server";
-
-/** Any site may call the backend unless APP_ORIGIN names the one that may. */
-export const cors = (): Record<string, string> => ({
-  "Access-Control-Allow-Origin": process.env.APP_ORIGIN ?? "*",
-  Vary: "Origin",
-});
-
 export const json = (body: unknown, status = 200, headers: Record<string, string> = {}): Response =>
-  Response.json(body, { status, headers: { ...cors(), ...headers } });
+  Response.json(body, { status, headers: { "Cache-Control": "no-store", ...headers } });
 
 export type Refusal = "not-configured" | "not-understood" | "too-large" | "too-many" | "not-found";
 
@@ -26,15 +18,29 @@ export const refuse = (error: Refusal, headers?: Record<string, string>): Respon
 export const tooMany = (seconds: number): Response =>
   refuse("too-many", { "Retry-After": String(seconds) });
 
-/** Reads a JSON body of at most `limit` characters. */
+/** Reads a JSON body of at most `limit` bytes. */
 export async function readBody(
   request: Request,
   limit: number,
 ): Promise<{ body: unknown } | { refusal: Response }> {
   if (Number(request.headers.get("Content-Length") ?? 0) > limit)
     return { refusal: refuse("too-large") };
-  const text = await request.text();
-  if (text.length > limit) return { refusal: refuse("too-large") };
+  const reader = request.body?.getReader();
+  if (!reader) return { refusal: refuse("not-understood") };
+  const decoder = new TextDecoder();
+  let size = 0;
+  let text = "";
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    size += value.byteLength;
+    if (size > limit) {
+      void reader.cancel();
+      return { refusal: refuse("too-large") };
+    }
+    text += decoder.decode(value, { stream: true });
+  }
+  text += decoder.decode();
   try {
     return { body: JSON.parse(text) as unknown };
   } catch {
@@ -52,7 +58,6 @@ export async function digest(text: string): Promise<string> {
 }
 
 /** Tells clients apart for the rate limit without keeping their addresses. */
-export async function clientOf(ctx: ActionCtx): Promise<string> {
-  const { ip } = await ctx.meta.getRequestMetadata();
-  return ip ? digest(ip) : "unknown";
+export function clientOf(request: Request): Promise<string> {
+  return digest(request.headers.get("CF-Connecting-IP") ?? "unknown");
 }

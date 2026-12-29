@@ -1,18 +1,22 @@
-import { useMemo } from "react";
 import { useNavigate, useParams } from "react-router";
 import { common } from "../../copy/common";
 import { shared } from "../../copy/shared";
 import type { Kb } from "../../data";
-import { decodeDesign } from "../../domain/share";
 import { useApp } from "../../domain/store";
 import type { TankDesign } from "../../domain/types";
 import { Button, ButtonLink, KbGate, Page, toast } from "../../ui";
+import { useSharedTank } from "../../ui/useSharedTank";
 import { TankReport } from "./TankReport";
 
 export default function SharedPage() {
   const { code = "" } = useParams();
-  // Each decode makes a new id, so the design has to stay the same while the page is open.
-  const design = useMemo(() => decodeDesign(code), [code]);
+  const design = useSharedTank(code);
+  if (design === undefined)
+    return (
+      <Page title={common.shell.loading}>
+        <p role="status">{common.shell.loading}</p>
+      </Page>
+    );
   if (!design) return <Broken />;
   return (
     <KbGate page={{ title: nameOf(design) }}>

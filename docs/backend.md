@@ -1,125 +1,44 @@
-# Optional backend
+# Waterline on ChatGPT Sites
 
-Waterline works without a server. The backend adds two things:
+The Sites build serves the app and its API on one origin. The Worker handles React routes and the API. Sites serves the files in `dist/client`, including the textures and licences. The Worker entry point is `dist/server/index.js`. To keep the archive under 256 MiB, the Worker serves packed 3D models from R2 at the same paths. The public build answers questions on the device.
 
-- **Answers from Claude.** Ask sends the question and the tank to Convex. Claude writes the answer there, using the same rules, models and library as the app. The built-in engine takes over whenever anything fails. When animals may be in danger, or Claude says nothing for five seconds, its answer is shown while the app waits for Claude’s.
-- **Short codes for shared tanks.** Two web addresses store and read them. The app does not use them yet, see "Short share codes" below.
+## Run the complete app locally
 
-You need a Convex account and a key for the Claude API. The key is stored in Convex and never reaches the browser.
+Use the repository's Node and pnpm versions through Vite+.
 
-## Switch it on
+```sh
+vp install
+pnpm run db:local
+pnpm run preview:sites
+```
 
-Run these in the project folder. `vp exec convex` runs the version of the Convex CLI that the project already has.
+Wrangler uses a local D1 database under `.wrangler`. The preview command rebuilds with local models each time. For a quick frontend-only session use `vp dev`. The ordinary `vp build` creates a static app with full-length links.
 
-1. Start a development deployment. The first run asks you to sign in and to create a project. It writes the deployment's addresses to `.env.local`, which git ignores, and uploads the functions.
+## Deploy
 
-   ```
-   vp exec convex dev
-   ```
+Publish this checkout to the project identified by `.openai/hosting.json` with ChatGPT Sites. Use `pnpm run build` (the Sites build helper runs it), then package the project with the Sites workflow. It includes the client, Worker and Drizzle migration history. Sites provisions the `DB` and `BUCKET` bindings and applies new migrations. The database ID in `wrangler.jsonc` is only for local previews.
 
-   Leave it running while you change files in `convex/`. Add `--once` to upload a single time.
+The build writes packed models and an index to the ignored `site-models.local/` directory. The Worker maps each model URL to the SHA-256 of its packed bytes. Existing models persist across deployments. For the first release or changed models, configure a temporary Sites secret named `MODEL_UPLOAD_TOKEN` before deployment. Run `node scripts/upload-models.mjs https://your-site.chatgpt.site` from that build directory’s project root and pass the same value on stdin. The uploader skips matching files. R2 checks each upload against the build’s expected digest. Remove the secret and redeploy the same version to disable writes. An empty line instead of the token verifies existing files without uploading.
 
-2. Create a key in the [Claude Console](https://platform.claude.com/settings/keys). Set a monthly spend limit there as well.
+For schema changes edit `db/schema.ts`, run `pnpm run db:generate`, inspect and commit the new SQL and metadata under `drizzle/`. Leave existing migrations unchanged. Apply locally and check the share flow before publishing.
 
-3. Give the key to Convex. Without a value on the command line, it asks for one, which keeps the key out of your shell history.
+## What goes to the server
 
-   ```
-   vp exec convex env set ANTHROPIC_API_KEY
-   ```
+Full links and codes contain the plan and can be decoded locally. **Make a short link** sends the encoded plan to the Worker. This includes the tank name and any costs in the plan. Water test history and completed tasks stay out of the code. D1 keeps a public snapshot indefinitely. Anyone with the code can open a copy. Editing the original tank leaves the snapshot unchanged.
 
-4. Check that it is ready. Use the address from `VITE_CONVEX_SITE_URL` in `.env.local`. The reply should be `{"ask":true}`.
+| Request                                         | Result                                                                                      |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| `GET /api/status`                               | Whether Claude is enabled and configured                                                    |
+| `POST /api/share` with `{"tank":"<full code>"}` | A stable short code for a valid design                                                      |
+| `GET /api/share?code=<short code>`              | The full code in the `tank` field, or HTTP 404                                              |
+| `POST /api/ask`                                 | HTTP 503 when disabled, otherwise newline-delimited events defined in `src/advisor/wire.ts` |
 
-   ```
-   curl https://your-deployment.convex.site/status
-   ```
+Writes are limited to 20 per network address per hour for each feature. The daily limits across all visitors are 2,000 shares and 300 questions. The Worker records a digest of the address and a timestamp. It clears entries older than a day when processing the next valid write. HTTP 429 includes a retry interval. Full-length links keep working if the service is unavailable.
 
-5. Restart `vp dev` so that it reads `.env.local`, then ask a question. Answers from Claude are marked as such under the answer.
+## Optional Claude answers
 
-## Go live
+The default build excludes the Claude SDK and lookup library from the Worker. It sends no questions to the server. To enable Claude in a future deployment, set `VITE_CLAUDE=true` for the build and configure `ANTHROPIC_API_KEY` as a Sites runtime secret. Keep the key out of client variables and source control. Check the model, usage limits and data disclosures before enabling public access. Rebuild with the flag unset to disable the feature.
 
-1. Upload the functions to the production deployment, and set the key there too. Development and production do not share settings.
+When enabled, the app checks `/api/status` before posting. The Worker runs the existing library tools directly. Claude receives the question, up to four previous exchanges and information about the tank and recent tests. The Worker stores no questions or answers. Keep the disclosures in `src/copy/ask.ts` and `src/copy/method.ts` in sync with `worker/lib/prompt.ts`. The app falls back to its built-in answer on errors.
 
-   ```
-   vp exec convex deploy
-   vp exec convex env set ANTHROPIC_API_KEY --prod
-   ```
-
-2. Allow only your own site to call the backend from a browser. Without this, any site can.
-
-   ```
-   vp exec convex env set APP_ORIGIN https://your-site.example --prod
-   ```
-
-3. Build the app with `VITE_CONVEX_URL` set to the address of the production deployment, the one that ends in `.convex.cloud`. With a custom domain for web requests, set `VITE_CONVEX_SITE_URL` as well.
-
-To switch Claude off again, remove the key with `vp exec convex env remove ANTHROPIC_API_KEY --prod`. The app goes back to its built-in answers by itself.
-
-## Model, data and cost
-
-- The model is Claude Opus 5.6 (`claude-opus-5-6`), set in `convex/ask.ts`. It costs $4 per million input tokens and $20 per million output tokens (December 2026).
-- Opus 5.6 needs an organisation that allows Anthropic to keep data for 30 days. If yours has zero data retention, change the model to `claude-opus-5-5`.
-- Refusal fallbacks are on. If a safety check declines a harmless question, for example one about fish medicine, another Claude model answers it in the same request, at that model's price. Remove `fallbacks` and `betas` in `convex/ask.ts` to turn this off.
-- Expect about 2 to 6 cents per question. This is an estimate from the size of the prompts, not a measurement. The Claude Console shows the real figure.
-- A question sends Claude the text of the question, up to four earlier questions with their answers, the tank's size, water, equipment, animals and plants, the last five water tests, and the experience and time the reader entered. The name of the tank and notes on water tests are not sent to Claude.
-- Convex stores no questions and no answers.
-- While `VITE_CONVEX_URL` is set, the app says what is sent beside the question box, in the footer and on How Waterline works. Keep `sent` in `src/copy/ask.ts` and `src/copy/method.ts` in step with this list.
-
-## Limits
-
-| What                          | Limit             | Where to change it    |
-| ----------------------------- | ----------------- | --------------------- |
-| Questions per client          | 20 an hour        | `convex/limits.ts`    |
-| Questions from everyone       | 300 a day         | `convex/limits.ts`    |
-| New share codes per client    | 20 an hour        | `convex/limits.ts`    |
-| New share codes from everyone | 2,000 a day       | `convex/limits.ts`    |
-| Length of a question          | 600 characters    | `src/advisor/wire.ts` |
-| Size of a request             | 50,000 characters | `convex/ask.ts`       |
-| Lookups per question          | 6 rounds          | `convex/ask.ts`       |
-
-Clients are told apart by a digest of their network address, which is deleted a day or two later. People who share a connection share a limit. When a limit is reached, the app shows its built-in answer.
-
-## Addresses
-
-All of them are on the `.convex.site` address. Errors come as `{"error":"code"}`.
-
-| Request                    | Body                                  | Reply                                                |
-| -------------------------- | ------------------------------------- | ---------------------------------------------------- |
-| `GET /status`              |                                       | `{"ask": true}` when a key is set                    |
-| `POST /ask`                | `AskRequest` in `src/advisor/wire.ts` | One `AskEvent` as JSON per line, while Claude writes |
-| `POST /share`              | `{"tank": "<long code>"}`             | `{"code": "k3v9m2xq"}`                               |
-| `GET /share?code=k3v9m2xq` |                                       | `{"tank": "<long code>"}`, or 404                    |
-
-### Short share codes
-
-The long code is what `encodeDesign` in `src/domain/share.ts` returns. The same tank always gets the same short code, and codes do not expire. The backend keeps only codes that `decodeDesign` accepts. To use short links in the app, post the long code, share the short one, and look it up on the shared tank page before decoding.
-
-## How it fits together
-
-| File                                | Job                                                                     |
-| ----------------------------------- | ----------------------------------------------------------------------- |
-| `convex/http.ts`                    | Routes, share codes, status                                             |
-| `convex/ask.ts`                     | Checks a question, talks to Claude and streams the answer               |
-| `convex/library.ts`                 | Runs one tool over the tank, in Node because of the size of the library |
-| `convex/lib/tools.ts`, `toolkit.ts` | What Claude can look up, and the domain functions behind it             |
-| `convex/lib/prompt.ts`              | Instructions for Claude, and the tank as text                           |
-| `convex/limits.ts`, `crons.ts`      | Limits and their daily clean-up                                         |
-| `src/advisor/remote.ts`             | The app's side: asks, reads the stream, falls back                      |
-| `src/advisor/written.ts`            | Reads the plain form that Claude answers in, and writes earlier answers |
-
-The buttons and figures beside an answer always come from the built-in engine. They are left out when Claude reaches another verdict. How urgent an answer is, its steps and its headings are Claude's own, and only the levels and headings listed in `src/advisor/written.ts` are accepted. Sources are shown only for records that Claude was given while answering.
-
-After a change to the rules or the library, run `vp exec convex deploy` again. The backend has its own copy of both.
-
-## What has been tested
-
-Tested on a computer without a Convex account:
-
-- The functions, limits and share codes with `convex-test`, and the whole path from the app through `/ask` and back, with a stand-in for the Claude API.
-- The size of the bundles, built with the options that the Convex CLI uses: 2.5 MB for Convex's own runtime and 5.3 MB for Node.
-
-Not tested, because it needs an account and a key:
-
-- Uploading to a real deployment, streaming through Convex's servers, and the network address that the limit relies on.
-- Answers from the real model: quality, speed and cost.
-
-The files in `convex/_generated` came from the Convex CLI without a deployment (`convex codegen` with its internal `--system-udfs` option). The first `convex dev` writes them again.
+Run `vp test run` to exercise the API against SQLite with the actual migrations. The Claude tests use simulated responses.

@@ -15,9 +15,9 @@ describe("the question box", () => {
   afterEach(() => vi.unstubAllEnvs());
 
   it("says what is sent where a backend answers, and only there", () => {
-    vi.stubEnv("VITE_CONVEX_URL", "");
+    vi.stubEnv("VITE_CLAUDE", "");
     expect(show()).not.toContain(ask.box.sent);
-    vi.stubEnv("VITE_CONVEX_URL", "https://tank.convex.cloud");
+    vi.stubEnv("VITE_CLAUDE", "true");
     expect(show()).toContain(ask.box.sent);
   });
 });

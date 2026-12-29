@@ -1,12 +1,13 @@
 import { Copy } from "lucide-react";
 import { useMemo, useState } from "react";
 import { shareCopy as copy } from "../../copy/share";
-import { codeFrom, decodeDesign, encodeDesign } from "../../domain/share";
+import { codeFrom, encodeDesign } from "../../domain/share";
 import { useApp, useDesign, usePrefs } from "../../domain/store";
 import { tankSizeName } from "../../domain/tankSize";
 import { Button } from "../Button";
 import { Dialog } from "../Dialog";
 import { Field, TextInput } from "../Field";
+import { canShorten, shorten, useSharedTank } from "../useSharedTank";
 import { toast } from "../toast";
 
 async function copyText(text: string, done: string): Promise<void> {
@@ -56,7 +57,7 @@ function OpenShared({ onOpened }: { onOpened: () => void }) {
   const add = useApp((s) => s.add);
   const [text, setText] = useState("");
   const [tried, setTried] = useState(false);
-  const design = useMemo(() => (text.trim() ? decodeDesign(codeFrom(text)) : null), [text]);
+  const design = useSharedTank(codeFrom(text));
   const error = !text.trim() ? copy.importEmpty : design ? undefined : copy.importBad;
   const animals = design?.livestock.reduce((sum, l) => sum + l.count, 0) ?? 0;
   return (
@@ -94,7 +95,9 @@ function OpenShared({ onOpened }: { onOpened: () => void }) {
               }}
               className="flex-1"
             />
-            <Button type="submit">{copy.importButton}</Button>
+            <Button type="submit" busy={design === undefined}>
+              {copy.importButton}
+            </Button>
           </span>
         )}
       </Field>
@@ -105,7 +108,21 @@ function OpenShared({ onOpened }: { onOpened: () => void }) {
 /** Hands out a link and a code for this tank, and opens one that somebody else made. */
 export default function ShareDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const design = useDesign();
-  const code = useMemo(() => (open ? encodeDesign(design) : ""), [open, design]);
+  const tank = useMemo(() => (open ? encodeDesign(design) : ""), [open, design]);
+  const [short, setShort] = useState<{ tank: string; code: string }>();
+  const [busy, setBusy] = useState(false);
+  const code = short?.tank === tank ? short.code : tank;
+  const makeLink = async () => {
+    setBusy(true);
+    try {
+      setShort({ tank, code: await shorten(tank) });
+      toast({ text: copy.shortened, tone: "fern" });
+    } catch {
+      toast({ text: copy.failed, tone: "amber" });
+    } finally {
+      setBusy(false);
+    }
+  };
   return (
     <Dialog open={open} onClose={onClose} title={copy.title} size="md">
       <p className="max-w-[60ch] text-sm text-silt">{copy.intro}</p>
@@ -124,6 +141,14 @@ export default function ShareDialog({ open, onClose }: { open: boolean; onClose:
           done={copy.codeCopied}
         />
       </div>
+      {canShorten && tank === code && (
+        <div className="mt-5 space-y-2">
+          <p className="text-sm text-silt">{copy.storage}</p>
+          <Button busy={busy} onClick={() => void makeLink()}>
+            {copy.shorten}
+          </Button>
+        </div>
+      )}
       <OpenShared onOpened={onClose} />
     </Dialog>
   );
