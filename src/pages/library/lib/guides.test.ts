@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, test } from "vite-plus/test";
 import { loadKb } from "../../../data";
 import type { Kb } from "../../../data";
-import { guidesForProblem, guidesForSpecies, NAMED_GUIDES } from "./guides";
+import { guidesForMaterial, guidesForProblem, guidesForSpecies, NAMED_GUIDES } from "./guides";
 import { SPECIAL_GUIDES } from "./problemGuides";
 
 /* The tables name guides and problems by id, so they are compared with the library that ships. */
@@ -33,6 +33,13 @@ describe("related guides", () => {
   test("the guide about the animal itself leads", () => {
     expect(animal("cherry-shrimp")[0]).toBe("shrimp-keeping");
     expect(animal("oscar")).not.toContain("african-cichlid-tanks");
+  });
+
+  test("the book title and the potting soil both lead to the Walstad guide", () => {
+    const [guide] = kb.search("Ecology of the Planted Aquarium");
+    expect(guide).toMatchObject({ kind: "articles", id: "dirted-tank" });
+    const soil = kb.findMaterial("Walstad soil")?.item;
+    expect(soil && guidesForMaterial(kb, soil)[0]?.id).toBe(guide.id);
   });
 
   test("the guide about the problem itself leads, and general advice follows", () => {

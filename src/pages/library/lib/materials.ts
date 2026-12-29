@@ -1,6 +1,8 @@
 import { library } from "../../../copy/library";
 import type { Kb, Material, Species } from "../../../data";
+import { soilIssues } from "../../../domain/compatibility";
 import { listNames, pluralName } from "../../../domain/names";
+import { DIRT_ID } from "../../../domain/substrate";
 import type { Issue, TankDesign } from "../../../domain/types";
 import { movedBy } from "../../../domain/water";
 import { keptWhere } from "./fit";
@@ -108,7 +110,14 @@ export function materialIssues(design: TankDesign, kb: Kb, m: Material): Issue[]
       moveName(lowered, "lowers"),
       (names) => say.lowers(names, say.tests[lowered], say.needs[lowered]),
     );
-  if (m.safeForBottomDwellers === "caution")
+  if (m.id === DIRT_ID)
+    issues.push(
+      ...soilIssues(
+        design,
+        keptWhere(design, kb, () => true),
+      ),
+    );
+  else if (m.safeForBottomDwellers === "caution")
     add(
       "material-bottom",
       "note",

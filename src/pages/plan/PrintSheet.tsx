@@ -22,7 +22,7 @@ import {
 } from "../../domain/units";
 import { useTankTools } from "../../ui";
 import { displayName } from "../stock/logic/text";
-import { bedAmount, floorLoad } from "./logic/ground";
+import { bagText, bedAmount, floorLoad } from "./logic/ground";
 import { groupOf, rhythmOf } from "./logic/jobs";
 import { plantingPlan } from "./logic/planting";
 import type { Part, SizingCheck } from "./logic/sizing";
@@ -210,18 +210,11 @@ export function PrintSheet({
         title={copy.ground}
         rows={
           hasBed(design)
-            ? [
-                [
-                  bed.material?.name ?? design.substrateId,
-                  planCopy.ground.bags(
-                    bed.bags.count,
-                    bed.bags.bagUnit === "l"
-                      ? fmtVolume(bed.bags.bagSize, prefs)
-                      : fmtWeight(bed.bags.bagSize, prefs),
-                  ),
-                  `${fmtVolume(bed.litres, prefs)}, ${fmtWeight(bed.kg, prefs)}`,
-                ],
-              ]
+            ? bed.layers.map((layer) => [
+                layer.name,
+                bagText(layer, prefs),
+                `${fmtVolume(layer.litres, prefs)}, ${fmtWeight(layer.kg, prefs)}`,
+              ])
             : []
         }
       />

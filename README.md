@@ -16,6 +16,8 @@ Waterline helps you plan and run a freshwater aquarium. Answer a few questions a
 
 Tanks are saved in the browser on the device. On ChatGPT Sites, choosing **Make a short link** saves a public copy of that plan on the server. Full-length codes and built-in answers work on the device.
 
+For a densely planted tank, choose **Set up → Substrate → Walstad method**. The plan includes a soil layer under sand, fast-growing plants, a light animal load and a filter. Search the Library for _Ecology of the Planted Aquarium_ or ask about your own tank. See [how Waterline uses Diana Walstad’s work](docs/walstad.md) for the sources and limits of the estimates.
+
 ## Run it
 
 You need [Vite+](https://viteplus.dev) (`vp`), which also provides Node and pnpm.

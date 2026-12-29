@@ -66,6 +66,16 @@ export const SCHEDULE_COPY = {
       title: "Add liquid carbon",
       why: "It is made for small, regular doses, not one large weekly dose. Never add more than the label says. Too much harms fish, shrimp and some plants, such as vallisneria.",
     },
+    soilTest: {
+      title: "Test ammonia and nitrite while the soil settles",
+      why: "Fresh soil can release ammonia and use up oxygen. Keep the surface moving. Leave animals out and skip bottled ammonia for at least two weeks. Wait for new leaves and repeated zero readings before testing how fast the tank clears ammonia.",
+    },
+    soilProof: {
+      title: "Check plant growth, ammonia and nitrite",
+      why: `Wait for new growth and repeated zero readings. Plants and filter bacteria can both remove ammonia. ${FILTER_READY} Never add ammonia with animals present.`,
+    },
+    soilChange: (volume: string) =>
+      `Replace ${volume} with treated water. Pour slowly over a saucer to keep the sand cap intact. Test again if soil escapes.`,
     cycleTest: {
       title: "Test for ammonia and nitrite",
       why: `Test a day after adding ammonia. Once that dose is gone by then, add the next and test every day. ${FILTER_READY} Once a week, test pH and carbonate hardness (KH) too. If pH is below 7 or KH below 3 dKH, change 25% of the water or add sodium bicarbonate.`,
@@ -91,6 +101,8 @@ export const SCHEDULE_COPY = {
       shrimp: "Refill slowly. Shrimp are sensitive to sudden changes.",
     },
     vacuum: {
+      capTitle: "Skim loose waste above the sand",
+      cap: "Hold the tube above the sand. Leave the soil and roots undisturbed. Cover any exposed soil with a little rinsed sand.",
       title: "Vacuum the substrate",
       sand: "Hold the tube slightly above the sand. Waste settles on the surface.",
       gravel: "Push the tube into the gravel. Waste collects between the stones.",
@@ -112,6 +124,10 @@ export const SCHEDULE_COPY = {
       why: (volume: string) => `Your open tank loses about ${volume} a week to evaporation.`,
       shrimp:
         "Use distilled water or water filtered by reverse osmosis (RO). Minerals stay in your tank when water evaporates.",
+    },
+    growth: {
+      title: "Check for new leaves and roots",
+      why: "Growing plants take up waste. Thin floating plants to let light through and remove dying leaves. If growth stalls, test the water and check the light before adding fertiliser.",
     },
     fertilise: {
       title: "Add fertiliser",
@@ -170,6 +186,11 @@ export const SCHEDULE_COPY = {
   },
 
   setup: {
+    dirted: {
+      title: "Cap the soil and plant densely",
+      why: "Moisten plain, low-fertility potting soil. Cover it with rinsed sand and plant plenty of rooted plants and fast growers. Fill slowly with treated water and leave some surface open for air exchange.",
+    },
+    growth: "Wait for healthy new growth and repeated zero readings for both ammonia and nitrite.",
     fill: {
       title: "Set up and fill your tank",
       why: "Cover the bottom of your tank with substrate, then arrange the rocks and wood. Treat the water with conditioner. Planting is easier when your tank is a third full. Then finish filling it.",

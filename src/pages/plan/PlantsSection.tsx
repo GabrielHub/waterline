@@ -7,6 +7,7 @@ import type { Kb } from "../../data";
 import type { Plant } from "../../data/schema";
 import { lowerName } from "../../domain/names";
 import { useApp } from "../../domain/store";
+import { DIRT_ID } from "../../domain/substrate";
 import type { Preferences, TankDesign } from "../../domain/types";
 import { fmtLength, fmtRange } from "../../domain/units";
 import {
@@ -337,6 +338,17 @@ export function PlantsSection({
               backgroundImage: `linear-gradient(rgb(6 41 49 / 0.18), rgb(20 14 10 / 0.12) 30%, rgb(20 14 10 / 0.5)), ${near ? `url(${flatUrl(substrate.asset)})` : "none"}`,
             }}
           />
+          {design.substrateId === DIRT_ID && (
+            <span
+              aria-hidden
+              className="plan-bed"
+              style={{
+                height: BANK_PX,
+                clipPath: bankShape(substrate, true),
+                backgroundImage: `linear-gradient(rgb(20 14 10 / 0.36), rgb(20 14 10 / 0.5)), ${near ? `url(${flatUrl("aqua-soil")})` : "none"}`,
+              }}
+            />
+          )}
         </div>
       </div>
     </Section>

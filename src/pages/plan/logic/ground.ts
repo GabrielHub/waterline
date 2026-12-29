@@ -1,47 +1,65 @@
 import { planCopy } from "../../../copy/plan";
 import type { Kb } from "../../../data";
 import type { Material } from "../../../data/schema";
-import { bagsFor, floorAdvice, usualBag } from "../../../domain/calculators";
+import { bagsFor, bedEstimate, floorAdvice, usualBag } from "../../../domain/calculators";
 import type { FloorAdvice, SubstrateInput } from "../../../domain/calculators";
-import {
-  DEFAULT_SUBSTRATE_KG_PER_L,
-  grossLitres,
-  substrateLitres,
-  tankWeight,
-} from "../../../domain/geometry";
+import { bedLitres, grossLitres, surfaceAreaCm2, tankWeight } from "../../../domain/geometry";
 import type { WeightResult } from "../../../domain/geometry";
 import { listNames, lowerName, pluralName, sentence } from "../../../domain/names";
 import { stockRows } from "../../../domain/stocking";
+import { CAP_ID, DIRT_ID, WALSTAD_BED } from "../../../domain/substrate";
 import type { Issue, Preferences, TankDesign } from "../../../domain/types";
+import { fmtVolume, fmtWeight } from "../../../domain/units";
 import { bedMaterial } from "../../stock/logic/bed";
 
 const copy = planCopy.ground;
+
+interface Layer {
+  name: string;
+  litres: number;
+  depth: number;
+  kg: number;
+  bags: Pick<SubstrateInput, "bagSize" | "bagUnit"> & { count: number };
+}
 
 export interface Bed {
   material: Material | undefined;
   litres: number;
   kg: number;
-  /** USD, or null when the material is unknown. */
   price: readonly [number, number] | null;
-  bags: Pick<SubstrateInput, "bagSize" | "bagUnit"> & { count: number };
+  layers: Layer[];
 }
 
-const bedLitres = ({ tank, scene }: TankDesign): number =>
-  substrateLitres(tank, scene.substrate.frontCm, scene.substrate.backCm);
+export const bagText = ({ bags: { count, bagSize, bagUnit } }: Layer, prefs: Preferences) =>
+  copy.bags(count, bagUnit === "l" ? fmtVolume(bagSize, prefs) : fmtWeight(bagSize, prefs));
 
 /** How much substrate the planned depth takes, and what that is in the shop. */
 export function bedAmount(design: TankDesign, kb: Kb, prefs: Preferences): Bed {
   const material = bedMaterial(design, kb);
   const litres = bedLitres(design);
-  const bag = usualBag(material, prefs);
-  const kg = litres * (material?.densityKgPerL ?? DEFAULT_SUBSTRATE_KG_PER_L);
-  return {
-    material,
+  const cap = kb.materialsById.get(CAP_ID);
+  const { baseL, capL, baseKg, capKg, kg, price } = bedEstimate(
+    design.tank,
+    design.substrateId,
     litres,
-    kg,
-    price: material ? [kg * material.priceUsdPerKg[0], kg * material.priceUsdPerKg[1]] : null,
-    bags: { ...bag, count: bagsFor(bag.bagUnit === "l" ? litres : kg, bag.bagSize) },
+    material,
+    cap,
+  );
+  const layer = (m: Material | undefined, name: string, volume: number, mass: number): Layer => {
+    const bag = usualBag(m, prefs);
+    return {
+      name,
+      litres: volume,
+      kg: mass,
+      depth: (volume * 1000) / surfaceAreaCm2(design.tank),
+      bags: { ...bag, count: bagsFor(bag.bagUnit === "l" ? volume : mass, bag.bagSize) },
+    };
   };
+  const layers =
+    capL > 0
+      ? [layer(material, copy.soil, baseL, baseKg), layer(cap, copy.cap, capL, capKg)]
+      : [layer(material, material?.name ?? design.substrateId, baseL, baseKg)];
+  return { material, litres, kg, price, layers };
 }
 
 /** For the middle of a sentence. Products keep their capitals, and "Natural fine gravel, 2 to 5 mm" loses its size. */
@@ -75,6 +93,7 @@ export function hardeningBed(design: TankDesign, kb: Kb): Issue | null {
 
 /** The look of a substrate in the tank view, which has five kinds. */
 export function assetFor(material: Material): string {
+  if (material.id === DIRT_ID) return WALSTAD_BED.asset;
   if (material.nutrientRich || material.hardness === "lowers") return "aqua-soil";
   if (material.hardness === "raises") return "white-aragonite";
   if ((material.grainMm?.[1] ?? 0) > 2) return "river-gravel";
@@ -117,6 +136,6 @@ export function floorLoad(
   design: TankDesign,
   kb: Kb,
 ): { weight: WeightResult; floor: FloorAdvice } {
-  const weight = tankWeight(design, bedMaterial(design, kb));
+  const weight = tankWeight(design, bedMaterial(design, kb), kb.materialsById.get(CAP_ID));
   return { weight, floor: floorAdvice(grossLitres(design.tank), "timber", weight) };
 }

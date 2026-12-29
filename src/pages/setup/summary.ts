@@ -5,7 +5,7 @@ import { DEFAULT_ANSWERS } from "../../domain/recommend";
 import type { Preferences } from "../../domain/types";
 import { fmtMoney, fmtTemp, toDisplay, unitLabel } from "../../domain/units";
 import { TYPICAL_C } from "./design";
-import { assume, isAnswered, isMarked, OWNABLE } from "./form";
+import { assume, isAnswered, isMarked, MARKS, OWNABLE } from "./form";
 import type { Dims, SetupForm, StepId } from "./form";
 
 /** "90 x 45 x 45 cm", with the unit said once. */
@@ -112,10 +112,10 @@ function wordsFor(step: StepId, form: SetupForm, kb: Kb | null, prefs: Preferenc
     }
     case "plants":
       // Without plants the light is not asked about.
-      if (form.plants === "none") return c.plants.levels.none;
+      if (MARKS.plants(form).plants === "none") return c.plants.levels.none;
       return c.plants.answer(
-        c.plants.levels[form.plants ?? d.plants],
-        c.plants.efforts[form.light ?? d.light],
+        c.plants.levels[MARKS.plants(form).plants],
+        c.plants.efforts[MARKS.plants(form).light],
       );
     case "planted": {
       const names = form.planted.flatMap(

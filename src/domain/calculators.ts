@@ -4,11 +4,12 @@
  * Constants carry their origin in a comment. Those that the knowledge base also holds (src/data/kb/parameters.json)
  * use the same value, so a tool and an article never disagree.
  */
+import type { Material } from "../data/schema";
 import { phFrom } from "./chemistry";
-import { volumeOf } from "./geometry";
+import { bedMass, volumeOf } from "./geometry";
 import type { ShapeDims, TankShape } from "./geometry";
 import { FREE_AMMONIA_LIMITS, unionisedFraction } from "./toxins";
-import type { Preferences } from "./types";
+import type { Preferences, TankSpec } from "./types";
 import { CM_PER_IN, KG_PER_LB, L_PER_UK_GAL, L_PER_US_GAL } from "./units";
 
 export { GLASS_SAFETY, GLASS_SHEETS_MM, glassPane, RIMLESS_MAX_CM, setupWeight } from "./geometry";
@@ -180,6 +181,27 @@ export function dose({ amount, per, perUnit, waterL }: DoseInput): number {
 }
 
 /* ------------------------------------------------------------- substrate */
+
+/** Shop quantities and combined cost. Extra for repairs applies to each layer after the split. */
+export function bedEstimate(
+  tank: TankSpec,
+  id: string,
+  litres: number,
+  material: Material | undefined,
+  cap?: Material,
+  sparePercent = 0,
+) {
+  const mass = bedMass(tank, id, litres, material, cap);
+  const extra = 1 + positive(sparePercent) / 100;
+  const baseL = mass.baseL * extra;
+  const capL = mass.capL * extra;
+  const baseKg = mass.baseKg * extra;
+  const capKg = mass.capKg * extra;
+  const cost = (end: 0 | 1) =>
+    baseKg * (material?.priceUsdPerKg[end] ?? 0) + capKg * (cap?.priceUsdPerKg[end] ?? 0);
+  const price = material && (!capL || cap) ? ([cost(0), cost(1)] as const) : null;
+  return { baseL, capL, baseKg, capKg, kg: baseKg + capKg, price };
+}
 
 export interface SubstrateInput {
   lengthCm: number;

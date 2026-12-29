@@ -476,14 +476,14 @@ describe("soil and stone", () => {
     const bed = bedAmount(design, kb, METRIC);
     expect(bed.litres).toBeGreaterThan(0);
     expect(bed.kg).toBeCloseTo(bed.litres * (bed.material?.densityKgPerL ?? 0));
-    const { count, bagSize, bagUnit } = bed.bags;
+    const { count, bagSize, bagUnit } = bed.layers[0].bags;
     expect(count * bagSize).toBeGreaterThanOrEqual(bagUnit === "l" ? bed.litres : bed.kg);
     const { scene } = design;
     const bare = {
       ...design,
       scene: { ...scene, substrate: { ...scene.substrate, frontCm: 0, backCm: 0 } },
     };
-    expect(bedAmount(bare, kb, METRIC).bags.count).toBe(0);
+    expect(bedAmount(bare, kb, METRIC).layers[0].bags.count).toBe(0);
   });
 
   it("still gives an amount for a substrate it does not know", () => {

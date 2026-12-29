@@ -1,4 +1,31 @@
-import type { Material } from "../data/schema";
+import type { Material, Species } from "../data/schema";
+import type { TankSpec } from "./types";
+
+/** Waterline's example, not a universal recipe. The saved depth is always the two layers together. */
+export const DIRT_ID = "dirted-potting-soil";
+export const CAP_ID = "quartz-sand";
+export const SOIL_CM = 2;
+export const CAP_CM = 2;
+export const WALSTAD_BED = {
+  id: DIRT_ID,
+  asset: "natural-sand",
+  frontCm: SOIL_CM + CAP_CM,
+  backCm: SOIL_CM + CAP_CM,
+} as const;
+
+/** A thinner bed scales both layers. Extra depth, including sculpted hills, is sand. */
+export const soilDepth = (depthCm: number) =>
+  Math.min(SOIL_CM, (depthCm * SOIL_CM) / (SOIL_CM + CAP_CM));
+
+export function splitBed(id: string, litres: number, tank: TankSpec) {
+  const litresPerCm = (tank.lengthCm * tank.widthCm) / 1000;
+  const baseL =
+    id === DIRT_ID && litresPerCm > 0 ? soilDepth(litres / litresPerCm) * litresPerCm : litres;
+  return { baseL, capL: litres - baseL };
+}
+
+export const disturbsCap = (s: Species): boolean =>
+  s.flags.includes("digger") || s.flags.includes("burrower");
 
 /**
  * Tanks saved early on, or before the library had loaded, name the bed after the surface it is drawn with.

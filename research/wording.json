@@ -475,10 +475,54 @@
   "id": "dirted-tank",
   "field": "sections.3.body",
   "was": [
-   "with livestock present"
+   "Soil that has just been flooded goes through a burst of chemical and biological change. It releases ammonia and nutrients, and its bacteria pull oxygen from the water. Plants are not yet growing fast enough to cope.\n\nSo wait at least two weeks before adding shrimp or fish, and until ammonia and nitrite stay at zero. During this time:\n- Test ammonia and nitrite every two or three days\n- Change 30 to 50% whenever ammonia passes 0.5 mg/L\n- Run a small filter or airstone for circulation\n- Remove melting leaves"
   ],
   "now": [
-   "while animals live in the tank"
+   "Freshly flooded soil can release ammonia. Microbes consume oxygen as they break down organic matter. Your plants may still be adjusting to life underwater.\n\n- Test ammonia and nitrite daily. Give the soil at least two weeks to settle without adding animals or ammonia.\n- Change water as needed and remove decaying leaves.\n- Keep water moving and add an air stone if oxygen runs low.\n- Never dose ammonia with animals present. If either test shows a trace in a stocked tank, act straight away.\n\nOnce you see new leaves and both readings stay at zero, check that the tank can handle waste. Follow the fishless cycling guide. Before you add animals, the tank should clear a test dose in 24 hours with zero ammonia and nitrite, two days running."
+  ]
+ },
+ {
+  "kind": "articles",
+  "id": "dirted-tank",
+  "field": "sections.3.body",
+  "was": [
+   "hydrogen sulfide is present. Increase aeration and change water. Do not disturb the bed with livestock present"
+  ],
+  "now": [
+   "hydrogen sulphide is present. Increase aeration and change water. Do not disturb the bed while animals live in the tank"
+  ]
+ },
+ {
+  "kind": "materials",
+  "id": "dirted-potting-soil",
+  "field": "prep",
+  "was": [
+   "Sift out sticks, lay no more than 2.5 cm, and cap with 3 to 5 cm of coarse sand or 2 to 4 mm gravel. Plant heavily, change water often in the first weeks and wait for zero ammonia and nitrite before adding fish. Poke the cap if gas bubbles collect."
+  ],
+  "now": [
+   "Sift out sticks and dampen the soil overnight. For example, cover 2 cm of soil with 2 cm of rinsed coarse quartz sand. Plant densely and keep the cap intact. Cycle the tank without animals. Wait until ammonia and nitrite stay at zero before adding fish or shrimp."
+  ]
+ },
+ {
+  "kind": "articles",
+  "id": "weekly-and-monthly-maintenance",
+  "field": "sections.1.body",
+  "was": [
+   "Over sand or soil, hover just above the surface."
+  ],
+  "now": [
+   "Over sand, soil or a cap on top of soil, hover just above the surface."
+  ]
+ },
+ {
+  "kind": "articles",
+  "id": "weekly-and-monthly-maintenance",
+  "field": "sections.1.body",
+  "was": [
+   "Dose fertiliser."
+  ],
+  "now": [
+   "Use fertiliser only if your plants need it. In a Walstad tank, soil and fish food may already supply enough nutrients."
   ]
  },
  {

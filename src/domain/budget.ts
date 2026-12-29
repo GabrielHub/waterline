@@ -7,20 +7,15 @@ import { BUDGET_COPY } from "../copy/budget";
 import { SCHEDULE_COPY } from "../copy/schedule";
 import type { Kb } from "../data/kb";
 import type { Equipment, Material } from "../data/schema";
-import { heaterSize } from "./calculators";
+import { bedEstimate, heaterSize } from "./calculators";
 import { dailyFood, plannedWaterChange, substrateOf } from "./chemistry";
 import { checkTank } from "./compatibility";
-import {
-  filledWeightKg,
-  grossLitres,
-  substrateLitres,
-  surfaceAreaCm2,
-  waterLitres,
-} from "./geometry";
+import { bedLitres, filledWeightKg, grossLitres, surfaceAreaCm2, waterLitres } from "./geometry";
 import { countName, listNames, pluralName } from "./names";
 import { levelOfPlants } from "./planting";
 import { stockingOrder } from "./schedule";
 import { stocking } from "./stocking";
+import { CAP_ID, DIRT_ID } from "./substrate";
 import type { EquipmentSpec, Planting, Preferences, SceneSpec, TankDesign } from "./types";
 import { tankSizeName } from "./tankSize";
 import { fmtMoney, fmtVolume, fmtWater, fmtWeight, METRIC } from "./units";
@@ -294,7 +289,7 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     owned = home?.owned ?? [],
     prefs = METRIC,
   } = options;
-  const { tank, water, equipment, scene } = design;
+  const { tank, water, equipment } = design;
   const litres = grossLitres(tank);
   const say = BUDGET_COPY;
   const oneOff: BudgetLine[] = [];
@@ -356,8 +351,9 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
   );
 
   const substrate = substrateOf(design, kb);
+  const cap = kb.materialsById.get(CAP_ID);
   if (litres >= 38) {
-    const weight = fmtWeight(filledWeightKg(design, substrate), prefs);
+    const weight = fmtWeight(filledWeightKg(design, substrate, cap), prefs);
     const cabinet = tank.frame === "rimless" ? /rimless/ : /^stand-\d/;
     gear(
       "stand",
@@ -429,18 +425,26 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
   } else if (equipment.co2 === "liquid")
     gear("co2", "equipment", say.lines.liquidCarbon, "fertiliser", /liquid-carbon/, [10, 20]);
 
-  const { frontCm, backCm } = scene.substrate;
-  const bedL = substrateLitres(tank, frontCm, backCm);
+  const bedL = bedLitres(design);
   if (bedL > 0) {
-    const kg = bedL * (substrate?.densityKgPerL ?? 1.5);
+    const { baseKg, capKg, kg, price } = bedEstimate(
+      tank,
+      design.substrateId,
+      bedL,
+      substrate,
+      cap,
+    );
+    // One purchase in the saved plan, including both layers when the soil needs a cap.
     add(
       "substrate",
       "scape",
-      substrate
-        ? say.lines.substrate(substrate.name, fmtWeight(kg, prefs))
-        : say.lines.substrateUnknown,
-      times(substrate?.priceUsdPerKg ?? [1, 3], kg),
-      substrate ? { ref: { kind: "materials", id: substrate.id } } : {},
+      capKg > 0
+        ? say.lines.cappedSoil(fmtWeight(baseKg, prefs), fmtWeight(capKg, prefs))
+        : substrate
+          ? say.lines.substrate(substrate.name, fmtWeight(kg, prefs))
+          : say.lines.substrateUnknown,
+      price ?? times([1, 3], kg),
+      substrate && price ? { ref: { kind: "materials", id: substrate.id } } : {},
     );
   }
   const stones = hardscape(design, kb);
@@ -509,7 +513,7 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     );
   const wear = yearly.reduce<Range>((a, b) => [a[0] + b[0], a[1] + b[1]], [0, 0]);
   add("consumables", "running", say.lines.consumables, wear[1] > 0 ? times(wear, 1 / 12) : [2, 6]);
-  if (planted) {
+  if (planted && substrate?.id !== DIRT_ID) {
     const need =
       { none: 0, light: 0.4, moderate: 0.7, heavy: 1 }[design.plantLevel] *
       (equipment.co2 === "injected" ? 2.5 : 1);
@@ -612,6 +616,7 @@ function swapsFor(design: TankDesign, kb: Kb, options: BudgetOptions, base: Cost
   if (
     sand &&
     current &&
+    current.id !== DIRT_ID &&
     mid(current.priceUsdPerKg) > 2.5 &&
     plants.every((p) => p.form !== "carpet")
   )
@@ -621,7 +626,8 @@ function swapsFor(design: TankDesign, kb: Kb, options: BudgetOptions, base: Cost
     });
   if (tank.frame !== "rimless" && !isPlainStand(design))
     offer("stand", say.stand, { scene: { ...scene, stand: PLAIN_STAND } });
-  const half = halfOf(design.plants, kb);
+  // The soil bed needs dense planting from the start.
+  const half = current?.id === DIRT_ID ? null : halfOf(design.plants, kb);
   const level = half && levelOfPlants({ plants: half, tank }, kb);
   if (half && level && animalsCope(design, { plants: half, plantLevel: level }, kb))
     offer("fewer-plants", say.fewerPlants(half.reduce((n, p) => n + p.count, 0)), {

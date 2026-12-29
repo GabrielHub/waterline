@@ -3153,7 +3153,7 @@
   {
     "id": "substrate-cap",
     "term": "Substrate cap",
-    "definition": "A layer of sand or fine gravel laid over soil to hold it down and keep the water clear. About 2 to 4 centimetres is usual.",
+    "definition": "A layer of sand or fine gravel that holds soil in place. In a Walstad tank, keep the cap thin enough for oxygen to reach the soil.",
     "related": [
       "walstad-method",
       "substrate",
@@ -3471,11 +3471,12 @@
   {
     "id": "walstad-method",
     "term": "Walstad method",
-    "definition": "A low-tech approach named after Diana Walstad that uses a thin layer of soil under a gravel or sand cap and many plants from the first day. The plants and soil supply most of the filtering and nutrients.",
+    "definition": "Diana Walstad’s way of growing a densely planted tank without injected CO2. Roots feed in soil under a thin cap of sand or gravel. Growing plants take up ammonium from the water, helping to handle fish waste.",
     "related": [
       "substrate-cap",
       "low-tech-tank",
-      "emergent-plant"
+      "emergent-plant",
+      "ammonium"
     ]
   },
   {

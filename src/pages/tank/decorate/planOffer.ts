@@ -5,6 +5,7 @@ import { plannedWaterChange } from "../../../domain/chemistry";
 import { waterLitres } from "../../../domain/geometry";
 import { plantAsset } from "../../../domain/layout";
 import { listNames, sentence, titleName } from "../../../domain/names";
+import { DIRT_ID } from "../../../domain/substrate";
 import type { EquipmentSpec, PlacedItem, TankDesign } from "../../../domain/types";
 import { fmt, METRIC } from "../../../domain/units";
 import { isMeasured, WATER_VALUES } from "../../../domain/water";
@@ -249,7 +250,7 @@ const SUBSTRATES: Record<string, readonly string[]> = {
     "uns-controsoil",
     "akadama",
   ],
-  "natural-sand": ["pool-filter-sand", "quartz-sand", "play-sand", "natural-sand"],
+  "natural-sand": ["pool-filter-sand", "quartz-sand", "play-sand", "natural-sand", DIRT_ID],
   "black-sand": ["black-aquarium-sand", "black-diamond-blasting-sand", "black-sand"],
   "river-gravel": ["natural-gravel-fine", "pea-gravel", "river-gravel"],
   "white-aragonite": ["aragonite-sand", "cichlid-sand-mix", "crushed-coral"],

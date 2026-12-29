@@ -948,21 +948,29 @@
       2.5
     ],
     "safeForBottomDwellers": "caution",
-    "bestFor": "Low-cost, low-tech planted tanks with many fast plants from day one. A soil layer feeds roots for years, with estimates running from about 2 to 10, and gives off a little CO2 as it breaks down.",
+    "bestFor": "A Walstad tank with plenty of fast-growing plants from day one. The soil feeds roots and releases CO2 as microbes break down organic matter.",
     "avoidWhen": "You plan to move plants often or keep digging fish, since mixing the soil upward clouds the water and releases ammonia. Never use mixes with fertiliser pellets, perlite, pesticides or moisture crystals.",
     "prep": "Sift out sticks, lay no more than 2.5 cm, and cap with 3 to 5 cm of coarse sand or 2 to 4 mm gravel. Plant heavily, change water often in the first weeks and wait for zero ammonia before adding fish. Poke the cap if gas bubbles collect.",
     "sources": [
       {
-        "title": "The Walstad method (Buce Plant)",
-        "url": "https://buceplant.com/blogs/news/the-walstad-method-tank-guide"
+        "title": "Small Planted Tanks for Pet Shrimp by Diana Walstad (2023, PDF)",
+        "url": "https://dianawalstad.com/wp-content/uploads/2023/05/shrimprcs2023.pdf"
       },
       {
-        "title": "Walstad method (Aquarium Co-Op)",
-        "url": "https://www.aquariumcoop.com/blogs/aquarium/walstad-method"
+        "title": "Ecology of the Planted Aquarium by Diana Walstad (4th edition, 2023, sample chapter, PDF)",
+        "url": "https://dianawalstad.com/wp-content/uploads/2023/03/epa-preview.pdf"
       },
       {
-        "title": "Walstad aquarium (Aquarium Science)",
-        "url": "https://aquariumscience.org/index.php/15-8-walstad-aquarium"
+        "title": "The Walstad method tank guide (Buce Plant)",
+        "url": "https://buceplant.com/blogs/aquascaping-guides-and-tips/the-walstad-method-tank-guide"
+      },
+      {
+        "title": "Should I use dirt as my substrate in a planted aquarium? (Aquarium Co-Op)",
+        "url": "https://www.aquariumcoop.com/blogs/faqs/should-i-use-dirt-as-my-substrate-in-a-planted-aquarium"
+      },
+      {
+        "title": "Environmental diseases of aquatic animals in aquatic systems (Merck Veterinary Manual)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems"
       },
       {
         "title": "Organic container mix, 1 cu ft at 26 lb (Do it Best)",

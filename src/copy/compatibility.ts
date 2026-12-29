@@ -438,6 +438,12 @@ export const compatibilityCopy = {
     detail: `Its bacteria usually take 4 to 8 weeks to grow. Until then, ammonia and nitrite can build up and harm your animals.`,
     fix: `Test every day, change water when either shows and feed lightly. Never add ammonia. ${FILTER_READY_WITH_ANIMALS} Until then, add no more animals.`,
   }),
+  soilStart: {
+    title: "Let the soil settle before adding animals",
+    detail:
+      "Fresh soil can release ammonia and lower oxygen. Test ammonia and nitrite daily. Allow at least two weeks and wait for new growth and repeated zero readings.",
+    fix: "Then check that the plants and filter together can clear a fishless test dose in a day, twice running. Never dose ammonia with animals present.",
+  },
   cyclePlan: (): IssueText => ({
     title: `Get the filter ready before adding animals`,
     detail: `The bacteria that break down waste in your filter usually take 4 to 8 weeks to build up. While the tank is empty of animals, feed them with a source of ammonia.`,
@@ -514,6 +520,16 @@ export const compatibilityCopy = {
     detail: `They dig into the substrate, the material on the bottom of your tank, to find food or build nests.`,
     fix: `Protect the roots with stones, use pots or choose plants that grow on wood or rock.`,
   }),
+  soilCap: (animals: string): IssueText => ({
+    title: `${cap(animals)} can dig through the sand cap`,
+    detail: "Exposed potting soil can release ammonia into the water.",
+    fix: "Choose animals that leave the cap intact or use a plain sand bed for diggers.",
+  }),
+  soilPlants: {
+    title: "Potting soil needs dense planting",
+    detail: "Fresh soil releases nutrients faster than a few plants can use them.",
+    fix: "Plant plenty of fast growers and rooted plants. Check ammonia and nitrite before adding animals.",
+  },
   substrateSharp: (p: {
     animals: string;
     substrate: string;

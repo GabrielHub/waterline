@@ -1,4 +1,5 @@
 import { useId, useMemo } from "react";
+import { soilDepth } from "../../domain/substrate";
 import type { SceneSpec } from "../../domain/types";
 import { useAssetIndex } from "../figures/assetIndex";
 import { random, xy } from "../figures/shapes";
@@ -82,18 +83,22 @@ export function BedSlope({ substrate, lengthCm, grainMm }: BedProps) {
 }
 
 /** The cut face against the front glass, grain by grain. Drawn in front of the plants' feet. */
-export function BedFace({ substrate, lengthCm, grainMm }: BedProps) {
+export function BedFace({ substrate, lengthCm, grainMm, dirted }: BedProps & { dirted: boolean }) {
   const id = useId();
   const colour = useBedColour(substrate.asset);
-  const edge = line(
-    Array.from({ length: COLUMNS + 1 }, (_, i) => bedHeight(substrate, i / COLUMNS, 1)),
-    lengthCm,
+  const heights = Array.from({ length: COLUMNS + 1 }, (_, i) =>
+    bedHeight(substrate, i / COLUMNS, 1),
   );
+  const edge = line(heights, lengthCm);
+  const soil = useBedColour("aqua-soil");
   const face = `${edge}L${lengthCm} 0L0 0Z`;
   return (
     <g>
       <Grains id={id} grainMm={grainMm} />
       <path d={face} fill={colour} />
+      {dirted && (
+        <path d={`${line(heights.map(soilDepth), lengthCm)}L${lengthCm} 0L0 0Z`} fill={soil} />
+      )}
       <path d={face} fill={`url(#${id})`} />
       <path d={edge} fill="none" stroke="#fff" strokeOpacity={0.22} strokeWidth={0.18} />
     </g>

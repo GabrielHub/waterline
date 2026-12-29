@@ -12,6 +12,7 @@ export const BUDGET_COPY = {
     co2: "CO2 injection system",
     liquidCarbon: "Liquid carbon",
     substrate: (name: string, weight: string) => `${name} (${weight})`,
+    cappedSoil: (soil: string, sand: string) => `Potting soil (${soil}) and quartz sand (${sand})`,
     substrateUnknown: "Substrate",
     hardscape: (pieces: number) =>
       `Rock and wood (${pieces === 1 ? "1 piece" : `${pieces} pieces`})`,

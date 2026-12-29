@@ -24,12 +24,13 @@
 import { CHEMISTRY_COPY } from "../copy/chemistry";
 import type { Kb } from "../data/kb";
 import type { Material, Plant } from "../data/schema";
-import { hasBed, substrateLitres, surfaceAreaCm2, waterLitres } from "./geometry";
+import { daysSince } from "./days";
+import { bedLitres, hasBed, substrateLitres, surfaceAreaCm2, waterLitres } from "./geometry";
 import { nitrateTarget } from "./limits";
 import { animalsPresent, arrivalDay, stockingOrder } from "./order";
 import { ADD_ANIMALS_JOB, newestReadings, TEST_IS_CURRENT_DAYS } from "./readings";
 import { adultMassG, wasteEach } from "./stocking";
-import { findSubstrate } from "./substrate";
+import { DIRT_ID, findSubstrate, splitBed } from "./substrate";
 import {
   CLEAR_PPM,
   FREE_AMMONIA_LIMITS,
@@ -240,8 +241,8 @@ export interface ChemistryInput {
   plants: { level: PlantLevel; /** 1 = average demand. */ appetite: number };
   light: { level: LightLevel; hours: number };
   co2: EquipmentSpec["co2"];
-  /** Fresh nutrient-rich soil gives off ammonia and pulls carbonate hardness down. Null when there is none, or when it is spent. */
-  soil: { ammoniaN: number; activeDays: number } | null;
+  /** Fresh soil can release ammonia. Only active aquasoil binds KH (activeDays). */
+  soil: { ammoniaN: number; activeDays: number; organic?: boolean } | null;
   /** Carbonate hardness gained per day from limestone or shell in the tank. */
   mineralKhPerDay: number;
   waterChange: WaterChange;
@@ -573,6 +574,12 @@ function run(
       const clear = ammonia < CLEAR_PPM && nitrite < CLEAR_PPM;
       if (start.method === "fishless") {
         if (day - lastDose === 1) passes = clear ? passes + 1 : 0;
+        // Fresh potting soil supplies nitrogen first. Defer the usual fishless test until it settles.
+        if (input.soil?.organic && (day < SOIL_SETTLING_DAYS || !clear)) {
+          if (day - lastChange >= input.waterChange.everyDays)
+            change(input.waterChange.percent, point);
+          return;
+        }
         if (passes >= PASSES_NEEDED) {
           phase = "stocking";
           readyDay = day;
@@ -682,7 +689,9 @@ function run(
         (s.co2 / (s.co2 + 1.5))
       : 0;
     const plantRespiration = demand * OXYGEN_PER_PLANT_N * 0.25;
-    const rotting = mineralised * OXYGEN_PER_SOLID_N;
+    // Soil microbes also consume oxygen and return CO2. Reuse the waste breakdown estimate
+    // for the organic fraction only. Actual soil composition is unknown (docs/walstad.md).
+    const rotting = (mineralised + (input.soil?.organic ? leached : 0)) * OXYGEN_PER_SOLID_N;
     const oxygenUse =
       rates.respiration * stocked + rotting + plantRespiration + 3.43 * oxidised + 1.14 * finished;
     const carbonOut = (rates.respiration * stocked + rotting + plantRespiration) * 1.24;
@@ -843,6 +852,39 @@ const isActiveSoil = (m: Material): boolean =>
 /** Ammonia nitrogen that a litre of fresh, fertilised soil releases over its first weeks, mg. */
 const SOIL_AMMONIA_MG_PER_L = 33;
 
+/** A minimum observation period for newly flooded potting soil, never a stocking date. */
+const SOIL_SETTLING_DAYS = 14;
+
+export function freshSoil(design: TankDesign, now = new Date()): boolean {
+  return (
+    design.substrateId === DIRT_ID &&
+    hasBed(design) &&
+    design.status !== "running" &&
+    (design.status === "planning" ||
+      !design.startedAt ||
+      daysSince(design.startedAt, now) < SOIL_SETTLING_DAYS)
+  );
+}
+
+function newSoil(
+  design: TankDesign,
+  material: Material | undefined,
+  waterL: number,
+): ChemistryInput["soil"] {
+  if (design.status === "running" || !material) return null;
+  if (material.id === DIRT_ID) {
+    const { baseL } = splitBed(material.id, bedLitres(design), design.tank);
+    return { organic: true, ammoniaN: (SOIL_AMMONIA_MG_PER_L * baseL) / waterL, activeDays: 0 };
+  }
+  if (!isActiveSoil(material)) return null;
+  const { frontCm, backCm } = design.scene.substrate;
+  const litres = substrateLitres(design.tank, frontCm, backCm);
+  return {
+    ammoniaN: material.nutrientRich ? (SOIL_AMMONIA_MG_PER_L * litres) / waterL : 0,
+    activeDays: (material.activeMonths ?? 12) * 30,
+  };
+}
+
 /** Stones of the kinds placed in the scene that dissolve slowly and raise hardness. */
 function dissolvingStones(design: TankDesign, kb: Kb): number {
   const raising = kb.materials.filter((m) => m.type === "rock" && m.hardness === "raises");
@@ -896,7 +938,6 @@ export function chemistryInput(
   const waterL = waterLitres(design);
   const surfaceCm2 = surfaceAreaCm2(tank);
   const substrate = substrateOf(design, kb);
-  const bedL = substrateLitres(tank, scene.substrate.frontCm, scene.substrate.backCm);
   const running = design.status === "running";
   const method = options.method ?? startMethod(design, kb);
   // Unless someone asks about a start with every animal, the ones still to come wait for the filter.
@@ -933,13 +974,7 @@ export function chemistryInput(
     light: { level: equipment.lightLevel, hours: equipment.lightHours },
     co2: equipment.co2,
     // A running tank's measured pH and hardness already include what its soil does.
-    soil:
-      !running && substrate && isActiveSoil(substrate)
-        ? {
-            ammoniaN: substrate.nutrientRich ? (SOIL_AMMONIA_MG_PER_L * bedL) / waterL : 0,
-            activeDays: (substrate.activeMonths ?? 12) * 30,
-          }
-        : null,
+    soil: newSoil(design, substrate, waterL),
     mineralKhPerDay: running
       ? 0
       : (substrate?.hardness === "raises" ? 0.08 : 0) + 0.01 * dissolvingStones(design, kb),
@@ -1244,7 +1279,8 @@ export function adviceFrom(
     out.push({ id, day, date, tone, text, ...(action ? { action } : {}) });
   };
   const last = points[points.length - 1];
-  const fishless = points.some((p) => p.dosed);
+  // In a fresh soil bed the first dose can lie beyond the forecast window.
+  const fishless = points[0].phase === "cycling" && points[0].stocked === 0;
 
   // What dosing does to nitrate, hardness and pH is flushed out before any animal arrives, so it only
   // matters when the start gets stuck.

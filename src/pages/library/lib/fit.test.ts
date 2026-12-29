@@ -8,6 +8,7 @@ import {
   runningTank,
   species,
 } from "../../../domain/planning.fixtures";
+import { DIRT_ID } from "../../../domain/substrate";
 import { METRIC } from "../../../domain/units";
 import { findCompany, plausible, varied } from "./companions";
 import { animalFit, levelOf, plantFit, plantIssues, suggestedCount } from "./fit";
@@ -182,6 +183,20 @@ describe("materials", () => {
     const [issue] = materialIssues(tank, withSoft, stone);
     expect(issue.severity).toBe("warn");
     expect(issue.speciesIds).toEqual(["soft"]);
+  });
+
+  test("the soil cap needs protection from digging, even if its sand is smooth", () => {
+    const fish = [
+      species("sifter", { flags: ["fine-sand"] }),
+      species("digger", { flags: ["digger"] }),
+      species("burrower", { flags: ["burrower"] }),
+    ];
+    const tank = runningTank({ livestock: fish.map((s) => ({ speciesId: s.id, count: 1 })) });
+    const speciesById = new Map(fish.map((s) => [s.id, s]));
+    const soil = material(DIRT_ID, { safeForBottomDwellers: "caution" });
+    expect(materialIssues(tank, { ...kb, speciesById }, soil)).toMatchObject([
+      { severity: "warn", speciesIds: ["digger", "burrower"] },
+    ]);
   });
 
   test("a warning names only what the material changes, and the animals that mind it", () => {

@@ -1,9 +1,11 @@
 import { useMemo, useState } from "react";
 import { library } from "../../../copy/library";
 import type { Kb, Material } from "../../../data";
-import { substrateLitres } from "../../../domain/geometry";
+import { bedEstimate } from "../../../domain/calculators";
+import { bedLitres } from "../../../domain/geometry";
 import { useApp, useDesign, usePrefs } from "../../../domain/store";
-import type { Issue, Preferences } from "../../../domain/types";
+import { CAP_ID, DIRT_ID, WALSTAD_BED } from "../../../domain/substrate";
+import type { Issue, Preferences, TankDesign } from "../../../domain/types";
 import { fmtLength, fmtVolume, fmtWeight, KG_PER_LB, L_PER_US_GAL } from "../../../domain/units";
 import { Button, markOf, useMedia, withUndo } from "../../../ui";
 import { useAssetIndex } from "../../../ui/figures/assetIndex";
@@ -51,7 +53,7 @@ export function MaterialPage({ kb, material: m }: { kb: Kb; material: Material }
   const uses = (
     <>
       <AnswerDetail>
-        <MaterialDetail material={m} />
+        <MaterialDetail material={m} kb={kb} />
       </AnswerDetail>
       <p className={READING}>{m.bestFor}</p>
       {m.aliases.length > 0 && (
@@ -67,7 +69,14 @@ export function MaterialPage({ kb, material: m }: { kb: Kb; material: Material }
       subtitle={<p className="text-silt">{copy.typeOne[m.type]}</p>}
       // Nobody should be told to try out a material that does not belong in the water.
       doubt={m.confidence === "low" && m.safeForBottomDwellers !== "no" ? copy.lowConfidence : null}
-      answer={<MaterialAnswer material={m} issues={issues} onUse={() => setPoured((n) => n + 1)} />}
+      answer={
+        <MaterialAnswer
+          material={m}
+          kb={kb}
+          issues={issues}
+          onUse={() => setPoured((n) => n + 1)}
+        />
+      }
       className={show === null ? undefined : "pb-0!"}
       after={
         <DetailFoot
@@ -137,43 +146,57 @@ export function MaterialPage({ kb, material: m }: { kb: Kb; material: Material }
   );
 }
 
+/** A new soil bed starts with a sand cap. Keep any depths the owner has already set on this bed. */
+function bedFor(design: TankDesign, material: Material) {
+  const { substrate } = design.scene;
+  if (material.id !== DIRT_ID || design.substrateId === DIRT_ID) return substrate;
+  const { asset, frontCm, backCm } = WALSTAD_BED;
+  return { ...substrate, asset, frontCm, backCm };
+}
+
 /** How much of a substrate this tank takes and what that costs, or what was checked. */
-function MaterialDetail({ material: m }: { material: Material }) {
+function MaterialDetail({ material: m, kb }: { material: Material; kb: Kb }) {
   const design = useDesign();
   const prefs = usePrefs();
   if (m.type !== "substrate") return <Checked />;
-  const { frontCm, backCm } = design.scene.substrate;
-  const litres = substrateLitres(design.tank, frontCm, backCm);
-  const kg = litres * m.densityKgPerL;
+  const substrate = bedFor(design, m);
+  const { frontCm, backCm } = substrate;
+  const litres = bedLitres({ ...design, scene: { ...design.scene, substrate } });
+  const cap = kb.materialsById.get(CAP_ID);
+  const { baseL, capKg, kg, price } = bedEstimate(design.tank, m.id, litres, m, cap);
+  const cost = moneyRange(price ?? [kg, 3 * kg]);
   return (
     <>
       {design.substrateId === m.id && (
         <span className="block font-semibold text-ink">{copy.current}</span>
       )}
-      {copy.amount(
-        library.span(fmtLength(frontCm, prefs), fmtLength(backCm, prefs)),
-        fmtVolume(litres, prefs),
-        fmtWeight(kg, prefs),
-        moneyRange([m.priceUsdPerKg[0] * kg, m.priceUsdPerKg[1] * kg]),
-      )}
+      {capKg > 0
+        ? copy.cappedAmount(fmtVolume(baseL, prefs), fmtWeight(capKg, prefs), cost)
+        : copy.amount(
+            library.span(fmtLength(frontCm, prefs), fmtLength(backCm, prefs)),
+            fmtVolume(litres, prefs),
+            fmtWeight(kg, prefs),
+            cost,
+          )}
     </>
   );
 }
 
 interface MaterialAnswerProps {
   material: Material;
+  kb: Kb;
   issues: readonly Issue[];
   /** Called once the tank has it. */
   onUse: () => void;
 }
 
 /** Whether the material suits the animals in the tank. */
-function MaterialAnswer({ material: m, issues, onUse }: MaterialAnswerProps) {
+function MaterialAnswer({ material: m, kb, issues, onUse }: MaterialAnswerProps) {
   const design = useDesign();
   const update = useApp((s) => s.update);
   const pictures = useAssetIndex("materials");
   const level = levelOf(issues);
-  const { substrate } = design.scene;
+  const substrate = bedFor(design, m);
   const offers = m.type === "substrate" && design.substrateId !== m.id;
 
   const use = () => {
@@ -202,7 +225,7 @@ function MaterialAnswer({ material: m, issues, onUse }: MaterialAnswerProps) {
               ? copy.fitsWithCare
               : copy.fits
       }
-      detail={<MaterialDetail material={m} />}
+      detail={<MaterialDetail material={m} kb={kb} />}
       action={
         offers && (
           <Button size="sm" variant={variant} onClick={use}>

@@ -729,6 +729,8 @@ export const library = {
     },
     amount: (depth: string, litres: string, weight: string, cost: string) =>
       `For a layer ${depth} deep, you’ll need about ${litres} or ${weight}. Expect to pay ${cost}.`,
+    cappedAmount: (soil: string, sand: string, cost: string) =>
+      `Allow about ${soil} of potting soil and ${sand} of quartz sand to cover it. Together they cost about ${cost}.`,
     use: "Use this substrate",
     chosen: "Changed your substrate",
     current: "You already use this substrate.",

@@ -331,6 +331,10 @@ export const planCopy = {
     },
     method: "How to start",
     methods: { fishless: "Without animals", "fish-in": "With animals" },
+    soilStart:
+      "Fresh soil can release ammonia and lower oxygen. The forecast uses a rough estimate for your soil layer. Keep the surface moving and test daily.",
+    soilTest:
+      "The model waits at least two weeks and for both readings to clear before testing a fishless ammonia dose. Never dose with animals present.",
     methodHints: {
       fishless:
         "Keep animals out while the filter matures. Feed the bacteria with bottled ammonia.",
@@ -490,6 +494,12 @@ export const planCopy = {
   },
 
   ground: {
+    walstad: "Soil and sand for your tank",
+    soil: "Potting soil",
+    cap: "Quartz sand",
+    layers: (soil: string, cap: string) =>
+      `The estimate allows for an average of ${soil} of soil under ${cap} of sand. Use only enough sand to hold the soil down.`,
+    guide: "Read the Walstad guide",
     headline: (amount: string, name: string) => `About ${amount} of ${name}`,
     headlineBare: "Bare tank bottom",
     /** In place of the sentence about the substrate: "Your tank has no substrate. You can add one." */

@@ -361,7 +361,10 @@ export default function SetupPage() {
   };
 
   const Step = screen === "start" ? null : STEP[screen];
-  const { title, intro } = askedOf(screen, form.start);
+  const { title, intro } =
+    screen === "plants" && form.bed === "walstad"
+      ? setupCopy.plants.walstad
+      : askedOf(screen, form.start);
   const total = questionsIn(said.start);
   // The shelf of tanks needs the whole width, and shows the tank already.
   const shelved = screen === "size" && form.sizeMode === "preset";

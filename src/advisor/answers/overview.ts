@@ -10,6 +10,7 @@ import { nitrateTarget } from "../../domain/limits";
 import { countName, listNames, lowerName, pluralName, sentence } from "../../domain/names";
 import { untested } from "../../domain/readings";
 import { schedule, scheduleSummary } from "../../domain/schedule";
+import { CAP_ID } from "../../domain/substrate";
 import type { Issue } from "../../domain/types";
 import { tankFit } from "../../domain/stocking";
 import { fmtLength, fmtRange, fmtTemp, fmtVolume, fmtWeight } from "../../domain/units";
@@ -579,7 +580,7 @@ export function answerTank(c: Context): Draft {
   const s = say.tank;
   const { tank } = design;
   const gross = grossLitres(tank);
-  const weight = tankWeight(design, substrateOf(design, kb));
+  const weight = tankWeight(design, substrateOf(design, kb), kb.materialsById.get(CAP_ID));
   const filled = s.weight(fmtWeight(weight.filledKg, prefs));
   const size = s.size(
     fmtLength(tank.lengthCm, prefs),

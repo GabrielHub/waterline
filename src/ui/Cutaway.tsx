@@ -9,6 +9,7 @@ import { glassThicknessMm } from "../domain/geometry";
 import { listNames, lowerName, pluralName, sentence } from "../domain/names";
 import { tankFit } from "../domain/stocking";
 import { usePrefs } from "../domain/store";
+import { CAP_ID, DIRT_ID } from "../domain/substrate";
 import type { Livestock, Preferences, TankDesign } from "../domain/types";
 import { fmtLength, fmtVolume } from "../domain/units";
 import { BedFace, BedSlope } from "./cutaway/Bed";
@@ -338,7 +339,10 @@ export function Cutaway({
   const total = groups.reduce((sum, g) => sum + g.count, 0);
   const shownTotal = groups.reduce((sum, g) => sum + g.shown, 0);
   const frame = tank.frame === "rimless" ? null : FRAME[tank.frame];
-  const [fine, coarse] = kb?.materialsById.get(design.substrateId)?.grainMm ?? [2, 2];
+  const dirted = design.substrateId === DIRT_ID;
+  const [fine, coarse] = kb?.materialsById.get(dirted ? CAP_ID : design.substrateId)?.grainMm ?? [
+    2, 2,
+  ];
   const grain = (fine + coarse) / 2;
   /**
    * New animals fall from here. Over a page surface there is room for a real drop. On a phone the lines above the title
@@ -439,7 +443,12 @@ export function Cutaway({
             }}
           >
             <g transform={`translate(${ox} ${oy}) scale(${scale})`}>
-              <BedFace substrate={scene.substrate} lengthCm={lengthCm} grainMm={grain} />
+              <BedFace
+                substrate={scene.substrate}
+                lengthCm={lengthCm}
+                grainMm={grain}
+                dirted={dirted}
+              />
 
               {/* For the keyboard and screen readers, where a press does something. The animals themselves are on
                   the canvas, and the text below names them all. */}

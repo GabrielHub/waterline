@@ -5,6 +5,7 @@ import type { Species } from "../../data/schema";
 import { freeAmmonia, mixWater, saltDose, settledNitrate } from "../../domain/calculators";
 import {
   forecast,
+  freshSoil,
   nitrateChange,
   nitrateRise,
   OLD_WATER_PPM,
@@ -33,6 +34,7 @@ import {
   citeProblems,
   citeSpecies,
   countIn,
+  openRecord,
   opening,
   leadWith,
   point,
@@ -55,6 +57,7 @@ import {
   waterFirst,
 } from "./shared";
 import type { ToxinPlan } from "./shared";
+import { answerWalstad } from "./walstad";
 
 const round1 = (v: number): number => Math.round(v * 10) / 10;
 
@@ -103,7 +106,7 @@ const thenOf = ({ then }: ToxinPlan): Reason[] => (then ? [reason(then)] : []);
 /** High readings are part of cycling, but animals on the list may be in the water already. */
 function whileCycling(c: Context, plan: ToxinPlan): Pick<Draft, "headline" | "steps" | "sections"> {
   const s = say.water;
-  const empty = [reason(s.cycleEmpty)];
+  const empty = [reason(freshSoil(c.design, c.now) ? say.walstad.tests : s.cycleEmpty)];
   if (!c.kept.length)
     return {
       headline: s.cycleAtWork,
@@ -239,9 +242,10 @@ export function answerReading(c: Context): Draft {
   if (kh !== undefined && kh < LOW_KH) {
     problems.push(reason(`${s.lowKh} ${s.khLow(show(c, "kh", kh))}`, kh < 2 ? "warn" : "note"));
   } else if (kh !== undefined) fine.push(reason(s.within(s.valued.kh(show(c, "kh", kh)))));
-  // Without animals nothing makes ammonia, so two zeros say nothing about the filter.
+  // Two zeros alone say little about the filter, especially when plants take up ammonium.
   const cleared = test.ammonia === 0 && test.nitrite === 0;
   const unproven = cleared && (cycling || !c.kept.length);
+  const fresh = freshSoil(design, c.now);
   if (cleared && !unproven) fine.push(reason(s.filterWorks));
   // Half of the pair says nothing about the other half.
   if (!toxic && missing.length > 0 && (own || missing.length === 1))
@@ -261,8 +265,8 @@ export function answerReading(c: Context): Draft {
         headline: s.unproven,
         steps,
         reasons: [
-          nitrate === undefined ? null : reason(nitrate > 0 ? s.nearlyProven : s.notStarted),
-          reason(say.cycle.proof),
+          nitrate === undefined ? null : reason(nitrate > 0 ? s.nearlyProven : s.noNitrate),
+          reason(fresh ? say.walstad.wait : say.cycle.proof),
           ...problems,
           ...fine,
         ],
@@ -309,7 +313,12 @@ export function answerReading(c: Context): Draft {
     ],
     sources: [
       ...sources,
-      ...citeArticles(kb, ...(unproven ? ["fishless-cycling"] : []), "reading-test-results"),
+      ...citeArticles(
+        kb,
+        ...(fresh ? ["dirted-tank"] : []),
+        ...(unproven ? ["fishless-cycling"] : []),
+        "reading-test-results",
+      ),
     ],
     followUps: toxic
       ? [say.ask.whenFish, say.ask.speedCycle, say.ask.waterChange]
@@ -876,10 +885,16 @@ export function answerWaterChange(c: Context): Draft {
         ? s.changeAgain(high.everyDays)
         : s.changeOnceThen(routine)
       : null;
+  const fresh = freshSoil(design, c.now);
+  const guide = q.walstad === "changes" || fresh ? kb.articlesById.get("dirted-tank") : undefined;
   const base = {
-    actions: [planChange(c, urgent?.percent ?? high?.percent ?? percent)],
+    actions: [
+      planChange(c, urgent?.percent ?? high?.percent ?? percent),
+      guide ? openRecord("articles", guide) : null,
+    ],
     sources: citeArticles(
       kb,
+      ...(guide ? [guide.id] : []),
       "water-change-sizing",
       "weekly-and-monthly-maintenance",
       "chlorine-and-chloramine",
@@ -887,6 +902,7 @@ export function answerWaterChange(c: Context): Draft {
     followUps: [say.ask.lowerNitrate, say.ask.tasks, say.ask.parameters],
   };
   const prepare = [
+    guide ? reason(fresh ? say.walstad.tests : say.walstad.changes) : null,
     reason(s.changeTreat[tapTreatment]),
     reason(
       s.changeHow(fmtTemp(tempC, prefs), fmtTempStep(MATCH_WITHIN_C, prefs, { atMost: true })),
@@ -908,7 +924,7 @@ export function answerWaterChange(c: Context): Draft {
       ],
     };
   // Without animals nothing in the water harms anyone, and the bacteria need the ammonia.
-  if (design.status === "cycling" && !c.kept.length)
+  if (design.status === "cycling" && !c.kept.length && !fresh)
     return {
       ...base,
       verdict: "info",
@@ -967,6 +983,7 @@ export function answerCycle(c: Context): Draft {
   if (/\bfish in\b(?! (on|the|my|a|today|now)\b)/.test(q.text) && !ADD_ANY.test(q.said))
     return passage(c, ["fish-in-cycling"], followUps);
   if (/\border\b|\bfirst\b(?! day)/.test(q.text)) return answerOrder(c);
+  if (!q.animals.length && freshSoil(design, now)) return answerWalstad(c, "cycle");
   if (/\b(speed|faster|quick(er|ly)?|shorten|instant|bottled|seed)\b/.test(q.text))
     return {
       verdict: "yes",
