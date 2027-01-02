@@ -45,6 +45,9 @@ The label of a grid line is printed to the right of (below) the line it belongs 
 | eel-like, barbels | `kuhli-loach` |
 | no dorsal, long rippling anal fin, velvet skin | `black-ghost-knifefish` |
 | egg-shaped goldfish, head growth, double tail | `goldfish-oranda` |
+| the same without a dorsal fin | `lionhead-goldfish` |
+| telescope eyes | `black-moor` (`eyeBulge` 1, a soft `growth` around the eye, `strokes` on the forehead) |
+| eyes high on the head, sucker mouth | `chinese-algae-eater` (`strokes` on the crown, or the eye rings join up across it) |
 
 All examples of the bottom fish (`bronze-cory`, `bristlenose-pleco`, `kuhli-loach`, `black-ghost-knifefish`, `glass-catfish`) are tuned and shipped, copy from them.
 
@@ -145,3 +148,7 @@ below, from the tail forward = anal, pelvic, pectoral. **If the anal fin touches
 - The fins need `side: DoubleSide`, no depth write, and some light transmission; the texture carries straight (not premultiplied) alpha.
 - The normal map tangent frame follows the UVs (u to the tail, v around the body); three.js derives it, no tangents are shipped.
 - The body texture wraps in v (belly seam), keep `RepeatWrapping`.
+
+## The dev server
+
+A running `vp dev` only knows the files in `public` that were there when it started. Restart it to see a new fish. On Windows it can also keep `index.json` open, and `make.py` then stops with "Access is denied" after the models are written. Stop the server and run `make.py <id> --no-preview` again.

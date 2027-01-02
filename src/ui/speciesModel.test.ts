@@ -36,13 +36,12 @@ describe("modelFor", () => {
   });
 
   it("does not call one strain exact for another of the same species", () => {
-    const moor = named("black-moor", "Black moor", "Carassius auratus", {
+    const veiltail = named("veiltail-goldfish", "Veiltail goldfish", "Carassius auratus", {
       group: "goldfish-koi",
-      bodyShape: "stocky",
+      bodyShape: "deep",
     });
-    expect(modelFor(moor)).toBeNull();
-    expect(bodyFor(moor)).toMatchObject({ exact: false });
-    expect(bodyFor(moor)?.asset).toMatch(/^goldfish/);
+    expect(modelFor(veiltail)).toBeNull();
+    expect(bodyFor(veiltail)).toMatchObject({ asset: "fantail-goldfish", exact: false });
   });
 
   it("prefers the picture of the variety that is kept", () => {
@@ -53,6 +52,22 @@ describe("modelFor", () => {
     expect(modelFor(angel)?.asset).toBe("angelfish");
     expect(modelFor(angel, "Koi")).toMatchObject({ asset: "angelfish-koi", exact: true });
     expect(modelFor(angel, "Marble")?.asset).toBe("angelfish");
+    expect(modelFor(angel, "Silver Angelfish")?.asset).toBe("angelfish");
+  });
+
+  it("does not take a word that all strains share for the name of one", () => {
+    const own = {
+      "fantail-goldfish": ["Fantail goldfish", "Ryukin goldfish", "Calico fantail"],
+      "lionhead-goldfish": ["Lionhead goldfish", "Ranchu goldfish", "Black ranchu"],
+      "black-moor": ["Black moor", "Panda telescope"],
+      "goldfish-oranda": ["Pompom goldfish"],
+    };
+    for (const [asset, varieties] of Object.entries(own)) {
+      const id = asset === "goldfish-oranda" ? "oranda-goldfish" : asset;
+      const fish = named(id, id, "Carassius auratus", { group: "goldfish-koi" });
+      for (const variety of ["", ...varieties])
+        expect(modelFor(fish, variety), `${id} ${variety}`).toMatchObject({ asset, exact: true });
+    }
   });
 
   it("returns null for animals that nothing shows", () => {
@@ -100,8 +115,24 @@ describe("a picture of another species", () => {
   });
 
   it("never stands in for an animal that looks different", () => {
-    for (const id of ["gold-barb", "rabbit-snail", "yellowfin-shiner", "synodontis-petricola"])
+    for (const id of ["ticto-barb", "rabbit-snail", "yellowfin-shiner", "synodontis-petricola"])
       expect(of(id), id).toBeNull();
+  });
+
+  it("is not needed for the fish most shops sell", () => {
+    for (const id of [
+      "fantail-goldfish",
+      "black-moor",
+      "lionhead-goldfish",
+      "rainbow-shark",
+      "chinese-algae-eater",
+      "blood-parrot-cichlid",
+      "giant-danio",
+      "gold-barb",
+      "pepper-corydoras",
+      "dojo-loach",
+    ])
+      expect(of(id), id).toMatchObject({ asset: id, exact: true });
   });
 
   it("is the exception", () => {
@@ -127,6 +158,15 @@ describe("bodyFor", () => {
       look: { primary: "#d9753f", secondary: "#2b2a33", pattern: "spots", fins: "short" },
     });
     expect(bodyFor(lambchop)?.asset).toBe("harlequin-rasbora");
+  });
+
+  it("lends nobody a body that only one fish has", () => {
+    const midas = named("midas-cichlid", "Midas cichlid", "Amphilophus citrinellus", {
+      group: "american-cichlid",
+      bodyShape: "deep",
+      look: { primary: "#e0591c", secondary: "#d84a16", pattern: "plain", fins: "short" },
+    });
+    expect(bodyFor(midas)?.asset).not.toBe("blood-parrot-cichlid");
   });
 
   it("borrows the body of a related fish when the group has none", () => {

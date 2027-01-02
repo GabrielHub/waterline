@@ -209,6 +209,15 @@ const FISH = [
     "zebrafish",
   ),
   asset(
+    "giant-danio",
+    "giant danio",
+    "Devario malabaricus",
+    "danio-minnow",
+    "standard",
+    "#798689",
+    "lateral-stripe",
+  ),
+  asset(
     "white-cloud-minnow",
     "white cloud mountain minnow",
     "Tanichthys albonubes",
@@ -236,6 +245,15 @@ const FISH = [
     "#c08a3c",
     "vertical-bars",
     "sumatra barb",
+  ),
+  asset(
+    "gold-barb",
+    "gold barb",
+    "Barbodes semifasciolatus|Puntius semifasciolatus",
+    "barb",
+    ["standard", "deep"],
+    "#c2831e",
+    "spots",
   ),
   asset(
     "cherry-barb",
@@ -276,6 +294,16 @@ const FISH = [
     "red tailed black shark|red tailed shark",
   ),
   asset(
+    "rainbow-shark",
+    "rainbow shark",
+    "Epalzeorhynchos frenatum|Epalzeorhynchos frenatus",
+    "algae-eater",
+    ["slender", "standard"],
+    "#86442d",
+    "two-tone",
+    "red finned shark",
+  ),
+  asset(
     "bala-shark",
     "bala shark",
     "Balantiocheilos melanopterus|Balantiocheilos melanopterum",
@@ -292,6 +320,15 @@ const FISH = [
     "algae-eater",
     "slender",
     "#8f8a68",
+    "lateral-stripe",
+  ),
+  asset(
+    "chinese-algae-eater",
+    "Chinese algae eater",
+    "Gyrinocheilus aymonieri",
+    "algae-eater",
+    "slender",
+    "#a68e64",
     "lateral-stripe",
   ),
   asset(
@@ -562,6 +599,15 @@ const FISH = [
     "spots",
   ),
   asset(
+    "blood-parrot-cichlid",
+    "blood parrot cichlid",
+    "Amphilophus hybrid",
+    "american-cichlid",
+    "deep",
+    "#dc4818",
+    "plain",
+  ),
+  asset(
     "severum",
     "gold severum",
     "Heros efasciatus|Heros severus",
@@ -611,6 +657,16 @@ const FISH = [
     "#a39f92",
     "lateral-stripe",
     "pygmy cory",
+  ),
+  asset(
+    "pepper-corydoras",
+    "peppered corydoras",
+    "Corydoras paleatus|Hoplisoma paleatum",
+    "corydoras",
+    ["stocky", "standard"],
+    "#797059",
+    "mottled",
+    "peppered cory",
   ),
   asset(
     "bristlenose-pleco",
@@ -700,6 +756,16 @@ const FISH = [
     "coolie loach",
   ),
   asset(
+    "dojo-loach",
+    "dojo loach",
+    "Misgurnus anguillicaudatus",
+    "loach",
+    "eel",
+    "#9b7c51",
+    "mottled",
+    "weather loach",
+  ),
+  asset(
     "yoyo-loach",
     "yoyo loach",
     "Botia almorhae|Botia lohachata",
@@ -780,6 +846,39 @@ const FISH = [
     "#96867f",
     "mottled",
     "shubunkin",
+    true,
+  ),
+  asset(
+    "fantail-goldfish",
+    "fantail goldfish",
+    "Carassius auratus",
+    "goldfish-koi",
+    ["deep", "stocky"],
+    "#d1855f",
+    "two-tone",
+    "ryukin goldfish",
+    true,
+  ),
+  asset(
+    "lionhead-goldfish",
+    "lionhead goldfish",
+    "Carassius auratus",
+    "goldfish-koi",
+    ["stocky", "deep"],
+    "#d74f19",
+    "plain",
+    "ranchu goldfish",
+    true,
+  ),
+  asset(
+    "black-moor",
+    "black moor goldfish",
+    "Carassius auratus",
+    "goldfish-koi",
+    ["deep", "stocky"],
+    "#292220",
+    "plain",
+    "telescope goldfish",
     true,
   ),
   asset(
@@ -1053,7 +1152,7 @@ export const LOOKS_LIKE: Record<string, string> = {
 
 /**
  * Bodies for the 3D tank where shape, colours and genus mislead. Snails share one body shape in the knowledge base,
- * but a tall spire is nothing like a round shell.
+ * but a tall spire is nothing like a round shell. The egg-shaped goldfish swim with two tail fins, tench with one.
  */
 const BUILT_AS: Record<string, string> = {
   "brotia-pagodula-snail": "assassin-snail",
@@ -1064,7 +1163,21 @@ const BUILT_AS: Record<string, string> = {
   "rabbit-snail": "assassin-snail",
   "colombian-giant-ramshorn-snail": "ramshorn-snail",
   "picta-swamp-guppy": "endler",
+  "celestial-eye-goldfish": "fantail-goldfish",
+  "pearlscale-goldfish": "fantail-goldfish",
+  "veiltail-goldfish": "fantail-goldfish",
+  "golden-tench": "goldfish-comet",
+  "orange-zebra-otocinclus": "otocinclus",
+  "rosy-red-minnow": "white-cloud-minnow",
 };
+
+/** Bodies of a build or colouring that nobody else has: only the same species swims with them. */
+const ONE_OF_A_KIND: ReadonlySet<string> = new Set([
+  "black-moor",
+  "blood-parrot-cichlid",
+  "lionhead-goldfish",
+  "rainbow-shark",
+]);
 
 export const ASSETS: readonly Asset[] = [
   ...FISH.map((a): Asset => ({ ...a, folder: "fish" })),
@@ -1111,16 +1224,18 @@ const genusOf = (scientific: string): string => plain(scientific).split(" ")[0];
 const isSameGenus = (species: Subject, a: Asset): boolean =>
   a.scientific.some((name) => genusOf(name) === genusOf(species.scientific));
 
+const isSameSpecies = (species: Subject, a: Asset): boolean =>
+  a.scientific.includes(plain(species.scientific).split(" ").slice(0, 2).join(" "));
+
 /** Animals of one genus are built alike, so between two pictures about as close in colour, kinship decides. */
 const KINSHIP = 0.15;
 
 function closest(species: Subject, candidates: readonly Asset[]): Asset | undefined {
   const rank = (a: Asset): number =>
     difference(species, a) - (isSameGenus(species, a) ? KINSHIP : 0);
-  return candidates.reduce<Asset | undefined>(
-    (best, a) => (best && rank(best) <= rank(a) ? best : a),
-    undefined,
-  );
+  return candidates
+    .filter((a) => !ONE_OF_A_KIND.has(a.id) || isSameSpecies(species, a))
+    .reduce<Asset | undefined>((best, a) => (best && rank(best) <= rank(a) ? best : a), undefined);
 }
 
 /** Beyond this the body of a relative from another group may do as well. */
@@ -1133,28 +1248,39 @@ const MIXED: ReadonlySet<Species["group"]> = new Set([
   "crab",
 ]);
 
-/** "koi" names the koi angelfish; "red" alone does not name the red wagtail platy. */
-function namesStrain(name: string, variety: string): boolean {
-  const words = name.split(" ");
-  const said = variety.split(" ");
+/**
+ * "koi" names the koi angelfish; "red" alone does not name the red wagtail platy. Words that every strain of the
+ * species shares say nothing: a ranchu goldfish is no comet because both are goldfish.
+ */
+function namesStrain(name: string, variety: string, shared: ReadonlySet<string>): boolean {
+  const telling = (text: string) => text.split(" ").filter((word) => !shared.has(word));
+  const words = telling(name);
+  const said = telling(variety);
   const matched = said.filter((word) => words.includes(word));
   return (
     matched.length > 0 && words.length - matched.length <= 1 && said.length - matched.length <= 1
   );
 }
 
-/** All assets that show the same species, whatever the strain. */
-function familyOf(species: Subject): Asset[] {
-  const scientific = plain(species.scientific).split(" ").slice(0, 2).join(" ");
-  return ASSETS.filter((a) => a.scientific.includes(scientific));
+/** Words in the names of all pictures of a species that has more than one. */
+function sharedWords(family: readonly Asset[]): ReadonlySet<string> {
+  if (family.length < 2) return new Set();
+  const [first, ...others] = family.map((a) => new Set(a.names.flatMap((name) => name.split(" "))));
+  return new Set([...first].filter((word) => others.every((words) => words.has(word))));
 }
+
+/** All assets that show the same species, whatever the strain. */
+const familyOf = (species: Subject): Asset[] => ASSETS.filter((a) => isSameSpecies(species, a));
 
 /** The asset that shows this very animal, and the kept strain where there is one of it. */
 function ownAsset(species: Subject, variety?: string): Asset | undefined {
   const family = familyOf(species);
+  const shared = sharedWords(family);
   const kept =
     variety &&
-    family.find((a) => a.strain && a.names.some((name) => namesStrain(name, plain(variety))));
+    family.find(
+      (a) => a.strain && a.names.some((name) => namesStrain(name, plain(variety), shared)),
+    );
   if (kept) return kept;
   const names = new Set([species.id, species.name].map(plain));
   const aliases = new Set(species.aliases.map(plain));
