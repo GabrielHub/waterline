@@ -38,6 +38,7 @@ import {
   SpeciesFigure,
   Stepper,
   Switch,
+  TextArea,
   TextInput,
   TextLink,
   toast,
@@ -222,6 +223,9 @@ function ControlsDemo() {
         {(control) => (
           <TextInput {...control} value={text} onChange={(event) => setText(event.target.value)} />
         )}
+      </Field>
+      <Field label="Note" hint="Grows with what is written.">
+        {(control) => <TextArea {...control} placeholder="What you saw or did" />}
       </Field>
       <NumberField
         label="Length"

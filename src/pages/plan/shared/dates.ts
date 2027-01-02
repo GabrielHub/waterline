@@ -42,3 +42,9 @@ export function fmtDay(iso: string, now = new Date()): string {
   const d = new Date(iso);
   return (d.getFullYear() === now.getFullYear() ? thisYear : withYear).format(d);
 }
+
+const monthOnly = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric" });
+
+/** "May 2026" for "2026-05". */
+export const fmtMonth = (month: string): string =>
+  monthOnly.format(new Date(`${month}-01T12:00:00`));

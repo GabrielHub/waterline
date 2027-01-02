@@ -29,6 +29,7 @@ export const planCopy = {
     plants: "Plants",
     costs: "Costs",
     jobs: "Jobs",
+    diary: "Diary",
   },
 
   overview: {

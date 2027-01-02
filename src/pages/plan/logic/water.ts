@@ -56,6 +56,20 @@ export function formatMeasure(measure: Measure, value: number, prefs: Preference
   }
 }
 
+/** All values of a test in one line: "78 °F, ammonia 0 ppm, pH 7". */
+export const testText = (test: WaterTest, prefs: Preferences): string =>
+  MEASURES.flatMap((m) => {
+    const value = test[m];
+    if (value === undefined) return [];
+    const text = formatMeasure(m, value, prefs);
+    // These carry no name of their own, while "pH 7" and "4 dKH" do.
+    return [
+      m === "ammonia" || m === "nitrite" || m === "nitrate"
+        ? `${copy.measures[m].toLowerCase()} ${text}`
+        : text,
+    ];
+  }).join(", ");
+
 /** Part of the tank's water in percent, with the volume it comes to: "50% (77 L)". */
 export const partOfWater = (design: TankDesign, percent: number, prefs: Preferences): string =>
   copy.share(percent, waterShare(design, percent, prefs));

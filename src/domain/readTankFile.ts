@@ -146,6 +146,17 @@ const Design: z.ZodType<TankDesign> = z
       .array(z.object({ id: text, severity: z.enum(["stop", "warn", "note"]) }))
       .max(100)
       .optional(),
+    diary: z
+      .array(
+        z.object({
+          id: text,
+          at: date,
+          kind: z.enum(["note", "death", "arrival", "treatment", "algae"]),
+          text,
+        }),
+      )
+      .max(5000)
+      .optional(),
   })
   // The measures can be fine one by one and still leave no room for water.
   .refine((design) => waterLitres(design) > 0);

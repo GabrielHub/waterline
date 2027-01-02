@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react";
+import { useId, useState } from "react";
 import { planCopy } from "../../copy/plan";
 import { newId } from "../../domain/defaults";
 import type { Measure } from "../../domain/readings";
@@ -8,6 +8,7 @@ import type { Quantity } from "../../domain/units";
 import { withNewTest } from "./logic/water";
 import { Button, Dialog, Field, focusRefused, NumberField, TextInput, toast } from "../../ui";
 import { dayOf, FIRST_DAY, fromDay } from "./shared/dates";
+import { useTankGone } from "./shared/useTankGone";
 
 const copy = planCopy.water;
 
@@ -45,14 +46,7 @@ function TestForm({ id, test: old, onDone }: TestFormProps) {
   const [tried, setTried] = useState(false);
   // The hour of a test stays as it was while its day does.
   const at = old && day === dayOf(old.at) ? old.at : fromDay(day);
-  // Readings belong to the tank they were typed for. Another tab can delete that tank meanwhile.
-  const [tank] = useState(() => useApp.getState().activeId);
-  const gone = useApp((s) => s.activeId !== tank);
-  useEffect(() => {
-    if (!gone) return;
-    toast({ text: copy.form.gone });
-    onDone();
-  }, [gone, onDone]);
+  const gone = useTankGone(onDone);
   const empty = Object.keys(values).length === 0;
 
   const set = (measure: Measure, value?: number) =>

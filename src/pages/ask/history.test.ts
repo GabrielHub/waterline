@@ -70,6 +70,18 @@ beforeEach(() => {
 });
 
 describe("asking", () => {
+  it("keeps no copy of the diary, which would outlive a deleted note", async () => {
+    const text = "One neon tetra died";
+    const diary: TankDesign["diary"] = [
+      { id: "n", at: "2026-05-19T10:00:00.000Z", kind: "death", text },
+    ];
+    askAbout({ ...tank, diary }, "Why?", kb, ask);
+    latest().resolve(answer("Check the water."));
+    await settle();
+    expect(thread(tank.id)).toHaveLength(1);
+    expect(stored.get("waterline-ask")).not.toContain(text);
+  });
+
   it("files the answer and passes it on with the next question", async () => {
     askAbout(tank, "First?", kb, ask);
     latest().resolve(answer("One."));

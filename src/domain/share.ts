@@ -23,8 +23,8 @@ import { WATER_VALUES } from "./water";
  *   version (1 byte) | fields in the order written below | checksum (2 bytes)
  *
  * Numbers are rounded to less than a person would notice: positions to 1 mm, temperature to 0.1 degrees C, rotation
- * to within 1.5 degrees. Water tests, finished jobs and purchase dates stay on the owner's device. Nothing checks that ids
- * exist, so a code made with a newer or older knowledge base still opens and unknown animals are left to the caller.
+ * to within 1.5 degrees. Water tests, finished jobs, the diary and purchase dates stay on the owner's device. Nothing
+ * checks that ids exist, so a code made with a newer or older knowledge base still opens and unknown animals are left to the caller.
  *
  * To change the layout, add a new version and keep reading the old one.
  *

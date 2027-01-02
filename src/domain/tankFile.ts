@@ -1,6 +1,6 @@
 import type { TankDesign } from "./types";
 
-/** The tank with its tests and finished jobs. A share code leaves those out. */
+/** The tank with its tests, finished jobs and diary. A share code leaves those out. */
 export const toFile = (design: TankDesign): string =>
   JSON.stringify({ app: "waterline", design }, null, 2);
 

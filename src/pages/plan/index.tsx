@@ -14,6 +14,7 @@ import type { TankDesign } from "../../domain/types";
 import { Band, KbGate, Page } from "../../ui";
 import { usePlannedTank } from "../stock/shared/usePlannedTank";
 import { BudgetSentence, CostsDetail, CostsFigure } from "./CostsSection";
+import { DiarySection } from "./DiarySection";
 import { EquipmentSection } from "./EquipmentSection";
 import { ForecastSection } from "./ForecastSection";
 import { GroundSection } from "./GroundSection";
@@ -36,9 +37,12 @@ import { Stand } from "./Stand";
 import { WaterSection } from "./WaterSection";
 
 const SAMPLE = defaultDesign().name;
-/** The sample tank still, though something in it was changed: nobody has said when it was filled, or tested its water. */
-const isSample = ({ name, startedAt, tests }: TankDesign): boolean =>
-  name === SAMPLE && !startedAt && !tests.length;
+/**
+ * The sample tank still, though something in it was changed: nobody has said when it was filled, tested its water or
+ * written about it.
+ */
+const isSample = ({ name, startedAt, tests, diary }: TankDesign): boolean =>
+  name === SAMPLE && !startedAt && !tests.length && !diary?.length;
 
 /**
  * The shop’s own products come later than the rest, and the list stands without them until then. Whom a bottle or a hide
@@ -135,6 +139,7 @@ function Plan({ kb }: { kb: Kb }) {
                     {!planning && <ShoppingFolded id={design.id} {...shopping} />}
                   </CostsDetail>
                   <JobsSection design={design} kb={kb} prefs={prefs} tasks={tasks} own={own} />
+                  <DiarySection key={design.id} design={design} prefs={prefs} />
                 </div>
               </Band>
             </>

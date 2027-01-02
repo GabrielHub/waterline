@@ -840,10 +840,11 @@ describe("ways to spend less", () => {
 
 describe("tank files", () => {
   it("brings back everything except the id", () => {
-    const design = {
+    const design: TankDesign = {
       ...tested({ ph: 7, note: "Cloudy" }),
       tasksDone: { feed: "2026-05-19T10:00:00.000Z" },
       costs: { owned: ["tank"], roomTempC: 17, pricePerKwh: 0.3 },
+      diary: [{ id: "n", at: "2026-05-18T10:00:00.000Z", kind: "death", text: "One\nneon tetra" }],
     };
     const back = fromFile(toFile(design));
     expect(back?.id).not.toBe(design.id);
@@ -866,6 +867,7 @@ describe("tank files", () => {
       { tasksDone: { "water-change": "soon" } },
       { startedAt: "last spring" },
       { updatedAt: "" },
+      { diary: [{ id: "n", at: "one day", kind: "note", text: "Fed" }] },
       { livestock: [{ ...first, addedAt: "yesterday" }] },
       { tank: { ...good.tank, waterGapCm: good.tank.heightCm } },
     ];

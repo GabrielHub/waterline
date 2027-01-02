@@ -11,6 +11,7 @@ const SECTIONS = [
   "ground",
   "costs",
   "jobs",
+  "diary",
 ] as const satisfies readonly SectionId[];
 /** Before there is water there is something to buy. */
 const PLANNED = ["shopping", ...SECTIONS] as const;

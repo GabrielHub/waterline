@@ -52,6 +52,17 @@ export interface WaterTest {
   note?: string;
 }
 
+/** What a note in the diary is about. "note" is anything else. */
+export type DiaryKind = "note" | "death" | "arrival" | "treatment" | "algae";
+
+/** Something the owner wrote down about the tank. */
+export interface DiaryNote {
+  id: string;
+  at: string;
+  kind: DiaryKind;
+  text: string;
+}
+
 export interface Livestock {
   speciesId: string;
   count: number;
@@ -168,6 +179,8 @@ export interface TankDesign {
   costs?: HomeCosts;
   /** Cautions about animals that the owner keeps together anyway: src/domain/toFix.ts. */
   watching?: Watched[];
+  /** What the owner wrote down, in no fixed order: src/domain/diary.ts. Private, so a share code leaves it out. */
+  diary?: DiaryNote[];
 }
 
 export type Severity = "stop" | "warn" | "note";

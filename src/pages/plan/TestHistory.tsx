@@ -8,7 +8,7 @@ import { toDisplay, unitLabel } from "../../domain/units";
 import { withoutTest } from "../../domain/water";
 import { Field, IconButton, LineChart, Select } from "../../ui";
 import { applyWithUndo } from "../stock/shared/undo";
-import { formatMeasure } from "./logic/water";
+import { formatMeasure, testText } from "./logic/water";
 import { fmtDay } from "./shared/dates";
 import { TestDialog } from "./TestDialog";
 
@@ -74,17 +74,7 @@ export function TestHistory({ design, prefs }: { design: TankDesign; prefs: Pref
             <div className="min-w-0">
               <span className="font-medium">{fmtDay(test.at)}</span>
               <span className="ml-3 text-silt max-sm:ml-0 max-sm:block">
-                {MEASURES.flatMap((m) => {
-                  const value = test[m];
-                  if (value === undefined) return [];
-                  const text = formatMeasure(m, value, prefs);
-                  // These carry no name of their own, while "pH 7" and "4 dKH" do.
-                  return [
-                    m === "ammonia" || m === "nitrite" || m === "nitrate"
-                      ? `${copy.measures[m].toLowerCase()} ${text}`
-                      : text,
-                  ];
-                }).join(", ")}
+                {testText(test, prefs)}
               </span>
               {test.note && <p className="mt-0.5 max-w-[60ch]">{test.note}</p>}
             </div>

@@ -2,7 +2,7 @@
 export const shareCopy = {
   title: "Share this tank",
   intro:
-    "Anyone with the link or code can open a copy. They can’t change your tank or see your water test history.",
+    "Anyone with the link or code can open a copy. They can’t change your tank or see your water tests and diary.",
   shorten: "Make a short link",
   storage:
     "This saves a public copy of the plan, including the tank name and any costs, on Waterline’s server. The link won’t expire.",

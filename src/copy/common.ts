@@ -74,7 +74,7 @@ export const common = {
     copyOf: (name: string) => `Copy of ${name}`,
     removeTitle: (name: string) => `Delete ${name}?`,
     removeBody:
-      "Deleting this tank also removes its plan, water tests and decorations from this browser. You cannot undo this.",
+      "Deleting this tank also removes its plan, water tests, diary and decorations from this browser. You cannot undo this.",
     removeConfirm: "Delete tank",
     removeCancel: "Keep tank",
     renamed: (name: string) => `Renamed to ${name}`,

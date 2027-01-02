@@ -88,8 +88,11 @@ function setThread(tankId: string, change: (entries: readonly Entry[]) => readon
   }));
 }
 
-/** Plants in the 3D view take up no water, so the figures stay the same without them and the storage smaller. */
-const snapshot = (design: TankDesign): TankDesign => ({
+/**
+ * Plants in the 3D view take up no water, so the figures stay the same without them and the storage smaller. No answer
+ * reads the diary, and a note that was deleted must not live on here.
+ */
+const snapshot = ({ diary: _private, ...design }: TankDesign): TankDesign => ({
   ...design,
   tests: design.tests.slice(-5),
   scene: { ...design.scene, items: design.scene.items.filter((item) => item.kind !== "plant") },

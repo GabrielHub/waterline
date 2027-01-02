@@ -17,7 +17,7 @@ export { Cutaway } from "./Cutaway";
 export type { CutawayProps, DrawnTank } from "./Cutaway";
 export { Dialog } from "./Dialog";
 export { EmptyState } from "./EmptyState";
-export { Field, Select, TextInput } from "./Field";
+export { Field, Select, TextArea, TextInput } from "./Field";
 export type { FieldControlProps, SelectOption } from "./Field";
 export { FilterSentence } from "./FilterSentence";
 export type { FilterPart } from "./FilterSentence";

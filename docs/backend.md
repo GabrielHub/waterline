@@ -24,7 +24,7 @@ For schema changes edit `db/schema.ts`, run `pnpm run db:generate`, inspect and 
 
 ## What goes to the server
 
-Full links and codes contain the plan and can be decoded locally. **Make a short link** sends the encoded plan to the Worker. This includes the tank name and any costs in the plan. Water test history and completed tasks stay out of the code. D1 keeps a public snapshot indefinitely. Anyone with the code can open a copy. Editing the original tank leaves the snapshot unchanged.
+Full links and codes contain the plan and can be decoded locally. **Make a short link** sends the encoded plan to the Worker. This includes the tank name and any costs in the plan. Water test history, completed tasks and the diary stay out of the code. D1 keeps a public snapshot indefinitely. Anyone with the code can open a copy. Editing the original tank leaves the snapshot unchanged.
 
 | Request                                         | Result                                                                                      |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------- |

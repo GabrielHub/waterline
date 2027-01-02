@@ -62,12 +62,29 @@ export function Field({
   );
 }
 
+const FIELD_LOOK =
+  "w-full min-w-0 border border-rim bg-glass px-5 text-base text-ink outline-offset-0 transition-colors duration-160 not-disabled:hover:border-ink aria-invalid:border-2 aria-invalid:border-cardinal disabled:opacity-45";
+
 /** Shared look of everything you can type into. */
-export const inputClass =
-  "h-12 w-full min-w-0 rounded-full border border-rim bg-glass px-5 text-base text-ink outline-offset-0 transition-colors duration-160 not-disabled:hover:border-ink aria-invalid:border-2 aria-invalid:border-cardinal disabled:opacity-45";
+export const inputClass = `h-12 rounded-full ${FIELD_LOOK}`;
 
 export function TextInput({ className, type = "text", ...rest }: ComponentProps<"input">) {
   return <input type={type} className={clsx(inputClass, className)} {...rest} />;
+}
+
+/** For more than a line of text. It grows with what is written, up to a point. */
+export function TextArea({ className, rows = 3, ...rest }: ComponentProps<"textarea">) {
+  return (
+    <textarea
+      rows={rows}
+      className={clsx(
+        "field-sizing-content max-h-72 min-h-28 resize-none rounded-lg py-3 leading-6",
+        FIELD_LOOK,
+        className,
+      )}
+      {...rest}
+    />
+  );
 }
 
 export interface SelectOption<T extends string> {

@@ -13,7 +13,7 @@ export const method = {
   /** Only where the optional backend is switched on. docs/backend.md says the same, and the code is in src/advisor/remote.ts. */
   sent: [
     "When you ask a question, Waterline’s server passes it to Claude, an AI model by Anthropic. Answers written by Claude are marked. Claude also receives up to four earlier questions with their answers, the tank’s size, water, equipment, animals and plants, your last five water tests, and the experience and time you entered. Anthropic may keep this for 30 days.",
-    "The server receives the rest of the tank’s plan as well, including its name, for the calculations Claude asks for. It stores no questions or answers. Notes on water tests, finished jobs, the dates you added animals and your other tanks are never sent.",
+    "The server receives the rest of the tank’s plan as well, including its name, for the calculations Claude asks for. It stores no questions or answers. Your diary, notes on water tests, finished jobs, the dates you added animals and your other tanks are never sent.",
   ],
 
   sampleName: "the sample tank",

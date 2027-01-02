@@ -9,9 +9,10 @@ export type SectionId =
   | "ground"
   | "plants"
   | "costs"
-  | "jobs";
+  | "jobs"
+  | "diary";
 /** Where something can be changed: a part of the plan, the page with the animals, or the 3D tank with its rocks. */
-export type Place = Exclude<SectionId, "forecast"> | "animals" | "pieces";
+export type Place = Exclude<SectionId, "forecast" | "diary"> | "animals" | "pieces";
 
 const PAGES: Readonly<Partial<Record<Place, string>>> = {
   animals: "/stock",

@@ -97,6 +97,16 @@ describe("share codes", () => {
     expect(r.tasksDone).toEqual({});
   });
 
+  it("leaves the diary on the owner's device", () => {
+    const d = defaultDesign();
+    const diary: TankDesign["diary"] = [
+      { id: "n", at: "2026-03-10T12:00:00.000Z", kind: "death", text: "One cardinal tetra died" },
+    ];
+    // The same code to the letter, so nothing tells that there is one.
+    expect(encodeDesign({ ...d, diary })).toBe(encodeDesign(d));
+    expect(open(encodeDesign({ ...d, diary }))).not.toHaveProperty("diary");
+  });
+
   it("keeps the day the tank was started, wherever the reader is", () => {
     for (const zone of ["America/Los_Angeles", "UTC", "Pacific/Auckland"]) {
       vi.stubEnv("TZ", zone);
