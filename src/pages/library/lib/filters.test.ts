@@ -50,7 +50,13 @@ describe("addresses", () => {
 });
 
 describe("animal filters", () => {
-  const tetra = species("tetra", { sizeCm: 4, minTankL: 60 });
+  const tetra = species("tetra", {
+    sizeCm: 4,
+    minTankL: 60,
+    soldAt: "chain",
+    breeding: "easy",
+    breedingMethod: "egg-scatterer",
+  });
   const cichlid = species("cichlid", {
     group: "malawi-cichlid",
     sizeCm: 12,
@@ -62,7 +68,12 @@ describe("animal filters", () => {
     ph: [7.8, 8.6],
     gh: [10, 25],
     flags: ["hard-water"],
+    soldAt: "specialist",
+    breeding: "moderate",
+    breedingMethod: "mouthbrooder",
   });
+  /** Nothing is known about where it is sold or how it breeds. */
+  const stranger = species("stranger", { sizeCm: 50, minTankL: 900, difficulty: "advanced" });
   const matching = (query: string) =>
     [tetra, cichlid].filter((s) => matchesAnimal(s, filters(query), water)).map((s) => s.id);
 
@@ -82,13 +93,23 @@ describe("animal filters", () => {
     ["water=hard", ["cichlid"]],
     ["water=mine", ["tetra"]],
     ["temper=peaceful&level=bottom", []],
+    ["sold=chain", ["tetra"]],
+    ["breeding=easy", ["tetra"]],
+    ["method=mouthbrooder", ["cichlid"]],
+    ["method=mouthbrooder,egg-scatterer", ["tetra", "cichlid"]],
+    ["method=varies", ["tetra", "cichlid"]],
   ])("%s", (query, ids) => {
     expect(matching(query)).toEqual(ids);
   });
 
+  test("an animal without a record of its shops or its breeding is not claimed for either", () => {
+    for (const query of ["sold=chain", "method=egg-scatterer"])
+      expect(matchesAnimal(stranger, filters(query), water)).toBe(false);
+  });
+
   test("clearing removes every filter and keeps the order", () => {
     const all =
-      "q=a&fit=yes&group=tetra&temper=peaceful&care=easy&level=top&activity=calm&size=5&tank=60&water=soft&sort=name";
+      "q=a&fit=yes&group=tetra&temper=peaceful&care=easy&level=top&activity=calm&size=5&tank=60&water=soft&sold=chain&method=annual&breeding=easy&sort=name";
     expect(patched(new URLSearchParams(all), NO_ANIMAL_FILTERS).toString()).toBe("sort=name");
   });
 
@@ -153,6 +174,36 @@ describe("plant filters", () => {
     expect(matching("co2=required")).toEqual(["carpet"]);
     expect(matching("place=foreground")).toEqual(["carpet"]);
     expect(matching("tough=yes")).toEqual(["moss"]);
+  });
+
+  describe("house plants", () => {
+    const pothos = plant("pothos", { light: "low", underwater: "roots-only" });
+    const passes = (query: string) =>
+      matchesPlant(pothos, readPlantFilters(new URLSearchParams(query)));
+
+    test("they are found by name and in the whole list", () => {
+      expect([passes(""), passes("q=pothos"), passes("sort=name")]).toEqual([true, true, true]);
+    });
+    test("whoever asks for a plant to grow under water gets none", () => {
+      for (const query of [
+        "fit=yes",
+        "fit=maybe",
+        "light=low",
+        "care=easy",
+        "tough=yes",
+        "form=stem",
+      ])
+        expect(passes(query)).toBe(false);
+    });
+    test("they have a list of their own, which suits no tank", () => {
+      expect(passes("house=yes")).toBe(true);
+      expect(passes("house=yes&fit=yes")).toBe(false);
+      expect(matching("house=yes")).toEqual([]);
+    });
+    test("they stand behind the plants that are as easy", () => {
+      const hardest = plant("hard", { difficulty: "advanced", light: "high" });
+      expect(sortPlants([pothos, hardest], "easy").map((p) => p.id)).toEqual(["hard", "pothos"]);
+    });
   });
 
   test("order", () => {

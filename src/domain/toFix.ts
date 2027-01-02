@@ -27,9 +27,14 @@ const WATCHABLE: ReadonlySet<string> = new Set([
   "hybrids",
   "mistaken-rival",
   "nipping-slow",
+  // Only the owner can tell whether the others are female.
+  "one-male",
+  "outfed",
   "predation",
   "pushy",
   "snail-risk",
+  // Small fish in a tank that is small for them. One that is too small is a stop.
+  "tank-size",
   "territory",
 ]);
 export const canWatch = (issue: Issue): boolean =>

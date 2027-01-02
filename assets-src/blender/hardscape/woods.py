@@ -243,6 +243,16 @@ def stump():
     k = L.fork(t, .60, (.80, -.25, .55), .075, [.020, .015, .010], broken=True, knots=1); wood("bogwood-stump", L, (.20, .0036, .0075, .00034, .0095, .42), 179, carve=[(-.008, .002, .165, .026, .025, .085), (.012, -.048, .062, .016, .022, .030), (-.040, -.020, .105, .012, .014, .016)])
 
 
+def mopani():
+    """A short, heavy root of mopani: swollen, gnarled limbs worn smooth, blunt ends and a hollow eaten under the arch."""
+    L = Limbs(211); t = L.add([(-.128, .012, -.010), (-.098, .004, .030), (-.042, -.006, .066), (.022, .004, .074), (.084, .000, .044), (.136, -.010, -.004)], [.0240, .0330, .0350, .0320, .0290, .0170], broken=.35, knots=6, wob=.006, twist=7)
+    k = L.fork(t, .48, (.30, .12, .92), .074, [.0270, .0220, .0125], broken=.35, knots=2, along=.35, bend=(.35, 0, .1)); L.fork(k, .50, (-.85, .30, .35), .040, [.0130, .0110, .0070], broken=.3)
+    k = L.fork(t, .30, (-.20, -.90, -.18), .078, [.0260, .0210, .0120], knots=2, along=.30, bend=(-.2, 0, -.35)); L.fork(k, .45, (.85, -.35, -.10), .040, [.0120, .0095, .0060], broken=.3)
+    L.fork(t, .66, (.25, .90, -.20), .074, [.0240, .0190, .0105], knots=1, along=.30, bend=(.1, 0, -.4)); L.fork(t, .80, (.55, -.72, -.05), .060, [.0200, .0160, .0100], broken=.3, knots=1, along=.35, bend=(0, 0, -.35)); L.fork(t, .14, (-.55, .75, .10), .046, [.0190, .0150, .0100], broken=.3, along=.3)
+    rng = np.random.default_rng(5); pits = [(rng.uniform(-.10, .11), rng.uniform(-.035, .030), rng.uniform(.045, .105), *(rng.uniform(.0035, .0085) * np.array([1.7, 1, 1]))) for _ in range(16)]
+    wood("mopani-root", L, (.34, .0026, .0105, .00012, .0042, .20), 211, blend=.85, carve=[(.018, -.012, .018, .050, .034, .030), (-.040, -.040, .070, .020, .012, .011), (.060, -.026, .066, .015, .012, .010), *pits])
+
+
 def bonsai():
     """A trained tree: fused trunk strands, root flare, layered bare branches to tie moss to."""
     L = Limbs(191); path = np.array([(-.022, 0, -.012), (-.026, .002, .040), (.010, .006, .085), (.026, -.002, .130), (.004, -.006, .175), (-.012, .002, .222)]); up = np.linspace(0, 1, 6); m = []
@@ -326,7 +336,7 @@ def bamboo():
     save("bamboo-canes", v, f, at, mesh(d, lo, h, 2))
 
 
-WOODS = {"malaysian-driftwood-a": malaysian_a, "malaysian-driftwood-b": malaysian_b, "spider-wood-a": spider_a, "spider-wood-b": spider_b, "manzanita-branch": manzanita, "cholla-wood": cholla, "bogwood-stump": stump, "bonsai-tree-wood": bonsai, "bamboo-canes": bamboo}
+WOODS = {"malaysian-driftwood-a": malaysian_a, "malaysian-driftwood-b": malaysian_b, "spider-wood-a": spider_a, "spider-wood-b": spider_b, "manzanita-branch": manzanita, "cholla-wood": cholla, "bogwood-stump": stump, "mopani-root": mopani, "bonsai-tree-wood": bonsai, "bamboo-canes": bamboo}
 
 if __name__ == "__main__":
     for i in sys.argv[1:] or WOODS: print(i, flush=True); WOODS[i]()

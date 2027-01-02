@@ -18,7 +18,16 @@ const cap = (text: string): string => text.charAt(0).toUpperCase() + text.slice(
 const lessFood = (percent: number): string =>
   percent >= 50 ? "stop feeding for a day or two" : "feed less";
 
+/** For animals that are in the tank already. */
+const MOVE_OUT =
+  "Move them to a larger tank, or ask a shop or a local club to take them. Never release them.";
+
+/** In place of "choose others" for a mix that lives together already. */
+const SEPARATE =
+  "Separate them. Move one kind to another tank, or ask a shop or a local club to take it. Never release animals.";
+
 export const compatibilityCopy = {
+  separate: SEPARATE,
   speciesOnly: (p: { loners: string; others: string; hunts: boolean }): IssueText => ({
     title: `${cap(p.loners)} need a tank of their own`,
     detail: `Your tank also has ${p.others}. ${cap(p.loners)} ${p.hunts ? "attack or eat most tank mates" : "do poorly with company and lose out at feeding time"}.`,
@@ -80,12 +89,16 @@ export const compatibilityCopy = {
     ranges: string;
     keep: string | null;
     evenSplit: boolean;
+    /** They are in the tank already. */
+    living: boolean;
   }): IssueText => ({
     title: `${cap(p.odd)} need ${p.topic} from ${p.rest}`,
     detail: `${p.ranges} No single setting suits both groups.`,
     fix: p.evenSplit
-      ? `Choose one group.`
-      : `Leave out ${p.odd}${p.keep ? `. Everything else is comfortable at ${p.keep}` : ""}.`,
+      ? p.living
+        ? SEPARATE
+        : `Choose one group.`
+      : `${p.living ? `Move ${p.odd} to another tank, or ask a shop or a local club to take them. Never release them` : `Leave out ${p.odd}`}${p.keep ? `. Everything else is comfortable at ${p.keep}` : ""}.`,
   }),
   overlapRange: (p: { animals: string; range: string }): string =>
     `${cap(p.animals)} need ${p.range}.`,
@@ -159,14 +172,22 @@ export const compatibilityCopy = {
     needs: string;
     have: string;
     haveLength: string;
-    /** Only a little short, so that the animals can live there. */
-    nearly: boolean;
+    /** "note" is so little short that the animals can live there. "warn" takes care, and "stop" is too small. */
+    short: "stop" | "warn" | "note";
+    /** More than one species is short of room. */
+    several: boolean;
+    /** They are in the tank already. */
+    living: boolean;
   }): IssueText => ({
-    title: `Your tank is ${p.nearly ? "a little" : "too"} small for ${p.animals}`,
+    title: `Your tank is ${{ stop: "too small", warn: "small", note: "a little small" }[p.short]} for ${p.animals}`,
     detail: `${p.needs} Yours is ${tankOf(p.have)}, ${p.haveLength} long.`,
-    fix: p.nearly
-      ? `It can work. Leave open space to swim and keep fewer other animals.`
-      : `Choose a larger tank or smaller species.`,
+    fix: {
+      stop: p.living
+        ? `${MOVE_OUT} Until then, test often and change water before waste builds up.`
+        : `Choose a larger tank or smaller species.`,
+      warn: `It can work with care. Keep ${p.several ? "only one of these groups" : "one small group"} and few other animals. Less water fouls sooner, so do not skip a water change.`,
+      note: `It can work. Leave open space to swim and keep fewer other animals.`,
+    }[p.short],
   }),
   tankNeed: (p: { animals: string; volume: string; length: string }): string =>
     `${cap(p.animals)} need a tank of at least ${p.volume} that is at least ${p.length} long.`,
@@ -179,6 +200,8 @@ export const compatibilityCopy = {
     noRoom: "tank" | "species" | "groups";
     /** The last tests show ammonia or nitrite. */
     unsafe: boolean;
+    /** They are in the tank already. */
+    living: boolean;
   }): IssueText => ({
     title: `${cap(p.animals)} need larger groups`,
     detail: `${p.rows} In small groups they may hide, become stressed or ${p.nippers ? "turn on their tank mates" : "pick on each other"}.`,
@@ -187,16 +210,26 @@ export const compatibilityCopy = {
         ? `Wait until ammonia and nitrite both read 0 ppm. Then add ${p.additions}.`
         : `Add ${p.additions}.`
       : {
-          tank: `This tank is too small for a group. Choose a larger tank or smaller species.`,
+          tank: p.living
+            ? `This tank is too small for a group. ${MOVE_OUT}`
+            : `This tank is too small for a group. Choose a larger tank or smaller species.`,
           species: `There is no room for a full group. Remove another species first.`,
           groups: `There is no room for full groups. Keep fewer species in larger groups.`,
         }[p.noRoom],
   }),
   groupRow: (p: { have: string; min: number }): string => `You have ${p.have} (minimum ${p.min}).`,
-  bioload: (p: { percent: string; biggest: string; severe: boolean }): IssueText => ({
+  bioload: (p: {
+    percent: string;
+    biggest: string;
+    severe: boolean;
+    /** They are in the tank already. "tested": the last test was bad, and another issue says what to do about it. */
+    living: "here" | "tested" | null;
+  }): IssueText => ({
     title: `Your tank is ${p.severe ? "severely overstocked" : "overstocked"} (estimated stocking level ${p.percent})`,
     detail: `Your tank can’t support all these animals at adult size. ${cap(p.biggest)} account for the largest share.`,
-    fix: `Keep fewer animals or choose smaller species. A stronger filter and more plants help a little.`,
+    fix: p.living
+      ? `${p.living === "here" ? "Change some of the water today. " : ""}Add no more animals, and find a new home for some of them. Ask a shop or a local club. Never release them.`
+      : `Keep fewer animals or choose smaller species. A stronger filter and more plants help a little.`,
   }),
   bioloadFull: (p: { percent: string }): IssueText => ({
     title: `Your tank is full (estimated stocking level ${p.percent})`,
@@ -286,6 +319,12 @@ export const compatibilityCopy = {
     detail: `That makes ${p.have} in one tank. They defend their territory against their own kind. In a tank, the animal that loses cannot escape.`,
     fix: p.pairs ? `Keep one fish or an established pair.` : `Keep only one.`,
   }),
+  /** The same for fish of which one male can live with females. It stands for the rule about males as well. */
+  oneMale: (p: { have: string; animals: string; extra: number }): IssueText => ({
+    title: `Only one of your ${p.animals} should be male`,
+    detail: `You have ${p.have}. Two males fight, and in a tank the one that loses cannot escape.`,
+    fix: `Make sure that the other ${p.extra === 1 ? "one is" : `${p.extra} are`} female. If you cannot tell, keep only one fish.`,
+  }),
   /** Four or more angelfish in a tank that is large enough for them. */
   sharedChase: (p: { have: string; animals: string }): IssueText => ({
     title: `${cap(p.animals)} may chase each other`,
@@ -328,6 +367,11 @@ export const compatibilityCopy = {
     title: `${cap(p.bullies)} may chase ${p.victims}`,
     detail: `${cap(p.bullies)} defend a territory, hardest of all when they breed. ${cap(p.victims)} cannot easily stay out of reach.`,
     fix: `Add hiding places. Check that each animal gets food.`,
+  }),
+  outfed: (p: { quick: string; slow: string }): IssueText => ({
+    title: `${cap(p.quick)} may leave too little food for ${p.slow}`,
+    detail: `${cap(p.slow)} eat slowly. ${cap(p.quick)} are fast and get to the food first.`,
+    fix: `Feed at both ends of your tank and watch that ${p.slow} eat. Separate them if they grow thin.`,
   }),
   flowMix: (p: { still: string; strong: string }): IssueText => ({
     title: `${cap(p.still)} need a gentler current than ${p.strong}`,
@@ -601,7 +645,7 @@ export const waterNowCopy = {
 export const mixCopy = {
   fits: "This mix fits.",
   doNotBuy: "Do not buy animals yet. Your filter needs 4 to 8 weeks first.",
-  addNoMore: "Add no more animals yet. Your filter needs 4 to 8 weeks first.",
+  addNoMore: "Add no more animals yet. Your filter is still adjusting to the ones you have.",
   /** Before the details of a caution that no longer counts. */
   watching: "You are watching this.",
   /** A button that leads to the list. */
@@ -622,10 +666,13 @@ export const answerCopy = {
   overfull: (animals: string, percent: number) =>
     `With ${animals}, your tank would be overstocked at ${percent}%.`,
   mostFit: (n: number) => `There is room for ${n}.`,
+  /** A tank that is small for an animal has room for one group of it, whatever the stocking level says. */
+  noMoreThan: (n: number) => `Keep no more than ${n}.`,
   notYet: "Not yet.",
   kept: "In your tank.",
   keptAdd: (n: number) => `In your tank. Add ${n} more.`,
   keepOne: "In your tank. Keep only one.",
+  keepOneMale: "In your tank. Keep only one male.",
   /** What to wait for or do before any animal joins. */
   first: {
     toxic: "Your last test showed ammonia or nitrite.",

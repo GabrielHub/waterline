@@ -97,9 +97,10 @@ export const names = {
   sizes: {
     plain: (n: string) => `${n} gallons`,
     long: (n: string) => `${n}-gallon long`,
+    high: (n: string) => `${n}-gallon high`,
     breeder: (n: string) => `${n}-gallon breeder`,
     /** Inside a sentence: "in a 20-gallon long tank". */
-    inTank: (n: string, kind: "plain" | "long" | "breeder") =>
+    inTank: (n: string, kind: "plain" | "long" | "high" | "breeder") =>
       `a ${n}-gallon ${kind === "plain" ? "" : `${kind} `}tank`,
   },
   /** "15.4 gal of water", as opposed to the size of the tank. */

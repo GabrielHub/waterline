@@ -1,0 +1,177 @@
+{
+ "file": "products-filters",
+ "ids": [
+  "tetra-whisper-iq-30",
+  "tetra-whisper-iq-45",
+  "tetra-whisper-iq-60",
+  "tetra-whisper-10i",
+  "tetra-whisper-20i",
+  "fluval-107",
+  "fluval-207",
+  "fluval-307",
+  "fluval-407",
+  "fluval-fx2",
+  "fluval-fx4",
+  "fluval-fx6"
+ ],
+ "hashes": {
+  "tetra-whisper-iq-30": "329ecd5fa481",
+  "tetra-whisper-iq-45": "439bb4616292",
+  "tetra-whisper-iq-60": "3bb896e11f59",
+  "tetra-whisper-10i": "47209b17cf64",
+  "tetra-whisper-20i": "81b71b41e812",
+  "fluval-107": "65f9652bf551",
+  "fluval-207": "8a85b1a977f9",
+  "fluval-307": "cdb0f6355cfc",
+  "fluval-407": "9127b5496bae",
+  "fluval-fx2": "ce41e7ced3ac",
+  "fluval-fx4": "e57f5de32cac",
+  "fluval-fx6": "cf55381b68b2"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "tetra-whisper-iq-30",
+  "tetra-whisper-iq-45",
+  "tetra-whisper-iq-60",
+  "tetra-whisper-10i",
+  "tetra-whisper-20i",
+  "fluval-107",
+  "fluval-207",
+  "fluval-307",
+  "fluval-407",
+  "fluval-fx2",
+  "fluval-fx4",
+  "fluval-fx6"
+ ],
+ "corrections": [
+  {
+   "id": "tetra-whisper-iq-30",
+   "path": "watchOut",
+   "current": "\"The plastic grid behind the bag is meant to keep bacteria when the bag goes. Do not scrub it on the same day.\"",
+   "proposed": "\"The plastic grid keeps beneficial bacteria when the bag goes. Leave it in place and rinse it gently in dechlorinated water only if clogged.\"",
+   "reason": "Tetra says the Bio-Grid is permanent and should not be disturbed unless clogged. Scrubbing it on another day can still remove beneficial bacteria.",
+   "sourceUrl": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/filters/whisper-iq-power-filters.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-whisper-iq-60",
+   "path": "summary",
+   "current": "\"The largest Whisper IQ, a wide hang-on filter that runs under water and primes itself.\"",
+   "proposed": "\"The largest Whisper IQ, a wide hang-on filter with a submerged motor that primes itself.\"",
+   "reason": "Only the motor assembly operates underwater. The filter body hangs on the aquarium rim.",
+   "sourceUrl": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-iq-power-aquarium-filter-for-fish-tank-filtration-5282236.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tetra-whisper-iq-60",
+   "path": "watchOut",
+   "current": "\"It is about 33 cm wide, so check the cut-out in your lid. The bags hold most of the bacteria, so rinse them in old tank water rather than changing them each month.\"",
+   "proposed": "\"It is about 33 cm wide, so check the cut-out in your lid. Replace the bags monthly. Keep the Bio-Grids and rinse them gently in dechlorinated water only if clogged.\"",
+   "reason": "Tetra identifies the permanent Bio-Grids as biological filtration and directs monthly cartridge replacement. The claim that the bags hold most of the bacteria is unsupported.",
+   "sourceUrl": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/filters/whisper-iq-power-filters.pdf#page=1",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tetra-whisper-10i",
+   "path": "makerTankL",
+   "current": "[1,38]",
+   "proposed": "[19,38]",
+   "reason": "The manufacturer's 5-10 gallon model covers approximately 19 to 38 L. The current lower bound suggests suitability for an extremely small tank.",
+   "sourceUrl": "https://www.walmart.com/ip/20770127",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tetra-whisper-10i",
+   "path": "watchOut",
+   "current": "\"It takes up room inside a tank that has little to spare. Shops quote a slightly higher flow than Tetra does; the lower one is used here.\"",
+   "proposed": "\"It takes up room inside a small tank. Avoid sand because it can clog the filter. Some shops quote a higher flow than Tetra does.\"",
+   "reason": "Tetra specifically warns against sand because it can clog this internal filter and interrupt filtration.",
+   "sourceUrl": "https://m.media-amazon.com/images/I/A1mamTjqHJL.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-whisper-20i",
+   "path": "watchOut",
+   "current": "\"Sizes on shop pages run from 38 to 114 L; at this flow it suits the lower half. Lift it out slowly, because the dirt falls off the bag.\"",
+   "proposed": "\"At this flow it suits the lower half of the 38 to 114 L range. Avoid sand because it can clog the filter. Unplug it before lifting it out slowly.\"",
+   "reason": "Tetra warns against sand and requires disconnection before servicing or removing the internal filter.",
+   "sourceUrl": "https://m.media-amazon.com/images/I/A1mamTjqHJL.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-107",
+   "path": "watchOut",
+   "current": "\"With media inside, Fluval measures about 360 L per hour, not 550. Grease the seal when you clean it, because a dry ring is the usual cause of a drip.\"",
+   "proposed": "\"Fluval rates filter circulation at about 360 L per hour. Clean the seal and use only silicone lubricant. Petroleum jelly and vegetable oil can damage it and cause leaks.\"",
+   "reason": "Fluval explicitly warns that petroleum jelly and vegetable oil can degrade seals. Unqualified advice to grease the seal risks using an incompatible lubricant.",
+   "sourceUrl": "https://fluvalaquatics.com/us/faqs/07-series",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-fx2",
+   "path": "summary",
+   "current": "\"The smallest of Fluval's big round canisters. It fills and starts itself, and stops twice a day to let trapped air out.\"",
+   "proposed": "\"The smallest of Fluval's big round canisters. Add at least 5 L of water before starting it. It primes itself and stops twice a day to release trapped air.\"",
+   "reason": "Automatic priming requires an initial water fill. Fluval specifies at least 5 L before startup and prohibits running the pump dry.",
+   "sourceUrl": "https://fluvalaquatics.com/us/faqs/fx-series",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-fx4",
+   "path": "watchOut",
+   "current": "\"Through the filter Fluval gives about 1700 L per hour, not 2650. It needs a floor space 40 cm square, and it weighs a lot when full.\"",
+   "proposed": "\"Filter circulation is about 1700 L per hour. Allow 40 cm square and support its full weight. Close the drain valve and add at least 6 L of water before startup.\"",
+   "reason": "Fluval requires an initial water fill and a closed utility valve. Starting dry can damage the pump, and an open drain valve causes an immediate spill.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2018/12/A213_FX2_Manual_5_lang_WEB.pdf#page=9",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-fx6",
+   "path": "aliases.4",
+   "current": "\"fluval fx5\"",
+   "proposed": "\"fluval fx6 canister filter\"",
+   "reason": "The FX5 and FX6 are distinct models. Fluval identifies them separately as A218 and A219.",
+   "sourceUrl": "https://fluvalaquatics.com/es/en/producto/kit-de-drenaje-de-la-bomba-para-filtros-fx4-fx5-fx6/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-fx6",
+   "path": "watchOut",
+   "current": "\"Through the filter Fluval gives about 2130 L per hour, not 3500. The jet is fierce in a tank under 300 L. Check that the stand leaves room above it to lift the baskets out.\"",
+   "proposed": "\"Filter circulation is about 2130 L per hour. The jet is strong below 300 L. Allow room above the baskets. Close the drain valve and add at least 8 L of water before startup.\"",
+   "reason": "Fluval requires at least 8 L of water before startup and warns that an open utility valve causes an immediate spill.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2018/12/A213_FX2_Manual_5_lang_WEB.pdf#page=9",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fluval-107",
+   "note": "Fluval confirms 360 L/h circulation but does not explicitly specify the media load used during testing."
+  },
+  {
+   "id": "fluval-207",
+   "note": "Fluval confirms 460 L/h circulation but does not explicitly specify the media load used during testing."
+  },
+  {
+   "id": "fluval-307",
+   "note": "Fluval confirms 780 L/h circulation but does not explicitly specify the media load used during testing."
+  },
+  {
+   "id": "fluval-407",
+   "note": "Fluval confirms 930 L/h circulation but does not explicitly specify the media load used during testing."
+  }
+ ]
+}

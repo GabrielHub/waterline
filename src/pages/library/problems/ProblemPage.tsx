@@ -14,6 +14,7 @@ import { DetailFrame } from "../parts/DetailFrame";
 import { DetailFoot } from "../parts/Foot";
 import { Checked } from "../parts/InYourTank";
 import { READING } from "../parts/Prose";
+import { MedicinesFor } from "../parts/SoldAs";
 import { Chapter } from "../parts/Section";
 import { Urgency } from "../parts/Urgency";
 
@@ -126,6 +127,7 @@ export function ProblemPage({ kb, problem: p }: { kb: Kb; problem: Problem }) {
             <TextLink to={askUrl(copy.question(p.name))}>{copy.ask}</TextLink>
           </p>
         </Chapter>
+        <MedicinesFor problemId={p.id} />
         {p.cautions.length > 0 && (
           <Chapter title={copy.cautions}>
             <ul className={`${READING} list-disc space-y-3 pl-5 marker:text-silt`}>

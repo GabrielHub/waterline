@@ -3,10 +3,10 @@ import type { KbFacts } from "../data/kb";
 import type { Species } from "../data/schema";
 import { judgeAdditions, mostThatFit } from "./additions";
 import type { Verdict } from "./additions";
-import { pairIssues, ruleOf } from "./compatibility";
+import { keepsHarem, pairIssues, ruleOf } from "./compatibility";
 import { countName, pluralName, sentence } from "./names";
 import { readiness } from "./readings";
-import { stocking } from "./stocking";
+import { mostKept, stocking } from "./stocking";
 import { toFix } from "./toFix";
 import type { Issue, Preferences, Severity, TankDesign } from "./types";
 import { METRIC } from "./units";
@@ -74,7 +74,9 @@ function aboutKept(
     .items.filter((i) => i.speciesIds.includes(species.id))
     .sort(lastingFirst);
   const headline = livesAlone(species, design)
-    ? say.keepOne
+    ? keepsHarem(species)
+      ? say.keepOneMale
+      : say.keepOne
     : missing > 0
       ? say.keptAdd(missing)
       : say.kept;
@@ -148,7 +150,10 @@ export function answerFor(
   }
 
   const group = add > asked ? say.group(animals, species.minGroup) : null;
-  const caution = found ? `${found.title}.` : null;
+  const most = mostKept(design, species);
+  const caution = found
+    ? join(`${found.title}.`, kept + add > most ? say.noMoreThan(most) : null)
+    : null;
   const forNow = waiting(design, kb, false, now);
   if (water && !found)
     return {

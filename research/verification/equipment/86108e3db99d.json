@@ -1,0 +1,60 @@
+{
+ "file": "equipment",
+ "ids": [
+  "tank-kit-nano",
+  "tank-kit-38",
+  "tank-kit-76",
+  "tank-kit-110",
+  "tank-kit-208"
+ ],
+ "hashes": {
+  "tank-kit-nano": "6fa93020c344",
+  "tank-kit-38": "94a4f5f714d0",
+  "tank-kit-76": "76ca99b5d03b",
+  "tank-kit-110": "95f52a3f4ace",
+  "tank-kit-208": "da72725bf32b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "tank-kit-nano",
+  "tank-kit-38",
+  "tank-kit-76",
+  "tank-kit-110",
+  "tank-kit-208"
+ ],
+ "corrections": [
+  {
+   "id": "tank-kit-208",
+   "path": "sizing",
+   "current": "\"Plan a second filter or sponge filter if you stock heavily. Check that the heater gives about 0.7 to 0.8 W per litre for your room.\"",
+   "proposed": "\"Plan a second filter or sponge filter if you stock heavily. Allow about 150 W for a 5 °C rise above room temperature or 200 W for an 8 °C rise.\"",
+   "reason": "The stated range gives only 146 to 166 W. Aqueon recommends 200 W for this tank when the water must be about 8 °C warmer than the room. An undersized heater can leave tropical fish too cold.",
+   "sourceUrl": "https://www.aqueon.com/ultimate-fishkeeping-guide",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "tank-kit-nano",
+   "note": "Model-specific spare parts are documented, but a consistent price premium could not be established."
+  },
+  {
+   "id": "tank-kit-38",
+   "note": "The wattage range is plausible for heated kits. Complete electrical ratings for the supplied lights and filters were unavailable."
+  },
+  {
+   "id": "tank-kit-76",
+   "note": "The 50 to 100 W heater range is supported. Exact combined power ratings could not be confirmed."
+  },
+  {
+   "id": "tank-kit-110",
+   "note": "The supplied heaters range from 100 to 200 W. Exact combined power ratings could not be confirmed."
+  },
+  {
+   "id": "tank-kit-208",
+   "note": "The 283 kg filled weight is confirmed. Exact combined power ratings and how often supplied filters are undersized could not be established."
+  }
+ ]
+}

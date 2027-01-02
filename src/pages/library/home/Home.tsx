@@ -68,7 +68,9 @@ export function Home({ kb }: { kb: Kb }) {
       after={!query && <Bed kb={kb} />}
     >
       {query ? (
-        <KbGate needs={KB_PARTS}>{() => <SearchResults query={query} found={found} />}</KbGate>
+        <KbGate needs={KB_PARTS}>
+          {(whole) => <SearchResults kb={whole} query={query} found={found} />}
+        </KbGate>
       ) : (
         <Water kb={kb} />
       )}

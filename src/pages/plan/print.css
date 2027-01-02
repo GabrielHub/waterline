@@ -43,5 +43,45 @@
       height: 6mm;
       break-inside: avoid;
     }
+    h3 {
+      margin-top: 5mm;
+      font-size: 11pt;
+      color: black;
+      break-after: avoid;
+    }
+    small {
+      display: block;
+      font-size: 8.5pt;
+    }
+  }
+
+  .plan-sheet-watched {
+    margin-top: 4mm;
+  }
+  /* In the whole plan the list starts on a page of its own, to take out for the shop. */
+  .plan-sheet[data-paper="plan"] .plan-sheet-list {
+    break-before: page;
+  }
+  .plan-sheet-list {
+    td:first-child {
+      width: 8mm;
+    }
+    td:last-child {
+      width: 32mm;
+      padding-right: 0;
+      text-align: right;
+      white-space: nowrap;
+    }
+  }
+  /* A sum alone at the top of a page says nothing. */
+  .plan-sheet-total {
+    break-before: avoid;
+  }
+  .plan-sheet-box {
+    display: block;
+    width: 4.2mm;
+    height: 4.2mm;
+    border: 0.5pt solid black;
+    border-radius: 0.8mm;
   }
 }

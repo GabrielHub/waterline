@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
+import { SCHEDULE_COPY } from "../copy/schedule";
 import { filterStage, stageText } from "./stage";
 import { tankInSentence, tankSizeName, waterHeld, waterShare } from "./tankSize";
 import { fixtureTank } from "./testing";
@@ -20,6 +21,11 @@ describe("the size of a tank and of its water", () => {
     expect(tankInSentence(long.tank, US)).toBe("a 20-gallon long tank");
     const odd = fixtureTank({ tank: inches(33, 14, 24) });
     expect(tankSizeName(odd.tank, US)).toBe("48 gal");
+    // Two tanks of the same length, one of them higher, are sold under two names.
+    expect(tankSizeName(fixtureTank({ tank: inches(24, 12, 16) }).tank, US)).toBe("20-gallon high");
+    expect(tankSizeName(fixtureTank({ tank: inches(24, 12, 12) }).tank, US)).toBe("15 gallons");
+    expect(tankSizeName(fixtureTank({ tank: inches(36, 18, 24) }).tank, US)).toBe("65 gallons");
+    expect(tankSizeName(fixtureTank({ tank: inches(48, 18, 24) }).tank, US)).toBe("90 gallons");
     expect(tankSizeName(long.tank, METRIC)).toBe("71 L");
   });
 
@@ -37,9 +43,33 @@ describe("the stage of the filter", () => {
   const now = new Date("2026-06-20T12:00:00Z");
   it("claims nothing about a running tank without a date", () => {
     expect(filterStage({ status: "running", startedAt: null }, now)).toBe("unknown");
-    expect(stageText({ status: "running", startedAt: null }, now)).not.toMatch(/mature|ready/i);
+    const bare = { livestock: [], tasksDone: {} };
+    expect(stageText({ ...bare, status: "running", startedAt: null }, now)).not.toMatch(
+      /mature|ready/i,
+    );
     expect(filterStage({ status: "running", startedAt: "2026-06-10" }, now)).toBe("young");
     expect(filterStage({ status: "running", startedAt: "2026-01-10" }, now)).toBe("mature");
     expect(filterStage({ status: "cycling", startedAt: null }, now)).toBe("growing");
+  });
+
+  it("says when to choose Running once the first animals are in", () => {
+    const cycling = {
+      status: "cycling",
+      startedAt: "2026-05-01",
+      livestock: [{ speciesId: "neon-tetra", count: 8 }],
+      tasksDone: {},
+    } as const;
+    const said = SCHEDULE_COPY.stage;
+    expect(stageText({ ...cycling, livestock: [...cycling.livestock] }, now)).toBe(said.growing);
+    expect(
+      stageText(
+        {
+          ...cycling,
+          livestock: [...cycling.livestock],
+          tasksDone: { "setup-animals-1": "2026-06-10" },
+        },
+        now,
+      ),
+    ).toBe(said.settling);
   });
 });

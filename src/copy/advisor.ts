@@ -1,4 +1,4 @@
-import { FILTER_READY, howOften } from "./chemistry";
+import { FILTER_READY, FILTER_READY_WITH_ANIMALS, howOften } from "./chemistry";
 
 /**
  * Everything the built-in advisor says. Amounts arrive already formatted in the reader's units, and names of
@@ -23,6 +23,8 @@ type Toxin = keyof typeof toxins;
 const bothToxins = (list: readonly Toxin[]): boolean => list.length > 1;
 const toxinNames = (list: readonly Toxin[]): string => list.map((t) => toxins[t]).join(" and ");
 
+/** The same once animals live in a tank that is still starting up. */
+const filterProofLive = `${FILTER_READY_WITH_ANIMALS} Never add ammonia with animals in the tank.`;
 const filterProof = `${FILTER_READY} Never add ammonia with animals in the tank.`;
 
 const actions = {
@@ -47,6 +49,8 @@ const actions = {
   openPlants: "Browse the Library",
   setUp: "Set up your tank",
   openPlan: "Open Plan",
+  openList: "Open the shopping list",
+  openJobs: "Open the jobs",
   openStock: "Open Stock",
   openTools: "Open Tools",
 };
@@ -96,6 +100,8 @@ const ask = {
   speedCycle: "Can I speed up the cycle?",
   acclimate: "How do I introduce new fish?",
   quarantine: "Do I need a quarantine tank?",
+  enough: (product: string) => `Is the ${product} enough for my tank?`,
+  productIs: (product: string) => `What is ${product}?`,
 };
 
 const facts = {
@@ -157,6 +163,7 @@ const animals = {
   more: (count: number, name: string) => `${count} more ${name}`,
   makes: (total: number) => `That makes ${total} in all.`,
   yesWait: (problem: string) => `Not yet. ${problem}`,
+  possibleCare: (problem: string) => `Take care. ${problem}.`,
   possible: (problem: string) => `Possible, but ${problem}.`,
   betterNot: (problem: string) => `Better not. ${problem}.`,
   /** For snails that live on algae, which runs out long before the room does. */
@@ -173,10 +180,10 @@ const animals = {
     `No. ${what} would be too many. ${later ? "Once your water is safe, you" : "You"} could add ${more ? "at least" : "up to"} ${most}.`,
   noRoom: (what: string) => `There is not enough room for ${what}`,
   already: (what: string) => `You already have ${what}.`,
+  planned: (what: string) => `Yes. Your plan already has ${what}.`,
   alreadyDetail: (total: number) => `That’s at least the ${total} you asked about.`,
 
   cycling: "The filter is still building up the bacteria that break down waste",
-  cyclingDetail: filterProof,
   cyclingThen: (what: string) => `Then you could add ${what}.`,
   toxins: (reading: string) => `Your last test showed ${reading}`,
   toxinsDetail: "Wait until ammonia and nitrite have both read zero for a week.",
@@ -189,6 +196,7 @@ const animals = {
 
   water: (values: string, many: boolean) => `Your water (${values}) suits ${many ? "them" : "it"}.`,
   waterValues: (temp: string, ph: string, gh: string) => `${temp}, ${ph} and ${gh}`,
+  neighboursEach: "They should get along with each other.",
   neighbours: "They should get along with your other animals.",
   split: (weeks: number) =>
     `Add them in two groups ${weeks} weeks apart, so the filter can catch up.`,
@@ -260,6 +268,7 @@ const suggest = {
   haveDetail: "I found no other match for your tank as it is.",
   headline: (names: string) => `Consider ${names}.`,
   headlineOne: (name: string) => `I’d suggest ${name}.`,
+  apart: "These are ideas for another tank. They don’t suit the animals that live in yours.",
   matesHeadline: (animals: string, names: string) => `For ${animals}, consider ${names}.`,
   full: "Don’t add more animals. Your tank is full.",
   fullDetail: (percent: number) =>
@@ -373,6 +382,11 @@ const plants = {
   },
   basis: (light: string, co2: boolean) =>
     `I’ve allowed for ${light} light, ${co2 ? "injected CO2" : "no injected CO2"}, your water and your animals.`,
+  /** House plants that shops sell beside the real ones. */
+  drowns: (plant: string) => `No. ${cap(plant)} is a land plant and rots under water.`,
+  rootsOnly: (plant: string) =>
+    `Only its roots. ${cap(plant)} rots if its leaves stay under water.`,
+  liveUnder: (names: string) => `These live under water: ${names}.`,
   none: "I couldn’t find a plant that matches your request and suits your tank.",
   noneLight: (light: string) =>
     `Your light is ${light}. More light calls for more CO2, or algae can take over.`,
@@ -437,7 +451,7 @@ const materials = {
   neutralInstead: (names: string) =>
     `${cap(names)} would look similar without changing pH or hardness.`,
   takenAs: (word: string, material: string) =>
-    `I’ve assumed the ${word} is made of ${material}. If it’s something else, include the material in your question.`,
+    `I’ve assumed the ${word} is made of ${material.replace(/ ornaments?$/, "")}. If it’s something else, include the material in your question.`,
   unknown: "It depends on what it is made of.",
   unknownDetail:
     "Glass, glazed ceramic, slate, hard plastic and stainless steel are usually safe. Copper, brass, lead and unsealed limestone often cause problems.",
@@ -590,6 +604,13 @@ const filter = {
 };
 
 const heater = {
+  tooWeak: (watts: number) => `No, ${watts} W is too weak for this tank.`,
+  enough: (watts: number) => `Yes, ${watts} W is enough for this tank.`,
+  tooStrong: (watts: number) => `${watts} W is stronger than this tank needs.`,
+  notTooStrong: (watts: number) => `No, ${watts} W is not too much for this tank.`,
+  useTwo: (watts: number, count: number) =>
+    `Yes, if you use ${count} heaters rated at ${watts} W each.`,
+  better: (size: string) => `${size} would suit it.`,
   size: (what: string) => `${what}.`,
   watts: (count: number, watts: number) =>
     count === 1
@@ -886,7 +907,7 @@ const cycle = {
   waitMore: (weeks: string) => `Not yet. Your filter probably needs about ${weeks} more.`,
   soon: "Soon. Check ammonia and nitrite to see if your filter is ready.",
   weeks: (low: number, high: number) => (low === high ? n(low, "week") : `${low} to ${high} weeks`),
-  proof: filterProof,
+  proof: (animalsIn: boolean) => (animalsIn ? filterProofLive : filterProof),
   peak: (ammonia: string, nitrite: string) =>
     `Expect ammonia to peak near ${ammonia} ppm and nitrite near ${nitrite} ppm on the way.`,
   seed: "Used filter material from a healthy tank can shorten cycling to one or two weeks.",
@@ -1031,6 +1052,9 @@ const cost = {
   toBuy: (total: string) => `Allow about ${total} for everything you still need.`,
   shopping: "Shopping list",
   nothingToBuy: "You already have everything in your plan.",
+  /** `price` stands behind what to ask for: "Heater, 100 W: $20 to $35". */
+  shoppingItem: (label: string, price: string) => `${label}: ${price}.`,
+  shoppingMore: (count: number) => `${n(count, "more thing")} on the full list in Plan.`,
   shopsVary: "Prices are typical for shops in the US and vary with size and season.",
 };
 
@@ -1099,6 +1123,20 @@ const care = {
     advanced: "They are difficult to breed in a home tank.",
     "not-in-aquaria": "They do not breed in home aquariums.",
   },
+  /** How they lay, and who looks after the eggs. */
+  breedingMethod: {
+    livebearer: "They give birth to live young that swim at once.",
+    "egg-scatterer": "They scatter their eggs and leave them. Most parents eat the eggs they find.",
+    "plant-spawner": "They lay their eggs among plants or on leaves, and do not guard them.",
+    "substrate-spawner": "They lay on a stone, a leaf or the floor, and guard the eggs.",
+    "cave-spawner": "They lay in a cave, and a parent guards the eggs.",
+    mouthbrooder: "A parent carries the eggs and young in its mouth.",
+    "bubble-nester": "The male builds a nest of bubbles at the surface and guards the eggs.",
+    annual: "They lay in the ground. The eggs need weeks or months in damp peat before they hatch.",
+    "egg-carrier": "The female carries the eggs under her body until they hatch.",
+    "egg-layer": "They lay eggs, often on glass, plants or other surfaces.",
+    varies: "How they breed differs within the group.",
+  },
   breeding: {
     easy: (animals: string) => `${cap(animals)} breed readily, often without any help.`,
     moderate: (animals: string) => `${cap(animals)} can be bred at home with some preparation.`,
@@ -1122,6 +1160,10 @@ const care = {
   tankFits: "Yours is large enough.",
   tankNearly: "Yours is a little smaller, which is close enough.",
   tankTooSmall: "Yours is too small for them.",
+  /** Small fish in a tank that is small even for them: what Stock calls possible with care. */
+  bigEnoughWithCare: (animals: string) => `Possible with care. Your tank is small for ${animals}.`,
+  oneSmallGroup:
+    "Keep only one small group and few other animals. Less water fouls sooner, so do not skip a water change.",
   lifespan: (animals: string, years: string) => `${cap(animals)} live ${years} on average.`,
   livesLonger: "Clean water, the right temperature and company make the most difference.",
   water: (animals: string, values: string) => `${cap(animals)} need ${values}.`,
@@ -1210,6 +1252,7 @@ const status = {
   moodFine: "Nothing in your tank speaks against it. Watch how they swim and eat.",
   moodWater: "The water harms them today.",
   moodSmall: (animals: string) => `The tank is too small for ${animals}.`,
+  moodTight: (animals: string) => `The tank is small for ${animals}, so they need extra care.`,
   moodOldWater: "The water is due for a change.",
   moodRoom: (volume: string) => `Plan a move to a tank of at least ${volume}.`,
   moodSigns: "Signs of stress",
@@ -1263,16 +1306,270 @@ const medicines = {
   salt: (names: string) => `Not in this tank. Salt can harm ${names}.`,
   saltShort:
     "Only as a short treatment, once you know which illness it is. Healthy tanks need none.",
-  saltUse:
-    "Use plain salt without additives, and follow the dose for the illness you are treating.",
+  saltUse: "Use plain salt without additives, and follow the label.",
   apart: "Treat a sick fish in a separate tank, so the medicine never reaches the others.",
   which: "Only once you know what you are treating. The wrong medicine can do harm.",
   notCovered: (name: string) =>
     `The library does not cover “${name}”. Check its label before you use it.`,
   label: (animals: string) => `Check the label for copper first. It can kill ${animals}.`,
   delicate: (animals: string) =>
-    `${cap(animals)} react badly to some medicines. Ask a fish vet about the dose.`,
+    `${cap(animals)} react badly to some medicines. Ask a vet who treats fish about the dose.`,
+  /** In place of a figure from the library. */
+  peroxide: "Only on patches of algae, and with care. It can harm sensitive fish and some mosses.",
+  peroxideMix: "Never mix it with liquid carbon.",
+  labelAmount: "Use the amount on the label.",
+  labelDose: "Follow the label, or ask a fish vet for the dose.",
+  /** For a remedy by its name, which the library has no record of. */
+  planaria: "Not with snails or fish in the tank, unless its label says that it is safe for them.",
+  lookFor: (illness: string) => `Look for a medicine that names ${illness} on its label.`,
+  apartFor: (illness: string, animals: string) =>
+    `Treat ${illness} in a separate tank. Many medicines kill ${animals}.`,
+  mixing: "No. Use one medicine at a time, unless its label or a fish vet says otherwise.",
+  mixingWhy: "Never add a second medicine to correct the first.",
+  carbonOut: "Leave carbon out throughout treatment. It removes medicine from the water.",
+  carbonBack: "Check the label for the length of treatment. Add fresh carbon when treatment ends.",
+  planariaSnails: "Fenbendazole and betel nut, which many of them contain, can kill snails.",
+  planariaLabel: "Choose a treatment made for shrimp tanks. Follow the label.",
   oneAtATime: "Use one product at a time, take out activated carbon and add air.",
+};
+
+/** Things with a brand on them. They are examples of what shops sell, so no answer calls one the best. */
+const products = {
+  /** `name` arrives as "the Fluval 307" for gear and "API General Cure" for a bottle or a food. */
+  notTooStrong: (name: string) => `No, ${name} is not too strong for this tank.`,
+  enough: (name: string) => `Yes, ${name} is strong enough for this tank.`,
+  tooWeak: (name: string) => `No, ${name} is too weak for this tank.`,
+  tooStrong: (name: string) => `${cap(name)} is stronger than this tank needs.`,
+  someFit: (names: string) => `Based on the figures on the box, consider ${names} for your tank.`,
+  bothFit: (names: string) => `Either would do for this tank: ${names}.`,
+  noneFits: (names: string, two: boolean) =>
+    `${two ? "Neither" : "None"} of these suits this tank: ${names}.`,
+  betterFit: (name: string) => `${cap(name)} suits this tank better.`,
+  lineFits: (names: string, many: boolean) =>
+    many ? `These sizes suit this tank: ${names}.` : `${cap(names)} is the size for this tank.`,
+  lineNone: (brand: string) => `I found no suitable size from ${brand} in the library.`,
+  rated: (name: string, flow: string) => `${cap(name)} is rated at ${flow} an hour.`,
+  ratedHere: (flow: string, times: string) =>
+    `The rated flow is ${flow} an hour. That’s ${times} times your tank’s volume.`,
+  eachRated: (name: string, flow: string, times: string, fit: string) =>
+    `${cap(name)}: ${flow} an hour, ${times} times your tank’s volume. ${fit}`,
+  fits: {
+    weak: "That is too weak for this tank.",
+    good: "That is enough for this tank.",
+    strong: "That is more than this tank needs.",
+  },
+  noFlow: "The library has no flow rate for it.",
+  aim: (range: string) => `For this tank, look for ${range} an hour on the box.`,
+  claim: (range: string) => `The maker’s claim: for tanks of ${range}.`,
+  claimUpTo: (most: string) => `The maker’s claim: for tanks of up to ${most}.`,
+  sizeYes: (name: string) => `Yes, ${name} is made for a tank of this size.`,
+  sizeNo: (name: string) => `No, ${name} isn’t made for a tank of this size.`,
+  madeLarger: (name: string) => `${cap(name)} is made for larger tanks.`,
+  noHeater: (name: string) => `The size is right, but ${name} may come without a heater.`,
+  tooLong: (name: string) => `No, ${name} is too large for this tank.`,
+  tooShort: (name: string) => `${cap(name)} leaves the ends of this tank dark.`,
+  tooTall: (name: string) => `${cap(name)} is taller than your water is deep.`,
+  chloramine: "Take care. Your tap water has chloramine, which needs a stronger conditioner.",
+  /** What its material does to the animals here. */
+  clash: {
+    unsafe: (name: string) => `No. ${cap(name)} is not safe in a tank with animals.`,
+    raises: (name: string, animals: string) =>
+      `Take care. ${cap(name)} raises pH or hardness, and ${animals} prefer soft water.`,
+    lowers: (name: string, animals: string) =>
+      `Take care. ${cap(name)} lowers pH or hardness, and ${animals} need hard water.`,
+  },
+  calm: "Turn the flow down, or aim the outlet at the glass, so that the fish can rest.",
+  sameLine: (names: string) => `For a better fit in the same range, consider ${names}.`,
+  watts: (needed: number) => `This tank needs about ${needed} W in a cold room.`,
+  wattsMany: (count: number, each: number) =>
+    `It takes ${count} heaters of ${each} W to warm a tank of this size evenly.`,
+  several: (count: number, name: string) =>
+    `${cap(name)} suits this tank if you use ${count} of them.`,
+  spare: "With two, the tank stays warm if one of them fails.",
+  tooHot: "If its thermostat sticks, a heater this strong can overheat the water.",
+  severalSizes: (name: string, watts: number) =>
+    `${cap(name)} comes in several sizes. Choose about ${watts} W.`,
+  lightLength: (name: string, length: string) =>
+    `${cap(name)} comes in several lengths. Choose the one for ${length}.`,
+  lightEnough: (name: string) => `Yes, ${name} is bright enough for your plants.`,
+  lightWeak: (name: string) => `No, ${name} is too dim for these plants.`,
+  lightStrong: (name: string) => `${cap(name)} is brighter than your plants need. Dim it.`,
+  lightDimmer: (name: string) =>
+    `${cap(name)} is dimmer than the light in your plan. Your plants can live with it.`,
+  lightBright: (name: string) =>
+    `${cap(name)} is brighter than a tank without plants needs. Strong light feeds algae.`,
+  lightFish: (name: string) => `Yes, ${name} is bright enough to see your animals.`,
+  kitSize: (name: string, volume: string) =>
+    `${cap(name)} is a tank of its own. It holds ${volume}.`,
+  kitYes: (animals: string, volume: string) =>
+    `Yes, ${animals} can live in it. It holds ${volume}.`,
+  kitCare: (animals: string, volume: string) =>
+    `With care. It holds ${volume}, which is small for ${animals}.`,
+  kitNo: (animals: string, least: string) => `No. ${cap(animals)} need at least ${least}.`,
+  kitGroup: (least: string) => `Keep at least ${least} together. They need company.`,
+
+  harms: (name: string, victims: string) => `No. ${cap(name)} can harm ${victims}.`,
+  harmsHere: (name: string, victims: string) =>
+    `Not in this tank. ${cap(name)} can harm ${victims}.`,
+  mayHarm: (name: string, victims: string) => `${cap(name)} may harm ${victims}.`,
+  /** For what the notes on a hide or a plant food say about an animal. */
+  readFirst: (name: string, victims: string) =>
+    `Take care. The notes on ${name} mention ${victims}.`,
+  lessAir: (name: string) => `${cap(name)} can lower oxygen levels in your tank.`,
+  unproven: (victims: string) => `Nobody has shown that it is safe for ${victims}.`,
+  noHarmKnown: (victims: string) => `The library names no harm to ${victims}. Follow the label.`,
+  emptyOnly: (name: string) => `No. ${cap(name)} is only for a tank without animals.`,
+  beforeAnimals: (name: string) =>
+    `Only before adding animals. ${cap(name)} is ammonia, which feeds the filter bacteria.`,
+  usefulFor: (use: string) => `Useful for: ${use}`,
+  otherJobs: "These two do different jobs.",
+  sameJob: "They are the same kind of product. Compare what each one does, and its price.",
+  otherIllnesses: "They treat different illnesses. Find out first what your fish has.",
+  oneEnough: "One is enough. They do the same job.",
+  mixUnknown: "The library says nothing about using them together. Check both labels first.",
+  /** For a substance that several medicines are made of. */
+  madeOf: (names: string) => `Shops sell it under names such as ${names}.`,
+  underFits: (limit: string, names: string) => `For ${limit} or less, consider ${names}.`,
+  underNone: (kind: string, limit: string) =>
+    `The library has no ${kind} for ${limit} or less that suits this tank.`,
+  notAtOnce: (name: string) => `No. ${cap(name)} does not make a new filter ready at once.`,
+  safe: (name: string) => `Yes, ${name} is safe if you follow the label.`,
+  /** For a medicine without an illness in the question. */
+  onlyFor: (illnesses: string) => `Only for what it treats: ${illnesses}.`,
+  onlyOnce: "Only once you know what the fish has. The wrong medicine can do harm.",
+  treats: (name: string, illness: string) => `Yes, ${name} is sold for ${illness}.`,
+  treatsNot: (name: string, illness: string) => `No, ${name} is not for ${illness}.`,
+  treatsUnsure: (illness: string) => `The library does not list it for ${illness}.`,
+  soldFor: (illnesses: string) => `It is sold for ${illnesses}.`,
+  plants: "It can harm live plants.",
+  yourPlants: "your plants",
+  yourFilter: "the bacteria in your filter",
+  bacteria: "It can harm the bacteria in your filter. Test for ammonia while you use it.",
+  oxygen:
+    "Run an air stone while using this product. The product lowers oxygen levels in the water.",
+  stains: "It can stain silicone and ornaments.",
+  carbon: "Remove carbon from the filter first. It takes medicine out of the water.",
+  apart: "Treat the sick fish in a separate tank. That keeps the medicine away from the others.",
+
+  dose: "Follow the label. It gives the amount for your volume of water.",
+  doseWater: (volume: string) => `Base the dose on the water in your tank, about ${volume}.`,
+  doseMedicine: "I don’t give doses of medicines. For a fish that is very ill, ask a fish vet.",
+  doseFood: "Give only what they eat in two minutes.",
+
+  foodTooBig: (animals: string) => `No. The pieces are too big for ${animals}.`,
+  foodYes: (animals: string) => `Yes, ${animals} can eat it.`,
+  foodSinks: (animals: string) => `Not as their main food. It sinks past ${animals}.`,
+  foodFloats: (animals: string) =>
+    `Not as their only food. Very little sinks far enough for ${animals}.`,
+  foodTiny: (animals: string) => `No. The pieces are too small for ${animals}.`,
+  foodGreens: (animals: string) => `Only as a treat. ${cap(animals)} need mostly greens.`,
+  foodMeat: (animals: string) => `Not as their main food. ${cap(animals)} need more protein.`,
+  foodMixed: "Alternate between two or three foods. No single food provides everything.",
+
+  /** A model that the library does not have. */
+  unknown: (brand: string) => `I don’t know that ${brand} model.`,
+  depends: (brand: string) => `That depends on the ${brand} model.`,
+  noRanks: "I don’t rank brands. Compare the figures on the box.",
+  lookFor: {
+    filter: (range: string) => `Look for a flow of ${range} an hour on the box.`,
+    heater: (watts: number, count: number) =>
+      `Look for ${count > 1 ? `${count} heaters of ` : ""}${watts} W on the box.`,
+    light: (length: string) => `Look for one made for a tank ${length} long.`,
+    kit: "Look for the volume first. It decides which fish can live in it.",
+    bottle: "Check the label for ingredients and whether it’s safe for shrimp and snails.",
+    food: "Look for a food that fits their mouths, with fish, insects or algae listed first.",
+    other: "Check that the box says it is for freshwater aquariums.",
+  },
+  isA: (name: string, kind: string) => `${cap(name)} is ${kind}.`,
+  kinds: {
+    filter: "a filter",
+    heater: "a heater",
+    light: "a light",
+    kit: "a tank with equipment",
+    air: "an air pump",
+    co2: "equipment for CO2",
+    test: "a water test",
+    tool: "a tool for the tank",
+    conditioner: "a water conditioner",
+    bacteria: "a bottle of filter bacteria",
+    fertiliser: "a plant food",
+    medicine: "a medicine for fish",
+    food: "a food",
+    media: "a filter material",
+    substrate: "a substrate",
+    ornament: "an ornament",
+    "plastic-plant": "a plastic plant",
+    "water-additive": "an additive for the water",
+  },
+  costs: (name: string, price: string) =>
+    `${cap(name)} ${/[^su]s$/.test(name) ? "cost" : "costs"} about ${price}.`,
+  examples: (illness: string, names: string) =>
+    `For ${illness}, shops sell treatments such as ${names}. Follow the label.`,
+  inShops: "Prices are typical for shops in the US.",
+};
+
+/** What a label in a shop stands for, where it does not name one animal. */
+const labels = {
+  hermit: "No. Hermit crabs live on land and drown in an aquarium.",
+  hermitHome: "They need a warm, humid box with deep sand to dig in, and company.",
+  algaeEater: "Ask which species it is. This label often means the Chinese algae eater.",
+  algaeEaterAbout: (size: string, volume: string) =>
+    `Chinese algae eaters grow to ${size} and need ${volume}. Older ones chase other fish and eat less algae.`,
+  cichlids:
+    "Ask which species it is. Shops group several large, aggressive cichlids under this label.",
+  cichlidsAbout:
+    "Most come from Lake Malawi. They need hard water, a large tank and only each other for company.",
+  plecostomus: (size: string) =>
+    `On a label, “plecostomus” mostly means the common pleco. It grows to ${size}.`,
+  plecoSmall: (size: string) => `The bristlenose pleco stays small, at about ${size}.`,
+  crab: "Ask which crab. Most crabs in shops need land, and many need some salt in the water.",
+  crabLand: "In a tank filled to the top they climb out or drown.",
+  crabWater: (names: string) => `${cap(names)} live fully under water.`,
+  pleco: (size: string) =>
+    `Ask the shop which pleco it is. Most sell the common pleco, which grows to ${size}.`,
+  caughtOutside: "No. Animals from a pond or river can carry parasites into your tank.",
+  caughtWhy: "Flukes and grubs travel in wild fish and in snails from ponds that birds visit.",
+  caughtLaw: "Taking animals from the wild can also be against the law where you live.",
+  feederFish: "Better not. Keep new fish separate at first. They can bring disease into your tank.",
+  feederGrow: (size: string) => `A feeder goldfish is a young goldfish. It grows to ${size}.`,
+  storageBox: "Only for a while, for example to keep a sick or new fish apart.",
+  storageFood: "Use a clean, food-grade tub. About 40 L is enough for small fish.",
+  storageGear: "Fit a filter. For tropical fish, add a heater too.",
+  housePlant: (name: string) =>
+    `Not under water. The library does not list “${name}” as a water plant.`,
+  housePlantWhy: "House plants rot when their leaves stay under water.",
+  housePlantRoots: "Pothos and peace lily do well with only their roots in the water.",
+  scaleless: (animals: string) =>
+    `Yes. ${cap(animals)} count as scaleless, and medicines harm them more easily.`,
+  delicateScales: (animals: string) =>
+    `The library does not list ${animals} as scaleless, but medicines can harm them easily.`,
+  notScaleless: (animals: string) => `The library does not list ${animals} as scaleless.`,
+  julii: "Shops often sell the three-stripe corydoras under this name. Both need the same care.",
+  /** An animal of which only the last word is known: "moon crab". */
+  unknownAnimal: (name: string) => `I don’t know an animal called “${name}”.`,
+  unknownHint: "Ask the shop for its scientific name before you buy it.",
+};
+
+/** Where people find an animal. */
+const sold = {
+  chain: (animals: string) => `Most chain pet shops sell ${animals}.`,
+  specialist: (animals: string) =>
+    `Look for ${animals} in an aquarium shop. Chains seldom have them.`,
+  order: (animals: string) => `You will probably have to order ${animals}. Few shops keep them.`,
+  unknown: (animals: string) => `The library does not say who sells ${animals}.`,
+  call: "Stock differs from shop to shop, so call before you go.",
+  price: (animals: string, price: string) => `${cap(animals)} cost about ${price} each.`,
+};
+
+/** The calendar on the Plan page. */
+const reminders = {
+  calendar: "Use your calendar for reminders. I can’t send them.",
+  how: "In Plan, open Jobs and choose “Add to calendar”. Open the saved file on your phone or computer.",
+  again:
+    "The calendar won’t update automatically. If your plan changes, add the updated file again.",
+  /** The button needs dates to write, and only a tank that runs has them. */
+  planned: "“Add to calendar” appears once your tank is running and the jobs have dates.",
+  sample: "Set up your own tank first. This one is a sample.",
 };
 
 const tank = {
@@ -1359,7 +1656,7 @@ const basics = {
   bedEasier: "Sand. Waste stays on top, so you can hover the siphon over it.",
   noCo2: "Plants grow more slowly, and a dense carpet may stay thin. Dim the light too.",
   spongeGentle: "No. A sponge filter is the gentlest kind, which suits a betta well.",
-  filterTypes: "A sponge or hang-on-back filter below 80 litres, a canister above 120.",
+  filterTypes: "A sponge or hang-on-back filter below 80 litres, a canister above 120 litres.",
   trimRosette: "Take off whole old leaves at the base. Don’t cut them halfway.",
   ironHelps: "Only if the newest leaves are pale. Red plants need strong light and CO2 first.",
   carpetLifts: "Trim it before it gets 3 to 4 cm thick. Shaded lower layers let go.",
@@ -1389,13 +1686,13 @@ const basics = {
   othersSafe: "That depends on the cause. Test the water today and watch how they breathe.",
   treatAll: "Only when the illness spreads and you know which one it is.",
   watchFor: "Fast breathing, clamped fins and missed meals. Test the water if you see one.",
-  emergency: "It is one if they gasp, lie on their side or several look ill.",
+  emergency: "Treat gasping, lying on one side or several fish falling ill as an emergency.",
   firstSteps: "Add air, check the temperature and test the water. Take out anything dead.",
   coryBreeding: "A large water change, a few degrees cooler, often sets off spawning.",
   shrimpNoYoung: "The young are tiny and hide for weeks. Cover the filter intake with sponge.",
   youngEaten: "Most likely, yes. Almost any fish eats young that fit in its mouth.",
   pinkEggs: "That’s probably a clutch of snail eggs. Mystery snails lay them above the water.",
-  holdAmphibian: "No. The skin is thin and easily damaged. Use a box under water instead.",
+  holdAmphibian: "No. Use a container under water instead. Their thin skin is easy to damage.",
   holdFish: "Better not. Hands can harm the slime coat that protects it from infection.",
   holdingTime: "Often two to three weeks. She needs quiet until then.",
   holding: "Leave her in peace. She carries her young in her mouth and eats little.",
@@ -1447,8 +1744,7 @@ const basics = {
   skipCycle: "Don’t skip it. In a new filter, waste turns into ammonia, which harms fish.",
   whyCycleLong: "The filter’s helpful bacteria grow slowly, and they need waste to feed on.",
   lightCycle: "With live plants, start with 6 hours a day. Without them, up to about 8 is fine.",
-  moreAmmonia:
-    "Dose to 2 ppm. Top up only when it drops below about 0.5, and never with animals in.",
+  moreAmmonia: "Never dose with animals present. Dose to 2 ppm. Repeat only below about 0.5 ppm.",
   nitrateHarm:
     "Far less than ammonia or nitrite. Aim for under 40 ppm, or 20 for delicate animals.",
   snailsArrived: "They came in on plants. Most are harmless, and they multiply only on spare food.",
@@ -1466,10 +1762,11 @@ const basics = {
   twoChanges: "You can, but one is enough unless ammonia, nitrite or a medicine has to come out.",
   filterAndChange: "Yes. A filter doesn’t remove nitrate. Water changes do.",
   conditionerExtra:
-    "Only when the label says so. Too much for no reason can use up oxygen in the water.",
+    "Only if the label allows it. Excess conditioner can use up oxygen in the water.",
   adultSize: "Choose a tank for their adult size. Fish don’t stay small to suit a small tank.",
   cycleDone:
     "When ammonia and nitrite both read zero 24 hours after a 2 ppm dose, two days running.",
+  cycleDoneFish: "When ammonia and nitrite have both read zero for two weeks, testing every day.",
   fishFoodCycle:
     "It can work, because rotting food releases ammonia. Bottled ammonia is easier to measure.",
   testWhy: "Yes. Clear water can still hold ammonia or nitrite, and only a test shows it.",
@@ -1607,6 +1904,7 @@ const basics = {
   poop: "More food means more waste. Feed only what they finish in two minutes.",
   shrimpPlants: "Moss is the best choice. Shrimp graze on the film that grows on it.",
   tapWater: "Yes, with conditioner. Chlorine in tap water harms fish and filter bacteria.",
+  conditionerPick: "Use one that removes both chlorine and chloramine. The label says so.",
   conditioner: "Yes. Chlorine in tap water harms fish and filter bacteria.",
   wellWater:
     "Test it first. Well water can contain metals, nitrate or high levels of carbon dioxide.",
@@ -1652,7 +1950,7 @@ const basics = {
   bottledAmmonia: "Yes, as long as no animals are in the tank. It feeds the filter bacteria.",
   bottledBacteria: "It may help, but test the water before you add any animals.",
   plantsFirst: "Plants can go in from the first day. They take up some ammonia.",
-  fishInCycle: "Better not. Ammonia would harm the fish. Use bottled ammonia instead.",
+  fishInCycle: "Better not. Ammonia harms fish. Use bottled ammonia only in tanks without animals.",
   mouthbrooder: "That’s normal. She carries her eggs in her mouth and eats little for weeks.",
   peopleIll: "A few fish diseases can infect people through cuts in the skin.",
   soreHand: "See a doctor, and mention your aquarium. Some fish diseases can infect cuts.",
@@ -1712,7 +2010,8 @@ const basics = {
   plantPot: "Take the plant out of its pot and tease away the mineral wool first.",
   usedFilter:
     "Yes, if that tank is healthy. Its bacteria help your filter break down waste sooner.",
-  conditionerDose: "Follow the label: new water only from a bucket, the whole tank from a hose.",
+  conditionerDose:
+    "Follow the label. Bucket doses cover new water only. Hose doses cover the whole tank.",
   floatingWood: "Soak it until it sinks, usually one to several weeks, or tie it to slate.",
   salt: "Not as a routine. It helps against nitrite, but can harm shrimp, snails and catfish.",
   heatWave: "Add air, open the lid and point a fan at the water. Never add ice.",
@@ -1729,7 +2028,7 @@ const basics = {
   changeHow:
     "Siphon out about 25%, then refill slowly with conditioned water of the same temperature.",
   saveIt: "I can’t tell from here. Add air and test the water first.",
-  isolateSick: "If you can, yes. In a separate tank you treat fewer fish in less water.",
+  isolateSick: "If you can, use a separate tank. You treat fewer fish in less water.",
   catching: "Some illnesses spread. Watch the others for the same signs.",
   moreColour: "Varied food, plants, a darker substrate and stable water keep colours strong.",
   safePh:
@@ -1744,6 +2043,10 @@ export const advisorCopy = {
   air,
   legal,
   medicines,
+  products,
+  labels,
+  sold,
+  reminders,
   basics,
   replies,
   alone,

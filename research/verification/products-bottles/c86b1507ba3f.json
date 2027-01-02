@@ -1,0 +1,153 @@
+{
+ "file": "products-bottles",
+ "ids": [
+  "caribsea-eco-complete-planted-black",
+  "caribsea-super-naturals-sand",
+  "seachem-flourite-black-7-kg",
+  "imagitarium-black-aquarium-sand-20-lb",
+  "imagitarium-aquarium-gravel-5-lb",
+  "top-fin-river-rock-gravel",
+  "top-fin-black-aquarium-sand",
+  "leslies-pool-filter-sand-20-50-lb",
+  "black-diamond-medium-blasting-abrasive-50-lb",
+  "hikari-micro-pellets",
+  "hikari-algae-wafers",
+  "hikari-sinking-wafers-388-oz"
+ ],
+ "hashes": {
+  "caribsea-eco-complete-planted-black": "b696ed7c54d6",
+  "caribsea-super-naturals-sand": "9a0aa8c31bae",
+  "seachem-flourite-black-7-kg": "a80dd16c156f",
+  "imagitarium-black-aquarium-sand-20-lb": "b2a50adf5c8c",
+  "imagitarium-aquarium-gravel-5-lb": "9437510d96a6",
+  "top-fin-river-rock-gravel": "0ed74e67ea7b",
+  "top-fin-black-aquarium-sand": "57851f6fd8b6",
+  "leslies-pool-filter-sand-20-50-lb": "ceffc3e594e9",
+  "black-diamond-medium-blasting-abrasive-50-lb": "6253bec76331",
+  "hikari-micro-pellets": "f1be84a8a1b7",
+  "hikari-algae-wafers": "fa3d618b1e7b",
+  "hikari-sinking-wafers-388-oz": "81a41abcd327"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "caribsea-eco-complete-planted-black",
+  "caribsea-super-naturals-sand",
+  "seachem-flourite-black-7-kg",
+  "imagitarium-black-aquarium-sand-20-lb",
+  "imagitarium-aquarium-gravel-5-lb",
+  "top-fin-river-rock-gravel",
+  "top-fin-black-aquarium-sand",
+  "leslies-pool-filter-sand-20-50-lb",
+  "black-diamond-medium-blasting-abrasive-50-lb",
+  "hikari-micro-pellets",
+  "hikari-algae-wafers",
+  "hikari-sinking-wafers-388-oz"
+ ],
+ "corrections": [
+  {
+   "id": "top-fin-river-rock-gravel",
+   "path": "watchOut",
+   "current": "\"The pack says it may hold minerals that affect pH, so test KH and pH before and after with soft-water fish. Corydoras and loaches need sand.\"",
+   "proposed": "\"The pack says it may hold minerals that affect pH, so test KH and pH before and after with soft-water fish. Choose fine sand for fish that dig and sift.\"",
+   "reason": "The sand requirement is too broad. Corydoras and some loaches can live on fine, smooth gravel, although sand better supports natural sifting.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/5-best-corydoras-catfish-for-beginners/",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "top-fin-black-aquarium-sand",
+   "path": "watchOut",
+   "current": "\"The large bag costs far less per kilo. Rinse it in a bucket until the water clears, and switch the filter off while you fill, since sand wears pumps.\"",
+   "proposed": "\"The large bag costs less per kilo. Rinse well and switch off the filter while filling to protect the pump. Monitor pH, since minerals may change it.\"",
+   "reason": "PetSmart includes a mineral and pH warning on both sizes of this black sand. Sudden pH changes can harm sensitive livestock.",
+   "sourceUrl": "https://www.petsmart.com/fish/decor-gravel-and-substrate/aquarium-substrate/top-fin-aquarium-sand---black---fish-tank-substrate---5-20-lb-5377527.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "leslies-pool-filter-sand-20-50-lb",
+   "path": "brand",
+   "current": "\"Leslie's\"",
+   "proposed": "\"P.W. Gillibrand\"",
+   "reason": "Leslie's identifies P.W. Gillibrand as the brand of the linked product, item 14699.",
+   "sourceUrl": "https://lesliespool.com/pool-filter-sand-20-grade-silica-50-lbs-bag/14699.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "leslies-pool-filter-sand-20-50-lb",
+   "path": "aliases.3",
+   "current": "\"HTH pool filter sand\"",
+   "proposed": "\"P.W. Gillibrand pool filter sand\"",
+   "reason": "HTH sells its own separately branded pool filter sand. It is a different product.",
+   "sourceUrl": "https://hthpools.com/products/hth-pool-care-pool-filter-sand",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "leslies-pool-filter-sand-20-50-lb",
+   "path": "watchOut",
+   "current": "\"It is not sold for aquariums, so buy plain silica with no added clarifier or algae treatment, and avoid zeolite and glass media. Rinse it well, and add root tabs for plants.\"",
+   "proposed": "\"For pools only. Choose plain silica without additives, avoiding zeolite and glass. Avoid breathing silica dust, wear eye protection and rinse well. Add root tabs for plants.\"",
+   "reason": "Gillibrand's safety data sheet warns that inhaling crystalline silica dust repeatedly or for prolonged periods can cause silicosis and cancer. It calls for ventilation and eye protection.",
+   "sourceUrl": "https://www.poolwater.com/msds/vendor/PW%20Gillibrand/Filtation%20Sand.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "black-diamond-medium-blasting-abrasive-50-lb",
+   "path": "watchOut",
+   "current": "\"It is not made for aquariums, the grains are angular, and keepers disagree about harm to corydoras barbels. Choose medium, not fine, and rinse until the dust and oily film are gone.\"",
+   "proposed": "\"Aquarium safety is untested. The sharp grains may harm barbels. Avoid breathing dust and wear gloves and goggles. Choose medium and rinse until the dust and oily film are gone.\"",
+   "reason": "The manufacturer's safety data sheet warns of serious eye damage, skin irritation, respiratory injury and possible cancer from inhalation. Rinsing alone omits precautions for handling dry abrasive.",
+   "sourceUrl": "https://blackdiamondabrasives.com/wp-content/uploads/2026/02/Black-Diamond-Slag-SDS_US_English-US_1.0.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hikari-algae-wafers",
+   "path": "watchOut",
+   "current": "\"One wafer goes a long way, and other fish eat it too, so take out what is left after about 2 hours. Plecos still need fresh vegetables, and many need wood.\"",
+   "proposed": "\"Other fish eat these too, so check that each grazer gets enough and remove leftovers after 2 hours. Plecos vary in their need for vegetables, wood and animal foods.\"",
+   "reason": "Plecos have widely different diets, including carnivorous species. Fresh vegetables are not universally required, and one wafer may underfeed a larger fish.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/pleco-care-guide",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hikari-sinking-wafers-388-oz",
+   "path": "active.4",
+   "current": "\"silkworm pupae meal\"",
+   "proposed": "\"whole crushed silkworm pupae\"",
+   "reason": "Hikari USA lists whole crushed silkworm pupae as the fifth ingredient.",
+   "sourceUrl": "https://www.hikariusa.com/tropical_folder/sinking_wafers.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hikari-sinking-wafers-388-oz",
+   "path": "watchOut",
+   "current": "\"Corydoras are not cleaners and need this food of their own. Feed in the evening, spread the wafers out, and remove leftovers before they rot.\"",
+   "proposed": "\"Corydoras need food of their own. Feed in the evening, spread the wafers out and remove leftovers after 20 minutes.\"",
+   "reason": "Hikari specifically directs removal after the 20-minute feeding period to prevent water clouding and health problems. Waiting until food starts to decay risks water quality.",
+   "sourceUrl": "https://www.hikariusa.com/tropical_folder/sinking_wafers.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "imagitarium-black-aquarium-sand-20-lb",
+   "note": "Petco confirms the black option, but I could not establish its exact material or grain size from manufacturer documentation."
+  },
+  {
+   "id": "seachem-flourite-black-7-kg",
+   "note": "Seachem confirms porous clay gravel. Its documentation does not clearly establish whether the Black version is kiln-fired."
+  },
+  {
+   "id": "caribsea-super-naturals-sand",
+   "note": "CaribSea confirms the stated grain sizes, but I could not verify that every sand colour covered by this record is quartz."
+  }
+ ]
+}

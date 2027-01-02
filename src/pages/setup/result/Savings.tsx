@@ -1,4 +1,5 @@
 import { useRef, useState } from "react";
+import { BUDGET_COPY } from "../../../copy/budget";
 import { setupCopy } from "../../../copy/setup";
 import type { Recommendation } from "../../../domain/recommend";
 import type { OverBudget, WayToSave } from "../../../domain/savings";
@@ -25,8 +26,13 @@ export function Savings({ over, plans, form, busy, onChange }: SavingsProps) {
   const cheapest = plans.reduce((best, plan) =>
     plan.budget.setup.mid < best.budget.setup.mid ? plan : best,
   );
-  const answer = ({ id }: WayToSave): Partial<SetupForm> =>
-    id === "unheated" ? { temperature: "unheated" } : { owned: [...form.owned, id] };
+  const answer = ({ id, kit, answers }: WayToSave): Partial<SetupForm> => {
+    if (id === "unheated") return { temperature: "unheated" };
+    if (id !== "kit" || !kit || !answers.size) return { owned: [...form.owned, id] };
+    const { lengthCm, widthCm, heightCm } = answers.size;
+    // The form keeps which kit it is, and finish.ts buys the plans as it.
+    return { sizeMode: "preset", tank: { lengthCm, widthCm, heightCm }, light: "low", kit };
+  };
   return (
     <section className="mb-20 grid gap-x-16 gap-y-10 max-md:mb-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] xl:gap-x-24">
       <div>
@@ -79,7 +85,7 @@ export function Savings({ over, plans, form, busy, onChange }: SavingsProps) {
                   }}
                   className="justify-self-start"
                 >
-                  {copy.take[way.id]}
+                  {way.id === "kit" ? BUDGET_COPY.ways.takeKit : copy.take[way.id]}
                 </Button>
               </li>
             ))}

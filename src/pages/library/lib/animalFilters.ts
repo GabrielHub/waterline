@@ -12,6 +12,19 @@ export const LEVELS = ["top", "mid", "bottom"] as const;
 export const ACTIVITIES = ["calm", "steady", "lively"] as const;
 export const WATERS = ["any", "mine", "soft", "hard", "cool", "brackish"] as const;
 export const FITS = ["any", "yes", "maybe"] as const;
+/** Ways to breed that a list can be narrowed to. Where the sources give no clear account there is nothing to look for. */
+export const METHODS = [
+  "livebearer",
+  "egg-scatterer",
+  "plant-spawner",
+  "substrate-spawner",
+  "cave-spawner",
+  "mouthbrooder",
+  "bubble-nester",
+  "egg-carrier",
+  "annual",
+  "egg-layer",
+] as const satisfies readonly Species["breedingMethod"][];
 export const ANIMAL_SORTS = ["easy", "name", "small", "large", "tank", "price"] as const;
 /** Stops of the two sliders, in cm and litres. The step after the last one means no limit. */
 export const SIZE_STOPS = [2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 30, 50] as const;
@@ -19,6 +32,7 @@ export const TANK_STOPS = [10, 20, 40, 60, 80, 100, 150, 200, 300, 500, 1000] as
 
 export type AnimalSort = (typeof ANIMAL_SORTS)[number];
 export type Activity = (typeof ACTIVITIES)[number];
+export type Method = (typeof METHODS)[number];
 
 export interface AnimalFilters {
   query: string;
@@ -31,6 +45,10 @@ export interface AnimalFilters {
   maxSizeCm: number | null;
   maxTankL: number | null;
   water: (typeof WATERS)[number];
+  /** Only what chain pet shops were seen to sell. */
+  chain: boolean;
+  method: Method[];
+  easyToBreed: boolean;
   /** Null means the order was not chosen: relevance while searching, easiest first otherwise. */
   sort: AnimalSort | null;
 }
@@ -46,6 +64,9 @@ export const readAnimalFilters = (p: URLSearchParams): AnimalFilters => ({
   maxSizeCm: readNumber(p, "size"),
   maxTankL: readNumber(p, "tank"),
   water: readOne(p, "water", WATERS) ?? "any",
+  chain: p.get("sold") === "chain",
+  method: readList(p, "method", METHODS),
+  easyToBreed: p.get("breeding") === "easy",
   sort: readOne(p, "sort", ANIMAL_SORTS),
 });
 
@@ -61,6 +82,9 @@ export const NO_ANIMAL_FILTERS: Patch = {
   size: null,
   tank: null,
   water: null,
+  sold: null,
+  method: null,
+  breeding: null,
 };
 
 export const activityOf = (s: Pick<Species, "activity">): Activity =>
@@ -98,6 +122,9 @@ export const matchesAnimal = (s: Species, f: AnimalFilters, mine: WaterSpec): bo
   oneOf(f.activity, activityOf(s)) &&
   (f.maxSizeCm === null || s.sizeCm <= f.maxSizeCm) &&
   (f.maxTankL === null || s.minTankL <= f.maxTankL) &&
+  (!f.chain || s.soldAt === "chain") &&
+  (!f.method.length || f.method.some((method) => method === s.breedingMethod)) &&
+  (!f.easyToBreed || s.breeding === "easy") &&
   suitsWater(s, f.water, mine);
 
 const EASE: Record<Species["difficulty"], number> = { easy: 0, moderate: 1, advanced: 2 };

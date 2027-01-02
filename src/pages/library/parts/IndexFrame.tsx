@@ -54,6 +54,8 @@ interface IndexFrameProps {
   jump?: ReactNode;
   /** Turns every filter off. */
   clear: Patch;
+  /** What an empty list says, where the filters have a reason that the reader has to know. */
+  none?: { title: string; body: ReactNode };
   /** What is printed in place of the pictures. */
   table?: () => PrintTableProps;
   /** Stands in the air above the title. */
@@ -85,6 +87,7 @@ export function IndexFrame({
   parts,
   jump,
   clear,
+  none,
   table,
   above,
   after,
@@ -204,8 +207,11 @@ export function IndexFrame({
         <div ref={results} className="mt-10 max-md:mt-6">
           {count === 0 && !progress ? (
             <EmptyState
-              title={filtered || !query ? copy.noneTitle : library.search.noneTitle(query)}
-              body={filtered || !query ? copy.noneBody : library.search.noneBody}
+              title={
+                none?.title ??
+                (filtered || !query ? copy.noneTitle : library.search.noneTitle(query))
+              }
+              body={none?.body ?? (filtered || !query ? copy.noneBody : library.search.noneBody)}
               action={
                 <>
                   <Button variant="primary" onClick={() => onChange(clear)}>

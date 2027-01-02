@@ -5,7 +5,7 @@ import type { Measure } from "../../domain/readings";
 import { useApp } from "../../domain/store";
 import type { WaterTest } from "../../domain/types";
 import type { Quantity } from "../../domain/units";
-import { withTest } from "../../domain/water";
+import { withNewTest } from "./logic/water";
 import { Button, Dialog, Field, focusRefused, NumberField, TextInput, toast } from "../../ui";
 import { dayOf, FIRST_DAY, fromDay } from "./shared/dates";
 
@@ -26,14 +26,25 @@ const FIELD: Record<Measure, { kind?: Quantity; min: number; max: number; step: 
 };
 const FIELDS = Object.keys(FIELD) as Measure[];
 
-function TestForm({ id, onDone }: { id: string; onDone: () => void }) {
+interface TestFormProps {
+  id: string;
+  /** The test to correct. Without one, a new test is logged. */
+  test?: WaterTest;
+  onDone: () => void;
+}
+
+const readingsOf = (test: WaterTest): Partial<Record<Measure, number>> =>
+  Object.fromEntries(FIELDS.flatMap((m) => (test[m] === undefined ? [] : [[m, test[m]]])));
+
+function TestForm({ id, test: old, onDone }: TestFormProps) {
   const update = useApp((s) => s.update);
   const [today] = useState(() => dayOf(new Date().toISOString()));
-  const [day, setDay] = useState(today);
-  const [values, setValues] = useState<Partial<Record<Measure, number>>>({});
-  const [note, setNote] = useState("");
+  const [day, setDay] = useState(old ? dayOf(old.at) : today);
+  const [values, setValues] = useState(old ? readingsOf(old) : {});
+  const [note, setNote] = useState(old?.note ?? "");
   const [tried, setTried] = useState(false);
-  const at = fromDay(day);
+  // The hour of a test stays as it was while its day does.
+  const at = old && day === dayOf(old.at) ? old.at : fromDay(day);
   // Readings belong to the tank they were typed for. Another tab can delete that tank meanwhile.
   const [tank] = useState(() => useApp.getState().activeId);
   const gone = useApp((s) => s.activeId !== tank);
@@ -59,8 +70,13 @@ function TestForm({ id, onDone }: { id: string; onDone: () => void }) {
         setTried(true);
         if (!at || empty || gone) return;
         const text = note.trim();
-        const test: WaterTest = { id: newId(), at, ...values, ...(text && { note: text }) };
-        update((design) => withTest(design, test));
+        const test: WaterTest = {
+          id: old?.id ?? newId(),
+          at,
+          ...values,
+          ...(text && { note: text }),
+        };
+        update((design) => withNewTest(design, test));
         toast({ text: copy.form.saved, tone: "fern", saved: true });
         onDone();
       }}
@@ -112,13 +128,20 @@ function TestForm({ id, onDone }: { id: string; onDone: () => void }) {
   );
 }
 
-export function TestDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
+interface TestDialogProps {
+  open: boolean;
+  /** Opens with this test filled in, and saves over it. */
+  test?: WaterTest;
+  onClose: () => void;
+}
+
+export function TestDialog({ open, test, onClose }: TestDialogProps) {
   const form = useId();
   return (
     <Dialog
       open={open}
       onClose={onClose}
-      title={copy.form.title}
+      title={test ? copy.form.edit : copy.form.title}
       size="md"
       actions={
         <>
@@ -129,7 +152,7 @@ export function TestDialog({ open, onClose }: { open: boolean; onClose: () => vo
         </>
       }
     >
-      {open && <TestForm id={form} onDone={onClose} />}
+      {open && <TestForm id={form} test={test} onDone={onClose} />}
     </Dialog>
   );
 }

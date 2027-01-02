@@ -271,6 +271,8 @@ export function thingsOf(design: Pick<TankDesign, "scene" | "tank">, index: Thin
     u = x / lengthCm;
 
     const hangs = plant && FLOATING.test(item.asset);
+    /** An ornament that hangs on the glass or drifts on the water has nothing under it. */
+    const held = plant ? undefined : entry.mount;
     /** Of the ground it covers from the middle to its front edge, as a share of the width of the tank. */
     const half = (plant ? (width * (to - from)) / 2 : deep * 50 * item.scale) / widthCm;
     const next = random(item.seed);
@@ -293,15 +295,17 @@ export function thingsOf(design: Pick<TankDesign, "scene" | "tank">, index: Thin
     const y = hangs
       ? // Floating leaves stand a little out of the water.
         waterCm - height * 0.86
-      : perch
-        ? perch.y - height * (kind === "moss" ? 0.34 : 0.2)
-        : bed - sunk + (plant && CREEPS.test(kind) ? 0 : item.y * 100);
+      : held
+        ? Math.max(bed, waterCm - (held.waterY ?? 0) * 100 * item.scale)
+        : perch
+          ? perch.y - height * (kind === "moss" ? 0.34 : 0.2)
+          : bed - sunk + (plant && CREEPS.test(kind) ? 0 : item.y * 100);
     const room = waterCm - y - 0.5;
     if (plant && !hangs && height > room) {
       // Leaves that reach the surface lie along it.
       height = Math.max(height * 0.45, room);
     }
-    const buried = !hangs && !perch && item.y < 0.01;
+    const buried = !hangs && !held && !perch && item.y < 0.01;
     const rise = buried ? clamp(bedAt(u, front - half) - bed, 0, height * 0.2) : 0;
     if (!plant) width = height * aspect;
     const grains = clamp(Math.round(width / 0.7), 6, 48);
@@ -352,7 +356,8 @@ export function thingsOf(design: Pick<TankDesign, "scene" | "tank">, index: Thin
       if (item.kind === "equipment") return deviceOf(item, entry, design);
       const made = standing(item, entry);
       const [, tall = 0, deep = 0] = entry.size ?? [];
-      if (entry.crest && tall * item.scale > 0.04)
+      // Nothing grows on what floats or hangs over the bed.
+      if (entry.crest && !entry.mount && tall * item.scale > 0.04)
         hosts.push({
           thing: made[0],
           half: (deep * 50 * item.scale) / widthCm,

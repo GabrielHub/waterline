@@ -27,23 +27,30 @@ import {
 } from "./answers/equipment";
 import { answerAlgae, answerHealth } from "./answers/health";
 import { answerCare, answerCost, answerFeeding } from "./answers/keeping";
+import { answerLabel, labelNotes } from "./answers/labels";
 import { answerLegal, restriction } from "./answers/law";
 import { answerDefine, answerGeneral, answerHelp, answerMarine } from "./answers/library";
 import { answerMaterial, answerSubstrate } from "./answers/materials";
 import { answerMedicine } from "./answers/medicines";
 import { answerCompare, answerStatus, answerTank, answerTasks } from "./answers/overview";
 import { answerPlant, answerRemovePlant, answerSuggestPlants } from "./answers/plants";
+import { answerProduct } from "./answers/products";
 import { answerSuggest } from "./answers/suggest";
 import { answerCycle, answerParameter, answerReading, answerWaterChange } from "./answers/water";
-import { contextFor, point, reason } from "./context";
+import { inUnits } from "../data/measures";
+import { contextFor, point, reason, sentencesOf } from "./context";
 import type { Context, Draft } from "./context";
 import { answerBack } from "./answers/back";
-import { standingAlone } from "./alone";
+import { asksForHarm, standingAlone, withoutNo } from "./alone";
 import type { Ear } from "./ear";
+import { isDose, isForAlgae, withoutDose } from "./doses";
 import { hear } from "./hear";
+import { labelIn, labelled, plainlyAsked, surely } from "./labels";
 import { read } from "./read";
+import { shopQuestion } from "./shop";
 import { otherTank } from "./other-tank";
 import type { AdvisorAction, Answer, Intent, Reason, Topic, Turn } from "./types";
+import type { Query } from "./understand";
 
 const HANDLERS: Record<Intent, (c: Context) => Draft> = {
   add: answerAdd,
@@ -81,6 +88,7 @@ const HANDLERS: Record<Intent, (c: Context) => Draft> = {
   medicine: (c) => (c.q.treatment ? answerMedicine(c, c.q.treatment) : answerGeneral(c)),
   legal: answerLegal,
   air: answerAir,
+  product: answerProduct,
   general: answerGeneral,
   algae: answerAlgae,
 };
@@ -153,6 +161,18 @@ function heldBack({ design, kb, now }: Context, draft: Draft): Draft {
   };
 }
 
+/** Says what a name on a shop's label stands for, straight under the headline. */
+function withNotes(c: Context, draft: Draft): Draft {
+  const { reasons, choices } = labelNotes(c);
+  return reasons.length
+    ? {
+        ...draft,
+        reasons: [...reasons, ...(draft.reasons ?? [])],
+        choices: choices ?? draft.choices,
+      }
+    : draft;
+}
+
 /** Fills in the parts every answer has and trims the lists to a readable length. */
 function finish(c: Context, draft: Draft): Answer {
   const { q } = c;
@@ -161,9 +181,12 @@ function finish(c: Context, draft: Draft): Answer {
   // Every point starts with what matters, so an answer can be read by its first sentences alone. A point that
   // starts with the headline only keeps its explanation.
   const points = (items?: readonly (Reason | null)[]): Reason[] =>
-    uniqueBy(present(items), (r) => r.text).flatMap((r) => {
+    uniqueBy(present(items), (r) => r.text).flatMap((whole) => {
+      const r = withoutDose(whole);
+      if (!r) return [];
       const { text, detail, severity } = r.detail ? r : point(r.text, r.severity);
-      if (text !== draft.headline)
+      // "Yes. Rinse the sand." has said "Rinse the sand." already.
+      if (!draft.headline.endsWith(text))
         return [{ ...reason(text, severity), ...(detail && { detail }) }];
       return detail ? [point(detail, severity)] : [];
     });
@@ -186,14 +209,41 @@ function finish(c: Context, draft: Draft): Answer {
     ...(q.meaning && { meaning: q.meaning }),
     ...draft.about,
   };
+  // The library and the written answers are metric. The words of this tank come in the reader's units already.
+  const shown = (text: string): string => inUnits(text, c.prefs);
+  const inTheirs = (list: readonly Reason[]): Reason[] =>
+    list.map((r) => ({
+      ...r,
+      text: shown(r.text),
+      ...(r.detail && { detail: shown(r.detail) }),
+    }));
+  const told = [...present(draft.steps), ...present(draft.reasons)];
+  const dosed = [
+    { text: draft.headline },
+    ...told,
+    ...(draft.sections ?? []).flatMap((s) => present(s.points)),
+  ].flatMap((r) =>
+    [r.text, ...("detail" in r && r.detail ? sentencesOf(r.detail) : [])].filter(isDose),
+  );
   const same = (a: string, b: string): boolean => a.toLowerCase() === b.toLowerCase();
   return {
     verdict: draft.verdict,
     ...(draft.severity ? { severity: draft.severity } : {}),
-    headline: draft.headline,
-    ...(steps.length ? { steps } : {}),
-    reasons: [...reasons, ...points([legalNote(c, draft, topic), note])],
-    ...(sections.length ? { sections } : {}),
+    headline: shown(draft.headline),
+    ...(steps.length ? { steps: inTheirs(steps) } : {}),
+    reasons: inTheirs([
+      ...reasons,
+      ...points([
+        dosed.length
+          ? reason(dosed.every(isForAlgae) ? say.medicines.labelAmount : say.medicines.labelDose)
+          : null,
+        legalNote(c, draft, topic),
+        note,
+      ]),
+    ]),
+    ...(sections.length
+      ? { sections: sections.map((s) => ({ ...s, points: inTheirs(s.points) })) }
+      : {}),
     actions: uniqueBy(present(draft.actions), (a) => a.label).slice(0, MOST_ACTIONS),
     facts: [...(draft.facts ?? [])],
     sources: uniqueBy(draft.sources ?? [], (s) => `${s.kind}/${s.id}`),
@@ -240,15 +290,36 @@ export function answerLocally(
 ): Answer {
   const last = history.at(-1)?.answer ?? null;
   const topic = last?.topic ?? null;
-  const q = ear
-    ? hear(question, design, kb, topic, now, ear)
-    : read(question, design, kb, topic, now);
+  // A name on a box is certain, and the rules and the ear below know only fish, plants and materials.
+  const shop = shopQuestion(question, design, kb, topic);
+  const heard = (text: string): Query =>
+    ear
+      ? hear(text, design, kb, topic, now, ear, surely(text))
+      : read(text, design, kb, topic, now);
+  const q =
+    shop && "query" in shop
+      ? shop.query
+      : labelled(
+          { ...heard(plainlyAsked(shop ? shop.reworded : question)), raw: question },
+          labelIn(question, sample),
+          design,
+          kb,
+          topic,
+        );
   const other = otherTank(q, design, topic, kb);
   const context = contextFor(q, other ?? design, kb, prefs, now, last, sample);
   const answered = heldBack(
     context,
-    q.reply ? answerBack(context, q.reply) : HANDLERS[q.intent](context),
+    q.label
+      ? answerLabel(context, q.label)
+      : q.reply
+        ? answerBack(context, q.reply)
+        : withNotes(context, HANDLERS[q.intent](context)),
   );
-  const draft = q.loose ? standingAlone(answered) : answered;
+  // A yes or no about a heater of so many watts is worked out, however the question was put.
+  const exact =
+    q.label !== undefined || (q.intent === "heater" && /\b\d+ ?w(atts?)?\b/i.test(q.raw));
+  const direct = asksForHarm(q) ? withoutNo(answered) : answered;
+  const draft = q.loose && !exact ? standingAlone(direct) : direct;
   return finish(context, other ? aboutOther(context, draft) : draft);
 }

@@ -1,0 +1,3148 @@
+[
+  {
+    "id": "seachem-prime",
+    "brand": "Seachem",
+    "model": "Prime",
+    "aliases": [
+      "Seachem Prime conditioner",
+      "Prime dechlorinator",
+      "Prime water conditioner",
+      "Seachem Prime 500 mL"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-ammonia-binding",
+    "summary": "A concentrated tap water conditioner that removes chlorine and chloramine. 5 mL treats 200 L of new water.",
+    "pack": "500 mL bottle",
+    "packTreatsL": 20000,
+    "goodFor": "Regular water changes in any freshwater tank. The dose is small, so a bottle lasts a long time, and it suits tap water with chloramine.",
+    "watchOut": "Never use it during Cupramine treatment, since it makes the copper more toxic, and do not overdose it, since a large excess lowers oxygen. It does not remove ammonia, and hobby tests dispute that it makes it harmless, so change water as well; Nessler ammonia kits read falsely after a dose.",
+    "priceUsd": [
+      18.99,
+      20.49
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/prime.php"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/seachem-prime-aquarium-water-conditioner-for-freshwater-and-saltwater-tanks---17-to-169-fl-oz-17551.html"
+      },
+      {
+        "title": "Bulk Reef Supply product page",
+        "url": "https://www.bulkreefsupply.com/prime-complete-concentrated-water-conditioner-seachem.html"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/25282015"
+      },
+      {
+        "title": "Aquarium Science: Prime, Safe and ammonia",
+        "url": "https://aquariumscience.org/index.php/5-5-3-2-1-prime-safe-and-ammonia"
+      },
+      {
+        "title": "Seachem: Prime with other products",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/115000128354-FAQ-Can-I-use-Seachem-Prime-together-with"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-safe",
+    "brand": "Seachem",
+    "model": "Safe",
+    "aliases": [
+      "Seachem Safe powder",
+      "Safe dechlorinator",
+      "powdered Prime",
+      "Seachem Safe 250 g"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-dry-dechlorinator",
+    "summary": "A dry powder that removes chlorine and chloramine. For chlorine, 1.25 g treats 1,250 L, so a tub lasts for years.",
+    "pack": "250 g tub",
+    "packTreatsL": 250000,
+    "goodFor": "Large tanks, several tanks or a fish room, where liquid conditioner becomes costly.",
+    "watchOut": "Never use it during Cupramine treatment, since it makes the copper more toxic. It is easy to overdose in a small tank, and tubs of different ages carry different directions, so measure by the label on yours; its ammonia claim is disputed, as with Prime.",
+    "priceUsd": [
+      12.48,
+      19.73
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/safe.php"
+      },
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/safe-dry-water-conditioner-250-g-seachem/"
+      },
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/safe-250-g"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/27161335"
+      },
+      {
+        "title": "Aquarium Science: Prime, Safe and ammonia",
+        "url": "https://aquariumscience.org/index.php/5-5-3-2-1-prime-safe-and-ammonia"
+      },
+      {
+        "title": "Seachem: Cupramine with other products",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/360015439114-FAQ-Can-I-use-Seachem-Cupramine-together-with"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-stress-coat",
+    "brand": "API",
+    "model": "Stress Coat",
+    "aliases": [
+      "API Stress Coat Plus",
+      "Stress Coat+",
+      "StressCoat",
+      "API stresscoat"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-basic",
+    "summary": "A conditioner that removes chlorine and chloramine, with aloe vera added to coat fish. 5 mL treats 38 L.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 3580,
+    "active": [
+      "aloe vera"
+    ],
+    "goodFor": "Water changes in small tanks, and the first days after fish have been netted or moved.",
+    "watchOut": "It is not a medicine and does not bind ammonia, including the ammonia left when chloramine breaks down. Seachem warns that some slime coat products make Purigen unsafe to recharge with bleach.",
+    "priceUsd": [
+      10.99,
+      10.99
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/stress-coat"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/api-stress-coat-aquarium-water-conditioner---1-to-64-fl-oz-17508.html"
+      },
+      {
+        "title": "Seachem Purigen page and FAQ",
+        "url": "https://www.seachem.com/purigen.php"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-tap-water-conditioner",
+    "brand": "API",
+    "model": "Tap Water Conditioner",
+    "aliases": [
+      "API tap conditioner",
+      "API dechlorinator",
+      "API water conditioner"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-basic",
+    "summary": "A concentrated conditioner for chlorine and heavy metals. 1 mL treats 38 L for chlorine, or 5 mL treats 114 L for chloramine.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 17900,
+    "goodFor": "Cheap, routine water changes where you only need the tap water made safe.",
+    "watchOut": "The chloramine dose is larger, so the bottle then treats about 10,800 L, not 17,900 L: ask your water company which one it uses. It makes no claim to bind ammonia.",
+    "priceUsd": [
+      8.49,
+      8.49
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/tap-water-conditioner"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/api-tap-water-conditioner-for-aquariums-and-fish-tanks---4-fl-oz-to-1-gallon-18142.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-aquasafe-plus",
+    "brand": "Tetra",
+    "model": "AquaSafe Plus",
+    "aliases": [
+      "Tetra AquaSafe",
+      "Aqua Safe",
+      "Tetra Aqua Safe Plus",
+      "AquaSafe conditioner"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-basic",
+    "summary": "A conditioner that neutralises chlorine, chloramine and heavy metals, with seaweed extract added to coat fish.",
+    "pack": "250 mL bottle",
+    "active": [
+      "sodium hydroxymethanesulfinate",
+      "seaweed extract"
+    ],
+    "goodFor": "A first small tank, since almost every pet shop sells it.",
+    "watchOut": "Do not use it with Ich-X: Hikari warns that conditioners of this sulphur type weaken the medicine and can strip oxygen from the water. AquaSafe Plus and the older AquaSafe have different doses, so follow the bottle in your hand, and do not count on either to bind ammonia.",
+    "priceUsd": [
+      10.07,
+      10.99
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/tetra-aquasafe-plus-water-conditioner-for-aquariums-and-fish-tanks---338-to-169-fl-oz-17577.html"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/10312991"
+      },
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/tetra-aquasafe-water-conditioner"
+      },
+      {
+        "title": "Chewy product page",
+        "url": "https://www.chewy.com/tetra-aquasafe-aquarium-water/dp/242524"
+      },
+      {
+        "title": "That Fish Place: AquaSafe Plus ingredients",
+        "url": "https://www.thatpetplace.com/aquasafe-plus-water-conditioner-33-8oz"
+      },
+      {
+        "title": "Hikari: Ich-X directions",
+        "url": "https://hikariusa.com/water_quality_folder/ich_x.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fritz-complete-water-conditioner",
+    "brand": "Fritz",
+    "model": "Complete Water Conditioner",
+    "aliases": [
+      "Fritz Complete",
+      "Fritz Aquatics Complete",
+      "Fritz dechlorinator"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-ammonia-binding",
+    "summary": "A concentrated conditioner for chlorine and chloramine that is also sold as binding ammonia. 5 mL treats 189 L.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 18170,
+    "active": [
+      "sodium hydroxymethanesulfinate hydrate"
+    ],
+    "risks": [
+      "lowers-oxygen"
+    ],
+    "goodFor": "Regular water changes, above all where the tap water contains chloramine.",
+    "watchOut": "Large or repeated doses can lower oxygen quickly, above all in warm water, so keep the surface moving, and never combine it with Ich-X. Fritz lists the liquid as suspected of causing genetic defects, so keep it off your skin; Nessler ammonia kits read falsely afterwards.",
+    "priceUsd": [
+      18.74,
+      18.74
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/complete-water-conditioner-4-oz-fritz"
+      },
+      {
+        "title": "Kwik Pets: Fritz Complete, with ingredient",
+        "url": "https://www.kwikpets.com/products/fritz-complete-water-conditioner-4-oz"
+      },
+      {
+        "title": "Fritz: Complete",
+        "url": "https://fritzaquatics.com/products/fritz-complete/"
+      },
+      {
+        "title": "Fritz: Complete safety data sheet",
+        "url": "https://fritzaquatics.com/wp-content/uploads/2026/06/Complete-082018-SDS.pdf"
+      },
+      {
+        "title": "Hikari: Ich-X directions",
+        "url": "https://hikariusa.com/water_quality_folder/ich_x.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aqueon-water-conditioner",
+    "brand": "Aqueon",
+    "model": "Water Conditioner",
+    "aliases": [
+      "Aqueon tap water conditioner",
+      "Aqueon dechlorinator",
+      "Aqueon conditioner"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-basic",
+    "summary": "A tap water conditioner for chlorine and heavy metals that is also sold as detoxifying ammonia. 5 mL treats 38 L.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 3580,
+    "goodFor": "Water changes in small tanks, often as a refill for the bottle that came in an Aqueon kit.",
+    "watchOut": "It is dilute: the same volume of a concentrated brand treats about five times as much water. Do not rely on its ammonia claim in a tank that is still cycling.",
+    "priceUsd": [
+      11.49,
+      11.49
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/aqueon-water-conditioner-for-tap-water-dechlorinating-80804.html"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/34057457"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "kordon-amquel-plus",
+    "brand": "Kordon",
+    "model": "AmQuel Plus",
+    "aliases": [
+      "AmQuel+",
+      "Amquel",
+      "Kordon AmQuel",
+      "Am Quel Plus"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-ammonia-binding",
+    "summary": "A conditioner for chlorine and chloramine, rated to bind about 1.2 ppm of ammonia at 5 mL for 38 L.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 3580,
+    "risks": [
+      "lowers-oxygen"
+    ],
+    "goodFor": "Tap water with chloramine, or a short ammonia problem while you arrange a large water change.",
+    "watchOut": "Each dose uses up a little oxygen, so add air in a crowded tank, and keep it away from methylene blue, malachite green, iodine and potassium permanganate, which it disables. It does not replace a filter, and Nessler ammonia kits read falsely after a dose, so use a salicylate kit.",
+    "priceUsd": [
+      15.99,
+      15.99
+    ],
+    "sources": [
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/amquel-plus-16oz"
+      },
+      {
+        "title": "Pentair AES: Kordon AmQuel Plus",
+        "url": "https://pentairaes.com/kordon-amquelr-plus.html"
+      },
+      {
+        "title": "Kordon: AmQuel Plus",
+        "url": "https://www.kordon.com/kordon/products/water-conditioner/amquel-plus"
+      },
+      {
+        "title": "Kordon: ten mistakes",
+        "url": "https://kordon.com/kordon/faq/10mistakes"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "kordon-novaqua-plus",
+    "brand": "Kordon",
+    "model": "NovAqua Plus",
+    "aliases": [
+      "NovAqua+",
+      "Novaqua",
+      "Kordon NovAqua",
+      "Nov Aqua Plus"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-basic",
+    "summary": "A dechlorinator with electrolytes, vitamins and a coating for fish. 5 mL treats 38 L.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 3630,
+    "goodFor": "Water changes where the tap water holds plain chlorine, or after fish have been handled.",
+    "watchOut": "It breaks chloramine apart but leaves the ammonia behind, so with chloramine in the tap water choose a conditioner that deals with both. Do not use it during copper or iodine treatment, since it takes the medicine out of the water.",
+    "priceUsd": [
+      13.99,
+      15.99
+    ],
+    "sources": [
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/novaqua-plus-water-conditioner-16oz"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/19669347"
+      },
+      {
+        "title": "Kordon: NovAqua Plus",
+        "url": "https://www.kordon.com/kordon/products/water-conditioner/novaqua-plus"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-aquarium-water-conditioner",
+    "brand": "Top Fin",
+    "model": "Aquarium Water Conditioner",
+    "aliases": [
+      "Top Fin conditioner",
+      "TopFin water conditioner",
+      "PetSmart water conditioner",
+      "Top Fin dechlorinator"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-basic",
+    "summary": "PetSmart's own conditioner for chlorine, chloramine and heavy metals, with aloe vera and vitamin E.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 1817,
+    "active": [
+      "aloe vera",
+      "vitamin E"
+    ],
+    "goodFor": "Small tanks and a low price at the till.",
+    "watchOut": "A bottle treats up to 1,817 L, so for a larger tank a concentrated brand costs less per water change. It makes no claim to bind ammonia.",
+    "priceUsd": [
+      5.99,
+      7.49
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/top-fin-aquarium-water-conditioner---4-16-fl-oz-55005.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-ammo-lock",
+    "brand": "API",
+    "model": "Ammo Lock",
+    "aliases": [
+      "AmmoLock",
+      "API Ammo-Lock",
+      "API ammonia detoxifier"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-ammonia-binding",
+    "summary": "A liquid sold to make ammonia less toxic and to remove chlorine and chloramine. 5 mL treats 38 L, and the label says when to repeat it and when to stop.",
+    "pack": "237 mL bottle",
+    "packTreatsL": 1790,
+    "goodFor": "An ammonia reading that you cannot bring down at once with water changes.",
+    "watchOut": "It does not remove ammonia, so tests go on showing it until the filter bacteria use it up. Change 25% of the water as well, feed less and find the cause.",
+    "priceUsd": [
+      10.99,
+      10.99
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/ammo-lock"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/api-ammo-lock-aquarium-watercare-treatment-for-fish-tanks---8-fl-oz-19673.html"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/26957917"
+      },
+      {
+        "title": "API: Ammo Lock directions",
+        "url": "https://www.apifishcare.com/products/api-ammo-lock-freshwater-and-saltwater-aquarium-ammonia-detoxifier"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-water-conditioner",
+    "brand": "Imagitarium",
+    "model": "Water Conditioner",
+    "aliases": [
+      "Petco water conditioner",
+      "Imagitarium dechlorinator",
+      "Imagitarium conditioner"
+    ],
+    "kind": "conditioner",
+    "equipmentId": "conditioner-basic",
+    "summary": "Petco's own conditioner for chlorine, chloramine and heavy metals. 5 mL treats 38 L.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 3580,
+    "goodFor": "Routine water changes if you already shop at Petco.",
+    "watchOut": "Imagitarium also sells betta, shrimp and concentrated versions with other doses, so read the label on your bottle. It makes no clear claim to bind ammonia.",
+    "priceUsd": [
+      16.99,
+      16.99
+    ],
+    "sources": [
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/imagitarium-water-conditioner"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/3477570894"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "seachem-stability",
+    "brand": "Seachem",
+    "model": "Stability",
+    "aliases": [
+      "Seachem Stability bacteria",
+      "Stability bacteria starter",
+      "Seachem bacteria"
+    ],
+    "kind": "bacteria",
+    "equipmentId": "conditioner-bottled-bacteria",
+    "summary": "Bottled bacteria in spore form for new filters. Dose 5 mL for 40 L on day one, then 5 mL for 80 L each day for a week.",
+    "pack": "250 mL bottle",
+    "packTreatsL": 4000,
+    "goodFor": "A new tank where you want a low-cost helper and are ready to test and wait.",
+    "watchOut": "Do not add fish because you have dosed it: a 2023 trial found it no faster than adding nothing over 14 days, and Seachem's own FAQ says tanks take 4 to 6 weeks. The first week uses about 55 mL for 100 L.",
+    "priceUsd": [
+      10.99,
+      10.99
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/stability.php"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/seachem-stability-aquarium-startup-water-conditioner-for-fish-tanks---338-to-85-fl-oz-17701.html"
+      },
+      {
+        "title": "Wikipedia: Fishless cycling, citing the 2023 bottled bacteria trial",
+        "url": "https://en.wikipedia.org/wiki/Fishless_cycling"
+      },
+      {
+        "title": "Aquarium Science: bacteria in a bottle in depth",
+        "url": "https://aquariumscience.org/index.php/2-8-1-bacteria-in-a-bottle-in-depth"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-quick-start",
+    "brand": "API",
+    "model": "Quick Start",
+    "aliases": [
+      "API QuickStart",
+      "API Quick Start nitrifying bacteria",
+      "API bacteria"
+    ],
+    "kind": "bacteria",
+    "equipmentId": "conditioner-bottled-bacteria",
+    "summary": "Bottled nitrifying bacteria for new tanks, water changes and filter changes. 10 mL treats 38 L.",
+    "pack": "237 mL bottle",
+    "packTreatsL": 900,
+    "goodFor": "An optional extra while you cycle a tank and test the water.",
+    "watchOut": "The label invites you to add fish at once, but a 2023 trial found it no better than adding nothing over 14 days. Wait until ammonia and nitrite both stay at zero.",
+    "priceUsd": [
+      13.58,
+      13.58
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/quick-start"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/api-quick-startandtrade-aquarium-water-conditioner---4-to-16-fl-oz-17677.html"
+      },
+      {
+        "title": "Wikipedia: Fishless cycling, citing the 2023 bottled bacteria trial",
+        "url": "https://en.wikipedia.org/wiki/Fishless_cycling"
+      },
+      {
+        "title": "Aquarium Science: bacteria in a bottle in depth",
+        "url": "https://aquariumscience.org/index.php/2-8-1-bacteria-in-a-bottle-in-depth"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fritzzyme-7-freshwater",
+    "brand": "FritzZyme",
+    "model": "7 Freshwater",
+    "aliases": [
+      "Fritz Zyme 7",
+      "FritzZyme 7",
+      "Fritz 7",
+      "Fritz bacteria"
+    ],
+    "kind": "bacteria",
+    "equipmentId": "conditioner-bottled-bacteria",
+    "summary": "Live nitrifying bacteria in liquid. A new tank takes 119 mL for 38 L, and a running tank a quarter of that, though older labels say half.",
+    "pack": "473 mL bottle",
+    "packTreatsL": 151,
+    "goodFor": "Fishless cycling in a small or medium tank, together with an ammonia source and test kits.",
+    "watchOut": "The bacteria die if they freeze or overheat, so check the date and how the shop stores it. Fritz cites a university test, but we could not find the report, so test the water before you add fish.",
+    "priceUsd": [
+      12.79,
+      15.29
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/fritzzyme-7-freshwater-32-oz-fritz-aquatics/"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/867704101"
+      },
+      {
+        "title": "Fritz: FritzZyme 7",
+        "url": "https://fritzaquatics.com/products/fritzzyme-7-freshwater/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "drtims-aquatics-one-and-only-freshwater",
+    "brand": "DrTim's Aquatics",
+    "model": "One & Only Freshwater",
+    "aliases": [
+      "Dr Tim's One and Only",
+      "Dr. Tims One & Only",
+      "DrTims bacteria",
+      "One and Only nitrifying bacteria"
+    ],
+    "kind": "bacteria",
+    "equipmentId": "conditioner-bottled-bacteria",
+    "summary": "Live nitrifying bacteria for new freshwater tanks. The 118 mL bottle is sized for 227 L.",
+    "pack": "118 mL bottle",
+    "packTreatsL": 227,
+    "goodFor": "Fishless cycling with DrTim's ammonium chloride, which is how the maker tells you to use it.",
+    "watchOut": "It lasts about 6 months at room temperature and longer in a fridge, so check the date. Informal tests gave it a possible edge over other bottles, but that is weak evidence, so keep testing the water.",
+    "priceUsd": [
+      19.99,
+      19.99
+    ],
+    "sources": [
+      {
+        "title": "DrTim's Aquatics: One & Only",
+        "url": "https://www.drtimsaquatics.com/products/one-and-only-live-nitrifying-bacteria/"
+      },
+      {
+        "title": "AquaCave: DrTim's One & Only sizes and prices",
+        "url": "https://aquacave.com/drtims-aquatics-freshwater-one-only-128oz.html"
+      },
+      {
+        "title": "Aquarium Science: bacteria in a bottle in depth",
+        "url": "https://aquariumscience.org/index.php/2-8-1-bacteria-in-a-bottle-in-depth"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "tetra-safestart-plus",
+    "brand": "Tetra",
+    "model": "SafeStart Plus",
+    "aliases": [
+      "Tetra SafeStart",
+      "Safe Start",
+      "Tetra Safe Start Plus",
+      "SafeStart bacteria"
+    ],
+    "kind": "bacteria",
+    "equipmentId": "conditioner-bottled-bacteria",
+    "summary": "Live nitrifying bacteria that you pour into a new tank as one whole bottle.",
+    "pack": "250 mL bottle",
+    "goodFor": "A new tank with very few fish planned, or a fishless cycle.",
+    "watchOut": "It does not make a tank safe at once: in a 2023 trial it brought ammonia down over 14 days, and not to zero. Keep it from heat and frost, and go by your own label, since shops disagree on how much water a bottle covers.",
+    "priceUsd": [
+      18.09,
+      26.99
+    ],
+    "sources": [
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/safestart-8-45oz"
+      },
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/tetra-safestart-plus-water-treatment"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/27172340"
+      },
+      {
+        "title": "Wikipedia: Fishless cycling, citing the 2023 bottled bacteria trial",
+        "url": "https://en.wikipedia.org/wiki/Fishless_cycling"
+      },
+      {
+        "title": "Aquarium Science: bacteria in a bottle in depth",
+        "url": "https://aquariumscience.org/index.php/2-8-1-bacteria-in-a-bottle-in-depth"
+      },
+      {
+        "title": "Scagnelli et al. 2023: quick-start nitrifying products",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1557506322000842"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fritz-turbostart-700-freshwater",
+    "brand": "Fritz",
+    "model": "TurboStart 700 Freshwater",
+    "aliases": [
+      "FritzZyme TurboStart",
+      "Turbo Start 700",
+      "Fritz Turbo Start",
+      "TurboStart"
+    ],
+    "kind": "bacteria",
+    "equipmentId": "conditioner-bottled-bacteria",
+    "summary": "A chilled, concentrated form of the bacteria in FritzZyme 7. The maker rates it 15 times as strong.",
+    "pack": "118 mL bottle",
+    "packTreatsL": 757,
+    "goodFor": "Starting a large tank, or replacing a filter that has lost its bacteria.",
+    "watchOut": "Buy it from a fridge and keep it in one, since shops give its chilled life as only 4 or 6 months. The maker says it cycles a tank in five days; we found no independent test of that, so confirm it with a kit.",
+    "priceUsd": [
+      28.04,
+      28.04
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/turbostart-700-freshwater-4-oz-live-nitrifying-bacteria-fritz/"
+      },
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/fritzzyme-turbostart-700-freshwater-16oz"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-stress-zyme",
+    "brand": "API",
+    "model": "Stress Zyme",
+    "aliases": [
+      "API Stress Zyme Plus",
+      "StressZyme",
+      "Stress Zyme+"
+    ],
+    "kind": "bacteria",
+    "equipmentId": "conditioner-bottled-bacteria",
+    "summary": "Live bacteria sold to digest sludge and waste in a running tank. 5 mL treats 38 L once a week.",
+    "pack": "237 mL bottle",
+    "packTreatsL": 1790,
+    "goodFor": "An established tank, as an optional extra beside water changes and gravel cleaning.",
+    "watchOut": "It is easily confused with Stress Coat, which removes chlorine; this bottle does not. It is not a way to skip cycling, and a siphon removes sludge more surely.",
+    "priceUsd": [
+      10.59,
+      10.59
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/stress-zyme"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/api-stress-zyme-aquarium-maintenance-water-conditioner---8-fl-oz-to-1-gallon-17520.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "drtims-aquatics-ammonium-chloride",
+    "brand": "DrTim's Aquatics",
+    "model": "Ammonium Chloride",
+    "aliases": [
+      "Dr Tim's ammonia",
+      "Dr. Tims ammonium chloride",
+      "ammonia for fishless cycling",
+      "bottled ammonia"
+    ],
+    "kind": "water-additive",
+    "summary": "A measured ammonia source for cycling a tank without fish. About 1 drop per litre gives roughly 2 mg/L of ammonia nitrogen, but older bottles give another drop count, so go by yours.",
+    "pack": "60 mL bottle",
+    "packTreatsL": 1136,
+    "active": [
+      "ammonium chloride"
+    ],
+    "goodFor": "Fishless cycling, when you want to feed the filter bacteria a known amount.",
+    "watchOut": "Never use it with animals in the tank, and stop adding it if ammonia or nitrite passes 5 mg/L. It is harmful if swallowed and irritates the eyes; a full cycle takes about three doses, so one bottle covers a tank of about 380 L.",
+    "priceUsd": [
+      3.99,
+      5.79
+    ],
+    "sources": [
+      {
+        "title": "DrTim's Aquatics: ammonium chloride",
+        "url": "https://www.drtimsaquatics.com/products/ammonium-chloride/"
+      },
+      {
+        "title": "DrTim's Aquatics: 1 drop or 4 drops",
+        "url": "https://www.drtimsaquatics.com/blog/ammonium-chloride-1-drop-or-4-drops/"
+      },
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/dr-tims-ammonium-chloride-solution-2-oz"
+      },
+      {
+        "title": "Bulk Reef Supply product page",
+        "url": "https://www.bulkreefsupply.com/ammonium-chloride-for-fishless-cycles-dr-tim-s.html"
+      },
+      {
+        "title": "Chewy product page",
+        "url": "https://www.chewy.com/dr-tims-aquatics-ammonium-chloride/dp/132038"
+      },
+      {
+        "title": "Aquatics Unlimited: DrTim's ammonium chloride",
+        "url": "https://aquaticsunlimited.com/product/dr-tims-ammonium-chloride-2oz/"
+      },
+      {
+        "title": "DrTim's Aquatics: ammonium chloride safety data sheet",
+        "url": "https://cdn.shopify.com/s/files/1/0751/0671/3772/files/DrTims_AmmoniumChloride_SDS_Jan2020_1.pdf?v=1780141918"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-equilibrium",
+    "brand": "Seachem",
+    "model": "Equilibrium",
+    "aliases": [
+      "Seachem Equilibrium GH booster",
+      "Equilibrium GH",
+      "Seachem GH"
+    ],
+    "kind": "water-additive",
+    "equipmentId": "remineraliser-gh",
+    "summary": "A mineral powder that raises general hardness with potassium, calcium and magnesium. 16 g lifts 80 L by about 3 degrees.",
+    "pack": "300 g tub",
+    "packTreatsL": 1500,
+    "goodFor": "Planted tanks filled with RO water or very soft tap water.",
+    "watchOut": "Raise GH slowly, since a sudden change stresses the animals, and dose only the new water at a change, never a top-up for evaporation. It does not raise KH, so it will not steady a falling pH, and it can leave a haze for 30 minutes.",
+    "priceUsd": [
+      8.29,
+      15.53
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/equilibrium.php"
+      },
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/seachem-equilibrium-10-6-oz"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/33002059"
+      },
+      {
+        "title": "Seachem: Equilibrium and tank inhabitants",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/360008601793-FAQ-Can-I-use-Seachem-Equilibrium-in-a-tank-where-I-m-keeping"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-neutral-regulator",
+    "brand": "Seachem",
+    "model": "Neutral Regulator",
+    "aliases": [
+      "Seachem Neutral Regulator pH 7",
+      "Neutral Regulator",
+      "pH 7.0 buffer"
+    ],
+    "kind": "water-additive",
+    "summary": "A phosphate buffer that moves water towards pH 7.0 and also removes chlorine and chloramine. The dose is 5 g for 40 to 80 L.",
+    "pack": "250 g tub",
+    "active": [
+      "phosphate buffers"
+    ],
+    "goodFor": "Soft tap water with an unsteady pH, in a tank without many plants.",
+    "watchOut": "Never add it during Cupramine treatment, since it can make the copper more toxic. It struggles where KH is high, lowers GH and can turn hard water cloudy, and its phosphate may feed algae, so most fish do better with your steady tap pH.",
+    "priceUsd": [
+      8,
+      12.99
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/neutral-regulator.php"
+      },
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/neutral-regulator-250g-seachem/"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/seachem-neutral-regulatorandtrade-water-conditioner-for-freshwater-aquariums-and-fishtanks---88-oz-17652.html"
+      },
+      {
+        "title": "Seachem Acid Regulator page",
+        "url": "https://www.seachem.com/acid-regulator.php"
+      },
+      {
+        "title": "Seachem Alkaline Regulator page",
+        "url": "https://www.seachem.com/alkaline-regulator.php"
+      },
+      {
+        "title": "Seachem: Neutral Regulator with other products",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/360005296913-FAQ-Can-I-use-Seachem-Neutral-Regulator-together-with"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-ph-up",
+    "brand": "API",
+    "model": "pH Up",
+    "aliases": [
+      "API PH Up",
+      "pH raiser",
+      "API pH increaser"
+    ],
+    "kind": "water-additive",
+    "summary": "A phosphate-free liquid that raises pH. 1 mL treats 38 L, then you wait and test again.",
+    "pack": "118 mL bottle",
+    "packTreatsL": 4480,
+    "goodFor": "A rare, small correction after you have tested pH, KH and ammonia.",
+    "watchOut": "Raising pH makes any ammonia in the water more toxic, and a fast change harms fish, so move it by no more than 0.2 a day. The liquid can damage your eyes badly, so protect them; if KH is low the pH will slide back, so raise KH instead.",
+    "priceUsd": [
+      7.08,
+      7.08
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/ph-up"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/pond-care/api-ph-up-adjuster-freshwater-aquarium-water-conditioner-for-aquarium-ph-control-17647.html"
+      },
+      {
+        "title": "API: pH Up safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--lXOTeb-_--/umds8jq0ncrgllnizhcn.pdf"
+      },
+      {
+        "title": "University of Maryland: cichlid care and ammonia",
+        "url": "https://science.umd.edu/biology/cichlid/protocols/Basic/SOP.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-ph-down",
+    "brand": "API",
+    "model": "pH Down",
+    "aliases": [
+      "API PH Down",
+      "pH lowerer",
+      "API pH decreaser"
+    ],
+    "kind": "water-additive",
+    "summary": "A liquid that lowers pH. 1 mL treats 38 L, then you wait and test again.",
+    "pack": "118 mL bottle",
+    "packTreatsL": 4480,
+    "goodFor": "Small corrections after you have tested KH. Mixing in RO water is the steadier way to keep soft-water fish.",
+    "watchOut": "It contains sulphuric acid, which burns skin and eyes badly, so wear gloves and eye protection and never pour water into it. With very low KH the pH can crash, and in hard water it climbs back within days, so move it by no more than 0.2 a day.",
+    "priceUsd": [
+      5.88,
+      5.88
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/ph-down"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/pond-care/api-ph-down-adjuster-aquarium-water-conditioner-for-aquarium-ph-control-17643.html"
+      },
+      {
+        "title": "API: pH Down safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--TglTvYau--/qevoike2bdrhesvc2a8m.pdf"
+      },
+      {
+        "title": "API: why KH matters",
+        "url": "https://www.apifishcare.com/products/api-general-carbonate-hardness-test-kit"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "saltyshrimp-bee-shrimp-mineral-gh-plus",
+    "brand": "SaltyShrimp",
+    "model": "Bee Shrimp Mineral GH+",
+    "aliases": [
+      "Salty Shrimp GH+",
+      "SaltyShrimp GH plus",
+      "Salty Shrimp Bee Mineral",
+      "shrimp GH booster"
+    ],
+    "kind": "water-additive",
+    "equipmentId": "remineraliser-gh",
+    "summary": "A mineral powder that raises GH but not KH in RO water. About 3 g in 20 L gives roughly 6 degrees.",
+    "pack": "110 g jar",
+    "packTreatsL": 700,
+    "goodFor": "Crystal, bee and other Caridina shrimp kept in RO water over an active soil.",
+    "watchOut": "It is the wrong jar for most cherry shrimp keepers, who need the GH/KH+ version. Mix it into new water before it goes in the tank, and measure with a TDS meter.",
+    "priceUsd": [
+      17.99,
+      28
+    ],
+    "sources": [
+      {
+        "title": "The Shrimp Farm: Bee Shrimp Mineral GH+",
+        "url": "https://www.theshrimpfarm.com/saly-shrimp-bee-mineral-gh.html"
+      },
+      {
+        "title": "Shrimpy Business: Salty Shrimp GH+",
+        "url": "https://shrimpybusiness.com/products/salty-shrimp-gh"
+      },
+      {
+        "title": "AZ Aqua: Bee Shrimp Mineral GH+",
+        "url": "https://www.azaqua.nl/en/shrimp-products/bee-shrimp-mineral-gh"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "weco-wonder-shell-large",
+    "brand": "Weco",
+    "model": "Wonder Shell Large",
+    "aliases": [
+      "Wonder Shell",
+      "Wonder Shells",
+      "Weco Wonder Shells",
+      "mineral shell for snails"
+    ],
+    "kind": "water-additive",
+    "summary": "A mineral block that dissolves slowly and adds calcium and magnesium to the water.",
+    "pack": "1 large block",
+    "active": [
+      "calcium carbonate",
+      "sodium thiosulfate",
+      "magnesium sulfate"
+    ],
+    "goodFor": "Snails and shrimp in soft water, when you do not want to weigh powders.",
+    "watchOut": "You cannot tell how much hardness it adds without testing, so check GH weekly. Shops list a dechlorinator in it, but sources disagree, so keep treating tap water as usual.",
+    "priceUsd": [
+      3.36,
+      3.36
+    ],
+    "sources": [
+      {
+        "title": "Kwik Pets: Weco Wonder Shell Large",
+        "url": "https://www.kwikpets.com/products/weco-wonder-shell-natural-minerals-large"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/162392344"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-accu-clear",
+    "brand": "API",
+    "model": "Accu-Clear",
+    "aliases": [
+      "AccuClear",
+      "API Accu Clear",
+      "API water clarifier"
+    ],
+    "kind": "water-additive",
+    "summary": "A clarifier that clumps fine floating particles so that the filter can catch them. 2 mL treats 38 L.",
+    "pack": "237 mL bottle",
+    "packTreatsL": 4480,
+    "goodFor": "Dust from new sand or gravel that has not settled after a few days.",
+    "watchOut": "It hides the cause of cloudy water, and in a new tank the haze is often a bacterial bloom that clears without help. Do not overdose, and wait 24 hours before a second dose.",
+    "priceUsd": [
+      9.49,
+      9.49
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/accu-clear"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/api-accu-clear-aquarium-water-clairifier-for-freshwater-fish-tanks---4-to-8-fl-oz-17586.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-algaefix",
+    "brand": "API",
+    "model": "AlgaeFix",
+    "aliases": [
+      "Algae Fix",
+      "API Algae Fix",
+      "API algaecide"
+    ],
+    "kind": "water-additive",
+    "summary": "An algae killer for green water and hair algae in freshwater tanks. It is a registered pesticide, so follow the label for how much and how often.",
+    "pack": "237 mL bottle",
+    "packTreatsL": 8970,
+    "active": [
+      "Poly[oxyethylene(dimethyliminio)ethylene(dimethyliminio)ethylene dichloride] 4.5%"
+    ],
+    "risks": [
+      "shrimp",
+      "lowers-oxygen"
+    ],
+    "goodFor": "A fish-only or planted tank where less light, less food and more water changes have not been enough.",
+    "watchOut": "Never use it with shrimp, crabs or crayfish in the tank, and never overdose. Dying algae uses up oxygen, so keep the water well aired and take it out as it loosens; wear gloves, and fix the light or nutrients or it returns.",
+    "priceUsd": [
+      12.49,
+      12.49
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/algaefix"
+      },
+      {
+        "title": "EPA registered label for AlgaeFix",
+        "url": "https://www3.epa.gov/pesticides/chem_search/ppls/008709-00008-20191114.pdf"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/water-care-and-conditioning/api-algaefix-aquarium-algae-control-for-freshwater-fish-tanks---4-to-16-fl-oz-17661.html"
+      },
+      {
+        "title": "API: AlgaeFix directions",
+        "url": "https://www.apifishcare.com/products/api-algaefix-algae-control"
+      },
+      {
+        "title": "EPA label, May 2026",
+        "url": "https://www3.epa.gov/pesticides/chem_search/ppls/008709-00008-20260527.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "brightwell-aquatics-blackwater",
+    "brand": "Brightwell Aquatics",
+    "model": "BlackWater",
+    "aliases": [
+      "Brightwell Blackwater",
+      "blackwater extract",
+      "black water extract",
+      "tannin extract"
+    ],
+    "kind": "water-additive",
+    "summary": "A humic and fulvic acid extract for the tea-coloured water of blackwater rivers.",
+    "pack": "250 mL bottle",
+    "active": [
+      "humic acid",
+      "fulvic acid"
+    ],
+    "goodFor": "Bettas, tetras and other fish from soft, dark water, if you like the look and do not want to soak leaves.",
+    "watchOut": "It makes the water slightly more acid and may soften it a little, but it is no substitute for RO water in a hard-water area. Purigen strips the colour out quickly, and activated carbon does so more slowly.",
+    "priceUsd": [
+      6.84,
+      9.59
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/blackwater-250ml-brightwell/"
+      },
+      {
+        "title": "Bulk Reef Supply: Brightwell BlackWater",
+        "url": "https://fresh.bulkreefsupply.com/blackwater-conditioner-250-ml-brightwell-aquatics.html"
+      },
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/purigen.php"
+      },
+      {
+        "title": "Brightwell Aquatics: BlackWater",
+        "url": "https://www.brightwellaquatics.com/products/blackwatert.php"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "seachem-purigen-100-ml",
+    "brand": "Seachem",
+    "model": "Purigen 100 mL",
+    "aliases": [
+      "Purigen",
+      "Seachem Purigen",
+      "Purigen bag"
+    ],
+    "kind": "media",
+    "equipmentId": "chemical-media-purigen",
+    "summary": "Resin beads that take up dissolved waste and clear yellow or brown water. They darken as they fill up.",
+    "pack": "100 mL",
+    "packTreatsL": 400,
+    "goodFor": "Clear water in a display tank, once the filter has cycled.",
+    "watchOut": "Never recharge it if you have used an amine-based slime coat product, since it can then release toxic chloramine, and follow every bleach, rinse and dechlorinator step that Seachem gives. Use a bag with a mesh of 180 microns or finer, or the beads escape.",
+    "priceUsd": [
+      9.89,
+      9.89
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/purigen.php"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filter-media/seachem-purigen-premium-synthetic-absorbent---aquarium-filter-media-70897.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-matrix-250-ml",
+    "brand": "Seachem",
+    "model": "Matrix 250 mL",
+    "aliases": [
+      "Seachem Matrix",
+      "Matrix bio media",
+      "Matrix filter media"
+    ],
+    "kind": "media",
+    "summary": "Porous stone pieces of about 10 mm that give filter bacteria a place to live. 250 mL serves 200 L.",
+    "pack": "250 mL",
+    "packTreatsL": 200,
+    "goodFor": "Filling the biological section of a canister or hang-on-back filter. It does not need replacing.",
+    "watchOut": "It does nothing until bacteria settle on it, so add it beside your old media and rinse it in tank water, never under the tap. Older packs give another dose, and lower nitrate is not certain.",
+    "priceUsd": [
+      8.79,
+      8.79
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/matrix.php"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filter-media/seachem-matrixandtrade---aquarium-filter-media-45321.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-phosguard-250-ml",
+    "brand": "Seachem",
+    "model": "PhosGuard 250 mL",
+    "aliases": [
+      "Phosguard",
+      "Seachem Phosguard",
+      "phosphate remover"
+    ],
+    "kind": "media",
+    "summary": "White aluminium oxide beads that take phosphate out of the water. 85 mL serves about 400 L.",
+    "pack": "250 mL",
+    "packTreatsL": 1176,
+    "active": [
+      "aluminium oxide"
+    ],
+    "goodFor": "A fish-only tank with a high phosphate reading after you have cut feeding and changed water.",
+    "watchOut": "It gives off heat when it gets wet, so add the beads to plenty of fresh water, never water to the beads, and rinse them before use. Plants need phosphate, so it can slow them, and in acid water some aluminium can dissolve.",
+    "priceUsd": [
+      7.15,
+      7.15
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/phosguard.php"
+      },
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/phosguard-phosphate-remover-250-ml-seachem/"
+      },
+      {
+        "title": "Seachem: PhosGuard data sheet",
+        "url": "https://www.seachem.com/download.php?f=articles%2FPhosGuard.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-matrixcarbon-250-ml",
+    "brand": "Seachem",
+    "model": "MatrixCarbon 250 mL",
+    "aliases": [
+      "Matrix Carbon",
+      "Seachem carbon",
+      "activated carbon",
+      "aquarium charcoal"
+    ],
+    "kind": "media",
+    "summary": "Round beads of activated carbon that remove colour, smells and medicine residue. 250 mL serves 400 L for several months.",
+    "pack": "250 mL",
+    "packTreatsL": 400,
+    "active": [
+      "activated carbon from bituminous coal"
+    ],
+    "goodFor": "Clearing medicine after a treatment, or removing a smell or tint.",
+    "watchOut": "Take it out before you dose most medicines, or it will remove them, and follow the medicine's label. Do not count on it to clear every medicine, chelated copper for one, and it does not remove ammonia or nitrate.",
+    "priceUsd": [
+      7.73,
+      7.73
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/matrixcarbon.php"
+      },
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/matrixcarbon-250-ml-seachem/"
+      },
+      {
+        "title": "Seachem: CupriSorb",
+        "url": "https://www.seachem.com/cuprisorb.php"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aquarium-co-op-easy-green",
+    "brand": "Aquarium Co-Op",
+    "model": "Easy Green",
+    "aliases": [
+      "Easy Green fertilizer",
+      "Aquarium Coop Easy Green",
+      "Co-Op Easy Green"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-all-in-one",
+    "summary": "An all-in-one liquid plant food with nitrogen, phosphate, potassium and trace elements. One pump treats 38 L.",
+    "pack": "500 mL pump bottle",
+    "packTreatsL": 18900,
+    "active": [
+      "nitrogen 2.66%",
+      "phosphate 0.46%",
+      "potash 9.21%"
+    ],
+    "goodFor": "Most planted tanks in low or medium light, if you want one bottle and a simple weekly dose.",
+    "watchOut": "It adds nitrate by design, so test first in a tank with many fish, and at 50 ppm or more change water before you dose again. Root feeders such as swords still want root tabs.",
+    "priceUsd": [
+      14.99,
+      23.99
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op product page",
+        "url": "https://www.aquariumcoop.com/products/easy-green"
+      },
+      {
+        "title": "Aquarium Co-Op: Easy Green nutrients per pump",
+        "url": "https://www.aquariumcoop.com/blogs/faqs/easy-green-nutrients-per-pump"
+      },
+      {
+        "title": "Aquarium Co-Op: plant fertiliser guide",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/aquarium-plant-fertilizer-guide"
+      },
+      {
+        "title": "Nature Aquariums: Easy Green",
+        "url": "https://natureaquariums.com/products/easy-green-all-in-one-fertilizer"
+      },
+      {
+        "title": "Aquarium Co-Op: Easy Green and nitrate",
+        "url": "https://www.aquariumcoop.com/blogs/faqs/why-is-easy-green-raising-my-nitrate-level"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aquarium-co-op-easy-root-tabs",
+    "brand": "Aquarium Co-Op",
+    "model": "Easy Root Tabs",
+    "aliases": [
+      "Easy Root Tabs",
+      "Aquarium Coop root tabs",
+      "Co-Op root tabs"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-root-tabs",
+    "summary": "Plant food tablets that you push at least 2.5 cm deep into the substrate, near the roots.",
+    "pack": "20 tabs",
+    "goodFor": "Swords, crypts and other root feeders in sand or plain gravel.",
+    "watchOut": "They feed only the plants close by, and a big sword needs several. Plants tied to wood or rock get nothing from them.",
+    "priceUsd": [
+      7.99,
+      7.99
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op product page",
+        "url": "https://www.aquariumcoop.com/products/easy-root-tabs"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-flourish",
+    "brand": "Seachem",
+    "model": "Flourish",
+    "aliases": [
+      "Flourish Comprehensive",
+      "Seachem Flourish Comprehensive",
+      "Seachem plant food"
+    ],
+    "kind": "fertiliser",
+    "summary": "A liquid of trace elements for plants, with very little nitrogen or phosphate. 5 mL treats 250 L once or twice a week.",
+    "pack": "500 mL bottle",
+    "packTreatsL": 25000,
+    "active": [
+      "nitrogen 0.07%",
+      "phosphate 0.01%",
+      "potash 0.37%",
+      "calcium 0.14%",
+      "magnesium 0.11%"
+    ],
+    "goodFor": "Planted tanks where fish waste already supplies nitrogen and phosphate.",
+    "watchOut": "It is not a complete feed in spite of the name: with few fish, pale or stunted plants need an all-in-one instead. It holds a trace of copper, which the maker calls safe for shrimp at the label dose.",
+    "priceUsd": [
+      16.99,
+      16.99
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/flourish.php"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/plant-care/seachem-flourish-freshwater-aquarium-comprehensive-plant-supplement-18101.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-flourish-excel",
+    "brand": "Seachem",
+    "model": "Flourish Excel",
+    "aliases": [
+      "Excel",
+      "Seachem Excel",
+      "liquid carbon",
+      "liquid CO2"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-liquid-carbon",
+    "summary": "A liquid carbon supplement for plants. The usual dose is 5 mL for 200 L each day or every other day.",
+    "pack": "500 mL bottle",
+    "packTreatsL": 20000,
+    "active": [
+      "polycycloglutaracetal"
+    ],
+    "risks": [
+      "plants"
+    ],
+    "goodFor": "Low-light tanks without CO2, if you will keep up the dosing.",
+    "watchOut": "An overdose can kill shrimp and fish, so measure each dose, and the liquid irritates skin and eyes and can set off asthma, so do not breathe it in. Elodea and Vallisneria can melt, and it gives less growth than CO2 gas.",
+    "priceUsd": [
+      10.09,
+      17.78
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/flourish-excel.php"
+      },
+      {
+        "title": "Seachem safety data sheet: Flourish Excel",
+        "url": "https://customerportal.seachem.com/SDSResources/46/46.html"
+      },
+      {
+        "title": "Seachem FAQ: Excel and Vallisneria",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/115000426233-FAQ-Will-Seachem-Flourish-Excel-kill-my-Vals-or-will-they-adapt-over-time"
+      },
+      {
+        "title": "The Aquarium Wiki: Excel",
+        "url": "https://assets.theaquariumwiki.com/wiki/Excel"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/plant-care/seachem-flourish-excelandtrade-for-live-aquarium-plants-70500.html"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/25252641"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-flourish-tabs",
+    "brand": "Seachem",
+    "model": "Flourish Tabs",
+    "aliases": [
+      "Flourish root tabs",
+      "Seachem root tabs",
+      "Seachem Flourish Tabs 10 pack"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-root-tabs",
+    "summary": "Root tablets with iron and trace elements. Place one every 10 to 15 cm and renew them after 3 to 4 months.",
+    "pack": "10 tabs",
+    "goodFor": "Root feeders in plain gravel or sand, in a tank with plenty of fish.",
+    "watchOut": "They hold almost no nitrogen and no phosphate, so they do not feed heavy growers fully. A 38 L tank takes 6 tabs, which makes a large tank costly, and far more than that can stress fish, plants and filter bacteria.",
+    "priceUsd": [
+      9.89,
+      9.89
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/flourish-tabs.php"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/45070899"
+      },
+      {
+        "title": "Seachem: overdosing Flourish Tabs",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/360009011534-FAQ-Is-it-possible-to-overdose-Seachem-Flourish-Tabs"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "nilocg-thrive",
+    "brand": "NilocG",
+    "model": "Thrive",
+    "aliases": [
+      "Nilocg Thrive",
+      "Thrive fertilizer",
+      "Niloc G Thrive",
+      "Thrive all in one"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-all-in-one",
+    "summary": "An all-in-one liquid plant food. One 2 mL pump in 40 L adds about 6 ppm of nitrate, plus phosphate, potassium and iron.",
+    "pack": "500 mL pump bottle",
+    "packTreatsL": 9460,
+    "goodFor": "Well-planted tanks with medium or high light.",
+    "watchOut": "It is strong, so a low-light tank needs much less or it grows algae. Thrive S is the copper-free version sold for shrimp tanks, and Thrive C is for low-tech tanks: check the letter on the bottle.",
+    "priceUsd": [
+      27.99,
+      27.99
+    ],
+    "sources": [
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/5682352257"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/5665821271"
+      },
+      {
+        "title": "Backwater Aquatics: NilocG Thrive 500 mL",
+        "url": "https://backwateraquatics.com/product/nilocg-thrive-all-in-one-liquid-fertilizer-500ml/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-leaf-zone",
+    "brand": "API",
+    "model": "Leaf Zone",
+    "aliases": [
+      "LeafZone",
+      "API plant food",
+      "API Leaf Zone fertilizer"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-iron",
+    "summary": "A liquid with iron and potassium for plants. 5 mL treats 38 L once a week.",
+    "pack": "237 mL bottle",
+    "packTreatsL": 1790,
+    "active": [
+      "chelated iron",
+      "potassium"
+    ],
+    "goodFor": "New leaves that come in pale or yellow in a tank with plenty of fish.",
+    "watchOut": "It has no nitrogen or phosphate, so it cannot feed a planted tank alone, and old leaves that yellow first point to another shortage. The liquid irritates skin and eyes and can cause a skin allergy, so wash off splashes.",
+    "priceUsd": [
+      8.18,
+      8.18
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/leaf-zone"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/plant-care/api-leaf-zone-aquarium-plant-fertilizer-for-live-aquarium-plants-17885.html"
+      },
+      {
+        "title": "API: Leaf Zone safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--YpfRf5Vm--/nv2bxz0s1a77tbcs1crc.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-co2-booster",
+    "brand": "API",
+    "model": "CO2 Booster",
+    "aliases": [
+      "API liquid CO2",
+      "API CO2",
+      "API liquid carbon"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-liquid-carbon",
+    "summary": "A liquid carbon supplement, not CO2 gas. 1 mL treats 38 L each day.",
+    "pack": "237 mL bottle",
+    "packTreatsL": 8970,
+    "active": [
+      "glutaraldehyde 1.6%"
+    ],
+    "risks": [
+      "plants"
+    ],
+    "goodFor": "Small low-light planted tanks without a gas system.",
+    "watchOut": "It contains glutaraldehyde, a disinfectant: an overdose can harm fish and shrimp, and the liquid irritates skin and eyes and can set off asthma, so do not breathe it in. Vallisneria and elodea can melt, so start low with them, and expect far less growth than from CO2 gas.",
+    "priceUsd": [
+      10.58,
+      10.58
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/co2-booster"
+      },
+      {
+        "title": "API CO2 Booster safety data sheet, 2013",
+        "url": "https://beta.lakeland.edu/AboutUs/MSDS/PDFs/2431/Plant%20CO2%20Booster%20(API)%201-1-13.pdf"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/plant-care/api-co2-booster-freshwater-aquarium-plant-supplement-for-live-aquarium-plants-17875.html"
+      },
+      {
+        "title": "API: CO2 Booster safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--ob1YbQRL--/x0ewgaopzi1rtnkbkrcx.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-root-tabs",
+    "brand": "API",
+    "model": "Root Tabs",
+    "aliases": [
+      "API root tablets",
+      "API Root Tabs 10 count",
+      "API plant tabs"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-root-tabs",
+    "summary": "Root tablets with iron and potassium. A 38 L tank takes about 6, renewed each month.",
+    "pack": "10 tabs",
+    "active": [
+      "nitrogen 3%",
+      "phosphate 1%",
+      "potash 1%",
+      "iron"
+    ],
+    "goodFor": "A few root feeders in a small gravel tank.",
+    "watchOut": "They are a weak feed, with 3% nitrogen and 1% phosphate. Monthly renewal makes them dear in a large tank, so compare the cost for a year with tabs that last longer.",
+    "priceUsd": [
+      9.98,
+      10.99
+    ],
+    "sources": [
+      {
+        "title": "API product page",
+        "url": "https://apifishcare.com/product/root-tabs"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/plant-food-and-fertilizers/api-root-tabs-aquarium-plant-fertilizer--10-count-for-live-aquarium-plants-92139.html"
+      },
+      {
+        "title": "API: fertiliser registrations",
+        "url": "https://www.apifishcare.com/regulatory"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tropica-premium-nutrition-300-ml",
+    "brand": "Tropica",
+    "model": "Premium Nutrition 300 mL",
+    "aliases": [
+      "Tropica Premium",
+      "Tropica Premium fertiliser"
+    ],
+    "kind": "fertiliser",
+    "summary": "A liquid of potassium, iron, magnesium and trace elements with no nitrogen or phosphate. Dose 6 mL for 50 L a week.",
+    "pack": "300 mL pump bottle",
+    "packTreatsL": 2500,
+    "active": [
+      "iron",
+      "magnesium",
+      "trace elements"
+    ],
+    "goodFor": "Planted tanks with many fish, or slow growers, where waste supplies the rest.",
+    "watchOut": "In a tank with few fish and fast plants it leaves them short of nitrogen, so choose Specialised Nutrition there.",
+    "priceUsd": [
+      29.99,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "Tropica: Premium Nutrition",
+        "url": "https://tropica.com/en/plant-care/liquid-fertilisers/premium-nutrition/"
+      },
+      {
+        "title": "Glass Aqua: Tropica Premium Nutrition",
+        "url": "https://shop.glassaqua.com/products/tropica-premium-nutrition-liquid-fertilizer"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "tropica-specialised-nutrition-300-ml",
+    "brand": "Tropica",
+    "model": "Specialised Nutrition 300 mL",
+    "aliases": [
+      "Tropica Specialised",
+      "Tropica Specialized Nutrition",
+      "Tropica Specialised fertiliser"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-all-in-one",
+    "summary": "A complete liquid plant food that includes nitrogen and phosphorus. Dose 6 mL, or 3 pumps, for 50 L a week.",
+    "pack": "300 mL pump bottle",
+    "packTreatsL": 2500,
+    "active": [
+      "nitrogen",
+      "phosphorus",
+      "trace elements"
+    ],
+    "goodFor": "Tanks packed with plants and lightly stocked with fish.",
+    "watchOut": "In a tank with many fish or slow plants the extra nutrients tend to feed algae. Start at half the dose and watch the glass.",
+    "priceUsd": [
+      29.99,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "Tropica: Specialised Nutrition",
+        "url": "https://tropica.com/en/plant-care/liquid-fertilisers/specialised-nutrition/"
+      },
+      {
+        "title": "Glass Aqua: Tropica Specialised Nutrition",
+        "url": "https://shop.glassaqua.com/products/tropica-specialised-nutrition-liquid-fertilizer"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "liquid-gardens-osmocote-root-tabs",
+    "brand": "Liquid Gardens",
+    "model": "Osmocote Root Tabs",
+    "aliases": [
+      "Osmocote root tabs",
+      "Osmocote capsules",
+      "osmocote plus tabs"
+    ],
+    "kind": "fertiliser",
+    "equipmentId": "fertiliser-root-tabs",
+    "summary": "Capsules filled with Osmocote, a slow-release garden fertiliser, to bury near plant roots.",
+    "pack": "20 capsules",
+    "goodFor": "Heavy root feeders in sand or old soil that has run out of nutrients.",
+    "watchOut": "Bury them deep and at least 15 cm apart, and take out any fertiliser that comes up, since it can release a burst of ammonia. Test the water for the first weeks, above all with shrimp.",
+    "priceUsd": [
+      10.49,
+      10.49
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Osmocote root tabs",
+        "url": "https://www.bulkreefsupply.com/osmocote-root-tabs-20ct-liquid-gardens.html"
+      },
+      {
+        "title": "Liquid Gardens: root tab directions",
+        "url": "https://liquid-gardens.com/fertilizers"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "fluval-plant-and-shrimp-stratum",
+    "brand": "Fluval",
+    "model": "Plant and Shrimp Stratum",
+    "aliases": [
+      "Fluval Stratum",
+      "Fluval Shrimp Stratum",
+      "Fluval plant substrate",
+      "volcanic stratum"
+    ],
+    "kind": "substrate",
+    "materialId": "fluval-stratum",
+    "summary": "Light, porous granules of Japanese volcanic soil. They bring soft water to neutral or slightly acid, and do much less where KH is high.",
+    "pack": "Bags of 2, 4 and 8 kg",
+    "goodFor": "Shrimp and small planted tanks with soft-water fish.",
+    "watchOut": "Fresh soil can raise ammonia, so test ammonia and pH before you add animals. The grains are light, so new stems float out until they root and digging fish scatter them, and hungry plants need root tabs in time.",
+    "priceUsd": [
+      15.99,
+      32.99
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/aquarium-substrate/fluval-plant-and-shrimp-stratum-aquarium-substrate-planted-tank-substrate-shrimp-substrate-21190.html"
+      },
+      {
+        "title": "Fluval: Stratum questions",
+        "url": "https://fluvalaquatics.com/us/faqs/stratum-series"
+      },
+      {
+        "title": "Fluval: Stratum",
+        "url": "https://fluvalaquatics.com/us/shop/product/stratum"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "ada-aqua-soil-amazonia-ver2-9-l",
+    "brand": "ADA",
+    "model": "Aqua Soil Amazonia Ver.2 9 L",
+    "aliases": [
+      "ADA Amazonia",
+      "Amazonia Version 2",
+      "Amazonia v2",
+      "ADA aquasoil"
+    ],
+    "kind": "substrate",
+    "materialId": "ada-aqua-soil-amazonia",
+    "summary": "A dark, nutrient-rich soil that lowers hardness and pH. A small bag of supplement goes under it.",
+    "pack": "9 L bag with supplement",
+    "goodFor": "A planted display with soft-water fish, set up weeks before any animals arrive.",
+    "watchOut": "Soils of this line release a lot of ammonia at first, so change water often and add no fish until ammonia and nitrite read zero. Do not rinse it, and do not use it for fish that want hard water.",
+    "priceUsd": [
+      61.99,
+      73.81
+    ],
+    "sources": [
+      {
+        "title": "ADA: Aqua Soil Amazonia Ver.2",
+        "url": "https://www.adana.co.jp/en/contents/products/na_substrate/detail02.html"
+      },
+      {
+        "title": "Aquasabi: ADA Aqua Soil Amazonia Ver.2",
+        "url": "https://www.aquasabi.com/ADA-Aqua-Soil-Amazonia-Ver2"
+      },
+      {
+        "title": "Aquasabi wiki: ADA Aqua Soil Amazonia",
+        "url": "https://www.aquasabi.de/aquascaping-wiki-en_substrate_ada-aqua-soil-amazonia"
+      },
+      {
+        "title": "Aqua Forest Aquarium: Amazonia Ver. 2 9L",
+        "url": "https://aquaforestaquarium.com/products/ada-aqua-soil-amazonia-ver-2-normal-9l-42-99-10-shipping"
+      },
+      {
+        "title": "eBay listing: Amazonia Ver 2 9L",
+        "url": "https://www.ebay.com/itm/157945945349"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "uns-controsoil-normal-10-l",
+    "brand": "UNS",
+    "model": "Controsoil Normal 10 L",
+    "aliases": [
+      "Ultum Nature Systems Controsoil",
+      "UNS Contro Soil",
+      "Controsoil brown",
+      "Controsoil black"
+    ],
+    "kind": "substrate",
+    "materialId": "uns-controsoil",
+    "summary": "Baked soil granules from Japan that bring the water towards pH 6.8. They need no rinsing.",
+    "pack": "10 L bag",
+    "goodFor": "Planted tanks and Caridina shrimp, from someone who wants soil with a mild start.",
+    "watchOut": "It is sold as low in ammonia, but keepers report mixed results, so cycle and test as for any soil. Do not crush or move it much, or it turns to mud.",
+    "priceUsd": [
+      51.99,
+      65.79
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: UNS Controsoil",
+        "url": "https://www.bulkreefsupply.com/normal-controsoil-substrate-brown-ultum-nature-systems.html"
+      },
+      {
+        "title": "Aquasabi: UNS Controsoil Brown Normal",
+        "url": "https://www.aquasabi.com/UNS-Controsoil-Brown-Normal"
+      },
+      {
+        "title": "Arcata Pet: UNS Controsoil",
+        "url": "https://www.arcatapet.com/item.cfm?cat=25794"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "caribsea-eco-complete-planted-black",
+    "brand": "CaribSea",
+    "model": "Eco-Complete Planted Black",
+    "aliases": [
+      "Eco Complete",
+      "Eco-Planted",
+      "CaribSea Eco-Planted Black",
+      "EcoComplete"
+    ],
+    "kind": "substrate",
+    "materialId": "caribsea-eco-complete",
+    "summary": "Black volcanic gravel, packed wet, in mixed grains of 0.25 to 7 mm. It is now also sold as Eco-Planted.",
+    "pack": "9 kg bag",
+    "goodFor": "Planted tanks where you want a dark bed that lasts and does not turn to mud.",
+    "watchOut": "It brings minerals such as iron but is not a full plant food, so use root tabs or liquid feed. The live bacteria in the bag do not replace cycling, and it does not soften water.",
+    "priceUsd": [
+      33.38,
+      39.99
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply product page",
+        "url": "https://www.bulkreefsupply.com/eco-planted-aquarium-substrate-black-20lbs-caribsea.html"
+      },
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/eco-complete-planted-aquarium-substrate-20lb"
+      },
+      {
+        "title": "Fitz's Fish Ponds: Eco-Planted Black",
+        "url": "https://fitzfishponds.com/eco-planted-black-20lb/"
+      },
+      {
+        "title": "Aquarium Science: plant substrates",
+        "url": "https://aquariumscience.org/index.php/15-7-plant-substrates"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "caribsea-super-naturals-sand",
+    "brand": "CaribSea",
+    "model": "Super Naturals Sand",
+    "aliases": [
+      "Super Naturals Moonlight Sand",
+      "Crystal River sand",
+      "Sunset Gold sand",
+      "CaribSea freshwater sand"
+    ],
+    "kind": "substrate",
+    "materialId": "quartz-sand",
+    "summary": "Natural sand without paint or dye, in several colours. Moonlight is 0.25 to 0.75 mm and Crystal River is 0.5 to 1 mm.",
+    "pack": "Bags of 4.5 and 9 kg",
+    "goodFor": "Corydoras, loaches and other fish that sift or rest on the bottom.",
+    "watchOut": "Grain differs by colour: Midnight River goes up to 4 mm, which is gravel. Rinse it well, and add root tabs, since sand holds no food for plants.",
+    "priceUsd": [
+      23.79,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/super-naturals-moonlight-sand-10-lb-0-25-0-75-mm-caribsea/"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/gravel-sand-and-stones/caribsea-super-naturals-aquarium-sand---white-fish-tank-sand-78117.html"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/gravel-sand-and-stones/caribsea-super-naturals-premium-aquarium-substrate-fish-tank-substrate-16748.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-flourite-black-7-kg",
+    "brand": "Seachem",
+    "model": "Flourite Black 7 kg",
+    "aliases": [
+      "Flourite",
+      "Seachem Flourite",
+      "Fluorite gravel",
+      "Flourite Black"
+    ],
+    "kind": "substrate",
+    "materialId": "seachem-flourite",
+    "summary": "Porous clay gravel for planted tanks. It does not change pH and never needs replacing.",
+    "pack": "7 kg bag",
+    "goodFor": "Planted tanks that you do not want to rebuild, with fish that like neutral or harder water.",
+    "watchOut": "Rinse it for a long time or the first fill will be very cloudy. It supplies iron but little else, so feed root plants with tabs, and note that a bag fills only about 5.5 L.",
+    "priceUsd": [
+      30.75,
+      30.75
+    ],
+    "sources": [
+      {
+        "title": "Seachem product page",
+        "url": "https://www.seachem.com/flourite.php"
+      },
+      {
+        "title": "Pet Life: Seachem Flourite Black",
+        "url": "https://shop.petlife.com/collections/seachem/products/seachem-flourite-black-7-kg"
+      },
+      {
+        "title": "Aquarium Science: plant substrates",
+        "url": "https://aquariumscience.org/index.php/15-7-plant-substrates"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-black-aquarium-sand-20-lb",
+    "brand": "Imagitarium",
+    "model": "Black Aquarium Sand 20 lb",
+    "aliases": [
+      "Petco black sand",
+      "Imagitarium sand",
+      "Petco aquarium sand"
+    ],
+    "kind": "substrate",
+    "materialId": "black-aquarium-sand",
+    "summary": "Petco's own black sand for freshwater tanks.",
+    "pack": "9 kg bag",
+    "goodFor": "A dark bed for bottom fish and low-light plants, from a shop you can walk into.",
+    "watchOut": "Waste shows less on black sand, so siphon by the calendar. We could not confirm the grain size or the material, so rinse it and test a cupful in tap water for a week.",
+    "priceUsd": [
+      16.99,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/imagitarium-sand-5-or-20-lbs"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "imagitarium-aquarium-gravel-5-lb",
+    "brand": "Imagitarium",
+    "model": "Aquarium Gravel 5 lb",
+    "aliases": [
+      "Petco gravel",
+      "Imagitarium gravel",
+      "Petco aquarium gravel",
+      "Imagitarium mini gravel"
+    ],
+    "kind": "substrate",
+    "materialId": "coated-coloured-gravel",
+    "summary": "Petco's own decorative gravel, sold in many colours.",
+    "pack": "2.3 kg bag",
+    "goodFor": "Small tanks with mid-water fish and plastic or potted plants.",
+    "watchOut": "One bag covers very little, and even a 38 L tank takes two or three. Food falls between the stones, so vacuum it weekly and choose sand for corydoras and loaches.",
+    "priceUsd": [
+      7.99,
+      8.99
+    ],
+    "sources": [
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/imagitarium-black-lagoon-aquarium-mini-gravel"
+      },
+      {
+        "title": "Petzie: Imagitarium gravel",
+        "url": "https://petzie.com/products/imagitarium-frosted-black-aquarium-gravel-substrate-5-lbs"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "top-fin-river-rock-gravel",
+    "brand": "Top Fin",
+    "model": "River Rock Gravel",
+    "aliases": [
+      "Top Fin gravel",
+      "TopFin gravel",
+      "PetSmart gravel",
+      "Top Fin River Rock"
+    ],
+    "kind": "substrate",
+    "materialId": "natural-gravel-fine",
+    "summary": "PetSmart's own natural-looking gravel in mixed browns.",
+    "pack": "Bags of 2.3 and 11.3 kg",
+    "goodFor": "A first community tank with mid-water fish and a gravel vacuum.",
+    "watchOut": "The pack says it may hold minerals that affect pH, so test KH and pH before and after with soft-water fish. Corydoras and loaches need sand.",
+    "priceUsd": [
+      7.99,
+      25.99
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/gravel-sand-and-stones/top-fin-aquarium-gravel---river-rock---fish-tank-substrate---5-25-lb-89289.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "top-fin-black-aquarium-sand",
+    "brand": "Top Fin",
+    "model": "Black Aquarium Sand",
+    "aliases": [
+      "Top Fin black sand",
+      "TopFin sand",
+      "PetSmart black sand"
+    ],
+    "kind": "substrate",
+    "materialId": "black-aquarium-sand",
+    "summary": "PetSmart's own black sand for freshwater tanks.",
+    "pack": "Bags of 2.3 and 9 kg",
+    "goodFor": "Small tanks for bettas, corydoras or shrimp where you want a dark bed.",
+    "watchOut": "PetSmart says minerals in it may change the pH, so test that after you add it. Rinse it in a bucket until the water clears, and switch the filter off while you fill, since sand wears pumps.",
+    "priceUsd": [
+      9.99,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/aquarium-substrate/top-fin-aquarium-sand---black---fish-tank-substrate---5-20-lb-96328.html"
+      },
+      {
+        "title": "PetSmart: pH note",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/aquarium-substrate/top-fin-aquarium-sand---black---fish-tank-substrate---5-20-lb-5377527.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "leslies-pool-filter-sand-20-50-lb",
+    "brand": "Leslie's",
+    "model": "Pool Filter Sand #20 50 lb",
+    "aliases": [
+      "pool filter sand",
+      "PFS",
+      "#20 silica sand",
+      "HTH pool filter sand"
+    ],
+    "kind": "substrate",
+    "materialId": "pool-filter-sand",
+    "summary": "Plain silica sand graded for pool filters, sold by Leslie's under the P.W. Gillibrand name. Any brand of #20 silica does the same job, and the grains are even.",
+    "pack": "22.7 kg bag",
+    "goodFor": "Large tanks on a budget, and fish that sift sand.",
+    "watchOut": "Buy plain silica with no added clarifier or algae treatment, not zeolite or glass media, since it is not sold for aquariums. The dry dust harms the lungs, so do not breathe it in, rinse the sand well, and add root tabs for plants.",
+    "priceUsd": [
+      19.99,
+      34.89
+    ],
+    "sources": [
+      {
+        "title": "Leslie's: pool filter sand #20",
+        "url": "https://lesliespool.com/pool-filter-sand-20-grade-silica-50-lbs-bag/14699.html"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/258481868"
+      },
+      {
+        "title": "Aquarium Science: sand",
+        "url": "https://aquariumscience.org/index.php/14-2-1-sand"
+      },
+      {
+        "title": "P.W. Gillibrand: silica sand safety data sheet",
+        "url": "https://www.theceramicshop.com/sds/SilicaSand16.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "black-diamond-medium-blasting-abrasive-50-lb",
+    "brand": "Black Diamond",
+    "model": "Medium Blasting Abrasive 50 lb",
+    "aliases": [
+      "BDBS",
+      "Black Diamond blasting sand",
+      "black blasting sand",
+      "Tractor Supply black sand"
+    ],
+    "kind": "substrate",
+    "materialId": "black-diamond-blasting-sand",
+    "summary": "Crushed coal slag for sandblasting, sold at farm shops. Keepers use it as a cheap black bed.",
+    "pack": "22.7 kg bag",
+    "goodFor": "Large planted tanks on a budget, without fish that dig or sift.",
+    "watchOut": "It is not made or tested for aquariums, the grains are sharp, and keepers disagree about harm to corydoras barbels. The dry dust harms the lungs and eyes, so wear a mask and goggles, choose medium, not fine, and rinse until the dust and oily film are gone.",
+    "priceUsd": [
+      13.99,
+      15.99
+    ],
+    "sources": [
+      {
+        "title": "Tractor Supply: Black Diamond medium",
+        "url": "https://www.tractorsupply.com/tsc/product/black-diamond-medium-blasting-abrasives-3905403"
+      },
+      {
+        "title": "Aquarium Science: sand",
+        "url": "https://aquariumscience.org/index.php/14-2-1-sand"
+      },
+      {
+        "title": "Black Diamond: coal slag safety data sheet",
+        "url": "https://blackdiamondabrasives.com/wp-content/uploads/2026/02/Black-Diamond-Slag-SDS_US_English-US_1.0.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "hikari-micro-pellets",
+    "brand": "Hikari",
+    "model": "Micro Pellets",
+    "aliases": [
+      "Hikari micro pellet",
+      "Hikari tropical micro pellets",
+      "Hikari small pellets"
+    ],
+    "kind": "food",
+    "equipmentId": "food-micro-pellets",
+    "summary": "Tiny pellets for fish with small mouths, led by fish meal and krill meal.",
+    "pack": "45 g bag",
+    "active": [
+      "fish meal",
+      "krill meal",
+      "soybean meal"
+    ],
+    "goodFor": "Tetras, rasboras, small barbs and small bettas.",
+    "watchOut": "The pellets are so small that it is easy to pour in too many. Tip some into your palm and add a pinch, as much as they eat in a minute or two.",
+    "priceUsd": [
+      9.89,
+      9.89
+    ],
+    "sources": [
+      {
+        "title": "Hikari product page",
+        "url": "https://www.hikariusa.com/tropical_folder/micro_pellets.html"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/hikari-micro-pellets-tropical-fish-food-complete-diet-53680.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "hikari-algae-wafers",
+    "brand": "Hikari",
+    "model": "Algae Wafers",
+    "aliases": [
+      "Hikari algae wafer",
+      "Hikari pleco wafers",
+      "algae wafers"
+    ],
+    "kind": "food",
+    "equipmentId": "food-algae-wafers",
+    "summary": "Sinking discs for algae eaters. Fish meal is the first ingredient, with seaweed, spirulina and chlorella further down.",
+    "pack": "82 g bag",
+    "active": [
+      "fish meal",
+      "wheat flour",
+      "wheat germ meal",
+      "seaweed meal",
+      "spirulina"
+    ],
+    "goodFor": "Bristlenose plecos and other bottom grazers, fed after lights out.",
+    "watchOut": "One wafer goes a long way, and other fish eat it too, so take out what is left after about 2 hours. Plecos still need fresh vegetables, and many need wood.",
+    "priceUsd": [
+      8.98,
+      8.98
+    ],
+    "sources": [
+      {
+        "title": "Hikari product page",
+        "url": "https://www.hikariusa.com/tropical_folder/algae_wafers.html"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/hikari-algae-wafersandtrade-fish-food-for-bottom-feeders-sinking-food-53677.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "hikari-sinking-wafers-388-oz",
+    "brand": "Hikari",
+    "model": "Sinking Wafers 3.88 oz",
+    "aliases": [
+      "Hikari sinking wafer",
+      "Hikari cory wafers",
+      "corydoras wafers"
+    ],
+    "kind": "food",
+    "equipmentId": "food-sinking-wafers",
+    "summary": "Small sinking discs for corydoras and loaches, based on fish meal.",
+    "pack": "110 g bag",
+    "active": [
+      "fish meal",
+      "wheat germ meal",
+      "soybean meal",
+      "wheat flour",
+      "silkworm pupae meal"
+    ],
+    "goodFor": "Bottom fish that miss out because flakes never reach them.",
+    "watchOut": "Corydoras are not cleaners and need this food of their own. Feed in the evening, spread the wafers out, and remove leftovers before they rot.",
+    "priceUsd": [
+      7.79,
+      10.4
+    ],
+    "sources": [
+      {
+        "title": "Hikari product page",
+        "url": "https://www.hikariusa.com/tropical_folder/sinking_wafers.html"
+      },
+      {
+        "title": "Bulk Reef Supply product page",
+        "url": "https://www.bulkreefsupply.com/sinking-wafers-fish-food-hikari.html"
+      },
+      {
+        "title": "eBay product page: Hikari Sinking Wafers 110 g",
+        "url": "https://www.ebay.com/p/1000060497"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "hikari-betta-bio-gold-070-oz",
+    "brand": "Hikari",
+    "model": "Betta Bio-Gold 0.70 oz",
+    "aliases": [
+      "Hikari betta pellets",
+      "Betta BioGold",
+      "Hikari Bio Gold betta"
+    ],
+    "kind": "food",
+    "equipmentId": "food-betta-pellets",
+    "summary": "Small floating pellets for bettas, based on fish meal, with added colour.",
+    "pack": "20 g bag",
+    "active": [
+      "fish meal",
+      "wheat flour",
+      "soybean meal",
+      "astaxanthin"
+    ],
+    "goodFor": "One adult betta. A bag lasts for months.",
+    "watchOut": "The maker allows 3 pellets up to three times a day; most bettas beg for more, and too much food fouls a small tank. Close the bag well and replace it when it smells stale.",
+    "priceUsd": [
+      7.49,
+      9.85
+    ],
+    "sources": [
+      {
+        "title": "Hikari product page",
+        "url": "https://www.hikariusa.com/tropical_folder/betta_bio_gold.html"
+      },
+      {
+        "title": "Ken's Fish: Hikari Betta Bio-Gold",
+        "url": "https://kensfish.com/products/hikari-betta-bio-gold"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/24940050"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "hikari-bio-pure-frozen-bloodworms-35-oz",
+    "brand": "Hikari",
+    "model": "Bio-Pure Frozen Bloodworms 3.5 oz",
+    "aliases": [
+      "Hikari frozen blood worms",
+      "frozen bloodworm cubes",
+      "Hikari bloodworms"
+    ],
+    "kind": "food",
+    "equipmentId": "food-frozen",
+    "summary": "Frozen midge larvae with added vitamins, sold in small cubes or a flat slab.",
+    "pack": "100 g pack",
+    "active": [
+      "bloodworms"
+    ],
+    "goodFor": "A treat once or twice a week, or to tempt a fish that will not eat.",
+    "watchOut": "Bloodworms cause allergic reactions in some people, so wash your hands, and stop handling them if you react. They are mostly water and not a full diet, so use them beside a complete food.",
+    "priceUsd": [
+      3.49,
+      6.99
+    ],
+    "sources": [
+      {
+        "title": "Hikari product page",
+        "url": "https://www.hikariusa.com/frozen_folder/blood_worms.html"
+      },
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/hikari-bio-pure-blood-worm-cubes-3-5-oz"
+      },
+      {
+        "title": "Bulk Reef Supply product page",
+        "url": "https://www.bulkreefsupply.com/bio-pure-frozen-blood-worms-hikari.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "san-francisco-bay-brand-frozen-bloodworms-16-oz-flat-pack",
+    "brand": "San Francisco Bay Brand",
+    "model": "Frozen Bloodworms 16 oz Flat Pack",
+    "aliases": [
+      "SF Bay bloodworms",
+      "San Francisco Bay frozen bloodworms",
+      "bloodworm flat pack"
+    ],
+    "kind": "food",
+    "equipmentId": "food-frozen",
+    "summary": "A large slab of frozen bloodworms that you break pieces from.",
+    "pack": "454 g slab",
+    "active": [
+      "bloodworms"
+    ],
+    "goodFor": "Several tanks, or larger fish such as angelfish and gouramis.",
+    "watchOut": "Bloodworms cause allergic reactions in some people, and they grow worse with each contact, so wash your hands, and stop handling them if you react. The slab is far too much for one small tank, and it is a treat beside a complete food.",
+    "priceUsd": [
+      19.79,
+      19.79
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/san-francisco-bay-frozen-bloodworms-fish-food---flat-pack-high-protein-frozen-fish-food-98077.html"
+      },
+      {
+        "title": "San Francisco Bay Brand: bloodworm allergies",
+        "url": "https://sfbb.com/tips-hints/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "tetra-tetramin-tropical-flakes",
+    "brand": "Tetra",
+    "model": "TetraMin Tropical Flakes",
+    "aliases": [
+      "TetraMin",
+      "Tetra Min flakes",
+      "Tetramin fish flakes",
+      "Tetra tropical flakes"
+    ],
+    "kind": "food",
+    "equipmentId": "food-flakes",
+    "summary": "The common all-round flake for fish that feed at the top and middle of the tank.",
+    "pack": "62 g tub",
+    "goodFor": "A first community tank of tetras, livebearers, danios and barbs.",
+    "watchOut": "Buy the small tub, since flakes go stale after opening, and add only what the fish eat in about 3 minutes. Little of it reaches the bottom, so corydoras need their own food.",
+    "priceUsd": [
+      7.99,
+      7.99
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/tetra-tetramin-tropical-flakes-fish-food-complete-diet-for-tropical-fish-17937.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-tetracolor-tropical-flakes",
+    "brand": "Tetra",
+    "model": "TetraColor Tropical Flakes",
+    "aliases": [
+      "Tetra Color",
+      "TetraColor flakes",
+      "colour flakes"
+    ],
+    "kind": "food",
+    "equipmentId": "food-flakes",
+    "summary": "A flake like TetraMin, with added ingredients sold to bring out red and orange.",
+    "pack": "62 g tub",
+    "goodFor": "Changing with a plain flake for colourful fish such as platies and guppies.",
+    "watchOut": "It can only bring out colour a fish already carries. Pale fish are more often stressed or ill, so test the water first.",
+    "priceUsd": [
+      8.69,
+      8.69
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/tetra-tetracolor-tropical-fish-flakes-fish-food-color-enhancing-17935.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "omega-one-freshwater-flakes-22-oz",
+    "brand": "Omega One",
+    "model": "Freshwater Flakes 2.2 oz",
+    "aliases": [
+      "Omega One flakes",
+      "OmegaOne flakes",
+      "Omega 1 flakes"
+    ],
+    "kind": "food",
+    "equipmentId": "food-flakes",
+    "summary": "Flakes made mainly from whole fish such as salmon and herring.",
+    "pack": "62 g tub",
+    "active": [
+      "whole salmon",
+      "whole herring"
+    ],
+    "goodFor": "Community fish that feed at the top and in the middle of the tank.",
+    "watchOut": "Flakes lose quality after opening, so close the tub well and finish it within a few months. Ingredient lists differ between shops, so read the tub if you avoid something.",
+    "priceUsd": [
+      7.9,
+      12.99
+    ],
+    "sources": [
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/omega-one-freshwater-flakes"
+      },
+      {
+        "title": "Tractor Supply: Omega One Freshwater Flakes",
+        "url": "https://www.tractorsupply.com/tsc/product/omega-one-freshwater-flakes-22-oz"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/omegaandtrade-one-freshwater-flakes-fish-food-for-tropical-fish-17905.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "northfin-community-formula-1-mm",
+    "brand": "NorthFin",
+    "model": "Community Formula 1 mm",
+    "aliases": [
+      "Northfin Community",
+      "North Fin pellets",
+      "NorthFin 1mm"
+    ],
+    "kind": "food",
+    "summary": "Sinking 1 mm pellets led by krill, herring and sardine meal.",
+    "pack": "Bags in three sizes",
+    "active": [
+      "whole Antarctic krill meal",
+      "herring meal",
+      "sardine meal",
+      "wheat flour",
+      "kelp",
+      "spirulina"
+    ],
+    "goodFor": "Community fish with medium mouths, such as larger tetras, gouramis and rainbowfish.",
+    "watchOut": "It is often described as free of fillers, yet wheat flour is the fourth ingredient. At 1 mm it is too big for ember tetras and other very small fish.",
+    "priceUsd": [
+      7.99,
+      25.99
+    ],
+    "sources": [
+      {
+        "title": "Ken's Fish: NorthFin Community Formula 1 mm",
+        "url": "https://kensfish.com/products/northfin-community-formula-1-mm"
+      },
+      {
+        "title": "Chewy product page",
+        "url": "https://www.chewy.com/northfin-community-formula-1-mm/dp/335582"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "new-life-spectrum-probiotix-regular-150-g",
+    "brand": "New Life Spectrum",
+    "model": "Probiotix Regular 150 g",
+    "aliases": [
+      "NLS Probiotix",
+      "New Life Spectrum pellets",
+      "NLS pellets",
+      "Spectrum Probiotix"
+    ],
+    "kind": "food",
+    "summary": "Sinking pellets of 1 to 1.5 mm with added probiotics, sold as an everyday food.",
+    "pack": "150 g tub",
+    "goodFor": "Cichlids, rainbowfish and other medium fish that take pellets in mid-water.",
+    "watchOut": "The pellets are too big for small tetras and rasboras. We found no independent proof that the probiotics help.",
+    "priceUsd": [
+      18.99,
+      18.99
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/probiotix-regular-sinking-pellet-1mm-1-5mm-150g-new-life-spectrum/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-bug-bites-tropical-granules",
+    "brand": "Fluval",
+    "model": "Bug Bites Tropical Granules",
+    "aliases": [
+      "Bug Bites",
+      "Fluval Bug Bites",
+      "BugBites granules",
+      "Bug Bites tropical formula"
+    ],
+    "kind": "food",
+    "summary": "Slow-sinking granules of 1.4 to 2 mm, made with up to 40% insect larvae.",
+    "pack": "45 g tub",
+    "active": [
+      "black soldier fly larvae",
+      "salmon",
+      "fish protein concentrate",
+      "peas",
+      "potato",
+      "wheat"
+    ],
+    "goodFor": "Medium community fish that feed in mid-water, such as gouramis, barbs and larger tetras.",
+    "watchOut": "Check the size on the tub: these granules are too big for small tetras, which need the small granule version. Feed only what goes in two minutes.",
+    "priceUsd": [
+      7.99,
+      9.49
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/bug-bites-tropical-granules-fluval/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-bug-bites-tropical-flakes",
+    "brand": "Fluval",
+    "model": "Bug Bites Tropical Flakes",
+    "aliases": [
+      "Bug Bites flakes",
+      "Fluval insect flakes",
+      "BugBites flakes"
+    ],
+    "kind": "food",
+    "equipmentId": "food-flakes",
+    "summary": "Flakes with insect larvae as the first ingredient and at least 46% protein.",
+    "pack": "45 g tub",
+    "active": [
+      "dried black soldier fly larvae",
+      "herring meal",
+      "potato",
+      "wheat germ meal",
+      "wheat flour"
+    ],
+    "goodFor": "Mixed community fish that feed at the surface, as the main food or beside another flake.",
+    "watchOut": "Flakes lose quality after opening, so buy a tub you will finish in a few months. Little reaches the bottom fish.",
+    "priceUsd": [
+      5.99,
+      6.28
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/bug-bites-tropical-flakes-fluval/"
+      },
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/fluval-bug-bites-tropical-flakes-58402.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-bug-bites-bottom-feeder-granules",
+    "brand": "Fluval",
+    "model": "Bug Bites Bottom Feeder Granules",
+    "aliases": [
+      "Bug Bites bottom feeder",
+      "Bug Bites pleco",
+      "Bug Bites cory food"
+    ],
+    "kind": "food",
+    "summary": "Sinking granules of 1.4 to 2 mm with insect larvae as the first ingredient.",
+    "pack": "45 g tub",
+    "active": [
+      "dried black soldier fly larvae",
+      "salmon",
+      "wheat",
+      "green peas",
+      "potato"
+    ],
+    "goodFor": "Corydoras, loaches and small plecos that pick food off the bottom.",
+    "watchOut": "Loose granules roll between gravel stones and rot there, so they suit sand better. Grazing plecos need algae food and vegetables as well.",
+    "priceUsd": [
+      7.64,
+      9.29
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply product page",
+        "url": "https://www.bulkreefsupply.com/bug-bites-bottom-feeder-granules-fluval.html"
+      },
+      {
+        "title": "Walmart product page",
+        "url": "https://www.walmart.com/ip/664287775"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-bug-bites-algae-crisps",
+    "brand": "Fluval",
+    "model": "Bug Bites Algae Crisps",
+    "aliases": [
+      "Bug Bites algae wafers",
+      "Fluval algae crisps",
+      "BugBites pleco crisps"
+    ],
+    "kind": "food",
+    "equipmentId": "food-algae-wafers",
+    "summary": "Sinking crisps for algae eaters, made from wheat, insect meal, alfalfa, kelp and spirulina.",
+    "pack": "40 g tub",
+    "active": [
+      "wheat flour",
+      "mealworm meal",
+      "wheat germ meal",
+      "dried black soldier fly larvae",
+      "alfalfa meal",
+      "kelp",
+      "spirulina"
+    ],
+    "goodFor": "Bristlenose plecos, snails and shrimp, as a change from other wafers.",
+    "watchOut": "At 43.5% protein this is not a mainly green diet, in spite of the name, so offer courgette and algae too. Feed small portions and take out what is left after the meal.",
+    "priceUsd": [
+      6.99,
+      7.34
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/bug-bites-algae-crisps-fluval/"
+      },
+      {
+        "title": "Fluval: Bug Bites Algae Crisps",
+        "url": "https://fluvalaquatics.com/us/shop/product/bug-bites-algae-crisps-40-g-1-41-oz"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-bug-bites-betta-flakes",
+    "brand": "Fluval",
+    "model": "Bug Bites Betta Flakes",
+    "aliases": [
+      "Bug Bites betta",
+      "Fluval betta flakes",
+      "BugBites betta"
+    ],
+    "kind": "food",
+    "summary": "A small tub of insect-based flakes sold for bettas.",
+    "pack": "18 g tub",
+    "active": [
+      "dried black soldier fly larvae",
+      "herring meal",
+      "wheat flour",
+      "potato"
+    ],
+    "goodFor": "A betta that refuses pellets or spits them out.",
+    "watchOut": "Flakes are hard to count, so a betta is easily overfed. Use a few small pieces and take out what floats after two minutes.",
+    "priceUsd": [
+      5.99,
+      5.99
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/bug-bites-betta-flakes-0-63-oz-18-g-fluval/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "repashy-soilent-green",
+    "brand": "Repashy",
+    "model": "Soilent Green",
+    "aliases": [
+      "Repashy Solent Green",
+      "Repashy gel food",
+      "Repashy algae gel"
+    ],
+    "kind": "food",
+    "equipmentId": "food-gel",
+    "summary": "A powder that you mix with boiling water. It sets into a firm gel for fish that graze.",
+    "pack": "85 g jar",
+    "active": [
+      "spirulina",
+      "chlorella",
+      "krill meal",
+      "pea protein isolate",
+      "squid meal",
+      "rice protein concentrate"
+    ],
+    "goodFor": "Plecos, otocinclus, snails and shrimp. You can spread it on a stone before it sets.",
+    "watchOut": "Use 1 part powder to 3 parts boiling water, and take care with the heat. The gel keeps 2 weeks in the fridge or 6 months in the freezer, and leftovers should come out of the tank within a day.",
+    "priceUsd": [
+      10.99,
+      12.29
+    ],
+    "sources": [
+      {
+        "title": "Dubia.com: Repashy Soilent Green",
+        "url": "https://dubiaroaches.com/products/repashy-soilent-green-3-oz"
+      },
+      {
+        "title": "Josh's Frogs: Repashy Soilent Green",
+        "url": "https://joshsfrogs.com/p/repashy-soilent-green-3-oz-jar-rp90190"
+      },
+      {
+        "title": "Chewy product page",
+        "url": "https://www.chewy.com/repashy-superfoods-soilent-green-gel/dp/166291"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "xtreme-nano-05-mm",
+    "brand": "Xtreme",
+    "model": "Nano 0.5 mm",
+    "aliases": [
+      "Xtreme Nano pellets",
+      "Extreme Nano",
+      "Xtreme Aquatic Foods Nano"
+    ],
+    "kind": "food",
+    "equipmentId": "food-micro-pellets",
+    "summary": "Slow-sinking 0.5 mm pellets with krill as the first ingredient.",
+    "pack": "142 g tub",
+    "active": [
+      "krill meal"
+    ],
+    "goodFor": "Ember tetras, small rasboras, guppies and other fish with very small mouths.",
+    "watchOut": "The tub is large for one small tank, so keep part of it in the freezer. Pour a little into the lid first, because it is easy to add too much.",
+    "priceUsd": [
+      10.95,
+      16.49
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: Xtreme Nano",
+        "url": "https://www.aquariumcoop.com/products/xtreme-nano-0-5mm-pellet"
+      },
+      {
+        "title": "Shrimpy Business: Xtreme Nano",
+        "url": "https://shrimpybusiness.com/products/xtreme-nano-0-5mm-slow-sinking-pellets"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "zoo-med-betta-micro-floating-pellets",
+    "brand": "Zoo Med",
+    "model": "Betta Micro Floating Pellets",
+    "aliases": [
+      "Zoo Med betta pellets",
+      "ZooMed betta food",
+      "Zoo Med Micro betta"
+    ],
+    "kind": "food",
+    "equipmentId": "food-betta-pellets",
+    "summary": "Very small floating pellets for bettas, based on fish meal with krill.",
+    "pack": "18 g bottle",
+    "active": [
+      "fish meal",
+      "krill"
+    ],
+    "goodFor": "Young or small bettas that struggle with larger pellets.",
+    "watchOut": "Because the pellets are tiny it is easy to shake out too many. Tip some into your hand and count them.",
+    "priceUsd": [
+      4.99,
+      4.99
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/zoo-med-betta-micro-floating-pellets-fish-food-complete-diet-17459.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-algae-wafers",
+    "brand": "API",
+    "model": "Algae Wafers",
+    "aliases": [
+      "API Algae Wafers",
+      "API pleco wafers",
+      "API algae wafer"
+    ],
+    "kind": "food",
+    "equipmentId": "food-algae-wafers",
+    "summary": "Low-cost sinking wafers for algae eaters, made with algae.",
+    "pack": "37 g tub",
+    "goodFor": "Trying wafers with one pleco, or a few snails and shrimp.",
+    "watchOut": "The shop page gives no ingredient list, so read the tub. Remove what is left after a few hours, since a soft wafer fouls the water fast.",
+    "priceUsd": [
+      3.49,
+      3.49
+    ],
+    "sources": [
+      {
+        "title": "PetSmart product page",
+        "url": "https://www.petsmart.com/fish/food-and-care/food/api-algae-wafers-fish-food-for-bottom-feeders-sinking-food-83022.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "dennerle-shrimp-king-complete",
+    "brand": "Dennerle",
+    "model": "Shrimp King Complete",
+    "aliases": [
+      "Shrimp King",
+      "ShrimpKing Complete",
+      "Dennerle shrimp food"
+    ],
+    "kind": "food",
+    "equipmentId": "food-shrimp",
+    "summary": "Small sinking sticks for freshwater shrimp, made without fish meal.",
+    "pack": "45 g tub",
+    "goodFor": "Cherry and Caridina shrimp in a colony that has outgrown the algae in its tank.",
+    "watchOut": "Feed one stick of 5 mm for about 20 shrimp. Overfeeding is a common way to lose shrimp, so take out leftovers within 24 hours.",
+    "priceUsd": [
+      17.75,
+      17.75
+    ],
+    "sources": [
+      {
+        "title": "Dennerle: Shrimp King Complete",
+        "url": "https://dennerle.com/en/products/shrimp-king-complete"
+      },
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/dennerle-shrimp-king-complete-food"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "hikari-shrimp-cuisine",
+    "brand": "Hikari",
+    "model": "Shrimp Cuisine",
+    "aliases": [
+      "Hikari shrimp food",
+      "Hikari shrimp pellets"
+    ],
+    "kind": "food",
+    "equipmentId": "food-shrimp",
+    "summary": "Tiny sinking pellets of 1.2 to 1.4 mm for freshwater shrimp.",
+    "pack": "10 g bag",
+    "active": [
+      "fish meal",
+      "krill meal",
+      "wheat flour",
+      "copper sulfate (trace)"
+    ],
+    "goodFor": "A small group of cherry or amano shrimp.",
+    "watchOut": "The label lists copper sulfate as a trace nutrient, which the maker says is a safe amount; copper medicine is a different matter and kills shrimp. Add only a few pellets at a time.",
+    "priceUsd": [
+      5.87,
+      7.99
+    ],
+    "sources": [
+      {
+        "title": "Hikari product page",
+        "url": "https://www.hikariusa.com/tropical_folder/shrimp_cuisine.html"
+      },
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/shrimp-cuisine-035oz"
+      },
+      {
+        "title": "Bulk Reef Supply product page",
+        "url": "https://www.bulkreefsupply.com/shrimp-cuisine-freshwater-shrimp-food-hikari.html"
+      },
+      {
+        "title": "Petco product page",
+        "url": "https://www.petco.com/product/hikari-shrimp-cuisine"
+      },
+      {
+        "title": "Dubia.com: Hikari Shrimp Cuisine",
+        "url": "https://dubiaroaches.com/products/hikari-usa-shrimp-cuisine-pellets-fish-food-1ea-0-35-oz"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "san-francisco-bay-brand-brine-shrimp-eggs-6-g",
+    "brand": "San Francisco Bay Brand",
+    "model": "Brine Shrimp Eggs 6 g",
+    "aliases": [
+      "baby brine shrimp eggs",
+      "BBS eggs",
+      "artemia eggs",
+      "SF Bay brine shrimp eggs"
+    ],
+    "kind": "food",
+    "equipmentId": "food-baby-brine-shrimp",
+    "summary": "Dry eggs that hatch into live baby brine shrimp in salt water.",
+    "pack": "6 g vial",
+    "goodFor": "Raising fry, or a first try at live food for small fish.",
+    "watchOut": "Hatching takes about 24 to 36 hours in aerated salt water at 26 to 28 C. Rinse the shrimp in fresh water and keep the empty shells out of the tank.",
+    "priceUsd": [
+      8.53,
+      8.53
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterAquarium.com product page",
+        "url": "https://www.saltwateraquarium.com/baby-brine-shrimp-eggs-vial-6-gm-fish-food-san-francisco-bay-brand/"
+      },
+      {
+        "title": "Brine Shrimp Direct: hatching instructions",
+        "url": "https://www.brineshrimpdirect.com/about-us/articles/brine-shrimp-hatching-instructions-equipment"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "san-francisco-bay-brand-brine-shrimp-hatchery-kit",
+    "brand": "San Francisco Bay Brand",
+    "model": "Brine Shrimp Hatchery Kit",
+    "aliases": [
+      "brine shrimp hatchery",
+      "BBS hatchery",
+      "SF Bay hatchery",
+      "baby brine shrimp kit"
+    ],
+    "kind": "food",
+    "equipmentId": "food-baby-brine-shrimp",
+    "summary": "A stand that turns a 2 L drinks bottle into a hatchery for baby brine shrimp.",
+    "pack": "1 hatchery stand",
+    "goodFor": "Anyone hatching live food every few days for fry or small fish.",
+    "watchOut": "You also need a small air pump and a 2 L bottle, and the pump has to stand above the water or behind a check valve, or a power cut can flood it. Keep it near 27 C, start each batch with new water and a clean bottle, and buy more hatch mix after the first three.",
+    "priceUsd": [
+      19.99,
+      26.22
+    ],
+    "sources": [
+      {
+        "title": "That Fish Place product page",
+        "url": "https://www.thatpetplace.com/brine-shrimp-hatchery"
+      },
+      {
+        "title": "Chewy product page",
+        "url": "https://www.chewy.com/san-francisco-bay-brand-brine-shrimp/dp/337709"
+      },
+      {
+        "title": "Brine Shrimp Direct: hatching instructions",
+        "url": "https://www.brineshrimpdirect.com/about-us/articles/brine-shrimp-hatching-instructions-equipment"
+      },
+      {
+        "title": "San Francisco Bay Brand: hatchery",
+        "url": "https://sfbb.com/product/hatchery/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  }
+]

@@ -1,5 +1,6 @@
 import type { Article, Kb, Material, Plant, Problem, Species } from "../../../data";
 import { getAlong } from "../../../domain/additions";
+import { growsUnderWater } from "../../../domain/planting";
 import { tankFit } from "../../../domain/stocking";
 import type { TankDesign } from "../../../domain/types";
 import { pictureOf } from "../../../ui";
@@ -72,6 +73,7 @@ export function plantRow(kb: Kb): Plant[] {
   const easy = sortPlants(
     kb.plants.filter(
       (p) =>
+        growsUnderWater(p) &&
         p.difficulty === "easy" &&
         p.form !== "floating" &&
         p.heightCm[1] <= TALLEST_CM &&

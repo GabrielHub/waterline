@@ -140,6 +140,8 @@ export interface HomeCosts {
   roomTempC: number;
   /** USD */
   pricePerKwh: number;
+  /** Equipment record of the starter kit that the tank, filter, light and heater are bought as. */
+  kit?: string;
 }
 
 export interface TankDesign {

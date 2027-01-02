@@ -1,0 +1,4169 @@
+{
+  "adolfos-corydoras": {
+    "method": "egg-layer"
+  },
+  "adonis-pleco": {
+    "method": "cave-spawner"
+  },
+  "adonis-tetra": {
+    "method": "egg-scatterer"
+  },
+  "afra-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "african-blue-diamond-tetra": {
+    "method": "egg-scatterer"
+  },
+  "african-butterfly-barb": {
+    "method": "egg-scatterer"
+  },
+  "african-butterfly-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "african-butterfly-fish": {
+    "method": "egg-scatterer"
+  },
+  "african-clawed-frog": {
+    "method": "egg-layer",
+    "note": "It lays whenever conditions suit it, and the adults eat their own tadpoles. Keep one sex if you do not want hundreds. Never release any, because it has spread as a pest in several countries.",
+    "sources": [
+      {
+        "title": "Wikipedia: African clawed frog",
+        "url": "https://en.wikipedia.org/wiki/African_clawed_frog"
+      }
+    ]
+  },
+  "african-dwarf-frog": {
+    "method": "egg-layer",
+    "note": "A humming male clasps the female at night and she lays single eggs at the surface. The adults eat eggs and tadpoles, so move the eggs. Tadpoles need tiny live food within days.",
+    "sources": [
+      {
+        "title": "Wikipedia: African dwarf frog",
+        "url": "https://en.wikipedia.org/wiki/African_dwarf_frog"
+      },
+      {
+        "title": "Fishkeeper: African dwarf frog",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/african-dwarf-frog"
+      }
+    ]
+  },
+  "african-freshwater-pipefish": {
+    "method": "egg-carrier"
+  },
+  "african-jewelfish": {
+    "method": "substrate-spawner"
+  },
+  "african-knifefish": {
+    "method": "substrate-spawner"
+  },
+  "african-leaf-fish": {
+    "method": "bubble-nester"
+  },
+  "african-long-finned-tetra": {
+    "method": "egg-scatterer"
+  },
+  "african-moon-tetra": {
+    "method": "egg-scatterer"
+  },
+  "african-moony": {
+    "method": "egg-scatterer"
+  },
+  "african-red-eyed-tetra": {
+    "method": "egg-scatterer"
+  },
+  "african-side-neck-turtle": {
+    "method": "egg-layer"
+  },
+  "agassizs-corydoras": {
+    "method": "egg-layer"
+  },
+  "agassizs-dwarf-cichlid": {
+    "method": "cave-spawner",
+    "note": "The female lays in a crevice and guards the eggs and fry herself. She may attack even the male, so give him room or another tank until the young swim well.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Apistogramma agassizii",
+        "url": "https://www.seriouslyfish.com/species/apistogramma-agassizii/"
+      }
+    ]
+  },
+  "alenquer-tiger-pleco-l397": {
+    "method": "cave-spawner"
+  },
+  "alien-betta": {
+    "method": "bubble-nester"
+  },
+  "altum-angelfish": {
+    "method": "substrate-spawner"
+  },
+  "amano-shrimp": {
+    "method": "egg-carrier",
+    "note": "Females often carry eggs, but the larvae die within about a week in fresh water. They need salt water until they turn into shrimp, then a slow return. No young in your tank is normal.",
+    "sources": [
+      {
+        "title": "The Shrimp Farm: breeding amano shrimp",
+        "url": "https://www.theshrimpfarm.com/posts/breeding-amano-shrimp/"
+      },
+      {
+        "title": "Wikipedia: Caridina multidentata",
+        "url": "https://en.wikipedia.org/wiki/Caridina_multidentata"
+      }
+    ]
+  },
+  "american-flagfish": {
+    "method": "plant-spawner",
+    "note": "Warmth in spring starts it laying a few eggs a day on algae and other surfaces. The male may guard and fan the eggs, but may also eat some. With thick cover, fry grow up among the adults.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Jordanella floridae",
+        "url": "https://www.seriouslyfish.com/species/jordanella-floridae/"
+      },
+      {
+        "title": "Animal Behaviour: effects of guarding on egg survival in the flagfish",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0003347204004518"
+      }
+    ]
+  },
+  "andrao-snakehead": {
+    "method": "mouthbrooder"
+  },
+  "angelfish": {
+    "method": "substrate-spawner",
+    "note": "A pair picks a broad leaf, slate or the glass, lays there and drives other fish away. Both guard the eggs and fry. Hungry parents may eat them, so feed the pair well and plan homes for the young.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pterophyllum scalare",
+        "url": "https://www.seriouslyfish.com/species/pterophyllum-scalare/"
+      }
+    ]
+  },
+  "angostura-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "antenna-pleco": {
+    "method": "substrate-spawner"
+  },
+  "apistogramma-borellii": {
+    "method": "cave-spawner"
+  },
+  "apistogramma-ortegai": {
+    "method": "cave-spawner"
+  },
+  "apistogramma-panduro": {
+    "method": "cave-spawner"
+  },
+  "araguaia-cory": {
+    "method": "egg-layer"
+  },
+  "arowana-tetra": {
+    "method": "egg-scatterer"
+  },
+  "arrowhead-puffer": {
+    "method": "substrate-spawner"
+  },
+  "aru-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "arulius-barb": {
+    "method": "egg-scatterer"
+  },
+  "asian-arowana": {
+    "method": "mouthbrooder"
+  },
+  "asian-clam": {
+    "method": "varies",
+    "note": "One animal can fertilise itself. It sheds tiny larvae into the water, and they need no fish host."
+  },
+  "asian-stinging-catfish": {
+    "method": "substrate-spawner"
+  },
+  "assamese-snakehead": {
+    "method": "mouthbrooder"
+  },
+  "assassin-snail": {
+    "method": "egg-layer",
+    "note": "With both sexes present, the female glues single eggs in clear square capsules on hard surfaces. They hatch in a few weeks and the young hide in the sand. Growth is slow, but years of it add up.",
+    "sources": [
+      {
+        "title": "Wikipedia: Anentome helena",
+        "url": "https://en.wikipedia.org/wiki/Anentome_helena"
+      }
+    ]
+  },
+  "atom-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "aurora-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "axelrods-corydoras": {
+    "method": "egg-layer"
+  },
+  "axolotl": {
+    "method": "egg-layer",
+    "note": "A drop of 5 C or changing day length can start it, and a female may lay over 1000 eggs. That drains her, so keep the sexes apart if she is not fully grown or you have no homes for the young.",
+    "sources": [
+      {
+        "title": "Axolotl.org: breeding",
+        "url": "https://www.axolotl.org/breeding.htm"
+      }
+    ]
+  },
+  "azureus-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "baby-whale": {
+    "method": "varies"
+  },
+  "bamboo-shrimp": {
+    "method": "egg-carrier",
+    "note": "Females may carry eggs in your tank, but the larvae drift to brackish water in the wild and cannot grow up in fresh water. Raising them is very hard, so do not expect young.",
+    "sources": [
+      {
+        "title": "Aquatic Community: bamboo shrimp",
+        "url": "https://www.aquaticcommunity.com/shrimp/bamboo.php"
+      },
+      {
+        "title": "Hydrobiologia: larval rearing of Atyopsis moluccensis",
+        "url": "https://link.springer.com/article/10.1007/s10750-023-05438-6"
+      }
+    ]
+  },
+  "banded-ctenopoma": {
+    "method": "bubble-nester"
+  },
+  "banded-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "banded-gourami": {
+    "method": "bubble-nester"
+  },
+  "banded-lampeye": {
+    "method": "plant-spawner"
+  },
+  "banded-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "banded-severum": {
+    "method": "varies"
+  },
+  "bandit-cichlid": {
+    "method": "cave-spawner"
+  },
+  "bandit-corydoras": {
+    "method": "egg-layer",
+    "note": "Keep two males for each female and give large, cooler water changes when she looks full. Eggs usually go on the glass. Take out the eggs or the adults once laying ends.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hoplisoma metae",
+        "url": "https://www.seriouslyfish.com/species/hoplisoma-metae/"
+      }
+    ]
+  },
+  "bandit-pleco-l199": {
+    "method": "cave-spawner"
+  },
+  "banjo-catfish": {
+    "method": "varies"
+  },
+  "barilioides-barb": {
+    "method": "egg-scatterer"
+  },
+  "barred-bichir": {
+    "method": "egg-scatterer"
+  },
+  "barred-danio": {
+    "method": "egg-scatterer"
+  },
+  "barred-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "barred-spiny-eel": {
+    "method": "plant-spawner"
+  },
+  "barred-tail-corydoras": {
+    "method": "egg-layer"
+  },
+  "bay-snook": {
+    "method": "substrate-spawner"
+  },
+  "bearded-corydoras": {
+    "method": "egg-layer"
+  },
+  "beckfords-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "bengal-danio": {
+    "method": "egg-scatterer"
+  },
+  "bentosi-tetra": {
+    "method": "egg-scatterer"
+  },
+  "betta": {
+    "method": "bubble-nester",
+    "note": "The male builds a bubble nest, wraps round the female under it, then guards the eggs alone. She needs thick cover and is safer moved out afterwards. Young males must later live apart, so line up homes.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Betta splendens",
+        "url": "https://www.seriouslyfish.com/species/betta-splendens/"
+      }
+    ]
+  },
+  "betta-albimarginata": {
+    "method": "mouthbrooder",
+    "note": "The male takes the eggs into his mouth and broods them there. Leave him undisturbed, because a frightened male may swallow them or let them go too soon. The parents do not usually eat released young.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Betta albimarginata",
+        "url": "https://www.seriouslyfish.com/species/betta-albimarginata/"
+      }
+    ]
+  },
+  "betta-bellica": {
+    "method": "bubble-nester"
+  },
+  "betta-brownorum": {
+    "method": "bubble-nester"
+  },
+  "betta-burdigala": {
+    "method": "bubble-nester"
+  },
+  "betta-channoides": {
+    "method": "mouthbrooder"
+  },
+  "betta-coccina": {
+    "method": "bubble-nester"
+  },
+  "betta-edithae": {
+    "method": "mouthbrooder"
+  },
+  "betta-foerschi": {
+    "method": "mouthbrooder"
+  },
+  "betta-hendra": {
+    "method": "bubble-nester"
+  },
+  "betta-livida": {
+    "method": "bubble-nester"
+  },
+  "betta-macrostoma": {
+    "method": "mouthbrooder",
+    "note": "The male broods the eggs in his mouth after a long courtship. Stress makes him swallow them or spit them out early, so leave the pair in peace and keep the lid tight for the fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Betta macrostoma",
+        "url": "https://www.seriouslyfish.com/species/betta-macrostoma/"
+      }
+    ]
+  },
+  "betta-mahachaiensis": {
+    "method": "bubble-nester"
+  },
+  "betta-mandor": {
+    "method": "mouthbrooder"
+  },
+  "betta-miniopinna": {
+    "method": "bubble-nester"
+  },
+  "betta-patoti": {
+    "method": "mouthbrooder"
+  },
+  "betta-persephone": {
+    "method": "bubble-nester"
+  },
+  "betta-picta": {
+    "method": "mouthbrooder"
+  },
+  "betta-pugnax": {
+    "method": "mouthbrooder",
+    "note": "The male broods the eggs in his mouth for 9 to 16 days and does not eat. A stressed or first-time father may swallow them. Some released fry are eaten if they stay with the adults.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Betta pugnax",
+        "url": "https://www.seriouslyfish.com/species/betta-pugnax/"
+      }
+    ]
+  },
+  "betta-rubra": {
+    "method": "mouthbrooder"
+  },
+  "betta-rutilans": {
+    "method": "bubble-nester"
+  },
+  "betta-siamorientalis": {
+    "method": "bubble-nester"
+  },
+  "betta-simplex": {
+    "method": "mouthbrooder"
+  },
+  "betta-smaragdina": {
+    "method": "bubble-nester"
+  },
+  "betta-stiktos": {
+    "method": "bubble-nester"
+  },
+  "betta-tussyae": {
+    "method": "bubble-nester"
+  },
+  "betta-uberis": {
+    "method": "bubble-nester"
+  },
+  "betta-unimaculata": {
+    "method": "mouthbrooder"
+  },
+  "bifrenatus-chalinochromis": {
+    "method": "cave-spawner"
+  },
+  "big-nosed-upside-down-catfish": {
+    "method": "varies"
+  },
+  "bigspot-barb": {
+    "method": "egg-scatterer"
+  },
+  "black-band-corydoras": {
+    "method": "egg-layer"
+  },
+  "black-banded-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "black-belt-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "black-chin-livebearer": {
+    "method": "livebearer"
+  },
+  "black-darter-tetra": {
+    "method": "cave-spawner"
+  },
+  "black-diamond-stingray": {
+    "method": "livebearer"
+  },
+  "black-ghost-knifefish": {
+    "method": "varies"
+  },
+  "black-kuhli-loach": {
+    "method": "varies"
+  },
+  "black-moor": {
+    "method": "egg-scatterer"
+  },
+  "black-neon-tetra": {
+    "method": "egg-scatterer",
+    "note": "It scatters eggs in fine plants and gives no care. A few fry may survive in an old, planted tank, but most eggs are eaten. Mesh or marbles on the bottom of a spare tank save far more.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon herbertaxelrodi",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-herbertaxelrodi/"
+      }
+    ]
+  },
+  "black-otocinclus": {
+    "method": "egg-layer"
+  },
+  "black-paradise-fish": {
+    "method": "bubble-nester"
+  },
+  "black-phantom-tetra": {
+    "method": "egg-scatterer",
+    "note": "It scatters eggs among fine plants and gives no care. A dim spare tank with slightly acidic water and a mesh floor keeps the eggs from the adults. A few fry may turn up in an old, planted tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus megalopterus",
+        "url": "https://www.seriouslyfish.com/species/megalamphodus-megalopterus/"
+      }
+    ]
+  },
+  "black-ruby-barb": {
+    "method": "egg-scatterer",
+    "note": "Well-fed fish scatter eggs among fine plants, often in the morning. The adults eat them, so move the fish out the same day. Dense moss saves a few without any help.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia nigrofasciata",
+        "url": "https://www.seriouslyfish.com/species/pethia-nigrofasciata/"
+      }
+    ]
+  },
+  "black-saddled-corydoras-cw051": {
+    "method": "egg-layer"
+  },
+  "black-skirt-tetra": {
+    "method": "egg-scatterer",
+    "note": "Keep the sexes apart for a week or two with rich food, then join them in a warmer, dim tank with moss. They scatter sticky eggs and then eat them, so take them out the same day.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Gymnocorymbus ternetzi",
+        "url": "https://www.seriouslyfish.com/species/gymnocorymbus-ternetzi/"
+      }
+    ]
+  },
+  "black-stripe-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "black-tiger-badis": {
+    "method": "plant-spawner"
+  },
+  "black-toraja-goby": {
+    "method": "cave-spawner"
+  },
+  "blackbanded-sunfish": {
+    "method": "substrate-spawner"
+  },
+  "blackfin-corydoras": {
+    "method": "egg-layer"
+  },
+  "blackline-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "blackline-tetra": {
+    "method": "egg-scatterer"
+  },
+  "blacksail-cory": {
+    "method": "egg-layer"
+  },
+  "bladder-snail": {
+    "method": "egg-layer",
+    "note": "It can fertilise itself and lays 50 to 100 eggs a week in clear jelly, so one stray snail on a plant starts a crowd. Feed less and wipe away the jelly. Fish food is what keeps them going.",
+    "sources": [
+      {
+        "title": "Wikipedia: Physella acuta",
+        "url": "https://en.wikipedia.org/wiki/Physella_acuta"
+      }
+    ]
+  },
+  "bleeding-blue-tetra": {
+    "method": "egg-scatterer"
+  },
+  "bleeding-heart-tetra": {
+    "method": "egg-scatterer"
+  },
+  "blehers-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "blockhead-cichlid": {
+    "method": "cave-spawner"
+  },
+  "blood-parrot-cichlid": {
+    "method": "substrate-spawner",
+    "note": "Females often lay on a hard surface and the pair guards the eggs, but most males are infertile, so the clutch turns white and is eaten. This is normal and needs no treatment.",
+    "sources": [
+      {
+        "title": "Wikipedia: blood parrot cichlid",
+        "url": "https://en.wikipedia.org/wiki/Blood_parrot_cichlid"
+      }
+    ]
+  },
+  "blood-red-jewel-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "blood-red-tiger-pleco-l306": {
+    "method": "cave-spawner"
+  },
+  "bloodfin-tetra": {
+    "method": "egg-scatterer",
+    "note": "Its eggs do not stick, so they drift to the bottom, where the adults eat them. Plants or a mesh floor protect them. They hatch in about a day, and the fry are tiny.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Aphyocharax anisitsi",
+        "url": "https://www.seriouslyfish.com/species/aphyocharax-anisitsi/"
+      }
+    ]
+  },
+  "blue-acara": {
+    "method": "substrate-spawner",
+    "note": "Raise a group and let two fish pair off. They lay on a flat stone and share the guarding until the eggs hatch in 2 to 3 days. Remove other fish first, for their safety.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Andinoacara pulcher",
+        "url": "https://www.seriouslyfish.com/species/andinoacara-pulcher/"
+      }
+    ]
+  },
+  "blue-bellied-limia": {
+    "method": "livebearer"
+  },
+  "blue-cheek-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "blue-corydoras": {
+    "method": "egg-layer"
+  },
+  "blue-danio": {
+    "method": "egg-scatterer"
+  },
+  "blue-dolphin-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "blue-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "blue-emperor-tetra": {
+    "method": "egg-scatterer"
+  },
+  "blue-eyed-pleco": {
+    "method": "cave-spawner"
+  },
+  "blue-flash-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "blue-gold-peacock": {
+    "method": "mouthbrooder"
+  },
+  "blue-green-lampeye": {
+    "method": "varies"
+  },
+  "blue-gularis-killifish": {
+    "method": "varies",
+    "note": "It presses eggs into peat or hangs them in moss, and they can hatch in water or after a rest in damp peat. The adults eat some eggs and fry, so move the eggs if you want a group.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Fundulopanchax sjostedti",
+        "url": "https://www.seriouslyfish.com/species/fundulopanchax-sjostedti/"
+      }
+    ]
+  },
+  "blue-leg-poso-shrimp": {
+    "method": "egg-carrier"
+  },
+  "blue-line-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "blue-loreto-tetra": {
+    "method": "egg-scatterer"
+  },
+  "blue-moon-danio": {
+    "method": "egg-scatterer"
+  },
+  "blue-neon-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "blue-orchid-peacock": {
+    "method": "mouthbrooder"
+  },
+  "blue-panaque-l239": {
+    "method": "cave-spawner"
+  },
+  "blue-panchax": {
+    "method": "plant-spawner"
+  },
+  "blue-peacock": {
+    "method": "mouthbrooder"
+  },
+  "blue-phantom-pleco-l128": {
+    "method": "cave-spawner"
+  },
+  "blue-rainbowfish": {
+    "method": "plant-spawner",
+    "note": "Pairs lay in fine moss or yarn mops every day for several weeks, and the adults tend to eat the eggs. Check the moss often and move it to hatch. The tiny fry need infusoria for about the first week.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Melanotaenia lacustris",
+        "url": "https://www.seriouslyfish.com/species/melanotaenia-lacustris/"
+      }
+    ]
+  },
+  "blue-regal-peacock": {
+    "method": "mouthbrooder"
+  },
+  "blue-spotted-goby-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "blue-steel-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "blue-tetra": {
+    "method": "varies"
+  },
+  "blueberry-tetra": {
+    "method": "egg-scatterer"
+  },
+  "bluefin-killifish": {
+    "method": "plant-spawner"
+  },
+  "bluefin-notho": {
+    "method": "annual",
+    "note": "In the wild the adults die when the pool dries, and the eggs wait in the mud. Keep the peat damp at 21 to 25 C for 5 to 7 months, then wet it. Without this your colony ends with the adults.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Nothobranchius rachovii",
+        "url": "https://www.seriouslyfish.com/species/nothobranchius-rachovii/"
+      }
+    ]
+  },
+  "bluefin-thresher-pleco": {
+    "method": "varies"
+  },
+  "bluegill": {
+    "method": "substrate-spawner"
+  },
+  "bluespotted-sunfish": {
+    "method": "substrate-spawner"
+  },
+  "bocourti-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "boesemans-rainbowfish": {
+    "method": "plant-spawner",
+    "note": "A slight rise in warmth and plenty of moss bring on weeks of spawning, a few eggs a day. The parents mostly ignore the eggs, but lift the moss into another tank, where fry are easier to feed.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Melanotaenia boesemani",
+        "url": "https://www.seriouslyfish.com/species/melanotaenia-boesemani/"
+      }
+    ]
+  },
+  "bolivian-ram": {
+    "method": "substrate-spawner",
+    "note": "Good food and clean water are enough to start a pair. They lay on a flat stone and guard together. Young pairs may eat the first clutch, and tank mates take the fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Mikrogeophagus altispinosus",
+        "url": "https://www.seriouslyfish.com/species/mikrogeophagus-altispinosus/"
+      }
+    ]
+  },
+  "bonita-corydoras": {
+    "method": "egg-layer"
+  },
+  "borneo-redline-halfbeak": {
+    "method": "plant-spawner"
+  },
+  "brevis-shelldweller": {
+    "method": "cave-spawner",
+    "note": "The female lays inside an empty snail shell and guards the young at its mouth. Hard, alkaline water and spare shells set it off. Other fish in the tank may take wandering fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Neolamprologus brevis",
+        "url": "https://www.seriouslyfish.com/species/neolamprologus-brevis/"
+      }
+    ]
+  },
+  "brichards-tropheus": {
+    "method": "mouthbrooder"
+  },
+  "brieni-slender-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "brilliant-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "bristlenose-pleco": {
+    "method": "cave-spawner",
+    "note": "A male who owns a snug cave guards the eggs and young by himself. It breeds so readily that young may appear in a settled tank, so find takers before you keep a pair.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Ancistrus sp. (cf. cirrhosus)",
+        "url": "https://www.seriouslyfish.com/species/ancistrus-cf-cirrhosus/"
+      }
+    ]
+  },
+  "broken-line-tetra": {
+    "method": "egg-scatterer"
+  },
+  "bronze-corydoras": {
+    "method": "egg-layer",
+    "note": "A large, cooler water change sets off spawning when the females are full of eggs. They stick eggs to the glass. Roll them off with a finger and hatch them elsewhere, or move the adults.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Osteogaster aenea",
+        "url": "https://www.seriouslyfish.com/species/osteogaster-aenea/"
+      }
+    ]
+  },
+  "bronze-featherback": {
+    "method": "varies"
+  },
+  "brotia-pagodula-snail": {
+    "method": "livebearer"
+  },
+  "brown-dot-pleco-l006": {
+    "method": "cave-spawner"
+  },
+  "brown-ghost-knifefish": {
+    "method": "varies"
+  },
+  "brown-hoplo": {
+    "method": "bubble-nester"
+  },
+  "brown-spike-tailed-paradise-fish": {
+    "method": "bubble-nester"
+  },
+  "bucktooth-tetra": {
+    "method": "egg-scatterer"
+  },
+  "buenos-aires-tetra": {
+    "method": "egg-scatterer",
+    "note": "One female may scatter as many as 2000 eggs in a few hours, and the adults eat them. Do not hatch more than you can house, since the young grow to about 7 cm.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Psalidodon anisitsi",
+        "url": "https://www.seriouslyfish.com/species/psalidodon-anisitsi/"
+      }
+    ]
+  },
+  "buescheri-cichlid": {
+    "method": "cave-spawner"
+  },
+  "bulldog-pleco": {
+    "method": "cave-spawner"
+  },
+  "bumblebee-akysis": {
+    "method": "varies"
+  },
+  "bumblebee-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "bumblebee-goby": {
+    "method": "cave-spawner",
+    "note": "The female lays 100 to 200 eggs in a small pot or shell and the male guards them. Move him and the shell together before they hatch, because other fish eat the fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Brachygobius doriae",
+        "url": "https://www.seriouslyfish.com/species/brachygobius-doriae/"
+      }
+    ]
+  },
+  "bumblebee-shrimp": {
+    "method": "egg-carrier"
+  },
+  "burgess-corydoras": {
+    "method": "egg-layer"
+  },
+  "burmese-red-badis": {
+    "method": "cave-spawner"
+  },
+  "burmese-spotted-snakehead": {
+    "method": "mouthbrooder"
+  },
+  "burtons-mouthbrooder": {
+    "method": "mouthbrooder"
+  },
+  "butterfly-goodeid": {
+    "method": "livebearer",
+    "note": "A female carries for 55 to 60 days and drops 5 to 30 fry of up to 2 cm. She stores no sperm, so each brood needs a new mating. The parents rarely eat their young.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Ameca splendens",
+        "url": "https://www.seriouslyfish.com/species/ameca-splendens/"
+      }
+    ]
+  },
+  "butterfly-pleco-l052": {
+    "method": "cave-spawner"
+  },
+  "cajun-dwarf-crayfish": {
+    "method": "egg-carrier"
+  },
+  "callipterus-cichlid": {
+    "method": "cave-spawner"
+  },
+  "calliurus-shelldweller": {
+    "method": "cave-spawner"
+  },
+  "calvus-cichlid": {
+    "method": "cave-spawner"
+  },
+  "cameroon-kribensis": {
+    "method": "cave-spawner"
+  },
+  "canara-pearlspot": {
+    "method": "substrate-spawner"
+  },
+  "candy-cane-tetra": {
+    "method": "egg-scatterer"
+  },
+  "candy-striped-pleco-l015": {
+    "method": "cave-spawner"
+  },
+  "cardinal-shrimp": {
+    "method": "egg-carrier"
+  },
+  "cardinal-tetra": {
+    "method": "egg-scatterer",
+    "note": "Pairs spawn in the dark, in very soft, acidic water, and eat the eggs afterwards. Eggs and fry cannot stand strong light. This is a project for a separate tank, not the community.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Paracheirodon axelrodi",
+        "url": "https://www.seriouslyfish.com/species/paracheirodon-axelrodi/"
+      }
+    ]
+  },
+  "carpintis-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "cascarudo": {
+    "method": "bubble-nester"
+  },
+  "celebes-halfbeak": {
+    "method": "livebearer"
+  },
+  "celebes-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "celebes-ricefish": {
+    "method": "plant-spawner"
+  },
+  "celestial-eye-goldfish": {
+    "method": "egg-scatterer"
+  },
+  "celestial-pearl-danio": {
+    "method": "egg-scatterer",
+    "note": "It drops about 30 eggs at a time into moss and eats any it finds. A mossy tank with no other fish often raises a few young. For more, move the adults after spawning.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Danio margaritatus",
+        "url": "https://www.seriouslyfish.com/species/danio-margaritatus/"
+      }
+    ]
+  },
+  "ceylon-stone-sucker": {
+    "method": "egg-scatterer"
+  },
+  "chameleon-fish": {
+    "method": "cave-spawner",
+    "note": "The male darkens almost to black, draws the female into his cave and then guards the eggs alone. Give each male a cave. A few young may survive in a planted tank without other fish.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Badis badis",
+        "url": "https://www.seriouslyfish.com/species/badis-badis/"
+      }
+    ]
+  },
+  "chameleon-whiptail": {
+    "method": "egg-carrier"
+  },
+  "checker-barb": {
+    "method": "egg-scatterer"
+  },
+  "checkerboard-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "cherry-barb": {
+    "method": "egg-scatterer",
+    "note": "It scatters eggs among fine plants whenever it is well fed, then eats them. Thick moss lets a few fry survive in a quiet tank. Take the adults out if you want a whole brood.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Rohanella titteya",
+        "url": "https://www.seriouslyfish.com/species/puntius-titteya/"
+      }
+    ]
+  },
+  "cherry-red-congo-tetra": {
+    "method": "egg-scatterer"
+  },
+  "cherry-shrimp": {
+    "method": "egg-carrier",
+    "note": "A mixed group breeds by itself in a settled tank. The female carries the eggs under her tail for about a month, then tiny copies of her walk off. Almost every fish eats them, so give thick moss.",
+    "sources": [
+      {
+        "title": "Wikipedia: Neocaridina davidi",
+        "url": "https://en.wikipedia.org/wiki/Neocaridina_davidi"
+      },
+      {
+        "title": "Aquarium Co-Op: breeding red cherry shrimp",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/breeding-red-cherry-shrimp"
+      }
+    ]
+  },
+  "cherryspot-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "chilli-rasbora": {
+    "method": "egg-scatterer",
+    "note": "It lays a few eggs most days among moss and does not hunt them hard, so an old, planted tank with no other fish may yield fry. They need live food too small to see.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Boraras brigittae",
+        "url": "https://www.seriouslyfish.com/species/boraras-brigittae/"
+      }
+    ]
+  },
+  "chilumba-tropheops": {
+    "method": "mouthbrooder"
+  },
+  "chinese-fire-belly-newt": {
+    "method": "egg-layer",
+    "note": "It spawns from March to July in water of 15 to 23 C. The female places eggs on plants, where they hatch in 13 to 24 days. Move the plants, and give the young their own tank.",
+    "sources": [
+      {
+        "title": "Wikipedia: Chinese fire belly newt",
+        "url": "https://en.wikipedia.org/wiki/Chinese_fire_belly_newt"
+      }
+    ]
+  },
+  "chinese-hillstream-loach": {
+    "method": "substrate-spawner"
+  },
+  "chinese-medaka": {
+    "method": "plant-spawner"
+  },
+  "chipokae-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "chisumulae-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "chitande-peacock": {
+    "method": "mouthbrooder"
+  },
+  "chocolate-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "chocolate-gourami": {
+    "method": "mouthbrooder",
+    "note": "The male broods the eggs in his mouth for 7 to 20 days. Older guides say the female does, but the sexes had been mixed up. Leave the brooding fish alone, as it hides and barely eats. It releases 10 to 40 young, and some survive among dense plants.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Sphaerichthys osphromenoides",
+        "url": "https://www.seriouslyfish.com/species/sphaerichthys-osphromenoides/"
+      },
+      {
+        "title": "Zworykin and others 2024: paternal mouthbrooding in the chocolate gourami",
+        "url": "https://link.springer.com/article/10.1007/s10641-024-01530-5"
+      }
+    ]
+  },
+  "chocolate-talking-catfish": {
+    "method": "substrate-spawner"
+  },
+  "chocolate-whiptail-catfish": {
+    "method": "cave-spawner"
+  },
+  "christmas-fulu": {
+    "method": "mouthbrooder"
+  },
+  "clipper-barb": {
+    "method": "egg-scatterer"
+  },
+  "clouded-archerfish": {
+    "method": "varies"
+  },
+  "clown-goby-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "clown-killifish": {
+    "method": "plant-spawner",
+    "note": "In a tank of its own with floating roots or moss, fry begin to appear unaided. The parents leave them alone, but older fry eat younger ones, so move the bigger ones as they grow.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Epiplatys annulatus",
+        "url": "https://www.seriouslyfish.com/species/epiplatys-annulatus/"
+      }
+    ]
+  },
+  "clown-pleco": {
+    "method": "cave-spawner"
+  },
+  "clown-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "cobalt-zebra": {
+    "method": "mouthbrooder"
+  },
+  "cockatoo-dwarf-cichlid": {
+    "method": "cave-spawner",
+    "note": "The female lays in a small cave and guards the eggs and fry alone, fiercely. In a small tank the male may need to leave. Tank mates eat fry that stray from her.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Apistogramma cacatuoides",
+        "url": "https://www.seriouslyfish.com/species/apistogramma-cacatuoides/"
+      }
+    ]
+  },
+  "coffee-bean-tetra": {
+    "method": "egg-scatterer"
+  },
+  "colombian-giant-ramshorn-snail": {
+    "method": "egg-layer",
+    "note": "It lays discs of eggs under the water, not above it, and needs a male and a female. Peel off clutches you cannot house, because each grows into a large snail that eats plants.",
+    "sources": [
+      {
+        "title": "Wikipedia: Marisa cornuarietis",
+        "url": "https://en.wikipedia.org/wiki/Marisa_cornuarietis"
+      }
+    ]
+  },
+  "colombian-tetra": {
+    "method": "egg-scatterer"
+  },
+  "colombian-zebra-pleco-l129": {
+    "method": "cave-spawner"
+  },
+  "colossus-cory-cw045": {
+    "method": "egg-layer"
+  },
+  "common-goldfish": {
+    "method": "egg-scatterer",
+    "note": "Spring warmth sets the males chasing and bumping the females until they drop sticky eggs on plants. The parents eat the eggs, so move the plants. A few fry are plenty, because each needs a pond or a very large tank.",
+    "sources": [
+      {
+        "title": "Wikipedia: goldfish",
+        "url": "https://en.wikipedia.org/wiki/Goldfish"
+      },
+      {
+        "title": "Southern Regional Aquaculture Center: koi and goldfish",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/7201%20Species%20Profile-%20Koi%20and%20Goldfish.pdf"
+      }
+    ]
+  },
+  "common-whiptail-catfish": {
+    "method": "cave-spawner",
+    "note": "The male guards the eggs in a narrow tube and fans them until they hatch in 4 or 5 days. Move the tube or the other fish, because tank mates eat the fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Rineloricaria eigenmanni",
+        "url": "https://www.seriouslyfish.com/species/rineloricaria-eigenmanni/"
+      }
+    ]
+  },
+  "common-woodcat": {
+    "method": "egg-layer"
+  },
+  "common-yabby": {
+    "method": "egg-carrier"
+  },
+  "compressiceps-cichlid": {
+    "method": "cave-spawner"
+  },
+  "compressiceps-dwarf-pike-cichlid": {
+    "method": "cave-spawner"
+  },
+  "congo-tetra": {
+    "method": "egg-scatterer",
+    "note": "A female may drop 100 to 200 large eggs over several days. Dim light and plants help to start her. The eggs take about 6 days to hatch. A mesh floor helps to protect them from the adults.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Phenacogrammus interruptus",
+        "url": "https://www.seriouslyfish.com/species/phenacogrammus-interruptus/"
+      },
+      {
+        "title": "Tropical Edu: Congo tetra",
+        "url": "https://tropicaledu.com/congo-tetra-phenacogrammus-interruptus-an-african-characin/"
+      }
+    ]
+  },
+  "convict-cichlid": {
+    "method": "cave-spawner",
+    "note": "Almost any male and female will pair and lay up to 300 eggs at a time. Both parents guard eggs and fry hard for weeks. Shops rarely want them, so keep one sex unless you have homes ready.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Amatitlania nigrofasciata",
+        "url": "https://www.seriouslyfish.com/species/amatitlania-nigrofasciata/"
+      }
+    ]
+  },
+  "copes-tetra": {
+    "method": "egg-scatterer"
+  },
+  "coral-red-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "corydoras-loxozonus": {
+    "method": "egg-layer"
+  },
+  "costas-tetra": {
+    "method": "egg-scatterer"
+  },
+  "costello-tetra": {
+    "method": "egg-scatterer"
+  },
+  "crescent-betta": {
+    "method": "bubble-nester"
+  },
+  "crimson-spotted-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "croaking-gourami": {
+    "method": "bubble-nester"
+  },
+  "cross-river-bichir": {
+    "method": "varies"
+  },
+  "crossband-chocolate-gourami": {
+    "method": "mouthbrooder"
+  },
+  "crossing-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "crying-whiptail": {
+    "method": "egg-carrier"
+  },
+  "cryptic-corydoras": {
+    "method": "egg-layer"
+  },
+  "cuban-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "cuckoo-catfish": {
+    "method": "varies",
+    "note": "It slips its eggs among those of a spawning mouthbrooder. The cichlid mother takes them into her mouth, where the catfish hatch first and eat her brood. Without a host they rarely breed.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Synodontis multipunctatus",
+        "url": "https://www.seriouslyfish.com/species/synodontis-multipunctatus/"
+      }
+    ]
+  },
+  "cumings-barb": {
+    "method": "egg-scatterer"
+  },
+  "cupid-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "cururu-stingray": {
+    "method": "livebearer"
+  },
+  "cutters-blue-eye-cichlid": {
+    "method": "cave-spawner"
+  },
+  "cylindricus-cichlid": {
+    "method": "cave-spawner"
+  },
+  "dadio": {
+    "method": "egg-scatterer"
+  },
+  "daffodil-cichlid": {
+    "method": "cave-spawner",
+    "note": "A pair lays on a cave roof and older young help guard the next brood. The family spreads over the whole tank, so remove surplus young before tank mates have nowhere left.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Neolamprologus pulcher",
+        "url": "https://www.seriouslyfish.com/species/neolamprologus-pulcher/"
+      }
+    ]
+  },
+  "daisys-ricefish": {
+    "method": "plant-spawner"
+  },
+  "daktari-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "danionella-cerebrum": {
+    "method": "cave-spawner"
+  },
+  "dark-edged-splitfin": {
+    "method": "livebearer"
+  },
+  "darter-tetra": {
+    "method": "varies"
+  },
+  "deepwater-hap": {
+    "method": "mouthbrooder"
+  },
+  "delphax-cory": {
+    "method": "egg-layer"
+  },
+  "demasoni-cichlid": {
+    "method": "mouthbrooder",
+    "note": "The female holds her eggs in her mouth and stops eating, which shows as a swollen chin. Move her gently if at all, because stress ends a brood. Fry need narrow gaps between rocks to survive.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Chindongo demasoni",
+        "url": "https://www.seriouslyfish.com/species/chindongo-demasoni/"
+      }
+    ]
+  },
+  "denison-barb": {
+    "method": "egg-scatterer"
+  },
+  "desana-cory": {
+    "method": "egg-layer"
+  },
+  "desert-goby": {
+    "method": "cave-spawner"
+  },
+  "diamond-tetra": {
+    "method": "egg-scatterer",
+    "note": "Soft, acidic water, warmth and dim light bring on spawning among moss. The adults eat the eggs, so use a spare tank and remove them afterwards. Plan space for a group before you raise them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Makunaima pittieri",
+        "url": "https://www.seriouslyfish.com/species/makunaima-pittieri/"
+      }
+    ]
+  },
+  "dickfelds-julie": {
+    "method": "cave-spawner"
+  },
+  "dinghani-elongatus": {
+    "method": "mouthbrooder"
+  },
+  "discus": {
+    "method": "substrate-spawner",
+    "note": "A pair lays on an upright surface and guards the eggs. The fry feed on slime from the parents’ skin for their first weeks, so taking them away early costs many lives. Give the pair a quiet tank.",
+    "sources": [
+      {
+        "title": "Wikipedia: discus",
+        "url": "https://en.wikipedia.org/wiki/Discus_(fish)"
+      }
+    ]
+  },
+  "discus-tetra": {
+    "method": "egg-scatterer"
+  },
+  "doctor-fish": {
+    "method": "egg-scatterer"
+  },
+  "dojo-loach": {
+    "method": "egg-scatterer"
+  },
+  "dragon-blood-peacock": {
+    "method": "mouthbrooder"
+  },
+  "draped-fin-barb": {
+    "method": "egg-scatterer"
+  },
+  "duboiss-tropheus": {
+    "method": "mouthbrooder"
+  },
+  "duplicate-cory": {
+    "method": "egg-layer"
+  },
+  "dusky-millions-fish": {
+    "method": "livebearer"
+  },
+  "dwarf-amber-barb": {
+    "method": "varies"
+  },
+  "dwarf-anchor-catfish": {
+    "method": "varies"
+  },
+  "dwarf-barb": {
+    "method": "egg-scatterer"
+  },
+  "dwarf-chain-loach": {
+    "method": "varies"
+  },
+  "dwarf-cory": {
+    "method": "egg-layer"
+  },
+  "dwarf-cuckoo-catfish": {
+    "method": "varies"
+  },
+  "dwarf-dragon-goby": {
+    "method": "cave-spawner"
+  },
+  "dwarf-flag-acara": {
+    "method": "substrate-spawner"
+  },
+  "dwarf-golden-barb": {
+    "method": "egg-scatterer"
+  },
+  "dwarf-gourami": {
+    "method": "bubble-nester",
+    "note": "The male weaves a bubble nest from floating plants and guards it, sometimes attacking the female. Calm, warm water sets him off. One brood can reach 700, so do not raise every fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Trichogaster fasciata",
+        "url": "https://www.seriouslyfish.com/species/trichogaster-lalius/"
+      }
+    ]
+  },
+  "dwarf-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "dwarf-petricola-catfish": {
+    "method": "egg-scatterer"
+  },
+  "dwarf-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "dwarf-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "dwarf-red-eye-puffer": {
+    "method": "plant-spawner"
+  },
+  "dwarf-snakehead": {
+    "method": "mouthbrooder"
+  },
+  "dwarf-spotted-danio": {
+    "method": "egg-scatterer"
+  },
+  "eastern-happy": {
+    "method": "mouthbrooder"
+  },
+  "egyptian-mouthbrooder": {
+    "method": "mouthbrooder",
+    "note": "The male digs a pit, and the female takes the eggs into her mouth as she lays. She holds the brood for about 10 days and eats nothing in that time, so move her to a quiet tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pseudocrenilabrus multicolor",
+        "url": "https://www.seriouslyfish.com/species/pseudocrenilabrus-multicolor/"
+      }
+    ]
+  },
+  "electric-blue-acara": {
+    "method": "substrate-spawner"
+  },
+  "electric-blue-crayfish": {
+    "method": "egg-carrier"
+  },
+  "electric-blue-hap": {
+    "method": "mouthbrooder"
+  },
+  "electric-yellow-cichlid": {
+    "method": "mouthbrooder",
+    "note": "The female carries 5 to 30 eggs in her mouth for 3 or 4 weeks without eating. Stress makes her spit or swallow them. Released fry survive only if rock gaps hide them from the others.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Labidochromis caeruleus",
+        "url": "https://www.seriouslyfish.com/species/labidochromis-caeruleus/"
+      }
+    ]
+  },
+  "elegant-cory": {
+    "method": "egg-layer"
+  },
+  "ellioti-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "elongatus-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "elongatus-ornatus": {
+    "method": "mouthbrooder"
+  },
+  "ember-tetra": {
+    "method": "egg-scatterer",
+    "note": "Well-fed groups drop eggs among moss often, and a few fry may appear in an old, planted tank without other fish. For more, give a few fish a mossy tub for 2 or 3 days, then remove them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon amandae",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-amandae/"
+      }
+    ]
+  },
+  "emerald-dwarf-danio": {
+    "method": "egg-scatterer"
+  },
+  "emerald-green-corydoras": {
+    "method": "egg-layer",
+    "note": "The female carries a few eggs at a time between her fins and sticks them up near the water surface. They are easy to lift out and hatch in another tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Brochis splendens",
+        "url": "https://www.seriouslyfish.com/species/brochis-splendens/"
+      },
+      {
+        "title": "FishBase: Brochis splendens",
+        "url": "https://www.fishbase.se/summary/Brochis-splendens.html"
+      }
+    ]
+  },
+  "emperor-tetra": {
+    "method": "egg-scatterer",
+    "note": "It is one of the easier tetras to spawn in a dim, mossy tank, and lays only a few eggs at a time. Take the adults out, or look for fry among the plants in a thickly planted tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Nematobrycon palmeri",
+        "url": "https://www.seriouslyfish.com/species/nematobrycon-palmeri/"
+      }
+    ]
+  },
+  "empire-gudgeon": {
+    "method": "substrate-spawner"
+  },
+  "endlers-livebearer": {
+    "method": "livebearer",
+    "note": "Expect a brood about every 24 days. The parents rarely eat their fry and the young breed at about 2 months, so a mixed group soon fills a tank. Keep only males if you have no homes lined up.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Poecilia wingei",
+        "url": "https://www.seriouslyfish.com/species/poecilia-wingei/"
+      }
+    ]
+  },
+  "ericotaenia-hap": {
+    "method": "mouthbrooder"
+  },
+  "eurasian-minnow": {
+    "method": "egg-scatterer"
+  },
+  "european-bitterling": {
+    "method": "egg-layer",
+    "note": "The female lays her eggs inside a live freshwater mussel, and the young stay there until they can swim. Without a healthy mussel there is no brood, and mussels are hard to keep fed in a tank.",
+    "sources": [
+      {
+        "title": "FishBase: Rhodeus amarus",
+        "url": "https://www.fishbase.se/summary/Rhodeus-amarus.html"
+      },
+      {
+        "title": "Wikipedia: European bitterling",
+        "url": "https://en.wikipedia.org/wiki/European_bitterling"
+      }
+    ]
+  },
+  "everetts-barb": {
+    "method": "egg-scatterer"
+  },
+  "everglades-pygmy-sunfish": {
+    "method": "plant-spawner"
+  },
+  "eversi-cory": {
+    "method": "egg-layer"
+  },
+  "exasperatus-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "eyespot-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "fahaka-puffer": {
+    "method": "substrate-spawner"
+  },
+  "fairy-cichlid": {
+    "method": "cave-spawner"
+  },
+  "fairy-cory": {
+    "method": "egg-layer"
+  },
+  "false-bandit-corydoras": {
+    "method": "egg-layer"
+  },
+  "false-network-cory": {
+    "method": "egg-layer"
+  },
+  "false-rummynose": {
+    "method": "egg-scatterer"
+  },
+  "false-zebra-pleco-l270": {
+    "method": "cave-spawner"
+  },
+  "fangs-puffer": {
+    "method": "substrate-spawner"
+  },
+  "fantail-goldfish": {
+    "method": "egg-scatterer",
+    "note": "A rise towards 20 C after a cool winter starts the chase. Sticky eggs land on plants and the parents eat them. Raise only the few fry you can give large tanks to for life.",
+    "sources": [
+      {
+        "title": "Southern Regional Aquaculture Center: koi and goldfish",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/7201%20Species%20Profile-%20Koi%20and%20Goldfish.pdf"
+      },
+      {
+        "title": "Wikipedia: goldfish",
+        "url": "https://en.wikipedia.org/wiki/Goldfish"
+      }
+    ]
+  },
+  "fantastique-congo-tetra": {
+    "method": "egg-scatterer"
+  },
+  "fenestratum-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "festivum": {
+    "method": "substrate-spawner"
+  },
+  "figure-of-eight-puffer": {
+    "method": "substrate-spawner"
+  },
+  "filament-barb": {
+    "method": "egg-scatterer"
+  },
+  "filament-whiptail": {
+    "method": "substrate-spawner"
+  },
+  "fire-ant-tetra": {
+    "method": "egg-scatterer"
+  },
+  "fire-eel": {
+    "method": "varies"
+  },
+  "fire-ice-snakehead": {
+    "method": "mouthbrooder"
+  },
+  "fire-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "fireline-danio": {
+    "method": "egg-scatterer"
+  },
+  "firemouth-cichlid": {
+    "method": "substrate-spawner",
+    "note": "A settled pair needs no special trigger. They lay several hundred eggs on a hard surface and guard them together. First broods are often eaten, above all if other fish crowd the pair.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Thorichthys meeki",
+        "url": "https://www.seriouslyfish.com/species/thorichthys-meeki/"
+      }
+    ]
+  },
+  "firemouth-panchax": {
+    "method": "plant-spawner"
+  },
+  "fishers-woodcat": {
+    "method": "egg-layer"
+  },
+  "five-banded-barb": {
+    "method": "egg-scatterer"
+  },
+  "five-bar-cichlid": {
+    "method": "cave-spawner"
+  },
+  "five-star-general": {
+    "method": "substrate-spawner"
+  },
+  "flag-tailed-panda-cory": {
+    "method": "egg-layer"
+  },
+  "flag-tetra": {
+    "method": "egg-scatterer"
+  },
+  "flagtail-cory": {
+    "method": "egg-layer"
+  },
+  "flagtail-porthole-catfish": {
+    "method": "bubble-nester"
+  },
+  "flame-rainbow-sand-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "flame-red-dario": {
+    "method": "plant-spawner"
+  },
+  "flame-tetra": {
+    "method": "egg-scatterer"
+  },
+  "flameback-bleeding-heart-tetra": {
+    "method": "egg-scatterer"
+  },
+  "flash-pleco-l204": {
+    "method": "cave-spawner"
+  },
+  "flowerhorn-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "flying-barb": {
+    "method": "egg-scatterer"
+  },
+  "forktail-rainbowfish": {
+    "method": "plant-spawner",
+    "note": "Warm water keeps it laying a few eggs a day on moss or mops, and it eats eggs and fry it finds. Move the moss. The eggs take about 21 days, and the fry can eat newly hatched brine shrimp at once.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pseudomugil furcatus",
+        "url": "https://www.seriouslyfish.com/species/pseudomugil-furcatus/"
+      }
+    ]
+  },
+  "four-eyed-fish": {
+    "method": "livebearer"
+  },
+  "fowlers-cory": {
+    "method": "egg-layer"
+  },
+  "freibergs-peacock": {
+    "method": "mouthbrooder"
+  },
+  "freshwater-bumblebee-goby": {
+    "method": "cave-spawner"
+  },
+  "freshwater-spider-crab": {
+    "method": "egg-carrier"
+  },
+  "frogmouth-catfish": {
+    "method": "cave-spawner"
+  },
+  "frontosa-cichlid": {
+    "method": "mouthbrooder",
+    "note": "The female holds her brood for 35 to 50 days or more, an unusually long spell, and the young feed inside her mouth. Leave her alone, as a scare can end it.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Cyphotilapia frontosa",
+        "url": "https://www.seriouslyfish.com/species/cyphotilapia-frontosa/"
+      }
+    ]
+  },
+  "fuelleborni-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "fullers-cory": {
+    "method": "egg-layer"
+  },
+  "furcifer-featherfin-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "fuscotaeniatus-hap": {
+    "method": "mouthbrooder"
+  },
+  "galaxy-otocinclus": {
+    "method": "egg-layer"
+  },
+  "gangetic-leaffish": {
+    "method": "varies"
+  },
+  "gardneri-killifish": {
+    "method": "plant-spawner",
+    "note": "It lays eggs daily in moss or a yarn mop and eats those it finds. Pick them out and hatch them in water for 2 to 3 weeks, or keep them in damp peat for about a month.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Fundulopanchax gardneri",
+        "url": "https://www.seriouslyfish.com/species/fundulopanchax-gardneri-gardneri/"
+      }
+    ]
+  },
+  "geophagus-altifrons": {
+    "method": "mouthbrooder"
+  },
+  "geophagus-sveni": {
+    "method": "mouthbrooder"
+  },
+  "german-blue-ram": {
+    "method": "substrate-spawner",
+    "note": "A pair lays on a flat stone or leaf and both guard. Young pairs often eat their first broods, and many farmed fish fail to fertilise theirs. Warm, clean water and quiet help more than any trick.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Mikrogeophagus ramirezi",
+        "url": "https://www.seriouslyfish.com/species/mikrogeophagus-ramirezi/"
+      }
+    ]
+  },
+  "ghost-pleco-l141": {
+    "method": "cave-spawner"
+  },
+  "ghost-shrimp": {
+    "method": "egg-carrier",
+    "note": "Females carry up to 85 eggs for about 2 weeks or longer. The larvae need no salt, but they float and the adults and fish eat them. Move the female to a planted tub before they hatch.",
+    "sources": [
+      {
+        "title": "The Shrimp Farm: ghost shrimp breeding",
+        "url": "https://www.theshrimpfarm.com/posts/ghost-shrimp-breeding/"
+      },
+      {
+        "title": "Animal Diversity Web: Palaemonetes paludosus",
+        "url": "https://animaldiversity.org/accounts/Palaemonetes_paludosus/"
+      }
+    ]
+  },
+  "giant-danio": {
+    "method": "egg-scatterer",
+    "note": "Well-fed groups scatter eggs among plants and nobody guards them. The adults eat what they find, so move them once you see eggs. The young soon need as much swimming room as their parents.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Devario malabaricus",
+        "url": "https://www.seriouslyfish.com/species/devario-malabaricus/"
+      }
+    ]
+  },
+  "giant-gourami": {
+    "method": "bubble-nester"
+  },
+  "giant-krib": {
+    "method": "cave-spawner"
+  },
+  "giant-kuhli-loach": {
+    "method": "varies"
+  },
+  "giant-sailfin-molly": {
+    "method": "livebearer",
+    "note": "It is harder to breed than some livebearers. Farmed strains are likelier to eat their fry than wild fish, so plant heavily or give the female her own tank for the birth.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Poecilia velifera",
+        "url": "https://www.seriouslyfish.com/species/poecilia-velifera/"
+      }
+    ]
+  },
+  "giant-snakehead": {
+    "method": "egg-layer"
+  },
+  "giant-tanganyika-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "giant-whiptail-catfish": {
+    "method": "egg-carrier"
+  },
+  "gibberosa-frontosa": {
+    "method": "mouthbrooder"
+  },
+  "giraffe-danio": {
+    "method": "egg-scatterer"
+  },
+  "glass-bloodfin-tetra": {
+    "method": "egg-scatterer"
+  },
+  "glass-knifefish": {
+    "method": "plant-spawner"
+  },
+  "glowlight-danio": {
+    "method": "egg-scatterer"
+  },
+  "glowlight-rasbora": {
+    "method": "plant-spawner"
+  },
+  "glowlight-tetra": {
+    "method": "egg-scatterer",
+    "note": "Soft, acidic water and dim light bring it to spawn among fine plants, with 120 to 150 eggs from a female. The adults eat them, and light harms them, so move the fish and cover the tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hemigrammus erythrozonus",
+        "url": "https://www.seriouslyfish.com/species/hemigrammus-erythrozonus/"
+      }
+    ]
+  },
+  "gold-barb": {
+    "method": "egg-scatterer",
+    "note": "It spawns easily among fine plants and eats its own eggs. A mesh or marbles over the bottom protects them until you can move the adults. Hatching takes 1 to 2 days.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Barbodes semifasciolatus",
+        "url": "https://www.seriouslyfish.com/species/barbodes-semifasciolatus/"
+      }
+    ]
+  },
+  "gold-dust-eartheater": {
+    "method": "mouthbrooder"
+  },
+  "gold-laser-cory-cw010": {
+    "method": "egg-layer"
+  },
+  "gold-nugget-pleco": {
+    "method": "cave-spawner"
+  },
+  "gold-ring-danio": {
+    "method": "egg-scatterer"
+  },
+  "gold-six-bar-cichlid": {
+    "method": "cave-spawner"
+  },
+  "gold-tetra": {
+    "method": "egg-scatterer"
+  },
+  "goldbreast-zebra": {
+    "method": "mouthbrooder"
+  },
+  "golden-cobra-snakehead": {
+    "method": "mouthbrooder"
+  },
+  "golden-congo-tetra": {
+    "method": "egg-scatterer"
+  },
+  "golden-eyed-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "golden-kuhli-loach": {
+    "method": "varies"
+  },
+  "golden-malili-goby": {
+    "method": "substrate-spawner"
+  },
+  "golden-mbuna": {
+    "method": "mouthbrooder"
+  },
+  "golden-rudd": {
+    "method": "egg-scatterer"
+  },
+  "golden-tench": {
+    "method": "egg-scatterer"
+  },
+  "golden-topminnow": {
+    "method": "plant-spawner"
+  },
+  "golden-vampire-pleco": {
+    "method": "cave-spawner"
+  },
+  "golden-wonder-panchax": {
+    "method": "plant-spawner",
+    "note": "A pair lays 10 to 30 eggs a day in moss or mops for about 2 weeks. Pick them out daily and remove any with fungus. Rest the female after a week, and sort the fry by size, as big ones eat small ones.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Aplocheilus lineatus",
+        "url": "https://www.seriouslyfish.com/species/aplocheilus-lineatus/"
+      }
+    ]
+  },
+  "goldhead-nannacara": {
+    "method": "cave-spawner"
+  },
+  "goldie-pleco-l014": {
+    "method": "cave-spawner"
+  },
+  "gosses-cory": {
+    "method": "egg-layer"
+  },
+  "gray-cory": {
+    "method": "egg-layer"
+  },
+  "great-pond-snail": {
+    "method": "egg-layer"
+  },
+  "green-babaulti-shrimp": {
+    "method": "egg-carrier"
+  },
+  "green-chromide": {
+    "method": "substrate-spawner"
+  },
+  "green-fire-tetra": {
+    "method": "egg-scatterer"
+  },
+  "green-gold-cory": {
+    "method": "egg-layer"
+  },
+  "green-laser-cory-cw009": {
+    "method": "egg-layer"
+  },
+  "green-neon-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "green-neon-tetra": {
+    "method": "egg-scatterer",
+    "note": "It spawns better in a group than as a pair, in very soft, acidic water. There is no care of the eggs, and few people raise any. Treat fry in the main tank as a rare surprise.",
+    "sources": [
+      {
+        "title": "FishBase: Paracheirodon simulans",
+        "url": "https://www.fishbase.se/summary/Paracheirodon-simulans.html"
+      }
+    ]
+  },
+  "green-panchax": {
+    "method": "plant-spawner"
+  },
+  "green-phantom-pleco-l200": {
+    "method": "cave-spawner"
+  },
+  "green-spotted-pufferfish": {
+    "method": "substrate-spawner"
+  },
+  "green-terror": {
+    "method": "substrate-spawner"
+  },
+  "greenface-peacock": {
+    "method": "mouthbrooder"
+  },
+  "guapore-cory": {
+    "method": "egg-layer"
+  },
+  "guntheri-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "guppy": {
+    "method": "livebearer",
+    "note": "Males and females together will breed without any help, and a female can keep dropping fry for 6 months after her last mating. Adults eat the young, but floating plants save many. Keep one sex if nobody will take the fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Poecilia reticulata",
+        "url": "https://www.seriouslyfish.com/species/poecilia-reticulata/"
+      }
+    ]
+  },
+  "hairy-puffer": {
+    "method": "substrate-spawner"
+  },
+  "half-banded-spiny-eel": {
+    "method": "plant-spawner"
+  },
+  "halfbeak": {
+    "method": "livebearer",
+    "note": "It gives birth to 10 to 20 live young every 3 to 6 weeks, but many females drop stillborn fry. Move the healthy ones out, because the adults may eat them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Dermogenys pusilla",
+        "url": "https://www.seriouslyfish.com/species/dermogenys-pusilla/"
+      }
+    ]
+  },
+  "hap-ch44": {
+    "method": "mouthbrooder"
+  },
+  "hap-nubilus": {
+    "method": "mouthbrooder"
+  },
+  "hap-nyererei": {
+    "method": "mouthbrooder"
+  },
+  "hap-vc10": {
+    "method": "mouthbrooder"
+  },
+  "harlequin-rasbora": {
+    "method": "plant-spawner",
+    "note": "Pairs turn upside down to stick eggs under a broad leaf. Soft, acidic water and a large, cool water change set them off, and fish over a year old do best. Adults eat the eggs, so move them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Trigonostigma heteromorpha",
+        "url": "https://www.seriouslyfish.com/species/trigonostigma-heteromorpha/"
+      }
+    ]
+  },
+  "hasbrosus-corydora": {
+    "method": "egg-layer"
+  },
+  "head-and-tail-light-tetra": {
+    "method": "egg-scatterer"
+  },
+  "heckel-discus": {
+    "method": "substrate-spawner"
+  },
+  "helianthus-cichlid": {
+    "method": "cave-spawner"
+  },
+  "hi-fin-green-phantom-pleco-l200a": {
+    "method": "cave-spawner"
+  },
+  "hikari-danio": {
+    "method": "egg-scatterer"
+  },
+  "hippo-point-salmon-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "hockeystick-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "hog-nosed-brochis": {
+    "method": "egg-layer"
+  },
+  "honduran-red-point": {
+    "method": "cave-spawner"
+  },
+  "honey-gourami": {
+    "method": "bubble-nester",
+    "note": "The male builds a loose bubble nest under a broad leaf or in a corner. Gentle filtering keeps it whole. Small water changes matter, because the young react badly to sudden changes.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Trichogaster chuna",
+        "url": "https://www.seriouslyfish.com/species/trichogaster-chuna/"
+      }
+    ]
+  },
+  "honeycomb-combtail": {
+    "method": "bubble-nester"
+  },
+  "honeycomb-driftwood-catfish": {
+    "method": "egg-layer"
+  },
+  "honeycomb-pleco-l037": {
+    "method": "varies"
+  },
+  "hongi-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "hongsloi-apistogramma": {
+    "method": "cave-spawner"
+  },
+  "hoplo-catfish": {
+    "method": "bubble-nester",
+    "note": "The male builds a bubble nest under floating plants and guards it fiercely, so move the female after spawning. The eggs hatch in about 2 days. Move him once the fry swim, as he may eat them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalechis thoracata",
+        "url": "https://www.seriouslyfish.com/species/megalechis-thoracata/"
+      }
+    ]
+  },
+  "hornet-tilapia": {
+    "method": "substrate-spawner"
+  },
+  "horsemans-cory": {
+    "method": "egg-layer"
+  },
+  "hovering-zebra-loach": {
+    "method": "egg-scatterer"
+  },
+  "hummingbird-tetra": {
+    "method": "varies"
+  },
+  "humpback-limia": {
+    "method": "livebearer"
+  },
+  "humpback-puffer": {
+    "method": "substrate-spawner"
+  },
+  "humphead-dwarf-acara": {
+    "method": "substrate-spawner"
+  },
+  "icana-cory-c001": {
+    "method": "egg-layer"
+  },
+  "ice-blue-zebra": {
+    "method": "mouthbrooder"
+  },
+  "inca-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "inca-stone-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "indian-glass-fish": {
+    "method": "plant-spawner"
+  },
+  "indonesian-lake-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "inle-danio": {
+    "method": "egg-scatterer"
+  },
+  "ivanstoffs-blue-eyes": {
+    "method": "plant-spawner"
+  },
+  "jack-dempsey": {
+    "method": "substrate-spawner",
+    "note": "Both parents care for the eggs and guard the young. They drive off tank mates while they do, so give a breeding pair a tank of their own and find homes for the young first.",
+    "sources": [
+      {
+        "title": "FishBase: Rocio octofasciata",
+        "url": "https://www.fishbase.se/summary/Rocio-octofasciata.html"
+      }
+    ]
+  },
+  "jade-eye-cichlid": {
+    "method": "cave-spawner"
+  },
+  "jae-barb": {
+    "method": "egg-scatterer"
+  },
+  "jaguar-catfish": {
+    "method": "egg-layer"
+  },
+  "jaguar-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "jamaican-killifish": {
+    "method": "plant-spawner"
+  },
+  "japanese-monitor-lizard-loach": {
+    "method": "varies"
+  },
+  "japanese-trapdoor-snail": {
+    "method": "livebearer",
+    "note": "It gives birth to live young with finished shells, yet it is not known for overrunning tanks. Loaches and puffers eat the small ones. Never put spare snails in a pond that drains to a stream.",
+    "sources": [
+      {
+        "title": "Wikipedia: Chinese mystery snail",
+        "url": "https://en.wikipedia.org/wiki/Cipangopaludina_chinensis"
+      }
+    ]
+  },
+  "javanese-ricefish": {
+    "method": "plant-spawner"
+  },
+  "jelly-bean-tetra": {
+    "method": "egg-scatterer"
+  },
+  "jewel-cichlid": {
+    "method": "substrate-spawner",
+    "note": "A pair lays up to 300 eggs on a stone or wood, and both parents guard the young for about 4 weeks. They are fierce while they do, so give them a tank of their own before they spawn.",
+    "sources": [
+      {
+        "title": "FishBase: Rubricatochromis guttatus",
+        "url": "https://www.fishbase.se/summary/Rubricatochromis-guttatus.html"
+      }
+    ]
+  },
+  "johannii-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "johnstoni-hap": {
+    "method": "mouthbrooder"
+  },
+  "julii-corydoras": {
+    "method": "egg-layer",
+    "note": "Cooler water changes and extra flow trigger it as in other corydoras. Offer moss or yarn mops, which make the eggs easy to lift out. Adults left with the eggs may eat them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hoplisoma julii",
+        "url": "https://www.seriouslyfish.com/species/hoplisoma-julii/"
+      }
+    ]
+  },
+  "jurupari-eartheater": {
+    "method": "mouthbrooder"
+  },
+  "kali-tawa-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "kamaka-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "kanu-goby": {
+    "method": "cave-spawner"
+  },
+  "kendalli-lamprologus": {
+    "method": "cave-spawner"
+  },
+  "kenyi-cichlid": {
+    "method": "mouthbrooder",
+    "note": "The female broods in her mouth and fasts until she lets the fry go. Males give her no rest, so several females and many hiding places matter more than any trigger.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Maylandia lombardoi",
+        "url": "https://www.seriouslyfish.com/species/maylandia-lombardoi/"
+      }
+    ]
+  },
+  "keyhole-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "king-tiger-pleco": {
+    "method": "cave-spawner"
+  },
+  "kissing-gourami": {
+    "method": "egg-scatterer"
+  },
+  "kitty-tetra": {
+    "method": "egg-scatterer"
+  },
+  "knife-livebearer": {
+    "method": "livebearer"
+  },
+  "knight-goby": {
+    "method": "cave-spawner"
+  },
+  "koi": {
+    "method": "egg-scatterer",
+    "note": "Ponds see mass chasing when the water nears 20 C. Eggs stick to plants and ropes and the adults eat most of them. Move some if you must, but plan enough pond space for every young koi as it grows.",
+    "sources": [
+      {
+        "title": "Southern Regional Aquaculture Center: koi and goldfish",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/7201%20Species%20Profile-%20Koi%20and%20Goldfish.pdf"
+      },
+      {
+        "title": "Fishkeeper: koi",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/pond-fish/koi"
+      },
+      {
+        "title": "PetMD: koi fish care sheet",
+        "url": "https://www.petmd.com/fish/koi-fish-care-sheet"
+      }
+    ]
+  },
+  "kosuati-barb": {
+    "method": "egg-scatterer"
+  },
+  "kribensis": {
+    "method": "cave-spawner",
+    "note": "A pair will use an upturned flowerpot, lay up to 300 eggs on its roof and guard the fry as a team. Bottom fish get hurt or eat the young. Shops fill up with them, so ask before you raise a brood.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pelvicachromis pulcher",
+        "url": "https://www.seriouslyfish.com/species/pelvicachromis-pulcher/"
+      }
+    ]
+  },
+  "kubuna-hardyhead": {
+    "method": "plant-spawner"
+  },
+  "kuhli-loach": {
+    "method": "egg-scatterer",
+    "note": "It is rarely bred at home, and most reports are of a few young found in an old tank. A few hundred green eggs are said to land among floating roots. Shop fish are almost all caught or farmed.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pangio semicincta",
+        "url": "https://www.seriouslyfish.com/species/pangio-semicincta/"
+      },
+      {
+        "title": "Wikipedia: kuhli loach",
+        "url": "https://en.wikipedia.org/wiki/Kuhli_loach"
+      },
+      {
+        "title": "FishBase: Pangio kuhlii reproduction",
+        "url": "https://www.fishbase.se/Reproduction/12276"
+      }
+    ]
+  },
+  "kyburz-tetra": {
+    "method": "egg-scatterer"
+  },
+  "kyoga-flameback": {
+    "method": "mouthbrooder"
+  },
+  "lacerdas-cory-c015": {
+    "method": "egg-layer"
+  },
+  "lake-wanam-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "lambchop-rasbora": {
+    "method": "plant-spawner",
+    "note": "It sticks eggs under broad leaves such as Cryptocoryne, in soft, acidic water. A large, cool change helps to start it. Take out the adults or the leaf soon, because they eat the eggs.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Trigonostigma espei",
+        "url": "https://www.seriouslyfish.com/species/trigonostigma-espei/"
+      }
+    ]
+  },
+  "lampeye": {
+    "method": "plant-spawner"
+  },
+  "laprade-bichir": {
+    "method": "egg-scatterer"
+  },
+  "large-scaled-weather-loach": {
+    "method": "egg-scatterer"
+  },
+  "least-killifish": {
+    "method": "livebearer",
+    "note": "Despite the name it bears live young, and nothing stops it if both sexes are present. Fry at different stages grow inside the mother together, so they arrive a few at a time.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Heterandria formosa",
+        "url": "https://www.seriouslyfish.com/species/heterandria-formosa/"
+      }
+    ]
+  },
+  "least-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "lemon-cichlid": {
+    "method": "cave-spawner",
+    "note": "Pairs can take a year or more to form and a forced match can end in a death. Once settled they lay deep in a cave, and you may know only when fry appear. Older young must leave before the parents turn on them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Neolamprologus leleupi",
+        "url": "https://www.seriouslyfish.com/species/neolamprologus-leleupi/"
+      }
+    ]
+  },
+  "lemon-tetra": {
+    "method": "egg-scatterer",
+    "note": "It scatters eggs among fine plants and gives no care. Use a dim spare tank with moss or a mesh floor, and take the adults out once you see eggs. A few fry may turn up in an old, planted tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hyphessobrycon pulchripinnis",
+        "url": "https://www.seriouslyfish.com/species/hyphessobrycon-pulchripinnis/"
+      }
+    ]
+  },
+  "leopard-cactus-pleco-l114": {
+    "method": "cave-spawner"
+  },
+  "leopard-ctenopoma": {
+    "method": "egg-scatterer"
+  },
+  "leopard-frog-pleco-l134": {
+    "method": "cave-spawner"
+  },
+  "lesser-spiny-eel": {
+    "method": "plant-spawner"
+  },
+  "liberty-molly": {
+    "method": "livebearer"
+  },
+  "licorice-gourami": {
+    "method": "cave-spawner",
+    "note": "Pairs stick their eggs to the roof of a tiny cave and the male guards them while the female defends the entrance. First-time parents may eat the eggs, so give them time and no tank mates.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Parosphromenus deissneri",
+        "url": "https://www.seriouslyfish.com/species/parosphromenus-deissneri/"
+      }
+    ]
+  },
+  "linni-hap": {
+    "method": "mouthbrooder"
+  },
+  "lionhead-goldfish": {
+    "method": "egg-scatterer"
+  },
+  "lipstick-barb": {
+    "method": "egg-scatterer"
+  },
+  "lipstick-tetra": {
+    "method": "egg-scatterer"
+  },
+  "livingstoni-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "llanero-whiptail": {
+    "method": "substrate-spawner"
+  },
+  "long-nosed-angelfish": {
+    "method": "substrate-spawner"
+  },
+  "longear-sunfish": {
+    "method": "substrate-spawner"
+  },
+  "loreto-cory": {
+    "method": "egg-layer"
+  },
+  "loreto-tetra": {
+    "method": "egg-scatterer"
+  },
+  "lousiana-crayfish": {
+    "method": "egg-carrier"
+  },
+  "lwanda-peacock": {
+    "method": "mouthbrooder"
+  },
+  "lyretail-killifish": {
+    "method": "plant-spawner",
+    "note": "A pair hangs eggs in moss or a mop every day, even in a small, unlit tank. Spare fish eat some of them, so a pair gives more young than a trio. Pick the eggs out to hatch.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Aphyosemion australe",
+        "url": "https://www.seriouslyfish.com/species/aphyosemion-australe/"
+      }
+    ]
+  },
+  "mackerel-barb": {
+    "method": "egg-scatterer"
+  },
+  "macmasters-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "macrops-sand-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "madagascar-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "maingano-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "malawi-eye-biter": {
+    "method": "mouthbrooder"
+  },
+  "malawi-gar": {
+    "method": "mouthbrooder"
+  },
+  "malawi-hawk": {
+    "method": "mouthbrooder"
+  },
+  "malawi-sand-diver": {
+    "method": "mouthbrooder"
+  },
+  "malawi-trout": {
+    "method": "mouthbrooder"
+  },
+  "malaysian-trumpet-snail": {
+    "method": "livebearer",
+    "note": "One female is enough, as she makes live young without a male, and may carry 70 at once. Left-over food turns a few into hundreds. Feed less and lift them out at night to hold them back.",
+    "sources": [
+      {
+        "title": "Wikipedia: red-rimmed melania",
+        "url": "https://en.wikipedia.org/wiki/Red-rimmed_melania"
+      }
+    ]
+  },
+  "marbled-catfish": {
+    "method": "egg-scatterer"
+  },
+  "marbled-crayfish": {
+    "method": "egg-carrier",
+    "note": "Every one is a female that clones herself, so a single animal fills a tank. The young are hard to give away and the species is banned in the EU, Japan and several US states. Never release one.",
+    "sources": [
+      {
+        "title": "Wikipedia: marbled crayfish",
+        "url": "https://en.wikipedia.org/wiki/Marbled_crayfish"
+      }
+    ]
+  },
+  "marbled-hatchetfish": {
+    "method": "egg-scatterer"
+  },
+  "marbled-sleeper": {
+    "method": "substrate-spawner"
+  },
+  "marbled-talking-catfish": {
+    "method": "varies"
+  },
+  "marbled-whiptail": {
+    "method": "egg-carrier"
+  },
+  "marksmiths-julie": {
+    "method": "cave-spawner"
+  },
+  "marliers-julie": {
+    "method": "cave-spawner"
+  },
+  "marunguensis-cichlid": {
+    "method": "cave-spawner"
+  },
+  "mascara-barb": {
+    "method": "egg-scatterer"
+  },
+  "masked-chalinochromis": {
+    "method": "cave-spawner"
+  },
+  "masked-julie": {
+    "method": "cave-spawner"
+  },
+  "matano-crab": {
+    "method": "egg-carrier"
+  },
+  "mayan-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "medaka": {
+    "method": "plant-spawner",
+    "note": "The female carries a cluster of eggs under her belly in the morning, then brushes them off on plants. The adults tend to ignore the eggs but eat swimming fry, so move the plants.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Oryzias latipes",
+        "url": "https://www.seriouslyfish.com/species/oryzias-latipes/"
+      }
+    ]
+  },
+  "medusa-pleco-l034": {
+    "method": "cave-spawner"
+  },
+  "melanogenys-sand-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "meleagris-shelldweller": {
+    "method": "cave-spawner"
+  },
+  "melon-barb": {
+    "method": "egg-scatterer"
+  },
+  "mexican-dwarf-orange-crayfish": {
+    "method": "egg-carrier",
+    "note": "The female carries 20 to 50 eggs under her tail after a moult and keeps the young there until they wander off. Adults mostly leave them alone. Leaves and moss hide them from fish.",
+    "sources": [
+      {
+        "title": "Amazonas Magazine: a Mexican crayfish for nano aquariums",
+        "url": "https://www.amazonasmagazine.com/2013/03/15/a-mexican-crayfish-for-nano-aquariums/"
+      }
+    ]
+  },
+  "mexican-tetra": {
+    "method": "egg-scatterer"
+  },
+  "microlepidotus-sardine-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "midas-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "midnight-peacock": {
+    "method": "mouthbrooder"
+  },
+  "miguelito-cory-c004": {
+    "method": "egg-layer"
+  },
+  "millennium-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "mini-rosy-tetra": {
+    "method": "egg-scatterer"
+  },
+  "misool-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "mloto-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "mocquardi-lamprologus": {
+    "method": "cave-spawner"
+  },
+  "moenkhausia-rubra": {
+    "method": "egg-scatterer"
+  },
+  "mokelembembe-bichir": {
+    "method": "varies"
+  },
+  "molly": {
+    "method": "livebearer",
+    "note": "Live young come easily in the hard water mollies need. Adults eat them, so give thick plants or let the female give birth in a tank of her own, then return her.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Poecilia sphenops",
+        "url": "https://www.seriouslyfish.com/species/poecilia-sphenops/"
+      }
+    ]
+  },
+  "moonlight-gourami": {
+    "method": "bubble-nester"
+  },
+  "moonspot-licorice-gourami": {
+    "method": "cave-spawner"
+  },
+  "moorii-lamprologus": {
+    "method": "cave-spawner"
+  },
+  "moors-tropheus": {
+    "method": "mouthbrooder",
+    "note": "The female holds a few large eggs, and then the young, in her mouth for over 4 weeks in all. A steady group is the best trigger. Moving fish about upsets the ranking and can cost you adults as well as the brood.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Tropheus moorii",
+        "url": "https://www.seriouslyfish.com/species/tropheus-moorii/"
+      },
+      {
+        "title": "Tropheus moorii breeding study, University of Warmia and Mazury",
+        "url": "https://www.uwm.edu.pl/stas/wydawnictwo/04.02/polish23_4-2008.pdf#page=172"
+      }
+    ]
+  },
+  "mosaic-cory": {
+    "method": "egg-layer"
+  },
+  "mosquito-fish": {
+    "method": "livebearer",
+    "note": "It breeds whenever both sexes are present, and the parents hunt their own fry. Do not raise surplus you cannot house, and never release it, because it harms native fish outside its range.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Gambusia affinis",
+        "url": "https://www.seriouslyfish.com/species/gambusia-affinis/"
+      },
+      {
+        "title": "Wikipedia: mosquitofish",
+        "url": "https://en.wikipedia.org/wiki/Mosquitofish"
+      }
+    ]
+  },
+  "motoro-stingray": {
+    "method": "livebearer"
+  },
+  "moustached-danio": {
+    "method": "egg-scatterer"
+  },
+  "mozambique-mouthbrooder": {
+    "method": "mouthbrooder"
+  },
+  "msobo-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "multifasciatus-shelldweller": {
+    "method": "cave-spawner",
+    "note": "Empty snail shells and hard water are all it needs. The female lays inside a shell and the fry stay near it, so a colony grows by itself. Plan for the extra fish within a year.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Neolamprologus multifasciatus",
+        "url": "https://www.seriouslyfish.com/species/neolamprologus-multifasciatus/"
+      }
+    ]
+  },
+  "murray-river-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "musk-turtle": {
+    "method": "egg-layer"
+  },
+  "mystery-snail": {
+    "method": "egg-layer",
+    "note": "It needs a male and a female, but she stores sperm. Clutches of 50 to 200 eggs go above the waterline and hatch in about 1 to 3 weeks or longer. Scrape off any you cannot house, and never release young.",
+    "sources": [
+      {
+        "title": "The Shrimp Farm: breeding mystery snails",
+        "url": "https://www.theshrimpfarm.com/posts/breeding-mystery-snails/"
+      }
+    ]
+  },
+  "nana-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "napo-cory": {
+    "method": "egg-layer"
+  },
+  "narayan-barb": {
+    "method": "egg-scatterer"
+  },
+  "narcisso-cory-cw006": {
+    "method": "egg-layer"
+  },
+  "nasuta-featherfin-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "needle-nose-gar": {
+    "method": "plant-spawner"
+  },
+  "neet-cichlid": {
+    "method": "cave-spawner"
+  },
+  "nego-dagua-tetra": {
+    "method": "egg-scatterer"
+  },
+  "neon-blue-eye": {
+    "method": "plant-spawner"
+  },
+  "neon-blue-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "neon-green-sundadanio": {
+    "method": "egg-scatterer"
+  },
+  "neon-rainbowfish": {
+    "method": "plant-spawner",
+    "note": "Pairs lay in moss or yarn mops every day for several weeks, and the adults tend to eat the eggs. Move the mops to another tank, where the eggs hatch in 7 to 10 days. The fry need very fine food.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Melanotaenia praecox",
+        "url": "https://www.seriouslyfish.com/species/melanotaenia-praecox/"
+      }
+    ]
+  },
+  "neon-red-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "neon-tetra": {
+    "method": "egg-scatterer",
+    "note": "It needs soft, acidic water, dim light and a tank of its own. The adults eat the eggs and bright light harms them, so cover the tank and move the fish once they have spawned. Fry need the finest live food.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Paracheirodon innesi",
+        "url": "https://www.seriouslyfish.com/species/paracheirodon-innesi/"
+      }
+    ]
+  },
+  "nerite-snail": {
+    "method": "egg-layer",
+    "note": "The white dots on your wood are its egg capsules. Some may hatch in fresh water, but the larvae need brackish or salt water to grow, so it cannot overrun a tank. Scrape them off if they bother you.",
+    "sources": [
+      {
+        "title": "Shrimp and Snail Breeder: nerite snails",
+        "url": "https://aquariumbreeder.com/nerite-snails-detailed-guide-care-diet-and-breeding/"
+      },
+      {
+        "title": "Abdou and others 2015: freshwater neritids of tropical islands",
+        "url": "https://borea.mnhn.fr/sites/default/files/pdfs/Abdou%20et%20al.2015_Freshwater%20Neritids%20of%20Tropical%20Islands%2C%20Amphidromy%20as%20a%20Life%20Cycle.pdf#page=3"
+      }
+    ]
+  },
+  "network-cory": {
+    "method": "egg-layer"
+  },
+  "nicaragua-cichlid": {
+    "method": "cave-spawner"
+  },
+  "nichols-mouthbrooder": {
+    "method": "mouthbrooder"
+  },
+  "nile-bichir": {
+    "method": "egg-scatterer"
+  },
+  "nile-tilapia": {
+    "method": "mouthbrooder"
+  },
+  "ninja-woodcat": {
+    "method": "egg-layer"
+  },
+  "noble-gourami": {
+    "method": "mouthbrooder"
+  },
+  "non-red-devil-tetra": {
+    "method": "egg-scatterer"
+  },
+  "nudiceps-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "ob-hap": {
+    "method": "mouthbrooder"
+  },
+  "ob-peacock-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "ocellated-puffer": {
+    "method": "substrate-spawner"
+  },
+  "ocellatus-shelldweller": {
+    "method": "cave-spawner",
+    "note": "The female buries a shell, lays inside it and then keeps even the male away. Offer more shells than fish. Others in the colony may eat fry that wander, and space soon runs short.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Lamprologus ocellatus",
+        "url": "https://www.seriouslyfish.com/species/neolamprologus-ocellatus/"
+      }
+    ]
+  },
+  "odessa-barb": {
+    "method": "egg-scatterer",
+    "note": "Well-fed fish scatter eggs in moss, often in the morning. Adults eat what they find. Move them out after spawning, or let thick plants protect the few that survive.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia padamya",
+        "url": "https://www.seriouslyfish.com/species/pethia-padamya/"
+      }
+    ]
+  },
+  "one-lined-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "opae-ula": {
+    "method": "egg-carrier",
+    "note": "A calm, brackish tank may take months to produce young. The female carries red eggs for up to 38 days, and the larvae float for about a month. Leave them in place and do not clean hard.",
+    "sources": [
+      {
+        "title": "The Shrimp Farm: opae ula care",
+        "url": "https://www.theshrimpfarm.com/posts/opae-ula-shrimp-care/"
+      }
+    ]
+  },
+  "oranda-goldfish": {
+    "method": "egg-scatterer",
+    "note": "Males chase the females when spring warmth arrives, and the pair eats its eggs soon after. Some heavily bred goldfish can no longer spawn by themselves because of their shape.",
+    "sources": [
+      {
+        "title": "Wikipedia: goldfish",
+        "url": "https://en.wikipedia.org/wiki/Goldfish"
+      },
+      {
+        "title": "Southern Regional Aquaculture Center: koi and goldfish",
+        "url": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/7201%20Species%20Profile-%20Koi%20and%20Goldfish.pdf"
+      }
+    ]
+  },
+  "orange-chromide": {
+    "method": "substrate-spawner"
+  },
+  "orange-finned-danio": {
+    "method": "egg-scatterer"
+  },
+  "orange-venezuelan-cory": {
+    "method": "egg-layer"
+  },
+  "orange-zebra-otocinclus": {
+    "method": "egg-layer"
+  },
+  "orinoco-angel-pleco-l201": {
+    "method": "cave-spawner"
+  },
+  "ornate-bichir": {
+    "method": "egg-scatterer"
+  },
+  "ornate-ctenopoma": {
+    "method": "bubble-nester"
+  },
+  "ornate-julie": {
+    "method": "cave-spawner",
+    "note": "A pair that formed by itself hides its eggs on a cave roof, and the first sign is often fry. The parents may turn on older young, so move them out in time.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Julidochromis ornatus",
+        "url": "https://www.seriouslyfish.com/species/julidochromis-ornatus/"
+      }
+    ]
+  },
+  "oscar": {
+    "method": "substrate-spawner",
+    "note": "A pair that chose each other can lay up to 2000 eggs on a flat rock and guards the fry closely. Few people can house that many big fish, so do not raise a brood without takers.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Astronotus ocellatus",
+        "url": "https://www.seriouslyfish.com/species/astronotus-ocellatus/"
+      }
+    ]
+  },
+  "otocinclus": {
+    "method": "egg-layer",
+    "note": "It spawns now and then in an old, planted tank, often after large, cool water changes. Eggs are scattered on plants and glass. A few young may turn up by themselves.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Otocinclus vittatus",
+        "url": "https://www.seriouslyfish.com/species/otocinclus-macrospilus/"
+      }
+    ]
+  },
+  "pacific-blue-eye": {
+    "method": "plant-spawner"
+  },
+  "panda-corydoras": {
+    "method": "egg-layer",
+    "note": "Big, cooler water changes and strong flow set it off. The eggs go on the glass where the current is strongest and hatch in 3 to 5 days. The adults eat them if left together.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hoplisoma panda",
+        "url": "https://www.seriouslyfish.com/species/hoplisoma-panda/"
+      }
+    ]
+  },
+  "panda-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "panda-garra": {
+    "method": "egg-scatterer"
+  },
+  "panda-loach": {
+    "method": "varies"
+  },
+  "panda-uaru": {
+    "method": "substrate-spawner"
+  },
+  "panther-crab": {
+    "method": "egg-carrier"
+  },
+  "panther-danio": {
+    "method": "egg-scatterer"
+  },
+  "papilio-sand-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "para-pleco": {
+    "method": "cave-spawner"
+  },
+  "paradise-fish": {
+    "method": "bubble-nester",
+    "note": "Slightly warmer, soft water sets it off. The male builds a bubble nest among surface plants and guards it, so give the female cover. Cover the tank tightly, because fry need warm, damp air.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Macropodus opercularis",
+        "url": "https://www.seriouslyfish.com/species/macropodus-opercularis/"
+      }
+    ]
+  },
+  "paraguay-eartheater": {
+    "method": "mouthbrooder"
+  },
+  "parkinsons-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "pea-pufferfish": {
+    "method": "plant-spawner",
+    "note": "One male and several females among thick moss may spawn, with ten eggs or fewer each time. The eggs drop into the plants. Suck them out gently to hatch, because tank mates eat them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Carinotetraodon travancoricus",
+        "url": "https://www.seriouslyfish.com/species/carinotetraodon-travancoricus/"
+      }
+    ]
+  },
+  "peacock-bass": {
+    "method": "substrate-spawner"
+  },
+  "peacock-eel": {
+    "method": "plant-spawner"
+  },
+  "peacock-goby": {
+    "method": "cave-spawner",
+    "note": "Good food and a length of narrow pipe are enough. The female lays on the roof and leaves, and the male fans the eggs until they hatch. His care stops there, so move the fry or they are eaten.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Tateurndina ocellicauda",
+        "url": "https://www.seriouslyfish.com/species/tateurndina-ocellicauda/"
+      }
+    ]
+  },
+  "peacock-snakehead": {
+    "method": "egg-layer"
+  },
+  "pearl-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "pearl-danio": {
+    "method": "egg-scatterer",
+    "note": "It scatters eggs over the bottom and eats those it finds. A layer of marbles or moss keeps them out of reach, and they hatch in 1 to 2 days. Feed the fry very fine food.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Danio albolineatus",
+        "url": "https://www.seriouslyfish.com/species/danio-albolineatus/"
+      }
+    ]
+  },
+  "pearl-gourami": {
+    "method": "bubble-nester",
+    "note": "A plump female and floating plants prompt the male to build a bubble nest up to 25 cm wide. Take the female out after spawning, since he may hurt her, and keep the surface still.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Trichopodus leerii",
+        "url": "https://www.seriouslyfish.com/species/trichopodus-leerii/"
+      }
+    ]
+  },
+  "pearlscale-goldfish": {
+    "method": "egg-scatterer"
+  },
+  "penguin-tetra": {
+    "method": "egg-scatterer"
+  },
+  "pepper-corydoras": {
+    "method": "egg-layer",
+    "note": "A large water change about 5 C cooler sets it off, sometimes only after several days of repeats. Eggs stuck on glass and leaves hatch in about 3 days. Move the adults or the eggs.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hoplisoma paleatum",
+        "url": "https://www.seriouslyfish.com/species/hoplisoma-paleatum/"
+      }
+    ]
+  },
+  "peppermint-bristlenose-l181": {
+    "method": "cave-spawner"
+  },
+  "perlmutt-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "permaxillaris-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "peru-black-cory": {
+    "method": "egg-layer"
+  },
+  "phoenix-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "piaba-tetra": {
+    "method": "egg-scatterer"
+  },
+  "picta-swamp-guppy": {
+    "method": "livebearer"
+  },
+  "pikehead": {
+    "method": "mouthbrooder"
+  },
+  "pindani": {
+    "method": "mouthbrooder"
+  },
+  "pink-tail-chalceus": {
+    "method": "egg-scatterer"
+  },
+  "pinstripe-damba": {
+    "method": "substrate-spawner"
+  },
+  "pitbull-pleco-lda25": {
+    "method": "egg-layer"
+  },
+  "platinum-hatchetfish": {
+    "method": "varies"
+  },
+  "platy": {
+    "method": "livebearer",
+    "note": "A female drops a brood every 4 to 6 weeks, sometimes 80 fry at once. Floating plants hide them from tank mates. Agree with a shop or friend who will take them before you mix the sexes.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Xiphophorus maculatus",
+        "url": "https://www.seriouslyfish.com/species/xiphophorus-maculatus/"
+      }
+    ]
+  },
+  "polar-parrot-convict": {
+    "method": "cave-spawner"
+  },
+  "polka-dot-loach": {
+    "method": "varies"
+  },
+  "polka-dot-pleco-l020": {
+    "method": "cave-spawner"
+  },
+  "poll-synodontis": {
+    "method": "egg-scatterer"
+  },
+  "polls-bichir": {
+    "method": "varies"
+  },
+  "polystigma-hap": {
+    "method": "mouthbrooder"
+  },
+  "port-acara": {
+    "method": "substrate-spawner"
+  },
+  "porthole-catfish": {
+    "method": "bubble-nester"
+  },
+  "pretty-corydoras": {
+    "method": "egg-layer"
+  },
+  "pretty-tetra": {
+    "method": "egg-scatterer"
+  },
+  "pumpkinseed-sunfish": {
+    "method": "substrate-spawner"
+  },
+  "purple-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "purple-spotted-gudgeon": {
+    "method": "substrate-spawner"
+  },
+  "purple-tetra": {
+    "method": "egg-scatterer"
+  },
+  "pygmy-corydoras": {
+    "method": "egg-layer",
+    "note": "Cooler water changes prompt the group to dot eggs on glass and plants. Adults eat eggs they find, so move the eggs or the fish. The tiny fry need the finest foods for the first days.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Gastrodermus pygmaeus",
+        "url": "https://www.seriouslyfish.com/species/gastrodermus-pygmaeus/"
+      }
+    ]
+  },
+  "quagga-danio": {
+    "method": "egg-scatterer"
+  },
+  "queen-arabesque-pleco-l260": {
+    "method": "cave-spawner"
+  },
+  "rabbit-snail": {
+    "method": "livebearer",
+    "note": "A female usually drops one large, fully formed young snail at a time, so numbers climb slowly. It needs both sexes, and you cannot tell them apart, so start with a group.",
+    "sources": [
+      {
+        "title": "Wikipedia: Tylomelania",
+        "url": "https://en.wikipedia.org/wiki/Tylomelania"
+      },
+      {
+        "title": "Shrimp and Snail Breeder: rabbit snail",
+        "url": "https://aquariumbreeder.com/rabbit-snail-detailed-guide-care-diet-and-breeding/"
+      }
+    ]
+  },
+  "raccoon-tetra": {
+    "method": "egg-scatterer"
+  },
+  "rainbow-cichlid": {
+    "method": "substrate-spawner",
+    "note": "A pair lays on a hard surface and may carry the wrigglers from pit to pit until they swim about a week later. Both parents guard, so expect them to chase other fish off.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Herotilapia multispinosa",
+        "url": "https://www.seriouslyfish.com/species/herotilapia-multispinosa/"
+      }
+    ]
+  },
+  "rainbow-shark": {
+    "method": "egg-scatterer",
+    "note": "There is no reliable way to breed it at home, and reports of success are rare. Farms use hormones to make it spawn. A pair in your tank is likely to fight, so buy one fish, not two.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Epalzeorhynchos frenatum",
+        "url": "https://www.seriouslyfish.com/species/epalzeorhynchos-frenatum/"
+      },
+      {
+        "title": "Fisheries and Oceans Canada: GloFish sharks risk assessment",
+        "url": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41328723.pdf#page=16"
+      },
+      {
+        "title": "Aquarium Tidings: rainbow shark care guide",
+        "url": "https://aquariumtidings.com/rainbow-shark-care-guide/"
+      }
+    ]
+  },
+  "rainbow-shiner": {
+    "method": "egg-scatterer"
+  },
+  "rainbow-snakehead": {
+    "method": "egg-layer"
+  },
+  "rainbow-tetra": {
+    "method": "egg-scatterer"
+  },
+  "ramshorn-snail": {
+    "method": "egg-layer",
+    "note": "Each snail is both male and female, and one that has mated can start a colony. Spare food drives the numbers, so feed less to slow them. Wipe off the jelly egg patches you can see.",
+    "sources": [
+      {
+        "title": "Wikipedia: ramshorn snail",
+        "url": "https://en.wikipedia.org/wiki/Ramshorn_snail"
+      }
+    ]
+  },
+  "razorback-musk-turtle": {
+    "method": "egg-layer"
+  },
+  "red-back-moon-tetra": {
+    "method": "egg-scatterer"
+  },
+  "red-base-tetra": {
+    "method": "egg-scatterer"
+  },
+  "red-bellied-piranha": {
+    "method": "substrate-spawner"
+  },
+  "red-cap-lethrinops": {
+    "method": "mouthbrooder"
+  },
+  "red-cherry-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "red-cherry-tetra": {
+    "method": "egg-scatterer"
+  },
+  "red-claw-crayfish": {
+    "method": "egg-carrier"
+  },
+  "red-combtail": {
+    "method": "bubble-nester"
+  },
+  "red-crystal-shrimp": {
+    "method": "egg-carrier",
+    "note": "It breeds freely in cool, soft, steady water, and warmth means fewer young. The female carries the eggs under her tail and they hatch as tiny shrimp. Put a sponge over the filter intake.",
+    "sources": [
+      {
+        "title": "Fishkeeper: crystal red shrimp",
+        "url": "https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/crystal-red-shrimp"
+      }
+    ]
+  },
+  "red-devil-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "red-dwarf-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "red-eared-slider": {
+    "method": "egg-layer"
+  },
+  "red-empress-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "red-eye-puffer": {
+    "method": "plant-spawner"
+  },
+  "red-fin-borleyi": {
+    "method": "mouthbrooder"
+  },
+  "red-fin-caudopunctatus": {
+    "method": "cave-spawner"
+  },
+  "red-galaxy-shrimp": {
+    "method": "egg-carrier"
+  },
+  "red-hump-eartheater": {
+    "method": "mouthbrooder"
+  },
+  "red-line-shrimp": {
+    "method": "egg-carrier"
+  },
+  "red-lizard-whiptail": {
+    "method": "cave-spawner"
+  },
+  "red-neon-blue-eye-rainbow": {
+    "method": "plant-spawner"
+  },
+  "red-nose-shrimp": {
+    "method": "egg-carrier"
+  },
+  "red-phantom-tetra": {
+    "method": "egg-scatterer"
+  },
+  "red-rainbowfish": {
+    "method": "plant-spawner",
+    "note": "It lays a few eggs a day in moss for weeks and mostly leaves them alone. They hatch in 7 or 8 days. Move the moss to another tank, because the tiny fry are easily lost in a big one.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Glossolepis incisa",
+        "url": "https://www.seriouslyfish.com/species/glossolepis-incisa/"
+      }
+    ]
+  },
+  "red-shiner": {
+    "method": "varies"
+  },
+  "red-shoulder-peacock": {
+    "method": "mouthbrooder"
+  },
+  "red-spotted-river-goby": {
+    "method": "cave-spawner"
+  },
+  "red-striped-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "red-terror-cichlid": {
+    "method": "cave-spawner"
+  },
+  "red-texas-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "red-tiger-motaguense": {
+    "method": "substrate-spawner"
+  },
+  "red-top-zebra": {
+    "method": "mouthbrooder"
+  },
+  "red-zebra-cichlid": {
+    "method": "mouthbrooder",
+    "note": "Females brood in the mouth and may cross with other mbuna, so fry from a mixed tank can be hybrids. Do not pass those on under a species name. Other fish in the tank eat loose fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Maylandia estherae",
+        "url": "https://www.seriouslyfish.com/species/maylandia-estherae/"
+      }
+    ]
+  },
+  "redbreast-acara": {
+    "method": "substrate-spawner"
+  },
+  "redeye-tetra": {
+    "method": "egg-scatterer",
+    "note": "A plump female and a bright male placed in a dim, mossy tank in the evening often spawn the next morning. They eat the eggs, so take them out as soon as you see any.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Bario sanctaefilomenae",
+        "url": "https://www.seriouslyfish.com/species/bario-sanctaefilomenae/"
+      }
+    ]
+  },
+  "redfin-notho": {
+    "method": "annual"
+  },
+  "redfin-penguin-tetra": {
+    "method": "egg-scatterer"
+  },
+  "redhead-tapajos-eartheater": {
+    "method": "mouthbrooder"
+  },
+  "redheaded-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "redline-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "redline-tetra": {
+    "method": "egg-scatterer"
+  },
+  "redside-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "redtail-notho": {
+    "method": "annual",
+    "note": "The adults live one season and lay in peat. Dry the peat until barely damp, store it at 21 to 24 C for 8 to 14 weeks, then wet it to hatch the fry. Wetting too early gives weak fry.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Nothobranchius guentheri",
+        "url": "https://www.seriouslyfish.com/species/nothobranchius-guentheri/"
+      }
+    ]
+  },
+  "redtail-splitfin": {
+    "method": "livebearer",
+    "note": "It bears large live young that the parents rarely hunt, so numbers climb in a planted tank. Work out where the surplus will go before you keep both sexes.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Xenotoca eiseni",
+        "url": "https://www.seriouslyfish.com/species/xenotoca-eiseni/"
+      }
+    ]
+  },
+  "reedfish": {
+    "method": "egg-scatterer"
+  },
+  "regans-julie": {
+    "method": "cave-spawner"
+  },
+  "ringtail-pike-cichlid": {
+    "method": "cave-spawner"
+  },
+  "robertsi-tetra": {
+    "method": "egg-scatterer"
+  },
+  "rock-kribensis": {
+    "method": "mouthbrooder"
+  },
+  "rocket-gar": {
+    "method": "varies"
+  },
+  "rosemary-pike-cichlid": {
+    "method": "cave-spawner"
+  },
+  "rosy-barb": {
+    "method": "egg-scatterer",
+    "note": "It scatters eggs in fine plants, often in the morning, and then eats them. Remove the adults as soon as you see eggs. They hatch within 2 days.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pethia conchonius",
+        "url": "https://www.seriouslyfish.com/species/pethia-conchonius/"
+      }
+    ]
+  },
+  "rosy-bitterling": {
+    "method": "egg-layer"
+  },
+  "rosy-danio": {
+    "method": "egg-scatterer"
+  },
+  "rosy-loach": {
+    "method": "egg-scatterer"
+  },
+  "rosy-red-minnow": {
+    "method": "cave-spawner"
+  },
+  "rosy-tetra": {
+    "method": "egg-scatterer"
+  },
+  "rotkeil-severum": {
+    "method": "substrate-spawner"
+  },
+  "royal-acara": {
+    "method": "mouthbrooder"
+  },
+  "royal-whiptail-catfish": {
+    "method": "substrate-spawner"
+  },
+  "rubber-pleco": {
+    "method": "cave-spawner"
+  },
+  "ruby-red-peacock": {
+    "method": "mouthbrooder"
+  },
+  "ruby-tetra": {
+    "method": "egg-scatterer"
+  },
+  "rummy-nose-tetra": {
+    "method": "egg-scatterer",
+    "note": "Good food, slightly acidic water at 28 to 30 C and a dim, mossy spare tank bring it to spawn, usually in the morning. The adults eat the eggs, so take them out at once. Few fry survive in a community tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Petitella bleheri",
+        "url": "https://www.seriouslyfish.com/species/petitella-bleheri/"
+      }
+    ]
+  },
+  "rusty-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "rusty-cory": {
+    "method": "egg-layer"
+  },
+  "saddled-bichir": {
+    "method": "egg-scatterer"
+  },
+  "sailfin-molly": {
+    "method": "livebearer",
+    "note": "Females give birth to live young, which other fish and often their own parents eat. Plant the tank heavily or move a heavy female to her own tank until she has given birth.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Poecilia latipinna",
+        "url": "https://www.seriouslyfish.com/species/poecilia-latipinna/"
+      }
+    ]
+  },
+  "sailfin-tetra": {
+    "method": "cave-spawner"
+  },
+  "salvins-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "salween-rock-catfish": {
+    "method": "varies"
+  },
+  "samurai-gourami": {
+    "method": "mouthbrooder"
+  },
+  "sands-cory": {
+    "method": "egg-layer"
+  },
+  "sardine-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "saulosi-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "savage-tetra": {
+    "method": "egg-scatterer"
+  },
+  "sawbwa-rasbora": {
+    "method": "plant-spawner"
+  },
+  "scarlet-badis": {
+    "method": "plant-spawner",
+    "note": "A male holds a small patch of plants and scatters eggs there with each female, often under a leaf. Adults eat the fry, so move the plants to another tank. A few survive in a mossy tank.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Dario dario",
+        "url": "https://www.seriouslyfish.com/species/dario-dario/"
+      }
+    ]
+  },
+  "scarlet-cactus-pleco-l025": {
+    "method": "cave-spawner"
+  },
+  "scarlet-goby": {
+    "method": "cave-spawner"
+  },
+  "schlesers-longfin-killifish": {
+    "method": "annual"
+  },
+  "schwartz-cory": {
+    "method": "egg-layer"
+  },
+  "scissortail-rasbora": {
+    "method": "egg-scatterer",
+    "note": "It scatters eggs over the bottom and eats them, so the adults should leave after a couple of days. They hatch in 18 to 48 hours. In a densely planted tank a few fry may turn up unaided.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Rasbora trilineata",
+        "url": "https://www.seriouslyfish.com/species/rasbora-trilineata/"
+      }
+    ]
+  },
+  "semaphore-tetra": {
+    "method": "varies"
+  },
+  "senegal-bichir": {
+    "method": "egg-scatterer"
+  },
+  "serpae-tetra": {
+    "method": "egg-scatterer",
+    "note": "It spawns readily among fine plants in soft water and eats the eggs. A few fry may turn up in an old, mossy tank, but other fish soon find them. Use a spare tank for a real brood.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Megalamphodus eques",
+        "url": "https://www.seriouslyfish.com/species/megalamphodus-eques/"
+      }
+    ]
+  },
+  "severum": {
+    "method": "substrate-spawner",
+    "note": "Grow on a young group and let a pair form. They lay on a flat stone and both guard it. Other fish are driven off hard, so a breeding pair needs a large tank of its own.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Heros efasciatus",
+        "url": "https://www.seriouslyfish.com/species/heros-efasciatus/"
+      }
+    ]
+  },
+  "short-fin-bichir": {
+    "method": "egg-scatterer"
+  },
+  "siamese-algae-eater": {
+    "method": "egg-scatterer",
+    "note": "There are no reliable reports of it breeding at home. Wild fish travel along rivers to spawn, and shop fish are thought to come from farms that use hormones.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Crossocheilus langei",
+        "url": "https://www.seriouslyfish.com/species/crossocheilus-langei/"
+      },
+      {
+        "title": "ZooRoyal: Siamesischer Algenfresser im Portrait",
+        "url": "https://www.zooroyal.at/magazin/aquaristik/siamesischer-algenfresser-im-portrait/"
+      }
+    ]
+  },
+  "signatus-shelldweller": {
+    "method": "cave-spawner"
+  },
+  "silver-arowana": {
+    "method": "mouthbrooder"
+  },
+  "silver-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "silver-dollar": {
+    "method": "egg-scatterer"
+  },
+  "silver-hatchetfish": {
+    "method": "egg-scatterer"
+  },
+  "silver-saum-green-terror": {
+    "method": "substrate-spawner"
+  },
+  "silver-tetra": {
+    "method": "egg-scatterer"
+  },
+  "silvertip-tetra": {
+    "method": "egg-scatterer"
+  },
+  "silvery-black-tail-tetra": {
+    "method": "egg-scatterer"
+  },
+  "similis-shelldweller": {
+    "method": "cave-spawner"
+  },
+  "six-banded-barb": {
+    "method": "egg-scatterer"
+  },
+  "six-ray-corydoras": {
+    "method": "egg-layer"
+  },
+  "skunk-corydoras": {
+    "method": "egg-layer"
+  },
+  "slate-corydoras": {
+    "method": "egg-layer"
+  },
+  "slender-blockhead-cichlid": {
+    "method": "cave-spawner"
+  },
+  "slender-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "smudge-spot-violet-cory": {
+    "method": "egg-layer"
+  },
+  "snakehead-gudgeon": {
+    "method": "varies"
+  },
+  "snakeskin-barb": {
+    "method": "egg-scatterer"
+  },
+  "snakeskin-gourami": {
+    "method": "bubble-nester"
+  },
+  "snowball-baryancistrus-lda33": {
+    "method": "cave-spawner"
+  },
+  "snowball-pleco-l102": {
+    "method": "cave-spawner"
+  },
+  "snowball-shrimp": {
+    "method": "egg-carrier",
+    "note": "It breeds like the cherry shrimp: the female carries eggs under her tail and the young hatch as tiny shrimp. Moss hides them from fish. Keep other Neocaridina away or the white colour is lost.",
+    "sources": [
+      {
+        "title": "Wikipedia: Neocaridina davidi",
+        "url": "https://en.wikipedia.org/wiki/Neocaridina_davidi"
+      }
+    ]
+  },
+  "snowflake-woodcat": {
+    "method": "egg-layer"
+  },
+  "somphongs-rasbora": {
+    "method": "plant-spawner"
+  },
+  "south-american-bumblebee-catfish": {
+    "method": "varies"
+  },
+  "south-american-leaf-fish": {
+    "method": "plant-spawner"
+  },
+  "southern-mouthbrooder": {
+    "method": "mouthbrooder"
+  },
+  "spade-tailed-checkerboard-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "spanish-ribbed-newt": {
+    "method": "egg-layer"
+  },
+  "spanner-barb": {
+    "method": "egg-scatterer"
+  },
+  "sparkling-gourami": {
+    "method": "bubble-nester",
+    "note": "The male hides a small bubble nest in a tube or under a leaf and guards the eggs, which hatch in 1 to 2 days. The parents rarely eat the fry, but other fish do.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Trichopsis pumila",
+        "url": "https://www.seriouslyfish.com/species/trichopsis-pumila/"
+      }
+    ]
+  },
+  "spatula-barbel-catfish": {
+    "method": "mouthbrooder"
+  },
+  "speciosus-shelldweller": {
+    "method": "cave-spawner"
+  },
+  "spilonotus-hap": {
+    "method": "mouthbrooder"
+  },
+  "spined-loach": {
+    "method": "egg-scatterer"
+  },
+  "splash-tetra": {
+    "method": "plant-spawner",
+    "note": "A pair leaps together and sticks eggs to a leaf or lid above the water. The male splashes them to keep them wet until they hatch and the fry drop in. After that he may eat the fry, so move them.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Copella arnoldi",
+        "url": "https://www.seriouslyfish.com/species/copella-arnoldi/"
+      }
+    ]
+  },
+  "splendid-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "spotfin-goby-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "spotted-blue-eye-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "spotted-butterfly-loach": {
+    "method": "egg-scatterer"
+  },
+  "spotted-congo-puffer": {
+    "method": "plant-spawner"
+  },
+  "spotted-cory-ambiacus": {
+    "method": "egg-layer"
+  },
+  "spotted-headstander": {
+    "method": "egg-scatterer"
+  },
+  "spotted-tilapia": {
+    "method": "substrate-spawner"
+  },
+  "star-sapphire-hap": {
+    "method": "mouthbrooder"
+  },
+  "starlight-bristlenose-l183": {
+    "method": "cave-spawner"
+  },
+  "starry-night-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "steindachners-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "sterbas-corydoras": {
+    "method": "egg-layer",
+    "note": "Two males to each female and repeated cooler water changes give the best chance. Eggs are stuck to the glass, where the adults may eat them. Some corydoras take years to mature, so be patient.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hoplisoma sterbai",
+        "url": "https://www.seriouslyfish.com/species/hoplisoma-sterbai/"
+      }
+    ]
+  },
+  "strawberry-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "strawberry-tetra": {
+    "method": "egg-scatterer"
+  },
+  "striatum-killifish": {
+    "method": "plant-spawner"
+  },
+  "stripeback-hap": {
+    "method": "mouthbrooder"
+  },
+  "striped-barb": {
+    "method": "egg-scatterer"
+  },
+  "subocellatus-krib": {
+    "method": "cave-spawner"
+  },
+  "sulfurhead-peacock": {
+    "method": "mouthbrooder"
+  },
+  "sulphur-headed-hap": {
+    "method": "mouthbrooder"
+  },
+  "sultan-pleco-l264": {
+    "method": "cave-spawner"
+  },
+  "sumbu-dwarf-compressiceps": {
+    "method": "cave-spawner"
+  },
+  "sunda-leaffish": {
+    "method": "varies"
+  },
+  "sunkist-shrimp": {
+    "method": "egg-carrier"
+  },
+  "sunset-dwarf-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "sunset-hap": {
+    "method": "mouthbrooder"
+  },
+  "sunshine-peacock": {
+    "method": "mouthbrooder"
+  },
+  "super-red-devil-tetra": {
+    "method": "egg-scatterer"
+  },
+  "swallowtail-glass-catfish": {
+    "method": "egg-scatterer"
+  },
+  "swordtail": {
+    "method": "livebearer",
+    "note": "Live fry arrive without any effort from you. Females store sperm for months, so a female bought on her own can still give birth. Floating plants give the young a place to hide.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Xiphophorus hellerii",
+        "url": "https://www.seriouslyfish.com/species/xiphophorus-hellerii/"
+      }
+    ]
+  },
+  "synodontis-petricola": {
+    "method": "egg-scatterer",
+    "note": "After some chasing it drops its eggs without guarding them, then eats any it finds. Take the adults out as soon as they finish. The eggs hatch in about a day, and the fry grow slowly.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Synodontis petricola",
+        "url": "https://www.seriouslyfish.com/species/synodontis-petricola/"
+      }
+    ]
+  },
+  "t-bar-cichlid": {
+    "method": "cave-spawner"
+  },
+  "tadpole-shrimp": {
+    "method": "annual",
+    "note": "Most need no mate. Eggs are dropped in the sand and usually hatch better after drying, though some hatch without it. Let the sand dry when the adults die, then add fresh water to start again.",
+    "sources": [
+      {
+        "title": "Wikipedia: Triops longicaudatus",
+        "url": "https://en.wikipedia.org/wiki/Triops_longicaudatus"
+      },
+      {
+        "title": "MyTriops: triops care",
+        "url": "https://mytriops.com/articles/triops-care/"
+      }
+    ]
+  },
+  "taeniatus-krib": {
+    "method": "cave-spawner"
+  },
+  "tail-spot-corydoras": {
+    "method": "egg-layer"
+  },
+  "tailspot-ctenopoma": {
+    "method": "egg-scatterer"
+  },
+  "taiwan-bitterling": {
+    "method": "egg-layer"
+  },
+  "taiwan-reef-hap": {
+    "method": "mouthbrooder"
+  },
+  "tanganyika-killifish": {
+    "method": "cave-spawner"
+  },
+  "tanganyikan-bullhead-catfish": {
+    "method": "cave-spawner"
+  },
+  "tanganyikan-sand-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "tangerine-tiger-shrimp": {
+    "method": "egg-carrier"
+  },
+  "teacup-stingray": {
+    "method": "livebearer"
+  },
+  "tequila-splitfin": {
+    "method": "livebearer"
+  },
+  "tetrastigma-hap": {
+    "method": "mouthbrooder"
+  },
+  "texas-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "thayers-dwarf-acara": {
+    "method": "substrate-spawner"
+  },
+  "thick-lipped-gourami": {
+    "method": "bubble-nester"
+  },
+  "threadfin-acara": {
+    "method": "cave-spawner"
+  },
+  "threadfin-rainbowfish": {
+    "method": "plant-spawner",
+    "note": "Females lay a few eggs a day among floating roots when the water is warm. Move the plants to a fresh tank to hatch. Sort the fry by size, because the larger ones eat the smaller.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Iriatherina werneri",
+        "url": "https://www.seriouslyfish.com/species/iriatherina-werneri/"
+      }
+    ]
+  },
+  "three-banded-sumo-loach": {
+    "method": "cave-spawner"
+  },
+  "three-lined-pencilfish": {
+    "method": "plant-spawner"
+  },
+  "three-spined-stickleback": {
+    "method": "substrate-spawner",
+    "note": "Longer, warmer days turn the male red. He builds a nest of plant threads, fans the eggs for about 8 days and herds the fry. Other sticklebacks eat eggs, so move the females after spawning.",
+    "sources": [
+      {
+        "title": "Wikipedia: three-spined stickleback",
+        "url": "https://en.wikipedia.org/wiki/Three-spined_stickleback"
+      }
+    ]
+  },
+  "three-spot-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "three-spot-dwarf-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "three-spot-gourami": {
+    "method": "bubble-nester",
+    "note": "It spawns easily. The male builds a bubble nest among floating plants and guards it. Take the female out straight after spawning, because he can injure her badly while he guards.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Trichopodus trichopterus",
+        "url": "https://www.seriouslyfish.com/species/trichopodus-trichopterus/"
+      }
+    ]
+  },
+  "three-stripe-corydoras": {
+    "method": "egg-layer",
+    "note": "Repeat large, slightly cooler water changes until the females lay. Lift the sticky eggs from the glass within hours, because the adults will eat them, and hatch them in the same water.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hoplisoma trilineatum",
+        "url": "https://www.seriouslyfish.com/species/hoplisoma-trilineatum/"
+      }
+    ]
+  },
+  "three-striped-croaking-gourami": {
+    "method": "bubble-nester"
+  },
+  "threespot-eartheater": {
+    "method": "substrate-spawner"
+  },
+  "threespot-torpedo": {
+    "method": "mouthbrooder"
+  },
+  "ticto-barb": {
+    "method": "egg-scatterer"
+  },
+  "tiger-barb": {
+    "method": "egg-scatterer",
+    "note": "Well-fed fish scatter eggs among plants often and eat most of them. Take the adults out after spawning. The eggs hatch in 1 to 2 days, and the fry grow into lively fish that need a large group.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Puntigrus tetrazona",
+        "url": "https://www.seriouslyfish.com/species/puntigrus-tetrazona/"
+      }
+    ]
+  },
+  "tiger-hillstream-loach": {
+    "method": "egg-scatterer",
+    "note": "A spell of warmer water followed by a cool water change can set it off. Eggs fall among rounded gravel, where the young hide and feed. In a settled tank of fast water, fry may turn up unaided.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Sewellia lineolata",
+        "url": "https://www.seriouslyfish.com/species/sewellia-lineolata/"
+      }
+    ]
+  },
+  "tiger-shrimp": {
+    "method": "egg-carrier",
+    "note": "The female carries her eggs under her tail, and the young hatch at about 3 mm, already shaped like shrimp. Steady, soft water and moss with no fish give most of them a chance.",
+    "sources": [
+      {
+        "title": "Wikipedia: Caridina mariae",
+        "url": "https://en.wikipedia.org/wiki/Caridina_mariae"
+      }
+    ]
+  },
+  "tiger-teddy": {
+    "method": "livebearer"
+  },
+  "titan-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "topaz-cichlid": {
+    "method": "cave-spawner"
+  },
+  "topaz-puffer": {
+    "method": "substrate-spawner"
+  },
+  "toucan-tetra": {
+    "method": "substrate-spawner"
+  },
+  "trade-name-apistogramma": {
+    "method": "cave-spawner"
+  },
+  "transvestite-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "trewavasae-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "trewavasae-petrochromis": {
+    "method": "mouthbrooder"
+  },
+  "true-parrot-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "true-rummy-nose-tetra": {
+    "method": "egg-scatterer"
+  },
+  "twig-catfish": {
+    "method": "substrate-spawner",
+    "note": "Pairs lay at night on an upright surface, often the front glass, and the male guards the eggs for 6 to 10 days. Hatching is easy. Keeping the fry fed afterwards is the hard part.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Farlowella vittata",
+        "url": "https://www.seriouslyfish.com/species/farlowella-vittata/"
+      }
+    ]
+  },
+  "two-saddle-corydoras": {
+    "method": "egg-layer"
+  },
+  "twoband-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "uaru": {
+    "method": "substrate-spawner"
+  },
+  "umbee-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "undulatus-corydoras": {
+    "method": "egg-layer"
+  },
+  "upside-down-catfish": {
+    "method": "varies"
+  },
+  "vampire-crab": {
+    "method": "egg-carrier",
+    "note": "The female carries 20 to 80 eggs under her body for about a month, and tiny crabs walk off, with no salt water needed. Adults may eat them, so give damp moss and leaves to hide in.",
+    "sources": [
+      {
+        "title": "Shrimp and Snail Breeder: vampire crab",
+        "url": "https://aquariumbreeder.com/vampire-crab-detailed-guide-care-diet-and-breeding/"
+      }
+    ]
+  },
+  "vampire-pleco": {
+    "method": "cave-spawner"
+  },
+  "vampire-shrimp": {
+    "method": "egg-carrier"
+  },
+  "variatus-platy": {
+    "method": "livebearer",
+    "note": "It breeds by itself if both sexes are present. The parents usually leave the fry alone, but other fish will not, so give the young dense plants and plan where they will live.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Xiphophorus variatus",
+        "url": "https://www.seriouslyfish.com/species/xiphophorus-variatus/"
+      }
+    ]
+  },
+  "veilfin-tetra": {
+    "method": "egg-scatterer"
+  },
+  "veiltail-goldfish": {
+    "method": "egg-scatterer"
+  },
+  "ventralis-featherfin-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "venustus-cichlid": {
+    "method": "mouthbrooder"
+  },
+  "viejita-dwarf-cichlid": {
+    "method": "cave-spawner"
+  },
+  "vietnamese-white-cloud": {
+    "method": "egg-scatterer"
+  },
+  "vittatus-telmatochromis": {
+    "method": "cave-spawner"
+  },
+  "volcano-rasbora": {
+    "method": "egg-scatterer"
+  },
+  "vulcan-cory": {
+    "method": "egg-layer"
+  },
+  "walking-catfish": {
+    "method": "substrate-spawner"
+  },
+  "western-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "whisker-shrimp": {
+    "method": "egg-carrier"
+  },
+  "white-cloud-mountain-minnow": {
+    "method": "egg-scatterer",
+    "note": "Kept alone in a thickly planted tank or a summer tub, it scatters eggs and some fry grow up among the adults. The adults still eat eggs, so moss makes the difference.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Tanichthys albonubes",
+        "url": "https://www.seriouslyfish.com/species/tanichthys-albonubes/"
+      }
+    ]
+  },
+  "whitespot-eartheater": {
+    "method": "mouthbrooder"
+  },
+  "winemillers-eartheater": {
+    "method": "mouthbrooder"
+  },
+  "wolf-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "wolf-fish": {
+    "method": "substrate-spawner"
+  },
+  "worm-jawed-mormyrid": {
+    "method": "varies"
+  },
+  "x-ray-tetra": {
+    "method": "egg-scatterer",
+    "note": "It spawns easily among moss in a dim tank, but raising the tiny fry is the hard part. Adults eat the eggs, so remove them, and have the finest live food ready before you start.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Pristella maxillaris",
+        "url": "https://www.seriouslyfish.com/species/pristella-maxillaris/"
+      }
+    ]
+  },
+  "xingu-corydoras": {
+    "method": "egg-layer"
+  },
+  "yellow-congo-tetra": {
+    "method": "egg-scatterer"
+  },
+  "yellow-firemouth": {
+    "method": "substrate-spawner"
+  },
+  "yellow-lepturus": {
+    "method": "mouthbrooder"
+  },
+  "yellow-phantom-tetra": {
+    "method": "egg-scatterer"
+  },
+  "yellow-rainbowfish": {
+    "method": "plant-spawner"
+  },
+  "yellow-regal-peacock": {
+    "method": "mouthbrooder"
+  },
+  "yellow-tail-acei": {
+    "method": "mouthbrooder"
+  },
+  "yellowfin-shiner": {
+    "method": "egg-scatterer"
+  },
+  "yellowjacket-cichlid": {
+    "method": "substrate-spawner"
+  },
+  "yellowstripe-goby": {
+    "method": "cave-spawner"
+  },
+  "yoma-danio": {
+    "method": "egg-scatterer"
+  },
+  "zamora-woodcat": {
+    "method": "egg-layer"
+  },
+  "zebra-acara": {
+    "method": "cave-spawner"
+  },
+  "zebra-apple-snail": {
+    "method": "egg-layer"
+  },
+  "zebra-danio": {
+    "method": "egg-scatterer",
+    "note": "Small top-ups of cool water often bring on spawning the next morning. It scatters its eggs and then eats them. Marbles or moss on the bottom save some until you move the adults.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Danio rerio",
+        "url": "https://www.seriouslyfish.com/species/danio-rerio/"
+      }
+    ]
+  },
+  "zebra-mbuna": {
+    "method": "mouthbrooder"
+  },
+  "zebra-nyererei": {
+    "method": "mouthbrooder"
+  },
+  "zebra-obliquidens": {
+    "method": "mouthbrooder"
+  },
+  "zebra-oto": {
+    "method": "egg-layer"
+  },
+  "zebra-pleco-l046": {
+    "method": "cave-spawner",
+    "note": "A cooler water change can set it off after weeks of warm, fast water. The male guards 7 to 15 eggs in a cave only slightly wider than he is. Small broods make every one worth saving.",
+    "sources": [
+      {
+        "title": "Seriously Fish: Hypancistrus zebra",
+        "url": "https://www.seriouslyfish.com/species/hypancistrus-zebra/"
+      }
+    ]
+  },
+  "zebra-puffer": {
+    "method": "varies"
+  },
+  "zipper-loach": {
+    "method": "varies"
+  },
+  "zodiac-loach": {
+    "method": "egg-scatterer"
+  },
+  "colombian-shark-catfish": {
+    "method": "mouthbrooder"
+  },
+  "banded-banjo-catfish": {
+    "method": "egg-carrier"
+  }
+}

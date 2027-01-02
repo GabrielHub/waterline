@@ -17,7 +17,7 @@ import type { KbData } from "./search";
 const NUMBER = String.raw`\d+(?:,\d{3})*(?:\.\d+)?`;
 /** "40", "18 to 24", "90 x 45 x 6", "151, 208, 284 and 341". */
 const RUN = String.raw`${NUMBER}(?:(?: to | x | by | or | and |, | ?[-\u2013] ?)${NUMBER})*`;
-const UNITS = String.raw`litres?|L|cm|centimetres|metres?|m|kg per litre|kg|degrees C|degrees(?= of cooling|\.)|\u00b0C|C|ft`;
+const UNITS = String.raw`litres?|L|cm|centimetres|metres?|m|kg per litre|kg|degrees C|degrees(?= of cooling|\.)|degree(?= gap)|\u00b0C|C|ft`;
 const MEASURE = new RegExp(
   String.raw`(?<![\w.,/=])(?:(an?|An?) )?(${RUN}) ?(${UNITS})(?![\w/\u00b2\u00b3'\u2019])( \((?:about )?${NUMBER}(?: to ${NUMBER})? (?:US gallons?|gallon|lb)\))?`,
   "g",
@@ -29,6 +29,14 @@ const AS_IT_IS = / = | \/ \d|inch of fish per US gallon/;
 /** Differences above 6 C that the texts name as such. Smaller figures are always differences: no tank is that cold. */
 const DIFFERENCE = /(?:rise of|difference is above) $/;
 const LARGEST_STEP = 6;
+/** Degrees without a letter are steps of temperature here, and degrees of hardness everywhere else. */
+const BARE_DEGREES = /^degrees?$/;
+const ABOUT_HEAT = /\bcool|\bgap\b/;
+/** "360 L per hour, not 550", "nearer 45 L than 57": the second figure leaves its unit to the first. */
+const SECOND = new RegExp(
+  String.raw`(${NUMBER} L(?: per hour)?(?:, not| than) )(${NUMBER})(?=[.,:](?:\s|$)|$)`,
+  "g",
+);
 const LB_PER_GAL = L_PER_US_GAL / KG_PER_LB;
 
 const toNumber = (text: string): number => Number(text.replaceAll(",", ""));
@@ -85,7 +93,7 @@ function readingOf(unit: string, run: string, before: string, prefs: Preferences
     return imperial ? { each: (v) => grouped(v / KG_PER_LB, v < 4 ? 1 : 0), unit: "lb" } : null;
   const degrees = unitLabel("temp", prefs);
   const highest = Math.max(...(run.match(NUMBERS) ?? []).map(toNumber));
-  if (highest <= LARGEST_STEP || DIFFERENCE.test(before))
+  if (highest <= LARGEST_STEP || BARE_DEGREES.test(unit) || DIFFERENCE.test(before))
     return { each: (v) => fmtTempStep(v, prefs).split(" ")[0], unit: degrees };
   return { each: (v) => numberFor("temp", v, prefs), unit: degrees };
 }
@@ -95,7 +103,14 @@ const startsWithVowel = (figure: string): boolean => /^(?:8|11(?!\d)|18(?!\d))/.
 
 function inSentence(sentence: string, prefs: Preferences): string {
   if (AS_IT_IS.test(sentence)) return sentence;
-  return sentence.replace(
+  const whole =
+    prefs.volume === "gal"
+      ? sentence.replace(
+          SECOND,
+          (_, first: string, second: string) => first + gallons(toNumber(second), prefs),
+        )
+      : sentence;
+  return whole.replace(
     MEASURE,
     (
       found,
@@ -105,7 +120,8 @@ function inSentence(sentence: string, prefs: Preferences): string {
       aside: string | undefined,
       at: number,
     ) => {
-      const before = sentence.slice(0, at);
+      if (BARE_DEGREES.test(unit) && !ABOUT_HEAT.test(whole)) return found;
+      const before = whole.slice(0, at);
       // "pH 8.0 and 25 C": only the last figure is a temperature.
       const own = /pH(?: of)? $/.test(before)
         ? (all.match(new RegExp(`${NUMBER}$`))?.[0] ?? all)
@@ -113,8 +129,7 @@ function inSentence(sentence: string, prefs: Preferences): string {
       const other = all.slice(0, all.length - own.length);
       const reading = readingOf(unit, own, before, prefs);
       if (!reading) return found;
-      if (unit === "kg" && sentence.slice(at + found.length).startsWith(" per square"))
-        return found;
+      if (unit === "kg" && whole.slice(at + found.length).startsWith(" per square")) return found;
       const lead = article ? `${article} ` : "";
       // The text already gives the exact size in the reader's unit: "208 L (55 US gallons)".
       const given = aside?.match(new RegExp(`${NUMBER}(?: to ${NUMBER})?`))?.[0];

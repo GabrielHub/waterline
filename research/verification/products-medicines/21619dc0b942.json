@@ -1,0 +1,276 @@
+{
+ "file": "products-medicines",
+ "ids": [
+  "api-em-erythromycin",
+  "api-fin-and-body-cure",
+  "api-furan-2",
+  "api-melafix",
+  "api-pimafix",
+  "api-bettafix",
+  "hikari-betta-revive",
+  "kordon-methylene-blue",
+  "api-aquarium-salt",
+  "equate-epsom-salt",
+  "microbe-lift-herbtana"
+ ],
+ "hashes": {
+  "api-em-erythromycin": "815debd82b76",
+  "api-fin-and-body-cure": "f127055efed7",
+  "api-furan-2": "c60e4f85418e",
+  "api-melafix": "77ad8e7f203b",
+  "api-pimafix": "22f763677d4e",
+  "api-bettafix": "2bda7375826c",
+  "hikari-betta-revive": "4f5ac7f2e837",
+  "kordon-methylene-blue": "8a1c02a34e99",
+  "api-aquarium-salt": "38af83234082",
+  "equate-epsom-salt": "47c0663f2fbb",
+  "microbe-lift-herbtana": "d39a24164123"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "api-em-erythromycin",
+  "api-fin-and-body-cure",
+  "api-furan-2",
+  "api-melafix",
+  "api-pimafix",
+  "api-bettafix",
+  "hikari-betta-revive",
+  "kordon-methylene-blue",
+  "api-aquarium-salt",
+  "equate-epsom-salt",
+  "microbe-lift-herbtana"
+ ],
+ "corrections": [
+  {
+   "id": "api-em-erythromycin",
+   "path": "summary",
+   "current": "\"Erythromycin packets, the same antibiotic as Maracyn. API no longer shows them on its site, though some shops still have stock.\"",
+   "proposed": "\"Erythromycin packets, the same antibiotic as Maracyn. API still lists them on its site.\"",
+   "reason": "API has a current product page for the packets, including directions and a safety sheet.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-em-erythromycin-powder-packets",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "api-em-erythromycin",
+   "path": "treats",
+   "current": "[\"streptococcus\",\"cyanobacteria\"]",
+   "proposed": "[\"cyanobacteria\"]",
+   "reason": "Erythromycin can treat susceptible Streptococcus infections, but UF/IFAS specifically advises against administering it in the water, which is how these packets are used.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA084.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-em-erythromycin",
+   "path": "goodFor",
+   "current": "\"The same narrow uses as Maracyn: a confirmed Streptococcus infection with a vet's help, or stubborn blue-green algae. Follow the label.\"",
+   "proposed": "\"Stubborn blue-green algae. For a confirmed Streptococcus infection, ask a fish vet about treatment because erythromycin works poorly in the water.\"",
+   "reason": "The current advice could lead someone to use an ineffective bath for a potentially fatal internal infection.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA084.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-em-erythromycin",
+   "path": "watchOut",
+   "current": "\"The label warns that it may suppress the filter, so ammonia can rise and harm fish, shrimp and snails. Most fish bacteria are the kind it does not reach well, and the FDA said in 2023 that approved animal medicines with erythromycin are prescription only, so this unapproved one may vanish from shops.\"",
+   "proposed": "\"It may suppress the filter, so ammonia can rise and harm fish, shrimp and snails. It works poorly against most fish bacteria. Avoid breathing the powder and wear gloves and eye protection. This product lacks FDA approval, and approved animal medicines with erythromycin require a prescription.\"",
+   "reason": "The manufacturer's safety sheet identifies skin, eye and respiratory irritation and specifies protective equipment.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--agOJKYWI--/59f8ddfdfb8f21d146005e8c49066653140af707.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-em-erythromycin",
+   "path": "priceUsd",
+   "current": "[17.39,17.39]",
+   "proposed": "[17.39,225.48]",
+   "reason": "The existing price covers the packets alone. The listed bulk option is an 850 g jar available from a US retailer for $225.48.",
+   "sourceUrl": "https://www.thehiddenreef.com/api-erythromycin-powder-850-g.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "api-fin-and-body-cure",
+   "path": "watchOut",
+   "current": "\"Antibiotics in the water can slow the filter, so ammonia may rise and harm fish, shrimp and snails. Hard water weakens this family, and it does little in water for infections inside the body, though the box lists them. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.\"",
+   "proposed": "\"It can slow the filter, so ammonia may rise and harm fish, shrimp and snails. Hard water can weaken this family, and baths work poorly for internal infections. Avoid breathing the powder and wear gloves and eye protection. It lacks FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026.\"",
+   "reason": "API's safety sheet warns of skin, serious eye and respiratory irritation. The handling precautions are missing.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--AuJsE8JX--/d8ab0838a711d83b30263f316d23db0b3f4515cb.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-furan-2",
+   "path": "watchOut",
+   "current": "\"The label says it may inhibit the filter, so ammonia can rise and harm fish, shrimp and snails. Nitrofurazone causes tumours in lab animals, so wear gloves, and API no longer shows it on its site while one large shop marks it out of stock.\"",
+   "proposed": "\"It may inhibit the filter, so ammonia can rise and harm fish, shrimp and snails. Nitrofurazone causes tumours in lab animals and may cause allergic reactions. Wear gloves, avoid eye contact and wash your hands afterward. API no longer lists it and stock is scarce.\"",
+   "reason": "The label also warns about hypersensitivity and eye irritation and gives handwashing precautions.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1339c47-224d-4607-a4d6-22ea95a1a6bd",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-melafix",
+   "path": "watchOut",
+   "current": "\"A 2015 laboratory study found no real effect on the fish bacteria it tested, so do not lose days on it when a fish has a spreading infection. Keepers report trouble in bettas and gouramis, which breathe at the surface; the maker disagrees and no trial settles it.\"",
+   "proposed": "\"A 2015 study found no real effect on the fish bacteria tested, so do not delay treatment for a spreading infection. Reports of trouble in bettas and gouramis remain unproven. Wear gloves and eye protection because the liquid can cause serious eye irritation.\"",
+   "reason": "The manufacturer's safety sheet classifies the concentrated product as a serious eye irritant and calls for protective equipment.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--voojaIoH--/kgzyckbtf67ykhmnhgtj.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-pimafix",
+   "path": "watchOut",
+   "current": "\"No independent trial was found that shows it cures fungus; one study in guppies found that it cut flukes when used together with Melafix. Bettas and gouramis deserve care with oily remedies, and white fluff on the mouth is often columnaris, which this will not stop.\"",
+   "proposed": "\"Evidence for curing fungus is lacking. With Melafix it reduced flukes in guppies. Use caution with bettas and gouramis. Mouth fluff may be columnaris, which this will not stop. Wear gloves and eye protection and avoid breathing mist. The liquid may cause skin allergy and is suspected of causing cancer.\"",
+   "reason": "API's 2025 safety sheet classifies Pimafix as a skin sensitizer and suspected carcinogen. Both handling hazards are missing.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--2eC84WKH--/znphiwetdejzajpktv2f.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-bettafix",
+   "path": "watchOut",
+   "current": "\"Fin rot in a betta is mostly a water problem, and this will not cure an infection that is spreading. Some keepers distrust oil remedies for bettas because they breathe at the surface; the maker says it is suitable for them and for shrimp and snails, and no independent trial was found.\"",
+   "proposed": "\"Correct poor water quality and do not rely on this for spreading fin rot. Some keepers question oil remedies for bettas, though API says it is safe for them, shrimp and snails. Independent evidence is lacking. The liquid is harmful if swallowed and irritates skin and eyes. Keep it away from children.\"",
+   "reason": "The manufacturer's label explicitly warns of ingestion hazards, skin irritation and serious eye irritation.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=785da83a-c651-4cea-a0d9-b476423c1221",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hikari-betta-revive",
+   "path": "aliases",
+   "current": "[\"betta revive\",\"bettarevive\",\"hikari bettamax\",\"beta max\",\"hikari betta medicine\"]",
+   "proposed": "[\"betta revive\",\"bettarevive\",\"hikari betta medicine\"]",
+   "reason": "Bettamax is a different medication containing antibiotics including nitrofurazone and sulfonamides. The aliases could cause a medicine mix-up.",
+   "sourceUrl": "https://www.americanaquariumproducts.com/bettas.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hikari-betta-revive",
+   "path": "risks",
+   "current": "[\"stains-silicone\"]",
+   "proposed": "[\"stains-silicone\",\"filter-bacteria\",\"plants\"]",
+   "reason": "Methylene blue can inhibit nitrifying bacteria and interfere with plant growth. The existing warning mentions filter bacteria but the structured risks omit them.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/chemical-preventatives-and-treatments-2/methylene-blue",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "hikari-betta-revive",
+   "path": "watchOut",
+   "current": "\"Use it away from the main tank: its dyes stain for good, and malachite green and methylene blue put shrimp, snails and filter bacteria at risk. The maker's list of uses is much longer than two dyes can support, and it must not be mixed with permanganate or chlorite products.\"",
+   "proposed": "\"Treat separately with daily water changes. The dyes stain and may harm shrimp, snails, plants and filter bacteria. Never mix with permanganate or chlorite. Use a salicylate ammonia test. Nessler ammonia and Winkler oxygen tests give false readings. Avoid skin and eye contact and keep the tiny bottle away from children.\"",
+   "reason": "Hikari warns about misleading ammonia and oxygen readings, a choking hazard and exposure to the dyes. These matter particularly in a small treatment container.",
+   "sourceUrl": "https://www.hikariusa.com/water_quality_folder/betta_revive.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kordon-methylene-blue",
+   "path": "watchOut",
+   "current": "\"Keep it out of the main tank: it harms filter bacteria, which puts all the animals at risk from ammonia, and it harms plants and stains silicone for good. The maker says it is not for velvet, bacterial infections, flukes or severe fungus.\"",
+   "proposed": "\"Keep it out of the main tank. It can harm filter bacteria and plants and permanently stain silicone. Monitor ammonia. Avoid AmQuel Plus during treatment because it interferes with the dye. The maker excludes velvet, bacterial infections, flukes and moderate to severe fungus.\"",
+   "reason": "Kordon specifically warns against combining therapeutic methylene blue with AmQuel Plus. This is particularly relevant when treating water-quality emergencies.",
+   "sourceUrl": "https://kordon.com/kordon/products/water-conditioner/amquel-plus",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kordon-methylene-blue",
+   "path": "priceUsd",
+   "current": "[5.84,13.99]",
+   "proposed": "[5.84,139.99]",
+   "reason": "The existing range covers small bottles. The listed 3.8 L bottle sells for more than $100 in the US.",
+   "sourceUrl": "https://aquacave.com/kordon-methylene-blue-1-gallon.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "api-aquarium-salt",
+   "path": "notFor",
+   "current": "[\"fish-lice\",\"cotton-wool-fungus\",\"dropsy\"]",
+   "proposed": "[\"fish-lice\",\"dropsy\"]",
+   "reason": "University extension guidance identifies salt as a treatment option for Saprolegnia under professional supervision. Aquarium Co-Op also recommends it for susceptible fungal infections in salt-tolerant fish.",
+   "sourceUrl": "https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/Aqua%20Mgmt%20Guide%20low%20res.pdf#page=202",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "api-aquarium-salt",
+   "path": "goodFor",
+   "current": "\"A nitrite spike, or a mild parasite problem in fish that tolerate salt, following the label. It is for treatment and not a routine extra in every freshwater tank.\"",
+   "proposed": "\"A nitrite spike or certain parasites in salt-tolerant fish. For ich, get treatment advice because the routine label amount is too low. It need not be a routine extra in every freshwater tank.\"",
+   "reason": "API's routine label concentration is about 1.1 g/L. UF/IFAS describes substantially higher salinity maintained over time for treating ich. Following the routine label alone risks leaving the infection untreated.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA006/pdf#page=5",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "equate-epsom-salt",
+   "path": "watchOut",
+   "current": "\"The evidence is hobby experience: no controlled trial was found, and it does not cure the infections behind most dropsy. Buy it with no scent, colour or oils, which could harm fish, shrimp and snails, and remember that it raises general hardness, which matters to soft-water fish.\"",
+   "proposed": "\"Evidence is limited, and it will not cure infections behind dropsy. Some tetras cannot tolerate treatment baths. Remove the fish immediately if it breathes rapidly, becomes agitated or loses balance. Use only plain salt without scent, colour or oils. It raises general hardness.\"",
+   "reason": "Aquatic veterinarians specifically warn that some characids cannot tolerate therapeutic magnesium sulfate baths and identify signs requiring immediate removal.",
+   "sourceUrl": "https://www.vetofish.com/en/frequently-asked-questions/177985-how-to-deal-with-a-constipated-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "microbe-lift-herbtana",
+   "path": "watchOut",
+   "current": "\"The seller says it suits all aquatic life, shrimp and snails included, but no ingredient list or independent trial was found. White spot, velvet and flukes can kill fish, so do not rely on it for them, and do not combine it with copper or other medicines.\"",
+   "proposed": "\"The maker says it suits all aquatic life, but the ingredients are proprietary and independent evidence is lacking. Do not rely on it for white spot, velvet or flukes. Never combine it with algaecides, copper or other medicines. Turn off UV and ozone, keep the biological filter running and avoid eye contact.\"",
+   "reason": "The manufacturer specifically prohibits all algaecides, including copper-free products, and gives equipment and eye-safety precautions.",
+   "sourceUrl": "https://microbelift.com/product/herbtana-fresh-and-saltwater/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "microbe-lift-herbtana",
+   "path": "priceUsd",
+   "current": "[19.09,24.29]",
+   "proposed": "[8,24.29]",
+   "reason": "The listed 118 mL and 236 mL bottles are available from a US retailer for $8 and $13.04 respectively. The current lower bound excludes both smaller sizes.",
+   "sourceUrl": "https://webbsonline.com/Item/microbe-lift-herbtana-fresh-saltwater-immune-stimulant",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "api-furan-2",
+   "note": "Current production and regular US availability remain unconfirmed. Several listings are sold out, and one lists $14.99 without confirming the pack size."
+  },
+  {
+   "id": "api-melafix",
+   "note": "I found no controlled safety trial in labyrinth fish. The published safety study tested goldfish and clownfish."
+  },
+  {
+   "id": "api-pimafix",
+   "note": "I could not establish a specific labyrinth-fish hazard or independent evidence of a fungal cure."
+  },
+  {
+   "id": "api-bettafix",
+   "note": "The maker supports use in bettas, but independent evidence of either labyrinth damage or safety remains limited."
+  },
+  {
+   "id": "hikari-betta-revive",
+   "note": "Hikari's current ingredients and safety sheet omit neomycin, while some retailers list it. Hikari also gives conflicting treatment volumes of 5 US gallons and 227 L. The former converts to about 19 L."
+  },
+  {
+   "id": "kordon-methylene-blue",
+   "note": "Crustacean toxicity is documented, but I could not establish product-specific tolerance for common freshwater aquarium shrimp and snails."
+  },
+  {
+   "id": "microbe-lift-herbtana",
+   "note": "The manufacturer's safety sheet keeps the ingredients proprietary. I found manufacturer testing in marine fish but no independent freshwater efficacy trial."
+  }
+ ]
+}

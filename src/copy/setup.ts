@@ -588,6 +588,8 @@ export const setupCopy = {
       water: "Check tap water details",
       temperature: "Review water temperature",
     },
+    /** `box` says what is in it. */
+    kit: (box: string) => `You buy this tank as a starter kit. ${box}`,
     filterKept: (filter: string) =>
       `The plan keeps the ${filter} filter. The one you chose would not suit these animals.`,
     filterSlow: (filter: string) =>

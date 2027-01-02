@@ -1,0 +1,133 @@
+{
+ "file": "products-ornaments",
+ "ids": [
+  "penn-plax-enchanted-castle-small",
+  "top-fin-mermaid-castle-medium",
+  "imagitarium-aqua-castle-small",
+  "imagitarium-wizard-castle",
+  "exotic-environments-crumbling-castle",
+  "top-fin-ship-sail-bubbler-large",
+  "top-fin-ship-xxl",
+  "imagitarium-shipwreck-front-medium",
+  "exotic-environments-sunken-shipwreck",
+  "penn-plax-rocking-shipwreck",
+  "imagitarium-human-skull-large",
+  "exotic-environments-human-skull"
+ ],
+ "hashes": {
+  "penn-plax-enchanted-castle-small": "2a4d9505c597",
+  "top-fin-mermaid-castle-medium": "2fd7ba42e719",
+  "imagitarium-aqua-castle-small": "f712b3f6ba39",
+  "imagitarium-wizard-castle": "1d54fd424b67",
+  "exotic-environments-crumbling-castle": "5b22e7609b42",
+  "top-fin-ship-sail-bubbler-large": "03484fe5583f",
+  "top-fin-ship-xxl": "ec0ebde576aa",
+  "imagitarium-shipwreck-front-medium": "d1fbbf454512",
+  "exotic-environments-sunken-shipwreck": "edc58f19ac68",
+  "penn-plax-rocking-shipwreck": "dc72db5f8a9e",
+  "imagitarium-human-skull-large": "d8a18724ea72",
+  "exotic-environments-human-skull": "6fe3b3438248"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "penn-plax-enchanted-castle-small",
+  "top-fin-mermaid-castle-medium",
+  "imagitarium-aqua-castle-small",
+  "imagitarium-wizard-castle",
+  "exotic-environments-crumbling-castle",
+  "top-fin-ship-sail-bubbler-large",
+  "top-fin-ship-xxl",
+  "imagitarium-shipwreck-front-medium",
+  "exotic-environments-sunken-shipwreck",
+  "penn-plax-rocking-shipwreck",
+  "imagitarium-human-skull-large",
+  "exotic-environments-human-skull"
+ ],
+ "corrections": [
+  {
+   "id": "imagitarium-wizard-castle",
+   "path": "watchOut",
+   "current": "\"It is taller than many common tanks are deep, so measure from the substrate to the rim first. It also pushes out water, which leaves less for the fish.\"",
+   "proposed": "\"Measure from the substrate to the rim first and allow for displaced water. Check inside for rough edges. Keep away from children.\"",
+   "reason": "Petco explicitly warns to keep this ornament away from children. A purchaser also reported rough interior surfaces that could injure fish.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-wizard-castle",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "exotic-environments-crumbling-castle",
+   "path": "watchOut",
+   "current": "\"Prices for the same piece differ by more than double between listings, so compare before you buy. Press it into the substrate so that digging fish cannot tip it.\"",
+   "proposed": "\"Set the castle firmly on the tank bottom before adding substrate so digging fish cannot undermine it. Blue Ribbon lists a California cancer and reproductive harm warning.\"",
+   "reason": "Digging fish can undermine ornaments supported by loose substrate. Aqueon recommends placing structures directly on the tank bottom. Blue Ribbon's catalogue also carries a Proposition 65 warning on the page containing EE-113.",
+   "sourceUrl": "https://www.blueribbonpet.com/wp-content/uploads/Blue-Ribbon-Pet-Website-Catalog-1-8-25.pdf#page=11",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-shipwreck-front-medium",
+   "path": "watchOut",
+   "current": "\"One half only looks finished with its open end against plants or rock. Petco pages disagree on the price, so check it at the till.\"",
+   "proposed": "\"Several buyers report paint rubbing off or clouding the water. Check the coating regularly and remove the wreck if it starts to come away.\"",
+   "reason": "Multiple independent purchasers on Petco's product page report coating deterioration, including paint transferring onto a paper towel. The reports warrant a precaution but do not establish toxicity.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-shipwreck-front-aquarium-decor",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "exotic-environments-sunken-shipwreck",
+   "path": "watchOut",
+   "current": "\"Openings are not listed. Look for holes that a fish can enter but not turn round in, and block them with a stone.\"",
+   "proposed": "\"Check that adult fish can pass through safely. Avoid openings that could trap them or use a secure barrier. Blue Ribbon lists a California cancer and reproductive harm warning.\"",
+   "reason": "A loose stone can shift and trap fish. Blue Ribbon's catalogue includes a Proposition 65 warning on the page listing this shipwreck, EE-1933.",
+   "sourceUrl": "https://www.blueribbonpet.com/wp-content/uploads/Blue-Ribbon-Pet-Website-Catalog-1-8-25.pdf#page=24",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "penn-plax-rocking-shipwreck",
+   "path": "watchOut",
+   "current": "\"Without a pump, airline and check valve it does nothing. Moving parts stop when algae or grit builds up, so rinse it often.\"",
+   "proposed": "\"It needs an air pump and airline. Fit a check valve to prevent backflow, especially if the pump sits below the water level. Rinse away algae and grit often.\"",
+   "reason": "A check valve prevents backflow during power loss. The ornament operates without one, although using one is an important precaution.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/check-valve",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "imagitarium-human-skull-large",
+   "path": "watchOut",
+   "current": "\"Eye sockets are the usual place for a growing fish to get wedged. The listing gives no hole sizes, so measure them in the shop.\"",
+   "proposed": "\"Measure the openings to prevent trapping. Many buyers report peeling paint, including shrimp picking it off. Remove it if the coating fails. Keep away from children.\"",
+   "reason": "Petco explicitly warns to keep it away from children. Numerous purchasers report peeling within weeks, including a shrimp keeper. Reports of fish deaths do not establish that the coating caused them.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-life-like-human-skull",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "exotic-environments-human-skull",
+   "path": "watchOut",
+   "current": "\"Feel the edges of the eyes and nose for sharp spots before long-finned fish meet them. The same skull sells at very different prices, so compare.\"",
+   "proposed": "\"Feel the edges of the eyes and nose for sharp spots before long-finned fish meet them. Blue Ribbon lists a California cancer and reproductive harm warning.\"",
+   "reason": "The manufacturer's EE-358 product page carries a Proposition 65 warning. This concerns human exposure and does not establish toxicity to aquarium animals.",
+   "sourceUrl": "https://www.blueribbonpet.com/product/ee-358-exotic-environments-life-like-human-skull/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "penn-plax-enchanted-castle-small",
+   "note": "Penn-Plax catalogues list RRW11 at 13 cm, while Petsense gives 15.2 cm and confirms all three openings. The exact height remains unresolved."
+  },
+  {
+   "id": "exotic-environments-crumbling-castle",
+   "note": "Blue Ribbon confirms the dimensions of EE-113, but I could not verify current US stock or the stated price range for this exact size."
+  },
+  {
+   "id": "penn-plax-rocking-shipwreck",
+   "note": "That Pet Place supports the recorded dimensions, but other listings differ and purchaser measurements suggest possible confusion with packaging. Penn-Plax confirms model O90 without dimensions."
+  }
+ ]
+}

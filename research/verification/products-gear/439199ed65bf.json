@@ -1,0 +1,203 @@
+{
+ "file": "products-gear",
+ "ids": [
+  "tetra-ht-150w",
+  "tetra-ht-200w",
+  "cobalt-neo-therm-pro",
+  "hygger-titanium-tube-heater",
+  "hygger-mini-plus-heater",
+  "inkbird-itc-306a",
+  "nicrew-classicled-plus",
+  "fluval-plant-3",
+  "fluval-plant-4",
+  "fluval-aquasky-2",
+  "finnex-planted-plus-247",
+  "aqueon-optibright-max"
+ ],
+ "hashes": {
+  "tetra-ht-150w": "6fb2fa545b17",
+  "tetra-ht-200w": "5096f5616a6e",
+  "cobalt-neo-therm-pro": "810fa46b7b24",
+  "hygger-titanium-tube-heater": "6e451c1f36b2",
+  "hygger-mini-plus-heater": "edd0c3a520a2",
+  "inkbird-itc-306a": "3dfa61c1058b",
+  "nicrew-classicled-plus": "54b6570c4a3d",
+  "fluval-plant-3": "a60cfd4c8676",
+  "fluval-plant-4": "576a7d64a394",
+  "fluval-aquasky-2": "6b36152cdf86",
+  "finnex-planted-plus-247": "f50b539b74fd",
+  "aqueon-optibright-max": "e536ba925bbc"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "tetra-ht-150w",
+  "tetra-ht-200w",
+  "cobalt-neo-therm-pro",
+  "hygger-titanium-tube-heater",
+  "hygger-mini-plus-heater",
+  "inkbird-itc-306a",
+  "nicrew-classicled-plus",
+  "fluval-plant-3",
+  "fluval-plant-4",
+  "fluval-aquasky-2",
+  "finnex-planted-plus-247",
+  "aqueon-optibright-max"
+ ],
+ "corrections": [
+  {
+   "id": "tetra-ht-150w",
+   "path": "watchOut",
+   "current": "\"There is no dial. If the tank settles too warm or too cool, your only choice is another heater.\"",
+   "proposed": "\"There is no dial. Keep the heater fully submerged and unplug it 15 minutes before exposing it to air.\"",
+   "reason": "Tetra requires complete submersion and a cooling period before removal. Both precautions are missing.",
+   "sourceUrl": "https://s7d2.scene7.com/is/content/PetSmart/5230297_TETRAHT1050WHEATER#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-ht-200w",
+   "path": "watchOut",
+   "current": "\"At this price an adjustable glass heater costs the same and gives you control of the temperature.\"",
+   "proposed": "\"The temperature is fixed. Keep the heater fully submerged and unplug it 15 minutes before exposing it to air.\"",
+   "reason": "Tetra's instructions for the HT55 require complete submersion and a cooling period before removal.",
+   "sourceUrl": "https://s7d2.scene7.com/is/content/PetSmart/5230297_TETRAHT1050WHEATER#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "cobalt-neo-therm-pro",
+   "path": "watchOut",
+   "current": "\"Most US shops we checked were sold out and the maker’s website was not working, so a warranty claim may go nowhere. Check the date and the seller before you buy.\"",
+   "proposed": "\"Keep the heater fully submerged while powered. Many US shops have stopped selling it, so check warranty support before buying.\"",
+   "reason": "The Pro heater must remain underwater during operation. Chewy also marks this model discontinued.",
+   "sourceUrl": "https://www.chewy.com/cobalt-aquatics-electronic-neo-therm/dp/318572",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "hygger-titanium-tube-heater",
+   "path": "summary",
+   "current": "\"A metal heating tube inside a plastic sleeve, run by a controller that stays outside the tank. The controller shows the temperature and can be set from 20 to 32 degrees C.\"",
+   "proposed": "\"A Teflon-coated titanium heating tube, run by a controller that stays outside the tank. The controller shows the temperature and can be set from 20 to 32 degrees C.\"",
+   "reason": "The manufacturer describes a surface coating on the titanium tube. A separate protective plastic sleeve is not specified.",
+   "sourceUrl": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-085-USER-MANUAL.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hygger-titanium-tube-heater",
+   "path": "watchOut",
+   "current": "\"Sold in several wattages under one name, and sellers give different tank sizes for the same wattage. Check the number of watts on the box, and allow about 1 watt for each litre in a cool room.\"",
+   "proposed": "\"Choose the wattage from hygger’s tank size chart. Keep the heater and probe fully submerged and apart, with good water flow. Unplug 15 minutes before water changes.\"",
+   "reason": "The suggested rule can undersize this heater. Hygger specifies 500 W for 265 to 303 L and requires correct probe placement, full immersion and cooling before water changes.",
+   "sourceUrl": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-085-USER-MANUAL.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hygger-mini-plus-heater",
+   "path": "model",
+   "current": "\"Mini Plus Heater, 25 and 50 W (HG148)\"",
+   "proposed": "\"Mini Plus Heater, 25, 35 and 50 W (HG148)\"",
+   "reason": "Hygger lists three wattages, including a 35 W model for approximately 30 to 61 L.",
+   "sourceUrl": "https://www.hygger-online.com/product/hygger-mini-plus-aquarium-heater/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hygger-mini-plus-heater",
+   "path": "watchOut",
+   "current": "\"Two wattages share one name. Choose 50 W for anything above about 25 L, and check the reading with a separate thermometer.\"",
+   "proposed": "\"Choose from 25, 35 and 50 W. Hygger rates 50 W for 38 to 76 L. Keep the heater fully submerged and unplug it 15 minutes before water changes.\"",
+   "reason": "The original overlooks the intermediate model and recommends 50 W below its rated tank size. Full immersion is particularly important in the shallow tanks recommended here.",
+   "sourceUrl": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-148-USER-MANUAL.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "inkbird-itc-306a",
+   "path": "watchOut",
+   "current": "\"It controls heating only, up to 1,200 W at 120 V. Fix the probes firmly under water, because a probe in the air keeps the heater on. Some makers, EHEIM among them, tell you not to use a second controller.\"",
+   "proposed": "\"Heating only, up to 1,200 W total at 120 V. Secure both probes underwater side by side. A difference of about 3 degrees C triggers an alarm. Some EHEIM heaters prohibit a second controller.\"",
+   "reason": "A displaced probe does not necessarily keep heating on. Inkbird documents a probe disagreement alarm and recommends placing both probes together.",
+   "sourceUrl": "https://community.inkbird.com/t/itc-306a-e4-and-e5-error/163308",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "nicrew-classicled-plus",
+   "path": "watchOut",
+   "current": "\"It has no timer, so add a plug-in one. A review that measured several lights found it weak at depth and did not recommend it, so do not plan a carpet or red plants around it.\"",
+   "proposed": "\"Current models have a built-in timer. Use only over a covered tank and clean off spray and scale to prevent electrical and fire hazards. An older version tested poorly at depth.\"",
+   "reason": "NICREW's current manual includes timer programming and explicitly warns of electrical and fire hazards from spray and scale. The cited review tested a controller without the timer.",
+   "sourceUrl": "https://www.nicrew.com/wp-content/uploads/2024/06/NICREW_ClassicLED_Plus_Aquarium_Light_Instruction_Manual.pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-plant-3",
+   "path": "watchOut",
+   "current": "\"It is controlled only by a Bluetooth app. Full power on a new tank grows algae, so start near half power for six to eight hours a day. The newer Plant 4.0 costs about the same, so look for a discount on this one.\"",
+   "proposed": "\"A touch switch handles basic lighting and dimming. Use the Bluetooth app for schedules. Start near half power for six to eight hours a day to limit algae. Look for a discount against the newer Plant 4.0.\"",
+   "reason": "Fluval documents manual on, off, blue-only and dimming controls on the fixture.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/14520-3_Plant_Manual_INT_Nov05_19_AB_WEB.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-plant-4",
+   "path": "watchOut",
+   "current": "\"It needs the FluvalConnect app, with no buttons to fall back on. At full power it is too much for a new or low tech tank, so turn it down first.\"",
+   "proposed": "\"Use FluvalConnect for schedules and colour settings. A touch switch handles basic lighting and dimming. Start at reduced power on a new or low tech tank.\"",
+   "reason": "The instruction manual linked from Fluval's US product page describes an illuminated touch switch with manual lighting modes and dimming.",
+   "sourceUrl": "https://fluvalaquatics.com/uk/wp-content/uploads/2025/02/Fluval-Plant-4.0-Strip-Series-LED-Lighting-Instruction-Manual-INT-169.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "finnex-planted-plus-247",
+   "path": "watchOut",
+   "current": "\"The automatic cycle keeps some light on for much of the day, which can feed algae in a tank with few plants. Older versions called ALC and KLC are still sold under nearly the same name.\"",
+   "proposed": "\"The long automatic cycle can feed algae in sparsely planted tanks. Use over a covered aquarium, away from splashes and excess humidity. Do not operate the light if it gets wet.\"",
+   "reason": "Finnex's 24/7 safety instructions require a covered aquarium and warn against operating a wet fixture.",
+   "sourceUrl": "https://www.finnex.net/pub/media/wysiwyg/infortis/Instructions/CCInstructions.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-optibright-max",
+   "path": "aliases.3",
+   "current": "\"aqueon optibright plus\"",
+   "proposed": "\"aqueon optibright max\"",
+   "reason": "OptiBright Plus is a separate Aqueon product with different light output.",
+   "sourceUrl": "https://www.aqueon.com/products/lighting/led-optibright-plus-light-fixtures",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-optibright-max",
+   "path": "watchOut",
+   "current": "\"The box gives no watts or lumens, only low to medium light plants. For the same money a dedicated plant light is stronger. The basic OptiBright looks alike but has no timer.\"",
+   "proposed": "\"Use over a covered aquarium. Aqueon recommends a glass cover to protect the light from water. It suits low to medium light plants. The basic OptiBright looks alike but has no timer.\"",
+   "reason": "The Max manual requires use over a covered aquarium and recommends a glass cover. This electrical safety precaution is missing.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/instructions/lighting/aq_optibrightmaxleds_instructions-pdf.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "cobalt-neo-therm-pro",
+   "note": "Chewy marks the Pro discontinued and the manufacturer's site was inaccessible. Current production, warranty support and a reliable new-stock price remain uncertain."
+  },
+  {
+   "id": "hygger-mini-plus-heater",
+   "note": "Hygger's US product page gives a 17 to 34 degree C range, while its HG148 manual gives 15 to 34 degrees C."
+  },
+  {
+   "id": "nicrew-classicled-plus",
+   "note": "NICREW lists a maximum fit of 152 cm, but current US listings for the 32 W version specify 137 cm. The maximum may depend on the revision."
+  }
+ ]
+}

@@ -100,6 +100,10 @@ const UNITS: Record<string, number> = {
   thirty: 30,
   forty: 40,
   fifty: 50,
+  sixty: 60,
+  seventy: 70,
+  eighty: 80,
+  ninety: 90,
   hundred: 100,
 };
 
@@ -109,6 +113,25 @@ export function numberOf(word: string): number | null {
   if (digits) return Number(digits[1]);
   return Object.hasOwn(UNITS, word) ? UNITS[word] : null;
 }
+
+const COUNTED = Object.keys(UNITS).join("|");
+const SIZE_IN_WORDS = new RegExp(
+  `\\b(?:(${COUNTED})[ -])?(${COUNTED})( and a half)?[ -](?=(?:gal|gallons?|lit(?:re|er)s?)\\b)`,
+  "gi",
+);
+/** "A twenty-five gallon tank" and "two and a half gallons" with the size in digits. */
+export const sizesInDigits = (text: string): string =>
+  text
+    .replace(SIZE_IN_WORDS, (_, tens: string | undefined, last: string, half?: string) => {
+      const [high, low] = [UNITS[tens?.toLowerCase() ?? "zero"], UNITS[last.toLowerCase()]];
+      // "Two hundred" and "twenty-five" are one number each, and "two ten gallon tanks" are two of them.
+      const hundreds = low === 100 && high > 0;
+      const added = high >= 20 && low < 10;
+      const size = hundreds ? low * high : added ? high + low : low;
+      const before = tens && !hundreds && !added ? `${tens} ` : "";
+      return `${before}${size + (half ? 0.5 : 0)} `;
+    })
+    .replace(/\bhalf(?: a)?[ -](?=(?:gal|gallon|lit(?:re|er))\b)/gi, "0.5 ");
 
 /** Words between a number and the animal it counts: "six more small male guppies". */
 const BETWEEN = new Set(

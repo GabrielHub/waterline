@@ -1,0 +1,129 @@
+{
+ "file": "products-ornaments",
+ "ids": [
+  "penn-plax-action-air-treasure-chest",
+  "exotic-environments-treasure-chest-small",
+  "penn-plax-action-air-diver",
+  "imagitarium-diver-helmet-small",
+  "sungrow-moai-two-pack",
+  "imagitarium-dazzling-tiki",
+  "exotic-environments-three-column-ruins",
+  "imagitarium-greek-columns",
+  "top-fin-pagoda-rock-large",
+  "top-fin-ancient-bridge-small",
+  "underwater-treasures-stone-bridge",
+  "penn-plax-bonsai-tree-medium"
+ ],
+ "hashes": {
+  "penn-plax-action-air-treasure-chest": "045cdfe403b1",
+  "exotic-environments-treasure-chest-small": "683607128583",
+  "penn-plax-action-air-diver": "35eeeaf80652",
+  "imagitarium-diver-helmet-small": "8994c9e10235",
+  "sungrow-moai-two-pack": "e562ac33f995",
+  "imagitarium-dazzling-tiki": "2859b10b092b",
+  "exotic-environments-three-column-ruins": "f705ad028cdb",
+  "imagitarium-greek-columns": "2fa8189888ca",
+  "top-fin-pagoda-rock-large": "956f069c2e40",
+  "top-fin-ancient-bridge-small": "41a1e0b86cc2",
+  "underwater-treasures-stone-bridge": "9b73b86d12dc",
+  "penn-plax-bonsai-tree-medium": "7ec698da820e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "penn-plax-action-air-treasure-chest",
+  "exotic-environments-treasure-chest-small",
+  "penn-plax-action-air-diver",
+  "imagitarium-diver-helmet-small",
+  "sungrow-moai-two-pack",
+  "imagitarium-dazzling-tiki",
+  "exotic-environments-three-column-ruins",
+  "imagitarium-greek-columns",
+  "top-fin-pagoda-rock-large",
+  "top-fin-ancient-bridge-small",
+  "underwater-treasures-stone-bridge",
+  "penn-plax-bonsai-tree-medium"
+ ],
+ "corrections": [
+  {
+   "id": "sungrow-moai-two-pack",
+   "path": "watchOut",
+   "current": "\"Hollow heads trap air, so tilt them under water until the bubbles stop. Check whether a small fish can swim up inside and get stuck.\"",
+   "proposed": "\"Check for rough seams that could cut fins. Tilt the heads under water to release trapped air, and keep fish from getting stuck inside.\"",
+   "reason": "A buyer reported rough moulding seams on this model. Sharp or abrasive decorations can injure fish, particularly long-finned bettas.",
+   "sourceUrl": "https://www.chewy.com/sungrow-betta-fish-moai-easter-island/product-reviews/706182",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-dazzling-tiki",
+   "path": "watchOut",
+   "current": "\"There is little room to turn round inside. Watch that your fish comes out again on the first day.\"",
+   "proposed": "\"Check that your fish can turn and get out freely. Inspect the paint regularly and remove the ornament if it starts to peel.\"",
+   "reason": "Two buyers on Petco's product page reported peeling paint, including flakes entering the water. Checking only on the first day misses this later deterioration.",
+   "sourceUrl": "https://www.petco.com/shop/en/petcostore/product/imagiatrium-dazzling-tiki-aquarium-ornament-and-hideaway",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-pagoda-rock-large",
+   "path": "goodFor",
+   "current": "\"Goldfish and community tanks of about 75 L or more with at least 30 cm of water.\"",
+   "proposed": "\"Community tanks of about 75 L or more with at least 30 cm of water. Avoid sharp roof corners around fancy goldfish.\"",
+   "reason": "The general goldfish recommendation overlooks vulnerable eyes and fins. OATA advises avoiding sharp decorations and recommends at least 100 L for one adult fancy goldfish.",
+   "sourceUrl": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-coldwater-fish/how-to-look-after-fancy-goldfish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-pagoda-rock-large",
+   "path": "watchOut",
+   "current": "\"Thin roof corners chip and can scratch a fish that bolts. Smooth any broken point with fine sandpaper, away from the tank.\"",
+   "proposed": "\"Check the roof corners for sharp points that could scratch fish. Remove the ornament if it chips or breaks.\"",
+   "reason": "Sanding a broken painted ornament does not establish that its exposed surface is safe. Aquarium ornament manufacturer Hikari advises against using damaged or broken decorations.",
+   "sourceUrl": "https://www.hikariusa.com/water_quality_folder/resin.html",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-ancient-bridge-small",
+   "path": "watchOut",
+   "current": "\"PetSmart prints exactly the same size for this bridge and its small barrel, so one may be a mistake. Measure it in the shop.\"",
+   "proposed": "\"PetSmart lists the same size for its small barrel, so measure the bridge in the shop. Rinse with warm water only. Never use soap or detergent.\"",
+   "reason": "PetSmart explicitly warns that soap and detergent are highly toxic to fish and specifies a warm-water rinse before installation.",
+   "sourceUrl": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-ancient-bridge-aquarium-ornament---fish-tank-decor---small-18190.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "exotic-environments-treasure-chest-small",
+   "note": "Blue Ribbon's catalogue includes a general California Proposition 65 warning. I could not establish which exposure applies to this particular ornament."
+  },
+  {
+   "id": "penn-plax-action-air-diver",
+   "note": "Penn-Plax confirms model O50. Retailers disagree on whether it is 10.2 or 11.4 cm tall."
+  },
+  {
+   "id": "imagitarium-diver-helmet-small",
+   "note": "Petco lists the small helmet at $5.99, but I could not verify its dimensions or the betta anecdote. The larger detailed helmet is a different model."
+  },
+  {
+   "id": "sungrow-moai-two-pack",
+   "note": "Chewy describes the heads as resin but lists polypropylene in its specifications. The precise material remains uncertain."
+  },
+  {
+   "id": "exotic-environments-three-column-ruins",
+   "note": "Blue Ribbon confirms the dimensions and prints a general Proposition 65 warning. I could not confirm current US stock or the $35.99 price."
+  },
+  {
+   "id": "imagitarium-greek-columns",
+   "note": "The older Petco four-column ornament has similar dimensions and a $9.99 listing. I could not confirm the current Imagitarium model or availability."
+  },
+  {
+   "id": "penn-plax-bonsai-tree-medium",
+   "note": "Penn-Plax lists the green Aqua-Plant and red bonsai on an urn separately. The dimensions match the red model, but I could not verify exposed wire or identical dimensions across colours."
+  }
+ ]
+}

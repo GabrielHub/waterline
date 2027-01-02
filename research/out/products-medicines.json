@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "hikari-ich-x",
+    "brand": "Hikari",
+    "model": "Ich-X",
+    "aliases": [
+      "ichx",
+      "ich x",
+      "ick x",
+      "Aquarium Solutions Ich-X",
+      "hikari ick medicine",
+      "white spot treatment"
+    ],
+    "kind": "medicine",
+    "summary": "A blue-green liquid with formaldehyde and malachite green. It kills the free-swimming stage of white spot and works on some skin parasites and on fungus.",
+    "pack": "118 mL or 473 mL bottle",
+    "active": [
+      "formaldehyde",
+      "methanol",
+      "malachite green chloride"
+    ],
+    "treats": [
+      "ich",
+      "trichodina-chilodonella",
+      "costia-slime-disease",
+      "cotton-wool-fungus"
+    ],
+    "notFor": [
+      "tapeworms",
+      "camallanus-worms"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "stains-silicone",
+      "lowers-oxygen"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Fish with clear white spots like grains of salt, including Corydoras and other scaleless fish, which the maker calls safe to treat. Treat every fish in the tank and follow the label to the end, because the spots fall off before the parasite is gone.",
+    "watchOut": "Move shrimp, snails and other invertebrates out first, and run an air stone, because formalin lowers oxygen. Wear gloves, never use a bottle that has frozen or mix it with salt, other medicines or a sulphur-based water conditioner, and expect it to stain silicone and rock for good.",
+    "priceUsd": [
+      4.79,
+      12.99
+    ],
+    "sources": [
+      {
+        "title": "Hikari: Ich-X",
+        "url": "https://www.hikariusa.com/water_quality_folder/ich_x.html"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "UF/IFAS EDIS VM061: Use of formalin to control fish parasites",
+        "url": "https://edis.ifas.ufl.edu/publication/VM061"
+      },
+      {
+        "title": "Aquarium Co-Op: Ich-X",
+        "url": "https://www.aquariumcoop.com/products/aquarium-solutions-ich-x"
+      },
+      {
+        "title": "Blue Fish Aquarium: Ich-X",
+        "url": "https://bluefishaquarium.com/products/hikari-ich-x-4oz"
+      },
+      {
+        "title": "Hikari: Ich-X product data sheet",
+        "url": "https://www.hikariusa.com/img/pds/PDS_IchX.pdf"
+      },
+      {
+        "title": "Hikari: Ich-X safety data sheet",
+        "url": "https://www.hikariusa.com/img/sds_sheets/sds_ichx_aqua.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-liquid-super-ick-cure",
+    "brand": "API",
+    "model": "Liquid Super Ick Cure",
+    "aliases": [
+      "api super ick",
+      "super ich cure liquid",
+      "api ich medicine",
+      "super ick cure 4 oz"
+    ],
+    "kind": "medicine",
+    "summary": "A malachite green liquid for white spot in fresh and salt water. It turns the water green and has to be used with carbon out of the filter.",
+    "pack": "118 mL or 473 mL bottle",
+    "active": [
+      "malachite green (benzaldehyde green)"
+    ],
+    "treats": [
+      "ich",
+      "cotton-wool-fungus"
+    ],
+    "notFor": [
+      "fin-rot",
+      "skin-and-gill-flukes"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "scaleless-fish",
+      "stains-silicone"
+    ],
+    "removeCarbon": true,
+    "goodFor": "White spot in a fish-only tank of ordinary scaled fish. Follow the label, and keep the air running while you treat.",
+    "watchOut": "Keep it away from shrimp, snails and other invertebrates, and take extra care with loaches, catfish and other scaleless fish, which the label calls sensitive. Wear gloves, because the liquid is toxic through the skin; it also stains sealant and ornaments, and the powder packets with the same name are a different mix.",
+    "priceUsd": [
+      6.98,
+      16.41
+    ],
+    "sources": [
+      {
+        "title": "API: Liquid Super Ick Cure",
+        "url": "https://www.apifishcare.com/products/api-liquid-super-ick-cure"
+      },
+      {
+        "title": "DailyMed label: API Liquid Super Ick Cure",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=baee5c23-c1d4-4d30-9d7f-55e759b5c2ad"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "PetSmart: API Liquid Super Ick Cure",
+        "url": "https://www.petsmart.com/5140800.html"
+      },
+      {
+        "title": "That Pet Place: Liquid Super Ick Cure",
+        "url": "https://www.thatpetplace.com/liquid-super-ick-4oz"
+      },
+      {
+        "title": "API: Super Ick Cure safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--jw_p7Ssm--/it3xd8v2y8ipir2h3ewv.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "kordon-rid-ich-plus",
+    "brand": "Kordon",
+    "model": "Rid-Ich Plus",
+    "aliases": [
+      "rid ich",
+      "rid ick plus",
+      "rid-ich+",
+      "ridich",
+      "kordon ich medicine"
+    ],
+    "kind": "medicine",
+    "summary": "A formalin and malachite green liquid for white spot and other single-celled skin parasites, close in make-up to Ich-X.",
+    "pack": "30 mL, 118 mL or 473 mL bottle",
+    "active": [
+      "formalin",
+      "malachite green chloride"
+    ],
+    "treats": [
+      "ich",
+      "costia-slime-disease",
+      "trichodina-chilodonella",
+      "cotton-wool-fungus"
+    ],
+    "notFor": [
+      "fin-rot",
+      "skin-and-gill-flukes",
+      "anchor-worm",
+      "fish-lice",
+      "tapeworms"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "lowers-oxygen"
+    ],
+    "removeCarbon": true,
+    "goodFor": "White spot, or a grey film and scratching from skin parasites, in a tank with no invertebrates; the maker says loaches and catfish tolerate it well. Follow the label and run an air stone throughout.",
+    "watchOut": "Move shrimp, snails and other invertebrates out, and never use it on elephant noses or freshwater stingrays. Formalin lowers oxygen, so stop if the fish struggle; wear gloves, do not mix it with other medicines, and throw away a bottle that has frozen.",
+    "priceUsd": [
+      8.99,
+      19.99
+    ],
+    "sources": [
+      {
+        "title": "Kordon: Rid-Ich Plus",
+        "url": "https://www.kordon.com/kordon/products/chemical-preventatives-and-treatments-2/rid-ich"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "UF/IFAS EDIS VM061: Use of formalin to control fish parasites",
+        "url": "https://edis.ifas.ufl.edu/publication/VM061"
+      },
+      {
+        "title": "Blue Fish Aquarium: Rid-Ich Plus",
+        "url": "https://bluefishaquarium.com/products/kordon-rid-ich-plus"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-paraguard",
+    "brand": "Seachem",
+    "model": "ParaGuard",
+    "aliases": [
+      "para guard",
+      "paragaurd",
+      "seachem parasite treatment",
+      "paraguard dip"
+    ],
+    "kind": "medicine",
+    "summary": "A liquid of aldehydes and malachite green for parasites and sores on the outside of a fish. It has no formaldehyde in it.",
+    "pack": "100 mL to 4 L bottle",
+    "active": [
+      "glutaraldehyde (aldehydes)",
+      "malachite green"
+    ],
+    "treats": [
+      "ich",
+      "costia-slime-disease",
+      "trichodina-chilodonella",
+      "cotton-wool-fungus"
+    ],
+    "notFor": [
+      "lymphocystis",
+      "camallanus-worms",
+      "tapeworms"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "scaleless-fish"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Mild trouble on the skin of fish in a separate treatment tank. Follow the label and watch the fish closely on the first day.",
+    "watchOut": "Move shrimp and snails out, keep it out of planted tanks, and take extra care with loaches, eels, rays and freshwater sharks. Never use it with or soon after Cupramine or any copper, because it makes copper far more toxic, and do not rely on its claims against viruses and flukes.",
+    "priceUsd": [
+      6.66,
+      17.99
+    ],
+    "sources": [
+      {
+        "title": "Seachem: ParaGuard",
+        "url": "https://www.seachem.com/paraguard.php"
+      },
+      {
+        "title": "DailyMed label: ParaGuard",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=984f46c0-6651-46c6-b5f2-e86b557953c7"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "SaltwaterAquarium.com: ParaGuard 250 mL",
+        "url": "https://www.saltwateraquarium.com/paraguard-250-ml-seachem/"
+      },
+      {
+        "title": "Top Shelf Aquatics: ParaGuard",
+        "url": "https://topshelfaquatics.com/products/paraguard-external-parasite-fish-treatment-seachem"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "seachem-cupramine",
+    "brand": "Seachem",
+    "model": "Cupramine",
+    "aliases": [
+      "cuprimine",
+      "copper treatment",
+      "seachem copper",
+      "cupramine copper"
+    ],
+    "kind": "medicine",
+    "summary": "A copper medicine for white spot and velvet. It only works safely with a copper test, because too little does nothing and too much kills.",
+    "pack": "50 to 500 mL bottle",
+    "active": [
+      "ionic copper, amine complex"
+    ],
+    "treats": [
+      "ich",
+      "velvet"
+    ],
+    "notFor": [
+      "fin-rot",
+      "cotton-wool-fungus"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "plants",
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Velvet or stubborn white spot in a bare treatment tank, for a keeper who owns a copper test and knows the alkalinity. Follow the label for fresh water, which differs from salt water.",
+    "watchOut": "Copper kills shrimp, snails and other invertebrates, harms plants, and is most dangerous to scaleless fish and in soft water with low alkalinity. Never combine it with formalin, ParaGuard, StressGuard, or Prime and other conditioners that remove chlorine or ammonia; several of them make copper far more toxic, so wait as the maker says if one is already in the water.",
+    "priceUsd": [
+      5.96,
+      35.91
+    ],
+    "sources": [
+      {
+        "title": "Seachem: Cupramine",
+        "url": "https://www.seachem.com/cupramine.php"
+      },
+      {
+        "title": "Merck Veterinary Manual: Management of aquarium fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "UF/IFAS EDIS FA165: Use of copper in marine aquaculture and aquarium systems",
+        "url": "https://edis.ifas.ufl.edu/publication/FA165"
+      },
+      {
+        "title": "UF/IFAS EDIS FA006: Ichthyophthirius multifiliis (white spot)",
+        "url": "https://edis.ifas.ufl.edu/publication/FA006"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Cupramine 250 mL",
+        "url": "https://www.saltwateraquarium.com/cupramine-250-ml-seachem/"
+      },
+      {
+        "title": "Blue Fish Aquarium: Cupramine",
+        "url": "https://bluefishaquarium.com/products/seachem-cupramine-copper"
+      },
+      {
+        "title": "Seachem: what Cupramine can be used with",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/360015439114-FAQ-Can-I-use-Seachem-Cupramine-together-with"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fritz-mardel-coppersafe",
+    "brand": "Fritz",
+    "model": "Mardel Coppersafe",
+    "aliases": [
+      "copper safe",
+      "mardel copper safe",
+      "coppersafe",
+      "fritz copper"
+    ],
+    "kind": "medicine",
+    "summary": "A chelated copper liquid for white spot and velvet. The copper is bound so that it stays in the water for weeks.",
+    "pack": "118 mL or 473 mL bottle",
+    "active": [
+      "chelated copper sulfate"
+    ],
+    "treats": [
+      "ich",
+      "velvet"
+    ],
+    "notFor": [
+      "anchor-worm",
+      "skin-and-gill-flukes",
+      "fin-rot"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "plants",
+      "scaleless-fish",
+      "filter-bacteria"
+    ],
+    "removeCarbon": false,
+    "goodFor": "White spot or velvet in a fish-only treatment tank of scaled tropical fish. Test the alkalinity first, because low alkalinity makes copper more toxic, then follow the label with a copper test that reads chelated copper.",
+    "watchOut": "Keep it away from shrimp, snails, amphibians, live plants, goldfish and koi, and take great care with loaches, catfish and other scaleless fish. Carbon does not take it out but copper-removing resin does, and rock or gravel that has soaked in it can later poison shrimp.",
+    "priceUsd": [
+      11.99,
+      26.39
+    ],
+    "sources": [
+      {
+        "title": "Fritz Aquatics: Coppersafe",
+        "url": "https://fritzaquatics.com/products/coppersafe/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Management of aquarium fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "UF/IFAS EDIS FA165: Use of copper in marine aquaculture and aquarium systems",
+        "url": "https://edis.ifas.ufl.edu/publication/FA165"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Mardel Coppersafe 16 oz",
+        "url": "https://www.saltwateraquarium.com/mardel-coppersafe-16-oz-fritz-aquatics/"
+      },
+      {
+        "title": "UF/IFAS EDIS FA008: Use of copper in freshwater aquaculture",
+        "url": "https://ask.ifas.ufl.edu/publication/FA008/pdf"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Mardel Coppersafe 4 oz",
+        "url": "https://www.saltwateraquarium.com/mardel-coppersafe-4-oz-fritz-aquatics/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aquarium-munster-faunamor",
+    "brand": "Aquarium Münster",
+    "model": "Faunamor",
+    "aliases": [
+      "faunamor ich",
+      "aquarium munster faunamor",
+      "fda ich medicine",
+      "faunamore"
+    ],
+    "kind": "medicine",
+    "summary": "A dye mix for white spot in freshwater fish. In April 2025 the FDA called it the only ich medicine that could be sold legally in the US.",
+    "pack": "20 mL or 100 mL bottle",
+    "active": [
+      "methylene blue (methylthionine chloride)",
+      "malachite green oxalate",
+      "acriflavine chloride"
+    ],
+    "treats": [
+      "ich"
+    ],
+    "notFor": [
+      "velvet",
+      "skin-and-gill-flukes"
+    ],
+    "risks": [
+      "shrimp",
+      "snails"
+    ],
+    "removeCarbon": true,
+    "goodFor": "White spot, if you want the one product whose safety and effect an expert panel has reviewed for the FDA. Treat the whole tank as the insert says; few US shops stock it.",
+    "watchOut": "Move shrimp, snails and mussels out, take extra care with catfish, keep the water well aerated, and follow the insert on when the filter media come out and go back. Wear gloves and eye protection, and do not handle it if you are or may become pregnant, or are nursing.",
+    "priceUsd": [
+      8.21,
+      8.21
+    ],
+    "sources": [
+      {
+        "title": "FDA: new indexed drug for ich in ornamental fish",
+        "url": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-announces-new-drug-treating-common-disease-ornamental-pet-fish"
+      },
+      {
+        "title": "FDA label: Faunamor",
+        "url": "https://www.fda.gov/media/186079/download"
+      },
+      {
+        "title": "Ken's Fish: Faunamor",
+        "url": "https://kensfish.com/products/aquarium-munster-faunamor"
+      },
+      {
+        "title": "FDA: Faunamor package insert",
+        "url": "https://www.fda.gov/media/186076/download"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fritz-fixick",
+    "brand": "Fritz",
+    "model": "FixIck",
+    "aliases": [
+      "fix ick",
+      "fixick",
+      "fritz ich",
+      "fritz ick treatment",
+      "quick cure replacement"
+    ],
+    "kind": "medicine",
+    "summary": "A gentian violet liquid for white spot and a few other single-celled skin parasites. It has no formalin or malachite green.",
+    "pack": "237 mL or 473 mL bottle",
+    "active": [
+      "gentian violet"
+    ],
+    "treats": [
+      "ich",
+      "trichodina-chilodonella"
+    ],
+    "notFor": [
+      "velvet",
+      "skin-and-gill-flukes"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "plants",
+      "filter-bacteria",
+      "stains-silicone"
+    ],
+    "removeCarbon": true,
+    "goodFor": "White spot in a fish-only tank, including one with goldfish, bettas or scaleless fish, which the maker lists as suitable. Follow the label.",
+    "watchOut": "Keep it away from shrimp, snails, other invertebrates and amphibians, and check your plants, since some do not take it well. Wear gloves, because the dye carries a cancer warning in California; it may slow the filter bacteria and stain silicone and porous ornaments, and no independent trial of this product was found.",
+    "priceUsd": [
+      6.49,
+      18.39
+    ],
+    "sources": [
+      {
+        "title": "Fritz Aquatics: FixIck",
+        "url": "https://fritzaquatics.com/products/fritz-fixick/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "SaltwaterAquarium.com: FixIck 16 oz",
+        "url": "https://www.saltwateraquarium.com/fixick-16-oz-treatment-for-ick-external-parasites-fritz/"
+      },
+      {
+        "title": "Flip Aquatics: FixIck",
+        "url": "https://www.flipaquatics.com/products/quick-cure"
+      },
+      {
+        "title": "California Proposition 65: gentian violet",
+        "url": "https://www.p65warnings.ca.gov/fact-sheets/gentian-violet-crystal-violet"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "tetra-ick-guard",
+    "brand": "Tetra",
+    "model": "Ick Guard tablets",
+    "aliases": [
+      "jungle ick guard",
+      "ich guard",
+      "ickguard",
+      "tetra ick tablets",
+      "jungle ich guard"
+    ],
+    "kind": "medicine",
+    "summary": "Fizzing dye tablets for white spot, once sold under the Jungle name. They colour the water and are aimed at small tanks.",
+    "pack": "8 tablets",
+    "active": [
+      "Victoria green",
+      "acriflavine"
+    ],
+    "treats": [
+      "ich"
+    ],
+    "notFor": [
+      "skin-and-gill-flukes",
+      "fin-rot"
+    ],
+    "risks": [
+      "scaleless-fish",
+      "stains-silicone"
+    ],
+    "removeCarbon": true,
+    "goodFor": "White spot in a small fish-only tank when the other ich medicines are sold out. Follow the label.",
+    "watchOut": "Move shrimp and snails out, because the directions do not clear it for them, and follow the separate directions for loaches, catfish, other scaleless fish and weak fish, which are more sensitive. In soft or acidic water, or in a tank of about 150 L or more, dissolve the tablets before they go in; the dyes can stain silicone.",
+    "priceUsd": [
+      4.26,
+      8.99
+    ],
+    "sources": [
+      {
+        "title": "That Pet Place: Ick Guard tablets",
+        "url": "https://www.thatpetplace.com/ick-guard-tabs-8pk"
+      },
+      {
+        "title": "Pet Supermarket: Tetra Ick Guard tablets",
+        "url": "https://www.petsupermarket.com/fish/supplies/water-care/water-treatment/tetra-ick-guard-tablets-fish-medication-8-pack/470062566.html"
+      },
+      {
+        "title": "Petland: Tetra Ick Guard",
+        "url": "https://petland.ca/products/tetra-ick-guard-treatment-tablets"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "tetra-lifeguard",
+    "brand": "Tetra",
+    "model": "Lifeguard tablets",
+    "aliases": [
+      "jungle lifeguard",
+      "life guard tablets",
+      "tetra life guard",
+      "lifeguard all in one",
+      "halo shield"
+    ],
+    "kind": "medicine",
+    "summary": "Tablets that release a mild chlorine-type disinfectant. They are sold as one treatment for many signs of illness, and are often out of stock.",
+    "pack": "12 or 32 tablets",
+    "active": [
+      "1-chloro-2,2,5,5-tetramethyl-4-imidazolidinone"
+    ],
+    "notFor": [
+      "tapeworms",
+      "camallanus-worms",
+      "dropsy"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "scaleless-fish"
+    ],
+    "removeCarbon": true,
+    "goodFor": "At most, a first response to mild trouble on the skin of ordinary scaled fish in a mature tank. A named disease is better treated with a medicine made for it, following the label.",
+    "watchOut": "It is unsuitable for shrimp, snails, scaleless fish such as loaches and catfish, and newly set up tanks. Take the carbon out and turn UV off but keep the filter running, and keep the tablets away from eyes and children; no independent trial was found to back the wide claims.",
+    "priceUsd": [
+      10.09,
+      16.49
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tetra Lifeguard",
+        "url": "https://www.petsmart.com/5139714.html"
+      },
+      {
+        "title": "Petland: Tetra Lifeguard",
+        "url": "https://www.petland.ca/products/tetra-lifeguard"
+      },
+      {
+        "title": "Target: Tetra Lifeguard 32 count",
+        "url": "https://www.target.com/p/tetra-disease-causing-organisms-lifeguard-treats-in-aquariums-32ct/-/A-93037177"
+      },
+      {
+        "title": "Merck Veterinary Manual: Management of aquarium fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish"
+      },
+      {
+        "title": "Citta Pet: Tetra Lifeguard label",
+        "url": "https://cittapet.com/product/tetra-lifeguard-12-tablets-7-2-gr/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "hikari-prazipro",
+    "brand": "Hikari",
+    "model": "PraziPro",
+    "aliases": [
+      "prazi pro",
+      "prazipro",
+      "praziquantel liquid",
+      "hikari dewormer",
+      "prazi"
+    ],
+    "kind": "medicine",
+    "summary": "Liquid praziquantel, the first choice against flukes on the skin and gills and against tapeworms.",
+    "pack": "30 mL, 118 mL or 473 mL bottle",
+    "active": [
+      "praziquantel"
+    ],
+    "treats": [
+      "skin-and-gill-flukes",
+      "tapeworms"
+    ],
+    "notFor": [
+      "camallanus-worms",
+      "capillaria-worms",
+      "ich",
+      "hexamita-spironucleus"
+    ],
+    "risks": [
+      "scaleless-fish"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Fish that flick, clamp their fins or breathe hard with flukes as the likely cause, or that pass flat white tapeworm segments. Follow the label, and expect to repeat it because fluke eggs survive.",
+    "watchOut": "Corydoras, their armoured relatives and walking catfish may react badly: the FDA leaves both groups out of its listing of another praziquantel product. Do not mix it with other medicines or a sulphur-based water conditioner, which can lower oxygen, keep the air running, and do not expect it to work on round worms or white spot.",
+    "priceUsd": [
+      4.49,
+      50.79
+    ],
+    "sources": [
+      {
+        "title": "Hikari: PraziPro",
+        "url": "https://www.hikariusa.com/water_quality_folder/prazipro.html"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "UF/IFAS EDIS FA033: Monogenean parasites of fish",
+        "url": "https://edis.ifas.ufl.edu/publication/FA033"
+      },
+      {
+        "title": "FDA: newly indexed praziquantel for ornamental finfish",
+        "url": "https://www.fda.gov/animal-veterinary/cvm-updates/fda-announces-newly-indexed-drug-treat-parasites-ornamental-finfish"
+      },
+      {
+        "title": "FDA Freedom of Information summary: praziquantel powder for immersion",
+        "url": "https://www.fda.gov/media/191616/download"
+      },
+      {
+        "title": "SaltwaterAquarium.com: PraziPro 4 oz",
+        "url": "https://www.saltwateraquarium.com/prazipro-4-oz-treats-480-gallons-hikari/"
+      },
+      {
+        "title": "Blue Fish Aquarium: PraziPro",
+        "url": "https://bluefishaquarium.com/products/hikari-prazipro"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-general-cure",
+    "brand": "API",
+    "model": "General Cure powder",
+    "aliases": [
+      "general cure",
+      "api generalcure",
+      "general cure packets",
+      "metro and prazi"
+    ],
+    "kind": "medicine",
+    "summary": "Powder packets with two medicines: metronidazole for gut protozoa and praziquantel for flukes and tapeworms.",
+    "pack": "10 packets",
+    "active": [
+      "metronidazole",
+      "praziquantel"
+    ],
+    "treats": [
+      "hexamita-spironucleus",
+      "hole-in-the-head",
+      "skin-and-gill-flukes",
+      "tapeworms"
+    ],
+    "notFor": [
+      "camallanus-worms",
+      "capillaria-worms",
+      "velvet",
+      "fish-lice",
+      "ich",
+      "cryptobia-in-cichlids"
+    ],
+    "risks": [
+      "scaleless-fish"
+    ],
+    "removeCarbon": true,
+    "goodFor": "A thin fish with stringy white droppings, or flukes, when you cannot tell which of these parasites is at work. Follow the label.",
+    "watchOut": "Corydoras, their armoured relatives and walking catfish may be sensitive to the praziquantel in it. The claims for velvet and fish lice go beyond the evidence, and it does not touch red Camallanus worms. Wear gloves and do not breathe the powder, because metronidazole may cause cancer; it is sold without FDA approval.",
+    "priceUsd": [
+      16.38,
+      23.49
+    ],
+    "sources": [
+      {
+        "title": "API: General Cure",
+        "url": "https://www.apifishcare.com/products/api-general-cure-powder-packets"
+      },
+      {
+        "title": "DailyMed label: API General Cure",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22e84714-366b-4a90-89e2-eae934716af4"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "FDA Freedom of Information summary: praziquantel powder for immersion",
+        "url": "https://www.fda.gov/media/191616/download"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "PetSmart: API General Cure",
+        "url": "https://www.petsmart.com/5112949.html"
+      },
+      {
+        "title": "Top Shelf Aquatics: API General Cure",
+        "url": "https://topshelfaquatics.com/products/api-general-cure-medication-10ct-powder-packets"
+      },
+      {
+        "title": "API: General Cure safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--wBhXooOX--/5d8f6f1f7c535b5cd1057fd49308b0beba1f8ccc.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fritz-paracleanse",
+    "brand": "Fritz",
+    "model": "ParaCleanse",
+    "aliases": [
+      "para cleanse",
+      "paracleanse",
+      "fritz parasite treatment",
+      "fritz general cure"
+    ],
+    "kind": "medicine",
+    "summary": "Powder packets with metronidazole and praziquantel, the same pair as API General Cure.",
+    "pack": "10 or 20 packets",
+    "active": [
+      "metronidazole",
+      "praziquantel"
+    ],
+    "treats": [
+      "hexamita-spironucleus",
+      "hole-in-the-head",
+      "skin-and-gill-flukes",
+      "tapeworms"
+    ],
+    "notFor": [
+      "camallanus-worms",
+      "capillaria-worms",
+      "velvet",
+      "fish-lice",
+      "ich",
+      "cryptobia-in-cichlids"
+    ],
+    "risks": [
+      "scaleless-fish",
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Flukes, tapeworms or wasting with stringy white droppings in a planted tank. The maker lists it as suitable with plants, shrimp and snails; follow the label.",
+    "watchOut": "Corydoras, their armoured relatives and walking catfish may be sensitive to the praziquantel in it. It may slow the filter bacteria, so test ammonia and nitrite, and its claims for velvet and fish lice go beyond the evidence. Wear gloves and do not breathe the powder, because metronidazole may cause cancer; it is sold without FDA approval.",
+    "priceUsd": [
+      13.99,
+      23.19
+    ],
+    "sources": [
+      {
+        "title": "Fritz Aquatics: ParaCleanse",
+        "url": "https://fritzaquatics.com/products/paracleanse/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "FDA Freedom of Information summary: praziquantel powder for immersion",
+        "url": "https://www.fda.gov/media/191616/download"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "Aquarium Co-Op: Fritz ParaCleanse",
+        "url": "https://www.aquariumcoop.com/products/fritz-paracleanse"
+      },
+      {
+        "title": "API: General Cure safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--wBhXooOX--/5d8f6f1f7c535b5cd1057fd49308b0beba1f8ccc.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fritz-expel-p",
+    "brand": "Fritz",
+    "model": "Expel-P",
+    "aliases": [
+      "expel p",
+      "expelp",
+      "levamisole",
+      "fritz dewormer",
+      "camallanus medicine"
+    ],
+    "kind": "medicine",
+    "summary": "Levamisole powder for round worms in the gut, including the red Camallanus worms that hang from the vent.",
+    "pack": "10 or 20 packets",
+    "active": [
+      "levamisole hydrochloride"
+    ],
+    "treats": [
+      "camallanus-worms",
+      "capillaria-worms"
+    ],
+    "notFor": [
+      "tapeworms",
+      "skin-and-gill-flukes",
+      "hexamita-spironucleus",
+      "ich"
+    ],
+    "risks": [
+      "snails",
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Red threads at the vent or a fish that eats and stays thin from round worms. Treat every fish in the tank, keep the lights off because light breaks it down, and follow the label.",
+    "watchOut": "Some snails may be affected for a while, so move them if you can, and test ammonia and nitrite in case the filter slows. Siphon out the worms the fish pass, keep the powder away from children, and do not buy it for flat worms, flukes or white spot.",
+    "priceUsd": [
+      12.79,
+      23.19
+    ],
+    "sources": [
+      {
+        "title": "Fritz Aquatics: Expel-P",
+        "url": "https://fritzaquatics.com/products/expel-p/"
+      },
+      {
+        "title": "UF/IFAS EDIS FA091: Nematode (roundworm) infections in fish",
+        "url": "https://edis.ifas.ufl.edu/publication/FA091"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "Chewy: Fritz Expel-P 10 count",
+        "url": "https://www.chewy.com/fritz-expel-p-aquarium-water/dp/353759"
+      },
+      {
+        "title": "Aquarium Co-Op: Fritz Expel-P",
+        "url": "https://www.aquariumcoop.com/products/fritz-expel-p"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "safe-guard-canine-dewormer",
+    "brand": "Safe-Guard",
+    "model": "Canine Dewormer granules (fenbendazole)",
+    "aliases": [
+      "fenbendazole",
+      "panacur",
+      "panacur c",
+      "safeguard dog wormer",
+      "fish bendazole",
+      "dog dewormer for fish",
+      "planaria killer"
+    ],
+    "kind": "medicine",
+    "summary": "A dog wormer that keepers mix into fish food for round worms. Its label says nothing about fish, so a fish vet should set how it is used.",
+    "pack": "3 packets, 1 g, 2 g or 4 g each",
+    "active": [
+      "fenbendazole"
+    ],
+    "treats": [
+      "camallanus-worms",
+      "capillaria-worms"
+    ],
+    "notFor": [
+      "ich",
+      "hexamita-spironucleus",
+      "skin-and-gill-flukes"
+    ],
+    "risks": [
+      "snails",
+      "scaleless-fish"
+    ],
+    "goodFor": "Camallanus or Capillaria worms in fish that still eat, with a vet's advice, because it dissolves poorly and works best in food. Shrimp keepers also use it against planaria and hydra, on hobby experience and not on trials.",
+    "watchOut": "Never add it to water that holds fish or give it by stomach tube, because many fish have died that way. Even in food it has been linked to harm in Corydoras, pencilfish and several other fish, and keepers report dead snails, some lost shrimp and traces that linger in the substrate.",
+    "priceUsd": [
+      6.99,
+      13.45
+    ],
+    "sources": [
+      {
+        "title": "That Pet Place: Safe-Guard Canine Dewormer",
+        "url": "https://www.thatpetplace.com/safe-guard-canine-dewormer-granules-1g"
+      },
+      {
+        "title": "Farm and Home Supply: Safe-Guard Canine Dewormer",
+        "url": "https://www.farmandhomesupply.com/safe-guard-canine-wormer-1gm.html"
+      },
+      {
+        "title": "UF/IFAS EDIS FA091: Nematode (roundworm) infections in fish",
+        "url": "https://edis.ifas.ufl.edu/publication/FA091"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "National Aquarium review of fenbendazole adverse events in fish (VIN abstract)",
+        "url": "https://www.vin.com/doc/?id=5378043"
+      },
+      {
+        "title": "Aquifarm: fenbendazole for aquariums",
+        "url": "https://aquifarm.com/fenbendazole-for-aquarium"
+      },
+      {
+        "title": "The Shrimp Farm: Fish Bendazole",
+        "url": "https://www.theshrimpfarm.com/fish-bendazole-shrimp-safe.html"
+      },
+      {
+        "title": "Merck Veterinary Manual: Management of aquarium fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "seachem-metroplex",
+    "brand": "Seachem",
+    "model": "MetroPlex",
+    "aliases": [
+      "metro plex",
+      "metronidazole",
+      "seachem metronidazole",
+      "metroplex powder",
+      "metro"
+    ],
+    "kind": "medicine",
+    "summary": "Metronidazole powder for Hexamita and Spironucleus, the gut parasites behind many cases of wasting. It can go in the water or in food.",
+    "pack": "5 g or 100 g",
+    "active": [
+      "metronidazole"
+    ],
+    "treats": [
+      "hexamita-spironucleus",
+      "hole-in-the-head"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "cryptobia-in-cichlids",
+      "camallanus-worms",
+      "tapeworms"
+    ],
+    "risks": [
+      "shrimp",
+      "snails"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Cichlids and other fish with stringy white droppings, weight loss or pits in the head. Food works better than water while the fish still eats; follow the label.",
+    "watchOut": "Before you treat the water, move shrimp and snails out, keep it away from plants and take extra care with scaleless fish; the maker prefers medicated food in such tanks. Wear gloves and do not breathe the powder, because metronidazole may cause cancer. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      7.78,
+      84.96
+    ],
+    "sources": [
+      {
+        "title": "Seachem: MetroPlex",
+        "url": "https://www.seachem.com/metroplex.php"
+      },
+      {
+        "title": "DailyMed label: MetroPlex",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6f8a853f-1a52-4528-8f85-201257f05916"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "SaltwaterAquarium.com: MetroPlex 5 g",
+        "url": "https://www.saltwateraquarium.com/seachem-laboratories-metroplex-5-grams-seachem/"
+      },
+      {
+        "title": "Dynamic Tank: Seachem MetroPlex",
+        "url": "https://shopdynamictank.com/products/seachem-metroplex-bacterial-protozoan-fish-treatment"
+      },
+      {
+        "title": "API: General Cure safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--wBhXooOX--/5d8f6f1f7c535b5cd1057fd49308b0beba1f8ccc.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-kanaplex",
+    "brand": "Seachem",
+    "model": "KanaPlex",
+    "aliases": [
+      "kana plex",
+      "kanamycin",
+      "seachem kanamycin",
+      "kanaplex powder"
+    ],
+    "kind": "medicine",
+    "summary": "An antibiotic powder with kanamycin, aimed at the kind of bacteria behind most fish infections. It goes in the water or in food.",
+    "pack": "5 g or 100 g",
+    "active": [
+      "kanamycin sulfate"
+    ],
+    "treats": [
+      "fin-rot",
+      "columnaris"
+    ],
+    "notFor": [
+      "cotton-wool-fungus",
+      "ich",
+      "velvet"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Fin rot or mouth and skin sores that keep getting worse after the water has been put right. Use a separate treatment tank and follow the label.",
+    "watchOut": "Before you treat the water, move shrimp and snails out, keep it away from plants, take extra care with scaleless fish, and test ammonia in case the filter slows. The maker promotes it for dropsy and fungus, but university advice is that it works in water mainly on outside infections, and it does not kill true fungus. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      7.98,
+      99.13
+    ],
+    "sources": [
+      {
+        "title": "Seachem: KanaPlex",
+        "url": "https://www.seachem.com/kanaplex.php"
+      },
+      {
+        "title": "DailyMed label: KanaPlex",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fdce22b3-4b51-4bac-8a89-db5f8b6ae252"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "Merck Veterinary Manual: Bacterial diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/bacterial-diseases-of-fish"
+      },
+      {
+        "title": "FDA: nine makers and sellers warned over unapproved antimicrobials for animals, December 2023",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-nine-manufacturers-distributors-unapproved-antimicrobials-animals"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "SaltwaterAquarium.com: KanaPlex 5 g",
+        "url": "https://www.saltwateraquarium.com/kanaplex-5gm-seachem/"
+      },
+      {
+        "title": "Seachem: where KanaPlex can be used",
+        "url": "https://seachem.zendesk.com/hc/en-us/articles/360015685514-FAQ-Can-I-use-Seachem-KanaPlex-in-a-tank-where-I-m-keeping"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-focus",
+    "brand": "Seachem",
+    "model": "Focus",
+    "aliases": [
+      "seachem focus binder",
+      "medicated food binder",
+      "focus powder"
+    ],
+    "kind": "medicine",
+    "summary": "A powder that binds another medicine to food, so the fish eats it and little reaches the water. It holds a trace of the antibiotic nitrofurantoin.",
+    "pack": "5 g or 100 g",
+    "active": [
+      "nitrofurantoin, polymer bound"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "cotton-wool-fungus",
+      "dropsy"
+    ],
+    "goodFor": "Giving MetroPlex, KanaPlex or a similar powder in food to a fish that still eats. This spares shrimp, snails, plants and the filter from a dose in the water.",
+    "watchOut": "It is a helper and not a cure, so do not buy it alone for a sick fish. Shrimp and snails may eat medicated scraps, so feed small amounts, take leftovers out and follow the label. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      7.98,
+      115.99
+    ],
+    "sources": [
+      {
+        "title": "Seachem: Focus",
+        "url": "https://www.seachem.com/focus.php"
+      },
+      {
+        "title": "DailyMed label: Focus",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c0156eb-5004-4a8d-92a0-a77b4307f0b5"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Focus 5 g",
+        "url": "https://www.saltwateraquarium.com/focus-antibacterial-treatment-5gm-seachem/"
+      },
+      {
+        "title": "Custom Aquatic: Seachem Focus 100 g",
+        "url": "https://www.customaquatic.com/estore/control/product/~product=MD-SC645"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "seachem-sulfaplex",
+    "brand": "Seachem",
+    "model": "SulfaPlex",
+    "aliases": [
+      "sulfa plex",
+      "sulfathiazole",
+      "seachem sulfa",
+      "triple sulfa alternative"
+    ],
+    "kind": "medicine",
+    "summary": "A sulfa antibiotic powder for bacterial sores on the fins and skin.",
+    "pack": "10 g or 100 g",
+    "active": [
+      "sulfathiazole"
+    ],
+    "treats": [
+      "fin-rot"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "dropsy",
+      "cotton-wool-fungus"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Mild fin rot or skin sores in a separate treatment tank, when clean water alone has not stopped them. Follow the label.",
+    "watchOut": "Before you treat the water, move shrimp and snails out, keep it away from plants, and take extra care with scaleless fish. Many fish bacteria now resist common sulfa drugs, so it may do less than the label suggests. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      7.98,
+      43.74
+    ],
+    "sources": [
+      {
+        "title": "Seachem: SulfaPlex",
+        "url": "https://www.seachem.com/sulfaplex.php"
+      },
+      {
+        "title": "DailyMed label: SulfaPlex",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=638cfdf4-99cc-4c33-9144-ebadf96a9512"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "SaltwaterAquarium.com: SulfaPlex 10 g",
+        "url": "https://www.saltwateraquarium.com/sulfaplex-10g-seachem/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "seachem-neoplex",
+    "brand": "Seachem",
+    "model": "NeoPlex",
+    "aliases": [
+      "neo plex",
+      "neomycin",
+      "seachem neomycin",
+      "neoplex powder"
+    ],
+    "kind": "medicine",
+    "summary": "An antibiotic powder with neomycin for bacterial infections on the outside of the fish.",
+    "pack": "10 g",
+    "active": [
+      "neomycin sulfate"
+    ],
+    "treats": [
+      "fin-rot",
+      "columnaris"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "cotton-wool-fungus",
+      "dropsy"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Fin rot and skin or mouth sores in a separate treatment tank. Follow the label.",
+    "watchOut": "Before you treat the water, move shrimp and snails out, keep it away from plants, and take extra care with scaleless fish. In water it works mainly on outside infections; the maker suggests it in food for infections of the gut. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      7.98,
+      53.99
+    ],
+    "sources": [
+      {
+        "title": "Seachem: NeoPlex",
+        "url": "https://www.seachem.com/neoplex.php"
+      },
+      {
+        "title": "DailyMed label: NeoPlex",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02e8a701-7a7f-4a4e-80ba-7ba7e8c1ffe2"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "SaltwaterAquarium.com: NeoPlex 10 g",
+        "url": "https://www.saltwateraquarium.com/neoplex-10g-seachem/"
+      },
+      {
+        "title": "Custom Aquatic: Seachem NeoPlex 100 g",
+        "url": "https://www.customaquatic.com/estore/control/product/~product=MD-SC685"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "seachem-polyguard",
+    "brand": "Seachem",
+    "model": "PolyGuard",
+    "aliases": [
+      "poly guard",
+      "seachem poly guard",
+      "polyguard powder",
+      "broad spectrum fish medicine"
+    ],
+    "kind": "medicine",
+    "summary": "A powder that mixes two dyes or antiparasitics with three antibacterials, sold for cases where the cause is unclear.",
+    "pack": "10 g or 100 g",
+    "active": [
+      "sulfathiazole",
+      "malachite green",
+      "nitrofurantoin",
+      "nitrofurazone",
+      "quinacrine"
+    ],
+    "treats": [
+      "ich",
+      "cotton-wool-fungus",
+      "fin-rot"
+    ],
+    "notFor": [
+      "tapeworms",
+      "camallanus-worms",
+      "dropsy"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "A sick fish in a separate tank with both spots or fluff and damaged fins, when one medicine will not cover it. Follow the label.",
+    "watchOut": "Move shrimp and snails out first, keep it away from plants, and take extra care with scaleless fish. Wear gloves, because nitrofurazone causes cancer in animals, and find the cause first if you can, because vets advise against medicating without a diagnosis. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      7.98,
+      43.98
+    ],
+    "sources": [
+      {
+        "title": "Seachem: PolyGuard",
+        "url": "https://www.seachem.com/polyguard.php"
+      },
+      {
+        "title": "DailyMed label: PolyGuard",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75b688ff-0298-4da7-be69-7f19155eac69"
+      },
+      {
+        "title": "Merck Veterinary Manual: Management of aquarium fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "DailyMed label with the nitrofurazone warning: API Furan-2",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1339c47-224d-4607-a4d6-22ea95a1a6bd"
+      },
+      {
+        "title": "SaltwaterAquarium.com: PolyGuard 10 g",
+        "url": "https://www.saltwateraquarium.com/polyguard-10g-seachem/"
+      },
+      {
+        "title": "Blue Fish Aquarium: PolyGuard 10 g",
+        "url": "https://bluefishaquarium.com/products/seachem-polyguard-10gm"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fritz-mardel-maracyn",
+    "brand": "Fritz",
+    "model": "Mardel Maracyn",
+    "aliases": [
+      "maracyn",
+      "maracin",
+      "maracyn 1",
+      "erythromycin",
+      "mardel erythromycin",
+      "blue green algae medicine"
+    ],
+    "kind": "medicine",
+    "summary": "Erythromycin packets. This antibiotic acts mainly on gram-positive bacteria, which cause only a small share of fish disease.",
+    "pack": "10 or 20 packets",
+    "active": [
+      "erythromycin"
+    ],
+    "treats": [
+      "cyanobacteria"
+    ],
+    "notFor": [
+      "ich",
+      "cotton-wool-fungus",
+      "columnaris",
+      "hemorrhagic-septicemia"
+    ],
+    "risks": [
+      "filter-bacteria",
+      "plants"
+    ],
+    "removeCarbon": true,
+    "goodFor": "A last resort against blue-green algae, following the label. For a confirmed Streptococcus infection ask a fish vet, because erythromycin works in food or by injection and only poorly in the water.",
+    "watchOut": "It may slow the filter bacteria, which puts every fish, shrimp and snail at risk from ammonia, so test daily; some plants turn yellow for a while. The box claims fin rot and columnaris, but most bacteria behind them are the gram-negative kind. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      15.99,
+      22.39
+    ],
+    "sources": [
+      {
+        "title": "Fritz Aquatics: Maracyn",
+        "url": "https://fritzaquatics.com/products/maracyn/"
+      },
+      {
+        "title": "DailyMed label: Maracyn",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e05fc13b-1317-48f7-82c6-c318b660cf52"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "Merck Veterinary Manual: Bacterial diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/bacterial-diseases-of-fish"
+      },
+      {
+        "title": "FDA: nine makers and sellers warned over unapproved antimicrobials for animals, December 2023",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-nine-manufacturers-distributors-unapproved-antimicrobials-animals"
+      },
+      {
+        "title": "Aquarium Co-Op: Blue-green algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/blue-green-algae"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Mardel Maracyn 10 count",
+        "url": "https://www.saltwateraquarium.com/mardel-maracyn-10-count-fritz-aquatics/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fritz-mardel-maracyn-two",
+    "brand": "Fritz",
+    "model": "Mardel Maracyn Two",
+    "aliases": [
+      "maracyn 2",
+      "maracyn two",
+      "maracyn ii",
+      "minocycline",
+      "maracin 2"
+    ],
+    "kind": "medicine",
+    "summary": "Minocycline packets. This antibiotic acts mainly on gram-negative bacteria, the kind behind most fin rot and skin sores.",
+    "pack": "10 or 20 packets",
+    "active": [
+      "minocycline"
+    ],
+    "treats": [
+      "fin-rot"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "cotton-wool-fungus",
+      "fish-tuberculosis"
+    ],
+    "risks": [
+      "filter-bacteria",
+      "plants"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Fin rot or skin sores that spread even in clean water, in a separate treatment tank. Follow the label.",
+    "watchOut": "Hard water ties up this family of antibiotics and resistance is common, so it may fail, and in water it does little for infections inside the body, which are often behind dropsy. It may slow the filter and raise ammonia for fish, shrimp and snails, and some plants yellow. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      15.99,
+      22.39
+    ],
+    "sources": [
+      {
+        "title": "Fritz Aquatics: Maracyn Two",
+        "url": "https://fritzaquatics.com/products/maracyn-two/"
+      },
+      {
+        "title": "DailyMed label: Maracyn Two",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83cb77b3-d479-418d-9d7f-f6f060e9f225"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "Merck Veterinary Manual: Bacterial diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/bacterial-diseases-of-fish"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Mardel Maracyn Two 10 count",
+        "url": "https://www.saltwateraquarium.com/mardel-maracyn-two-10-count-fritz-aquatics/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fritz-mardel-maracyn-oxy",
+    "brand": "Fritz",
+    "model": "Mardel Maracyn Oxy",
+    "aliases": [
+      "maracyn oxy",
+      "maracyn oxi",
+      "maroxy",
+      "mardel maroxy",
+      "sodium chlorite fish"
+    ],
+    "kind": "medicine",
+    "summary": "A liquid of stabilised sodium chlorite, an oxidiser and not an antibiotic. It is made for true fungus on fish and eggs.",
+    "pack": "118 mL or 473 mL bottle",
+    "active": [
+      "sodium chlorite"
+    ],
+    "treats": [
+      "cotton-wool-fungus"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "dropsy"
+    ],
+    "risks": [
+      "filter-bacteria",
+      "plants"
+    ],
+    "removeCarbon": false,
+    "goodFor": "White cotton-like tufts on a wound or on eggs, when you would like to avoid dyes; the maker lists it as suitable with invertebrates and scaleless fish. Follow the label, and leave the carbon in if you wish.",
+    "watchOut": "Never let the liquid touch vinegar or another acid, because that gives off a poisonous gas, and keep it off skin and eyes. It may slow the filter bacteria, so test ammonia; water conditioners cancel it, some plants turn yellow, and white fluff on the mouth is often columnaris, a bacterium.",
+    "priceUsd": [
+      10.39,
+      23.99
+    ],
+    "sources": [
+      {
+        "title": "Fritz Aquatics: Maracyn Oxy",
+        "url": "https://fritzaquatics.com/products/maracyn-oxy/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "Chewy: Maracyn Oxy 4 oz",
+        "url": "https://www.chewy.com/fritz-mardel-maracyn-oxy-fish/dp/1362726"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Mardel Maracyn Oxy 4 oz",
+        "url": "https://www.saltwateraquarium.com/mardel-maracyn-oxy-4-oz-fritz-aquatics/"
+      },
+      {
+        "title": "CAMEO Chemicals: sodium chlorite",
+        "url": "https://cameochemicals.noaa.gov/chemical/1479"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-em-erythromycin",
+    "brand": "API",
+    "model": "E.M. Erythromycin powder",
+    "aliases": [
+      "em erythromycin",
+      "api erythromycin",
+      "erythromycin packets",
+      "e.m. erythromycin"
+    ],
+    "kind": "medicine",
+    "summary": "Erythromycin packets, the same antibiotic as Maracyn. It acts mainly on gram-positive bacteria, which cause only a small share of fish disease.",
+    "pack": "10 packets",
+    "active": [
+      "erythromycin"
+    ],
+    "treats": [
+      "streptococcus",
+      "cyanobacteria"
+    ],
+    "notFor": [
+      "ich",
+      "cotton-wool-fungus",
+      "columnaris",
+      "hemorrhagic-septicemia"
+    ],
+    "risks": [
+      "filter-bacteria",
+      "plants"
+    ],
+    "removeCarbon": true,
+    "goodFor": "A last resort against blue-green algae, following the label. For a confirmed Streptococcus infection ask a fish vet, because erythromycin works in food or by injection and only poorly in the water.",
+    "watchOut": "It may slow the filter bacteria, so ammonia can rise and harm fish, shrimp and snails, and some plants turn yellow for a while. Most bacteria behind fin rot and columnaris are the gram-negative kind, which it does not reach well. Do not breathe the powder; it is sold without FDA approval, and approved animal medicines with erythromycin need a prescription.",
+    "priceUsd": [
+      17.39,
+      17.39
+    ],
+    "sources": [
+      {
+        "title": "DailyMed label: API Erythromycin packets",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=22726a17-d459-4550-ad34-81beeea28bfc"
+      },
+      {
+        "title": "DailyMed label: API Erythromycin bulk",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7e38fbca-bf65-4194-8190-160520431bcd"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "Merck Veterinary Manual: Bacterial diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/bacterial-diseases-of-fish"
+      },
+      {
+        "title": "FDA: nine makers and sellers warned over unapproved antimicrobials for animals, December 2023",
+        "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-nine-manufacturers-distributors-unapproved-antimicrobials-animals"
+      },
+      {
+        "title": "Aquarium Co-Op: Blue-green algae",
+        "url": "https://www.aquariumcoop.com/blogs/aquarium/blue-green-algae"
+      },
+      {
+        "title": "Top Shelf Aquatics: API EM Erythromycin",
+        "url": "https://topshelfaquatics.com/products/api-em-erythromycin-medication-10ct-powder-packets"
+      },
+      {
+        "title": "API: E.M. Erythromycin",
+        "url": "https://www.apifishcare.com/products/api-em-erythromycin-powder-packets"
+      },
+      {
+        "title": "API: E.M. Erythromycin safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--agOJKYWI--/59f8ddfdfb8f21d146005e8c49066653140af707.pdf"
+      },
+      {
+        "title": "Fritz Aquatics: Maracyn",
+        "url": "https://fritzaquatics.com/products/maracyn/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-fin-and-body-cure",
+    "brand": "API",
+    "model": "Fin & Body Cure powder",
+    "aliases": [
+      "fin and body cure",
+      "api fin body cure",
+      "doxycycline",
+      "fin rot medicine api"
+    ],
+    "kind": "medicine",
+    "summary": "Doxycycline packets for bacterial fin rot and sores in freshwater fish. They tint the water.",
+    "pack": "10 packets",
+    "active": [
+      "doxycycline hyclate"
+    ],
+    "treats": [
+      "fin-rot"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "cotton-wool-fungus"
+    ],
+    "risks": [
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Fin rot or open sores that keep spreading after you have corrected the water, in a separate treatment tank. Follow the label.",
+    "watchOut": "It can slow the filter, so ammonia may rise and harm fish, shrimp and snails; do not breathe the powder or get it in your eyes. Hard water weakens this family, and it does little in water for infections inside the body, though the box lists them. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.",
+    "priceUsd": [
+      16.39,
+      17.99
+    ],
+    "sources": [
+      {
+        "title": "API: Fin & Body Cure",
+        "url": "https://www.apifishcare.com/products/api-fin-body-cure-powder"
+      },
+      {
+        "title": "DailyMed label: API Fin and Body Cure",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d66bb4ff-4042-40b5-96ce-fd8363e05a84"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "PetSmart: API Fin & Body Cure",
+        "url": "https://www.petsmart.com/fish/fish-shops/api-fin-and-body-cure-powder-5267173.html"
+      },
+      {
+        "title": "Blue Fish Aquarium: API Fin & Body Cure",
+        "url": "https://bluefishaquarium.com/products/api-fin-body-cure-anti-bacterial-treatment"
+      },
+      {
+        "title": "API: Fin & Body Cure safety data sheet",
+        "url": "https://images.salsify.com/image/upload/s--AuJsE8JX--/d8ab0838a711d83b30263f316d23db0b3f4515cb.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-furan-2",
+    "brand": "API",
+    "model": "Furan-2 powder",
+    "aliases": [
+      "furan 2",
+      "furan2",
+      "nitrofurazone",
+      "api furan"
+    ],
+    "kind": "medicine",
+    "summary": "Nitrofurazone packets for bacterial infections on the skin, fins and gills. The water turns yellow-green.",
+    "pack": "10 packets",
+    "active": [
+      "nitrofurazone"
+    ],
+    "treats": [
+      "fin-rot",
+      "columnaris"
+    ],
+    "notFor": [
+      "ich",
+      "velvet",
+      "dropsy",
+      "cotton-wool-fungus"
+    ],
+    "risks": [
+      "filter-bacteria"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Shallow sores, fin rot and pale patches from columnaris in a separate, dimly lit treatment tank, since light breaks it down. Follow the label.",
+    "watchOut": "It may slow the filter bacteria, so ammonia can rise and harm fish, shrimp and snails. Nitrofurazone causes tumours in lab animals and can set off allergies, so wear gloves, keep it out of your eyes and wash your hands. It is sold without FDA approval, and stock is scarce.",
+    "priceUsd": [
+      10.99,
+      10.99
+    ],
+    "sources": [
+      {
+        "title": "DailyMed label: API Furan-2 packets",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f1339c47-224d-4607-a4d6-22ea95a1a6bd"
+      },
+      {
+        "title": "UF/IFAS EDIS FA084: Use of antibiotics in ornamental fish aquaculture",
+        "url": "https://edis.ifas.ufl.edu/publication/FA084"
+      },
+      {
+        "title": "FDA warning letter on unapproved fish antibiotics, April 2026",
+        "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/fish-aid-726862-04032026"
+      },
+      {
+        "title": "Bulk Reef Supply: API Furan-2",
+        "url": "https://www.bulkreefsupply.com/api-furan-2-powder.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-melafix",
+    "brand": "API",
+    "model": "Melafix",
+    "aliases": [
+      "mela fix",
+      "melafix",
+      "tea tree fish medicine",
+      "melaleuca",
+      "cajeput oil"
+    ],
+    "kind": "medicine",
+    "summary": "A liquid with a small amount of cajeput (Melaleuca) extract, sold to help torn fins and wounds heal. It smells strongly and foams.",
+    "pack": "118 mL, 237 mL or 473 mL bottle",
+    "active": [
+      "Melaleuca cajuputi extract"
+    ],
+    "notFor": [
+      "columnaris",
+      "hemorrhagic-septicemia",
+      "dropsy",
+      "ich"
+    ],
+    "risks": [
+      "labyrinth-fish"
+    ],
+    "removeCarbon": true,
+    "goodFor": "At most, a torn fin or graze on a fish that is otherwise well, next to clean water, which does most of the healing. Follow the label.",
+    "watchOut": "A 2015 laboratory study found no real effect on the fish bacteria it tested, so do not lose days on it when a fish has a spreading infection. Keepers report trouble in bettas and gouramis, which breathe at the surface; the maker disagrees and no trial settles it.",
+    "priceUsd": [
+      7.78,
+      19.99
+    ],
+    "sources": [
+      {
+        "title": "API: Melafix",
+        "url": "https://www.apifishcare.com/products/api-melafix-freshwater-fish-bacterial-infection-remedy"
+      },
+      {
+        "title": "DailyMed label: API Melafix",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79dbc5ed-7deb-4f79-97b8-a4fcd8775cf4"
+      },
+      {
+        "title": "Shivappa and others 2015: Laboratory evaluation of Melafix",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1557506315000269"
+      },
+      {
+        "title": "Schelkle and others 2015: Melafix and Pimafix against gill and skin flukes in guppies",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26203884/"
+      },
+      {
+        "title": "Wikipedia: Melafix",
+        "url": "https://en.wikipedia.org/wiki/Melafix"
+      },
+      {
+        "title": "Chewy: API Melafix 4 oz",
+        "url": "https://www.chewy.com/api-melafix-freshwater-fish-infection/dp/122087"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-pimafix",
+    "brand": "API",
+    "model": "Pimafix",
+    "aliases": [
+      "pima fix",
+      "pimafix",
+      "bay oil fish medicine",
+      "pimenta",
+      "antifungal fish remedy"
+    ],
+    "kind": "medicine",
+    "summary": "A liquid with a small amount of West Indian bay oil, sold as a gentle remedy for fungus.",
+    "pack": "118 mL, 237 mL or 473 mL bottle",
+    "active": [
+      "Pimenta racemosa extract"
+    ],
+    "notFor": [
+      "columnaris",
+      "hemorrhagic-septicemia",
+      "ich"
+    ],
+    "removeCarbon": true,
+    "risks": [
+      "labyrinth-fish"
+    ],
+    "goodFor": "A small tuft of fungus on an otherwise healthy fish, while you find the cause. If it grows, change to a medicine with better evidence and follow the label.",
+    "watchOut": "No independent trial was found that shows it cures fungus; one study in guppies found that it cut flukes when used together with Melafix. Bettas and gouramis deserve care with oily remedies, and white fluff on the mouth is often columnaris, which this will not stop.",
+    "priceUsd": [
+      4.32,
+      16.99
+    ],
+    "sources": [
+      {
+        "title": "API: Pimafix",
+        "url": "https://www.apifishcare.com/products/api-pimafix-antifungal-freshwater-and-saltwater-fish-remedy"
+      },
+      {
+        "title": "DailyMed label: API Pimafix",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62835041-53a8-4d31-b015-e1c2ed50b580"
+      },
+      {
+        "title": "Schelkle and others 2015: Melafix and Pimafix against gill and skin flukes in guppies",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26203884/"
+      },
+      {
+        "title": "Wikipedia: Melafix (risk to labyrinth fish)",
+        "url": "https://en.wikipedia.org/wiki/Melafix"
+      },
+      {
+        "title": "Chewy: API Pimafix 4 oz",
+        "url": "https://www.chewy.com/api-pimafix-freshwater-saltwater-fish/dp/122162"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "api-bettafix",
+    "brand": "API",
+    "model": "Bettafix",
+    "aliases": [
+      "betta fix",
+      "bettafix",
+      "betta medicine"
+    ],
+    "kind": "medicine",
+    "summary": "A weaker version of Melafix in a small bottle for bettas. It holds 0.2% cajeput oil, against 1% of the extract in Melafix.",
+    "pack": "50 mL bottle",
+    "active": [
+      "cajeput oil"
+    ],
+    "notFor": [
+      "popeye",
+      "columnaris",
+      "dropsy",
+      "ich",
+      "velvet"
+    ],
+    "risks": [
+      "labyrinth-fish"
+    ],
+    "goodFor": "At most, a betta with a torn fin that is eating well, in a heated tank with clean water. Follow the label; the maker says it does not harm shrimp, snails or plants.",
+    "watchOut": "Fin rot in a betta is mostly a water problem, and this will not cure an infection that is spreading. Some keepers distrust oil remedies for bettas, which breathe at the surface; the maker calls it safe for them, no independent trial was found, and it is harmful if swallowed, so keep it away from children.",
+    "priceUsd": [
+      4.58,
+      6.49
+    ],
+    "sources": [
+      {
+        "title": "API: Bettafix",
+        "url": "https://www.apifishcare.com/products/api-bettafix"
+      },
+      {
+        "title": "DailyMed label: API Bettafix",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=785da83a-c651-4cea-a0d9-b476423c1221"
+      },
+      {
+        "title": "Shivappa and others 2015: Laboratory evaluation of Melafix",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S1557506315000269"
+      },
+      {
+        "title": "Wikipedia: Melafix",
+        "url": "https://en.wikipedia.org/wiki/Melafix"
+      },
+      {
+        "title": "Chewy: API Bettafix 1.7 oz",
+        "url": "https://www.chewy.com/api-bettafix-antibacterial/dp/121928"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "hikari-betta-revive",
+    "brand": "Hikari",
+    "model": "Betta Revive",
+    "aliases": [
+      "betta revive",
+      "bettarevive",
+      "hikari betta medicine"
+    ],
+    "kind": "medicine",
+    "summary": "A tiny bottle of blue and green dyes for treating one betta in a small bowl. Herbal Betta Revive is a different product without these dyes.",
+    "pack": "2.5 mL bottle",
+    "active": [
+      "methylene blue",
+      "malachite green chloride"
+    ],
+    "treats": [
+      "cotton-wool-fungus"
+    ],
+    "notFor": [
+      "dropsy",
+      "popeye",
+      "swim-bladder-disorder"
+    ],
+    "risks": [
+      "shrimp",
+      "snails",
+      "plants",
+      "filter-bacteria",
+      "stains-silicone"
+    ],
+    "goodFor": "A betta with fungus or a mild skin problem, moved to a separate container; the maker's longer list of uses goes beyond what two dyes can do. Follow the label.",
+    "watchOut": "Keep it out of the main tank, because its dyes put shrimp, snails, plants and filter bacteria at risk and stain for good. Never mix it with permanganate or chlorite products, and check ammonia with a salicylate test, since the other kind reads falsely high.",
+    "priceUsd": [
+      2.29,
+      5.45
+    ],
+    "sources": [
+      {
+        "title": "Hikari: Betta Revive",
+        "url": "https://www.hikariusa.com/water_quality_folder/betta_revive.html"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "PubMed: methylene blue and nitrifying bacteria",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26661751/"
+      },
+      {
+        "title": "DailyMed label with the malachite green warning: API Liquid Super Ick Cure",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=baee5c23-c1d4-4d30-9d7f-55e759b5c2ad"
+      },
+      {
+        "title": "Kordon: Methylene Blue",
+        "url": "https://www.kordon.com/kordon/products/chemical-preventatives-and-treatments-2/methylene-blue"
+      },
+      {
+        "title": "That Pet Place: Betta Revive",
+        "url": "https://www.thatpetplace.com/betta-revive-medication-08oz"
+      },
+      {
+        "title": "Kwik Pets: Betta Revive",
+        "url": "https://www.kwikpets.com/products/hikari-betta-revive-08oz"
+      },
+      {
+        "title": "Hikari: Herbal Betta Revive",
+        "url": "https://hikariusa.com/water_quality_folder/herbal_betta_revive.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "kordon-methylene-blue",
+    "brand": "Kordon",
+    "model": "Methylene Blue",
+    "aliases": [
+      "methylene blue",
+      "meth blue",
+      "methelyne blue",
+      "methylin blue",
+      "egg fungus dye"
+    ],
+    "kind": "medicine",
+    "summary": "A deep blue dye used to keep fungus off eggs and for mild fungus on the skin. It also supports fish with nitrite poisoning.",
+    "pack": "118 mL bottle",
+    "active": [
+      "methylene blue"
+    ],
+    "treats": [
+      "cotton-wool-fungus",
+      "nitrite-poisoning"
+    ],
+    "notFor": [
+      "velvet",
+      "fin-rot",
+      "columnaris",
+      "skin-and-gill-flukes"
+    ],
+    "risks": [
+      "filter-bacteria",
+      "plants",
+      "stains-silicone"
+    ],
+    "removeCarbon": true,
+    "goodFor": "A bare hatching or treatment tank with an air stone and no working biological filter. Follow the label.",
+    "watchOut": "Keep it out of the main tank and away from shrimp and snails: it slows the filter so that ammonia rises, is toxic to small crustaceans, harms plants and stains silicone for good. AmQuel conditioners cancel it, and the maker says it is not for velvet, bacterial infections, flukes or severe fungus.",
+    "priceUsd": [
+      5.84,
+      13.99
+    ],
+    "sources": [
+      {
+        "title": "Kordon: Methylene Blue",
+        "url": "https://www.kordon.com/kordon/products/chemical-preventatives-and-treatments-2/methylene-blue"
+      },
+      {
+        "title": "PubMed: methylene blue and nitrifying bacteria",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26661751/"
+      },
+      {
+        "title": "Chewy: Kordon Methylene Blue 4 oz",
+        "url": "https://www.chewy.com/kordon-methylene-blue-general-disease/dp/169674"
+      },
+      {
+        "title": "That Pet Place: Kordon Methylene Blue 4 oz",
+        "url": "https://www.thatpetplace.com/methylene-blue-4oz"
+      },
+      {
+        "title": "Kordon: AmQuel Plus",
+        "url": "https://kordon.com/kordon/products/water-conditioner/amquel-plus"
+      },
+      {
+        "title": "Toxic effects of methylene blue on Daphnia magna (Toxics, 2023)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10384865/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "api-aquarium-salt",
+    "brand": "API",
+    "model": "Aquarium Salt",
+    "aliases": [
+      "aquarium salt",
+      "fish tank salt",
+      "freshwater salt",
+      "api salt",
+      "salt bath for fish"
+    ],
+    "kind": "medicine",
+    "summary": "Plain sodium chloride for short-term use in fresh water. It eases the strain on sick fish, holds back some skin parasites and blocks nitrite at the gills.",
+    "pack": "454 g, 936 g or 1.8 kg box",
+    "active": [
+      "sodium chloride"
+    ],
+    "treats": [
+      "nitrite-poisoning",
+      "ich",
+      "costia-slime-disease"
+    ],
+    "notFor": [
+      "fish-lice",
+      "cotton-wool-fungus",
+      "dropsy"
+    ],
+    "risks": [
+      "plants"
+    ],
+    "removeCarbon": false,
+    "goodFor": "A nitrite spike, or certain skin parasites in fish that tolerate salt. The usual amount on the box is too weak to cure white spot, so ask a fish vet about that, and do not add it as a routine to every freshwater tank.",
+    "watchOut": "Plants can suffer, and not every fish, shrimp or snail tolerates salt, so check each animal you keep first. Carbon and evaporation do not remove it, only water changes do, so repeat amounts build up.",
+    "priceUsd": [
+      8.78,
+      14.99
+    ],
+    "sources": [
+      {
+        "title": "API: Aquarium Salt",
+        "url": "https://www.apifishcare.com/products/api-aquarium-salt-freshwater-aquarium-salt"
+      },
+      {
+        "title": "DailyMed label: API Aquarium Salt",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b2040ee8-4763-4390-982a-d6c2c5cbdbdc"
+      },
+      {
+        "title": "Merck Veterinary Manual: Management of aquarium fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish"
+      },
+      {
+        "title": "UF/IFAS EDIS FA006: Ichthyophthirius multifiliis (white spot)",
+        "url": "https://edis.ifas.ufl.edu/publication/FA006"
+      },
+      {
+        "title": "That Pet Place: API Aquarium Salt 33 oz",
+        "url": "https://www.thatpetplace.com/aquarium-salt-33oz"
+      },
+      {
+        "title": "Petco: API Aquarium Salt",
+        "url": "https://www.petco.com/product/api-aquarium-salt"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "equate-epsom-salt",
+    "brand": "Equate",
+    "model": "Epsom Salt, unscented",
+    "aliases": [
+      "epsom salt",
+      "epsom salts",
+      "magnesium sulfate",
+      "epson salt",
+      "bloat salt",
+      "dr teals epsom salt"
+    ],
+    "kind": "medicine",
+    "summary": "Plain magnesium sulfate from the pharmacy aisle. Keepers use it for constipation and swelling in fish, and it is not the same thing as aquarium salt.",
+    "pack": "1.8 kg or 3.6 kg bag",
+    "active": [
+      "magnesium sulfate"
+    ],
+    "notFor": [
+      "ich",
+      "nitrite-poisoning",
+      "fin-rot"
+    ],
+    "goodFor": "A bloated or constipated fish that has not improved after a pause in feeding, ideally in a separate container. Ask a fish vet how much to use, since the pack has no directions for fish.",
+    "watchOut": "Tetras and their relatives may not tolerate a bath of it, and any fish that breathes fast, panics or loses its balance has to come out at once. No controlled trial was found, it does not cure the infections behind most dropsy, and it raises general hardness; buy only plain salt without scent, colour or oils.",
+    "priceUsd": [
+      3.78,
+      6.64
+    ],
+    "sources": [
+      {
+        "title": "Walmart: Equate Epsom Salt, unscented",
+        "url": "https://www.walmart.com/ip/912406734"
+      },
+      {
+        "title": "Chewy: Aquarium fish constipation",
+        "url": "https://www.chewy.com/education/fish/general/aquarium-fish-constipation"
+      },
+      {
+        "title": "Gensou: Epsom salt in aquariums",
+        "url": "https://gensou.sg/aquarium-epsom-salt-treatment-guide/"
+      },
+      {
+        "title": "Vetofish: how to deal with a constipated fish",
+        "url": "https://www.vetofish.com/en/frequently-asked-questions/177985-how-to-deal-with-a-constipated-fish/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "microbe-lift-herbtana",
+    "brand": "Microbe-Lift",
+    "model": "Herbtana",
+    "aliases": [
+      "herbtana",
+      "herb tana",
+      "microbelift herbtana",
+      "herbal ich treatment",
+      "natural parasite treatment"
+    ],
+    "kind": "medicine",
+    "summary": "A herbal liquid sold to help fish shed skin parasites. The shop pages do not name the herbs in it.",
+    "pack": "118 mL to 473 mL bottle",
+    "notFor": [
+      "ich",
+      "velvet",
+      "skin-and-gill-flukes",
+      "tapeworms"
+    ],
+    "removeCarbon": true,
+    "goodFor": "Keepers who want to try a herbal product on fish that are only mildly affected, and who will change to a proven medicine quickly. Follow the label.",
+    "watchOut": "Do not rely on it for white spot, velvet or flukes, which can kill fish, and do not combine it with copper, algae killers or other medicines. The maker says it suits all aquatic life, but no ingredient list or independent trial was found, so nobody can check that for shrimp and snails.",
+    "priceUsd": [
+      19.09,
+      24.29
+    ],
+    "sources": [
+      {
+        "title": "That Pet Place: Microbe-Lift Herbtana",
+        "url": "https://www.thatpetplace.com/herbtana-salt-and-freshwater-16-oz"
+      },
+      {
+        "title": "Petco: Microbe-Lift Herbtana",
+        "url": "https://www.petco.com/product/microbe-lift-herbtana-freshwater-treatment"
+      },
+      {
+        "title": "Chewy: Microbe-Lift Herbtana 16 oz",
+        "url": "https://www.chewy.com/microbe-lift-herbtana-salt-freshwater/dp/321137"
+      },
+      {
+        "title": "Merck Veterinary Manual: Parasitic diseases of fish",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/parasitic-diseases-of-fish"
+      },
+      {
+        "title": "Microbe-Lift: Herbtana",
+        "url": "https://microbelift.com/product/herbtana-fresh-and-saltwater/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  }
+]

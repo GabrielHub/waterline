@@ -7,6 +7,7 @@ import { grossLitres, hasBed, waterLitres } from "./geometry";
 import { nitrateTarget, outside, parameterWindow, sharedRange, WATER_SLACK } from "./limits";
 import type { RangeKey } from "./limits";
 import { countName, listNames, lowerName, pluralName } from "./names";
+import { materialOfPiece } from "./pieces";
 import { animalsInside, poorReading, toxinSeverity, toxinState } from "./readings";
 import type { ToxinState } from "./readings";
 import { headroom, stocking, stockRows, tankFit } from "./stocking";
@@ -41,6 +42,8 @@ interface Context {
   /** Rock and wood in the scene that the knowledge base knows. */
   hardscape: Material[];
   hasWood: boolean;
+  /** Animals that are in the water already, so that nobody can choose others in their place. */
+  living: ReadonlySet<string>;
   /** Pairs already explained by a stronger rule. Later rules skip them so nobody reads the same thing twice. */
   explained: Set<string>;
 }
@@ -312,6 +315,7 @@ const TO_WATCH: ReadonlySet<string> = new Set([
   "nipping-slow",
   "territory",
   "hybrids",
+  "outfed",
   "snail-risk",
   "flow-mix",
   "flow-strong",
@@ -466,6 +470,7 @@ function overlapIssue(
         .join(" "),
       keep: agreed ? range(keepers) : null,
       evenSplit: split.odd.length === split.rest.length && keepers.length === split.rest.length,
+      living: liveHere(c, [...split.odd, ...split.rest]),
     }),
   );
 }
@@ -671,7 +676,7 @@ const tankSize: Rule = (c) => {
   const tight = speciesOf(c.rows)
     .map((species) => ({ species, fit: tankFit(c.design, species) }))
     .sort((a, b) => a.fit.ratio - b.fit.ratio);
-  return (["stop", "note"] as const).flatMap((severity) => {
+  return (["stop", "warn", "note"] as const).flatMap((severity) => {
     const species = tight.filter(({ fit }) => fit.shortfall === severity).map((t) => t.species);
     if (!species.length) return [];
     return [
@@ -694,7 +699,9 @@ const tankSize: Rule = (c) => {
             .join(" "),
           have: fmtVolume(grossLitres(c.design.tank), c.prefs),
           haveLength: fmtLength(c.design.tank.lengthCm, c.prefs),
-          nearly: severity === "note",
+          short: severity,
+          several: species.length > 1,
+          living: liveHere(c, species),
         }),
       ),
     ];
@@ -722,6 +729,8 @@ const bioload: Rule = (c) => {
         percent: text,
         biggest: all(biggest),
         severe: percent > 175,
+        // A bad test has an issue of its own, which says how much water to change and when that is not safe.
+        living: !liveHere(c, biggest) ? null : c.toxins.response ? "tested" : "here",
       }),
     ),
   ];
@@ -795,6 +804,7 @@ const groupSize: Rule = (c) => {
           nippers: rows.some((r) => has(r.species, "fin-nipper")),
           additions: room ? listNames(missing.map((m) => countName(m.species, m.count))) : null,
           noRoom: !fits ? "tank" : rows.length === 1 ? "species" : "groups",
+          living: liveHere(c, speciesOf(rows)),
           unsafe: c.design.status !== "planning" && c.toxins.response !== null,
         }),
       ),
@@ -804,6 +814,9 @@ const groupSize: Rule = (c) => {
 
 /** Two fighting fish injure each other, whichever sex they are and however large the tank is. */
 const isFighter = (s: Species): boolean => s.group === "betta" && has(s, "conspecific-aggression");
+
+/** One male lives with females of his kind, where a second male would fight him. */
+export const keepsHarem = (s: Species): boolean => has(s, "one-male") && !isFighter(s);
 
 const conspecific: Rule = (c) =>
   c.rows
@@ -829,6 +842,19 @@ const conspecific: Rule = (c) =>
       // Two cichlids are often a breeding pair, which is how many of them are meant to be kept.
       const severity: Severity =
         pairs && count === 2 ? "note" : roomy && !isFighter(species) ? eased : base;
+      // Says what the rule about males would say as well, so that one instruction covers both.
+      if (keepsHarem(species))
+        return issue(
+          "one-male",
+          severity,
+          "aggression",
+          [species],
+          copy.oneMale({
+            have: countName(species, count),
+            animals: pluralName(species.name),
+            extra: count - 1,
+          }),
+        );
       return issue(
         "conspecific",
         severity,
@@ -882,7 +908,11 @@ const pairRoom: Rule = (c) =>
 
 const maleRatio: Rule = (c) => {
   const rows = c.rows.filter(
-    ({ species: s, count }) => count > 1 && (has(s, "one-male") || s.group === "livebearer"),
+    ({ species: s, count }) =>
+      count > 1 &&
+      (has(s, "one-male") || s.group === "livebearer") &&
+      // The rule about fish that fight their own kind has said how many to keep.
+      !(s.minGroup === 1 && has(s, "conspecific-aggression")),
   );
   if (!rows.length) return [];
   // Two females for each male livebearer, so a pair has no room for one.
@@ -1386,6 +1416,34 @@ const bullying: Rule = (c) => {
           copy.bullying({ ...names, severe: g.severity === "stop" }),
         );
   });
+};
+
+/** Slow fish that wait for their food, and the kind of fish that never stops moving. */
+const OUTFED_ACTIVITY = 2;
+const RACING_ACTIVITY = 5;
+
+/** A shoal of the fastest fish clears the food before a slow one has started. Goldfish have a rule of their own. */
+export const outfeeds = (quick: Species, slow: Species): boolean =>
+  quick.kind === "fish" &&
+  slow.kind === "fish" &&
+  !isGoldfish(slow) &&
+  has(slow, "slow-eater") &&
+  slow.activity <= OUTFED_ACTIVITY &&
+  quick.activity >= RACING_ACTIVITY &&
+  quick.minGroup >= 5 &&
+  shareLevel(quick, slow);
+
+const outfed: Rule = (c) => {
+  const found = findPairs(c, (quick, slow) => (outfeeds(quick, slow) ? "note" : null));
+  return mergeFindings(found).map((g) =>
+    issue(
+      "outfed",
+      g.severity,
+      "group",
+      groupSpecies(g),
+      copy.outfed({ quick: all(g.actors), slow: all(g.targets) }),
+    ),
+  );
 };
 
 /* ---------------------------------------------------------------- flow, oxygen and equipment */
@@ -1954,6 +2012,7 @@ const PAIR_RULES: readonly Rule[] = [
   nipping,
   territorial,
   bullying,
+  outfed,
   hybrids,
 ];
 
@@ -1985,25 +2044,44 @@ const TANK_RULES: readonly Rule[] = [
   waterChangingMaterials,
 ];
 
-/** Scene assets are named after their material plus a variant letter, for example "spider-wood-a". */
-function materialFor(asset: string, kb: KbFacts): Material | undefined {
-  const base = asset.replace(/-([a-z]|\d+)$/, "");
-  const direct = kb.materialsById.get(asset) ?? kb.materialsById.get(base);
-  if (direct) return direct;
-  const wanted = base.split("-");
-  for (const m of kb.materialsById.values())
-    if (
-      (m.type === "rock" || m.type === "wood") &&
-      wanted.every((w) => m.id.split("-").includes(w))
-    )
-      return m;
-  return undefined;
-}
+/** Mixes that are settled by choosing others, or by leaving one kind out. Neither helps animals that live here. */
+const CHOOSE_OTHERS: ReadonlySet<string> = new Set([
+  "species-only",
+  "cichlid-mix",
+  "malawi-company",
+  "brackish-mix",
+  "predation",
+  "crayfish",
+  "labyrinth",
+  "mistaken-rival",
+  "slow-goldfish",
+  "ruled-out",
+  "bullying",
+]);
+const liveHere = ({ living }: Context, species: readonly Species[]): boolean =>
+  species.length > 0 && species.every((s) => living.has(s.id));
 
-function contextFor(design: TankDesign, kb: KbFacts, prefs: Preferences): Context {
+/** Advice for the tank as it is: the animals in it can move out, but they cannot be chosen again. */
+const adviseOwner = (c: Context, i: Issue): Issue =>
+  CHOOSE_OTHERS.has(ruleOf(i)) &&
+  i.severity !== "note" &&
+  i.speciesIds.every((id) => c.living.has(id))
+    ? { ...i, fix: copy.separate }
+    : i;
+
+function contextFor(
+  design: TankDesign,
+  kb: KbFacts,
+  prefs: Preferences,
+  now: TankDesign = design,
+): Context {
   const rows = stockRows(design, kb);
-  const assets = uniq(design.scene.items.filter((i) => i.kind === "hardscape").map((i) => i.asset));
-  const hardscape = uniq(assets.flatMap((a) => materialFor(a, kb) ?? []));
+  const assets = uniq(
+    design.scene.items
+      .filter((i) => i.kind === "hardscape" || i.kind === "decor")
+      .map((i) => i.asset),
+  );
+  const hardscape = uniq(assets.flatMap((a) => materialOfPiece(a, kb) ?? []));
   return {
     design,
     kb,
@@ -2016,6 +2094,11 @@ function contextFor(design: TankDesign, kb: KbFacts, prefs: Preferences): Contex
     substrate: hasBed(design) ? findSubstrate(design.substrateId, kb.materialsById) : undefined,
     toxins: toxinState(design),
     hardscape,
+    living: new Set(
+      animalsInside(now) === "yes"
+        ? now.livestock.filter((l) => l.count > 0).map((l) => l.speciesId)
+        : [],
+    ),
     hasWood:
       hardscape.some((m) => m.type === "wood") || assets.some((a) => /wood|root|branch/.test(a)),
     explained: new Set(),
@@ -2029,10 +2112,19 @@ const rank = (issues: Issue[]): Issue[] =>
       TOPIC_ORDER.indexOf(a.topic) - TOPIC_ORDER.indexOf(b.topic),
   );
 
-/** Everything worth saying about the design, most serious first. Unknown animals and plants are ignored. */
-export function checkTank(design: TankDesign, kb: KbFacts, prefs: Preferences = METRIC): Issue[] {
-  const context = contextFor(design, kb, prefs);
-  return rank([...PAIR_RULES, ...TANK_RULES].flatMap((rule) => rule(context)));
+/**
+ * Everything worth saying about the design, most serious first. Unknown animals and plants are ignored. `now` is the
+ * tank before a change that is only considered: its animals may live there already, and the others can still be chosen.
+ */
+export function checkTank(
+  design: TankDesign,
+  kb: KbFacts,
+  prefs: Preferences = METRIC,
+  now: TankDesign = design,
+): Issue[] {
+  const context = contextFor(design, kb, prefs, now);
+  const found = [...PAIR_RULES, ...TANK_RULES].flatMap((rule) => rule(context));
+  return rank(found.map((i) => adviseOwner(context, i)));
 }
 
 /** Animals or plants to try. Counts are added to what is already there. */
@@ -2092,7 +2184,7 @@ export const checkAddition = (
 ): Issue[] =>
   newIssues(
     checkTank(design, kb, prefs),
-    checkTank(withAdditions(design, additions), kb, prefs),
+    checkTank(withAdditions(design, additions), kb, prefs, design),
     additions.some((a) => "speciesId" in a && a.count > 0),
   );
 

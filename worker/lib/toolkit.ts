@@ -83,6 +83,9 @@ function speciesSheet(s: Species, prefs: Preferences) {
     care: s.care,
     sexing: s.sexing,
     breeding: s.breeding,
+    breedingMethod: s.breedingMethod,
+    breedingNote: s.breedingNote,
+    soldAt: s.soldAt,
     confidence: s.confidence,
   };
 }
@@ -102,6 +105,8 @@ function plantSheet(p: Plant, prefs: Preferences) {
     temperature: fmtRange("temp", p.tempC, prefs),
     ph: fmtRange("ph", p.ph, prefs),
     generalHardness: fmtRange("gh", p.gh, prefs),
+    livesUnderWater: p.underwater ?? "yes",
+    growInstead: p.instead,
     feedsFrom: p.feeding,
     needsRichSubstrate: p.richSubstrate,
     survivesPlantEaters: p.toughAgainstFish,
@@ -215,7 +220,7 @@ function searchLibrary({ query }: ToolInput<"search_knowledge">, { kb }: Bench):
       firstSteps: problem.firstSteps,
     }));
   const others = kb
-    .search(query, ["species", "plants", "materials", "equipment", "glossary"], 6)
+    .search(query, ["species", "plants", "materials", "equipment", "products", "glossary"], 6)
     .map((hit) => ({
       record: `${hit.kind}/${hit.id}`,
       title: hit.title,
@@ -226,7 +231,9 @@ function searchLibrary({ query }: ToolInput<"search_knowledge">, { kb }: Bench):
             ? `${hit.item.bestFor} ${hit.item.avoidWhen}`
             : hit.kind === "equipment"
               ? hit.item.summary
-              : hit.item.care,
+              : hit.kind === "products"
+                ? `${hit.item.summary} ${hit.item.goodFor} ${hit.item.watchOut}`
+                : hit.item.care,
     }));
   const results = [...articles, ...problems, ...others];
   return finding(
@@ -249,7 +256,7 @@ function readPlant({ id }: ToolInput<"get_plant">, { kb, prefs }: Bench): Findin
 
 function readRecord({ record }: ToolInput<"get_record">, { kb }: Bench): Finding {
   const [kind, id] = record.split("/") as [
-    "materials" | "equipment" | "problems" | "articles" | "glossary",
+    "materials" | "equipment" | "products" | "problems" | "articles" | "glossary",
     string,
   ];
   const item = kb.get(kind, id);

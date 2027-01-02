@@ -2510,17 +2510,17 @@
     "id": "tank-kit-nano",
     "name": "Aquarium kit, about 19 L with light and filter",
     "category": "tank",
-    "summary": "A small tank sold with its own light and filter chamber. Many do not include a heater.",
+    "summary": "A small tank sold with its own light and filter. Many do not include a heater.",
     "bestFor": "One betta or a shrimp colony on a desk or shelf.",
-    "drawbacks": "It uses parts made for that model, so spares cost more. The pump may be too strong for a betta until you turn it down.",
+    "drawbacks": "It uses parts made for that model, so check that you can still buy spares. The pump may be too strong for a betta until you turn it down.",
     "sizing": "Suited to one betta or a group of dwarf shrimp, not a mixed community. Add a 25 W adjustable heater if the room is cooler than the fish need.",
     "forTankL": [
       17,
       22
     ],
     "priceUsd": [
-      110,
-      146
+      35,
+      154
     ],
     "watts": [
       8,
@@ -2539,25 +2539,78 @@
       {
         "title": "Fluval Spec 5 gallon aquarium kit, Bulk Reef Supply",
         "url": "https://www.bulkreefsupply.com/fluval-spec-5-gallon-aquarium-kit-fluval.html"
+      },
+      {
+        "title": "PetSmart: Top Fin Essentials 5 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---5-gallon-fish-tank-104188.html"
+      },
+      {
+        "title": "Marineland: Portrait desktop kit",
+        "url": "https://www.marineland.com/products/aquariums/portrait-desktop-kit"
       }
     ],
     "confidence": "high"
   },
   {
-    "id": "tank-kit-38-76",
-    "name": "Aquarium starter kit, 38 to 76 L",
+    "id": "tank-kit-38",
+    "name": "Aquarium starter kit, 38 L (10 US gallons)",
     "category": "tank",
-    "summary": "A framed tank with hood, basic LED, cartridge filter, preset heater and sample sized supplies.",
-    "bestFor": "First time owners who want matching parts in one box.",
+    "summary": "A framed tank with hood, basic LED, cartridge filter and sample sized supplies. Most boxes also hold a preset heater, but check, because some leave it out.",
+    "bestFor": "A first tank where space is short, for one betta or a group of very small fish.",
     "drawbacks": "The light is too weak for most plants. The heater often cannot be adjusted, and the box rarely includes a liquid test kit or enough water conditioner.",
-    "sizing": "Pick the 76 L kit if space allows, because it gives far better fish choices. Budget another 50 to 100 US dollars for a test kit, conditioner, substrate and food.",
+    "sizing": "Measures about 51 by 26 cm. Water this small changes quickly, so the 76 L kit is easier if it fits. Budget another 50 to 100 US dollars for a test kit, conditioner, substrate and food.",
     "forTankL": [
       36,
+      40
+    ],
+    "priceUsd": [
+      45,
+      118
+    ],
+    "watts": [
+      55,
+      75
+    ],
+    "replacementUsdPerYear": [
+      25,
+      50
+    ],
+    "maintenance": "Run a new sponge beside the old cartridge for 4 to 6 weeks before you discard the cartridge. Change 25 percent of the water weekly.",
+    "sources": [
+      {
+        "title": "PetSmart: Top Fin Essentials 10 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---10-gallon-fish-tank-104187.html"
+      },
+      {
+        "title": "Aqueon: rectangle LED kits",
+        "url": "https://www.aqueon.com/products/aquarium-starter-kits/rectangle-led-kits"
+      },
+      {
+        "title": "Tetra: Complete LED kit, 10 gallon",
+        "url": "https://www.tetra-fish.com/products/aquarium-kits/complete-led-aquarium-kit-10-10-gal"
+      },
+      {
+        "title": "Marineland: BIO-Wheel LED kit",
+        "url": "https://www.marineland.com/products/aquariums/bio-wheel-led-aquarium-kit"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tank-kit-76",
+    "name": "Aquarium starter kit, 76 L (20 US gallons, high)",
+    "category": "tank",
+    "summary": "A framed tank with hood, basic LED, cartridge filter and sample sized supplies. A preset heater is usually in the box.",
+    "bestFor": "First time owners who want matching parts in one box.",
+    "drawbacks": "The light is too weak for most plants. The heater often cannot be adjusted, and the box rarely includes a liquid test kit or enough water conditioner.",
+    "sizing": "Measures about 61 by 32 cm and is 40 cm tall. Budget another 50 to 100 US dollars for a test kit, conditioner, substrate and food. The supplied heater is between 50 and 100 W, so check it against a cold room.",
+    "forTankL": [
+      72,
       80
     ],
     "priceUsd": [
-      75,
-      160
+      90,
+      180
     ],
     "watts": [
       60,
@@ -2567,15 +2620,60 @@
       25,
       60
     ],
-    "maintenance": "Add a sponge to the filter so that you can discard cartridges without losing the bacteria. Change 25 percent of the water weekly.",
+    "maintenance": "Run a new sponge beside the old cartridge for 4 to 6 weeks before you discard the cartridge. Change 25 percent of the water weekly.",
     "sources": [
       {
-        "title": "Aqueon LED aquarium starter kit 10 gal, Chewy",
-        "url": "https://www.chewy.com/dp/185743"
+        "title": "PetSmart: Top Fin Essentials 20 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---20-gallon-fish-tank-40713.html"
       },
       {
-        "title": "Aqueon LED starter kit 20 high, Walmart",
-        "url": "https://www.walmart.com/ip/424027537"
+        "title": "Aqueon: SmartClean LED kit",
+        "url": "https://www.aqueon.com/products/aquarium-starter-kits/smartclean-led-kit"
+      },
+      {
+        "title": "Tetra: Complete LED kit, 20 gallon",
+        "url": "https://www.tetra-fish.com/products/aquarium-kits/complete-led-aquarium-20-20-gal"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "tank-kit-110",
+    "name": "Aquarium starter kit, 110 L (29 US gallons)",
+    "category": "tank",
+    "summary": "A framed tank with hood, basic LED, cartridge filter and sample sized supplies. A heater is in the box.",
+    "bestFor": "A first community tank with room for a school and a group of bottom dwellers.",
+    "drawbacks": "The light is too weak for most plants. The heater often cannot be adjusted, and the box rarely includes a liquid test kit or enough water conditioner.",
+    "sizing": "Measures about 77 by 32 cm and is about 46 cm tall. Budget another 60 to 120 US dollars for a test kit, conditioner, substrate and food. The stand is separate.",
+    "forTankL": [
+      104,
+      115
+    ],
+    "priceUsd": [
+      99,
+      176
+    ],
+    "watts": [
+      115,
+      230
+    ],
+    "replacementUsdPerYear": [
+      30,
+      70
+    ],
+    "maintenance": "Run a new sponge beside the old cartridge for 4 to 6 weeks before you discard the cartridge. Change 25 percent of the water weekly.",
+    "sources": [
+      {
+        "title": "PetSmart: Top Fin Essentials 29 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---29-gallon-fish-tank-104184.html"
+      },
+      {
+        "title": "Aqueon: rectangle LED kits",
+        "url": "https://www.aqueon.com/products/aquarium-starter-kits/rectangle-led-kits"
+      },
+      {
+        "title": "Tetra: Complete LED kit, 29 gallon",
+        "url": "https://www.tetra-fish.com/products/aquarium-kits/complete-led-aquarium-29-29-gal"
       }
     ],
     "confidence": "high"
@@ -2586,7 +2684,7 @@
     "category": "tank",
     "summary": "A 122 cm tank sold with hoods, a filter and a heater. It usually costs less than buying the parts one by one. The stand is separate.",
     "bestFor": "New owners with the space and floor strength for a full community tank.",
-    "drawbacks": "The supplied filter and heater are often at the lower limit for this volume. The tank weighs about 283 kg full.",
+    "drawbacks": "The supplied filter and heater can be at the lower limit for this volume. The tank weighs about 283 kg full.",
     "sizing": "Plan a second filter or sponge filter if you stock heavily. Check that the heater gives about 0.7 to 0.8 W per litre for your room.",
     "forTankL": [
       200,
@@ -2594,7 +2692,7 @@
     ],
     "priceUsd": [
       132,
-      250
+      330
     ],
     "watts": [
       150,

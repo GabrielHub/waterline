@@ -1,0 +1,139 @@
+{
+ "file": "products-ornaments",
+ "ids": [
+  "ceramicnature-round-cave-large",
+  "imagitarium-ceramic-shrimp-tube",
+  "underwater-treasures-shrimp-pipes-three",
+  "sungrow-coconut-hideout",
+  "aquarium-co-op-coconut-hut",
+  "imagitarium-betta-coconut-small",
+  "fluval-betta-moss-ball",
+  "top-fin-silk-plant-small",
+  "imagitarium-background-silk-multipack",
+  "marina-ecoscaper-hydrocotyle",
+  "fluval-betta-red-lizard-plant",
+  "glofish-plant-multipack"
+ ],
+ "hashes": {
+  "ceramicnature-round-cave-large": "4408fc4d6eaf",
+  "imagitarium-ceramic-shrimp-tube": "ab70ff5cdbcf",
+  "underwater-treasures-shrimp-pipes-three": "d0b85b5277cf",
+  "sungrow-coconut-hideout": "9d6c93f2b6e8",
+  "aquarium-co-op-coconut-hut": "92b0e1d8eba2",
+  "imagitarium-betta-coconut-small": "0c88c0cecdbd",
+  "fluval-betta-moss-ball": "5d631f847caa",
+  "top-fin-silk-plant-small": "f3b8d0c999e1",
+  "imagitarium-background-silk-multipack": "d07093ecd9b7",
+  "marina-ecoscaper-hydrocotyle": "c18a0fb78bf4",
+  "fluval-betta-red-lizard-plant": "4ef0bb2a867c",
+  "glofish-plant-multipack": "d0cd3990f120"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "ceramicnature-round-cave-large",
+  "imagitarium-ceramic-shrimp-tube",
+  "underwater-treasures-shrimp-pipes-three",
+  "sungrow-coconut-hideout",
+  "aquarium-co-op-coconut-hut",
+  "imagitarium-betta-coconut-small",
+  "fluval-betta-moss-ball",
+  "top-fin-silk-plant-small",
+  "imagitarium-background-silk-multipack",
+  "marina-ecoscaper-hydrocotyle",
+  "fluval-betta-red-lizard-plant",
+  "glofish-plant-multipack"
+ ],
+ "corrections": [
+  {
+   "id": "imagitarium-betta-coconut-small",
+   "path": "watchOut",
+   "current": "\"The listing says coconut shell design, so ask whether it is real shell, which needs boiling, or a moulded copy. The doorway is not measured.\"",
+   "proposed": "\"Check for small holes in the top. Bettas have become trapped in them, suffered injuries and died. Avoid hides with these holes.\"",
+   "reason": "Petco customer service confirms that the drilled top holes can trap and kill bettas. Multiple owners report injuries and deaths.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-betta-coconut-hideaway",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-betta-coconut-small",
+   "path": "goodFor",
+   "current": "\"One betta in a tank of about 20 L or more.\"",
+   "proposed": "\"One betta in a tank of about 20 L or more, only if there are no small holes that could trap it.\"",
+   "reason": "The unconditional recommendation overlooks a serious entrapment hazard confirmed by Petco.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-betta-coconut-hideaway",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-ceramic-shrimp-tube",
+   "path": "watchOut",
+   "current": "\"Curious small fish may also swim in. In a tank with fish it helps adult shrimp, but thick moss protects the young better.\"",
+   "proposed": "\"Avoid fish that could get stuck in the small holes. Check for broken or sharp edges. Thick moss protects young shrimp better.\"",
+   "reason": "The tube has small side holes that can trap fish. Petco reviews also report broken pieces arriving with potentially sharp edges.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-ceramic-tube-shrimp-hideaway",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "sungrow-coconut-hideout",
+   "path": "summary",
+   "current": "\"Half a real coconut shell with a doorway cut in the side. SunGrow sells it for frogs and hermit crabs.\"",
+   "proposed": "\"A real coconut shell tunnel with two entrances and a hole on top. SunGrow sells it for frogs and hermit crabs.\"",
+   "reason": "The linked product explicitly has two entrances and a top hole. The additional openings matter for animal safety.",
+   "sourceUrl": "https://www.chewy.com/sungrow-hermit-crab-african-dwarf/dp/529638",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sungrow-coconut-hideout",
+   "path": "watchOut",
+   "current": "\"The listing gives no size, and a similar SunGrow hut is about 11 cm wide and 6 cm high. Boil it first, since it tints the water and floats until soaked. Avoid huts with a rope ladder, which rots.\"",
+   "proposed": "\"The shell measures about 12.4 × 11.9 × 3.8 cm. Hand wash it before use. Check that fish and frogs cannot get stuck in the top hole.\"",
+   "reason": "The exact product has published dimensions and hand-washing instructions. The existing estimate uses a different model and misses the top opening.",
+   "sourceUrl": "https://www.chewy.com/sungrow-hermit-crab-african-dwarf/dp/529638",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-silk-plant-small",
+   "path": "watchOut",
+   "current": "\"It is almost too tall for a tank with 20 cm of water, so check your depth. Silk frays and holds algae, so expect to replace it in time.\"",
+   "proposed": "\"At about 22 cm tall, it stands above 20 cm of water unless buried or bent. Silk frays and holds algae, so expect to replace it in time.\"",
+   "reason": "PetSmart gives an actual height of 22.2 cm despite the nominal 20 cm model size.",
+   "sourceUrl": "https://www.petsmart.com/fish/decor-gravel-and-substrate/artificial-plants/top-fin-artificial-silk-aquarium-plant---fish-tank-decor---8-in-58741.html",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "ceramicnature-round-cave-large",
+   "note": "CeramicNature describes porous ceramic with colour embedded in the clay. The glazed-ceramic material classification could not be confirmed."
+  },
+  {
+   "id": "imagitarium-ceramic-shrimp-tube",
+   "note": "Petco confirms ceramic but does not specify whether it is glazed or give the hole diameters."
+  },
+  {
+   "id": "underwater-treasures-shrimp-pipes-three",
+   "note": "The dimensions and pack count agree across retailers, but their material descriptions conflict and the opening diameters are unpublished."
+  },
+  {
+   "id": "aquarium-co-op-coconut-hut",
+   "note": "Aquarium Co-Op confirms immediate sinking and long durability. I could not substantiate the boiling requirement or softening after one or two years."
+  },
+  {
+   "id": "imagitarium-background-silk-multipack",
+   "note": "Petco confirms the product and price, but its full product page was inaccessible. The exact pack count remains unverified."
+  },
+  {
+   "id": "marina-ecoscaper-hydrocotyle",
+   "note": "The model and dimensions are supported, but the cited US retailer reports it out of stock. Current US availability remains uncertain."
+  },
+  {
+   "id": "glofish-plant-multipack",
+   "note": "The exact multipack is sold, but its listed overall height is 25.4 cm in secondary sources. The claim exceeding 30 cm comes from a separately sold large plant."
+  }
+ ]
+}

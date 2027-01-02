@@ -58,6 +58,11 @@ export const SCHEDULE_COPY = {
       title: "Check the animals, filter and temperature",
       why: "Count your animals, check that the filter is running and read the thermometer. It’s easier to deal with problems if you spot them early.",
     },
+    /** The same while the filter starts and nobody has said that animals are in the tank. */
+    checkEmpty: {
+      title: "Check the filter and temperature",
+      why: "Check that the filter is running and read the thermometer. If animals are already in your tank, count them too.",
+    },
     coCheck: {
       title: "Read the drop checker",
       why: "Green means there’s enough carbon dioxide (CO2). Yellow means there’s too much, so turn it down now. The colour is one to three hours late, so watch your animals first. If they gasp at the surface, turn the CO2 off and add air at once.",
@@ -175,6 +180,9 @@ export const SCHEDULE_COPY = {
   stage: {
     planned: "When you fill your tank, choose Starting up to see when jobs are due.",
     growing: "Your tank holds water. Your filter needs 4 to 8 weeks before animals can move in.",
+    /** The same once the first animals are in. Nothing else tells when this stage is over. */
+    settling:
+      "Your first animals are in. Choose Running when all of them are, and ammonia and nitrite have read 0 for two weeks.",
     young: "Animals live in your tank. Your filter may still need time, so test every week.",
     mature: "Your filter is mature and animals live in your tank.",
     unknown: "Animals live in your tank.",
@@ -230,6 +238,13 @@ export const SCHEDULE_COPY = {
     },
     addAnimals: {
       title: (animals: string) => `Add ${animals} if ammonia and nitrite both read 0`,
+      /** How they move in. The guides have the steps. */
+      arrive: {
+        first:
+          "Float the closed bag for 15 to 30 minutes. Then add a little tank water to it every five minutes before you move them.",
+        joining:
+          "If you can, keep them in a separate tank for 30 days first, because new animals can carry illness without showing it. Then float the closed bag and add tank water slowly.",
+      },
     },
   },
 

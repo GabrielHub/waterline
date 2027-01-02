@@ -1,0 +1,223 @@
+{
+ "file": "products-gear",
+ "ids": [
+  "fluval-a101",
+  "fluval-q5",
+  "fluval-co2-kit-20g",
+  "fluval-co2-kit-45g",
+  "fluval-co2-kit-95g",
+  "co2art-pro-se",
+  "aquatek-co2-regulator-mini",
+  "aquario-neo-co2",
+  "fzone-co2-generator-2-5l",
+  "hygger-co2-generator-kit",
+  "co2art-drop-checker",
+  "api-freshwater-master-test-kit"
+ ],
+ "hashes": {
+  "fluval-a101": "3183aa5d1cc1",
+  "fluval-q5": "fd308985d7d4",
+  "fluval-co2-kit-20g": "f85a0c28ac31",
+  "fluval-co2-kit-45g": "a636d9f181cd",
+  "fluval-co2-kit-95g": "133e860a66af",
+  "co2art-pro-se": "28bddefb4db9",
+  "aquatek-co2-regulator-mini": "6f2d595c6895",
+  "aquario-neo-co2": "f127de7fa054",
+  "fzone-co2-generator-2-5l": "de599a84f54c",
+  "hygger-co2-generator-kit": "47997b7f6bc0",
+  "co2art-drop-checker": "73b873a40abe",
+  "api-freshwater-master-test-kit": "711934b9b5b7"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fluval-a101",
+  "fluval-q5",
+  "fluval-co2-kit-20g",
+  "fluval-co2-kit-45g",
+  "fluval-co2-kit-95g",
+  "co2art-pro-se",
+  "aquatek-co2-regulator-mini",
+  "aquario-neo-co2",
+  "fzone-co2-generator-2-5l",
+  "hygger-co2-generator-kit",
+  "co2art-drop-checker",
+  "api-freshwater-master-test-kit"
+ ],
+ "corrections": [
+  {
+   "id": "fluval-a101",
+   "path": "makerTankL",
+   "current": "[4,190]",
+   "proposed": "[38,190]",
+   "reason": "Fluval's North American manual specifies 10 to 50 US gallons, or 38 to 190 L, for the A101.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/851-4_FL_AirPump_Manual_NA_Dec30_20_AP.WEB.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-a101",
+   "path": "watchOut",
+   "current": "\"You pay about twice the price of a basic pump for the quiet. Shops quote 87 to 110 L per hour, and deep tanks get less. Check whether a check valve is in the box.\"",
+   "proposed": "\"You pay about twice the price of a basic pump for the quiet. Fluval rates it at 90 to 110 L per hour, and deep tanks get less. Fit a check valve, sold separately, to prevent water flowing back into the pump.\"",
+   "reason": "Fluval explicitly says the check valve is sold separately and recommends fitting one to prevent back-siphoning during a power failure.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/851-4_FL_AirPump_Manual_NA_Dec30_20_AP.WEB.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-co2-kit-20g",
+   "path": "summary",
+   "current": "\"A tiny CO2 set with a throwaway 20 g cartridge. You press a valve to fill a small bell in the tank, and the gas dissolves slowly.\"",
+   "proposed": "\"A tiny CO2 set with a throwaway 20 g cartridge. You turn a valve to fill a small bell in the tank, then close it while the gas dissolves slowly.\"",
+   "reason": "The manual describes a rotating regulator knob that must be closed as soon as both diffuser chambers fill. It is not a push-button valve.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/fluval_a7540_mini_pressurized_co2_kit_instruction_manual_.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-co2-kit-20g",
+   "path": "watchOut",
+   "current": "\"You have to refill the bell by hand each day, and CO2 levels go up and down. Cartridges cost more per gram than any refillable cylinder.\"",
+   "proposed": "\"Refill the bell by hand and close the valve as soon as both chambers fill. CO2 levels go up and down. Cartridges cost more per gram than refills. Never heat, puncture or refill the cartridge.\"",
+   "reason": "Fluval requires immediate valve closure after filling and warns against heating, puncturing or refilling the pressurised cartridge.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/fluval_a7540_mini_pressurized_co2_kit_instruction_manual_.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-co2-kit-45g",
+   "path": "watchOut",
+   "current": "\"A new cartridge costs about $22 to $30, so a year of gas can cost more than the kit. Turn the gas down at night, and watch the fish for gasping when you first set it.\"",
+   "proposed": "\"A new cartridge costs about $22 to $30, so a year of gas can cost more than the kit. Turn the gas off when the lights go out. Watch for gasping and check pH and KH regularly. Never heat or refill the cartridge.\"",
+   "reason": "Fluval recommends shutting the regulator off when the aquarium is dark and checking pH and KH regularly. Continued overnight injection can cause excessive CO2 accumulation.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2023/07/Co2-45g-Manual_Jun6_17_SP_Low.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-co2-kit-95g",
+   "path": "watchOut",
+   "current": "\"It costs nearly as much as a proper regulator, which runs for months on a cheap refill. Work out a year of cartridges before you choose.\"",
+   "proposed": "\"Work out a year of cartridge costs before you choose. Turn the gas off when the lights go out and check pH and KH regularly. Too much CO2 can suffocate fish. Never heat or refill the cartridge.\"",
+   "reason": "The record omits Fluval's nighttime shutoff and water monitoring precautions, along with the compressed cartridge warnings.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Co2_95g_Manual_17557.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "co2art-pro-se",
+   "path": "watchOut",
+   "current": "\"The price covers the regulator only. You still need a CGA320 cylinder, a diffuser and a timer. Too much CO2 kills fish, so raise it slowly with a drop checker in the tank.\"",
+   "proposed": "\"You still need a CGA320 cylinder without a siphon tube, a diffuser and a timer. Secure the cylinder upright. Too much CO2 kills fish, so raise it slowly with a drop checker in the tank.\"",
+   "reason": "CO2Art specifies a cylinder that supplies gas rather than liquid CO2 and warns that an unsecured cylinder can fall and break its valve.",
+   "sourceUrl": "https://www.co2art.us/blogs/blog/where-to-buy-a-co2-cylinder-for-a-planted-aquarium-us-guide",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquatek-co2-regulator-mini",
+   "path": "watchOut",
+   "current": "\"The gas tank is not included. Some buyers find the fine valve hard to set to one bubble a second, so check the bubbles for the first few days. Prices vary widely between sellers.\"",
+   "proposed": "\"The gas tank is not included. Secure the paintball cylinder upright so liquid CO2 cannot enter the regulator. The fine valve can be hard to set, so start low and check the bubbles closely. Prices vary widely.\"",
+   "reason": "Tipping a paintball cylinder can send liquid CO2 into the regulator, disrupting gas delivery or damaging the regulator.",
+   "sourceUrl": "https://www.co2art.us/blogs/blog/co2-adapter-sodastream-vs-paintball-for-planted-tanks",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquario-neo-co2",
+   "path": "summary",
+   "current": "\"A bottle of yeast, sugar and jelly that makes CO2 for up to 50 days. It starts about a day after you add 300 mL of warm water.\"",
+   "proposed": "\"A yeast and sugar gel kit that makes CO2 for up to 50 days. Add 300 mL of warm water, let the gel set for a day, then add the yeast packet and another 200 mL of water.\"",
+   "reason": "The first water addition only prepares the gel. Fermentation requires the separate biological starter and additional water after the gel sets.",
+   "sourceUrl": "https://www.bulkreefsupply.com/neo-co2-diy-co2-kit-aquario.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aquario-neo-co2",
+   "path": "watchOut",
+   "current": "\"You cannot turn it off at night, when plants stop using CO2. Keep some surface movement, and do not use it on a very small tank.\"",
+   "proposed": "\"It runs all night. Keep the surface moving and avoid tanks under 38 L. Never block the gas line or fit a shutoff valve. Keep the working bottle upright and do not shake it, or liquid can enter the tank.\"",
+   "reason": "Restricting fermentation gas can damage the bottle. Shaking or tipping an active bottle can send fermentation liquid into the aquarium. Small tanks are especially vulnerable to excess CO2.",
+   "sourceUrl": "https://buceplant.com/products/aquario-neo-co2-diy-co2-kit",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fzone-co2-generator-2-5l",
+   "path": "watchOut",
+   "current": "\"The bottle holds high pressure. Follow the amounts in the manual exactly, keep it upright, and let all the pressure out before you open it. The acid and soda are not included.\"",
+   "proposed": "\"The powders are not included. Follow the manual exactly, keep the bottle upright and release all pressure before opening. Start with low gas flow. If fish gasp, stop the gas and increase surface movement.\"",
+   "reason": "FZONE warns that excessive CO2 can cause rapid breathing or surface gasping and recommends stopping or reducing injection and increasing surface movement.",
+   "sourceUrl": "https://fzaqua.com/blogs/oil-film/setting-up-your-first-planted-tank-how-to-choose-the-right-equipment",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hygger-co2-generator-kit",
+   "path": "watchOut",
+   "current": "\"The powders are not included. Never turn the bottle upside down, use no stronger acid, and empty the pressure before you open it.\"",
+   "proposed": "\"The powders are not included. Keep the bottle upright, use only citric acid and baking soda, and release all pressure before opening. Raise the gas flow slowly because too much CO2 can suffocate fish.\"",
+   "reason": "Hygger explicitly warns against strong acids and alkalis and says excessive injection can cause oxygen deprivation in fish.",
+   "sourceUrl": "https://www.hygger-online.com/product/hygger-co2-generator-kit/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-freshwater-master-test-kit",
+   "path": "summary",
+   "current": "\"A box of liquid tests for pH, ammonia, nitrite and nitrate, with four glass tubes and a colour card. It holds enough for about 800 tests.\"",
+   "proposed": "\"A box of liquid tests for pH, ammonia, nitrite and nitrate, with four test tubes and a colour card. It holds enough for about 800 tests.\"",
+   "reason": "Newer US kits have plastic tubes, while older kits had glass. API also now supplies plastic replacement tubes. Glass is no longer a reliable description of every kit.",
+   "sourceUrl": "https://www.petco.com/product/api-freshwater-master-test-kit",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "api-freshwater-master-test-kit",
+   "path": "watchOut",
+   "current": "\"It does not measure hardness, so you need a GH and KH test as well. Follow the shaking times for the nitrate test, or it reads too low.\"",
+   "proposed": "\"GH and KH need separate tests. Follow the nitrate shaking times to avoid low readings. Some reagents cause severe burns and eye damage. Wear gloves and eye protection. Never pour tested water back into the tank.\"",
+   "reason": "API's instructions warn that several reagents are corrosive and prohibit returning tested samples to the aquarium. The ammonia solution 2 safety sheet also identifies lasting harm to aquatic life.",
+   "sourceUrl": "https://image.chewy.com/is/content/catalog/94352_UseAndCareInstructions._V1503504930_.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fluval-a101",
+   "note": "Fluval publishes a flow range of 90 to 110 L/h. The recorded 98 L/h is within it, but there is no single official nominal figure."
+  },
+  {
+   "id": "fluval-q5",
+   "note": "The manual confirms the specifications. US stock is limited, with listings around $21 to $29. Continued manufacture is unclear."
+  },
+  {
+   "id": "fluval-co2-kit-20g",
+   "note": "Fluval specifies a maximum of 57 L without a minimum. The 10 L lower limit and regular US availability remain unconfirmed."
+  },
+  {
+   "id": "fluval-co2-kit-45g",
+   "note": "The manual confirms a maximum of 115 L but does not establish a 57 L minimum. US prices vary substantially between sellers."
+  },
+  {
+   "id": "fluval-co2-kit-95g",
+   "note": "Fluval confirms a maximum of 190 L but does not specify the recorded 115 L minimum."
+  },
+  {
+   "id": "aquatek-co2-regulator-mini",
+   "note": "Retail listings confirm model R-78, its features and the price range. I could not verify current production or locate the manufacturer's own manual."
+  },
+  {
+   "id": "aquario-neo-co2",
+   "note": "US suppliers support the 38 to 114 L range. Published instructions disagree about water temperatures, so follow the instructions packaged with the kit."
+  },
+  {
+   "id": "fzone-co2-generator-2-5l",
+   "note": "FZONE lists the 2.5 L solenoid version at $96.99. Its original model-specific manual was unavailable, so some assembly details rely on a third-party manual."
+  }
+ ]
+}

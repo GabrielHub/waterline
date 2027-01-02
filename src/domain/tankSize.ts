@@ -13,18 +13,26 @@ export interface ShopTank {
   /** Length, depth and height, inches. */
   inches: readonly [number, number, number];
   gallons: string;
-  kind: "plain" | "long" | "breeder";
+  kind: "plain" | "long" | "high" | "breeder";
 }
 const { sizes } = names;
-/** North American tanks are sold by a round number of gallons that is not quite their volume. Small to large. */
+/**
+ * North American tanks are sold by a round number of gallons that is not quite their volume. Small to large. The sides
+ * are the nominal ones. Frames add up to half an inch, as in the chart of a large maker, "Critical dimensions for all
+ * aquariums": https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/set-up-guides/criticaldimensions2023.pdf
+ */
 export const SHOP_TANKS: readonly ShopTank[] = [
   { inches: [16, 8, 10], gallons: "5.5", kind: "plain" },
   { inches: [20, 10, 12], gallons: "10", kind: "plain" },
+  { inches: [24, 12, 12], gallons: "15", kind: "plain" },
   { inches: [30, 12, 12], gallons: "20", kind: "long" },
+  { inches: [24, 12, 16], gallons: "20", kind: "high" },
   { inches: [30, 12, 18], gallons: "29", kind: "plain" },
   { inches: [36, 18, 16], gallons: "40", kind: "breeder" },
   { inches: [48, 13, 21], gallons: "55", kind: "plain" },
+  { inches: [36, 18, 24], gallons: "65", kind: "plain" },
   { inches: [48, 18, 21], gallons: "75", kind: "plain" },
+  { inches: [48, 18, 24], gallons: "90", kind: "plain" },
   { inches: [72, 18, 21], gallons: "125", kind: "plain" },
 ];
 export const shopName = ({ gallons, kind }: ShopTank): string => sizes[kind](gallons);

@@ -1,0 +1,175 @@
+{
+ "file": "products-bottles",
+ "ids": [
+  "saltyshrimp-bee-shrimp-mineral-gh-plus",
+  "weco-wonder-shell-large",
+  "api-accu-clear",
+  "api-algaefix",
+  "brightwell-aquatics-blackwater",
+  "seachem-purigen-100-ml",
+  "seachem-matrix-250-ml",
+  "seachem-phosguard-250-ml",
+  "seachem-matrixcarbon-250-ml",
+  "aquarium-co-op-easy-green",
+  "aquarium-co-op-easy-root-tabs",
+  "seachem-flourish"
+ ],
+ "hashes": {
+  "saltyshrimp-bee-shrimp-mineral-gh-plus": "529c7288484c",
+  "weco-wonder-shell-large": "8b454b8bf661",
+  "api-accu-clear": "15251a167668",
+  "api-algaefix": "793073588c8a",
+  "brightwell-aquatics-blackwater": "c43c803d8206",
+  "seachem-purigen-100-ml": "21dd14aba40b",
+  "seachem-matrix-250-ml": "1240886d18a0",
+  "seachem-phosguard-250-ml": "2c7e1109f40b",
+  "seachem-matrixcarbon-250-ml": "23f9ff803300",
+  "aquarium-co-op-easy-green": "416666955fe8",
+  "aquarium-co-op-easy-root-tabs": "f84fad9e4efe",
+  "seachem-flourish": "ea9bd5fa78e5"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "saltyshrimp-bee-shrimp-mineral-gh-plus",
+  "weco-wonder-shell-large",
+  "api-accu-clear",
+  "api-algaefix",
+  "brightwell-aquatics-blackwater",
+  "seachem-purigen-100-ml",
+  "seachem-matrix-250-ml",
+  "seachem-phosguard-250-ml",
+  "seachem-matrixcarbon-250-ml",
+  "aquarium-co-op-easy-green",
+  "aquarium-co-op-easy-root-tabs",
+  "seachem-flourish"
+ ],
+ "corrections": [
+  {
+   "id": "saltyshrimp-bee-shrimp-mineral-gh-plus",
+   "path": "packTreatsL",
+   "current": "700",
+   "proposed": "730",
+   "reason": "SaltyShrimp specifies approximately 730 L for its 110 g jar.",
+   "sourceUrl": "https://www.saltyshrimp.de/english/beesalt_bee_shrimp_mineral_gh_plus.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "weco-wonder-shell-large",
+   "path": "sources.1.url",
+   "current": "\"https://www.walmart.com/ip/162392344\"",
+   "proposed": "\"https://www.walmart.com/ip/150390232\"",
+   "reason": "The supplied listing is for the Giant pond shell. The replacement identifies the Large shell, model 82000.",
+   "sourceUrl": "https://www.walmart.com/ip/150390232",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "api-algaefix",
+   "path": "summary",
+   "current": "\"An algae killer for green water and hair algae in freshwater tanks. 1 mL treats 38 L, repeated every 3 days.\"",
+   "proposed": "\"An algae killer for green water and hair algae in freshwater tanks. 1 mL treats 38 L every 3 days until controlled, then weekly.\"",
+   "reason": "API limits the three-day schedule to active treatment. Continuing it after control exceeds the maintenance instructions.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-algaefix-algae-control",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-algaefix",
+   "path": "watchOut",
+   "current": "\"It can kill shrimp, crabs and crayfish, and the label says not to use it with them. Never overdose, take out dead algae as it loosens, and fix the light or nutrients or it returns.\"",
+   "proposed": "\"Never use with freshwater crustaceans such as shrimp, crabs or crayfish. Never overdose. Keep aeration high and remove dying algae, which can deplete oxygen. Wear waterproof gloves and protect your eyes.\"",
+   "reason": "Algae die-off can deprive fish of oxygen. The updated EPA label also requires waterproof gloves and warns against skin and eye exposure.",
+   "sourceUrl": "https://www3.epa.gov/pesticides/chem_search/ppls/008709-00008-20260527.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "brightwell-aquatics-blackwater",
+   "path": "watchOut",
+   "current": "\"It will not soften hard water, so it is no substitute for RO water. Activated carbon and Purigen strip the colour out again.\"",
+   "proposed": "\"It can slightly acidify and soften water, but is no substitute for RO water. Purigen removes the colour quickly. Activated carbon is less effective.\"",
+   "reason": "Brightwell describes softening through chelation and specifically says activated carbon has limited effectiveness compared with organic adsorbing resins.",
+   "sourceUrl": "https://www.brightwellaquatics.com/products/blackwatert.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "seachem-purigen-100-ml",
+   "path": "watchOut",
+   "current": "\"Use a bag with a mesh of 180 microns or finer, or the beads escape. Recharging means a 24 hour soak in plain bleach and then conditioner, which is unsafe if you use some slime coat products.\"",
+   "proposed": "\"Use mesh of 180 microns or finer. Follow Seachem's full recharging instructions for diluted bleach, rinsing, dechlorination and buffering. Never recharge after amine-based slime coat products or reuse if chlorine remains.\"",
+   "reason": "The maker requires diluted bleach and specific neutralisation and freshwater buffering steps. Incomplete treatment or amine-based slime coat products can expose animals to chlorine or toxic chloramines.",
+   "sourceUrl": "https://www.seachem.com/purigen.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-phosguard-250-ml",
+   "path": "watchOut",
+   "current": "\"Plants need phosphate, so it can slow them. Rinse it first, since it warms up when wet, and avoid it in acid water, where some aluminium can dissolve.\"",
+   "proposed": "\"It can slow plants and remove phosphate buffers. Avoid acidic water. It releases heat when wet, so add the beads to twice their volume of fresh water, then rinse.\"",
+   "reason": "Seachem warns against pouring water onto dry PhosGuard and recommends pre-wetting in twice its volume of fresh water. It also removes phosphate-based buffers.",
+   "sourceUrl": "https://www.seachem.com/download.php?f=articles%2FPhosGuard.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-matrixcarbon-250-ml",
+   "path": "watchOut",
+   "current": "\"Take it out before you dose any medicine, or it will remove the medicine. It does not remove ammonia or nitrate, and a healthy tank can run without it.\"",
+   "proposed": "\"Remove it for most medicines and follow the medicine label. It cannot reliably remove some treatments, such as chelated copper. It does not remove ammonia or nitrate.\"",
+   "reason": "Some treatments explicitly allow activated carbon. Coppersafe's chelated copper is poorly adsorbed, so relying on carbon alone to clear it could endanger invertebrates.",
+   "sourceUrl": "https://www.liveaquaria.com/products/fritz-coppersafe-reg",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquarium-co-op-easy-green",
+   "path": "pack",
+   "current": "\"500 mL pump bottle\"",
+   "proposed": "\"500 mL bottle with measuring cap\"",
+   "reason": "The manufacturer's current 500 mL bottle uses a measuring cap. A compatible pump is sold separately, although some shops still list the older pump bottle.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/easy-green-all-in-one-fertilizer",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aquarium-co-op-easy-green",
+   "path": "summary",
+   "current": "\"An all-in-one liquid plant food with nitrogen, phosphate, potassium and trace elements. One pump treats 38 L.\"",
+   "proposed": "\"An all-in-one liquid plant food with nitrogen, phosphate, potassium and trace elements. 1 mL treats 38 L.\"",
+   "reason": "Current manufacturer instructions use the measuring cap. The optional pump dispenses approximately 1 mL.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/easy-green-all-in-one-fertilizer",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aquarium-co-op-easy-green",
+   "path": "watchOut",
+   "current": "\"It adds nitrate by design, so test first in a tank with many fish and skip a dose above 50 ppm. Root feeders such as swords still want root tabs.\"",
+   "proposed": "\"It adds nitrate, so test first in a tank with many fish. At 50 ppm or above, change water before fertilising again. Root feeders such as swords still benefit from root tabs.\"",
+   "reason": "Aquarium Co-Op recommends lowering elevated nitrate with water changes and explicitly warns that simply withholding fertiliser can deprive plants of other nutrients.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/faqs/why-is-easy-green-raising-my-nitrate-level",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aquarium-co-op-easy-root-tabs",
+   "path": "watchOut",
+   "current": "\"They feed only the plants close by, and a big sword needs several. Plants tied to wood or rock get nothing from them.\"",
+   "proposed": "\"They mainly feed nearby roots, and a big sword needs several. Plants tied to wood or rock usually benefit more from liquid fertiliser.\"",
+   "reason": "The maker says nutrients can enter the water column and plants such as Anubias and Java fern generally use root tabs less. Claiming they receive nothing is too absolute.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/root-tabs",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "weco-wonder-shell-large",
+   "note": "Weco confirms the mineral shell but does not publish its full formula. The Large retail listing names sodium thiosulfate, while American Aquarium Products explicitly disputes its presence. I could not verify the ingredient from a current manufacturer label."
+  }
+ ]
+}

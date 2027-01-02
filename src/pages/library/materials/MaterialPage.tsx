@@ -23,6 +23,7 @@ import { DetailFoot } from "../parts/Foot";
 import { Checked, Findings, WhichTank } from "../parts/InYourTank";
 import { READING } from "../parts/Prose";
 import { Chapter } from "../parts/Section";
+import { SoldAs } from "../parts/SoldAs";
 import { MaterialStage } from "./MaterialStage";
 
 const copy = library.material;
@@ -128,6 +129,7 @@ export function MaterialPage({ kb, material: m }: { kb: Kb; material: Material }
               </Fact>
             </Facts>
           </Chapter>
+          <SoldAs of={{ materialId: m.id }} />
         </DetailFoot>
       }
     >
@@ -163,7 +165,7 @@ function MaterialDetail({ material: m, kb }: { material: Material; kb: Kb }) {
   const { frontCm, backCm } = substrate;
   const litres = bedLitres({ ...design, scene: { ...design.scene, substrate } });
   const cap = kb.materialsById.get(CAP_ID);
-  const { baseL, capKg, kg, price } = bedEstimate(design.tank, m.id, litres, m, cap);
+  const { baseL, capKg, kg, price } = bedEstimate(design.tank, m.id, litres, m, cap, 0, prefs);
   const cost = moneyRange(price ?? [kg, 3 * kg]);
   return (
     <>

@@ -7,13 +7,14 @@ import type { Article, KbKind, Species } from "./schema";
 
 /** Fields that only pages of single records and the search read. They lie in "<kind>-texts". */
 export const LONG_TEXTS = {
-  species: ["groupNote", "compatibility", "care", "sexing", "sources"],
+  species: ["groupNote", "compatibility", "care", "sexing", "breedingNote", "sources"],
   plants: ["propagation", "care", "problems", "sources"],
   materials: ["avoidWhen", "sources"],
   equipment: ["bestFor", "drawbacks", "sizing", "maintenance", "sources"],
   parameters: ["usedFor", "derivation", "sources"],
   problems: ["cause", "firstSteps", "treatment", "prevention", "cautions", "sources"],
   articles: ["keyFacts", "sections", "sources"],
+  products: ["goodFor", "watchOut", "sources"],
 } as const satisfies Partial<Record<KbKind, readonly string[]>>;
 
 export type TextKind = keyof typeof LONG_TEXTS;
@@ -34,6 +35,7 @@ export const KB_PARTS = [
   ...FACTS,
   "articles",
   "problems",
+  "products",
   "glossary",
   "species-texts",
   "plants-texts",
@@ -42,6 +44,7 @@ export const KB_PARTS = [
   "problems-texts",
   "articles-texts",
   "parameters-texts",
+  "products-texts",
 ] as const satisfies readonly KbPart[];
 
 /** Records with the texts of the other file put back in. */
@@ -98,7 +101,7 @@ export function readTexts({
   compatibility,
 }: Pick<Species, "name" | "care" | "groupNote" | "group" | "compatibility">): Pick<
   Species,
-  "oldTank" | "huntsShrimp" | "shoal" | "poise"
+  "oldTank" | "huntsShrimp" | "noSalt" | "shoal" | "poise"
 > {
   const oldTank = care
     .split(/(?<=[.!?])\s+/)
@@ -118,6 +121,7 @@ export function readTexts({
   return {
     ...(oldTank && { oldTank }),
     ...(huntsShrimp && { huntsShrimp }),
+    ...(/\b(avoid|not add|keep) salt\b/i.test(care) && { noSalt: true }),
     ...(tight !== loose && { shoal: tight ? "tight" : "loose" }),
     ...((up || down) && { poise: up ? "head-up" : "head-down" }),
   };

@@ -81,7 +81,7 @@ describe("the substrate tool", () => {
     const library = { ...kb, materialsById };
     const ctx = contextOf(design, library);
     const v = models.substrate.defaults(ctx);
-    const { need, layers } = substrateFor(ctx, v);
+    const { need, layers, price } = substrateFor(ctx, v);
     expect(layers).toMatchObject({ soilBags: 1, sandBags: 2, sandBagKg: 10 });
     expect(need.bags).toBe(3);
     const plan = bedAmount(design, library, METRIC);
@@ -89,7 +89,7 @@ describe("the substrate tool", () => {
       layers?.soilBags,
       layers?.sandBags,
     ]);
-    expect(plan.price).toEqual(layers?.price);
+    expect(price).toEqual(plan.price?.map((usd) => expect.closeTo(usd, 6)));
     expect(need.kg).toBeCloseTo(weightFor(ctx, models.weight.defaults(ctx)).bedKg);
     const spare = substrateFor(ctx, { ...v, spare: true, bag: 8.5 });
     expect(spare.layers?.soilBags).toBe(2);

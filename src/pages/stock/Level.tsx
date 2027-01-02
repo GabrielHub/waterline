@@ -17,7 +17,6 @@ import {
   ANSWER,
   Button,
   LEVEL,
-  LevelMark,
   PageBar,
   Phrase,
   SEVERITY,
@@ -27,7 +26,9 @@ import {
   TONE_TEXT,
   useTitleGone,
 } from "../../ui";
+import { stopAbove } from "./logic/stop";
 import { amountText, percentText } from "./logic/text";
+import { StopMark } from "./shared/StopMark";
 import { MethodPhrase } from "./TankControls";
 
 const copy = stockCopy.level;
@@ -167,7 +168,7 @@ interface LevelTextProps extends LevelProps, Omit<ExplanationProps, "result"> {
 
 /**
  * The verdict beside the floating figure: how full the tank is, or would be with the animals somebody points at. Water
- * that harms the animals now comes before that.
+ * that harms the animals now comes before that, and so does any other serious problem.
  */
 export function LevelText({
   result,
@@ -183,11 +184,14 @@ export function LevelText({
   const empty = !preview && !result.perSpecies.length;
   const waterFirst = !preview && (water.state === "unsafe" || water.state === "toxic");
   const { band } = preview?.result ?? result;
+  const stop = preview || waterFirst ? null : stopAbove(issues);
   const sign = waterFirst
     ? SEVERITY[water.state === "unsafe" ? "stop" : "warn"]
     : empty || preview
       ? null
-      : LEVEL[band];
+      : stop
+        ? SEVERITY.stop
+        : LEVEL[band];
   const [before, share] = copy.used[result.method];
   let detail: ReactNode = (
     <>
@@ -223,7 +227,15 @@ export function LevelText({
     <div>
       <div className="flex flex-wrap items-center justify-between gap-2">
         {/* The h1, which comes after it, says it too. */}
-        <p className="title grow basis-40 text-3xl first-letter:uppercase max-lg:text-2xl max-md:text-[min(var(--text-2xl),7vw)]">
+        <p
+          className={clsx(
+            "title grow basis-40 first-letter:uppercase",
+            // A problem is a sentence, where the level is a word.
+            stop
+              ? "max-w-[24ch] text-2xl max-md:text-xl"
+              : "text-3xl max-lg:text-2xl max-md:text-[min(var(--text-2xl),7vw)]",
+          )}
+        >
           <Signed
             sign={
               sign && (
@@ -234,7 +246,11 @@ export function LevelText({
               )
             }
           >
-            {waterFirst ? water.headline.replace(/\.$/, "") : empty ? copy.empty : copy.bands[band]}
+            {waterFirst
+              ? water.headline.replace(/\.$/, "")
+              : empty
+                ? copy.empty
+                : (stop?.title ?? copy.bands[band])}
           </Signed>
         </p>
         {narrow && problems}
@@ -245,7 +261,13 @@ export function LevelText({
       </div>
       {/* Before the first animals only the water counts. */}
       {waterFirst && water.state === "unsafe" && (
-        <LevelMark size="line" percent={result.percent} band={band} className="mt-1.5" />
+        <StopMark
+          size="line"
+          percent={result.percent}
+          band={band}
+          issues={issues}
+          className="mt-1.5"
+        />
       )}
       {mix && !preview && (
         <p className="mt-1.5 max-w-[60ch]">
@@ -278,7 +300,13 @@ export function LevelBar({ result, preview, ...problems }: LevelProps) {
     // With very large text there is only room for the figure and the count.
     <PageBar className="@container justify-between">
       {perSpecies.length ? (
-        <LevelMark size="line" percent={percent} band={band} className="grow basis-0" />
+        <StopMark
+          size="line"
+          percent={percent}
+          band={band}
+          issues={preview ? [] : problems.issues}
+          className="grow basis-0"
+        />
       ) : (
         <p className="font-semibold">{copy.empty}</p>
       )}
@@ -304,13 +332,18 @@ export function LevelBelow({ result, preview, ...problems }: LevelProps) {
       )}
     >
       {perSpecies.length > 0 && (
-        <LevelMark percent={percent} band={band} className="min-w-0">
+        <StopMark
+          percent={percent}
+          band={band}
+          issues={preview ? [] : problems.issues}
+          className="min-w-0"
+        >
           {preview && (
             <p className="max-w-[44ch] text-ink">
               {copy.previewWith(preview.animals)} <Answer {...preview.answer} />
             </p>
           )}
-        </LevelMark>
+        </StopMark>
       )}
       {!preview && <ProblemsButton {...problems} />}
     </div>

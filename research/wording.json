@@ -623,5 +623,49 @@
   "now": [
    "often 4 to 8 weeks"
   ]
+ },
+ {
+  "kind": "species",
+  "id": "mexican-dwarf-orange-crayfish",
+  "field": "sexing",
+  "was": [
+   "Females are wider in the tail and carry 20 to 60 eggs."
+  ],
+  "now": [
+   "Females are wider in the tail and carry their eggs there."
+  ]
+ },
+ {
+  "kind": "species",
+  "id": "pikehead",
+  "field": "care",
+  "was": [
+   "Still, soft water below pH 6"
+  ],
+  "now": [
+   "Calm, soft water below pH 6"
+  ]
+ },
+ {
+  "kind": "species",
+  "id": "halfbeak",
+  "field": "compatibility",
+  "was": [
+   "while hatchetfish-sized fry and tiny rasboras may be swallowed"
+  ],
+  "now": [
+   "while fry and tiny rasboras may be swallowed"
+  ]
+ },
+ {
+  "kind": "species",
+  "id": "redtail-notho",
+  "field": "compatibility",
+  "was": [
+   "since males harass their own kind and slow tankmates still outlive them"
+  ],
+  "now": [
+   "since males harass their own kind and most fish outlive them"
+  ]
  }
 ]

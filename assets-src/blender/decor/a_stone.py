@@ -321,13 +321,12 @@ def stone_well():
     return parts
 
 
-GR = "Natural granite. Inert: it does not change hardness or pH."
 ASSETS = {
-    "stone-lantern": (stone_lantern, {"name": "Stone lantern (toro)", "category": "garden", "affectsWater": "neutral", "materialNote": GR + " The hollow fire box makes a nook for shrimp."}),
-    "stone-pagoda": (stone_pagoda, {"name": "Stone pagoda", "category": "garden", "affectsWater": "neutral", "materialNote": GR}),
-    "moss-bridge": (moss_bridge, {"name": "Moss-covered stone bridge", "category": "garden", "affectsWater": "neutral", "opts": {"clear": [(0, 0, 0.015, 0.045)]},
-                                  "materialNote": GR + " The arch is open right through, so bottom dwellers can use it as cover."}),
-    "moai-head": (moai_head, {"name": "Moai head", "category": "figures", "affectsWater": "neutral", "materialNote": "Volcanic tuff. Inert and porous, so algae and moss take hold easily."}),
+    "stone-lantern": (stone_lantern, {"name": "Stone lantern", "category": "garden", "affectsWater": "neutral", "materialNote": "Cast resin with a granite finish. Does not change the water."}),
+    "stone-pagoda": (stone_pagoda, {"name": "Stone pagoda", "category": "garden", "affectsWater": "neutral", "materialNote": "Cast resin with a granite finish. Does not change the water."}),
+    "moss-bridge": (moss_bridge, {"name": "Mossy stone bridge", "category": "garden", "affectsWater": "neutral", "opts": {"clear": [(0, 0, 0.015, 0.045)]},
+                                  "materialNote": "Cast resin with a stone finish and painted moss. Does not change the water. The arch is open right through."}),
+    "moai-head": (moai_head, {"name": "Moai head", "category": "figures", "affectsWater": "neutral", "materialNote": "Cast resin with a weathered stone finish. Does not change the water."}),
     "stone-well": (stone_well, {"name": "Old stone well", "category": "garden", "affectsWater": "neutral", "opts": {"clear": [(0, 0, 0.05, 0.024)]},
-                                "materialNote": "Granite with sealed pine and iron-look resin fittings. Inert."}),
+                                "materialNote": "Cast resin with a stone, wood and iron finish. Does not change the water."}),
 }

@@ -1,4 +1,12 @@
-import type { Article, Equipment, Material, Plant, Problem, Species } from "../data/schema";
+import type {
+  Article,
+  Equipment,
+  Material,
+  Plant,
+  Problem,
+  Product,
+  Species,
+} from "../data/schema";
 import type { Issue } from "../domain/types";
 import { names } from "./names";
 
@@ -24,6 +32,8 @@ const within = (label: string): string =>
   /^(Lake|American|Asian|[A-Z][A-Z])/.test(label)
     ? label
     : label.charAt(0).toLowerCase() + label.slice(1);
+/** "24 food" is no count: "24 food products", but "29 heaters". */
+const goods = (kind: string): string => (kind.endsWith("s") ? kind : `${kind} products`);
 
 const flags: Readonly<Record<Species["flags"][number], Explained>> = {
   "fin-nipper": {
@@ -205,6 +215,7 @@ export const library = {
     plants: "Plants",
     materials: "Materials",
     equipment: "Equipment",
+    products: "Products",
     problems: "Health and algae",
     articles: "Guides",
     glossary: "Glossary",
@@ -214,6 +225,7 @@ export const library = {
     plants: "Plant",
     materials: "Material",
     equipment: "Equipment",
+    products: "Product",
     problems: "Problem",
     articles: "Guide",
     glossary: "Term",
@@ -222,7 +234,7 @@ export const library = {
 
   search: {
     label: "Search the library",
-    placeholder: "Fish, plants, problems",
+    placeholder: "Fish, products, problems",
     results: (query: string) => `Results for “${query}”`,
     count: (n: number) => plural(n, "result", "results"),
     capped: (n: number) => `Top ${n} results`,
@@ -235,6 +247,7 @@ export const library = {
       plants: "the plants only",
       materials: "the materials only",
       equipment: "the equipment only",
+      products: "the products only",
       problems: "health and algae only",
       articles: "the guides only",
       glossary: "the glossary only",
@@ -244,12 +257,16 @@ export const library = {
     ask: "Ask about this",
     /** A search that describes a list: "Browse 81 plants for low light". */
     offer: (n: number, what: string) => `Browse ${n.toLocaleString("en-US")} ${what}`,
+    /** The same for equipment and products: "Browse 12 types: heaters". */
+    types: (kind: string) => `types of ${kind}`,
+    sold: (kind: string) => `${goods(kind)} on sale`,
+    fromBrand: (brand: string) => `products from ${brand}`,
     variety: (name: string) => `Variety: ${name}`,
   },
 
   home: {
     intro: (animals: number, plants: number, guides: number) =>
-      `Browse ${animals.toLocaleString("en-US")} animals, ${plants} plants and ${guides} guides. Compare materials and equipment or check signs of trouble.`,
+      `Browse ${animals.toLocaleString("en-US")} animals, ${plants} plants and ${guides} guides. Compare equipment and products or check signs of trouble.`,
     lineUp: "Possible matches for your tank",
     lineUpSample: "Possible matches for the sample tank",
     lineUpNote:
@@ -259,7 +276,9 @@ export const library = {
     lineUpLaterNote:
       "They suit the tank and each other once the water is safe. Shown at adult size to the same scale.",
     lineUpNone: (full: boolean) =>
-      full ? "Your tank has no room for new animals" : "No easy animal suits your tank as it is",
+      full
+        ? "Your tank has no room for new animals"
+        : "No easy fish or shrimp suits your tank as it is",
     lineUpNoneNote: "These suit many other home tanks, shown at adult size to the same scale.",
     lineUpNoneLink: "See what lives in yours",
     allAnimals: (n: number) => `Browse all ${n.toLocaleString("en-US")} animals`,
@@ -279,6 +298,9 @@ export const library = {
     equipment: "Equipment",
     equipmentNote: "How to choose the right size, compare costs and care for your equipment.",
     allEquipment: (n: number) => `Browse all ${n} items`,
+    products: "Products in US shops",
+    productsNote: "Check what each product does, what it costs and whether it suits your tank.",
+    allProducts: (n: number) => `Browse all ${n} products`,
     glossary: "Glossary",
     glossaryNote: (n: number) => `${n} terms explained in a sentence or two.`,
     letter: (letter: string) => `Terms starting with ${letter}`,
@@ -307,6 +329,7 @@ export const library = {
     plants: (n: number) => plural(n, "plant", "plants"),
     materials: (n: number) => plural(n, "material", "materials"),
     equipment: (n: number) => plural(n, "item", "items"),
+    products: (n: number) => plural(n, "product", "products"),
     problems: (n: number) => plural(n, "problem", "problems"),
     guides: (n: number) => plural(n, "guide", "guides"),
     terms: (n: number) => plural(n, "term", "terms"),
@@ -316,7 +339,7 @@ export const library = {
     label: "Tank fit",
     filter: { any: "Any tank", yes: "Suits your tank", maybe: "Now or with changes" },
     now: {
-      any: "For any tank",
+      any: "All results",
       yes: "For your tank",
       maybe: "For your tank, now or with changes",
     },
@@ -324,6 +347,295 @@ export const library = {
     maybeShort: "Possible with changes",
     noShort: "Unsuitable for your tank",
     topics: issueTopics,
+  },
+
+  products: {
+    placeholder: "Brand or product name",
+    price: "Price",
+    kind: "Kind",
+    allKinds: "All kinds",
+    brand: "Brand",
+    allBrands: "All brands",
+    treats: "Sold for",
+    anyProblem: "Any problem",
+    /** In the order in which somebody sets up a tank. */
+    kinds: {
+      kit: "Starter kits",
+      filter: "Filters",
+      heater: "Heaters",
+      light: "Lights",
+      air: "Air pumps",
+      co2: "CO2",
+      conditioner: "Water conditioners",
+      bacteria: "Filter bacteria",
+      test: "Tests and meters",
+      "water-additive": "Water additives",
+      media: "Filter media",
+      fertiliser: "Fertilisers",
+      food: "Food",
+      tool: "Tools",
+      medicine: "Medicines",
+      substrate: "Soil, sand and gravel",
+      ornament: "Ornaments and hides",
+      "plastic-plant": "Artificial plants",
+    } satisfies Labels<Product["kind"]>,
+    kindOne: {
+      kit: "Starter kit",
+      filter: "Filter",
+      heater: "Heater",
+      light: "Light",
+      air: "Air pump",
+      co2: "CO2 equipment",
+      conditioner: "Water conditioner",
+      bacteria: "Filter bacteria",
+      test: "Test or meter",
+      "water-additive": "Water additive",
+      media: "Filter media",
+      fertiliser: "Fertiliser",
+      food: "Food",
+      tool: "Tool",
+      medicine: "Medicine",
+      substrate: "Substrate (material on the bottom)",
+      ornament: "Ornament or hide",
+      "plastic-plant": "Artificial plant",
+    } satisfies Labels<Product["kind"]>,
+    now: {
+      allKinds: "All kinds",
+      allBrands: "from any brand",
+      brand: (name: string) => `from ${name}`,
+      anyTank: "for any tank",
+      mine: (size: string) => `suited to your ${size} tank`,
+      /** No medicine is called suitable. */
+      mineMedicine: "with no known risk to your animals",
+      anyProblem: "for any problem",
+      treats: (problem: string) => `sold for ${problem}`,
+      sorts: { size: "smallest first", name: "in alphabetical order", price: "lowest price first" },
+    },
+    sorts: { size: "Smallest first", name: "Name", price: "Lowest price first" },
+    tank: "Tank",
+    anyTank: "Any tank",
+    mine: (size: string) => `Suits your ${size} tank`,
+    mineMedicine: "No known risk to your animals",
+    yourTank: "Your tank",
+    noneWithoutRisk: "No medicine here is without risk to your animals",
+    noneWithoutRiskNote: "Each may harm your animals or hasn’t been shown safe for them.",
+    separateTank: "How to treat a fish in a separate tank",
+    examples: "These are examples from US shops. Waterline doesn’t recommend any brand.",
+    care: "For the water and the animals",
+    medicine: "Medicines",
+    medicineNote:
+      "Identify the problem first. The wrong medicine can delay treatment by days and harm healthy animals.",
+    bed: "On the bottom",
+    byProblem: "Choose by problem",
+    allMedicines: (n: number) => `Browse all ${n} medicines`,
+    /** A row with many of its kind, folded after the first ones. */
+    others: "Other types",
+
+    pack: "Sold as",
+    size: "Size",
+    sizeNote: "Length, width and height",
+    opening: "Widest opening",
+    flow: "Rated flow",
+    flowNote:
+      "The maker measures flow with an empty filter. Filter material and trapped dirt slow the flow.",
+    flowValue: (volume: string) => `${volume} an hour`,
+    watts: "Power",
+    wattsValue: (watts: number) => `${watts} W`,
+    makerTank: "Tank size on the box",
+    makerTankNote: "The maker gives this size. Waterline checks what your own tank needs.",
+    upTo: (size: string) => `up to ${size}`,
+    forTanks: (size: string) => `for tanks of ${size}`,
+    lasts: "Total water treated per pack",
+    lastsNote: "The maker’s estimate for the whole pack at the usual rate on the label.",
+    active: "What is in it",
+    priceNote: (month: string) => `US shop prices, checked in ${month}`,
+    facts: "Details",
+    goodFor: "When to choose it",
+    watchOut: "What to watch out for",
+    lowConfidence: "Check the label carefully. Sources are limited or disagree about this product.",
+    typePicture: "Shows the type, not this exact model.",
+    piecePicture: "Waterline’s 3D model shows a similar item. This isn’t a product photo.",
+    aboutType: (name: string) => `How to choose: ${name}`,
+    aboutMaterial: (name: string) => `What it does to the water: ${name}`,
+    more: (kind: string) => `More ${kind}`,
+    alternatives: "Others for the same job",
+    alsoSold: (names: string) => `Also sold as ${names}.`,
+
+    soldAs: "Sold as",
+    soldAsNote: "Examples from US shops. Those that suit your tank come first.",
+    soldAsPlain: "Examples from US shops.",
+    allSold: (n: number, kind: string) => `Browse all ${n} ${goods(within(kind))}`,
+
+    fit: {
+      size: "Made for tanks your size",
+      tooSmall: "Made for smaller tanks",
+      tooLarge: "Made for larger tanks",
+      flow: "The flow suits your tank",
+      weakFlow: "Too little flow for your tank",
+      strongFlow: "More flow than your tank needs",
+      heat: (count: number) =>
+        count > 1
+          ? `Use ${count} heaters for the power your tank needs`
+          : "The right power for your tank",
+      weakHeat: (count: number) =>
+        count > 1 ? `Too weak for your tank, even with ${count}` : "Too weak for your tank",
+      strongHeat: "More power than your tank needs",
+      anyPower: (watts: number) => `Several versions are available. Choose ${watts} W`,
+      sameTank: "The size of your tank",
+      smallerTank: "Smaller than your tank",
+      largerTank: "Larger than your tank",
+      noHeater: "Your tank also needs a heater",
+      light: "Suits your light level and length",
+      lightAnyLength: "Suits your light level. Choose the length",
+      otherLight: "A different light level from your plan",
+      dimLight: "Too dim for your plants",
+      tooLong: "Too long for your tank",
+      tooShort: "Leaves the ends of your tank dark",
+      material: "No clash found with your animals",
+      piece: "Fits in your tank",
+      tooWide: "Too large for your tank",
+      tooTall: "Taller than your water is deep",
+      chloramine: "Choose a conditioner that also binds ammonia",
+      harm: "May harm something in your tank",
+    },
+    why: {
+      flow: (rated: string, need: string) =>
+        `It is rated at ${rated} an hour. Your tank needs ${need} an hour.`,
+      calm: (names: string) => `Turn the outlet to the glass. Your ${names} prefer still water.`,
+      heat: (count: number, watts: number) =>
+        count > 1
+          ? `Your tank needs ${count} heaters at ${watts} W each.`
+          : `Your tank needs a heater of ${watts} W.`,
+      tank: (size: string) => `Your tank holds ${size}.`,
+      maker: (size: string) => `The maker lists this for tanks of ${size}.`,
+      light: (level: string) => `Your plan has ${level.toLowerCase()} light.`,
+      length: (length: string) => `Your tank is ${length} long.`,
+      piece: (size: string, tank: string) => `It measures ${size}. Your tank is ${tank}.`,
+      chloramine:
+        "Your tap water contains chloramine. Choose a conditioner that also binds the ammonia left behind when chloramine breaks down.",
+      none: "Your tank makes no difference to this choice.",
+    },
+
+    medicinePage: {
+      /** The answer over the page: who is at risk, by name. */
+      danger: (names: string) => `May harm your ${names}`,
+      poison: "Poison to the animals in your tank",
+      plants: "May harm your plants",
+      filter: "May harm the bacteria in your filter",
+      air: "Can lower oxygen levels in your tank",
+      clear: "No listed warning names anything in your tank",
+      unknown: "No warnings are listed. That doesn’t mean it’s safe",
+      clearNote:
+        "Watch every animal closely after the first dose. A missing warning doesn’t mean it’s safe.",
+      emptyNote: "Your tank has no animals yet.",
+      risks: "What it can harm",
+      risksNote: "From the label and the sources below.",
+      /** Something the text speaks of without a clear warning on record. */
+      mentioned: (names: string) => `The notes below mention your ${names}. Read them first.`,
+      readNotes: "Read the notes below first",
+      readFirst: (names: string) => `Read the notes on your ${names} first`,
+      unproven: (names: string) => `Not proven safe for your ${names}`,
+      filterWord: "filter",
+      unlisted: "Not on record",
+      unlistedNote: (what: string) =>
+        `The sources list no risk to ${what}. That doesn’t prove it’s safe.`,
+      sensitive: (names: string) =>
+        `No warning names your ${names}, but they often react badly to medicines.`,
+      treats: "What it is sold for",
+      treatsNone: "Sources do not confirm that it cures any problem in this library.",
+      notFor: "What it does not treat",
+      before: "Before you start",
+      label:
+        "Follow the label for dose, treatment length and water changes. Waterline doesn’t give doses.",
+      carbonOut:
+        "Remove carbon and other chemical filter media first. They take the medicine out of the water.",
+      carbonStays: "Carbon can stay in the filter. It does not remove this medicine.",
+      carbonUnknown:
+        "Check the label for advice on carbon. It’s unclear whether carbon removes this medicine.",
+      vet: "Ask a vet who treats fish before you use it.",
+      hospital:
+        "Treat the fish in a separate tank if you can. This protects the rest of your tank.",
+    },
+    risks: {
+      ammonia: {
+        title: "Every animal",
+        here: (names: string) =>
+          `Never add this product while your ${names} are in the tank. It’s ammonia.`,
+        none: "Add animals only when both ammonia and nitrite test at zero. This product is ammonia.",
+      },
+      shrimp: {
+        title: "Shrimp, crabs and crayfish",
+        here: (names: string) =>
+          `Do not use it with your ${names} in the tank. It can harm or kill them.`,
+        none: "It can harm or kill shrimp, crabs and crayfish. Your tank has none of these.",
+      },
+      snails: {
+        title: "Snails and clams",
+        here: (names: string) =>
+          `Do not use it with your ${names} in the tank. It can harm or kill them.`,
+        none: "It can harm or kill snails and clams. Your tank has neither.",
+      },
+      salt: {
+        title: "Animals sensitive to salt",
+        here: (names: string) => `Salt can harm your ${names}.`,
+        none: "Salt harms catfish, loaches, shrimp and snails. You keep none.",
+      },
+      "scaleless-fish": {
+        title: "Catfish, loaches and fish without scales",
+        here: (names: string) =>
+          `Your ${names} can be more sensitive to it than other fish. Check what the label says about them.`,
+        none: "These fish can be more sensitive to this product than other fish. Your tank has none of them.",
+      },
+      "labyrinth-fish": {
+        title: "Bettas and gouramis",
+        here: (names: string) =>
+          `It can harm fish that breathe at the surface, including your ${names}.`,
+        none: "It can harm fish that breathe at the surface. Your tank has no bettas or gouramis.",
+      },
+      plants: {
+        title: "Plants",
+        here: (names: string) => `It can damage your ${names}.`,
+        none: "It can damage plants. Your tank has none.",
+      },
+      "lowers-oxygen": {
+        title: "Oxygen in the water",
+        here: (names: string) =>
+          `Run an air stone throughout treatment. This product lowers oxygen levels, affecting your ${names} first.`,
+        none: "Run an air stone throughout treatment. This product lowers oxygen levels.",
+      },
+      "filter-bacteria": {
+        title: "Bacteria in the filter",
+        here: () => "",
+        none: "Test for ammonia and nitrite every day. This product can kill the bacteria that break down waste.",
+      },
+      "stains-silicone": {
+        title: "Silicone seams",
+        here: () => "",
+        none: "It can permanently stain silicone seams and light-coloured ornaments.",
+      },
+      /** Only ever with the animals that the text speaks of. */
+      named: {
+        title: "Named in the notes",
+        here: () => "",
+        none: "",
+      },
+    },
+    /** What the sources say nothing about: "shrimp, snails and plants". */
+    unlisted: {
+      shrimp: "shrimp",
+      snails: "snails",
+      "scaleless-fish": "scaleless fish",
+      plants: "plants",
+      "filter-bacteria": "filter bacteria",
+    },
+    /** Products on the page of a problem. */
+    forProblem: {
+      title: "Medicines sold for this",
+      note: "Follow the first steps above before buying anything. Medicines with the fewest known risks to your tank appear first.",
+      notFor: (names: string) =>
+        `People also buy these for it, but they do not treat it: ${names}.`,
+      harm: (names: string) => `May harm your ${names}`,
+    },
   },
 
   animals: {
@@ -379,7 +691,7 @@ export const library = {
       care: (level: string) => `${level} to keep`,
       sorts: {
         best: "best match first",
-        name: "in order of name",
+        name: "in alphabetical order",
         small: "smallest first",
         large: "largest first",
         tank: "smallest tank first",
@@ -470,7 +782,8 @@ export const library = {
     /** Which tank the answer is about, for the middle of a sentence. */
     here: { own: "your tank", sample: "the sample tank" },
     checked: (where: string) => `Checked for the animals in ${where}.`,
-    kept: (what: string) => `You already keep ${what}.`,
+    kept: (what: string, planned: boolean) =>
+      planned ? `Your plan already has ${what}.` : `You already keep ${what}.`,
     plantYes: (where: string) => `Yes, it would grow well in ${where}.`,
     plantMaybe: (where: string) => `With changes, it could grow in ${where}.`,
     plantNo: (where: string) => `No, ${where} doesn’t meet the plant’s needs.`,
@@ -558,7 +871,7 @@ export const library = {
       tough: "tough enough for goldfish and cichlids",
       sorts: {
         best: "best match first",
-        name: "in order of name",
+        name: "in alphabetical order",
         short: "shortest first",
         tall: "tallest first",
         easy: "easiest first",

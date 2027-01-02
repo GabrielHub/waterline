@@ -203,7 +203,7 @@ export function Substrate({ ctx }: { ctx: ToolContext }) {
   const { prefs, design } = ctx;
   const state = useToolState(model.substrate.spec, model.substrate.defaults(ctx));
   const { values: v, set } = state;
-  const { need, material, layers } = substrateFor(ctx, v);
+  const { need, material, layers, price } = substrateFor(ctx, v);
   const soilCm = layers && need.litres > 0 ? (layers.baseL * need.averageCm) / need.litres : 0;
   const cautions = layers
     ? soilIssues(
@@ -214,7 +214,6 @@ export function Substrate({ ctx }: { ctx: ToolContext }) {
   const weight = fmtWeight(need.kg, prefs);
   const planted = design.plants.length > 0;
   const barbels = namesWhere(ctx, isBottomFeeder);
-  const price = layers ? layers.price : material?.priceUsdPerKg.map((usd) => usd * need.kg);
   const cost = price?.map((usd) => fmtMoney(Math.round(usd)));
   return (
     <Workbench

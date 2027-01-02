@@ -12,6 +12,14 @@ type Row = readonly [question: string, headline: RegExp | string, verdict?: Answ
 
 /** Questions the way people type them, by subject. Wording belongs to the copy file, so only its names are used here. */
 const QUESTIONS: Record<Exclude<Intent, "why">, readonly Row[]> = {
+  // What is said about them is in products.test.ts.
+  product: [
+    ["will an aquaclear 50 do", /AquaClear 50/],
+    ["is ich-x safe with shrimp", /Ich-X can harm/, "no"],
+    ["how much general cure do i need", say.products.dose],
+    ["seachem purigen", /Purigen/],
+    ["what about a fluval 507", say.products.unknown("Fluval")],
+  ],
   add: [
     [
       "Can I add 6 cardinal tetras?",
@@ -61,12 +69,12 @@ const QUESTIONS: Record<Exclude<Intent, "why">, readonly Row[]> = {
       say.animals.togetherYes("cherry shrimp", "pearl gouramis"),
       "yes",
     ],
-    ["do tiger barbs nip bettas", /tiger barbs.*bettas/i, "no"],
-    ["will angelfish eat my cherry shrimp", /angelfish.*cherry shrimp/i, "no"],
-    ["can two male bettas live together", say.basics.maleBettas],
+    ["do tiger barbs nip bettas", /^tiger barbs.*bettas/i, "info"],
+    ["will angelfish eat my cherry shrimp", /^freshwater angelfish.*cherry shrimp/i, "info"],
+    ["can two male bettas live together", /keep only one/i],
     ["cardinal tetras with discus", /not in this tank.*discus/i, "no"],
     ["cardinal tetras with sterbais corydoras", /should get along/, "yes"],
-    ["Will my goldfish eat the rice fish?", /goldfish will eat/i, "no"],
+    ["Will my goldfish eat the rice fish?", /^goldfish will eat/i, "info"],
     ["is my betta lonely", /isn’t lonely/],
     ["do tetras get lonely", /at least \d+/],
   ],

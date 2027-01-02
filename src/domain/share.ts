@@ -34,11 +34,15 @@ import { WATER_VALUES } from "./water";
  *   version 3   the same as version 2, then which of the water values were measured. Written only when that is known
  *   version 4   the same as version 2, then whether version 3's part follows, then which plant of the plan each plant in
  *               the scene stands for: plants share models. Written only when a plant says so
+ *   version 5   the same as version 4, but each id of something owned is cut at its slash, so that both halves are
+ *               words, and at the end stands the starter kit that the tank is bought as, or an empty text. Written
+ *               only when there is a kit or such an id: "plants/java-fern"
  */
 const VERSION = 1;
 const VERSION_WITH_EXTRAS = 2;
 const VERSION_WITH_MEASURED = 3;
 const VERSION_WITH_PLANTS = 4;
+const VERSION_WITH_PARTS = 5;
 
 /** Positions in these lists are part of the format. Add new values at the end. */
 const SHAPE: readonly TankSpec["shape"][] = ["rectangle", "cube"];
@@ -373,21 +377,26 @@ interface Extras {
   costs?: HomeCosts;
 }
 
-function writeExtras(w: Writer, { heaterWatts, costs }: Extras): void {
+function writeExtras(w: Writer, { heaterWatts, costs }: Extras, hasParts: boolean): void {
   w.pack([heaterWatts === undefined ? 0 : 1, 2], [costs ? 1 : 0, 2]);
   if (heaterWatts !== undefined) w.uint(heaterWatts);
   if (!costs) return;
-  w.list(costs.owned.slice(0, 100), (id) => w.text(id.slice(0, 60)));
+  // Names of plants are long, and a part carries the id of its line as well.
+  w.list(costs.owned.slice(0, 100), (id) =>
+    hasParts
+      ? w.list(id.split("/").slice(0, 2), (half) => w.text(half.slice(0, 60)))
+      : w.text(id.slice(0, 60)),
+  );
   w.int(costs.roomTempC * 10);
   w.uint(costs.pricePerKwh * 10_000);
 }
 
-function readExtras(r: Reader): Extras {
+function readExtras(r: Reader, hasParts: boolean): Extras {
   const [hasWatts, hasCosts] = r.unpack(2, 2);
   const extras: Extras = hasWatts ? { heaterWatts: r.uint(10_000) } : {};
   if (hasCosts)
     extras.costs = {
-      owned: r.list(100, () => r.text(240)),
+      owned: r.list(100, () => (hasParts ? r.list(2, () => r.text(240)).join("/") : r.text(240))),
       roomTempC: within(r.int() / 10, -40, 60),
       pricePerKwh: within(r.uint() / 10_000, 0, 1000),
     };
@@ -404,7 +413,9 @@ function write(w: Writer, d: TankDesign): void {
   const planted = scene.items
     .filter((item) => item.kind === "plant")
     .map(({ plantId }) => (plantId && rows.get(plantId)) || 0);
-  const hasPlants = planted.some((row) => row > 0);
+  const kit = d.costs?.kit ?? "";
+  const hasParts = kit !== "" || (d.costs?.owned.some((id) => id.includes("/")) ?? false);
+  const hasPlants = hasParts || planted.some((row) => row > 0);
   const hasExtras =
     hasPlants ||
     measured !== undefined ||
@@ -412,13 +423,15 @@ function write(w: Writer, d: TankDesign): void {
     extras.costs !== undefined;
 
   w.uint(
-    hasPlants
-      ? VERSION_WITH_PLANTS
-      : measured
-        ? VERSION_WITH_MEASURED
-        : hasExtras
-          ? VERSION_WITH_EXTRAS
-          : VERSION,
+    hasParts
+      ? VERSION_WITH_PARTS
+      : hasPlants
+        ? VERSION_WITH_PLANTS
+        : measured
+          ? VERSION_WITH_MEASURED
+          : hasExtras
+            ? VERSION_WITH_EXTRAS
+            : VERSION,
   );
   w.text(d.name.slice(0, 60));
   w.pack(place(STATUS, d.status), place(PLANTED, d.plantLevel), place(METHOD, d.stockingMethod));
@@ -481,15 +494,16 @@ function write(w: Writer, d: TankDesign): void {
   w.uint(scene.tannins * 100);
   writeSculpt(w, scene.substrate.sculpt);
   writeItems(w, scene.items);
-  if (hasExtras) writeExtras(w, extras);
+  if (hasExtras) writeExtras(w, extras, hasParts);
   if (hasPlants) w.uint(measured ? 1 : 0);
   if (measured) w.pack(...WATER_VALUES.map((key) => [measured.includes(key) ? 1 : 0, 2] as const));
   if (hasPlants) for (const row of planted) w.uint(row);
+  if (hasParts) w.text(kit.slice(0, 60));
 }
 
 function read(r: Reader): TankDesign {
   const version = r.uint();
-  if (version < VERSION || version > VERSION_WITH_PLANTS) throw new RangeError("Unknown version");
+  if (version < VERSION || version > VERSION_WITH_PARTS) throw new RangeError("Unknown version");
   const name = r.text(240);
   const [status, planted, method] = r.unpack(STATUS.length, PLANTED.length, METHOD.length);
   const day = r.uint(100_000);
@@ -579,7 +593,8 @@ function read(r: Reader): TankDesign {
     tannins,
     items: readItems(r),
   };
-  const { heaterWatts, costs } = version >= VERSION_WITH_EXTRAS ? readExtras(r) : {};
+  const { heaterWatts, costs } =
+    version >= VERSION_WITH_EXTRAS ? readExtras(r, version >= VERSION_WITH_PARTS) : {};
   const hasPlants = version >= VERSION_WITH_PLANTS;
   if (hasPlants ? r.uint(1) === 1 : version >= VERSION_WITH_MEASURED) {
     const flags = r.unpack(...WATER_VALUES.map(() => 2));
@@ -590,6 +605,8 @@ function read(r: Reader): TankDesign {
       const row = item.kind === "plant" ? r.uint(plants.length) : 0;
       if (row > 0) item.plantId = plants[row - 1].plantId;
     }
+  const kit = version >= VERSION_WITH_PARTS ? r.text(240) : "";
+  if (kit && costs) costs.kit = kit;
   if (!r.done) throw new RangeError("Share code has extra data");
   if (heaterWatts !== undefined) equipment.heaterWatts = heaterWatts;
 

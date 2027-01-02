@@ -8,6 +8,7 @@ const SEGMENTS: Readonly<Record<LibraryKind, string>> = {
   plants: "plants",
   materials: "materials",
   equipment: "equipment",
+  products: "products",
   problems: "health",
   articles: "guides",
   glossary: "glossary",

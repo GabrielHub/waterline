@@ -7,7 +7,7 @@ import { goesWith, isRiftTank } from "../../../domain/compatibility";
 import { appeal } from "../../../domain/findAnimals";
 import { isPestControl, isStowaway } from "../../../domain/limits";
 import { notReady } from "../../../domain/readings";
-import { litresEach, stocking, stockRows } from "../../../domain/stocking";
+import { litresEach, stocking, stockRows, tankFit } from "../../../domain/stocking";
 import type { Preferences, TankDesign } from "../../../domain/types";
 import { pictureOf } from "../../../ui";
 import type { Assessment } from "./assess";
@@ -30,6 +30,11 @@ type Level = Species["levels"][number];
 const LEVELS: readonly Level[] = ["top", "mid", "bottom"];
 /** A suggestion should leave room for a missed water change. */
 const LEAVE_ROOM_PERCENT = 88;
+
+/** A first shop is mostly a chain store, which has few of the rarer animals. What is not known counts for nothing. */
+const AT_HAND = { chain: 1, specialist: -0.3, order: -1 } as const;
+const atHand = ({ soldAt }: Species, { goals }: TankDesign): number =>
+  goals.experience === "new" && soldAt ? AT_HAND[soldAt] : 0;
 
 /** Filter feeders take their food from the water, so algae is no reason to add one. */
 const isGrazer = (s: Species): boolean =>
@@ -110,8 +115,13 @@ export function suggest(
     grazers: residents.some(isGrazer),
     largest: Math.max(0, ...residents.map((s) => s.sizeCm)),
   };
+  // A tank that is small for the fish in it has no room for other fish, whatever the level says.
+  const small = residents.some((s) => tankFit(design, s).shortfall === "warn");
   const ranked = newcomers(assessments, kept)
-    .filter(({ fit, species }) => fit === "fits" && goesWith(residents, species))
+    .filter(
+      ({ fit, species }) =>
+        fit === "fits" && goesWith(residents, species) && !(small && species.kind === "fish"),
+    )
     .map(({ species, group }) => {
       const after = ((usedL + litresEach(species, method) * group) * 100) / capacityL;
       const { value, reason } = role(species, tank);
@@ -121,7 +131,7 @@ export function suggest(
       const seen = pictureOf(species).kind === "own" ? 0.5 : 0;
       return {
         suggestion: { species, count: group, reason, percent: after },
-        score: appeal(species) + value + seen - again - pace,
+        score: appeal(species) + value + seen + atHand(species, design) - again - pace,
       };
     })
     .filter(({ suggestion }) => suggestion.percent <= LEAVE_ROOM_PERCENT)

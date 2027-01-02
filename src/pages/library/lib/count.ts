@@ -8,6 +8,7 @@ const COUNTED: Readonly<Record<LibraryKind, (n: number) => string>> = {
   plants: copy.plants,
   materials: copy.materials,
   equipment: copy.equipment,
+  products: copy.products,
   problems: copy.problems,
   articles: copy.guides,
   glossary: copy.terms,

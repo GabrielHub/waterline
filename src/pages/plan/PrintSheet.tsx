@@ -10,7 +10,8 @@ import { grossLitres, hasBed, waterLitres } from "../../domain/geometry";
 import { sentence } from "../../domain/names";
 import type { Task } from "../../domain/schedule";
 import { stocking, stockRows } from "../../domain/stocking";
-import type { Preferences, TankDesign } from "../../domain/types";
+import type { ShoppingItem, ShoppingList } from "../../domain/shopping";
+import type { Issue, Preferences, TankDesign } from "../../domain/types";
 import { tankSizeName } from "../../domain/tankSize";
 import {
   fmtLength,
@@ -20,19 +21,22 @@ import {
   fmtWater,
   fmtWeight,
 } from "../../domain/units";
-import { useTankTools } from "../../ui";
 import { displayName } from "../stock/logic/text";
 import { bagText, bedAmount, floorLoad } from "./logic/ground";
 import { groupOf, rhythmOf } from "./logic/jobs";
+import type { NextStep } from "./logic/next";
 import { plantingPlan } from "./logic/planting";
+import { examplesOf } from "./logic/shopping";
+import type { ShopProducts } from "./logic/shopping";
 import type { Part, SizingCheck } from "./logic/sizing";
 import { formatMeasure } from "./logic/water";
 import type { Reading } from "./logic/water";
 import { fmtDate, fmtDay } from "./shared/dates";
+import type { Paper } from "./shared/usePrinting";
 import "./print.css";
 
 const copy = planCopy.print;
-/** With today’s jobs above it, a plan of the usual size fits on three sheets. */
+/** With today’s jobs above it, a tank of the usual size fits on three sheets. */
 const EMPTY_LOG_ROWS = 16;
 
 function Table({
@@ -89,19 +93,67 @@ function usePrintDate(): string {
   return today;
 }
 
-/** Prints when the tank menu asked for it, on this page or on another one that led here. */
-function usePrinting(): void {
-  const wanted = useTankTools((s) => s.printing);
-  useEffect(() => {
-    // Asked of the store again, because an effect can run twice.
-    if (!wanted || !useTankTools.getState().printing) return;
-    useTankTools.setState({ printing: false });
-    // After the menu has gone and the page has been drawn. The browser stands still while it prints.
-    window.setTimeout(() => void document.fonts.ready.then(() => window.print()), 300);
-  }, [wanted]);
+/** What has to be bought, trip by trip, with a box to tick at the shelf. What is there already stays out. */
+function ListSheet({ list, products }: Pick<PrintSheetProps, "list" | "products">) {
+  const { products: example, or } = planCopy.shopping;
+  /** What to look for, and names that stand on the shelf. */
+  const help = (item: ShoppingItem): string => {
+    const names = examplesOf(item, products).map(({ name }) => name);
+    return [item.detail, names.length ? `${example} ${names.join(or)}.` : null]
+      .filter(Boolean)
+      .join(" ");
+  };
+  const trips = list.trips.flatMap((trip) => {
+    const items = trip.items.filter((item) => !item.owned);
+    return items.length ? [{ ...trip, items }] : [];
+  });
+  if (!trips.length) return null;
+  return (
+    <section className="plan-sheet-list">
+      <h2>{planCopy.sections.shopping}</h2>
+      {trips.map(({ id, title, note, items, low, high }) => (
+        <section key={id}>
+          <h3>{title}</h3>
+          {note && <p>{note}</p>}
+          <table>
+            <tbody>
+              {items.map((item) => (
+                <tr key={item.id}>
+                  <td>
+                    <span className="plan-sheet-box" />
+                  </td>
+                  <td>
+                    {item.label}
+                    <small>{help(item)}</small>
+                  </td>
+                  <td>{fmtMoneyRange(item.low, item.high)}</td>
+                </tr>
+              ))}
+              <tr className="plan-sheet-total">
+                <td />
+                <td>
+                  <strong>{copy.toPay}</strong>
+                </td>
+                <td>
+                  <strong>{fmtMoneyRange(low, high)}</strong>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      ))}
+    </section>
+  );
 }
 
 interface PrintSheetProps {
+  paper: Paper;
+  /** What is wrong with the plan, most serious first. */
+  fixes: readonly NextStep[];
+  /** Cautions that the owner lives with. */
+  watched: readonly Issue[];
+  list: ShoppingList;
+  products: ShopProducts;
   design: TankDesign;
   /** False for the sample tank, which nobody looks after. */
   own: boolean;
@@ -115,6 +167,11 @@ interface PrintSheetProps {
 
 /** The plan on paper, for the shop and for the cupboard door. Only there when the page is printed. */
 export function PrintSheet({
+  paper,
+  fixes,
+  watched,
+  list,
+  products,
   design,
   own,
   kb,
@@ -127,12 +184,12 @@ export function PrintSheet({
   const { tank } = design;
   const { filterType, turnover } = design.equipment;
   const today = usePrintDate();
-  usePrinting();
   const level = stocking(design, kb, prefs);
   const bed = bedAmount(design, kb, prefs);
   const { weight } = floorLoad(design, kb);
   const planting = plantingPlan(design, kb, prefs);
-  const dated = own && design.status !== "planning";
+  const planning = design.status === "planning";
+  const dated = own && !planning;
   const due = tasks.filter((task) => groupOf(task, dated) === "due");
   const say = planCopy.equipment;
   const setting: Record<Part, string> = {
@@ -148,12 +205,8 @@ export function PrintSheet({
     air: design.equipment.airStone ? say.airOn : copy.none,
     lid: tank.lid ? say.lidOn : copy.none,
   };
-  return (
-    <div className="plan-sheet hidden print:block">
-      <header>
-        <h1>{design.name}</h1>
-        <p>{copy.made(fmtDate(today))}</p>
-      </header>
+  const plan = (
+    <>
       {/* Whoever takes the sheet to the tank reads first what cannot wait. */}
       {due.length > 0 && (
         <Table
@@ -230,13 +283,18 @@ export function PrintSheet({
       <Table
         title={copy.costs}
         rows={[
-          ...costs.oneOff
-            .filter((l) => !l.owned)
-            .map((l) => [l.label, fmtMoneyRange(l.low, l.high)]),
-          [
-            <strong key="setup">{planCopy.costs.setup}</strong>,
-            fmtMoneyRange(costs.setup.low, costs.setup.high),
-          ],
+          // What a planned tank takes has a page of its own.
+          ...(planning
+            ? [
+                [
+                  <strong key="setup">{planCopy.costs.setup}</strong>,
+                  fmtMoneyRange(costs.setup.low, costs.setup.high),
+                ],
+              ]
+            : list.trips
+                .flatMap((trip) => trip.items)
+                .filter((item) => !item.owned)
+                .map((item) => [item.label, fmtMoneyRange(item.low, item.high)])),
           [
             <strong key="monthly">{planCopy.costs.monthly}</strong>,
             fmtMoneyRange(costs.running.low, costs.running.high),
@@ -250,13 +308,39 @@ export function PrintSheet({
           .filter((t) => !due.includes(t) && groupOf(t, dated) !== "done")
           .map((t) => [t.title, t.frequency, planCopy.jobs.minutes(t.minutes)])}
       />
-      <Table
-        title={copy.log}
-        head={[copy.date, ...rows.map((r) => planCopy.water.measures[r.measure]), copy.changed]}
-        rows={Array.from({ length: EMPTY_LOG_ROWS }, () =>
-          Array.from({ length: rows.length + 2 }, () => ""),
-        )}
-      />
+      {/* Water is logged once there is some. Until then the last pages go along to the shop. */}
+      {planning ? (
+        <ListSheet list={list} products={products} />
+      ) : (
+        <Table
+          title={copy.log}
+          head={[copy.date, ...rows.map((r) => planCopy.water.measures[r.measure]), copy.changed]}
+          rows={Array.from({ length: EMPTY_LOG_ROWS }, () =>
+            Array.from({ length: rows.length + 2 }, () => ""),
+          )}
+        />
+      )}
+    </>
+  );
+  return (
+    <div className="plan-sheet hidden print:block" data-paper={paper}>
+      <header>
+        <h1>{design.name}</h1>
+        <p>{copy.made(fmtDate(today))}</p>
+      </header>
+      {/* A warning can still stop a bad purchase, so it stands before everything else. */}
+      {fixes.length > 0 && (
+        <Table
+          title={planning ? copy.fixFirst : copy.fix}
+          rows={fixes.map(({ id, title, detail }) => [<strong key={id}>{title}</strong>, detail])}
+        />
+      )}
+      {watched.length > 0 && (
+        <p className="plan-sheet-watched">
+          <strong>{copy.watching}:</strong> {watched.map(({ title }) => title).join(". ")}.
+        </p>
+      )}
+      {paper === "list" ? <ListSheet list={list} products={products} /> : plan}
     </div>
   );
 }

@@ -9,6 +9,7 @@ import {
   capacityLitres,
   headroom,
   litresEach,
+  mostKept,
   stocking,
   tankFit,
 } from "./stocking";
@@ -223,6 +224,35 @@ describe("tank size", () => {
     expect(tankFit(cube, fish({ activity: 2 })).shortfall).toBeNull();
     expect(tankFit(cube, fish({ activity: 4 })).shortfall).toBe("note");
     expect(tankFit(plan(80, 40, 40, []), fish({ activity: 2 })).shortfall).toBe("note");
+  });
+
+  it("has a step between the two for a group of small, peaceful fish, when only water is missing", () => {
+    // 68 litres of 100, in a tank that is long enough, a little short, and too short.
+    const tank = (lengthCm: number) => plan(lengthCm, 30, (68 * 1000) / (lengthCm * 30), []);
+    const small = { sizeCm: 4, minGroup: 8, activity: 3 } as const;
+    expect(tankFit(tank(100), fish(small))).toMatchObject({ shortfall: "warn", workable: false });
+    expect(tankFit(tank(82), fish(small)).shortfall).toBe("warn");
+    expect(tankFit(tank(75), fish(small)).shortfall).toBe("stop");
+    for (const other of [
+      { sizeCm: 7 },
+      { temperament: "semi-aggressive" },
+      { difficulty: "advanced" },
+      { kind: "shrimp" },
+      { minTankL: 110 },
+    ] as const)
+      expect(tankFit(tank(100), fish({ ...small, ...other })).shortfall).toBe("stop");
+  });
+
+  it("leaves room for one group where the tank is small for it, however low the level", () => {
+    const tank = plan(100, 30, 22.7, []);
+    const near = fish({ sizeCm: 3, minGroup: 8, activity: 3 });
+    const own = { ...kb, speciesById: new Map([[near.id, near]]) };
+    expect(mostKept(tank, near)).toBe(8);
+    expect(headroom(tank, own, near)).toBe(8);
+    const kept = { ...tank, livestock: [{ speciesId: near.id, count: 8 }] };
+    expect(headroom(kept, own, near)).toBe(0);
+    expect(stocking(kept, own).perSpecies[0]).toMatchObject({ fits: true, headroom: 0 });
+    expect(stocking(kept, own).percent).toBeLessThan(60);
   });
 
   it("counts room in a tank that is a little small", () => {

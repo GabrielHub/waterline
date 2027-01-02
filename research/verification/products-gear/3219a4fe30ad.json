@@ -1,0 +1,45 @@
+{
+ "file": "products-gear",
+ "ids": [
+  "flipper-standard-float",
+  "eheim-autofeeder"
+ ],
+ "hashes": {
+  "flipper-standard-float": "9fdc3e98689c",
+  "eheim-autofeeder": "7f6da19709d2"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "flipper-standard-float",
+  "eheim-autofeeder"
+ ],
+ "corrections": [
+  {
+   "id": "flipper-standard-float",
+   "path": "watchOut",
+   "current": "\"It comes with a steel blade for glass. Acrylic tanks need the separate plastic blades. Replace a worn blade before it marks the glass.\"",
+   "proposed": "\"Both blades are included. Use steel on glass and plastic on acrylic. Check for trapped sand and small animals before cleaning. Handle sharp blades by their tabs.\"",
+   "reason": "Flipper's [product page](https://flippercleaner.com/products/floating-flipper-standard-2-in-1-magnetic-aquarium-algae-cleaner) confirms both blades are included. Its safety guidance also warns about trapped sand, attached animals and sharp blade edges.",
+   "sourceUrl": "https://flippercleaner.com/pages/6-tips-for-using-your-flipper",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-autofeeder",
+   "path": "watchOut",
+   "current": "\"Test the portion over a plate for a few days before you go away, because overfeeding an empty house is a common way to lose fish. Some shops have stopped selling it.\"",
+   "proposed": "\"Test portions for several days before leaving to avoid overfeeding. Use alkaline AA batteries only. Keep the rear air intake clear and away from humid tank air. Replace low batteries promptly.\"",
+   "reason": "EHEIM prohibits rechargeable batteries and warns against exposing the air intake to humid aquarium air. The feeder stops automatically about three days after its low-battery warning, which matters during holidays.",
+   "sourceUrl": "https://eheim.com/media/9e/be/53/1736680722/3581_Futterautomat_-07-20.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "eheim-autofeeder",
+   "note": "The claim that some shops have stopped selling it is uncertain. Chewy currently says temporarily unavailable, while SaltwaterAquarium.com lists it in stock at $54.95."
+  }
+ ]
+}

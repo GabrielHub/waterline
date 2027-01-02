@@ -48,8 +48,10 @@ const FIRST = {
 const HOSE_GAP_CM = 5;
 const keyOf = (d: Dims): string => `${d.lengthCm}x${d.widthCm}x${d.heightCm}`;
 const litres = (d: Dims): number => (d.lengthCm * d.widthCm * d.heightCm) / 1000;
-/** Px to the cm on a wide screen, where all sizes stand in one row. */
+/** Px to the cm on a wide screen, where up to a dozen sizes stand in two rows at most. */
 const SHELF_SCALE = 1.54;
+/** More than these do not stand in one row, and a short last row must not be spread over the whole width. */
+const ONE_ROW = 9;
 export function Size({ form, patch, design, kb, prefs }: StepProps) {
   const phone = useIsPhone();
   const wide = useMedia("(width >= 88rem)");
@@ -121,7 +123,7 @@ export function Size({ form, patch, design, kb, prefs }: StepProps) {
             value={form.tank && keyOf(form.tank)}
             onChange={(id) => patch({ tank: presets.find(({ size }) => keyOf(size) === id)?.size })}
             scale={phone ? 0.74 : wide ? SHELF_SCALE : 1.5}
-            className="min-[88rem]:justify-between"
+            className={presets.length > ONE_ROW ? undefined : "min-[88rem]:justify-between"}
           />
           <p className="max-w-[60ch]">{copy.kindsMean}</p>
         </>

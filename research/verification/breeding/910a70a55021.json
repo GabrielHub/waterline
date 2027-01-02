@@ -1,0 +1,72 @@
+{
+ "file": "breeding",
+ "ids": [
+  "synodontis-petricola",
+  "tadpole-shrimp",
+  "threadfin-rainbowfish",
+  "three-spined-stickleback",
+  "three-spot-gourami",
+  "three-stripe-corydoras",
+  "tiger-barb",
+  "tiger-hillstream-loach",
+  "tiger-shrimp",
+  "twig-catfish",
+  "vampire-crab",
+  "variatus-platy",
+  "white-cloud-mountain-minnow",
+  "x-ray-tetra",
+  "zebra-danio",
+  "zebra-pleco-l046"
+ ],
+ "hashes": {
+  "synodontis-petricola": "f8996d6c41eb",
+  "tadpole-shrimp": "a6b172750893",
+  "threadfin-rainbowfish": "d49a644b604e",
+  "three-spined-stickleback": "8bd798387785",
+  "three-spot-gourami": "a173f6d33635",
+  "three-stripe-corydoras": "24a601a8d304",
+  "tiger-barb": "6502db94b836",
+  "tiger-hillstream-loach": "e68f0648550c",
+  "tiger-shrimp": "a001e8823ab6",
+  "twig-catfish": "b01e094387e8",
+  "vampire-crab": "c4c745945da0",
+  "variatus-platy": "1ef1c332a588",
+  "white-cloud-mountain-minnow": "61af7d73e7fb",
+  "x-ray-tetra": "393d9154730d",
+  "zebra-danio": "5818a47329d1",
+  "zebra-pleco-l046": "0e5beea915c4"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "synodontis-petricola",
+  "tadpole-shrimp",
+  "threadfin-rainbowfish",
+  "three-spined-stickleback",
+  "three-spot-gourami",
+  "three-stripe-corydoras",
+  "tiger-barb",
+  "tiger-hillstream-loach",
+  "tiger-shrimp",
+  "twig-catfish",
+  "vampire-crab",
+  "variatus-platy",
+  "white-cloud-mountain-minnow",
+  "x-ray-tetra",
+  "zebra-danio",
+  "zebra-pleco-l046"
+ ],
+ "corrections": [
+  {
+   "id": "tadpole-shrimp",
+   "path": "note",
+   "current": "\"Most need no mate. Eggs are dropped in the sand and must dry out fully before they can hatch. Let the sand dry when the adults die, then add fresh water to start again.\"",
+   "proposed": "\"Most need no mate. Eggs are dropped in the sand and usually hatch better after drying, though some hatch without it. Let the sand dry when the adults die, then add fresh water to start again.\"",
+   "reason": "Some Triops eggs can hatch in the water where they were laid. Drying improves hatching success but is not always essential.",
+   "sourceUrl": "https://mytriops.com/articles/triops-care/",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": []
+}

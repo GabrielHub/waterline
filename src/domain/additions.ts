@@ -10,7 +10,7 @@ import {
   withAdditions,
 } from "./compatibility";
 import type { Addition } from "./compatibility";
-import { stocking } from "./stocking";
+import { mostKept, stocking } from "./stocking";
 import type { StockingBand } from "./stocking";
 import type { Issue, Livestock, Preferences, Severity, TankDesign } from "./types";
 import { METRIC } from "./units";
@@ -32,6 +32,7 @@ const bySeverity = (a: Issue, b: Issue): number => RANK[a.severity] - RANK[b.sev
 const NUMBER_RULES: ReadonlySet<string> = new Set([
   "group-size",
   "conspecific",
+  "one-male",
   "pair-room",
   "male-ratio",
 ]);
@@ -77,7 +78,8 @@ function judgeFrom(
 ): Judgement {
   const added = speciesIn(additions);
   const after = withAdditions(design, additions);
-  const now = checkTank(after, kb, prefs);
+  // The newcomers can still stay in the shop, so the advice about them is not the advice for animals that live here.
+  const now = checkTank(after, kb, prefs, design);
   const fresh = newIssues(known, now, added.size > 0);
   const isFresh = new Set(fresh.map((i) => i.id));
   // What already harms the ones in the tank would harm the new ones too.
@@ -195,7 +197,8 @@ export function mostThatFit(
   const kept = design.livestock.find((l) => l.speciesId === species.id)?.count ?? 0;
   const least = Math.max(1, species.minGroup - kept);
   // Group rules make small numbers fail and large ones pass, so the search starts from the top.
-  for (let n = Math.floor(upTo); n >= least; n -= 1) {
+  const most = Math.min(upTo, mostKept(design, species) - kept);
+  for (let n = Math.floor(most); n >= least; n -= 1) {
     if (level(n) > limit) continue;
     const { issues } = judgeFrom(design, kb, adding(n), prefs, known);
     if (!issues.some((i) => i.severity === "stop" || (i.severity === "warn" && isAboutNumber(i))))

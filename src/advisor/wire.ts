@@ -25,9 +25,10 @@ export const deskRequest = z.object({
   tests: z.array(waterTest).max(5),
   costs: z
     .object({
-      owned: z.array(z.string().max(80)).max(60),
+      owned: z.array(z.string().max(80)).max(100),
       roomTempC: z.number().min(-20).max(50),
       pricePerKwh: z.number().min(0).max(10),
+      kit: z.string().max(80).optional(),
     })
     .optional(),
   prefs: z.object({

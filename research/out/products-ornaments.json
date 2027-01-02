@@ -1,0 +1,2390 @@
+[
+  {
+    "id": "penn-plax-enchanted-castle-small",
+    "brand": "Penn-Plax",
+    "model": "Enchanted Castle, small",
+    "aliases": [
+      "Tide & Treasure Enchanted Castle",
+      "RRW11",
+      "Age of Magic castle",
+      "pen plax castle",
+      "small fish tank castle"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "resin-castle",
+    "summary": "A small painted resin castle on a rocky hill, about 15 cm tall, with three little archways.",
+    "sizeCm": [
+      9.5,
+      7,
+      15.2
+    ],
+    "openingCm": 3.2,
+    "goodFor": "Shrimp and very small fish in a tank of about 20 L or more, where a full size castle would take the whole floor.",
+    "watchOut": "The biggest hole is about 3 cm across, so it is no hide for a grown betta or a goldfish. Shops list slightly different sizes and very different prices.",
+    "priceUsd": [
+      8.99,
+      24.99
+    ],
+    "sources": [
+      {
+        "title": "Tide & Treasure Enchanted Castle, small, Penn-Plax",
+        "url": "https://eorder.pennplax.com/rrw11"
+      },
+      {
+        "title": "Penn-Plax Enchanted Castle small, Tractor Supply",
+        "url": "https://www.tractorsupply.com/tsc/product/penn-plax-enchanted-castle-small-5-in-rrw11"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-mermaid-castle-medium",
+    "brand": "Top Fin",
+    "model": "Mermaid Castle, medium",
+    "aliases": [
+      "PetSmart castle",
+      "mermaid castle ornament",
+      "pink castle fish tank"
+    ],
+    "kind": "ornament",
+    "asset": "resin-castle",
+    "summary": "A pink, blue and purple castle about 17 cm at its longest. PetSmart sells it as its own brand.",
+    "sizeCm": [
+      10.7,
+      15.6,
+      16.8
+    ],
+    "goodFor": "A bright centrepiece in a tank of about 40 L or more with small community fish.",
+    "watchOut": "The listing gives no opening sizes, so check each doorway against your largest fish in the shop. Avoid painted pieces with plecos, which rasp surfaces.",
+    "priceUsd": [
+      19.99,
+      19.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Mermaid Castle, medium, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-mermaid-castle-aquarium-ornament---fish-tank-decor---medium-51827.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-aqua-castle-small",
+    "brand": "Imagitarium",
+    "model": "Aqua Castle, small",
+    "aliases": [
+      "Petco castle",
+      "aqua castle",
+      "small castle ornament"
+    ],
+    "kind": "ornament",
+    "asset": "resin-castle",
+    "summary": "A small castle about 12 cm tall, sold by Petco under its own brand.",
+    "sizeCm": [
+      10.2,
+      8.9,
+      12.1
+    ],
+    "goodFor": "Small tanks where you want a castle that still leaves open floor and swimming room.",
+    "watchOut": "At this size the doorways suit shrimp and small fish at most. Feel inside them for sharp seams before it goes in with a long-finned betta.",
+    "priceUsd": [
+      9.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Aqua Castle, small, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-aqua-castle-aquarium-decor"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-wizard-castle",
+    "brand": "Imagitarium",
+    "model": "Wizard Castle, 37 cm",
+    "aliases": [
+      "Petco wizard castle",
+      "large castle ornament",
+      "big fish tank castle"
+    ],
+    "kind": "ornament",
+    "asset": "resin-castle",
+    "summary": "A very large castle, about 33 cm long and 37 cm tall, that becomes the whole scene in the tank.",
+    "sizeCm": [
+      33,
+      21.6,
+      37.5
+    ],
+    "goodFor": "Deep show tanks with at least 45 cm of height inside, where smaller ornaments look lost.",
+    "watchOut": "It is taller than many common tanks are deep, so measure from the substrate to the rim first. Feel inside every opening for rough spots, and allow for the water it pushes out.",
+    "priceUsd": [
+      89.99,
+      89.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Wizard Castle, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-wizard-castle"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "exotic-environments-crumbling-castle",
+    "brand": "Exotic Environments",
+    "model": "Forgotten Ruins Crumbling Castle, 25 cm",
+    "aliases": [
+      "Blue Ribbon crumbling castle",
+      "forgotten ruins castle",
+      "blue ribbon castle",
+      "exotic enviroments castle"
+    ],
+    "kind": "ornament",
+    "asset": "resin-castle",
+    "summary": "A tall ruined castle tower about 25 cm high on a narrow base, made by Blue Ribbon.",
+    "sizeCm": [
+      17.8,
+      12.7,
+      25.4
+    ],
+    "goodFor": "Tanks at least 35 cm tall that need some height at the back without using much floor.",
+    "watchOut": "Stand it on the bottom of the tank before you add the substrate, or digging fish can undermine and tip it. Prices for the same piece differ by more than double between listings, so compare before you buy.",
+    "priceUsd": [
+      12.97,
+      31.99
+    ],
+    "sources": [
+      {
+        "title": "Exotic Environments Forgotten Ruins Crumbling Castle, Pet Supermarket",
+        "url": "https://www.petsupermarket.com/fish/supplies/decor-accessories/decor/exotic-environments-forgotten-ruins-crumbling-castle-aquarium-ornament/SCM10329.html"
+      },
+      {
+        "title": "Exotic Environments Forgotten Ruins Crumbling Castle, Pet Supermarket short page",
+        "url": "https://www.petsupermarket.com/SCM10329.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "top-fin-ship-sail-bubbler-large",
+    "brand": "Top Fin",
+    "model": "Ship & Sail Bubbler, large",
+    "aliases": [
+      "PetSmart ship bubbler",
+      "pirate ship bubbler",
+      "sunken ship with sails",
+      "air ship ornament"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "ship-bow-wreck",
+    "summary": "A wrecked sailing ship 33 cm long with cloth sails and string rigging. An air stone inside sends up bubbles.",
+    "sizeCm": [
+      33,
+      13,
+      23
+    ],
+    "goodFor": "Tanks of about 75 L or more, when you want a moving feature and already have a spare air pump.",
+    "watchOut": "You need an air pump, and a check valve in the airline to stop water running back. The string and cloth can snag long fins and collect algae.",
+    "priceUsd": [
+      29.99,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Ship & Sail Bubbler, large, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-ship-and-sail-bubbler-aquarium-ornament---fish-tank-decor-and-aeration---large-23668.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-ship-xxl",
+    "brand": "Top Fin",
+    "model": "Ship, XXL",
+    "aliases": [
+      "PetSmart giant shipwreck",
+      "huge shipwreck ornament",
+      "30 inch ship"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "ship-bow-wreck",
+    "summary": "A giant shipwreck on rocks, 76 cm long and 46 cm tall, made of polyresin.",
+    "sizeCm": [
+      76.2,
+      22.8,
+      45.7
+    ],
+    "goodFor": "Tanks of about 450 L and up that are at least 55 cm tall inside.",
+    "watchOut": "It does not fit most home tanks. Measure the gap between the braces on the rim as well as the tank itself, because the ship has to pass through it.",
+    "priceUsd": [
+      119.99,
+      119.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Ship, XXL, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-ship-aquarium-ornament---fish-tank-decor---xxl-40178.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-shipwreck-front-medium",
+    "brand": "Imagitarium",
+    "model": "Shipwreck Front, medium",
+    "aliases": [
+      "Petco shipwreck",
+      "half ship ornament",
+      "ship bow ornament",
+      "sunken ship front"
+    ],
+    "kind": "ornament",
+    "asset": "ship-bow-wreck",
+    "summary": "The front half of a wreck, about 19 cm long and 18 cm tall. Petco sells a matching back half separately.",
+    "sizeCm": [
+      19.1,
+      8.9,
+      17.8
+    ],
+    "goodFor": "Tanks of about 40 L or more. Buy both halves for a longer wreck in a bigger tank.",
+    "watchOut": "Some buyers report paint that rubs off or clouds the water within about a month, so take it out if the coating starts to go. One half only looks finished with its open end against plants or rock.",
+    "priceUsd": [
+      19.99,
+      24.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Shipwreck Front, medium, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-shipwreck-front-aquarium-decor"
+      },
+      {
+        "title": "Imagitarium Shipwreck Back, medium, Petco",
+        "url": "https://www.petco.com/product/imagitarium-shipwreck-back-aquarium-decor"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "exotic-environments-sunken-shipwreck",
+    "brand": "Exotic Environments",
+    "model": "Sunken Shipwreck, 22 cm",
+    "aliases": [
+      "Blue Ribbon shipwreck",
+      "sunken ship ornament",
+      "exotic enviroments ship"
+    ],
+    "kind": "ornament",
+    "asset": "ship-bow-wreck",
+    "summary": "A whole wreck about 22 cm long and 14 cm tall, small enough for an ordinary starter tank.",
+    "sizeCm": [
+      21.6,
+      11.4,
+      14
+    ],
+    "goodFor": "Tanks of about 40 to 75 L with small fish that like to dart in and out of cover.",
+    "watchOut": "Openings are not listed, so look for holes that a fish can enter but not turn round in. Close them with filter sponge or aquarium silicone, because a loose stone can shift.",
+    "priceUsd": [
+      33.77,
+      33.77
+    ],
+    "sources": [
+      {
+        "title": "Exotic Environments Sunken Shipwreck, Target",
+        "url": "https://www.target.com/p/exotic-environments-sunken-shipwreck/-/A-1006341801"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "penn-plax-rocking-shipwreck",
+    "brand": "Penn-Plax",
+    "model": "Rocking Shipwreck, 18 cm",
+    "aliases": [
+      "moving shipwreck",
+      "air powered ship",
+      "action air shipwreck"
+    ],
+    "kind": "ornament",
+    "asset": "ship-bow-wreck",
+    "summary": "A small wreck, 18 cm at its longest, that rocks when air from a pump lifts it.",
+    "sizeCm": [
+      14,
+      7.6,
+      17.8
+    ],
+    "goodFor": "Children who want something that moves, in a tank that already has an air pump with a spare outlet.",
+    "watchOut": "It needs an air pump and airline, and a check valve to stop water running back when the power fails. Moving parts stop when algae or grit builds up, so rinse it often.",
+    "priceUsd": [
+      7.99,
+      7.99
+    ],
+    "sources": [
+      {
+        "title": "Penn-Plax Rocking Shipwreck, That Pet Place",
+        "url": "https://www.thatpetplace.com/penn-plax-rocking-shipwreck-ornament"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-human-skull-large",
+    "brand": "Imagitarium",
+    "model": "Life-like Human Skull, large",
+    "aliases": [
+      "Petco skull",
+      "human skull ornament",
+      "skull cave",
+      "life like skull"
+    ],
+    "kind": "ornament",
+    "asset": "skull-cave",
+    "summary": "A lifelike skull a bit smaller than a real one, about 18 cm long. Fish use the eye and jaw openings as doorways.",
+    "sizeCm": [
+      18.2,
+      12,
+      14
+    ],
+    "goodFor": "Dwarf cichlids, small catfish and other fish that claim a cave, in tanks of about 40 L or more.",
+    "watchOut": "Many buyers report paint that peels within weeks, and one saw shrimp pick it off, so take it out if the coating fails. The listing gives no hole sizes, so measure the eye sockets, where a growing fish can get wedged.",
+    "priceUsd": [
+      19.99,
+      20.49
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Life-like Human Skull, large, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-life-like-human-skull"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "exotic-environments-human-skull",
+    "brand": "Exotic Environments",
+    "model": "Life-Like Human Skull, 19 cm",
+    "aliases": [
+      "Blue Ribbon skull",
+      "human skull aquarium",
+      "exotic enviroments skull",
+      "haunted skull"
+    ],
+    "kind": "ornament",
+    "asset": "skull-cave",
+    "summary": "A detailed hollow skull about 19 cm long from Blue Ribbon, made as a cave for fish.",
+    "sizeCm": [
+      12.7,
+      19.1,
+      15.2
+    ],
+    "goodFor": "Tanks of about 40 L or more with fish that like a dark hide.",
+    "watchOut": "Feel the edges of the eyes and nose for sharp spots before long-finned fish meet them. The same skull sells at very different prices, so compare.",
+    "priceUsd": [
+      12.07,
+      23.99
+    ],
+    "sources": [
+      {
+        "title": "Blue Ribbon Exotic Environments Life-Like Human Skull, Pet Supermarket",
+        "url": "https://www.petsupermarket.com/fish/supplies/decor-accessories/decor/blue-ribbon-exotic-environments-life-like-human-skull-aquarium-ornament/SCM12201.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-tree-log-large",
+    "brand": "Imagitarium",
+    "model": "Large Tree Log, 40 cm",
+    "aliases": [
+      "Petco log",
+      "hollow log ornament",
+      "fake log",
+      "tree trunk ornament"
+    ],
+    "kind": "ornament",
+    "asset": "hollow-log",
+    "summary": "A big tree base with roots and several swim-through holes. Petco lists it at about 33 by 40 by 24 cm.",
+    "sizeCm": [
+      33,
+      40.1,
+      24.1
+    ],
+    "goodFor": "Tanks of about 200 L or more, where medium fish need a large hide that will not stain the water.",
+    "watchOut": "Many buyers report paint that peels or clouds the water, sometimes after a month, so take it out when flakes appear. Feel the edges and holes for sharp spots before you use it.",
+    "priceUsd": [
+      34.99,
+      39.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Large Tree Log, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-large-tree-log-aquatic-decor"
+      },
+      {
+        "title": "Imagitarium Large Tree Log, second listing, Petco",
+        "url": "https://www.petco.com/product/imagitarium-large-tree-log-aquatic-decor-2427315"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-tree-stump",
+    "brand": "Imagitarium",
+    "model": "Tree Stump, 16 cm",
+    "aliases": [
+      "Petco stump",
+      "tree stump ornament",
+      "stump hide"
+    ],
+    "kind": "ornament",
+    "asset": "hollow-log",
+    "summary": "A round stump about 15 cm across and 14 cm tall.",
+    "sizeCm": [
+      15.9,
+      14.6,
+      14
+    ],
+    "goodFor": "Tanks of about 20 L and up that need one natural looking hide in the middle.",
+    "watchOut": "One buyer reports a betta that got wedged inside and died, and another found sharp inner edges. The listing gives no hole size, so close narrow gaps first or keep it out of a betta tank.",
+    "priceUsd": [
+      17.99,
+      19.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Tree Stump, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-tree-stump-aquatic-decor"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-tree-log-plants",
+    "brand": "Imagitarium",
+    "model": "Tree Log with Plants, 19 cm",
+    "aliases": [
+      "Petco log with plants",
+      "log with fake plants",
+      "root with plants ornament"
+    ],
+    "kind": "ornament",
+    "asset": "hollow-log",
+    "summary": "A hollow log about 19 cm long with artificial plants already attached.",
+    "sizeCm": [
+      19.1,
+      15.9,
+      13.3
+    ],
+    "goodFor": "A quick planted look in a tank of about 20 to 75 L.",
+    "watchOut": "Some buyers report paint that flakes off after two to three months, so take it out if that happens. Run thin tights over the plants and openings first if your fish has long fins.",
+    "priceUsd": [
+      29.99,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Tree Log with Plants, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-tree-log-with-plants-decor"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "underwater-treasures-half-log",
+    "brand": "Underwater Treasures",
+    "model": "Half Log Hide, 18 cm",
+    "aliases": [
+      "half log",
+      "half log hide",
+      "half round log cave"
+    ],
+    "kind": "ornament",
+    "asset": "hollow-log",
+    "summary": "A low half log, 18 cm long and only about 6 cm high, open underneath.",
+    "sizeCm": [
+      17.8,
+      14,
+      6.4
+    ],
+    "goodFor": "Corydoras, loaches and small plecos that rest under something flat, in tanks of about 40 L or more.",
+    "watchOut": "Sand drifts in and fills the low space, so clear it out now and then. Deep-bodied fish will not fit under it.",
+    "priceUsd": [
+      22.99,
+      22.99
+    ],
+    "sources": [
+      {
+        "title": "Underwater Treasures Half Log Hide, That Pet Place",
+        "url": "https://www.thatpetplace.com/underwater-treasures-half-log-hide"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "top-fin-rock-cave-medium",
+    "brand": "Top Fin",
+    "model": "Rock Cave, medium",
+    "aliases": [
+      "PetSmart rock cave",
+      "top fin cave",
+      "rock cave with plants"
+    ],
+    "kind": "ornament",
+    "asset": "rock-cave",
+    "summary": "A brown rock cave about 22 cm long with a few artificial plants on top.",
+    "sizeCm": [
+      22.5,
+      15,
+      14.5
+    ],
+    "goodFor": "A first hide for shy or territorial fish in a tank of about 40 L or more.",
+    "watchOut": "One cave is not enough for several fish that each want a home. Plan one for each, or expect quarrels at the doorway.",
+    "priceUsd": [
+      24.99,
+      24.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Rock Cave, medium, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-rock-cave-ornament---fish-tank-decor-and-hideout---medium-66526.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "marina-polyresin-cave-small",
+    "brand": "Marina",
+    "model": "Polyresin Cave, small",
+    "aliases": [
+      "Hagen Marina cave",
+      "marina rock cave",
+      "stacked slate cave",
+      "marina cave"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "rock-cave",
+    "summary": "A cave that looks like stacked slate but is moulded resin, about 15 cm at its longest.",
+    "sizeCm": [
+      10.5,
+      15.5,
+      12.4
+    ],
+    "goodFor": "Keepers who want the look of a slate pile without loose stones that can fall, in tanks of about 40 L and up.",
+    "watchOut": "One buyer's betta came out with a deep gash, although the cave had been checked by hand, so feel the whole inside as well as the rim. Return it if a rough spot remains.",
+    "priceUsd": [
+      13.99,
+      13.99
+    ],
+    "sources": [
+      {
+        "title": "Marina Polyresin Cave, small, That Pet Place",
+        "url": "https://www.thatpetplace.com/polyresin-cave-ornament-4in-6in-4in"
+      },
+      {
+        "title": "Marina Polyresin Cave, small, Chewy",
+        "url": "https://www.chewy.com/marina-polyresin-cave-aquarium-decor/dp/131484"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "penn-plax-stone-hideaway-large",
+    "brand": "Penn-Plax",
+    "model": "Stone Hideaway, large",
+    "aliases": [
+      "Penn Plax stone cave",
+      "RR1073",
+      "stackable stone hide",
+      "tide and treasure stone hideaway",
+      "granite look cave"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "rock-cave",
+    "summary": "A rounded resin boulder with openings, about 15 cm wide and 9 cm high. It is shaped like granite and can be grouped with others.",
+    "sizeCm": [
+      15.2,
+      14,
+      8.9
+    ],
+    "goodFor": "Cichlids and other territorial fish. Several together give each fish a home.",
+    "watchOut": "Push it into the substrate, or digging fish may shift it. Shops charge quite different prices for the same size.",
+    "priceUsd": [
+      14.99,
+      24.99
+    ],
+    "sources": [
+      {
+        "title": "Tide & Treasure Stone Hideaway, large, Penn-Plax",
+        "url": "https://eorder.pennplax.com/rr1073"
+      },
+      {
+        "title": "Penn-Plax Stone Hideaway, PetSmart",
+        "url": "https://www.petsmart.com/5343532.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-betta-cave-small",
+    "brand": "Top Fin",
+    "model": "Betta Cave, small",
+    "aliases": [
+      "PetSmart betta cave",
+      "betta hide",
+      "blue betta cave"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "rock-cave",
+    "summary": "A small blue resin cave about 11 cm long and tall, sold for bettas.",
+    "sizeCm": [
+      10.8,
+      7.6,
+      10.8
+    ],
+    "goodFor": "One betta in a tank of about 20 L or more that has nowhere to get out of sight.",
+    "watchOut": "Several buyers report paint that bubbles or peels after a few months, so take it out if the finish lifts. Draw a piece of tights over the edges before use, because betta fins tear easily.",
+    "priceUsd": [
+      9.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Betta Cave, small, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-betta-cave-aquarium-ornament---fish-tank-decor-and-hideout---small-38468.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "sungrow-betta-cave",
+    "brand": "SunGrow",
+    "model": "Betta Hideout Cave, 13 cm",
+    "aliases": [
+      "SunGrow coconut cave",
+      "sun grow betta cave",
+      "betta fish cave",
+      "coconut betta cave"
+    ],
+    "kind": "ornament",
+    "materialId": "coconut-shell",
+    "asset": "coconut-hide",
+    "summary": "A cave made from a real coconut shell, about 13 cm wide and 8 cm tall, with a doorway about 5 cm high. It is sold online for bettas and geckos.",
+    "goodFor": "A cheap hide for one betta, or for a few small bottom fish.",
+    "watchOut": "Some buyers found cracks or sharp edges in the shell, so check it and smooth the rim. Boil and soak it before use, because coconut floats and tints the water at first.",
+    "priceUsd": [
+      4.95,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "SunGrow Betta Fish Hideout Cave, Chewy",
+        "url": "https://www.chewy.com/sungrow-betta-fish-hideout-cave/dp/206245"
+      },
+      {
+        "title": "SunGrow Betta Fish Hideout Cave, Walmart",
+        "url": "https://www.walmart.com/ip/SunGrow-Betta-Fish-Hideout-Cave-Decoration-for-Aquarium-Gecko-Tank/416851603"
+      },
+      {
+        "title": "SunGrow Betta Fish Hideout Cave, second listing, Chewy",
+        "url": "https://www.chewy.com/sungrow-betta-fish-hideout-cave/dp/206246"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium",
+    "openingCm": 5.1
+  },
+  {
+    "id": "top-fin-barnacle-barrel-small",
+    "brand": "Top Fin",
+    "model": "Barnacle Barrel, small",
+    "aliases": [
+      "PetSmart barrel",
+      "barrel hide",
+      "barnacle barrel ornament"
+    ],
+    "kind": "ornament",
+    "asset": "barnacle-barrel",
+    "summary": "A small barrel with barnacles, 13 cm long, sold as a shelter for shy fish.",
+    "sizeCm": [
+      13,
+      8,
+      8.8
+    ],
+    "goodFor": "One betta or a few small fish in a tank of about 20 L or more.",
+    "watchOut": "The listing gives no opening size, so check that your fish can turn round inside. Feel the barnacles and the rim, and sand any spot that catches on a fingernail.",
+    "priceUsd": [
+      12.99,
+      12.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Barnacle Barrel, small, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-barnacle-barrel-aquarium-ornament---small-hide---fish-tank-decor-hideout---small-17658.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-barrel",
+    "brand": "Imagitarium",
+    "model": "Barrel, 17 cm",
+    "aliases": [
+      "Petco barrel",
+      "wooden barrel ornament",
+      "aquatic decor barrel"
+    ],
+    "kind": "ornament",
+    "asset": "barnacle-barrel",
+    "summary": "A long barrel about 17 cm from end to end and 8 cm wide, open so that fish can swim through.",
+    "sizeCm": [
+      16.5,
+      7.6,
+      7.6
+    ],
+    "goodFor": "Small community fish and bettas in tanks of about 20 L and up.",
+    "watchOut": "Some buyers had to sand rough edges inside, which can tear the fins of a betta, so check it first. Goldfish keep growing, so take the barrel out before one has to squeeze through.",
+    "priceUsd": [
+      14.99,
+      16.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Aquatic Decor Barrel, Petco",
+        "url": "https://www.petco.com/product/imagitarium-aquatic-decor-barrel-ornament"
+      },
+      {
+        "title": "Aquarium ornaments, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/fish-tank-decor/fish-tank-ornaments"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "exotic-environments-rum-barrel-small",
+    "brand": "Exotic Environments",
+    "model": "Rum Barrel Swim Through, small",
+    "aliases": [
+      "Blue Ribbon barrels",
+      "triple barrel ornament",
+      "three barrels hide"
+    ],
+    "kind": "ornament",
+    "asset": "barnacle-barrel",
+    "summary": "Three barrels joined in one piece, about 17 cm long and 10 cm high, each a possible hide.",
+    "sizeCm": [
+      17.1,
+      7,
+      9.5
+    ],
+    "goodFor": "Small fish that squabble over one cave, since there is more than one way in.",
+    "watchOut": "The barrels are too small for adult goldfish and the larger gouramis, which could get stuck. Debris settles inside, so shake it out at water changes.",
+    "priceUsd": [
+      13.99,
+      13.99
+    ],
+    "sources": [
+      {
+        "title": "Exotic Environments Rum Barrel Swim Through, small, That Pet Place",
+        "url": "https://www.thatpetplace.com/blue-ribbon-exotic-environments-rum-barrel-swim-through-small"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "penn-plax-action-air-treasure-chest",
+    "brand": "Penn-Plax",
+    "model": "Action-Air Treasure Chest, 8 cm",
+    "aliases": [
+      "bubbling treasure chest",
+      "jewel box treasure chest",
+      "air treasure chest",
+      "opening treasure chest"
+    ],
+    "kind": "ornament",
+    "asset": "sunken-chest",
+    "summary": "The classic small plastic chest. Air collects under the lid until it pops open and lets the bubbles go.",
+    "sizeCm": [
+      7.6,
+      5.1,
+      5.1
+    ],
+    "goodFor": "Almost any tank with an air pump, as it is about 8 cm long. Children like it.",
+    "watchOut": "The pump, airline and check valve cost extra. Turn the air down with a valve if the lid stays open, and clear algae off the hinge.",
+    "priceUsd": [
+      6.99,
+      14.99
+    ],
+    "sources": [
+      {
+        "title": "Penn-Plax Action-Air Treasure Chest, That Pet Place",
+        "url": "https://www.thatpetplace.com/action-air-treasure-chest-aerating-plastic-ornament"
+      },
+      {
+        "title": "Penn-Plax Action Aerating Ornament, Treasure Chest, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/penn-plax-action-air-jewel-box-treasure-chest-aquarium-ornament"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "exotic-environments-treasure-chest-small",
+    "brand": "Exotic Environments",
+    "model": "Sunken Treasure Chest, small",
+    "aliases": [
+      "Blue Ribbon treasure chest",
+      "treasure chest ornament",
+      "pirate chest"
+    ],
+    "kind": "ornament",
+    "asset": "sunken-chest",
+    "summary": "A still treasure chest, about 14 cm long and 13 cm high. It has no air fitting.",
+    "sizeCm": [
+      14,
+      10.2,
+      13.3
+    ],
+    "goodFor": "A pirate theme in a tank of about 20 L or more without a pump.",
+    "watchOut": "The listing does not mention an opening, so do not count it as a hide. If you want the lid to move, buy an air driven chest.",
+    "priceUsd": [
+      9.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "Exotic Environments Sunken Treasure Chest, small, That Pet Place",
+        "url": "https://www.thatpetplace.com/blue-ribbon-exotic-environments-sunken-treasure-chest-small"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "penn-plax-action-air-diver",
+    "brand": "Penn-Plax",
+    "model": "Action-Air Diver with Hose, 10 cm",
+    "aliases": [
+      "bubbling diver",
+      "deep sea diver ornament",
+      "air diver",
+      "scuba diver ornament"
+    ],
+    "kind": "ornament",
+    "asset": "brass-diving-helmet",
+    "summary": "A small diver holding a treasure chest on a rocky base. Air from a pump bubbles out as if he were breathing.",
+    "sizeCm": [
+      10.2,
+      7.6,
+      10.2
+    ],
+    "goodFor": "A small moving feature, about 10 cm tall, in a tank that already runs an air pump.",
+    "watchOut": "It needs a pump, airline and check valve. Too much air can lift light ornaments, so use a control valve.",
+    "priceUsd": [
+      14.99,
+      14.99
+    ],
+    "sources": [
+      {
+        "title": "Penn-Plax Action-Air Diver with Hose, That Pet Place",
+        "url": "https://www.thatpetplace.com/action-air-diver-with-hose-aerating-plastic-ornament"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-diver-helmet-small",
+    "brand": "Imagitarium",
+    "model": "Diver Helmet, small",
+    "aliases": [
+      "Petco diver helmet",
+      "diving helmet ornament",
+      "small divers helmet"
+    ],
+    "kind": "ornament",
+    "asset": "brass-diving-helmet",
+    "summary": "A tiny diving helmet about 8 cm long and 5 cm high with an open face.",
+    "sizeCm": [
+      7.6,
+      5.1,
+      5.1
+    ],
+    "goodFor": "Shrimp, fry and nano tanks. One buyer has a betta that peeks out of it.",
+    "watchOut": "It is smaller than it looks in photographs. An adult betta may only get its head in, and could catch its gill covers on the way out.",
+    "priceUsd": [
+      5.99,
+      5.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Diver Helmet, small, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-aquatic-decor-diver-helmet"
+      },
+      {
+        "title": "Aquarium ornaments, page 2, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/fish-tank-decor/fish-tank-ornaments?sp-force-variant-cro=1&page=2"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "sungrow-moai-two-pack",
+    "brand": "SunGrow",
+    "model": "Moai Heads, 18 cm and 13 cm",
+    "aliases": [
+      "Easter Island head",
+      "moai statue fish tank",
+      "easter island heads",
+      "sun grow moai"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "moai-head",
+    "summary": "Two hollow resin Easter Island heads, one about 18 cm and one about 13 cm tall.",
+    "pack": "2 pieces",
+    "goodFor": "Pairs of heads in tanks of about 40 L or more with 30 cm of water above the substrate.",
+    "watchOut": "Small fish can swim up inside and get stuck, so bury the open base or stand it flat on the glass. Check for rough seams, and tilt the heads under water until the trapped air is out.",
+    "priceUsd": [
+      4.91,
+      16.56
+    ],
+    "sources": [
+      {
+        "title": "SunGrow Betta Fish Moai Easter Island Head, Chewy",
+        "url": "https://www.chewy.com/sungrow-betta-fish-moai-easter-island/dp/706182"
+      },
+      {
+        "title": "SunGrow Betta Fish Moai Decor, Walmart",
+        "url": "https://www.walmart.com/ip/SunGrow-Betta-Fish-Moai-Decor-7-5-Hollow-Resin-Replicas-Easter-Island-Statues-Freshwater-Saltwater-Tank-Terrariums-Vivariums-2-Pcs-per-Pack/3321452310"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-dazzling-tiki",
+    "brand": "Imagitarium",
+    "model": "Dazzling Tiki Hideaway, 10 cm",
+    "aliases": [
+      "Petco tiki",
+      "tiki hideaway",
+      "tiki head hide"
+    ],
+    "kind": "ornament",
+    "asset": "moai-head",
+    "summary": "A bright tiki head 10 cm tall with a doorway about 5 cm long and 4 cm high at most.",
+    "sizeCm": [
+      6.4,
+      7,
+      10.2
+    ],
+    "openingCm": 5.1,
+    "goodFor": "A single betta or some shrimp in a small tank, as the doorway is large for its size.",
+    "watchOut": "There is little room to turn round inside, so watch that your fish comes out again. Two buyers report peeling paint, so take it out if flakes appear.",
+    "priceUsd": [
+      9.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Dazzling Tiki Ornament and Hideaway, Petco",
+        "url": "https://www.petco.com/product/imagiatrium-dazzling-tiki-aquarium-ornament-and-hideaway"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "exotic-environments-three-column-ruins",
+    "brand": "Exotic Environments",
+    "model": "3 Column Ruins Corner Section, 28 cm",
+    "aliases": [
+      "Blue Ribbon Roman columns",
+      "roman ruins ornament",
+      "greek columns ornament"
+    ],
+    "kind": "ornament",
+    "asset": "travertine-temple-ruin",
+    "summary": "A corner of a ruined temple with three columns, about 23 cm long and 28 cm tall.",
+    "sizeCm": [
+      22.9,
+      16.5,
+      27.9
+    ],
+    "goodFor": "Tanks at least 40 cm tall with active fish that weave between upright pieces.",
+    "watchOut": "It is tall, so leave a hand of water above it. The gaps between columns are open, so it gives little real cover to shy fish.",
+    "priceUsd": [
+      35.99,
+      35.99
+    ],
+    "sources": [
+      {
+        "title": "Exotic Environments 3 Column Ruins, Corner Section, Pet Supermarket",
+        "url": "https://www.petsupermarket.com/fish/supplies/decor-accessories/decor/exotic-environments-3-column-ruins---corner-section-aquarium-ornament/SCM12364.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-greek-columns",
+    "brand": "Imagitarium",
+    "model": "4 Greek Column Ruin, 21 cm",
+    "aliases": [
+      "Petco columns",
+      "greek ruins ornament",
+      "roman columns fish tank"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "broken-marble-column",
+    "summary": "A narrow row of four resin columns, about 17 cm long, 21 cm tall and only 7 cm deep.",
+    "sizeCm": [
+      16.5,
+      7,
+      21
+    ],
+    "goodFor": "The back of a tank about 30 cm tall or more, where a thin piece leaves the floor free.",
+    "watchOut": "Its shallow base makes it easy to knock over. Bury the foot in the substrate, and keep it out of the filter outlet.",
+    "priceUsd": [
+      8.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium 4 Greek Column Ruin, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-4-greek-column-ruin-ornament"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "top-fin-pagoda-rock-large",
+    "brand": "Top Fin",
+    "model": "Asian Pagoda on Rock, large",
+    "aliases": [
+      "PetSmart pagoda",
+      "pagoda ornament",
+      "asian temple fish tank"
+    ],
+    "kind": "ornament",
+    "asset": "stone-pagoda",
+    "summary": "A pagoda standing on rocks, about 22 cm long and 21 cm tall.",
+    "sizeCm": [
+      21.6,
+      11.4,
+      21
+    ],
+    "goodFor": "Goldfish and community tanks of about 75 L or more with at least 30 cm of water.",
+    "watchOut": "Thin roof corners chip and can scratch a fish that bolts. Smooth any broken point with fine sandpaper, away from the tank.",
+    "priceUsd": [
+      29.99,
+      29.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Asian Pagoda on Rock, large, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-asian-pagoda-on-rock-aquarium-ornament---fish-tank-decor---large-64763.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-ancient-bridge-small",
+    "brand": "Top Fin",
+    "model": "Ancient Bridge, small",
+    "aliases": [
+      "PetSmart bridge",
+      "fish tank bridge",
+      "stone and wood bridge"
+    ],
+    "kind": "ornament",
+    "asset": "moss-bridge",
+    "summary": "A small arched bridge 13 cm long that looks like old wood and stone.",
+    "sizeCm": [
+      13,
+      8,
+      8.8
+    ],
+    "goodFor": "Small tanks where little fish and shrimp can pass under an arch.",
+    "watchOut": "PetSmart prints exactly the same size for this bridge and its small barrel, so one may be a mistake. Measure it in the shop.",
+    "priceUsd": [
+      15.99,
+      16.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Ancient Bridge, small, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-ancient-bridge-aquarium-ornament---fish-tank-decor---small-18190.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "underwater-treasures-stone-bridge",
+    "brand": "Underwater Treasures",
+    "model": "Stone Bridge, 25 cm",
+    "aliases": [
+      "stone bridge ornament",
+      "arched bridge fish tank"
+    ],
+    "kind": "ornament",
+    "asset": "moss-bridge",
+    "summary": "A long, low stone bridge about 25 cm long and 8 cm wide and high.",
+    "sizeCm": [
+      25.4,
+      7.6,
+      7.6
+    ],
+    "goodFor": "The front of a tank 60 cm long or more, where a low piece does not block the view.",
+    "watchOut": "The arch is under 8 cm high and lower once it sits in gravel, so only small fish use it. Chewy has asked about $10 more for it.",
+    "priceUsd": [
+      24.99,
+      35.4
+    ],
+    "sources": [
+      {
+        "title": "Underwater Treasures Stone Bridge, That Pet Place",
+        "url": "https://www.thatpetplace.com/underwater-treasures-stone-bridge"
+      },
+      {
+        "title": "Underwater Treasures Stone Bridge, Chewy",
+        "url": "https://www.chewy.com/underwater-treasures-stone-bridge/dp/560638"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "penn-plax-bonsai-tree-medium",
+    "brand": "Penn-Plax",
+    "model": "Bonsai Tree, medium",
+    "aliases": [
+      "fake bonsai aquarium",
+      "red bonsai",
+      "green bonsai plant",
+      "bonsai ornament"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "asset": "bonsai-tree-wood",
+    "summary": "An artificial bonsai about 20 cm tall with dense leaves. It comes in several colours.",
+    "sizeCm": [
+      12.3,
+      8.3,
+      20.1
+    ],
+    "goodFor": "A tree shape in a tank with fish that eat or dig up live plants.",
+    "watchOut": "Check the stem for bare wire, which rusts, and rinse the dirt off the leaves at water changes. Prices and leaf material vary with the colour.",
+    "priceUsd": [
+      7.99,
+      16.99
+    ],
+    "sources": [
+      {
+        "title": "Penn-Plax Red Bonsai Tree, medium, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/penn-plax-red-bonsai-8-tree-aquarium-decoration"
+      },
+      {
+        "title": "Penn-Plax Green Bonsai Plant, That Pet Place",
+        "url": "https://www.thatpetplace.com/aqua-plant-bonsai-tree-green-8-h"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-led-volcano",
+    "brand": "Imagitarium",
+    "model": "Bubbling LED Volcano, 15 cm",
+    "aliases": [
+      "Petco volcano",
+      "volcano bubbler",
+      "light up volcano",
+      "lava bubbler"
+    ],
+    "kind": "ornament",
+    "asset": "lava-a",
+    "summary": "A volcano about 15 cm long and 10 cm high. A light and a stream of bubbles imitate an eruption.",
+    "sizeCm": [
+      14.6,
+      12.1,
+      10.2
+    ],
+    "goodFor": "Tanks of about 40 L or more with an air pump and a free socket.",
+    "watchOut": "Some buyers report rust around the lights or a coating that comes off the hose, so stop using it if you see either. Fit a check valve, buy the air pump separately and turn the light off at night.",
+    "priceUsd": [
+      34.99,
+      34.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Bubbling LED Volcano, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagiatrium-bubbling-led-volcano-aquarium-ornament"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "underwater-treasures-anchor",
+    "brand": "Underwater Treasures",
+    "model": "Anchor with Chain, 14 cm",
+    "aliases": [
+      "anchor ornament",
+      "ship anchor fish tank",
+      "anchor and chain"
+    ],
+    "kind": "ornament",
+    "asset": "old-anchor",
+    "summary": "A standing anchor with a moulded chain, about 14 cm tall on a small foot.",
+    "sizeCm": [
+      7.6,
+      4.4,
+      14
+    ],
+    "goodFor": "Filling a gap beside a wreck in a tank with at least 20 cm of water.",
+    "watchOut": "It is narrow and easily knocked down, so bury the foot. Never swap in a real anchor or chain, because the metal rusts.",
+    "priceUsd": [
+      12.99,
+      12.99
+    ],
+    "sources": [
+      {
+        "title": "Underwater Treasures Anchor with Chain, That Pet Place",
+        "url": "https://www.thatpetplace.com/underwater-treasures-anchor-with-chain"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "underwater-treasures-greek-urns",
+    "brand": "Underwater Treasures",
+    "model": "Ancient Greek Urns, 20 cm",
+    "aliases": [
+      "amphora ornament",
+      "greek vase fish tank",
+      "urn hide",
+      "amphora cave"
+    ],
+    "kind": "ornament",
+    "asset": "amphora-whole",
+    "summary": "A group of old jars about 20 cm long and 18 cm high, in the style of a wreck’s cargo.",
+    "sizeCm": [
+      20.3,
+      15.2,
+      17.8
+    ],
+    "goodFor": "Tanks of about 60 L or more with small fish that like round dark hides.",
+    "watchOut": "A jar with one neck is a dead end. Make sure your largest fish either cannot enter at all or can turn round inside.",
+    "priceUsd": [
+      25.99,
+      25.99
+    ],
+    "sources": [
+      {
+        "title": "Underwater Treasures Ancient Greek Urns, That Pet Place",
+        "url": "https://www.thatpetplace.com/underwater-treasures-ancient-greek-urns"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "zoo-med-floating-betta-log",
+    "brand": "Zoo Med",
+    "model": "Floating Betta Log, 9 cm",
+    "aliases": [
+      "BL-10",
+      "betta log",
+      "floating log",
+      "zoomed betta log"
+    ],
+    "kind": "ornament",
+    "asset": "betta-log",
+    "summary": "A hollow log about 9 cm long that floats at the surface, with a feeding hole on top. Bettas rest in it and may build a bubble nest inside.",
+    "sizeCm": [
+      9.5,
+      7.6,
+      7.6
+    ],
+    "goodFor": "One betta in an open tank of about 20 L or more with a gentle filter.",
+    "watchOut": "Keep a lid on and leave an air gap above it, because it has to float at the surface. Check the rim for rough spots, and pen the log in with a plant so that it does not drift into the filter outlet.",
+    "priceUsd": [
+      7.99,
+      12.29
+    ],
+    "sources": [
+      {
+        "title": "Zoo Med Floating Betta Log, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/zoo-med-floating-betta-log-betta-shelter-and-fish-tank-decor-17531.html"
+      },
+      {
+        "title": "Zoo Med Floating Betta Log, That Pet Place",
+        "url": "https://www.thatpetplace.com/floating-betta-log-3in"
+      },
+      {
+        "title": "Zoo Med Floating Betta Log, Chewy",
+        "url": "https://www.chewy.com/zoo-med-floating-betta-log/dp/154802"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "zoo-med-ceramic-betta-log",
+    "brand": "Zoo Med",
+    "model": "Ceramic Betta Log, 11 cm",
+    "aliases": [
+      "sinking betta log",
+      "ceramic log",
+      "zoomed ceramic log"
+    ],
+    "kind": "ornament",
+    "materialId": "glazed-ceramic",
+    "asset": "hollow-log",
+    "summary": "A slim ceramic log about 11 cm long and 5 cm wide that sits on the bottom.",
+    "sizeCm": [
+      10.8,
+      5.1,
+      4.4
+    ],
+    "goodFor": "Small catfish, loaches and shrimp, or a slim betta that likes to rest low down.",
+    "watchOut": "One buyer found sharp spots inside, so feel the holes and smooth them with fine sandpaper. It sinks, unlike the floating log in a similar pack, and at under 5 cm high outside it may not fit a large or long-finned betta.",
+    "priceUsd": [
+      5.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "Zoo Med Ceramic Betta Log, That Pet Place",
+        "url": "https://www.thatpetplace.com/zoo-med-ceramic-betta-log"
+      },
+      {
+        "title": "Zoo Med Ceramic Betta Log, Chewy",
+        "url": "https://www.chewy.com/zoo-med-ceramic-betta-log/dp/154804"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "zoo-med-betta-leaf-hammock-large",
+    "brand": "Zoo Med",
+    "model": "Betta Bed Leaf Hammock, large",
+    "aliases": [
+      "BL-21",
+      "betta hammock",
+      "betta leaf",
+      "leaf bed for betta",
+      "zoomed leaf hammock"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "asset": "leaf-hammock",
+    "summary": "A plastic leaf on a suction cup, roughly 9 to 13 cm long. A betta lies on it close to the surface.",
+    "goodFor": "Any betta, and above all an old or heavy-finned one that tires on the way up to breathe.",
+    "watchOut": "Set it about 2 cm below the surface, so that the betta can reach the air, and check the stem for bare wire. Press the cup on again when it slips, and note that shops disagree on the length of the large leaf.",
+    "priceUsd": [
+      2.99,
+      7.99
+    ],
+    "sources": [
+      {
+        "title": "Betta Bed Leaf Hammock, Zoo Med",
+        "url": "https://zoomed.com/betta-bed-leaf-hammock/"
+      },
+      {
+        "title": "Zoo Med Betta Bed Leaf Hammock, large, That Pet Place",
+        "url": "https://www.thatpetplace.com/betta-bed-leaf-hammock-large"
+      },
+      {
+        "title": "Zoo Med Betta Leaf Hammock, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/artificial-plants/zoo-med-betta-leaf-hammock-betta-resting-leaf-with-suction-cup-17529.html"
+      },
+      {
+        "title": "Betta Bed Leaf Hammock, large, Pond Planet",
+        "url": "https://www.pond-planet.co.uk/products/betta-bed-leaf-hammock-large"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "underwater-galleries-cichlid-stone-small",
+    "brand": "Underwater Galleries",
+    "model": "Cichlid Stone, small",
+    "aliases": [
+      "UG cichlid stone",
+      "ceramic cichlid rock",
+      "hollow ceramic rock",
+      "small cichlid cave"
+    ],
+    "kind": "ornament",
+    "materialId": "glazed-ceramic",
+    "asset": "cichlid-stone",
+    "summary": "A hollow ceramic stone about 9 cm long with an opening of about 2.5 cm.",
+    "sizeCm": [
+      8.9,
+      6.4,
+      5.1
+    ],
+    "openingCm": 2.5,
+    "goodFor": "Shell dwellers, young cichlids, small catfish and shrimp. Buy several and stack them.",
+    "watchOut": "The doorway is tight, so young cichlids soon outgrow it and could get stuck. Some buyers report sharp rims, which wet sandpaper fixes.",
+    "priceUsd": [
+      5.99,
+      5.99
+    ],
+    "sources": [
+      {
+        "title": "Underwater Galleries Cichlid Stones, LiveAquaria",
+        "url": "https://www.liveaquaria.com/products/underwater-galleries-cichlid-stones"
+      },
+      {
+        "title": "Underwater Galleries Assorted Cichlid Stone Caves, Chewy",
+        "url": "https://www.chewy.com/underwater-galleries-assorted-cichlid/dp/167672"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "underwater-galleries-cichlid-stone-large",
+    "brand": "Underwater Galleries",
+    "model": "Cichlid Stone, large",
+    "aliases": [
+      "UG cichlid stone large",
+      "large ceramic cichlid cave",
+      "hollow ceramic boulder"
+    ],
+    "kind": "ornament",
+    "materialId": "glazed-ceramic",
+    "asset": "cichlid-stone",
+    "summary": "A hollow ceramic boulder about 18 cm long with openings of about 5.7 cm.",
+    "sizeCm": [
+      18.4,
+      17.1,
+      14.6
+    ],
+    "openingCm": 5.7,
+    "goodFor": "Mbuna and other cichlids in tanks of about 150 L or more. It weighs far less on the glass than real rock.",
+    "watchOut": "Give them more caves than fish and break up the lines of sight, because one stone on its own can start a fight. A full-grown cichlid with a deep body may not pass the opening.",
+    "priceUsd": [
+      12.99,
+      12.99
+    ],
+    "sources": [
+      {
+        "title": "Underwater Galleries Cichlid Stones, LiveAquaria",
+        "url": "https://www.liveaquaria.com/products/underwater-galleries-cichlid-stones"
+      },
+      {
+        "title": "Underwater Galleries Assorted Cichlid Stone Caves, Chewy",
+        "url": "https://www.chewy.com/underwater-galleries-assorted-cichlid/dp/167672"
+      },
+      {
+        "title": "Cichlid Stones, Underwater Galleries",
+        "url": "https://www.underwatergalleries.net/cichlid-stones"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "underwater-galleries-big-rock-box",
+    "brand": "Underwater Galleries",
+    "model": "Cichlid Stone Big Rock Box, 10 pieces",
+    "aliases": [
+      "cichlid stone kit",
+      "10 piece cichlid stones",
+      "big rock box"
+    ],
+    "kind": "ornament",
+    "materialId": "glazed-ceramic",
+    "asset": "cichlid-stone",
+    "summary": "Ten hollow ceramic stones in one box, large and medium, enough for a whole rock wall.",
+    "pack": "10 pieces",
+    "goodFor": "Setting up an African cichlid tank of about 200 L or more in one go.",
+    "watchOut": "Stand the lowest stones on the glass before you add sand, or digging fish will undermine the pile. It is often out of stock and prices differ widely, so compare shops.",
+    "priceUsd": [
+      62.99,
+      99.85
+    ],
+    "sources": [
+      {
+        "title": "Underwater Galleries Cichlid Stone Big Rock Box, LiveAquaria",
+        "url": "https://www.liveaquaria.com/product/5135?pcatid=5135"
+      },
+      {
+        "title": "Underwater Galleries Cichlid Stone Kit, 10 pieces, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/underwater-galleries-cichlid-stone-kit-for-aquariums"
+      },
+      {
+        "title": "Cichlid Stone Big Rock Box, 10 stone kit, Underwater Galleries",
+        "url": "https://www.underwatergalleries.net/product-page/underwater-galleries-cichlid-stone-big-rock-box-10-stone-kit"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "top-fin-cichlid-swim-thru-small",
+    "brand": "Top Fin",
+    "model": "Betta Cichlid Swim-Thru, small",
+    "aliases": [
+      "PetSmart cichlid stone",
+      "top fin cichlid rock",
+      "small swim through rock"
+    ],
+    "kind": "ornament",
+    "materialId": "resin-ornament",
+    "asset": "cichlid-stone",
+    "summary": "A small brown resin rock 8 cm long with a hole through it.",
+    "sizeCm": [
+      8,
+      5.5,
+      5
+    ],
+    "goodFor": "Shrimp, small catfish and young cichlids, in groups of three or more.",
+    "watchOut": "It is only 5 cm high outside, so a grown betta hardly fits despite the name. Resin is light, so wedge it with a pebble.",
+    "priceUsd": [
+      5.99,
+      5.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Betta Cichlid Swim-Thru, small, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-betta-cichlid-swim-thru---fish-tank-decor-and-hideout---small-92123.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aquarium-co-op-pleco-cave",
+    "brand": "Aquarium Co-Op",
+    "model": "Pleco Cave, 14 cm",
+    "aliases": [
+      "pleco breeding cave",
+      "terracotta pleco cave",
+      "bristlenose cave",
+      "aquarium coop pleco cave"
+    ],
+    "kind": "ornament",
+    "materialId": "terracotta",
+    "asset": "pleco-tube",
+    "summary": "A plain terracotta tunnel about 14 cm long, open at one end, in which male plecos guard eggs.",
+    "sizeCm": [
+      14,
+      6.4,
+      5.1
+    ],
+    "goodFor": "Bristlenose and other plecos up to about 15 cm long.",
+    "watchOut": "A pleco should touch the sides, so a cave that looks roomy may be ignored. Lay it flat with the mouth away from strong light, and expect small differences in size.",
+    "priceUsd": [
+      7.99,
+      14.99
+    ],
+    "sources": [
+      {
+        "title": "Pleco Cave, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/products/pleco-cave-1"
+      },
+      {
+        "title": "Aquarium fish breeding supplies, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/collections/aquarium-fish-breeding-supplies"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "ceramicnature-round-cave-medium",
+    "brand": "CeramicNature",
+    "model": "Ceramic Round Cave, medium",
+    "aliases": [
+      "ceramic pleco cave",
+      "L-number cave",
+      "round pleco tube",
+      "cory cave"
+    ],
+    "kind": "ornament",
+    "materialId": "terracotta",
+    "asset": "pleco-tube",
+    "summary": "A brown ceramic tube 12 cm long, open at the front and closed at the back.",
+    "sizeCm": [
+      12,
+      5,
+      4
+    ],
+    "goodFor": "Small plecos up to about 12 cm, and as a hide for shrimp or small catfish.",
+    "watchOut": "Sizes are outside measurements, so the space inside is smaller. Choose by the length of your fish, and give each male his own cave.",
+    "priceUsd": [
+      7.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "CeramicNature Ceramic Round Cave, brown, Bulk Reef Supply",
+        "url": "https://www.bulkreefsupply.com/ceramic-round-cave-brown-ceramicnature.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "ceramicnature-round-cave-large",
+    "brand": "CeramicNature",
+    "model": "Ceramic Round Cave, large",
+    "aliases": [
+      "ceramic pleco cave large",
+      "bristlenose breeding cave",
+      "L-number cave large"
+    ],
+    "kind": "ornament",
+    "materialId": "terracotta",
+    "asset": "pleco-tube",
+    "summary": "A brown ceramic tube 14.5 cm long with one open end, one step up from the medium.",
+    "sizeCm": [
+      14.5,
+      6.5,
+      4.7
+    ],
+    "goodFor": "Bristlenose and other plecos up to about 16 cm.",
+    "watchOut": "The back is closed, so do not push it mouth first against the glass. Check inside for leftover food when you clean.",
+    "priceUsd": [
+      10.23,
+      12.79
+    ],
+    "sources": [
+      {
+        "title": "CeramicNature Ceramic Round Cave, brown, Bulk Reef Supply",
+        "url": "https://www.bulkreefsupply.com/ceramic-round-cave-brown-ceramicnature.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-ceramic-shrimp-tube",
+    "brand": "Imagitarium",
+    "model": "Ceramic Tube Shrimp Hideaway, extra small",
+    "aliases": [
+      "Petco shrimp tube",
+      "shrimp hide",
+      "ceramic shrimp tube"
+    ],
+    "kind": "ornament",
+    "materialId": "glazed-ceramic",
+    "asset": "shrimp-tubes",
+    "summary": "A little ceramic tube about 7 cm long and 4 cm wide for dwarf shrimp.",
+    "goodFor": "Cherry shrimp and other dwarf shrimp, which hide after moulting when their shell is soft.",
+    "watchOut": "Keep it out of tanks with bettas and other fish that could get stuck in its holes, as happened with the dome in the same range. Check for broken or sharp edges, because some tubes arrive cracked.",
+    "priceUsd": [
+      5.24,
+      6.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Ceramic Tube Shrimp Hideaway, Petco",
+        "url": "https://www.petco.com/product/imagitarium-ceramic-tube-shrimp-hideaway"
+      },
+      {
+        "title": "Imagitarium Ceramic Dome Shrimp Hideaway, Petco",
+        "url": "https://www.petco.com/product/imagitarium-ceramic-dome-shrimp-hideaway"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "underwater-treasures-shrimp-pipes-three",
+    "brand": "Underwater Treasures",
+    "model": "Shrimp Pipes, 3 tubes",
+    "aliases": [
+      "shrimp tubes",
+      "three shrimp pipes",
+      "stacked shrimp tubes"
+    ],
+    "kind": "ornament",
+    "asset": "shrimp-tubes",
+    "summary": "Three short pipes for shrimp, about 8 cm long and 5 cm high as a set.",
+    "sizeCm": [
+      7.6,
+      5.1,
+      5.1
+    ],
+    "pack": "3 pack",
+    "goodFor": "Shrimp tanks of any size, set where you can see into the ends.",
+    "watchOut": "Each pipe is narrow. Keep it out of tanks with small plecos or loaches, which may wedge themselves inside.",
+    "priceUsd": [
+      6.25,
+      8.99
+    ],
+    "sources": [
+      {
+        "title": "Underwater Treasures Shrimp Pipes, 3 pack, That Pet Place",
+        "url": "https://www.thatpetplace.com/underwater-treasures-shrimp-pipes-3pk"
+      },
+      {
+        "title": "Underwater Treasures Shrimp Pipes, 3 count, Chewy",
+        "url": "https://www.chewy.com/underwater-treasures-shrimp-pipes/dp/1719734"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "sungrow-coconut-hideout",
+    "brand": "SunGrow",
+    "model": "Coconut Shell Hideout, 12 cm",
+    "aliases": [
+      "SunGrow coconut hut",
+      "coco hut",
+      "sun grow coconut",
+      "coconut cave"
+    ],
+    "kind": "ornament",
+    "materialId": "coconut-shell",
+    "asset": "coconut-hide",
+    "summary": "Half a real coconut shell with a doorway cut in the side. SunGrow sells it for frogs and hermit crabs.",
+    "goodFor": "Dwarf cichlids, small plecos, African dwarf frogs and shrimp that like a dark round cave.",
+    "watchOut": "Check that fish and frogs cannot get stuck in the hole on top. Boil and soak it before use, because coconut floats and tints the water at first, and avoid huts with a rope ladder, which rots.",
+    "priceUsd": [
+      5.93,
+      10.99
+    ],
+    "sources": [
+      {
+        "title": "SunGrow Hermit Crab & African Dwarf Frog Coconut Shell Hideout, Chewy",
+        "url": "https://www.chewy.com/sungrow-hermit-crab-african-dwarf/dp/529630"
+      },
+      {
+        "title": "SunGrow Hanging Coconut Hide, Chewy",
+        "url": "https://www.chewy.com/sungrow-hanging-coconut-hide-hermit/dp/689278"
+      },
+      {
+        "title": "SunGrow Coconut Shell Hideout, second listing, Chewy",
+        "url": "https://www.chewy.com/sungrow-hermit-crab-african-dwarf/dp/529638"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low",
+    "sizeCm": [
+      12.4,
+      11.9,
+      3.8
+    ]
+  },
+  {
+    "id": "aquarium-co-op-coconut-hut",
+    "brand": "Aquarium Co-Op",
+    "model": "Coconut Hut, 10 cm",
+    "aliases": [
+      "coconut cave",
+      "aquarium coop coconut hut",
+      "coco hut"
+    ],
+    "kind": "ornament",
+    "materialId": "coconut-shell",
+    "asset": "coconut-hide",
+    "summary": "A real coconut shell about 10 cm wide and 6 cm tall, with a side doorway about 4.5 cm wide and 2.5 cm high.",
+    "sizeCm": [
+      10.2,
+      10.2,
+      6.4
+    ],
+    "openingCm": 4.4,
+    "goodFor": "Apistogramma, kribensis and small plecos, which hide and lay eggs in it.",
+    "watchOut": "The doorway is low and its cut edge can be sharp, so sand it smooth and widen it if your fish has to squeeze. Boil or soak it before use, because coconut can tint the water.",
+    "priceUsd": [
+      4.99,
+      6.99
+    ],
+    "sources": [
+      {
+        "title": "Coconut Hut, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/products/coconut-hut"
+      },
+      {
+        "title": "Aquarium fish breeding supplies, Aquarium Co-Op",
+        "url": "https://www.aquariumcoop.com/collections/aquarium-fish-breeding-supplies"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-betta-coconut-small",
+    "brand": "Imagitarium",
+    "model": "Betta Coconut Hideaway, small",
+    "aliases": [
+      "Petco coconut",
+      "betta coconut hut",
+      "coconut hide petco"
+    ],
+    "kind": "ornament",
+    "asset": "coconut-hide",
+    "summary": "A coconut shaped hide about 10 cm wide and tall, sold at Petco for bettas.",
+    "sizeCm": [
+      7.6,
+      10.2,
+      10.2
+    ],
+    "goodFor": "One betta in a tank of about 20 L or more, but only if the shell has no small holes in the top.",
+    "watchOut": "Several buyers report bettas that got stuck in the small holes in the top and were hurt or died. Choose one without these holes, or leave it in the shop.",
+    "priceUsd": [
+      7.99,
+      7.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Betta Coconut Hideaway, small, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-betta-coconut-hideaway"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-betta-moss-ball",
+    "brand": "Fluval",
+    "model": "Betta Moss Ball, 4.5 cm",
+    "aliases": [
+      "fake moss ball",
+      "artificial marimo",
+      "fluval moss ball",
+      "phosphate moss ball"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "summary": "A soft artificial ball 4.5 cm across. It also holds a resin that takes up phosphate for about two months.",
+    "sizeCm": [
+      4.4,
+      4.4,
+      4.4
+    ],
+    "makerTankL": [
+      0,
+      75
+    ],
+    "goodFor": "The look of a marimo with no risk of bringing in pests, in tanks up to 75 L.",
+    "watchOut": "After two months it is only decoration, and replacing it on time costs more each year than a live moss ball. It does not remove ammonia, so it is no stand-in for a filter.",
+    "priceUsd": [
+      7.99,
+      15.99
+    ],
+    "sources": [
+      {
+        "title": "Fluval Betta Moss Ball, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/artificial-plants/fluval-betta-moss-ball-70213.html"
+      },
+      {
+        "title": "Fluval Betta Moss Ball, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/fluval-betta-moss-ball"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-silk-plant-small",
+    "brand": "Top Fin",
+    "model": "Artificial Silk Plant, 20 cm",
+    "aliases": [
+      "PetSmart silk plant",
+      "top fin silk plant 8 inch",
+      "purple silk plant"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "asset": "silk-plant-bunch",
+    "summary": "A purple and green silk plant a little over 20 cm tall, for the middle or back of a small tank.",
+    "goodFor": "Bettas and other long-finned fish, since silk bends where hard plastic scratches.",
+    "watchOut": "It is almost too tall for a tank with 20 cm of water, so check your depth. Silk frays and holds algae, so expect to replace it in time.",
+    "priceUsd": [
+      5.99,
+      5.99
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Silk Plant, 8 inch, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/artificial-plants/top-fin-artificial-silk-aquarium-plant---fish-tank-decor---8-in-58741.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-background-silk-multipack",
+    "brand": "Imagitarium",
+    "model": "Background Silk Plant Multi-Pack, 38 cm",
+    "aliases": [
+      "Petco silk plants",
+      "background silk plants",
+      "tall silk plant pack"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "asset": "silk-plant-bunch",
+    "summary": "A pack of soft silk plants about 38 cm tall with weighted bases, made for the back row.",
+    "pack": "Multi-pack",
+    "goodFor": "Filling the back of a tank about 45 cm deep in one go, also with bettas, since silk is softer than stiff plastic.",
+    "watchOut": "The listing does not say how many plants are inside. In a shallow tank they bend over and shade everything, so measure first.",
+    "priceUsd": [
+      14.99,
+      14.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Background Plant Multi-Pack, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-background-plant-multi-pack-silk-aquarium-plants"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "marina-ecoscaper-hydrocotyle",
+    "brand": "Marina",
+    "model": "EcoScaper Hydrocotyle Silk Plant, 20 cm",
+    "aliases": [
+      "Marina silk plant",
+      "PP187A1",
+      "ecoscaper plant",
+      "hagen silk plant"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "asset": "silk-plant-bunch",
+    "summary": "A single silk plant about 20 cm tall, modelled on Brazilian pennywort with round leaves.",
+    "goodFor": "A natural green look in the middle of a tank at least 30 cm deep.",
+    "watchOut": "Few US shops list it, so matching plants may be hard to find later. Rinse it in warm water first and check the stem for bare wire.",
+    "priceUsd": [
+      8.1,
+      8.1
+    ],
+    "sources": [
+      {
+        "title": "Marina EcoScaper Hydrocotyle Silk Plant, Pet Phenom",
+        "url": "https://petphenom.com/products/marina-ecoscaper-hydrocotyle-leucocephala-silk-plant-8h-1-count"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "fluval-betta-red-lizard-plant",
+    "brand": "Fluval",
+    "model": "Betta Red Lizard Plant, 15 cm",
+    "aliases": [
+      "Fluval Red Lizard's Tail",
+      "fluval betta plant",
+      "fluval fake plant"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "asset": "silk-plant-bunch",
+    "summary": "A red and green plant 15 cm tall with soft leaves made for betta tanks.",
+    "goodFor": "A betta tank of about 20 L or more, if you want colour without feeding live red plants.",
+    "watchOut": "One plant gives little cover. Add two or three, or a floating plant, so that the betta can rest near the surface.",
+    "priceUsd": [
+      5.49,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "Fluval Betta Red Lizard Plant, That Pet Place",
+        "url": "https://www.thatpetplace.com/fluval-betta-red-lizard-plant-6-in"
+      },
+      {
+        "title": "Fluval Betta Red Lizard’s Tail Plant, Tractor Supply",
+        "url": "https://www.tractorsupply.com/tsc/product/fluval-betta-red-lizards-tail-plastic-plant"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "glofish-plant-multipack",
+    "brand": "GloFish",
+    "model": "Plastic Plant Multipack, 3 sizes",
+    "aliases": [
+      "Glo fish plants",
+      "glowing fake plants",
+      "neon aquarium plants",
+      "glofish plants 3 pack"
+    ],
+    "kind": "plastic-plant",
+    "materialId": "artificial-plants",
+    "asset": "silk-plant-bunch",
+    "summary": "Three bright plastic plants, one small, one medium and one large, that glow under blue light.",
+    "pack": "3 plants",
+    "goodFor": "A GloFish tank, or a child’s tank with a blue LED light.",
+    "watchOut": "The leaves are stiff, so avoid them with bettas and fancy goldfish. Without blue light they look like ordinary bright plastic, and the large plant can be over 30 cm tall.",
+    "priceUsd": [
+      9.99,
+      9.99
+    ],
+    "sources": [
+      {
+        "title": "GloFish Plants multipack, Tractor Supply",
+        "url": "https://www.tractorsupply.com/tsc/product/glofish-plants-small-medium-3-pk"
+      },
+      {
+        "title": "GloFish small, medium and large plants, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/glofish-contains-small-orange-medium-green-large-blue-artificial-aquarium-plants"
+      },
+      {
+        "title": "GloFish Plastic Aquarium Plant sizes, Chewy",
+        "url": "https://www.chewy.com/glofish-plastic-aquarium-plant/dp/196185"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "universal-rocks-canyon-background",
+    "brand": "Universal Rocks",
+    "model": "Canyon 3D Background, 122 x 61 cm",
+    "aliases": [
+      "3D rock background",
+      "foam aquarium background",
+      "fake rock wall"
+    ],
+    "kind": "ornament",
+    "summary": "A moulded rock wall that is glued inside the tank to cover the whole back glass. It arrives about 1 cm short on purpose, so measure the inside of your tank first.",
+    "goodFor": "A new, dry tank about 120 cm long, when you want cables and glass to vanish for good.",
+    "watchOut": "Seal every gap with aquarium silicone, or fish get trapped behind it, and let the silicone cure fully before you fill the tank. Order the version for wet tanks, because the maker's cheaper foam is only for dry ones.",
+    "priceUsd": [
+      274.99,
+      300
+    ],
+    "sources": [
+      {
+        "title": "48x24 Canyon 3D Background, Universal Rocks",
+        "url": "https://universalrocks.com/fish/backgrounds/3d/48x24-canyon"
+      },
+      {
+        "title": "Description of material options, Universal Rocks",
+        "url": "https://universalrocks.com/blog/material-options"
+      },
+      {
+        "title": "What faux rock panels are made of, Universal Rocks",
+        "url": "https://universalrocks.com/blog/what-faux-rock-panels-are-made-of"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "imagitarium-seiryu-rock-kit",
+    "brand": "Imagitarium",
+    "model": "Seiryu Rock Kit, 6.8 kg",
+    "aliases": [
+      "Petco seiryu stone",
+      "seiryu kit 15 lb",
+      "petco aquascaping rock"
+    ],
+    "kind": "ornament",
+    "materialId": "seiryu-stone",
+    "asset": "seiryu-a",
+    "summary": "A bag of grey seiryu stone with one large, two medium and three to six small pieces, enough for a small layout.",
+    "pack": "6.8 kg (15 lb) bag",
+    "goodFor": "Rock layouts in tanks of about 40 to 75 L with fish that accept harder water.",
+    "watchOut": "It raises hardness and pH, in very soft water within a week, so keep it away from soft water fish and most caridina shrimp. Test GH and KH weekly for the first month.",
+    "priceUsd": [
+      34.99,
+      44.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Seiryu Rock Kit, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-aquatic-seiryu-rock-kit"
+      },
+      {
+        "title": "Aquarium rocks and coral, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/fish-tank-decor/aquarium-rocks-and-coral"
+      },
+      {
+        "title": "What is hard water? 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/ph-kh-gh-tds/hardwater-softwater-decoded"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "uns-blue-seiryu-stone",
+    "brand": "Ultum Nature Systems",
+    "model": "Blue Seiryu Stone, 4.5 kg",
+    "aliases": [
+      "UNS seiryu",
+      "UNS seiryu stone 10 lb",
+      "blue seiryu rock"
+    ],
+    "kind": "ornament",
+    "materialId": "seiryu-stone",
+    "asset": "seiryu-a",
+    "summary": "A mixed bag of blue-grey seiryu stone from a maker of planted tanks.",
+    "pack": "4.5 kg (10 lb) bag",
+    "goodFor": "Mountain style layouts in a tank of about 40 L.",
+    "watchOut": "It raises hardness and pH, in very soft water within a week, so keep it away from soft water fish and most caridina shrimp. Test GH and KH weekly for the first month, and turn sharp edges away from bottom fish.",
+    "priceUsd": [
+      35,
+      35
+    ],
+    "sources": [
+      {
+        "title": "Blue Seiryu Stone, Bulk Reef Supply",
+        "url": "https://www.bulkreefsupply.com/blue-seiryu-stone-ultum-nature-systems.html"
+      },
+      {
+        "title": "What is hard water? 2Hr Aquarist",
+        "url": "https://www.2hraquarist.com/blogs/ph-kh-gh-tds/hardwater-softwater-decoded"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "imagitarium-dragon-rock-kit",
+    "brand": "Imagitarium",
+    "model": "Dragon Rock Kit, 4.1 kg",
+    "aliases": [
+      "Petco dragon stone",
+      "ohko stone kit",
+      "dragon stone 9 lb"
+    ],
+    "kind": "ornament",
+    "materialId": "dragon-stone",
+    "asset": "dragon-a",
+    "summary": "A bag of brown, pitted dragon stone with one large, two medium and three to six small pieces.",
+    "pack": "4.1 kg (9 lb) bag",
+    "goodFor": "Planted and shrimp tanks of about 40 L, as this stone leaves the water soft.",
+    "watchOut": "The holes are packed with clay that clouds the tank, so pick and hose them clean first. It is crumbly, so lower it in by hand.",
+    "priceUsd": [
+      39.99,
+      39.99
+    ],
+    "sources": [
+      {
+        "title": "Imagitarium Dragon Rock Kit, Petco",
+        "url": "https://www.petco.com/shop/en/petcostore/product/imagitarium-aquatic-dragon-rock-kit"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "zoo-med-mopani-wood",
+    "brand": "Zoo Med",
+    "model": "Mopani Wood, 15 to 45 cm",
+    "aliases": [
+      "zoomed mopani",
+      "mopani driftwood",
+      "african driftwood",
+      "two tone driftwood"
+    ],
+    "kind": "ornament",
+    "materialId": "mopani",
+    "asset": "mopani-root",
+    "summary": "Dense two-tone African root, sold in sizes from about 15 cm to 45 cm. It sinks at once.",
+    "goodFor": "Plecos, blackwater fish, and as an anchor for java fern or anubias.",
+    "watchOut": "It colours the water like tea for weeks and can lower the pH where KH is low. Soak it in several changes of hot water first, and expect harmless white fluff in the first month.",
+    "priceUsd": [
+      9.98,
+      31.99
+    ],
+    "sources": [
+      {
+        "title": "Zoo Med Aquarium Mopani Wood, medium, That Pet Place",
+        "url": "https://www.thatpetplace.com/aquatic-african-mopani-wood-driftwood-10in-12in"
+      },
+      {
+        "title": "Zoo Med Mopani Wood, large, That Pet Place",
+        "url": "https://www.thatpetplace.com/aquatic-african-mopani-wood-large-16in-18in"
+      },
+      {
+        "title": "Zoo Med Mopani Wood, PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/zoo-med-mopani-wood-aquarium-and-terrarium-climbing-reptile-decor---medium-64324.html"
+      },
+      {
+        "title": "Mopani Wood, Zoo Med",
+        "url": "https://zoomed.com/mopani-wood-aquarium/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "galapagos-sinkable-driftwood",
+    "brand": "Galapagos",
+    "model": "Sinkable Driftwood, 15 to 33 cm",
+    "aliases": [
+      "galapagos driftwood",
+      "sinking driftwood",
+      "05284",
+      "05285"
+    ],
+    "kind": "ornament",
+    "asset": "malaysian-driftwood-a",
+    "summary": "Malaysian driftwood picked to sink, sold as small at 15 to 25 cm and medium at 28 to 33 cm.",
+    "goodFor": "Tanks of about 40 to 110 L that need one natural piece without weeks of weighing it down.",
+    "watchOut": "It stains the water brown and can lower the pH where KH is low, so soak it in a separate tub for up to two weeks. Shapes vary a lot, so choose it in a shop if you can.",
+    "priceUsd": [
+      14.99,
+      23.99
+    ],
+    "sources": [
+      {
+        "title": "Galapagos Sinkable Driftwood, small, Josh’s Frogs",
+        "url": "https://joshsfrogs.com/sp/galapagos-sinkable-driftwood-small-6-10in-g05284"
+      },
+      {
+        "title": "Galapagos Sinkable Driftwood, medium, Josh’s Frogs",
+        "url": "https://joshsfrogs.com/sp/galapagos-sinkable-driftwood-medium-11-13in-g05285"
+      },
+      {
+        "title": "Galapagos Sinkable Driftwood, Petco",
+        "url": "https://www.petco.com/product/galapagos-sinkable-driftwood"
+      },
+      {
+        "title": "Sinkable Driftwood, Galapagos",
+        "url": "https://www.galapagospet.com/product/sinkable-driftwood/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium",
+    "materialId": "malaysian-driftwood"
+  },
+  {
+    "id": "uns-malaysian-driftwood",
+    "brand": "Ultum Nature Systems",
+    "model": "Malaysian Driftwood, 20 to 50 cm",
+    "aliases": [
+      "UNS malaysian driftwood",
+      "dark sinking driftwood",
+      "malaysian wood"
+    ],
+    "kind": "ornament",
+    "materialId": "malaysian-driftwood",
+    "asset": "malaysian-driftwood-a",
+    "summary": "Dark, heavy driftwood in three sizes from about 20 cm to 50 cm. It usually sinks straight away.",
+    "goodFor": "Natural and blackwater tanks. Pick a piece about half as long as the tank.",
+    "watchOut": "It stains the water brown and can lower the pH where KH is low, although carbon in the filter takes the tint out. Each piece differs from the photo.",
+    "priceUsd": [
+      7.99,
+      16.79
+    ],
+    "sources": [
+      {
+        "title": "Malaysian Driftwood, BRS Fresh",
+        "url": "https://fresh.bulkreefsupply.com/malaysian-driftwood-ultum-nature-systems.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "uns-spider-wood",
+    "brand": "Ultum Nature Systems",
+    "model": "Spider Wood, 20 to 60 cm",
+    "aliases": [
+      "UNS spider wood",
+      "azalea root",
+      "spiderwood",
+      "branchy driftwood"
+    ],
+    "kind": "ornament",
+    "materialId": "spider-wood",
+    "asset": "spider-wood-a",
+    "summary": "Pale, twisting roots with many thin arms, in four sizes from about 20 cm to 60 cm.",
+    "goodFor": "Planted tanks, where moss and small ferns can be tied along the branches.",
+    "watchOut": "It floats at first, so soak it for a week or more or fix it to a slate. Expect harmless white fluff early on, and trim sharp tips if you keep long-finned fish.",
+    "priceUsd": [
+      8.09,
+      31.79
+    ],
+    "sources": [
+      {
+        "title": "Spider Wood, BRS Fresh",
+        "url": "https://fresh.bulkreefsupply.com/spider-wood-ultum-nature-systems.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "liquid-gardens-cholla-wood",
+    "brand": "Liquid Gardens",
+    "model": "Cholla Wood, 8 to 30 cm",
+    "aliases": [
+      "cholla log",
+      "shrimp wood",
+      "choya wood",
+      "cactus wood"
+    ],
+    "kind": "ornament",
+    "materialId": "cholla-wood",
+    "asset": "cholla-wood",
+    "summary": "The hollow, holed skeleton of a cactus, in lengths of about 8, 15 and 30 cm.",
+    "goodFor": "Shrimp tanks. The young hide in the tube and graze on the film that grows over it.",
+    "watchOut": "Bettas and small catfish can swim into the tube, get stuck and die, so split it lengthwise or use it only where no fish can get in. It floats until soaked, tints the water slightly and goes soft within about a year.",
+    "priceUsd": [
+      3.19,
+      7.79
+    ],
+    "sources": [
+      {
+        "title": "Cholla Wood, Liquid Gardens, BRS Fresh",
+        "url": "https://fresh.bulkreefsupply.com/cholla-wood-liquid-gardens.html"
+      },
+      {
+        "title": "Reflector, May 2025, Central New York Aquarium Society",
+        "url": "https://cnyas.net/reflector/2025-05%20Reflector%20May%202025.pdf"
+      },
+      {
+        "title": "Hollow cholla wood warning, FishLore",
+        "url": "https://www.fishlore.com/aquariumfishforum/threads/hollow-cholla-wood-warning.539622/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  }
+]

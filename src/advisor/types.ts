@@ -29,7 +29,11 @@ export type Suggestion =
   /** A job for the keeper. The plan page shows it in the schedule. */
   | { type: "water-change"; percent: number; litres: number }
   | { type: "open"; kind: LibraryKind; id: string }
-  | { type: "open-page"; page: "setup" | "stock" | "plan" | "tools" | "library" };
+  | {
+      type: "open-page";
+      page: "setup" | "stock" | "plan" | "tools" | "library";
+      /** The section to go to on it. */ hash?: string;
+    };
 
 /** The label names what happens when the button is pressed. */
 export type AdvisorAction = { label: string } & (DesignChange | Suggestion);
@@ -81,6 +85,8 @@ export interface Topic {
   plants: { id: string; count: number | null }[];
   materials: string[];
   problems: string[];
+  /** Things with a brand, for "is it safe with shrimp". */
+  products?: string[];
   /** A plain question that asks the same thing again, for subjects that are not in the lists above. */
   question: string;
   /** What the question meant, as an id in meanings.ts. Answers from before there was an ear have none. */
@@ -170,4 +176,5 @@ export type Intent =
   | "legal"
   | "air"
   | "why"
+  | "product"
   | "general";

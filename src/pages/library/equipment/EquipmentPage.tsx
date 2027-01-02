@@ -16,6 +16,7 @@ import { Fact, Facts } from "../parts/Facts";
 import { DetailFoot } from "../parts/Foot";
 import { READING } from "../parts/Prose";
 import { Chapter } from "../parts/Section";
+import { SoldAs } from "../parts/SoldAs";
 
 const copy = library.equipment;
 
@@ -78,6 +79,7 @@ export function EquipmentPage({ kb, item: e }: { kb: Kb; item: Equipment }) {
             </Fact>
           </Facts>
         </Chapter>
+        <SoldAs of={{ equipmentId: e.id }} />
         {(
           [
             ["sizing", e.sizing],

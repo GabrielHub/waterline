@@ -85,6 +85,21 @@ describe("the one answer about an animal", () => {
     expect(ask(kept, "betta", 1).kind).toBe("no");
   });
 
+  it("takes care in a tank that is small for one group, and names the most to keep", () => {
+    const ten = tank([], { tank: { lengthCm: 50.8, widthCm: 25.4, heightCm: 30.5 } });
+    const text = "Possible with care. Your tank is small for neon tetras.";
+    expect(ask(ten, "neon-tetra", 8)).toMatchObject({ kind: "maybe", add: 8, text });
+    expect(ask(ten, "neon-tetra", 12).text).toBe(`${text} Keep no more than 8.`);
+    const kept = { ...ten, livestock: [{ speciesId: "neon-tetra", count: 8 }] };
+    expect(ask(kept, "neon-tetra", 2).text).toContain("Keep no more than 8.");
+  });
+
+  it("speaks of one male where only the males fight", () => {
+    const large = { tank: { lengthCm: 122, widthCm: 46, heightCm: 53 } };
+    const kept = tank([{ speciesId: "dwarf-gourami", count: 1 }], large);
+    expect(ask(kept, "dwarf-gourami", 0).text).toBe("In your tank. Keep only one male.");
+  });
+
   it("never says yes where the counter does not", () => {
     const design = tank([barbs, betta]);
     for (const s of kb.species.slice(0, 300)) {

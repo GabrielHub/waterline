@@ -1,0 +1,297 @@
+{
+ "file": "products-medicines",
+ "ids": [
+  "fritz-paracleanse",
+  "fritz-expel-p",
+  "safe-guard-canine-dewormer",
+  "seachem-metroplex",
+  "seachem-kanaplex",
+  "seachem-focus",
+  "seachem-sulfaplex",
+  "seachem-neoplex",
+  "seachem-polyguard",
+  "fritz-mardel-maracyn",
+  "fritz-mardel-maracyn-two",
+  "fritz-mardel-maracyn-oxy"
+ ],
+ "hashes": {
+  "fritz-paracleanse": "bc874e1bb8a7",
+  "fritz-expel-p": "a31436b1cfbf",
+  "safe-guard-canine-dewormer": "e93404051579",
+  "seachem-metroplex": "b8bd6f09b33b",
+  "seachem-kanaplex": "86ed54d0e94c",
+  "seachem-focus": "8d28139a5d8a",
+  "seachem-sulfaplex": "173ab5f217ea",
+  "seachem-neoplex": "15af0147153f",
+  "seachem-polyguard": "daeb98cdc1cf",
+  "fritz-mardel-maracyn": "0fcab4e43030",
+  "fritz-mardel-maracyn-two": "4cda353e27a4",
+  "fritz-mardel-maracyn-oxy": "f06aa47ffc02"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fritz-paracleanse",
+  "fritz-expel-p",
+  "safe-guard-canine-dewormer",
+  "seachem-metroplex",
+  "seachem-kanaplex",
+  "seachem-focus",
+  "seachem-sulfaplex",
+  "seachem-neoplex",
+  "seachem-polyguard",
+  "fritz-mardel-maracyn",
+  "fritz-mardel-maracyn-two",
+  "fritz-mardel-maracyn-oxy"
+ ],
+ "corrections": [
+  {
+   "id": "fritz-paracleanse",
+   "path": "pack",
+   "current": "\"10 or 20 packets, or 100 g\"",
+   "proposed": "\"10 or 20 packets, 100 g or 400 g\"",
+   "reason": "Aquarium Co-Op also sells a 400 g bulk jar.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/fritz-paracleanse",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fritz-paracleanse",
+   "path": "priceUsd",
+   "current": "[13.99,23.19]",
+   "proposed": "[13.99,167.99]",
+   "reason": "The listed range covers the packets only. The 100 g and 400 g jars cost $81.99 and $167.99 respectively.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/fritz-paracleanse",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fritz-paracleanse",
+   "path": "watchOut",
+   "current": "\"Corydoras and their armoured relatives, and walking catfish, may be sensitive to praziquantel. It may slow the filter bacteria, so test ammonia and nitrite, and its claims for velvet and fish lice go beyond the evidence; like other fish antibiotics it is sold without FDA approval.\"",
+   "proposed": "\"Corydoras and their armoured relatives, and walking catfish, may be sensitive to praziquantel. Test ammonia and nitrite in case the filter slows. Avoid breathing the powder and wear gloves and eye protection. It carries a cancer warning. Claims for velvet and fish lice go beyond the evidence. Sold without FDA approval.\"",
+   "reason": "Fritz classifies the powder as a suspected carcinogen and specifies protection against dust, skin and eye exposure.",
+   "sourceUrl": "https://fritzaquatics.com/assets/files/uploads/ParaCleanse_SDS_082919.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fritz-expel-p",
+   "path": "watchOut",
+   "current": "\"Some snails may be affected for a while, so move them if you can, and test ammonia and nitrite in case the filter slows. Siphon out the worms the fish pass, and do not buy it for flat worms, flukes or white spot.\"",
+   "proposed": "\"Some snails may be affected for a while, so move them if you can. Test ammonia and nitrite and siphon out expelled worms. The powder is harmful if swallowed. Keep it away from children, avoid breathing dust and wear gloves and eye protection. It is not for flat worms, flukes or white spot.\"",
+   "reason": "The Fritz safety data sheet identifies harmful oral toxicity and gives specific handling precautions.",
+   "sourceUrl": "https://fritzaquatics.com/assets/files/uploads/Expel-P_SDS_082819.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "safe-guard-canine-dewormer",
+   "path": "notFor",
+   "current": "[\"ich\",\"hexamita-spironucleus\",\"skin-and-gill-flukes\"]",
+   "proposed": "[\"ich\",\"hexamita-spironucleus\"]",
+   "reason": "Controlled studies found fenbendazole effective against skin flukes in goldfish and gill flukes in carp. This does not establish a safe aquarium treatment with the canine granules.",
+   "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40564366/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "safe-guard-canine-dewormer",
+   "path": "risks",
+   "current": "[\"snails\",\"scaleless-fish\"]",
+   "proposed": "[\"snails\",\"scaleless-fish\",\"shrimp\"]",
+   "reason": "Shrimp keepers report occasional losses during fenbendazole treatments. Direct toxicity in aquarium shrimp remains poorly studied.",
+   "sourceUrl": "https://shrimpaquatics.com/how-to-get-rid-of-planaria-in-a-neocaridina-shrimp-tank/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "safe-guard-canine-dewormer",
+   "path": "watchOut",
+   "current": "\"Keepers report that it kills nerite, mystery, ramshorn and rabbit snails, and traces may linger in the substrate. A public aquarium review linked it to harm in Corydoras, pencilfish and several other fish, and the packets made for aquariums (Fish Bendazole) were out of stock.\"",
+   "proposed": "\"Do not add it to water containing fish or force-feed it by tube. Both methods have caused many fish deaths. Corydoras, pencilfish and other fish may be especially sensitive. Keepers report snail deaths, occasional shrimp losses and traces lingering in the substrate.\"",
+   "reason": "Merck explicitly advises against bathing fish in fenbendazole or giving it by stomach tube because high mortality has occurred. The existing warning omits this important restriction.",
+   "sourceUrl": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/management-of-aquarium-fish",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-metroplex",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"plants\",\"scaleless-fish\"]",
+   "reason": "Seachem warns against treating the water in planted tanks and advises extra care with scaleless fish.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360015689613-FAQ-Can-I-use-Seachem-MetroPlex-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-metroplex",
+   "path": "notFor",
+   "current": "[\"ich\",\"velvet\",\"cryptobia-in-cichlids\",\"camallanus-worms\",\"tapeworms\"]",
+   "proposed": "[\"velvet\",\"cryptobia-in-cichlids\",\"camallanus-worms\",\"tapeworms\"]",
+   "reason": "Seachem lists freshwater ich, and a controlled goldfish study found oral metronidazole effective against it. Evidence for the oral route does not establish that a bath is equally effective.",
+   "sourceUrl": "https://eafp.org/download/2010-Volume30/Issue%202/Toksen.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "seachem-metroplex",
+   "path": "watchOut",
+   "current": "\"The directions say to take out all invertebrates, so move shrimp and snails first. The maker also lists white spot and velvet, which independent sources treat with other medicines. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.\"",
+   "proposed": "\"When treating the water, remove invertebrates and avoid planted tanks. Take extra care with scaleless fish. The maker allows medicated food with plants and invertebrates. Other medicines are more established for white spot and velvet. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.\"",
+   "reason": "The manufacturer's removal instruction applies to water treatment. Its compatibility guide explicitly permits medicated food in planted tanks and tanks with invertebrates.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360015689613-FAQ-Can-I-use-Seachem-MetroPlex-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-kanaplex",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\",\"filter-bacteria\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"filter-bacteria\",\"plants\",\"scaleless-fish\"]",
+   "reason": "Seachem advises against adding KanaPlex to water containing plants and recommends extra care with scaleless fish.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360015685514-FAQ-Can-I-use-Seachem-KanaPlex-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-focus",
+   "path": "priceUsd",
+   "current": "[7.98,7.98]",
+   "proposed": "[7.98,99.99]",
+   "reason": "The current price covers the 5 g pack only. A US supplier lists the 100 g pack in stock at $99.99.",
+   "sourceUrl": "https://www.customaquatic.com/estore/control/product/~product=MD-SC645",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "seachem-sulfaplex",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\",\"filter-bacteria\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"filter-bacteria\",\"plants\",\"scaleless-fish\"]",
+   "reason": "Seachem warns that water treatment can stress plants and that scaleless fish require extra care.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360016064574-FAQ-Can-I-use-Seachem-SulfaPlex-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-neoplex",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\",\"filter-bacteria\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"filter-bacteria\",\"plants\",\"scaleless-fish\"]",
+   "reason": "Seachem advises against water treatment in planted tanks and identifies scaleless fish as particularly sensitive.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360016065854-FAQ-Can-I-use-Seachem-NeoPlex-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-neoplex",
+   "path": "pack",
+   "current": "\"10 g\"",
+   "proposed": "\"10 g or 100 g\"",
+   "reason": "The manufacturer's DailyMed label includes a 100 g vial, also available from a US aquarium supplier.",
+   "sourceUrl": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02e8a701-7a7f-4a4e-80ba-7ba7e8c1ffe2",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "seachem-neoplex",
+   "path": "priceUsd",
+   "current": "[7.98,7.98]",
+   "proposed": "[7.98,48.99]",
+   "reason": "The 100 g pack is listed in stock for $48.99 by a US aquarium supplier.",
+   "sourceUrl": "https://www.customaquatic.com/estore/control/product/~product=MD-SC685",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "seachem-neoplex",
+   "path": "watchOut",
+   "current": "\"The maker says most shrimp and snails tolerate it, yet its directions say to remove all invertebrates, so move them. It stays in the water and hardly enters the fish, so it will not reach an infection inside the body. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.\"",
+   "proposed": "\"Remove invertebrates before treating the water and avoid planted tanks. Take extra care with scaleless fish. Water treatment mainly reaches outside infections. The maker also recommends medicated food for intestinal infections. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.\"",
+   "reason": "The absolute statement about internal infections overlooks Seachem's separate instructions for treating intestinal infections through food.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360016065854-FAQ-Can-I-use-Seachem-NeoPlex-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "seachem-polyguard",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\",\"filter-bacteria\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"filter-bacteria\",\"plants\",\"scaleless-fish\"]",
+   "reason": "Seachem specifically warns against use with plants and identifies scaleless fish as sensitive. PolyGuard is exclusively a water treatment.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360016168133-FAQ-Can-I-use-Seachem-PolyGuard-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fritz-mardel-maracyn",
+   "path": "pack",
+   "current": "\"10 or 20 packets\"",
+   "proposed": "\"10 or 20 packets, 100 g or 400 g\"",
+   "reason": "Both bulk jars are sold alongside the two packet sizes.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/fritz-maracyn",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fritz-mardel-maracyn",
+   "path": "priceUsd",
+   "current": "[15.99,22.39]",
+   "proposed": "[15.99,167.99]",
+   "reason": "The 100 g and 400 g jars are listed at $83.99 and $167.99 respectively.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/fritz-maracyn",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fritz-mardel-maracyn-two",
+   "path": "priceUsd",
+   "current": "[15.99,22.39]",
+   "proposed": "[15.99,167.99]",
+   "reason": "The existing range excludes the 400 g jar, listed at $167.99 by a US aquarium supplier.",
+   "sourceUrl": "https://fishtanksdirect.com/fritz-mardel-maracyn-2-400g-bulk-jar/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fritz-mardel-maracyn-two",
+   "path": "watchOut",
+   "current": "\"Hard water ties up this family of antibiotics and resistance is common, so it may fail, and it is weak against infections inside the body such as dropsy. It may slow the filter and raise ammonia for fish, shrimp and snails, and some plants yellow. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.\"",
+   "proposed": "\"Hard water and antibiotic resistance may reduce its effect. Dropsy is fluid buildup with several possible causes, so an antibiotic may not help. It may slow the filter and raise ammonia for fish, shrimp and snails, and some plants yellow. Sold without FDA approval, and the FDA warned sellers of such antibiotics in 2023 and 2026, so it may be harder to find.\"",
+   "reason": "Dropsy is a clinical sign with several possible causes. Fritz also describes this minocycline formulation as reaching susceptible systemic infections.",
+   "sourceUrl": "https://treeoflifeexotics.vet/education-resource-center/for-clients/fish/dropsy",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fritz-mardel-maracyn-oxy",
+   "path": "watchOut",
+   "current": "\"It may slow the filter bacteria, so watch ammonia for the sake of fish and shrimp, and some plants turn yellow. Water conditioners cancel it, the maker says a second course will not help, and white fluff on the mouth is often columnaris, a bacterium.\"",
+   "proposed": "\"Wear gloves and eye protection. Never mix the liquid with acids, which release toxic fumes. Monitor ammonia and watch for yellowing plants. Water conditioners can neutralise it, and the maker says a second course will not help. White fluff on the mouth is often columnaris, a bacterium.\"",
+   "reason": "Fritz's safety data sheet warns of skin and serious eye irritation and toxic fumes from contact with acids.",
+   "sourceUrl": "https://fritzaquatics.com/assets/files/uploads/Maracyn_Oxy_SDS_042319.pdf#page=4",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fritz-expel-p",
+   "note": "Fritz guidance on nitrifying bacteria differs between published versions. I retained the precautionary filter warning."
+  },
+  {
+   "id": "fritz-mardel-maracyn-two",
+   "note": "I verified the 10- and 20-packet boxes and 400 g jar but could not confirm a current 100 g jar."
+  },
+  {
+   "id": "fritz-mardel-maracyn-oxy",
+   "note": "Published Fritz guidance conflicts on biofilter effects and conditioner compatibility. I retained ammonia monitoring."
+  },
+  {
+   "id": "safe-guard-canine-dewormer",
+   "note": "The specific National Aquarium adverse-event abstract was inaccessible. Shrimp losses are reported by keepers, with no established direct toxicity threshold."
+  }
+ ]
+}

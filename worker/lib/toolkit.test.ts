@@ -1,4 +1,5 @@
 import { beforeAll, describe, expect, it } from "vite-plus/test";
+import { deskRequest } from "../../src/advisor/wire";
 import type { AskRequest } from "../../src/advisor/wire";
 import { HEADINGS, readWritten } from "../../src/advisor/written";
 import { loadKb } from "../../src/data";
@@ -9,6 +10,7 @@ import { judgeAdditions, verdictToday } from "../../src/domain/additions";
 import { withAdditions } from "../../src/domain/compatibility";
 import { stocking } from "../../src/domain/stocking";
 import { METRIC } from "../../src/domain/units";
+import { deskFrom } from "./desk";
 import { INSTRUCTIONS, messagesFor } from "./prompt";
 import { runTool } from "./toolkit";
 import type { Finding } from "./toolkit";
@@ -40,6 +42,17 @@ const EXAMPLES: Record<ToolName, unknown> = {
 };
 
 describe("the tank as Claude reads it", () => {
+  it("keeps the starter kit and what is owned", () => {
+    const costs = { owned: ["stand"], roomTempC: 20, pricePerKwh: 0.2, kit: "tank-kit-38" };
+    const sent = deskRequest.parse({
+      tank: encodeDesign(design),
+      tests: [],
+      costs,
+      prefs: METRIC,
+    });
+    expect(deskFrom(sent)?.design.costs).toEqual(costs);
+  });
+
   it("says for each water value whether somebody measured it", () => {
     const water = {
       ...design.water,
@@ -145,6 +158,26 @@ describe("tools for Claude", () => {
   it("marks animals that some places restrict", () => {
     const { text } = run("check_addition", { animals: [{ id: "convict-cichlid", count: 1 }] });
     expect(text).toContain('"restrictedInSomePlaces":true');
+  });
+
+  it("finds products and reads them whole", () => {
+    const { records } = run("search_knowledge", { query: "fluval aquaclear 50" });
+    const product = records.find((record) => record.startsWith("products/"));
+    expect(product).toBeDefined();
+    const { text } = run("get_record", { record: product });
+    expect(JSON.parse(text)).toMatchObject({ record: product, kind: "filter" });
+  });
+
+  it("says where an animal is sold and whether a plant lives under water", () => {
+    const sold = kb.species.find((s) => s.soldAt);
+    expect(run("get_species", { id: sold?.id }).text).toContain(`"soldAt":"${sold?.soldAt}"`);
+    const house = kb.plants.find((p) => p.underwater === "no");
+    expect(run("get_plant", { id: house?.id }).text).toContain('"livesUnderWater":"no"');
+  });
+
+  it("tells Claude to give no doses and to push no brand", () => {
+    expect(INSTRUCTIONS).toMatch(/Never give a dose of a medicine/);
+    expect(INSTRUCTIONS).toMatch(/Do not recommend a brand/);
   });
 
   it("rejects input that does not fit the tool", () => {

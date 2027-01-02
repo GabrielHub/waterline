@@ -288,6 +288,7 @@ const KINDS: readonly Exclude<KbKind, "parameters">[] = [
   "plants",
   "materials",
   "equipment",
+  "products",
   "problems",
   "articles",
 ];

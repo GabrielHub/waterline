@@ -1,5 +1,6 @@
 import { Plus } from "lucide-react";
 import { useState } from "react";
+import { useLocation } from "react-router";
 import { planCopy } from "../../copy/plan";
 import type { Kb } from "../../data";
 import { daysSince } from "../../domain/days";
@@ -108,16 +109,20 @@ interface WaterSectionProps {
 /** The newest readings on their scales, against what these animals need. */
 export function WaterSection({ design, kb, prefs, rows, told }: WaterSectionProps) {
   const [logging, setLogging] = useState(false);
+  const { hash } = useLocation();
   const newest = design.tests.reduce<string | null>((a, t) => (!a || t.at > a ? t.at : a), null);
   // Nobody can call the water safe without the two values that kill.
   const partial = rows.some(
     (r) => (r.measure === "ammonia" || r.measure === "nitrite") && r.value === null,
   );
   const good = rows.every(({ health }) => !health || health === "good");
+  // There is no water to test yet, and what it should be like is read by whoever looks for it.
+  const dry = design.status === "planning" && !newest;
+  const gauges = <Gauges design={design} kb={kb} prefs={prefs} rows={rows} newest={newest} />;
   return (
     <Section
       id="water"
-      headline={newest ? copy.title(copy.when(daysSince(newest))) : copy.none}
+      headline={newest ? copy.title(copy.when(daysSince(newest))) : dry ? copy.planned : copy.none}
       detail={
         newest ? (
           partial ? (
@@ -126,18 +131,28 @@ export function WaterSection({ design, kb, prefs, rows, told }: WaterSectionProp
             good && <p>{copy.good}</p>
           )
         ) : (
-          <p>{copy.noneDetail}</p>
+          <p>{dry ? copy.plannedDetail : copy.noneDetail}</p>
         )
       }
       aside={
-        <Button variant="primary" size="lg" icon={Plus} onClick={() => setLogging(true)}>
+        <Button
+          variant={dry ? undefined : "primary"}
+          size={dry ? undefined : "lg"}
+          icon={Plus}
+          onClick={() => setLogging(true)}
+        >
           {copy.log}
         </Button>
       }
     >
-      <Gauges design={design} kb={kb} prefs={prefs} rows={rows} newest={newest} />
+      {!dry && gauges}
       <Advice rows={rows} prefs={prefs} told={told} />
-      <div className="mt-6">
+      <div className={dry ? "mt-3" : "mt-6"}>
+        {dry && (
+          <Disclosure summary={copy.targets} open={hash === "#water"}>
+            {gauges}
+          </Disclosure>
+        )}
         {design.tests.length > 0 && (
           <Disclosure summary={copy.history.title(design.tests.length)}>
             <TestHistory design={design} prefs={prefs} />

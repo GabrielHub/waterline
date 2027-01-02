@@ -1,0 +1,172 @@
+{
+ "file": "products-filters",
+ "ids": [
+  "aqueon-smartclean-20-gallon-kit",
+  "tetra-complete-led-10-gallon-kit",
+  "tetra-complete-led-20-gallon-kit",
+  "tetra-complete-led-29-gallon-kit",
+  "tetra-complete-led-55-gallon-kit",
+  "marineland-bio-wheel-10-gallon-kit",
+  "marineland-portrait-5-gallon-kit",
+  "fluval-flex-9-gallon",
+  "fluval-flex-15-gallon",
+  "fluval-spec-v",
+  "fluval-plant-9-gallon-kit"
+ ],
+ "hashes": {
+  "aqueon-smartclean-20-gallon-kit": "b61a3fe0b3a1",
+  "tetra-complete-led-10-gallon-kit": "9509f1b2be65",
+  "tetra-complete-led-20-gallon-kit": "8aad41c3a0fe",
+  "tetra-complete-led-29-gallon-kit": "e0c86d1b3827",
+  "tetra-complete-led-55-gallon-kit": "337d62349f28",
+  "marineland-bio-wheel-10-gallon-kit": "6e13519ee0ca",
+  "marineland-portrait-5-gallon-kit": "8f92097bc405",
+  "fluval-flex-9-gallon": "61e149b70830",
+  "fluval-flex-15-gallon": "1692172ac42b",
+  "fluval-spec-v": "80e85a3a853d",
+  "fluval-plant-9-gallon-kit": "bdc7187de101"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "aqueon-smartclean-20-gallon-kit",
+  "tetra-complete-led-10-gallon-kit",
+  "tetra-complete-led-20-gallon-kit",
+  "tetra-complete-led-29-gallon-kit",
+  "tetra-complete-led-55-gallon-kit",
+  "marineland-bio-wheel-10-gallon-kit",
+  "marineland-portrait-5-gallon-kit",
+  "fluval-flex-9-gallon",
+  "fluval-flex-15-gallon",
+  "fluval-spec-v",
+  "fluval-plant-9-gallon-kit"
+ ],
+ "corrections": [
+  {
+   "id": "marineland-portrait-5-gallon-kit",
+   "path": "sizeCm",
+   "current": "[30,29.5,43.3]",
+   "proposed": "[24.1,24.1,35.6]",
+   "reason": "The glass aquarium measures 9.5 by 9.5 by 14 inches. The larger retail dimensions include additional space beyond the tank itself.",
+   "sourceUrl": "https://www.pharmaquatics.com/post/the-ultimate-review-of-marineland-s-5-gallon-all-in-one-aquarium-tank-kit-portrait-and-contour",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "marineland-portrait-5-gallon-kit",
+   "path": "watchOut",
+   "current": "\"No heater is listed, and the tank is taller than it is wide, so fish have little room to swim. Also missing: gravel, conditioner and a test kit.\"",
+   "proposed": "\"No heater is included. Put one in the main tank, never in the rear filter chamber, where falling water levels can cause overheating. Swimming space is limited. Gravel, conditioner and a test kit are extra.\"",
+   "reason": "Marineland expressly warns against installing a heater in the rear filter box because the water level can fall and cause overheating.",
+   "sourceUrl": "https://www.marineland.com/~/media/Project/SpectrumCommerce/Marineland/Files/Product%20Files/Aquarium%20Products/Desktop%20Aquarium%20Kits/90609908_MP5ManualQSUG_0114.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-portrait-5-gallon-kit",
+   "path": "goodFor",
+   "current": "\"One betta or a shrimp tank on a desk, for someone who wants no filter in view.\"",
+   "proposed": "\"One betta with gentle flow, or a desk shrimp tank with fine sponge over the filter intake to keep small shrimp out of the rear chamber.\"",
+   "reason": "Small shrimp can enter the rear filter compartment through the intake. Owners of this model report using mesh or sponge to prevent it.",
+   "sourceUrl": "https://www.reddit.com/r/shrimptank/comments/hvbm6e/hardscaping_marineland_portrait/",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-flex-9-gallon",
+   "path": "summary",
+   "current": "\"A 34 L glass tank with a curved front and a filter hidden at the back. In the box: pump, foam, carbon, ceramic rings, an LED light with a remote, a cover and a mat.\"",
+   "proposed": "\"A 34 L glass tank with a curved front and a filter hidden at the back. In the box: a 350 L/h pump, foam, carbon, ceramic rings, a spray bar, an LED light with a remote, a cover and a mat.\"",
+   "reason": "Fluval rates the US model 15050 at 350 L/h and includes a spray bar, which it recommends for fish that prefer gentle flow.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/flex-2-0-aquarium-kit",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fluval-flex-9-gallon",
+   "path": "goodFor",
+   "current": "\"A betta, shrimp or a few tiny fish in a living room. The light grows easy plants.\"",
+   "proposed": "\"A betta with the spray bar fitted, shrimp with guards over both filter intakes, or a few tiny fish. The light grows easy plants.\"",
+   "reason": "The upper and lower intake slots can draw baby shrimp into the filter. Model-specific sponge guards protect them.",
+   "sourceUrl": "https://fishguildcorp.com/products/shrimp-guard-prefilter-covers-fluval-flex-2-0",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-flex-9-gallon",
+   "path": "watchOut",
+   "current": "\"There is no heater, gravel, conditioner or test kit in the box. The curved front bends the view at the sides. Sellers disagree on the pump's flow, so none is given here.\"",
+   "proposed": "\"There is no heater, gravel, conditioner or test kit in the box. The curved front bends the view at the sides. Keep the remote's button battery away from children. Seek emergency care if swallowed.\"",
+   "reason": "Fluval publishes the pump rating and warns that swallowing the remote's button battery can cause serious injury or death.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2025/06/15050-15052-Fluval-Flex-2.0-Series-Aquarium-Kit-Instruction-Manual-INT-EN-1_May13_25_AB_2.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-flex-15-gallon",
+   "path": "ratedLph",
+   "current": "500",
+   "proposed": "480",
+   "reason": "Fluval specifies 480 L/h for the 120 V, 60 Hz pump supplied with Flex 2.0 model 15052.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/flex-2-0-aquarium-kit",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-flex-15-gallon",
+   "path": "summary",
+   "current": "\"A 57 L glass tank with a curved front and a filter hidden at the back. In the box: pump, foam, carbon, ceramic rings, a spray bar, an LED light with a remote, a cover and a mat.\"",
+   "proposed": "\"A 57 L glass tank with a curved front and a filter hidden at the back. In the box: pump, foam, carbon, media baskets, a spray bar, an LED light with a remote, a cover and a mat. Check whether ceramic rings are included.\"",
+   "reason": "Fluval's model-specific instructions say the three media baskets need separately supplied media. Its product page lists BIOMAX, so ceramic rings cannot be guaranteed.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2025/06/15050-15052-Fluval-Flex-2.0-Series-Aquarium-Kit-Instruction-Manual-INT-EN-1_May13_25_AB_2.pdf",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-flex-15-gallon",
+   "path": "watchOut",
+   "current": "\"There is no heater, gravel, conditioner or test kit in the box. The filter takes up part of the water, so the fish get nearer 47 L than 57.\"",
+   "proposed": "\"There is no heater, gravel, conditioner or test kit. Fish have about 47 L of swimming space. Keep the remote's button battery away from children. Seek emergency care if swallowed.\"",
+   "reason": "Fluval's manual warns that swallowing the remote's button battery can cause serious injury or death.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2025/06/15050-15052-Fluval-Flex-2.0-Series-Aquarium-Kit-Instruction-Manual-INT-EN-1_May13_25_AB_2.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-spec-v",
+   "path": "watchOut",
+   "current": "\"There is no heater, gravel, conditioner or test kit in the box. The stream is strong for a betta, so aim the nozzle at the glass and turn the pump down.\"",
+   "proposed": "\"There is no heater, gravel, conditioner or test kit. Turn down the pump and aim the nozzle at the glass for a betta. Guard the filter slots with sponge to protect fins and keep small shrimp out.\"",
+   "reason": "Bettas can catch and tear their fins in the intake and bypass slots. Small shrimp can also enter the filter compartment. Reducing outlet flow alone leaves these openings exposed.",
+   "sourceUrl": "https://spec-tanks.com/fluval-spec-aquarium-betta-friendly/",
+   "confidence": "medium",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "aqueon-smartclean-20-gallon-kit",
+   "note": "Chewy lists a 50 W heater, but Aqueon's accessible specifications and Walmart's description mix in 10-gallon details. The exact heater supplied with the 20-gallon box remains uncertain."
+  },
+  {
+   "id": "tetra-complete-led-20-gallon-kit",
+   "note": "Tetra's NV84004 specifications match the record. Walmart's linked listing gives contradictory information about an internal filter and included decor, so the exact retail bundle is uncertain."
+  },
+  {
+   "id": "marineland-bio-wheel-10-gallon-kit",
+   "note": "Retailers list different Penguin filters and accessories. The manufacturer page retrieved through search describes PFK20B, leaving the exact 10-gallon box contents unconfirmed."
+  },
+  {
+   "id": "fluval-flex-9-gallon",
+   "note": "Fluval USA lists 35 × 33 × 33 cm. BRS supports the recorded 35.6 × 34 × 33 cm, so the exact outside footprint remains uncertain."
+  },
+  {
+   "id": "fluval-flex-15-gallon",
+   "note": "Fluval USA lists 41 × 39 × 39 cm, while other Fluval and retailer listings vary slightly. The manufacturer also gives conflicting information about included ceramic media."
+  },
+  {
+   "id": "fluval-spec-v",
+   "note": "Fluval lists 49.5 × 16.5 × 29 cm for the aquarium, but independent measurements support the recorded larger footprint including the base. Retain the larger footprint for shelf planning."
+  }
+ ]
+}

@@ -15,7 +15,8 @@ import type { Measure, ToxinState } from "../../../domain/readings";
 import { listNames, lowerName, pluralName, sentence } from "../../../domain/names";
 import { SMALL_CHANGE, toxinResponse } from "../../../domain/toxins";
 import { waterShare } from "../../../domain/tankSize";
-import type { Preferences, TankDesign } from "../../../domain/types";
+import type { Preferences, TankDesign, WaterTest } from "../../../domain/types";
+import { withoutTest, withTest } from "../../../domain/water";
 import { fmt, fmtRange, fmtTempStep } from "../../../domain/units";
 
 export type Health = "good" | "note" | "warn" | "stop";
@@ -267,6 +268,15 @@ export function readings(design: TankDesign, kb: Kb, prefs: Preferences): Readin
     };
   });
 }
+
+/** What changes when a test is saved, also over an older version of itself: what that one brought into the plan goes. */
+export const withNewTest = (
+  design: Pick<TankDesign, "water" | "tests">,
+  test: WaterTest,
+): Partial<TankDesign> => {
+  const before = design.tests.some((t) => t.id === test.id) ? withoutTest(design, test.id) : {};
+  return { ...before, ...withTest({ ...design, ...before }, test) };
+};
 
 const RANK: Record<Health, number> = { good: 0, note: 1, warn: 2, stop: 3 };
 const gravity = ({ health, urgent }: Reading): number =>

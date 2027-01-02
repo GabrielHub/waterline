@@ -15,6 +15,8 @@ import { READING } from "../parts/Prose";
 import { Chapter } from "../parts/Section";
 import { usePlantNote } from "../lib/pictures";
 import { WaterRanges } from "../parts/WaterRanges";
+import { isHousePlant } from "./house";
+import { HousePlantPage } from "./HousePlant";
 import { PlantAnswer, PlantDetail, PlantInTank } from "./PlantInTank";
 import { PlantStage, ROOMY } from "./PlantStage";
 import { usePlantInTank } from "./usePlantInTank";
@@ -22,7 +24,14 @@ import { usePlantInTank } from "./usePlantInTank";
 const copy = library.plant;
 const { values } = library;
 
-export function PlantPage({ kb, plant: p }: { kb: Kb; plant: Plant }) {
+export const PlantPage = ({ kb, plant }: { kb: Kb; plant: Plant }) =>
+  isHousePlant(plant) ? (
+    <HousePlantPage kb={kb} plant={plant} />
+  ) : (
+    <WaterPlantPage kb={kb} plant={plant} />
+  );
+
+function WaterPlantPage({ kb, plant: p }: { kb: Kb; plant: Plant }) {
   const prefs = usePrefs();
   const check = usePlantInTank(kb, p);
   const beside = useMedia("(width >= 1024px)");

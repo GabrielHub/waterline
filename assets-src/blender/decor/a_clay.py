@@ -321,12 +321,11 @@ def celadon_vase():
     return [Part(m, M, 10, seed=3).xf(t=(0, 0, -0.0035))]
 
 
-T = "Unglazed terracotta. Inert once cured; porous walls host nitrifying bacteria."
 ASSETS = {
-    "amphora-whole": (amphora_whole, {"name": "Roman amphora", "category": "vessels", "affectsWater": "neutral", "materialNote": T + " The open mouth suits small cave dwellers."}),
-    "amphora-broken": (amphora_broken, {"name": "Broken painted amphora", "category": "vessels", "affectsWater": "neutral", "materialNote": T + " Painted with fired iron slip, not enamel. Sand down any sharp sherds for scaleless fish."}),
-    "terracotta-pot-tipped": (terracotta_pot_tipped, {"name": "Tipped terracotta pots", "category": "vessels", "affectsWater": "neutral", "materialNote": T + " A classic breeding cave for dwarf cichlids and plecos."}),
-    "ceramic-cave": (ceramic_cave, {"name": "Glazed ceramic cave", "category": "shelter", "affectsWater": "neutral", "opts": {"clear": [(-0.012, -0.03, 0.012, 0.022), (0, 0, 0.02, 0.03)]},
-                                    "materialNote": "High-fired stoneware with a lead-free ash glaze. Inert. Three openings let timid fish retreat."}),
-    "celadon-vase": (celadon_vase, {"name": "Celadon vase", "category": "vessels", "affectsWater": "neutral", "materialNote": "Glazed porcelain with a gold-coloured lacquer repair. Inert if the glaze is modern and lead-free; do not submerge a genuine antique."}),
+    "amphora-whole": (amphora_whole, {"name": "Roman amphora", "category": "vessels", "affectsWater": "neutral", "materialNote": "Unglazed terracotta. Does not change the water. The mouth is a way in for small fish and shrimp."}),
+    "amphora-broken": (amphora_broken, {"name": "Broken amphora", "category": "vessels", "affectsWater": "neutral", "materialNote": "Unglazed terracotta, open at the break. Does not change the water. Sand the broken edge smooth."}),
+    "terracotta-pot-tipped": (terracotta_pot_tipped, {"name": "Tipped terracotta pots", "category": "shelter", "affectsWater": "neutral", "materialNote": "Unglazed terracotta. Does not change the water. Dwarf cichlids and plecos breed in pots like these."}),
+    "ceramic-cave": (ceramic_cave, {"name": "Ceramic cave", "category": "shelter", "affectsWater": "neutral", "opts": {"clear": [(-0.012, -0.03, 0.012, 0.022), (0, 0, 0.02, 0.03)]},
+                                    "materialNote": "Glazed stoneware with three ways in. Does not change the water."}),
+    "celadon-vase": (celadon_vase, {"name": "Celadon vase", "category": "display", "affectsWater": "neutral", "materialNote": "Glazed porcelain. An old glaze can hold lead, so never use an antique. Aquarium shops do not sell one, so this is for the look."}),
 }

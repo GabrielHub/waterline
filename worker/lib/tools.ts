@@ -28,7 +28,7 @@ export const TOOLS = {
   },
   search_knowledge: {
     description:
-      "Searches the library: animals, plants, materials, equipment, health problems, algae, articles and the glossary. Returns the best matches with the passages that fit the query and a record name for each. Use two to six telling words.",
+      "Searches the library: animals, plants, materials, equipment, products that shops sell, health problems, algae, articles and the glossary. Returns the best matches with the passages that fit the query and a record name for each. Use two to six telling words.",
     input: z.object({ query: z.string().min(2).max(200) }),
   },
   get_species: {
@@ -43,12 +43,12 @@ export const TOOLS = {
   },
   get_record: {
     description:
-      "One whole record of another kind, by the record name that search_knowledge gave. Read health problems this way before you advise on treatment.",
+      "One whole record of another kind, by the record name that search_knowledge gave. Read health problems and medicines this way before you advise on treatment.",
     input: z.object({
       record: z
         .string()
         .max(120)
-        .regex(/^(materials|equipment|problems|articles|glossary)\/[a-z0-9-]+$/)
+        .regex(/^(materials|equipment|products|problems|articles|glossary)\/[a-z0-9-]+$/)
         .describe("For example problems/ich"),
     }),
   },

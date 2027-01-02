@@ -1,5 +1,6 @@
 import { describe, expect, test } from "vite-plus/test";
 import { setupCopy } from "../../copy/setup";
+import { loadKb } from "../../data";
 import { budget } from "../../domain/budget";
 import { readyDay, staysClear } from "../../domain/chemistry";
 import { checkTank } from "../../domain/compatibility";
@@ -12,6 +13,7 @@ import {
   cheapestPlan,
   existingDesign,
   personalise,
+  savingsFor,
   setupBudget,
   setupPrice,
   suggestionsFor,
@@ -279,4 +281,32 @@ test("a budget that nobody gave pays for an ordinary framed tank, not a rimless 
     expect(design.tank.frame).toBe("black");
     expect(cautions.map((line) => line.id)).not.toContain("overBudget");
   }
+});
+
+describe("a starter kit", () => {
+  // Ten gallons for $300, with the real library.
+  const tank = { lengthCm: 50.8, widthCm: 25.4, heightCm: 30.5 };
+  const form = plan({ sizeMode: "preset", tank, experience: "new", budgetUsd: 300 });
+
+  test("costs what was promised once it is taken, and stays in the plan", async () => {
+    const library = await loadKb();
+    const way = savingsFor(suggestionsFor(form, library, METRIC), form, library, METRIC)?.ways.find(
+      ({ id }) => id === "kit",
+    );
+    if (!way?.kit || !way.answers.size) throw new Error("No kit offered");
+    const { lengthCm, widthCm, heightCm } = way.answers.size;
+    const taken = {
+      ...form,
+      tank: { lengthCm, widthCm, heightCm },
+      light: "low",
+      kit: way.kit,
+    } as const;
+    const plans = suggestionsFor(taken, library, METRIC);
+    expect(plans.length).toBeGreaterThan(0);
+    for (const { design, reasons } of plans) {
+      expect(design.costs?.kit).toBe(way.kit);
+      expect(reasons.map((r) => r.id)).toContain("kit");
+    }
+    expect(savingsFor(plans, taken, library, METRIC)?.cheapest).toBe(way.total);
+  });
 });

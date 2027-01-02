@@ -58,7 +58,24 @@ export interface CatalogueGroup {
   items: CatalogueItem[];
 }
 
-const PLANT_ORDER: readonly GroupKey[] = ["front", "middle", "back", "attached", "floating"];
+/** From what somebody needs to what only looks good. What is in no list comes after those that are. */
+const ORDER: readonly GroupKey[] = [
+  "front",
+  "middle",
+  "back",
+  "attached",
+  "floating",
+  "shelter",
+  "plants",
+  "nautical",
+  "ruins",
+  "garden",
+  "vessels",
+  "treasure",
+  "figures",
+];
+/** Nobody sells these for a tank, and old tanks still have them. */
+const LAST: readonly GroupKey[] = ["other", "display"];
 const isGroup = (key: string): key is GroupKey => key in copy.decorate.catalogue.groups;
 
 function groupOf(section: CatalogueSection, entry: AssetEntry): GroupKey {
@@ -73,10 +90,12 @@ function groupOf(section: CatalogueSection, entry: AssetEntry): GroupKey {
   return entry.kind === "stem" || height >= 0.2 ? "back" : "middle";
 }
 
-export function sizeOf(entry: AssetEntry): CatalogueItem["size"] {
+export function sizeOf(entry: AssetEntry, scale = 1): CatalogueItem["size"] {
   const tall = entry.height ?? entry.size?.[1] ?? 0.1;
   const wide = entry.spread ?? entry.size?.[0] ?? tall;
-  return wide > tall * 1.6 ? { cm: wide * 100, side: "wide" } : { cm: tall * 100, side: "tall" };
+  return wide > tall * 1.6
+    ? { cm: wide * 100 * scale, side: "wide" }
+    : { cm: tall * 100 * scale, side: "tall" };
 }
 
 /** Name of a model: its own, the plant it stands for, or its id as words. */
@@ -127,10 +146,8 @@ export function shelve(
     };
     groups.set(key, [...(groups.get(key) ?? []), item]);
   }
-  const order = (key: GroupKey): number => {
-    const at = PLANT_ORDER.indexOf(key);
-    return key === "other" ? Number.MAX_SAFE_INTEGER : at;
-  };
+  const order = (key: GroupKey): number =>
+    LAST.includes(key) ? 100 + LAST.indexOf(key) : ORDER.includes(key) ? ORDER.indexOf(key) : 50;
   return [...groups]
     .sort(([a], [b]) => order(a) - order(b))
     .map(([key, items]) => ({

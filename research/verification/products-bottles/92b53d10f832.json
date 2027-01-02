@@ -1,0 +1,116 @@
+{
+ "file": "products-bottles",
+ "ids": [
+  "fluval-bug-bites-betta-flakes",
+  "repashy-soilent-green",
+  "xtreme-nano-05-mm",
+  "zoo-med-betta-micro-floating-pellets",
+  "api-algae-wafers",
+  "dennerle-shrimp-king-complete",
+  "hikari-shrimp-cuisine",
+  "san-francisco-bay-brand-brine-shrimp-eggs-6-g",
+  "san-francisco-bay-brand-brine-shrimp-hatchery-kit"
+ ],
+ "hashes": {
+  "fluval-bug-bites-betta-flakes": "a2b84f060e65",
+  "repashy-soilent-green": "5be7441ed13f",
+  "xtreme-nano-05-mm": "66690d35592e",
+  "zoo-med-betta-micro-floating-pellets": "81750d027ae4",
+  "api-algae-wafers": "91f972f036ea",
+  "dennerle-shrimp-king-complete": "0af1c283adc7",
+  "hikari-shrimp-cuisine": "af81fe48c3e9",
+  "san-francisco-bay-brand-brine-shrimp-eggs-6-g": "04d1e1fa82fc",
+  "san-francisco-bay-brand-brine-shrimp-hatchery-kit": "427813843186"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fluval-bug-bites-betta-flakes",
+  "repashy-soilent-green",
+  "xtreme-nano-05-mm",
+  "zoo-med-betta-micro-floating-pellets",
+  "api-algae-wafers",
+  "dennerle-shrimp-king-complete",
+  "hikari-shrimp-cuisine",
+  "san-francisco-bay-brand-brine-shrimp-eggs-6-g",
+  "san-francisco-bay-brand-brine-shrimp-hatchery-kit"
+ ],
+ "corrections": [
+  {
+   "id": "repashy-soilent-green",
+   "path": "active.4",
+   "current": "\"squid meal\"",
+   "proposed": "\"black soldier fly larvae meal\"",
+   "reason": "Repashy's current formula lists black soldier fly larvae meal in place of squid meal. Some retailers still show the older formula.",
+   "sourceUrl": "https://www.shop.repashy.com/products/repashy-soilent-green",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "xtreme-nano-05-mm",
+   "path": "priceUsd",
+   "current": "[10.95,16.49]",
+   "proposed": "[15.99,16.49]",
+   "reason": "The cited $10.95 listing is for the 71 g size. Aquarium Co-Op lists the 142 g tub at $15.99, and TK Aquatics lists it at $16.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/xtreme-nano-0-5mm-pellet",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "api-algae-wafers",
+   "path": "model",
+   "current": "\"Algae Wafers\"",
+   "proposed": "\"Algae Eater Wafers\"",
+   "reason": "API identifies this product as Algae Eater Wafers, including the 37 g size.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-algae-eater-wafers-fish-food",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "api-algae-wafers",
+   "path": "goodFor",
+   "current": "\"Trying wafers with one pleco, or a few snails and shrimp.\"",
+   "proposed": "\"Trying wafers with one pleco, or as extra food for snails and shrimp that also get a suitable staple diet.\"",
+   "reason": "API explicitly says the wafers are safe for shrimp and snails but cannot meet their nutritional needs alone.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-algae-eater-wafers-fish-food",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "dennerle-shrimp-king-complete",
+   "path": "pack",
+   "current": "\"45 g tub\"",
+   "proposed": "\"45 g pouch\"",
+   "reason": "Dennerle's catalogue shows the 45 g product, item 6070, in a hanging pouch.",
+   "sourceUrl": "https://aquariumtrader.co.za/wp-content/uploads/2024/05/Dennerle-Catalogue-2024.pdf#page=108",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "san-francisco-bay-brand-brine-shrimp-hatchery-kit",
+   "path": "pack",
+   "current": "\"1 hatchery stand\"",
+   "proposed": "\"1 hatchery stand, 3 hatch mix packets and 91 cm of airline tubing\"",
+   "reason": "The manufacturer includes three packets containing eggs and salts, plus airline tubing, with the stand.",
+   "sourceUrl": "https://sfbb.com/product/hatchery/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "san-francisco-bay-brand-brine-shrimp-hatchery-kit",
+   "path": "watchOut",
+   "current": "\"You also need a small air pump and a bottle, and eggs with salt, or hatch mix, for each new batch. Keep it near 27 C, or the hatch is slow and poor.\"",
+   "proposed": "\"You need a small air pump and a 2 L bottle. Keep the pump above the water or fit a check valve to prevent backflow. Keep near 27 C. Use fresh water and a clean bottle each time. Buy more hatch mix after three batches.\"",
+   "reason": "The manufacturer warns that water can flow back into the pump during a power failure and requires a clean bottle and fresh hatching water for each batch. The first three batches of mix are included.",
+   "sourceUrl": "https://sfbb.com/product/hatchery/",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "api-algae-wafers",
+   "note": "API's website specifies three minutes, while US retail feeding instructions specify two hours for slow feeders. The existing advice to remove leftovers after a few hours is reasonable pending confirmation from the current tub label."
+  }
+ ]
+}

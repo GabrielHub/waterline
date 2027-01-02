@@ -23,6 +23,7 @@ import {
   eatsShrimp,
   goesWith,
   isToWatch,
+  outfeeds,
   pairIssues,
   ruleOf,
   UNHEATED_C,
@@ -35,11 +36,12 @@ import type { Stone, Wood } from "./layout";
 import { copesWith, isPestControl, isStowaway, outside, RANGE_MARGIN } from "./limits";
 import { countName, listNames, pluralName, sentence } from "./names";
 import { arrivalDay, needsOldTank, oldTankGroup } from "./order";
-import { coverOf, fillFloor, levelOfPlants, mostCover } from "./planting";
+import { coverOf, fillFloor, growsUnderWater, levelOfPlants, mostCover } from "./planting";
 import { schedule, scheduleSummary, stockingOrder } from "./schedule";
 import type { StockingStage } from "./schedule";
-import { capacityLitres, fitReason, litresEach, stocking, tankFit } from "./stocking";
+import { capacityLitres, fitReason, litresEach, mostKept, stocking, tankFit } from "./stocking";
 import { DIRT_ID, disturbsCap, WALSTAD_BED } from "./substrate";
+import { SHOP_TANKS } from "./tankSize";
 import type {
   EquipmentSpec,
   Experience,
@@ -56,7 +58,7 @@ import type {
   WaterSpec,
   WaterValue,
 } from "./types";
-import { fmt, fmtMoney, fmtRange, fmtTemp, METRIC } from "./units";
+import { CM_PER_IN, fmt, fmtMoney, fmtRange, fmtTemp, METRIC } from "./units";
 import { measuredList, sourceOf } from "./water";
 
 export type Look = "colourful" | "natural" | "centrepiece" | "shoal" | "unusual" | "tiny" | "large";
@@ -218,8 +220,10 @@ function waterFor({ tap, tapTreatment }: SetupAnswers): WaterSpec {
   };
 }
 
+type Sides = readonly [length: number, width: number, height: number];
+
 /** Common sizes sold as all-glass tanks: length, width, height in cm. */
-const SIZES: readonly (readonly [number, number, number])[] = [
+const SIZES: readonly Sides[] = [
   [30, 30, 30],
   [45, 27, 30],
   [60, 30, 36],
@@ -236,6 +240,15 @@ const SIZES: readonly (readonly [number, number, number])[] = [
   [150, 60, 60],
   [180, 60, 60],
 ];
+/** What shops in North America sell instead. */
+const US_SIZES: readonly Sides[] = SHOP_TANKS.map(({ inches: [length, width, height] }) => [
+  length * CM_PER_IN,
+  width * CM_PER_IN,
+  height * CM_PER_IN,
+]);
+/** A reader who counts in gallons buys by the gallon. */
+const sizesSold = ({ volume }: Preferences): readonly Sides[] =>
+  volume === "gal" ? US_SIZES : SIZES;
 
 type Box = Pick<TankSpec, "lengthCm" | "widthCm" | "heightCm">;
 const litresIn = ({ lengthCm, widthCm, heightCm }: Box): number =>
@@ -261,9 +274,13 @@ export function withinLitres(space: Box, maxL: number): Box {
 }
 
 /** Sizes to try, best first. Beginners do best in 60 to 200 L: stable, and still easy to carry water for. */
-function tanksFor(answers: SetupAnswers, wishes: readonly Species[]): TankSpec[] {
+function tanksFor(
+  answers: SetupAnswers,
+  wishes: readonly Species[],
+  prefs: Preferences,
+): TankSpec[] {
   const { size, experience, budgetUsd, minutesPerWeek } = answers;
-  const spec = ([lengthCm, widthCm, heightCm]: readonly [number, number, number]): TankSpec => {
+  const spec = ([lengthCm, widthCm, heightCm]: Sides): TankSpec => {
     // A rimless tank needs a flat cabinet and costs about twice as much in all as a framed one of the same size.
     const roomy = budgetUsd >= 800 + (lengthCm * widthCm * heightCm * 4.5) / 1000;
     const cube = lengthCm === widthCm && widthCm === heightCm;
@@ -287,7 +304,7 @@ function tanksFor(answers: SetupAnswers, wishes: readonly Species[]): TankSpec[]
     wanted * 1.15,
     { new: 125, some: 180, seasoned: 260 }[experience] * busy * money,
   );
-  const fits = SIZES.filter(
+  const fits = sizesSold(prefs).filter(
     ([l, w, h]) =>
       inSpace({ lengthCm: l, widthCm: w, heightCm: h }, size) && (l * w * h) / 1000 <= maxL,
   );
@@ -297,9 +314,10 @@ function tanksFor(answers: SetupAnswers, wishes: readonly Species[]): TankSpec[]
       (a, b) =>
         Math.abs(Math.log(grossLitres(a) / ideal)) - Math.abs(Math.log(grossLitres(b) / ideal)),
     );
-  // Made to measure: for less room than the smallest standard size, and as a last resort where the weight counts.
+  // Made to measure: for less room than the smallest standard size, and as a last resort where the weight counts. Nobody
+  // who buys by the gallon can find one of those, so there it is only for want of any other.
   const { lengthCm, widthCm, heightCm } = withinLitres(size, maxL);
-  return !fits.length || litresIn(size) > maxL
+  return !fits.length || (litresIn(size) > maxL && prefs.volume !== "gal")
     ? [...tanks, spec([lengthCm, widthCm, heightCm])]
     : tanks;
 }
@@ -350,7 +368,10 @@ const warmth = (s: Species, range: Range): Range => [
 const bearsRoom = ({ tempC }: Pick<Species, "tempC">, { answers }: Context): boolean =>
   answers.temperature !== "unheated" || tempC[0] <= UNHEATED_C;
 
+/** Nothing that nobody asked for goes into a tank below its full minimum. */
 const isLarge = (s: Species, c: Context): boolean => tankFit(c.base, s).shortfall === null;
+/** There is room for one small group of these fish and for no others. */
+const takesCare = (s: Species, c: Context): boolean => tankFit(c.base, s).shortfall === "warn";
 const isWarm = (s: Species, c: Context): boolean => {
   const [low, high] = warmth(s, c.temperature.range);
   return low <= high && bearsRoom(s, c);
@@ -453,6 +474,13 @@ const purseOf = ({ answers: { budgetUsd, start }, litres }: Context): number =>
     ? Math.max(40, budgetUsd * 0.6)
     : Math.max(40, budgetUsd * 0.25, litres * 0.8);
 
+/** What it is worth that a shop nearby has an animal. Where nobody knows, it counts for nothing either way. */
+const SOLD_AT: Record<Experience, Record<NonNullable<Species["soldAt"]>, number>> = {
+  new: { chain: 1, specialist: -0.3, order: -1.5 },
+  some: { chain: 0.3, specialist: 0, order: -0.6 },
+  seasoned: { chain: 0, specialist: 0, order: 0 },
+};
+
 /** What an animal is worth in this tank before looking at its company. Roughly -2 to 4. */
 function merit(s: Species, c: Context): number {
   const known = c.scores.get(s.id);
@@ -498,6 +526,7 @@ function merit(s: Species, c: Context): number {
     score +=
       { new: 1.8, some: 1.3, seasoned: 0.7 }[answers.experience] *
       (looks.includes("unusual") ? 0.4 : 1);
+  if (s.soldAt) score += SOLD_AT[answers.experience][s.soldAt];
   // Months of an empty tank are hard on a first plan.
   if (isFish(s) && needsOldTank(s) && answers.experience === "new") score -= 0.5;
   if (has(s, "wild-caught")) score -= 0.5;
@@ -521,6 +550,16 @@ function merit(s: Species, c: Context): number {
 /** Tap water a little off for an animal. Only one that was asked for comes with this. */
 const isOffWater = (i: Issue): boolean => /^water-(soft|hard)/.test(ruleOf(i));
 const AVOID = 3;
+
+/** A large hunter that comes out when the others sleep is no calm company, even for fish too large to swallow. */
+const prowls = (hunter: Species, other: Species): boolean =>
+  has(hunter, "predator") &&
+  has(hunter, "nocturnal") &&
+  hunter.sizeCm > other.sizeCm &&
+  other.temperament === "peaceful";
+/** Company that the planner never adds on its own. Somebody who asks for both gets both, and the checks say what to do. */
+const isPoorCompany = (a: Species, b: Species): boolean =>
+  prowls(a, b) || prowls(b, a) || outfeeds(a, b) || outfeeds(b, a);
 
 /** Cost of keeping two species together: Infinity when they must not meet. */
 function friction(a: Species, b: Species, c: Context): number {
@@ -859,7 +898,13 @@ function shortlist(
   c: Context,
 ): Scored[] {
   const ranked = pool
-    .filter((s) => !chosen.includes(s) && role.fits(s, chosen) && goesWith(chosen, s))
+    .filter(
+      (s) =>
+        !chosen.includes(s) &&
+        role.fits(s, chosen) &&
+        goesWith(chosen, s) &&
+        !chosen.some((o) => isPoorCompany(s, o)),
+    )
     .map((species): Scored => {
       const variety = chosen.length
         ? chosen.reduce((sum, o) => sum + contrast(species, o), 0) / chosen.length
@@ -893,6 +938,7 @@ function fillRoles(
     weight: 0.3,
     asked: true,
   }));
+  const company = wishes.some((s) => takesCare(s, c)) ? pool.filter((s) => !isFish(s)) : pool;
   let beam: Selection[] = [{ picks: wished, score: 0 }];
   // Two kinds of fish that were asked for can fill a small tank on their own.
   let alone: Selection | null =
@@ -917,7 +963,7 @@ function fillRoles(
         next.push(own);
         continue;
       }
-      const options = shortlist(role, chosen, pool, c);
+      const options = shortlist(role, chosen, company, c);
       for (const { species, score } of options)
         next.push({
           picks: [...state.picks, { species, role: role.id, weight: role.weight }],
@@ -979,7 +1025,7 @@ function countsFor(
   const total = picks.reduce((sum, p) => sum + p.weight, 0) || 1;
   const rows = picks.map(({ species: s, role, weight }) => {
     const each = litresEach(s, "bioload");
-    const most =
+    const usual =
       s.kind === "shrimp"
         ? fans(s)
           ? 4
@@ -995,6 +1041,7 @@ function countsFor(
                 : s.group === "gourami"
                   ? Math.max(s.minGroup, 6)
                   : schoolLimit(s, c);
+    const most = Math.min(usual, mostKept(c.base, s));
     const wanted =
       s.kind === "shrimp"
         ? c.litres / (fans(s) ? 60 : 7)
@@ -1057,14 +1104,20 @@ const BED_RULE: Record<Bed, (m: Material) => boolean> = {
     (m.grainMm?.[0] ?? 0) >= 0.3 &&
     (m.grainMm?.[1] ?? 9) <= 1.6 &&
     m.safeForBottomDwellers === "yes",
-  gravel: (m) => m.ph === "neutral" && (m.grainMm?.[0] ?? 0) >= 1.5 && (m.grainMm?.[1] ?? 9) <= 6,
+  gravel: (m) =>
+    m.ph === "neutral" &&
+    (m.grainMm?.[0] ?? 0) >= 1.5 &&
+    (m.grainMm?.[1] ?? 9) <= 6 &&
+    // Black gravel, which looks nothing like the one in the picture.
+    !/^basalt/.test(m.id),
   "reef-sand": (m) =>
     m.hardness === "raises" && (m.grainMm?.[0] ?? 9) < 1 && m.safeForBottomDwellers !== "no",
 };
 const BED_ASSET: Record<Bed, readonly string[]> = {
   walstad: [WALSTAD_BED.asset],
   soil: ["aqua-soil"],
-  sand: ["natural-sand", "black-sand"],
+  // The bed on the shopping list is a pale sand, so no picture shows a black one.
+  sand: ["natural-sand"],
   gravel: ["river-gravel"],
   "reef-sand": ["white-aragonite"],
 };
@@ -1135,6 +1188,7 @@ function plantsFor(
     v >= low - slack && v <= high + slack;
   const usable = kb.plants.filter(
     (p) =>
+      growsUnderWater(p) &&
       LIGHT_RANK[p.light] <= LIGHT_RANK[lightLevel] &&
       (p.co2 !== "required" || co2 === "injected") &&
       SKILL[answers.experience].includes(p.difficulty) &&
@@ -1517,8 +1571,14 @@ const OWNED: readonly string[] = [
   "light",
   "air",
   "co2",
+  "ornaments",
+  "first-fertiliser",
+  "root-tabs",
+  "first-food",
   "test-kit",
+  "test-hardness",
   "conditioner",
+  "ammonia",
   "tools",
 ];
 
@@ -1634,12 +1694,39 @@ const guestOf = ({ theme, state }: Candidate): Choice | undefined =>
       (p.role === "wish" || (theme.id !== "layers" && theme.id !== "rift")),
   );
 
+/** The part that each theme is named after. */
+const LEADS: Record<ThemeId, RoleId> = {
+  layers: "star",
+  shoal: "school",
+  character: "star",
+  micro: "school",
+  inverts: "shrimp",
+  rift: "star",
+  lively: "school",
+  solo: "star",
+};
+
+/**
+ * The animal somebody asked for that the plan is about: the one the theme is named after anyway, or else the one that
+ * takes up most of the tank.
+ */
+function wishOf({ theme, state, design }: Candidate): Choice | undefined {
+  const asked = state.picks.filter((p) => p.asked);
+  const room = ({ species: s }: Choice): number =>
+    litresEach(s, "bioload") * (design.livestock.find((l) => l.speciesId === s.id)?.count ?? 0);
+  return (
+    asked.find((p) => p.role === LEADS[theme.id]) ?? asked.toSorted((a, b) => room(b) - room(a))[0]
+  );
+}
+
 /** What a plan is told as. One species, or a wish that does not belong to the theme, changes the story. */
 function storyOf(candidate: Candidate): ThemeId {
   const { theme, state } = candidate;
   const alone = state.picks.length === 1;
   if (!state.picks.some((p) => isFish(p.species))) return "inverts";
   if (guestOf(candidate)) return alone ? "solo" : "character";
+  const wish = wishOf(candidate);
+  if (wish && wish.role !== LEADS[theme.id]) return "solo";
   if (theme.id === "micro" && state.picks.some((p) => isFish(p.species) && p.species.sizeCm > 5))
     return alone ? "solo" : "shoal";
   return alone && (theme.id === "layers" || theme.id === "character") ? "solo" : theme.id;
@@ -1659,8 +1746,17 @@ function titleOf(candidate: Candidate, told: Set<string>): { title: string; lead
   const plural = (p: Choice): string =>
     count(p) === 1 ? countName(p.species, 1).replace(/^1 /, "") : pluralName(p.species.name);
   const lead =
-    guestOf(candidate) ?? byRole("star") ?? byRole("school") ?? byRole("shrimp") ?? picks[0];
-  const school = byRole("school") ?? byRole("second") ?? picks.find((p) => p !== lead);
+    guestOf(candidate) ??
+    wishOf(candidate) ??
+    byRole("star") ??
+    byRole("school") ??
+    byRole("shrimp") ??
+    picks[0];
+  const wish = guestOf(candidate) ?? wishOf(candidate);
+  const school =
+    (wish?.role === "school" ? wish : byRole("school")) ??
+    byRole("second") ??
+    picks.find((p) => p !== lead);
   const fresh = (company: readonly (Choice | undefined)[]): Choice | undefined => {
     const fish = company.filter((p) => p !== undefined && p !== lead && isFish(p.species));
     const all = [...fish, byRole("shrimp")];
@@ -1700,13 +1796,19 @@ function titleOf(candidate: Candidate, told: Set<string>): { title: string; lead
     case "micro":
       return named(say.micro(plural(school ?? lead)), school ?? lead);
     case "inverts":
-      return named(say.inverts(some(byRole("shrimp") ?? lead)), byRole("shrimp") ?? lead);
+      return named(
+        say.inverts(some(wish ?? byRole("shrimp") ?? lead)),
+        wish ?? byRole("shrimp") ?? lead,
+      );
     case "rift":
       return named(say.rift(plural(lead)), lead);
     case "lively":
       return named(say.lively(plural(school ?? lead)), school ?? lead);
-    case "solo":
-      return named(say.solo(some(lead)), lead);
+    case "solo": {
+      // With company beside a wish, the company tells this plan from the next one about the same animal.
+      const company = wish && fresh(picks);
+      return named(company ? say.guest(capital(lead), some(company)) : say.solo(some(lead)), lead);
+    }
   }
 }
 
@@ -1827,12 +1929,17 @@ function wishesFor(
       cautions.push({ id: `unsuitable:${s.id}`, text: unsuitable(name, s, c) });
     else if (small) cautions.push({ id: `tooSmall:${s.id}`, text: say.tooSmall(small) });
     else {
+      const names = (found: readonly Species[]): string =>
+        listNames(found.map((o) => pluralName(o.name)));
       const rivals = kept.filter((o) => friction(s, o, c) === Infinity);
+      const groups = takesCare(s, c) ? kept.filter((o) => takesCare(o, c)) : [];
       if (rivals.length)
         cautions.push({
           id: `clash:${s.id}`,
-          text: say.clash(name, listNames(rivals.map((o) => pluralName(o.name)))),
+          text: say.clash(name, names(rivals)),
         });
+      else if (groups.length)
+        cautions.push({ id: `oneGroup:${s.id}`, text: say.oneGroup(name, names(groups)) });
       else kept.push(s);
     }
   }
@@ -1916,6 +2023,47 @@ function clearest(list: readonly Candidate[], option: number, c: Context): Candi
   return second;
 }
 
+/** The tanks found for the last answers, whatever of them is owned. */
+let lately: { kb: Kb; key: string; found: Map<string, Candidate | null> } | null = null;
+
+/**
+ * `clearest` of every theme. What somebody owns changes the price and not the animals, so the ways to save, which plan
+ * the same tank again with a stand or a tank that is there, take over what has been found.
+ */
+function bestOf(
+  themes: readonly Theme[],
+  option: number,
+  wishes: readonly Species[],
+  pool: readonly Species[],
+  c: Context,
+): Candidate | null {
+  const { kb, prefs, tank, lenient, earlier } = c;
+  const { owned: _paid, mustHave, ...answers } = c.answers;
+  const key = JSON.stringify([answers, prefs]);
+  if (lately?.key !== key || lately.kb !== kb) lately = { kb, key, found: new Map() };
+  const { found } = lately;
+  const own = JSON.stringify([
+    tank,
+    lenient,
+    option,
+    mustHave,
+    themes.map((t) => t.id),
+    wishes.map((s) => s.id),
+    pool.map((s) => s.id),
+    earlier.map((picks) => picks.map((p) => [p.species.id, p.role, p.asked])),
+    [...c.used],
+  ]);
+  const known = found.get(own);
+  if (known !== undefined) return known;
+  const best = clearest(
+    themes.flatMap((t) => tanksOf(t, option, wishes, pool, c)),
+    option,
+    c,
+  );
+  found.set(own, best);
+  return best;
+}
+
 interface Found extends Priced {
   c: Context;
   cautions: Line[];
@@ -1952,11 +2100,7 @@ function search(
     if (tried >= SIZES_TRIED && best && (option > 0 || best.within)) break;
     tried += 1;
     const { kept, cautions } = wishesFor(option, asked, c);
-    const candidate = clearest(
-      themes.flatMap((t) => tanksOf(t, option, kept, pool, c)),
-      option,
-      c,
-    );
+    const candidate = bestOf(themes, option, kept, pool, c);
     if (!candidate) continue;
     const priced = afford(candidate, option, c, owned);
     const { over, limit, mid: cost } = priced.cost.setup;
@@ -1969,7 +2113,7 @@ function search(
     const fits = within && !priced.dimmer;
     if (!fits) tooDear = c.litres;
     // Nobody should buy a tank that is already a little small for the animals they asked for.
-    const cramped = kept.some((s) => tankFit(c.base, s).shortfall === "note");
+    const cramped = kept.some((s) => !isLarge(s, c));
     const value =
       candidate.score -
       (fits ? 0 : 0.5 + (over / Math.max(limit, 1)) * (wishesFirst ? 2.5 : 4)) -
@@ -2011,14 +2155,14 @@ export function oldTankLine(design: TankDesign, kb: Kb): Line | null {
 /** Why the planner chose a tank that is too small for a wish, when the space has room for a larger one. */
 function whySmall(
   cautions: readonly Line[],
-  { answers: { size, mustHave }, kb, base }: Context,
+  { answers: { size, mustHave }, kb, base, prefs }: Context,
 ): Line[] {
   if (size.kind === "tank") return [];
   const small = mustHave.flatMap((id) =>
     cautions.some((l) => l.id === `tooSmall:${id}`) ? (kb.speciesById.get(id) ?? []) : [],
   );
   const { maxL = Infinity } = size;
-  const larger = SIZES.filter(([lengthCm, widthCm, heightCm]) => {
+  const larger = sizesSold(prefs).filter(([lengthCm, widthCm, heightCm]) => {
     const tank = { ...base.tank, lengthCm, widthCm, heightCm };
     return inSpace(tank, size) && small.some((s) => tankFit({ ...base, tank }, s).workable);
   });
@@ -2065,6 +2209,14 @@ function describe(
     s.difficulty === "advanced" && answers.experience !== "seasoned" ? [pluralName(s.name)] : [],
   );
   if (hard.length) lines.push({ id: "difficult", text: say.difficult(sentence(listNames(hard))) });
+  const sold = (at: Species["soldAt"]): string =>
+    listNames(
+      candidate.state.picks.flatMap(({ species: s }) =>
+        s.soldAt === at ? [nameIn(design, s)] : [],
+      ),
+    );
+  for (const at of ["order", "specialist"] as const)
+    if (sold(at)) lines.push({ id: `soldAt:${at}`, text: say[at](sold(at)) });
   if (cost.setup.over >= 1)
     lines.push({
       id: "overBudget",
@@ -2159,7 +2311,7 @@ function plansFor(answers: SetupAnswers, kb: Kb, prefs: Preferences): Recommenda
   const used = new Map<string, number>();
   const earlier: Choice[][] = [];
   const cache = new Map<TankSpec, { c: Context; pool: Species[] }>();
-  const tanks = tanksFor(answers, asked);
+  const tanks = tanksFor(answers, asked, prefs);
   // Animals that suit the water come first. When they do not fill the list, those that only nearly suit it join in.
   let lenient = false;
   function* sizes(): Generator<{ c: Context; pool: Species[] }> {
@@ -2175,12 +2327,30 @@ function plansFor(answers: SetupAnswers, kb: Kb, prefs: Preferences): Recommenda
   }
 
   const hasWish = (f: Found): boolean => f.candidate.state.picks.some((p) => p.asked);
+  // A first plan for a new keeper is one trip to a shop nearby, unless a wider choice leaves fewer of the answers open.
+  const firstTrip = answers.experience === "new" && kb.species.some((s) => s.soldAt === "chain");
+  function* nearby(): ReturnType<typeof sizes> {
+    for (const { c, pool } of sizes()) yield { c, pool: pool.filter((s) => s.soldAt === "chain") };
+  }
+  const gaps = (f: Found): number =>
+    Number(f.cost.setup.over >= 1) +
+    Number(asked.length > 0 && !hasWish(f)) +
+    withoutShrimp(f.candidate, f.c).length;
+
   const found: Found[] = [];
   while (found.length < 3) {
-    const open = THEMES.filter((t) => !found.some((f) => f.candidate.theme === t));
+    const themes = THEMES.filter((t) => !found.some((f) => f.candidate.theme === t));
     // One plan keeps to the budget. When it has none of the wishes, the next one shows what they take.
     const missing = found.length > 0 && asked.length > 0 && !found.some(hasWish);
-    const next = search(found.length, found[0], asked, open, sizes(), owned, missing);
+    const near =
+      firstTrip && !found.length
+        ? search(0, undefined, asked, themes, nearby(), owned, false)
+        : null;
+    const wider =
+      near && !gaps(near)
+        ? null
+        : search(found.length, found[0], asked, themes, sizes(), owned, missing);
+    const next = near && (!wider || gaps(near) <= gaps(wider)) ? near : wider;
     if (!next && lenient) break;
     if (!next) {
       lenient = true;

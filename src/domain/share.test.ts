@@ -13,6 +13,30 @@ const open = (code: string): TankDesign => {
 /** Made with version 1 of the format. It must open for as long as the app exists. */
 const OLD_CODE =
   "ARBPbGQgdGFuayEACIQHwgPCAx4B-gGoBTwoMgVDOCoCPCACBUsBJAVABBABBX2XAgb1AS28BRkAA2IUBX5_BYABUwIFQzgeUFCCAQwAAQdhJFQBBACDAjsIc-89Fek";
+/** The same for versions 2 to 4, each made with the code that first wrote it. */
+const OLDER_CODES: readonly (readonly [code: string, holds: object])[] = (() => {
+  const costs = { owned: ["tank", "plants"], roomTempC: 19, pricePerKwh: 0.3 };
+  const plants = [{ plantId: "java-fern", count: 2 }];
+  return [
+    [
+      "AgZPbGQhAAiEB8IDwgMeAfoBqAU8KDIJ4wZDOOQGKgI8IAEDFwwBBSEnAvUBLbwFGQADYhQFfn8FgAFTCAVDOB5QWoIBDAAAAAECA2wD6Qb8ArgXjCI",
+      { costs, plants },
+    ],
+    [
+      "AwZPbGQhAAiEB8IDwgMeAfoBqAU8KDIJ4wZDOOQGKgI8IAEDFwwBBSEnAvUBLbwFGQADYhQFfn8FgAFTCAVDOB5QWoIBDAAAAAECA2wD6Qb8ArgXAY4F",
+      { costs, plants, water: { measured: ["kh"] } },
+    ],
+    [
+      "BAZPbGQhAAiEB8IDwgMeAfoBqAU8KDIJ4wZDOOQGKgI8IAEDFwwBBSEnAvUBLbwFGQADYhQFfn8FgAFTCAVDOB5QWoIBDAABBSEnAQIAJ09kJlXfmwgBAgNsA-kG_AK4FwEBAbwa",
+      {
+        costs,
+        plants,
+        water: { measured: ["kh"] },
+        scene: { items: [{ asset: "java-fern", plantId: "java-fern" }] },
+      },
+    ],
+  ];
+})();
 /** The sample tank as the formats before version 4 knew it: no model says which plant it stands for. */
 const withoutPlants = (): TankDesign => {
   const d = defaultDesign();
@@ -195,6 +219,43 @@ describe("share codes", () => {
       expect(r.scene.items.map(({ plantId }) => plantId)).toEqual(expected);
       expect(r.water.measured).toEqual(measured);
     }
+  });
+
+  it("carries the starter kit and the parts of a line that are owned, and only then needs version 5", () => {
+    const version = (code: string): number => atob(code.slice(0, 4)).charCodeAt(0);
+    const home = { roomTempC: 18, pricePerKwh: 0.186 };
+    const parts = ["tank", "plants/java-fern", "animal-cardinal-tetra/2", "Plants / odd one"];
+    for (const d of [withoutPlants(), defaultDesign()])
+      for (const measured of [undefined, ["ph" as const]])
+        for (const costs of [
+          { ...home, owned: ["tank"], kit: "tank-kit-76" },
+          { ...home, owned: parts },
+          { ...home, owned: [], kit: "tank-kit-76" },
+        ]) {
+          const water = { ...d.water, ...(measured && { measured }) };
+          const code = encodeDesign({ ...d, water, costs });
+          const back = open(code);
+          expect(version(code)).toBe(5);
+          expect(back.costs).toEqual(costs);
+          expect(back.water.measured).toEqual(measured);
+          expect(back.scene.items.map((i) => i.plantId)).toEqual(
+            open(encodeDesign(d)).scene.items.map((i) => i.plantId),
+          );
+        }
+    const whole = encodeDesign({ ...withoutPlants(), costs: { ...home, owned: ["tank"] } });
+    expect(version(whole)).toBe(2);
+    expect(version(encodeDesign(defaultDesign()))).toBe(4);
+  });
+
+  it("keeps a link short when a whole shopping list is ticked off", () => {
+    const d = defaultDesign();
+    const owned = d.plants.flatMap(({ plantId }) => [`plants/${plantId}`, `tools/${plantId}`]);
+    const costs = { owned, roomTempC: 18, pricePerKwh: 0.186 };
+    expect(encodeDesign({ ...d, costs }).length).toBeLessThan(encodeDesign(d).length + 160);
+  });
+
+  it("opens codes that were made with versions 2 to 4", () => {
+    for (const [code, expected] of OLDER_CODES) expect(open(code)).toMatchObject(expected);
   });
 
   it("rejects anything damaged", () => {

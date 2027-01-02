@@ -1,5 +1,8 @@
 /** Words of the tank page: the 3D view, its tools and decorate mode. */
 export const tank = {
+  /** The way to the shopping list, while the tank is only a plan. */
+  whatToBuy: "See what to buy",
+
   canvas: (name: string) =>
     `${name} in 3D. Drag or press the arrow keys to look around. Scroll, pinch or press plus and minus to zoom.`,
 
@@ -363,6 +366,8 @@ export const tank = {
         garden: "Garden stone",
         treasure: "Treasure",
         figures: "Figures",
+        plants: "Silk and plastic plants",
+        display: "Display pieces",
         filter: "Filters",
         heater: "Heaters",
         air: "Air stones and bars",
@@ -372,7 +377,22 @@ export const tank = {
       },
       tall: (height: string) => `${height} tall`,
       wide: (width: string) => `${width} wide`,
-      place: (name: string, size: string) => `Place ${name}, ${size}`,
+      /** Size, price and how it suits the tank, one after the other. */
+      place: (name: string, ...facts: string[]) => `Place ${[name, ...facts].join(", ")}`,
+      /** Under a piece: what somebody in a shop would want to know before they buy it. */
+      fit: {
+        over: {
+          long: "Too long for this tank",
+          tall: "Too tall for this tank",
+          deep: "Too deep for this tank",
+        },
+        smaller: (size: string) => `One ${size} fits`,
+        bitSmaller: "A slightly smaller one fits",
+        sharp: (animals: string) => `Sharp for your ${animals}`,
+        rough: (animals: string) => `Rough for your ${animals}`,
+        hides: (animals: string) => `A hide for your ${animals}`,
+        small: (animals: string) => `Too small to hide your ${animals}`,
+      },
       search: "Search plants, stones and ornaments",
       find: "Find a piece",
       closeSearch: "Close search",
@@ -438,6 +458,10 @@ export const tank = {
       duplicate: "Duplicate",
       remove: "Remove",
       adjust: "Fine-tune",
+      /** Followed by the first step or two from the library. */
+      before: "Before it goes in the water",
+      price: (range: string) => `Usually ${range} at this size`,
+      placedSmaller: (size: string) => `Placed at ${size}, the largest that fits`,
       back: "Return to list",
       dragTurn: "Turn. Drag around the ring or use the arrow keys.",
       dragSize: "Resize. Drag towards or away from the centre, or use the arrow keys.",
@@ -458,7 +482,7 @@ export const tank = {
         iwagumi: { name: "Iwagumi", line: "Five stones and a low green carpet" },
         jungle: { name: "Jungle", line: "Driftwood beneath dense, tall plants" },
         blackwater: { name: "Blackwater", line: "Dark wood, pale sand and tea-coloured water" },
-        ruins: { name: "Sunken ruins", line: "Marble columns and terracotta among ferns" },
+        ruins: { name: "Sunken ruins", line: "Broken columns and terracotta among ferns" },
         riftlake: { name: "Rift lake", line: "A limestone wall with caves and no plants" },
         dutch: { name: "Dutch garden", line: "Rows of stem plants, no wood or stone" },
         quiet: { name: "Quiet pebbles", line: "Smooth stones, one piece of wood, open sand" },

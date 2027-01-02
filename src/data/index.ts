@@ -27,6 +27,7 @@ export type {
   ModelParameter,
   Plant,
   Problem,
+  Product,
   Source,
   Species,
 } from "./schema";

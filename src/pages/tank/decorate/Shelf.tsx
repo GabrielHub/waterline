@@ -161,14 +161,20 @@ interface FaceProps {
   name: string;
   /** Size, or whatever else tells it from its neighbours. */
   detail?: string;
+  /** The detail is a size and a price, which stay on one line and give the thing its width. */
+  shop?: boolean;
+  /** How it suits this tank. A caution stands out. */
+  note?: { text: string; caution: boolean } | null;
   /** Hangs from above instead of standing on the board. */
   hangs?: boolean;
 }
 
 const HOLDER =
-  "group/thing relative flex w-min min-w-26 flex-col items-center rounded-md text-center outline-offset-4 @max-3xl:min-w-22";
+  "group/thing relative flex w-min flex-col items-center rounded-md text-center outline-offset-4";
+/** Wide enough for the longest word of a name, or for the words about how a piece suits the tank. */
+const widthOf = (shop: boolean | undefined) => (shop ? "min-w-36" : "min-w-26 @max-3xl:min-w-22");
 
-function Face({ picture, name, detail, hangs = false }: FaceProps) {
+function Face({ picture, name, detail, shop = false, note, hangs = false }: FaceProps) {
   return (
     <>
       <span
@@ -198,7 +204,23 @@ function Face({ picture, name, detail, hangs = false }: FaceProps) {
             {name}
           </span>
         </span>
-        {detail && <span className="block text-sm leading-4.5 text-silt">{detail}</span>}
+        {detail && (
+          <span
+            className={clsx("block text-sm leading-4.5 text-silt", shop && "whitespace-nowrap")}
+          >
+            {detail}
+          </span>
+        )}
+        {note && (
+          <span
+            className={clsx(
+              "mt-0.5 block text-sm leading-4.5",
+              note.caution ? "text-amber" : "text-ink",
+            )}
+          >
+            {note.text}
+          </span>
+        )}
       </span>
     </>
   );
@@ -209,16 +231,26 @@ interface ThingProps extends FaceProps, Omit<ComponentProps<"button">, "name" | 
 }
 
 /** Something on the shelf that a press takes in the hand or puts to use. */
-export function Thing({ picture, name, detail, hangs, chosen, className, ...rest }: ThingProps) {
+export function Thing({
+  picture,
+  name,
+  detail,
+  shop,
+  note,
+  hangs,
+  chosen,
+  className,
+  ...rest
+}: ThingProps) {
   return (
     <button
       type="button"
       aria-pressed={chosen}
       data-here={chosen ? "" : undefined}
-      className={clsx(HOLDER, className)}
+      className={clsx(HOLDER, widthOf(shop), className)}
       {...rest}
     >
-      <Face picture={picture} name={name} detail={detail} hangs={hangs} />
+      <Face picture={picture} name={name} detail={detail} shop={shop} note={note} hangs={hangs} />
     </button>
   );
 }
@@ -237,6 +269,7 @@ export function Choice({ group, chosen, onChoose, ...face }: ChoiceProps) {
       data-here={chosen ? "" : undefined}
       className={clsx(
         HOLDER,
+        widthOf(face.shop),
         "cursor-pointer has-focus-visible:outline-2 has-focus-visible:outline-ink",
       )}
     >

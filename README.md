@@ -6,12 +6,12 @@ Waterline helps you plan and run a freshwater aquarium. Answer a few questions a
 
 ## What is in it
 
-- **Tank**: a 3D simulator with moving water, light through the surface, swimming animals and a room around it. Decorate with plants, stone, wood and ornaments, change the stand, the room and the light, then look around, dive in or follow a fish.
+- **Tank**: a 3D simulator with moving water, light through the surface, swimming animals and a room around it. Decorate with plants, stone, wood and the hides and ornaments that shops sell, change the stand, the room and the light, then look around, dive in or follow a fish.
 - **Set up**: a questionnaire for a new tank or one you already have. It ends with up to three complete plans, or with a check-up.
 - **Stock**: a stocking calculator with three methods, filter and plant settings, advice per animal, suggestions that fit, and a share link or code.
-- **Plan**: water tests, a forecast of ammonia, nitrite and nitrate, equipment, costs and jobs.
+- **Plan**: a shopping list with real products as examples, costs, water tests, a forecast of ammonia, nitrite and nitrate, and jobs that can go into your calendar. All of it prints.
 - **Ask**: questions in plain language about your own tank. The answers come from the rules and the library below, on the device, and need no account.
-- **Library**: 1,240 animals, 229 plants, 100 materials, 126 pieces of equipment, 158 health problems and algae, 67 guides and 344 terms, with sources.
+- **Library**: 1,240 animals, 242 plants, 100 materials, 128 kinds of equipment, 330 products, 158 health problems and algae, 70 guides and 344 terms, with sources. It says how an animal breeds and whether pet shops sell it, what a medicine treats and harms, and which plants in the shop are house plants that drown.
 - **Tools**: calculators for volume, water changes, temperature, dosing, substrate, weight, glass, running costs and more.
 
 Tanks are saved in the browser on the device. On ChatGPT Sites, choosing **Make a short link** saves a public copy of that plan on the server. Full-length codes and built-in answers work on the device.

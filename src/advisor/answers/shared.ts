@@ -2,7 +2,7 @@ import { advisorCopy as say } from "../../copy/advisor";
 import { readingIssue } from "../../domain/compatibility";
 import { waterLitres } from "../../domain/geometry";
 import { listNames, lowerName, pluralName } from "../../domain/names";
-import { readiness } from "../../domain/readings";
+import { animalsInside, readiness } from "../../domain/readings";
 import { SMALL_CHANGE, toxinResponse, TOXINS } from "../../domain/toxins";
 import { fmtVolume } from "../../domain/units";
 import { citeArticles, leadWith, point, reason } from "../context";
@@ -80,6 +80,10 @@ export function poorWater(c: Context): { problem: string; detail: string } | nul
   return issue && { problem: issue.title, detail: `${issue.detail} ${issue.fix}` };
 }
 
+/** The test that ends the start of a filter. The one with a dose of ammonia would kill animals that are in already. */
+export const filterProof = ({ design }: Context): string =>
+  say.cycle.proof(animalsInside(design) === "yes");
+
 export interface Wait {
   problem: string;
   detail: string;
@@ -103,7 +107,7 @@ export function waitingFor(c: Context): Wait | null {
   if (ready.state === "cycling")
     return {
       problem: `${say.animals.cycling}.`,
-      detail: say.animals.cyclingDetail,
+      detail: filterProof(c),
       toxic: false,
       plan: null,
     };

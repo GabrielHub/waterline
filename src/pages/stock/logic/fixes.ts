@@ -3,7 +3,7 @@ import type { KbFacts } from "../../../data/kb";
 import type { Material, Species } from "../../../data/schema";
 import { checkTank, pairsThatFit, parameterWindow, ruleOf } from "../../../domain/compatibility";
 import { countName, lowerName, pluralName } from "../../../domain/names";
-import { notReady } from "../../../domain/readings";
+import { animalsInside, notReady } from "../../../domain/readings";
 import { headroom, litresEach, stocking } from "../../../domain/stocking";
 import { sortIssues } from "../../../domain/toFix";
 import type { Issue, Livestock, Preferences, TankDesign } from "../../../domain/types";
@@ -37,6 +37,7 @@ const NO_FIX = new Set([
   "level-crowding",
   "shrimp-risk",
   "nipping-slow",
+  "outfed",
   "wood-eaters",
   "cover",
   "soil-hard-water",
@@ -65,14 +66,16 @@ function setCount({ design }: Setting, species: Species, count: number): Fix {
   const now = countOf(design, species.id);
   const change = Math.abs(count - now);
   const animals = countName(species, change);
+  const whole = now === 1 ? lowerName(species.name) : pluralName(species.name);
   const words =
-    count === 0
-      ? now === 1
-        ? say.removeOne(lowerName(species.name))
-        : say.removeAll(pluralName(species.name))
-      : count > now
-        ? say.add(animals)
-        : say.remove(animals);
+    count > now
+      ? say.add(animals)
+      : // Animals in the water leave the tank first and the list after that.
+        animalsInside(design) === "yes"
+        ? say.rehomed(count === 0 ? `the ${whole}` : animals)
+        : count === 0
+          ? (now === 1 ? say.removeOne : say.removeAll)(whole)
+          : say.remove(animals);
   return {
     id: `count:${species.id}:${count}`,
     ...words,
@@ -177,6 +180,7 @@ function candidates(setting: Setting, issue: Issue): Fix[] {
     case "group-size":
       return fillGroups(setting, species);
     case "conspecific":
+    case "one-male":
       return species.map((s) => setCount(setting, s, 1));
     case "pair-room":
       return species.map((s) => setCount(setting, s, 2 * (pairsThatFit(s, design.tank) ?? 1)));

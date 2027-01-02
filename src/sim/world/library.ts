@@ -24,12 +24,16 @@ export interface MaterialEntry {
   clearcoat: number;
   swatch: string;
 }
-/** How a piece of equipment is held: on the rim, by suction cups, on the bed or on the water. */
+/**
+ * How a piece is held: on the rim, by suction cups, on the bed or on the water. The cups of equipment are measured from
+ * the rim ("suction"), that of an ornament from the surface ("glass").
+ */
 export interface Mount {
   type:
     | "rim-hang"
     | "rim-rest"
     | "suction"
+    | "glass"
     | "magnet"
     | "substrate"
     | "surface"

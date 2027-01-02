@@ -1,6 +1,6 @@
 import type { Kb, Species } from "../../../data";
 import { isCaution, pairIssues } from "../../../domain/compatibility";
-import { grossLitres } from "../../../domain/geometry";
+import { tankFit } from "../../../domain/stocking";
 import type { TankDesign } from "../../../domain/types";
 import { modelFor } from "../../../ui";
 
@@ -42,10 +42,10 @@ export function plausible(species: Species, other: Species, design: TankDesign):
   if (other.flags.some((f) => f === "not-recommended" || f === "species-only")) return false;
   if (other.flags.includes("semi-aquatic") !== species.flags.includes("semi-aquatic")) return false;
   if (couldSwallow(species, other) || couldSwallow(other, species)) return false;
-  // Company should fit the tank at hand, or the tank this animal needs when that is larger.
-  const litres = Math.max(grossLitres(design.tank), species.minTankL);
-  const length = Math.max(design.tank.lengthCm, species.minTankLengthCm);
-  if (other.minTankL > litres || other.minTankLengthCm > length) return false;
+  // Company should fit the tank at hand, as Stock counts it, or the tank this animal needs when that is larger.
+  const fits =
+    other.minTankL <= species.minTankL && other.minTankLengthCm <= species.minTankLengthCm;
+  if (!fits && tankFit(design, other).shortfall === "stop") return false;
   return (Object.keys(MIN_SHARED) as (keyof typeof MIN_SHARED)[]).every(
     (key) => sharedSpan(species, other, key) >= MIN_SHARED[key],
   );

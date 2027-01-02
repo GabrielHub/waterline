@@ -15,6 +15,7 @@ import {
   type BufferGeometry,
   type Material,
 } from "three";
+import { largestScale, PANE_GAP } from "../../domain/pieces";
 import type { PlacedItem } from "../../domain/types";
 import type { Fixed } from "../api";
 import { cast, type Hit } from "./cast";
@@ -485,14 +486,16 @@ export class Items {
     const [sx, , sz] = e?.size ?? [(e?.spread ?? 0) * 0.5, 0, (e?.spread ?? 0) * 0.5],
       c = Math.abs(Math.cos(i.rotY)),
       s = Math.abs(Math.sin(i.rotY)),
-      reach = (half: number, own: number) => Math.max(0, half - 0.006 - (own * i.scale) / 2);
+      most = this.mostOf(i, e),
+      reach = (half: number, own: number) =>
+        Math.max(0, half - PANE_GAP - (own * Math.min(i.scale, most)) / 2);
     const rx = reach(t.x, c * sx + s * sz),
       rz = i.kind === "equipment" ? reach(t.z, 0.02) : reach(t.z, s * sx + c * sz);
     const x = Math.min(rx, Math.max(-rx, i.x)),
       z = Math.min(rz, Math.max(-rz, i.z)),
       bed = this.floor(x, z);
     const tall = i.kind === "equipment" && e?.size ? (t.y - bed) / (e.size[1] * 1.08) : Infinity;
-    const scale = Math.min(i.scale, tall),
+    const scale = Math.min(i.scale, tall, most),
       feet = this.feet.get(`${i.kind}/${i.asset}`),
       sunk = feet
         ? sinkOf(
@@ -512,12 +515,49 @@ export class Items {
     );
   }
 
+  /**
+   * The largest size at which stone, wood and ornaments stay between the panes. Wood may rise out of the water, and an
+   * ornament ends at the rim at the latest.
+   */
+  private mostOf({ kind, rotY }: PlacedItem, e: ObjectEntry | undefined): number {
+    if (!e?.size || (kind !== "hardscape" && kind !== "decor")) return Infinity;
+    const { x, z, w } = this.shared.uTank.value;
+    return largestScale(e.size, rotY, [
+      2 * (x - PANE_GAP),
+      kind === "decor" ? w - this.floor(0, 0) : Infinity,
+      2 * (z - PANE_GAP),
+    ]);
+  }
+
+  /** An ornament that floats lies on the water wherever it was put, with its water line on that of the tank. */
+  private afloat(i: PlacedItem, size: number[], { waterY = 0 }: Mount, out: Matrix4): Matrix4 {
+    const { x: L, y: water, z: W } = this.shared.uTank.value,
+      scale = Math.min(i.scale, this.mostOf(i, this.entry(i))),
+      c = Math.abs(Math.cos(i.rotY)),
+      s = Math.abs(Math.sin(i.rotY)),
+      within = (v: number, half: number, own: number) => {
+        const l = Math.max(0, half - PANE_GAP - (own * scale) / 2);
+        return Math.min(l, Math.max(-l, v));
+      };
+    return out.compose(
+      new Vector3(
+        within(i.x, L, c * size[0] + s * size[2]),
+        water - waterY * scale,
+        within(i.z, W, s * size[0] + c * size[2]),
+      ),
+      new Quaternion().setFromEuler(new Euler(0, i.rotY, 0)),
+      new Vector3(scale, scale, scale),
+    );
+  }
+
   /** Equipment hangs from the rim, sticks to the glass or stands by it, as it does in a real tank. */
   private mounted(i: PlacedItem, size: number[], mount: Mount, out: Matrix4): Matrix4 {
     const { x: L, y: water, z: W, w: H } = this.shared.uTank.value,
-      { type } = mount,
+      type = mount.type,
       rim = mount.rimY ?? 0,
       turn = new Quaternion().setFromEuler(new Euler(0, i.rotY, 0));
+    // A feeding ring is held by the glass. An ornament on the surface drifts free of it.
+    if (type === "surface" && i.kind === "decor") return this.afloat(i, size, mount, out);
     if (type === "rim-rest" || type === "suspended") {
       const wide = type === "rim-rest";
       return out.compose(
@@ -555,7 +595,7 @@ export class Items {
           : type === "surface"
             ? Infinity
             : (water - bed) / (size[1] * 1.04),
-      scale = Math.min(i.scale, room),
+      scale = Math.min(i.scale, room, this.mostOf(i, this.entry(i))),
       [x, z, floor] = bedAt(scale);
     const y =
       type === "rim-hang"
@@ -564,7 +604,11 @@ export class Items {
           ? water - (mount.waterY ?? 0) * scale
           : type === "substrate"
             ? floor
-            : Math.max(floor + 0.004, H - rim * scale);
+            : Math.max(
+                floor + 0.004,
+                // A leaf on a suction cup hangs a little below the surface, wherever the rim is.
+                type === "glass" ? water - (mount.waterY ?? 0) * scale : H - rim * scale,
+              );
     return out.compose(new Vector3(x, y, z), turn, new Vector3(scale, scale, scale));
   }
 
@@ -764,8 +808,11 @@ export class Items {
     let best: Hit | null = null;
     for (const b of this.batches.values())
       for (const p of b.parts) {
-        if (!p.mesh.count || b.items[0]?.kind === "plant" || b.items[0]?.kind === "equipment")
+        const [first] = b.items;
+        if (!p.mesh.count || !first || first.kind === "plant" || first.kind === "equipment")
           continue;
+        // Nothing grows on what floats or hangs over the bed.
+        if (this.entry(first)?.mount) continue;
         if (p.detail === (coarse ? "near" : "far")) continue;
         const hit = cast(ray, p.mesh, (n) => {
           const item = b.items[n];

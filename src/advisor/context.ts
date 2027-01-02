@@ -7,6 +7,7 @@ import type {
   Material,
   Plant,
   Problem,
+  Product,
   Source,
   Species,
 } from "../data/schema";
@@ -101,6 +102,7 @@ export type Citable =
   | { kind: "plants"; item: Plant }
   | { kind: "materials"; item: Material }
   | { kind: "equipment"; item: Equipment }
+  | { kind: "products"; item: Product }
   | { kind: "problems"; item: Problem }
   | { kind: "articles"; item: Article }
   | { kind: "glossary"; item: GlossaryTerm };
@@ -171,7 +173,7 @@ export const issueReason = (issue: Issue): Reason =>
 /** The library writes "24 to 26 C". The degree sign makes it easier to read. */
 export const tidy = (text: string): string => text.replace(/(\d) C\b/g, "$1 °C");
 
-const sentencesOf = (text: string): string[] =>
+export const sentencesOf = (text: string): string[] =>
   text.match(/[^.!?]+(?:[.!?](?!\s|$)[^.!?]*)*[.!?]+(?=\s|$)/g) ?? [text];
 
 const LONE = /\b(yes|no|not yet|none|with care)\.$/i;

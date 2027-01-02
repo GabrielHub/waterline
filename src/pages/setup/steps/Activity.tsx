@@ -2,7 +2,7 @@ import { Pause, Play } from "lucide-react";
 import { useId, useMemo, useState } from "react";
 import { setupCopy } from "../../../copy/setup";
 import type { Species } from "../../../data/schema";
-import { pluralName } from "../../../domain/names";
+import { listNames, pluralName } from "../../../domain/names";
 import { Button, Marker, modelFor, useReducedMotion } from "../../../ui";
 import { bestOf, showcase } from "../design";
 import { MARKS } from "../form";
@@ -94,7 +94,12 @@ export function Activity({ form, patch, kb }: StepProps) {
       )}
       {examples.some(Boolean) && (
         <p className="sr-only">
-          {copy.such(examples.flatMap((s) => (s ? pluralName(s.name) : [])).join(", "))}
+          {copy.such(
+            listNames(
+              examples.flatMap((s) => (s ? pluralName(s.name) : [])),
+              LEVELS.length,
+            ),
+          )}
         </p>
       )}
     </div>

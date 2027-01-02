@@ -69,6 +69,8 @@ export interface SetupForm {
   minutes: number | null;
   /** What is there already, by the id of its line in the costs: "tank", "stand". */
   owned: readonly string[];
+  /** The starter kit to buy the tank as, by its equipment record. It is of one size, and its light is a basic one. */
+  kit: string | null;
   budgetUsd: number | null;
   monthlyUsd: number | null;
   style: Goals["style"] | null;
@@ -114,6 +116,7 @@ export const EMPTY_FORM: SetupForm = {
   experience: null,
   minutes: null,
   owned: [],
+  kit: null,
   budgetUsd: null,
   monthlyUsd: null,
   style: null,
@@ -122,6 +125,13 @@ export const EMPTY_FORM: SetupForm = {
   roomLook: "any",
   roomId: null,
 };
+
+/** The form with new answers in it. Another size or light is the end of a starter kit that was chosen before. */
+export function answer(form: SetupForm, patch: Partial<SetupForm>): SetupForm {
+  const next = { ...form, ...patch };
+  const same = (["sizeMode", "tank", "light"] as const).every((key) => next[key] === form[key]);
+  return same || patch.kit ? next : { ...next, kit: null };
+}
 
 /* ---------------------------------------------------------------- steps */
 

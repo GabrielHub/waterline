@@ -66,6 +66,8 @@ export const RECOMMEND_COPY = {
       "A larger tank fits your space, but the furniture cannot carry it. A proper tank stand can.",
     clash: (animals: string, others: string) =>
       `${animals} are left out because they cannot share your tank with ${others}.`,
+    oneGroup: (animals: string, others: string) =>
+      `${animals} are left out. Your tank is small for them and for ${others}, and has room for one group.`,
     /** `have` is the span the plan aims for, or null without a heater. */
     wrongWarmth: (animals: string, need: string, have: string | null) =>
       have
@@ -73,6 +75,10 @@ export const RECOMMEND_COPY = {
         : `${animals} are left out. They need ${need}, which takes a heater in most rooms.`,
     wrongWater: (animals: string, need: string, have: string, measured: boolean) =>
       `${animals} are left out. They need ${need}, and your tap water has ${measured ? "" : "about "}${have}.`,
+    /** Nobody should drive to the nearest shop for these. */
+    order: (animals: string) => `You may have to order the ${animals}.`,
+    specialist: (animals: string) =>
+      `Look for the ${animals} in an aquarium shop. Large pet shops seldom have them.`,
     difficult: (animals: string) =>
       `${animals} are difficult to keep. Read about their care before you buy any.`,
     /** Animals that suit the tank, but that no complete plan can be made around. */

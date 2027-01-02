@@ -1,0 +1,3047 @@
+{
+  "common-pleco": {
+    "soldAt": "chain",
+    "aliases": [
+      "Plecostomus",
+      "Common plecostomus"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Plecostomus (MD)",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/plecostomus-md-15282.html"
+      },
+      {
+        "title": "Petco: Plecostomus (sucker fish) for sale",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/freshwater-fish-plecos"
+      }
+    ]
+  },
+  "chinese-algae-eater": {
+    "soldAt": "chain",
+    "aliases": [
+      "Algae eater",
+      "Golden algae eater"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Algae Eater",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/algae-eater-15193.html"
+      },
+      {
+        "title": "PetSmart: Golden Algae Eater",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/golden-algae-eater-23508.html"
+      }
+    ]
+  },
+  "yoyo-loach": {
+    "soldAt": "chain",
+    "aliases": [
+      "Yo-yo botia"
+    ],
+    "priceUsd": [
+      7.99,
+      40
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Yo-yo Botia",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/yo-yo-botia-103180.html"
+      },
+      {
+        "title": "Petco: Yoyo loach",
+        "url": "https://www.petco.com/product/yo-yo-loach"
+      }
+    ]
+  },
+  "common-goldfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Sarasa comet goldfish"
+    ],
+    "priceUsd": [
+      0.35,
+      30
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Comet Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/comet-goldfish-15410.html"
+      },
+      {
+        "title": "PetSmart: Sarasa Comet Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/sarasa-comet-goldfish-28614.html"
+      }
+    ]
+  },
+  "fantail-goldfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted fancy goldfish"
+    ],
+    "priceUsd": [
+      4.99,
+      60
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fantail Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/fantail-goldfish-15212.html"
+      },
+      {
+        "title": "PetSmart: Ryukin Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/ryukin-goldfish-19672.html"
+      },
+      {
+        "title": "PetSmart: Fancy Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/fancy-goldfish-15213.html"
+      }
+    ]
+  },
+  "black-moor": {
+    "soldAt": "chain",
+    "priceUsd": [
+      2.5,
+      60
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Black Moor Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-moor-goldfish-15238.html"
+      }
+    ]
+  },
+  "oranda-goldfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted oranda goldfish",
+      "Red cap oranda goldfish"
+    ],
+    "priceUsd": [
+      3.5,
+      120
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Assorted Oranda Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/assorted-oranda-goldfish-28621.html"
+      },
+      {
+        "title": "PetSmart: Red & White Oranda Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-and-white-oranda-goldfish-23501.html"
+      },
+      {
+        "title": "PetSmart: Red Cap Oranda Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-cap-oranda-goldfish-23499.html"
+      }
+    ]
+  },
+  "lionhead-goldfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted lionhead goldfish",
+      "Red lionhead goldfish"
+    ],
+    "priceUsd": [
+      5.99,
+      200
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Assorted Lionhead Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/assorted-lionhead-goldfish-92181.html"
+      },
+      {
+        "title": "PetSmart: Red Lionhead Goldfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-lionhead-goldfish-15287.html"
+      }
+    ]
+  },
+  "koi": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted koi",
+      "Koi fish"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Assorted Koi Fish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/assorted-koi-fish-15226.html"
+      },
+      {
+        "title": "PetSmart: Butterfly Koi",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/butterfly-koi-28613.html"
+      }
+    ]
+  },
+  "betta": {
+    "soldAt": "chain",
+    "aliases": [
+      "Male betta",
+      "Mustard betta",
+      "GloFish betta"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Veiltail Betta Fish Male",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/veiltail-betta-fish-male-18583.html"
+      },
+      {
+        "title": "PetSmart: Crowntail Male Betta Fish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/crowntail-male-betta-fish-15248.html"
+      },
+      {
+        "title": "PetSmart: Halfmoon Male Betta Fish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/halfmoon-male-betta-fish-28649.html"
+      },
+      {
+        "title": "PetSmart: Female Veiltail Betta",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/female-veiltail-betta-15219.html"
+      }
+    ]
+  },
+  "guppy": {
+    "soldAt": "chain",
+    "aliases": [
+      "Cobra guppy"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fancy Guppy, Male",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/fancy-guppy-male-15255.html"
+      },
+      {
+        "title": "PetSmart: Female Fancy Guppy",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/female-fancy-guppy-18584.html"
+      },
+      {
+        "title": "PetSmart: Mixed Dumbo Guppy Male",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/mixed-dumbo-guppy-male-94295.html"
+      },
+      {
+        "title": "PetSmart: Lyretail Delta Guppy",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/lyretail-delta-guppy-15272.html"
+      }
+    ]
+  },
+  "endlers-livebearer": {
+    "soldAt": "chain",
+    "aliases": [
+      "Male cobra Endler's guppy"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Male Cobra Endler's Guppy",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/male-cobra-endlers-guppy-28623.html"
+      }
+    ]
+  },
+  "molly": {
+    "soldAt": "chain",
+    "aliases": [
+      "Balloon belly molly",
+      "Dalmatian lyretail molly",
+      "Cremecicle lyretail molly",
+      "Gold nugget molly"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Black Molly",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-molly-15228.html"
+      },
+      {
+        "title": "PetSmart: Dalmatian Molly",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/dalmatian-molly-15181.html"
+      },
+      {
+        "title": "PetSmart: Balloon Belly Molly",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/balloon-belly-molly-15214.html"
+      },
+      {
+        "title": "PetSmart: Gold Nugget Molly",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/gold-nugget-molly-77194.html"
+      }
+    ]
+  },
+  "platy": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted platies",
+      "Red wag platy"
+    ],
+    "priceUsd": [
+      2.49,
+      8
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Red Wag Platy",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-wag-platy-15293.html"
+      },
+      {
+        "title": "PetSmart: Gold Mickey Mouse Platy",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/gold-mickey-mouse-platy-15261.html"
+      },
+      {
+        "title": "PetSmart: Sunburst Platy",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/sunburst-platy-15523.html"
+      },
+      {
+        "title": "PetSmart: Painted Platy",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/painted-platy-28251.html"
+      }
+    ]
+  },
+  "swordtail": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted swordtails"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Pineapple Swordtail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/pineapple-swordtail-94340.html"
+      },
+      {
+        "title": "PetSmart: Red Velvet Swordtail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-velvet-swordtail-94341.html"
+      },
+      {
+        "title": "PetSmart: Velvet Wag Swordtail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/velvet-wag-swordtail-15322.html"
+      },
+      {
+        "title": "PetSmart: Sanke Swordtail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/sanke-swordtail-77186.html"
+      }
+    ]
+  },
+  "neon-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Neon Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/neon-tetra-23507.html"
+      },
+      {
+        "title": "PetSmart: Gold Neon Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/gold-neon-tetra-92175.html"
+      }
+    ]
+  },
+  "black-neon-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Black Neon Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-neon-tetra-15235.html"
+      }
+    ]
+  },
+  "black-skirt-tetra": {
+    "soldAt": "chain",
+    "aliases": [
+      "Golden skirt tetra"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Black Skirt Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-skirt-tetra-15190.html"
+      },
+      {
+        "title": "PetSmart: Golden Skirt Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/golden-skirt-tetra-23510.html"
+      },
+      {
+        "title": "PetSmart: Long Fin White Skirt Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/long-fin-white-skirt-tetra-72145.html"
+      }
+    ]
+  },
+  "serpae-tetra": {
+    "soldAt": "chain",
+    "priceUsd": [
+      2.99,
+      8
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Red Minor Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-minor-tetra-15288.html"
+      },
+      {
+        "title": "PetSmart: Long Fin Red Minor Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/long-fin-red-minor-tetra-15271.html"
+      }
+    ]
+  },
+  "redeye-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Lamp Eye Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/lamp-eye-tetra-15270.html"
+      }
+    ]
+  },
+  "glowlight-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Glow Light Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/glow-light-tetra-15257.html"
+      }
+    ]
+  },
+  "buenos-aires-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Buenos Aires Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/buenos-aires-tetra-15241.html"
+      }
+    ]
+  },
+  "colombian-tetra": {
+    "soldAt": "chain",
+    "aliases": [
+      "Columbian tetra",
+      "Red and blue Columbian tetra"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Red and Blue Columbian Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-and-blue-columbian-tetra-64991.html"
+      }
+    ]
+  },
+  "x-ray-tetra": {
+    "soldAt": "chain",
+    "aliases": [
+      "GloFish pristella tetra"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: GloFish Sunburst Orange Pristella Tetra",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/glofish-sunburst-orange-pristella-tetra-72155.html"
+      },
+      {
+        "title": "The Wet Spot Tropical Fish: Pristella tetra (Pristella maxillaris)",
+        "url": "https://www.wetspottropicalfish.com/product/pristella-maxillaris/"
+      }
+    ]
+  },
+  "zebra-danio": {
+    "soldAt": "chain",
+    "aliases": [
+      "Long finned zebra danio",
+      "Long finned leopard danio"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Zebra Danio",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/zebra-danio-15274.html"
+      },
+      {
+        "title": "PetSmart: Long Finned Zebra Danio",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/long-finned-zebra-danio-16077.html"
+      },
+      {
+        "title": "PetSmart: Long Finned Leopard Danio",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/long-finned-leopard-danio-28589.html"
+      }
+    ]
+  },
+  "giant-danio": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Giant Danio",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/giant-danio-15256.html"
+      }
+    ]
+  },
+  "white-cloud-mountain-minnow": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: White Cloud Mountain Minnow",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/white-cloud-mountain-minnow-15321.html"
+      }
+    ]
+  },
+  "rosy-red-minnow": {
+    "soldAt": "chain",
+    "aliases": [
+      "Rosy red"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Rosy Red Minnow",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/rosy-red-minnow-59860.html"
+      }
+    ]
+  },
+  "harlequin-rasbora": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Rasbora Heteromorpha",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/rasbora-heteromorpha-15281.html"
+      }
+    ]
+  },
+  "tiger-barb": {
+    "soldAt": "chain",
+    "aliases": [
+      "Platinum green tiger barb",
+      "GloFish tiger barb"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tiger Barb",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/tiger-barb-15318.html"
+      },
+      {
+        "title": "PetSmart: Platinum Green Tiger Barb",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/platinum-green-tiger-barb-92182.html"
+      }
+    ]
+  },
+  "cherry-barb": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Cherry Barb",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/cherry-barb-15243.html"
+      }
+    ]
+  },
+  "rosy-barb": {
+    "soldAt": "chain",
+    "aliases": [
+      "Rosey barb"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Rosy Barb",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/rosy-barb-15273.html"
+      },
+      {
+        "title": "PetSmart: Longfin Rosey Barb",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/longfin-rosey-barb-99409.html"
+      }
+    ]
+  },
+  "gold-barb": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Gold Barb",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/gold-barb-77189.html"
+      }
+    ]
+  },
+  "checker-barb": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Checker Barb",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/checker-barb-92184.html"
+      }
+    ]
+  },
+  "bala-shark": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Bala Shark",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/bala-shark-15223.html"
+      }
+    ]
+  },
+  "rainbow-shark": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Rainbow Shark",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/rainbow-shark-23497.html"
+      },
+      {
+        "title": "PetSmart: Albino Rainbow Shark",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/albino-rainbow-shark-15285.html"
+      }
+    ]
+  },
+  "red-tail-shark": {
+    "soldAt": "chain",
+    "aliases": [
+      "Red tailed shark"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Red Tailed Shark",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-tailed-shark-15294.html"
+      }
+    ]
+  },
+  "angelfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted veil angels"
+    ],
+    "priceUsd": [
+      5.99,
+      30
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Angelfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/angelfish-15215.html"
+      },
+      {
+        "title": "PetSmart: Assorted Veil Angels",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/assorted-veil-angels-28587.html"
+      },
+      {
+        "title": "PetSmart: Koi Angelfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/koi-angelfish-94298.html"
+      },
+      {
+        "title": "PetSmart: Black Angel Fish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-angel-fish-64984.html"
+      }
+    ]
+  },
+  "german-blue-ram": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Balloon Belly Ram",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/balloon-belly-ram-94291.html"
+      }
+    ]
+  },
+  "dwarf-gourami": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted dwarf gourami"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Dwarf Gourami",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/dwarf-gourami-15253.html"
+      },
+      {
+        "title": "PetSmart: Assorted Dwarf Gourami Males",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/assorted-dwarf-gourami-males-94304.html"
+      }
+    ]
+  },
+  "honey-gourami": {
+    "soldAt": "chain",
+    "aliases": [
+      "Gold honey gourami"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Gold Honey Gourami",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/gold-honey-gourami-92176.html"
+      }
+    ]
+  },
+  "three-spot-gourami": {
+    "soldAt": "chain",
+    "aliases": [
+      "Assorted gourami",
+      "Opaline gourami",
+      "Gold gourami"
+    ],
+    "priceUsd": [
+      3.99,
+      10
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Assorted Gourami",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/assorted-gourami-94305.html"
+      }
+    ]
+  },
+  "pearl-gourami": {
+    "soldAt": "chain",
+    "aliases": [
+      "GloFish pearl gourami"
+    ],
+    "priceUsd": [
+      5.99,
+      15
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: GloFish Starfire Red Pearl Gourami",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/glofish-starfire-red-pearl-gourami-99408.html"
+      },
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "bronze-corydoras": {
+    "soldAt": "chain",
+    "aliases": [
+      "Albino cory catfish"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Albino Cory Catfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/albino-cory-catfish-15206.html"
+      },
+      {
+        "title": "PetSmart: Green Cory Catfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/green-cory-catfish-23504.html"
+      }
+    ]
+  },
+  "pepper-corydoras": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Peppered Cory Catfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/peppered-cory-catfish-23503.html"
+      }
+    ]
+  },
+  "panda-corydoras": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Panda Cory Catfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/panda-cory-catfish-28596.html"
+      }
+    ]
+  },
+  "orange-venezuelan-cory": {
+    "soldAt": "chain",
+    "priceUsd": [
+      6.99,
+      18
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Red Sailfin Cory Catfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/red-sailfin-cory-catfish-92177.html"
+      }
+    ]
+  },
+  "pictus-catfish": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Pictus Catfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/pictus-catfish-15280.html"
+      }
+    ]
+  },
+  "otocinclus": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Otocinclus Catfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/otocinclus-catfish-15277.html"
+      }
+    ]
+  },
+  "bristlenose-pleco": {
+    "soldAt": "chain",
+    "priceUsd": [
+      6.99,
+      45
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Bristlenose Pleco",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/bristlenose-pleco-28612.html"
+      }
+    ]
+  },
+  "clown-pleco": {
+    "soldAt": "chain",
+    "aliases": [
+      "Clown plecostomus"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Clown Plecostomus",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/clown-plecostomus-28593.html"
+      }
+    ]
+  },
+  "bulldog-pleco": {
+    "soldAt": "chain",
+    "aliases": [
+      "Rubber lip plecostomus"
+    ],
+    "priceUsd": [
+      7.99,
+      20
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Rubber Lip Plecostomus",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/rubber-lip-plecostomus-15297.html"
+      }
+    ]
+  },
+  "clown-loach": {
+    "soldAt": "chain",
+    "priceUsd": [
+      12.99,
+      60
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Clown Loach",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/clown-loach-15245.html"
+      }
+    ]
+  },
+  "black-kuhli-loach": {
+    "soldAt": "chain",
+    "priceUsd": [
+      2.99,
+      23
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Black Kuhli Loach",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-kuhli-loach-15233.html"
+      }
+    ]
+  },
+  "oscar": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Tiger Oscar Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/tiger-oscar-cichlid-27544.html"
+      }
+    ]
+  },
+  "convict-cichlid": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Convict Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/convict-cichlid-15232.html"
+      }
+    ]
+  },
+  "blood-parrot-cichlid": {
+    "soldAt": "chain",
+    "aliases": [
+      "Blood-red parrot cichlid"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Blood-Red Parrot Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/blood-red-parrot-cichlid-15236.html"
+      }
+    ]
+  },
+  "polar-parrot-convict": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Polar Blue Tiger Parrot Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/polar-blue-tiger-parrot-cichlid-77192.html"
+      }
+    ]
+  },
+  "severum": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Turquoise Severum Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/turquoise-severum-cichlid-15323.html"
+      }
+    ]
+  },
+  "electric-blue-acara": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Electric Blue Acara Cichlid Fish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/electric-blue-acara-cichlid-fish-25877.html"
+      }
+    ]
+  },
+  "electric-yellow-cichlid": {
+    "soldAt": "chain",
+    "aliases": [
+      "Electric yellow labidochromis"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Electric Yellow Labidochromis African Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/electric-yellow-labidochromis-african-cichlid-15249.html"
+      }
+    ]
+  },
+  "demasoni-cichlid": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Demasoni Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/demasoni-cichlid-28626.html"
+      }
+    ]
+  },
+  "dragon-blood-peacock": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Strawberry Peacock Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/strawberry-peacock-cichlid-94290.html"
+      }
+    ]
+  },
+  "maingano-cichlid": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Electric Blue Johanni Cichlid",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/electric-blue-johanni-cichlid-28594.html"
+      }
+    ]
+  },
+  "boesemans-rainbowfish": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Boesemani Rainbowfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/boesemani-rainbowfish-15221.html"
+      }
+    ]
+  },
+  "blue-rainbowfish": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Turquoise Rainbowfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/turquoise-rainbowfish-15222.html"
+      }
+    ]
+  },
+  "murray-river-rainbowfish": {
+    "soldAt": "chain",
+    "priceUsd": [
+      4.49,
+      25
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Australian Rainbowfish",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/australian-rainbowfish-15220.html"
+      }
+    ]
+  },
+  "senegal-bichir": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Dinosaur Bichir",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/dinosaur-bichir-15252.html"
+      }
+    ]
+  },
+  "barred-bichir": {
+    "soldAt": "chain",
+    "priceUsd": [
+      19.99,
+      135
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Delhezi Bichir",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/delhezi-bichir-99418.html"
+      }
+    ]
+  },
+  "mystery-snail": {
+    "soldAt": "chain",
+    "aliases": [
+      "Gold Inca snail"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Gold Mystery Snail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/gold-mystery-snail-25833.html"
+      },
+      {
+        "title": "PetSmart: Black Mystery Snail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-mystery-snail-25834.html"
+      },
+      {
+        "title": "PetSmart: Blue Mystery Snail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/blue-mystery-snail-15237.html"
+      },
+      {
+        "title": "PetSmart: Ivory Mystery Snail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/ivory-mystery-snail-25835.html"
+      }
+    ]
+  },
+  "nerite-snail": {
+    "soldAt": "chain",
+    "aliases": [
+      "Mixed nerite snail"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Mixed Nerite Snail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/mixed-nerite-snail-22835.html"
+      },
+      {
+        "title": "Petco: Freshwater invertebrates, shrimp and snails",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/live-invertebrates/freshwater-invertebrates"
+      }
+    ]
+  },
+  "military-helmet-snail": {
+    "soldAt": "chain",
+    "aliases": [
+      "Black racer nerite snail"
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Black Racer Nerite Snail",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/black-racer-nerite-snail-27545.html"
+      }
+    ]
+  },
+  "ghost-shrimp": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: Ghost Shrimp",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/ghost-shrimp-15260.html"
+      }
+    ]
+  },
+  "african-dwarf-frog": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "PetSmart: African Dwarf Frog",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/african-dwarf-frog-15203.html"
+      }
+    ]
+  },
+  "vampire-crab": {
+    "soldAt": "chain",
+    "priceUsd": [
+      9.99,
+      25
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Vampire Crab",
+        "url": "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/vampire-crab-92162.html"
+      }
+    ]
+  },
+  "cardinal-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "rummy-nose-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "lemon-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "green-neon-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "ember-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater tetras",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-fish-tetras"
+      }
+    ]
+  },
+  "bloodfin-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater tetras",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-fish-tetras"
+      }
+    ]
+  },
+  "green-fire-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater tetras",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-fish-tetras"
+      }
+    ]
+  },
+  "emperor-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater tetras",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-fish-tetras"
+      }
+    ]
+  },
+  "penguin-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater tetras",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-fish-tetras"
+      }
+    ]
+  },
+  "candy-cane-tetra": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater tetras",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-fish-tetras"
+      }
+    ]
+  },
+  "chilli-rasbora": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "celestial-pearl-danio": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "glowlight-rasbora": {
+    "soldAt": "chain",
+    "aliases": [
+      "Hengeli glowlight rasbora"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "brilliant-rasbora": {
+    "soldAt": "chain",
+    "priceUsd": [
+      3.49,
+      9
+    ],
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "dwarf-rasbora": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "paradise-fish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Blue paradise gourami"
+    ],
+    "priceUsd": [
+      3.99,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "kissing-gourami": {
+    "soldAt": "chain",
+    "aliases": [
+      "Pink kissing gourami"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "mosquito-fish": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Community and schooling fish",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/freshwater-fish/community-schooling-freshwater-fish"
+      }
+    ]
+  },
+  "celebes-rainbowfish": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Celebes rainbowfish",
+        "url": "https://www.petco.com/product/celebes-rainbowfish-(telmatherina-ladigesi)"
+      }
+    ]
+  },
+  "neon-rainbowfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Praecox neon rainbowfish"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Praecox neon rainbowfish",
+        "url": "https://www.petco.com/shop/en/petcostore/product/praecox-neon-rainbowfish"
+      }
+    ]
+  },
+  "tinfoil-barb": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Tinfoil barb",
+        "url": "https://www.petco.com/product/tin-foil-barb"
+      }
+    ]
+  },
+  "denison-barb": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Roseline shark (Denison barb)",
+        "url": "https://www.petco.com/shop/en/petcostore/product/denison-barb"
+      }
+    ]
+  },
+  "flying-fox": {
+    "soldAt": "chain",
+    "aliases": [
+      "Flying fox algae eater"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Flying fox",
+        "url": "https://www.petco.com/shop/en/petcostore/product/flying-fox"
+      }
+    ]
+  },
+  "silver-dollar": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Silver dollar",
+        "url": "https://www.petco.com/shop/en/petcostore/product/silver-dollar"
+      }
+    ]
+  },
+  "firemouth-cichlid": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Cichlids for sale",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-cichlids"
+      }
+    ]
+  },
+  "jack-dempsey": {
+    "soldAt": "chain",
+    "priceUsd": [
+      6.49,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Petco: Cichlids for sale",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-cichlids"
+      }
+    ]
+  },
+  "red-devil-cichlid": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Red devil cichlid",
+        "url": "https://www.petco.com/shop/en/petcostore/product/red-devil-cichlid"
+      }
+    ]
+  },
+  "blue-peacock": {
+    "soldAt": "chain",
+    "aliases": [
+      "Blue peacock cichlid"
+    ],
+    "priceUsd": [
+      6.99,
+      60
+    ],
+    "sources": [
+      {
+        "title": "Petco: Blue peacock cichlid",
+        "url": "https://www.petco.com/shop/en/petcostore/product/blue-peacock-cichlid"
+      }
+    ]
+  },
+  "five-bar-cichlid": {
+    "soldAt": "chain",
+    "priceUsd": [
+      9.99,
+      40
+    ],
+    "sources": [
+      {
+        "title": "Petco: Cichlids for sale",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-cichlids"
+      }
+    ]
+  },
+  "three-stripe-corydoras": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: False julii cory catfish",
+        "url": "https://www.petco.com/shop/en/petcostore/product/false-julii-cory-catfish"
+      }
+    ]
+  },
+  "glass-catfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Ghost glass catfish"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Ghost glass catfish",
+        "url": "https://www.petco.com/shop/en/petcostore/product/ghost-glass-catfish"
+      }
+    ]
+  },
+  "dojo-loach": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Bottom dwellers",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-bottom-dwellers"
+      }
+    ]
+  },
+  "horsefaced-loach": {
+    "soldAt": "chain",
+    "priceUsd": [
+      5.99,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Petco: Bottom dwellers",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-bottom-dwellers"
+      }
+    ]
+  },
+  "zebra-loach": {
+    "soldAt": "chain",
+    "priceUsd": [
+      8.49,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Petco freshwater fish, full list",
+        "url": "https://www.petco.com/shop/en/petcostore/brand/petco-freshwater-fish/fish?params=page%3D4"
+      }
+    ]
+  },
+  "gold-spot-sailfin-pleco-l001": {
+    "soldAt": "chain",
+    "aliases": [
+      "Gold spotted sailfin pleco"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Bottom dwellers",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-bottom-dwellers"
+      }
+    ]
+  },
+  "pea-pufferfish": {
+    "soldAt": "chain",
+    "aliases": [
+      "Indian pea puffer"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Pea puffer",
+        "url": "https://www.petco.com/product/indian-pea-pufferfish"
+      }
+    ]
+  },
+  "bumblebee-goby": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Miscellaneous freshwater fish",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/misc-freshwater-fish"
+      }
+    ]
+  },
+  "black-ghost-knifefish": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Black ghost knifefish",
+        "url": "https://www.petco.com/product/black-ghost-knifefish-3864752"
+      }
+    ]
+  },
+  "peacock-eel": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Miscellaneous freshwater fish",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/misc-freshwater-fish"
+      }
+    ]
+  },
+  "clown-killifish": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco freshwater fish, full list",
+        "url": "https://www.petco.com/shop/en/petcostore/brand/petco-freshwater-fish/fish?params=page%3D4"
+      }
+    ]
+  },
+  "cherry-shrimp": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater invertebrates, shrimp and snails",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/live-invertebrates/freshwater-invertebrates"
+      }
+    ]
+  },
+  "amano-shrimp": {
+    "soldAt": "chain",
+    "sources": [
+      {
+        "title": "Petco: Freshwater invertebrates, shrimp and snails",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/live-invertebrates/freshwater-invertebrates"
+      }
+    ]
+  },
+  "assassin-snail": {
+    "soldAt": "chain",
+    "priceUsd": [
+      2.49,
+      6
+    ],
+    "sources": [
+      {
+        "title": "Petco: Freshwater invertebrates, shrimp and snails",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/live-invertebrates/freshwater-invertebrates"
+      }
+    ]
+  },
+  "rabbit-snail": {
+    "soldAt": "chain",
+    "aliases": [
+      "Yellow spotted rabbit snail",
+      "Chocolate rabbit snail"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Freshwater invertebrates, shrimp and snails",
+        "url": "https://www.petco.com/shop/en/petcostore/category/fish/aquatic-life/live-invertebrates/freshwater-invertebrates"
+      }
+    ]
+  },
+  "banjo-catfish": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Banjo cat"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Banjo Cat Colombia (Bunocephalus coracoideus)",
+        "url": "https://www.wetspottropicalfish.com/product/bunocephalus-coracoideus/"
+      }
+    ]
+  },
+  "gold-hovering-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Gold Hovering Cat (Chandramara chandramara)",
+        "url": "https://www.wetspottropicalfish.com/product/chandramara-chandramara/"
+      }
+    ]
+  },
+  "asian-sun-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Sun Cat (Horabagrus brachysoma)",
+        "url": "https://www.wetspottropicalfish.com/product/horabagrus-brachysoma/"
+      }
+    ]
+  },
+  "four-line-pim": {
+    "soldAt": "specialist",
+    "aliases": [
+      "4-line pictus catfish"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Four Line Pim (Pimelodus albofasciatus)",
+        "url": "https://www.wetspottropicalfish.com/product/pimelodus-albofasciatus/"
+      },
+      {
+        "title": "Petco: 4-line pictus catfish",
+        "url": "https://www.petco.com/shop/en/petcostore/product/4-line-pictus-catfish"
+      }
+    ]
+  },
+  "duckbill-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Lima Shovelnose (Sorubim lima)",
+        "url": "https://www.wetspottropicalfish.com/product/sorubim-lima/"
+      }
+    ]
+  },
+  "featherfin-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Featherfin Squeaker Cat (Synodontis eupterus)",
+        "url": "https://www.wetspottropicalfish.com/product/synodontis-eupterus/"
+      }
+    ]
+  },
+  "cuckoo-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Synodontis multipunctatus",
+        "url": "https://www.wetspottropicalfish.com/product/synodontis-multipunctatus/"
+      }
+    ]
+  },
+  "dwarf-petricola-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Dwarf Petricola (Synodontis lucipinnis)",
+        "url": "https://www.wetspottropicalfish.com/product/synodontis-lucipinnis/"
+      }
+    ]
+  },
+  "upside-down-catfish": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Upside-down cat"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Upside-Down Cat (Synodontis nigriventris)",
+        "url": "https://www.wetspottropicalfish.com/product/synodontis-nigriventris/"
+      },
+      {
+        "title": "LiveAquaria: Upside down catfish",
+        "url": "https://liveaquaria.com/product/1883"
+      }
+    ]
+  },
+  "striped-raphael-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Striped Raphael Cat (Platydoras armatulus)",
+        "url": "https://www.wetspottropicalfish.com/product/platydoras-armatulus/"
+      }
+    ]
+  },
+  "spotted-raphael-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Spotted Raphael Cat (Agamyxis pectinifrons)",
+        "url": "https://www.wetspottropicalfish.com/product/agamyxis-pectinifrons/"
+      }
+    ]
+  },
+  "hoplo-catfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Marble Hoplo (Megalechis thoracata)",
+        "url": "https://www.wetspottropicalfish.com/product/megalechis-thoracata/"
+      }
+    ]
+  },
+  "amazon-puffer": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: South American Puffer (Colomesus asellus)",
+        "url": "https://www.wetspottropicalfish.com/product/colomesus-asellus/"
+      }
+    ]
+  },
+  "fahaka-puffer": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Nile Puffer (Tetraodon lineatus)",
+        "url": "https://www.wetspottropicalfish.com/product/tetraodon-lineatus/"
+      },
+      {
+        "title": "Petco: Miscellaneous freshwater fish",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/misc-freshwater-fish"
+      }
+    ]
+  },
+  "mbu-puffer": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Mbu Puffer (Tetraodon mbu)",
+        "url": "https://www.wetspottropicalfish.com/product/tetraodon-mbu/"
+      }
+    ]
+  },
+  "elephant-nose-fish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Elephant Nose (Gnathonemus petersii)",
+        "url": "https://www.wetspottropicalfish.com/product/gnathonemus-petersii/"
+      }
+    ]
+  },
+  "african-butterfly-fish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: African Butterfly Fish (Pantodon buchholzi)",
+        "url": "https://www.wetspottropicalfish.com/product/pantodon-buchholzi/"
+      },
+      {
+        "title": "LiveAquaria: African butterflyfish",
+        "url": "https://www.liveaquaria.com/product/1593/"
+      }
+    ]
+  },
+  "reedfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Rope Fish (Erpetoichthys calabaricus)",
+        "url": "https://www.wetspottropicalfish.com/product/erpetoichthys-calabaricus/"
+      }
+    ]
+  },
+  "clown-knifefish": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Clown knife"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Clown Knife (Chitala ornata)",
+        "url": "https://www.wetspottropicalfish.com/product/chitala-ornata/"
+      }
+    ]
+  },
+  "african-knifefish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: African Knife (Xenomystus nigri)",
+        "url": "https://www.wetspottropicalfish.com/product/xenomystus-nigri/"
+      }
+    ]
+  },
+  "half-banded-spiny-eel": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Half Banded Spiny Eel (Macrognathus circumcinctus)",
+        "url": "https://www.wetspottropicalfish.com/product/macrognathus-circumcinctus/"
+      }
+    ]
+  },
+  "tire-track-eel": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Tire Track Eel (Mastacembelus favus)",
+        "url": "https://www.wetspottropicalfish.com/product/mastacembelus-favus/"
+      }
+    ]
+  },
+  "fire-eel": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "Petco: Miscellaneous freshwater fish",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/misc-freshwater-fish"
+      }
+    ]
+  },
+  "silver-arowana": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Silver Arowana (Osteoglossum bicirrhosum)",
+        "url": "https://www.wetspottropicalfish.com/product/osteoglossum-bicirrhosum-2/"
+      }
+    ]
+  },
+  "ornate-bichir": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      41.99,
+      110
+    ],
+    "sources": [
+      {
+        "title": "Petco freshwater fish, full list",
+        "url": "https://www.petco.com/shop/en/petcostore/brand/petco-freshwater-fish/fish?params=page%3D4"
+      }
+    ]
+  },
+  "saddled-bichir": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      23.99,
+      120
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Bichir (Polypterus endlicheri)",
+        "url": "https://www.wetspottropicalfish.com/product/polypterus-endlicheri/"
+      },
+      {
+        "title": "Petco: Miscellaneous freshwater fish",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/misc-freshwater-fish"
+      }
+    ]
+  },
+  "clouded-archerfish": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Freshwater clouded archerfish"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Freshwater Clouded Archerfish (Toxotes blythii)",
+        "url": "https://www.wetspottropicalfish.com/product/toxotes-blythii/"
+      }
+    ]
+  },
+  "south-american-leaf-fish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: South American Leaf Fish (Monocirrhus polyacanthus)",
+        "url": "https://www.wetspottropicalfish.com/product/monocirrhus-polyacanthus/"
+      }
+    ]
+  },
+  "peacock-goby": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Peacock Gudgeon (Tateurndina ocellicauda)",
+        "url": "https://www.wetspottropicalfish.com/product/tateurndina-ocellicauda/"
+      }
+    ]
+  },
+  "desert-goby": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Desert Goby (Chlamydogobius eremius)",
+        "url": "https://www.wetspottropicalfish.com/product/chlamydogobius-eremius/"
+      }
+    ]
+  },
+  "kribensis": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Common Kribensis (Pelvicachromis pulcher)",
+        "url": "https://www.wetspottropicalfish.com/product/pelvicachromis-pulcher-3/"
+      }
+    ]
+  },
+  "african-butterfly-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: African Butterfly Cichlid (Anomalochromis thomasi)",
+        "url": "https://www.wetspottropicalfish.com/product/anomalochromis-thomasi/"
+      }
+    ]
+  },
+  "blockhead-cichlid": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Buffalo head"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Buffalo Head (Steatocranus casuarius)",
+        "url": "https://www.wetspottropicalfish.com/product/steatocranus-casuarius/"
+      }
+    ]
+  },
+  "jewel-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Common Jewel (Hemichromis guttatus)",
+        "url": "https://www.wetspottropicalfish.com/product/hemichromis-guttatus/"
+      }
+    ]
+  },
+  "spanner-barb": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Spanner T-Barb (Barbodes lateristriga)",
+        "url": "https://www.wetspottropicalfish.com/product/barbodes-lateristriga/"
+      }
+    ]
+  },
+  "strawberry-rasbora": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      2.99,
+      8
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Strawberry Rasbora (Boraras naevus)",
+        "url": "https://www.wetspottropicalfish.com/product/boraras-naevus/"
+      }
+    ]
+  },
+  "least-rasbora": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Exclamation Point Rasbora (Boraras urophthalmoides)",
+        "url": "https://www.wetspottropicalfish.com/product/boraras-urophthalmoides/"
+      }
+    ]
+  },
+  "eyespot-rasbora": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Emerald Eye Rasbora (Brevibora dorsiocellata)",
+        "url": "https://www.wetspottropicalfish.com/product/brevibora-dorsiocellata/"
+      }
+    ]
+  },
+  "lambchop-rasbora": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Pork chop rasbora"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Pork Chop Rasbora (Trigonostigma espei)",
+        "url": "https://www.wetspottropicalfish.com/product/trigonostigma-espei/"
+      }
+    ]
+  },
+  "scissortail-rasbora": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      2.99,
+      7
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Scissortail Rasbora (Rasbora trilineata)",
+        "url": "https://www.wetspottropicalfish.com/product/rasbora-trilineata/"
+      }
+    ]
+  },
+  "redline-rasbora": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Line Rasbora (Trigonopoma pauciperforatum)",
+        "url": "https://www.wetspottropicalfish.com/product/trigonopoma-pauciperforatum/"
+      }
+    ]
+  },
+  "green-neon-rasbora": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Green Rasbora (Microdevario kubotai)",
+        "url": "https://www.wetspottropicalfish.com/product/microdevario-kubotai/"
+      }
+    ]
+  },
+  "siamese-algae-eater": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Siamese Algae Eater (Crossocheilus oblongus)",
+        "url": "https://www.wetspottropicalfish.com/product/crossocheilus-oblongus/"
+      }
+    ]
+  },
+  "fishnet-algae-eater": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Reticulated Siamese Algae Eater (Crossocheilus reticulatus)",
+        "url": "https://www.wetspottropicalfish.com/product/crossocheilus-reticulatus/"
+      }
+    ]
+  },
+  "pearl-danio": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Pearl Danio (Danio albolineatus)",
+        "url": "https://www.wetspottropicalfish.com/product/danio-albolineatus/"
+      }
+    ]
+  },
+  "glowlight-danio": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Glowlight Danio (Danio choprae)",
+        "url": "https://www.wetspottropicalfish.com/product/danio-choprae/"
+      }
+    ]
+  },
+  "emerald-dwarf-danio": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      3.99,
+      9
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Emerald Dwarf Danio (Danio erythromicron)",
+        "url": "https://www.wetspottropicalfish.com/product/danio-erythromicron/"
+      }
+    ]
+  },
+  "dwarf-spotted-danio": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Spotted Danio (Danio nigrofasciatus)",
+        "url": "https://www.wetspottropicalfish.com/product/danio-nigrofasciatus/"
+      }
+    ]
+  },
+  "panda-garra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Panda Garra (Garra flavatra)",
+        "url": "https://www.wetspottropicalfish.com/product/garra-flavatra/"
+      }
+    ]
+  },
+  "draped-fin-barb": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Drape Fin Barb (Oreichthys crenuchoides)",
+        "url": "https://www.wetspottropicalfish.com/product/oreichthys-crenuchoides/"
+      }
+    ]
+  },
+  "black-ruby-barb": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Black Ruby Barb (Pethia nigrofasciata)",
+        "url": "https://www.wetspottropicalfish.com/product/pethia-nigrofasciata/"
+      }
+    ]
+  },
+  "odessa-barb": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Odessa Barb (Pethia padamya)",
+        "url": "https://www.wetspottropicalfish.com/product/pethia-padamya/"
+      }
+    ]
+  },
+  "snakeskin-barb": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Rhombo/Snakeskin Barb (Desmopuntius rhomboocellatus)",
+        "url": "https://www.wetspottropicalfish.com/product/desmopuntius-rhomboocellatus/"
+      }
+    ]
+  },
+  "vietnamese-white-cloud": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Vietnamese White Cloud (Tanichthys micagemmae)",
+        "url": "https://www.wetspottropicalfish.com/product/tanichthys-micagemmae/"
+      }
+    ]
+  },
+  "crescent-betta": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Peacock Betta (Betta imbellis)",
+        "url": "https://www.wetspottropicalfish.com/product/betta-imbellis/"
+      }
+    ]
+  },
+  "leopard-ctenopoma": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Leopard Bushfish (Ctenopoma acutirostre)",
+        "url": "https://www.wetspottropicalfish.com/product/ctenopoma-acutirostre/"
+      }
+    ]
+  },
+  "scarlet-badis": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Scarlet Badis (Dario dario)",
+        "url": "https://www.wetspottropicalfish.com/product/dario-dario/"
+      },
+      {
+        "title": "Dan’s Fish: Other live fish",
+        "url": "https://dansfish.com/catalog.category/18/Other-Live-Fish"
+      }
+    ]
+  },
+  "moonlight-gourami": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Moonlight Gourami (Trichopodus microlepis)",
+        "url": "https://www.wetspottropicalfish.com/product/trichopodus-microlepis/"
+      }
+    ]
+  },
+  "sparkling-gourami": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Sparkling Gourami (Trichopsis pumila)",
+        "url": "https://www.wetspottropicalfish.com/product/trichopsis-pumila/"
+      }
+    ]
+  },
+  "croaking-gourami": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Croaking Gourami Thailand (Trichopsis vittata)",
+        "url": "https://www.wetspottropicalfish.com/product/trichopsis-vittata/"
+      }
+    ]
+  },
+  "red-tail-giant-gourami": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Giant Gourami (Osphronemus laticlavius)",
+        "url": "https://www.wetspottropicalfish.com/product/osphronemus-laticlavius/"
+      }
+    ]
+  },
+  "dwarf-chain-loach": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      17.99,
+      55
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Dwarf Chain Loach (Ambastaia sidthimunki)",
+        "url": "https://www.wetspottropicalfish.com/product/ambastaia-sidthimunki/"
+      }
+    ]
+  },
+  "hillstream-loach": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Butterfly Hillstream Loach (Beaufortia kweichowensis)",
+        "url": "https://www.wetspottropicalfish.com/product/beaufortia-kweichowensis/"
+      }
+    ]
+  },
+  "tiger-hillstream-loach": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Reticulated Hillstream Loach (Sewellia lineolata)",
+        "url": "https://www.wetspottropicalfish.com/product/sewellia-lineolata/"
+      },
+      {
+        "title": "Aqua Huna: All live animals",
+        "url": "https://aquahuna.com/collections/all"
+      }
+    ]
+  },
+  "queen-loach": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Queen Loach (Botia dario)",
+        "url": "https://www.wetspottropicalfish.com/product/botia-dario/"
+      }
+    ]
+  },
+  "kuhli-loach": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      3.0,
+      12
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Kuhli Loach (Pangio semicincta)",
+        "url": "https://www.wetspottropicalfish.com/product/pangio-semicincta/"
+      },
+      {
+        "title": "Aqua Huna: All live animals",
+        "url": "https://aquahuna.com/collections/all"
+      }
+    ]
+  },
+  "zipper-loach": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Zipper Loach (Paracanthocobitis botia)",
+        "url": "https://www.wetspottropicalfish.com/product/paracanthocobitis-botia/"
+      }
+    ]
+  },
+  "rosy-loach": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Burmese Rosy Loach (Physoschistura mango)",
+        "url": "https://www.wetspottropicalfish.com/product/physoschistura-mango/"
+      }
+    ]
+  },
+  "redtail-botia": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      9.99,
+      35
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Tail Loach (Yasuhikotakia modesta)",
+        "url": "https://www.wetspottropicalfish.com/product/yasuhikotakia-modesta/"
+      },
+      {
+        "title": "Petco: Redtail loach",
+        "url": "https://www.petco.com/shop/en/petcostore/product/redtail-loach"
+      }
+    ]
+  },
+  "green-terror": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Green Terror (Andinoacara rivulatus)",
+        "url": "https://www.wetspottropicalfish.com/product/andinoacara-rivulatus/"
+      }
+    ]
+  },
+  "blue-acara": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Blue Acara (Andinoacara pulcher)",
+        "url": "https://www.wetspottropicalfish.com/product/andinoacara-pulcher/"
+      }
+    ]
+  },
+  "flowerhorn-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "Petco: Cichlids for sale",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-cichlids"
+      }
+    ]
+  },
+  "jaguar-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Jaguar Cichlid (Parachromis managuensis)",
+        "url": "https://www.wetspottropicalfish.com/product/parachromis-managuensis/"
+      }
+    ]
+  },
+  "rainbow-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Rainbow Cichlid (Herotilapia multispinosa)",
+        "url": "https://www.wetspottropicalfish.com/product/herotilapia-multispinosa/"
+      }
+    ]
+  },
+  "carpintis-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Green Texas Cichlid Escondido (Herichthys carpintis)",
+        "url": "https://www.wetspottropicalfish.com/product/herichthys-carpintis/"
+      }
+    ]
+  },
+  "salvins-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Yellow Belly Cichlid (Trichromis salvini)",
+        "url": "https://www.wetspottropicalfish.com/product/trichromis-salvini/"
+      }
+    ]
+  },
+  "nicaragua-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Macaw Cichlid (Hypsophrys nicaraguensis)",
+        "url": "https://www.wetspottropicalfish.com/product/hypsophrys-nicaraguensis/"
+      }
+    ]
+  },
+  "honduran-red-point": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Honduran Red Point Danli",
+        "url": "https://www.wetspottropicalfish.com/product/amatitlania-sp-2/"
+      }
+    ]
+  },
+  "keyhole-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Keyhole Cichlid (Cleithracara maronii)",
+        "url": "https://www.wetspottropicalfish.com/product/cleithracara-maronii/"
+      }
+    ]
+  },
+  "cockatoo-dwarf-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Super Red (Apistogramma cacatuoides)",
+        "url": "https://www.wetspottropicalfish.com/product/apistogramma-cacatuoides-2/"
+      }
+    ]
+  },
+  "agassizs-dwarf-cichlid": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      6.99,
+      40
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Alenquer (Apistogramma agassizii)",
+        "url": "https://www.wetspottropicalfish.com/product/apistogramma-agassizii/"
+      }
+    ]
+  },
+  "apistogramma-borellii": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Blue (Apistogramma borellii)",
+        "url": "https://www.wetspottropicalfish.com/product/apistogramma-borellii-2/"
+      }
+    ]
+  },
+  "bolivian-ram": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Bolivian Ram (Mikrogeophagus altispinosus)",
+        "url": "https://www.wetspottropicalfish.com/product/mikrogeophagus-altispinosus/"
+      }
+    ]
+  },
+  "checkerboard-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Checkerboard Cichlid Colombia (Dicrossus filamentosus)",
+        "url": "https://www.wetspottropicalfish.com/product/dicrossus-filamentosus-2/"
+      }
+    ]
+  },
+  "redhead-tapajos-eartheater": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Head Tapajos (Geophagus pyrocephalus)",
+        "url": "https://www.wetspottropicalfish.com/product/geophagus-pyrocephalus-2/"
+      }
+    ]
+  },
+  "pearl-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Pearl Eartheater (Geophagus brasiliensis)",
+        "url": "https://www.wetspottropicalfish.com/product/geophagus-brasiliensis/"
+      }
+    ]
+  },
+  "festivum": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Mesonauta festivus",
+        "url": "https://www.wetspottropicalfish.com/product/mesonauta-festivus/"
+      }
+    ]
+  },
+  "discus": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Blue diamond discus",
+      "Pigeon blood discus"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Leopard Discus (Symphysodon aequifasciatus)",
+        "url": "https://www.wetspottropicalfish.com/product/symphysodon-aequifasciatus-9/"
+      }
+    ]
+  },
+  "sterbas-corydoras": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Sterba's Cory (Corydoras sterbai)",
+        "url": "https://www.wetspottropicalfish.com/product/corydoras-sterbai/"
+      }
+    ]
+  },
+  "pygmy-corydoras": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Pygmy Cory (Corydoras pygmaeus)",
+        "url": "https://www.wetspottropicalfish.com/product/corydoras-pygmaeus/"
+      }
+    ]
+  },
+  "hasbrosus-corydora": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Dwarf Spotted Cory (Corydoras habrosus)",
+        "url": "https://www.wetspottropicalfish.com/product/corydoras-habrosus/"
+      }
+    ]
+  },
+  "adolfos-corydoras": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Corydoras adolfoi",
+        "url": "https://www.wetspottropicalfish.com/product/corydoras-adolfoi/"
+      }
+    ]
+  },
+  "emerald-green-corydoras": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Emerald green cory"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Emerald Green Cory (Brochis splendens)",
+        "url": "https://www.wetspottropicalfish.com/product/brochis-splendens/"
+      }
+    ]
+  },
+  "skunk-corydoras": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Skunk Cory Peru (Corydoras granti)",
+        "url": "https://www.wetspottropicalfish.com/product/corydoras-granti-2/"
+      }
+    ]
+  },
+  "gold-laser-cory-cw010": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: CW010 Laser Orange Cory",
+        "url": "https://www.wetspottropicalfish.com/product/corydoras-sp-34/"
+      }
+    ]
+  },
+  "cobalt-zebra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Pearl Zebra (Metriaclima callainos)",
+        "url": "https://www.wetspottropicalfish.com/product/metriaclima-callainos-4/"
+      }
+    ]
+  },
+  "red-zebra-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Zebra (Metriaclima estherae)",
+        "url": "https://www.wetspottropicalfish.com/product/metriaclima-estherae/"
+      }
+    ]
+  },
+  "kenyi-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Kenyi (Metriaclima lombardoi)",
+        "url": "https://www.wetspottropicalfish.com/product/metriaclima-lombardoi/"
+      }
+    ]
+  },
+  "rusty-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Rusty (Iodotropheus sprengerae)",
+        "url": "https://www.wetspottropicalfish.com/product/iodotropheus-sprengerae/"
+      }
+    ]
+  },
+  "yellow-tail-acei": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Acei",
+        "url": "https://www.wetspottropicalfish.com/product/pseudotropheus-sp/"
+      }
+    ]
+  },
+  "venustus-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Giraffe Hap (Nimbochromis venustus)",
+        "url": "https://www.wetspottropicalfish.com/product/nimbochromis-venustus/"
+      }
+    ]
+  },
+  "electric-blue-hap": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Electric Blue (Sciaenochromis fryeri)",
+        "url": "https://www.wetspottropicalfish.com/product/sciaenochromis-fryeri/"
+      }
+    ]
+  },
+  "red-empress-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Empress (Protomelas taeniolatus)",
+        "url": "https://www.wetspottropicalfish.com/product/protomelas-taeniolatus-4/"
+      }
+    ]
+  },
+  "blue-dolphin-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Blue Dolphin (Cyrtocara moorii)",
+        "url": "https://www.wetspottropicalfish.com/product/cyrtocara-moorii/"
+      }
+    ]
+  },
+  "ob-peacock-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: OB Peacock",
+        "url": "https://www.wetspottropicalfish.com/product/aulonocara-sp-15/"
+      }
+    ]
+  },
+  "frontosa-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Six Stripe (Cyphotilapia frontosa)",
+        "url": "https://www.wetspottropicalfish.com/product/cyphotilapia-frontosa-5/"
+      },
+      {
+        "title": "Petco: Cichlids for sale",
+        "url": "https://www.petco.com/category/fish/aquatic-life/freshwater-fish/freshwater-cichlids"
+      }
+    ]
+  },
+  "duboiss-tropheus": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Duboisi cichlid"
+    ],
+    "sources": [
+      {
+        "title": "Petco: Duboisi cichlid",
+        "url": "https://www.petco.com/shop/en/petcostore/product/duboisi-cichlid"
+      }
+    ]
+  },
+  "multifasciatus-shelldweller": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Neolamprologus multifasciatus",
+        "url": "https://www.wetspottropicalfish.com/product/neolamprologus-multifasciatus/"
+      }
+    ]
+  },
+  "lemon-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Lemon Cichlid (Neolamprologus leleupi)",
+        "url": "https://www.wetspottropicalfish.com/product/neolamprologus-leleupi/"
+      }
+    ]
+  },
+  "daffodil-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Daffodil (Neolamprologus pulcher)",
+        "url": "https://www.wetspottropicalfish.com/product/neolamprologus-pulcher/"
+      }
+    ]
+  },
+  "calvus-cichlid": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Black (Altolamprologus calvus)",
+        "url": "https://www.wetspottropicalfish.com/product/altolamprologus-calvus/"
+      }
+    ]
+  },
+  "masked-julie": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Bemba (Julidochromis transcriptus)",
+        "url": "https://www.wetspottropicalfish.com/product/julidochromis-transcriptus/"
+      }
+    ]
+  },
+  "congo-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Congo Tetra (Phenacogrammus interruptus)",
+        "url": "https://www.wetspottropicalfish.com/product/phenacogrammus-interruptus/"
+      }
+    ]
+  },
+  "bleeding-heart-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Bleeding Heart Tetra Peru (Hyphessobrycon erythrostigma)",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-erythrostigma/"
+      }
+    ]
+  },
+  "black-phantom-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Black Phantom Tetra (Hyphessobrycon megalopterus)",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-megalopterus/"
+      }
+    ]
+  },
+  "red-phantom-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Phantom Tetra (Hyphessobrycon sweglesi)",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-sweglesi/"
+      }
+    ]
+  },
+  "diamond-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Diamond Tetra (Moenkhausia pittieri)",
+        "url": "https://www.wetspottropicalfish.com/product/moenkhausia-pittieri/"
+      }
+    ]
+  },
+  "blue-emperor-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Blue Emperor Tetra (Inpaichthys kerri)",
+        "url": "https://www.wetspottropicalfish.com/product/inpaichthys-kerri/"
+      }
+    ]
+  },
+  "rainbow-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Rainbow Emperor Tetra (Nematobrycon lacortei)",
+        "url": "https://www.wetspottropicalfish.com/product/nematobrycon-lacortei/"
+      }
+    ]
+  },
+  "silvertip-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Silver Tip Tetra (Hasemania nana)",
+        "url": "https://www.wetspottropicalfish.com/product/hasemania-nana/"
+      }
+    ]
+  },
+  "head-and-tail-light-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Head & Tail Light Tetra (Hemigrammus ocellifer)",
+        "url": "https://www.wetspottropicalfish.com/product/hemigrammus-ocellifer/"
+      }
+    ]
+  },
+  "rosy-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Rosy Tetra (Hyphessobrycon rosaceus)",
+        "url": "https://www.wetspottropicalfish.com/product/hyphessobrycon-rosaceus/"
+      }
+    ]
+  },
+  "glass-bloodfin-tetra": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Glass Blood Fin Tetra (Prionobrama filigera)",
+        "url": "https://www.wetspottropicalfish.com/product/prionobrama-filigera/"
+      }
+    ]
+  },
+  "marbled-hatchetfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Marble Hatchetfish (Carnegiella strigata)",
+        "url": "https://www.wetspottropicalfish.com/product/carnegiella-strigata-4/"
+      }
+    ]
+  },
+  "silver-hatchetfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Silver Hatchetfish Colombia (Gasteropelecus sternicla)",
+        "url": "https://www.wetspottropicalfish.com/product/gasteropelecus-sternicla-2/"
+      }
+    ]
+  },
+  "hockeystick-pencilfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Brown Tailed Pencilfish Peru (Nannostomus eques)",
+        "url": "https://www.wetspottropicalfish.com/product/nannostomus-eques-2/"
+      }
+    ]
+  },
+  "dwarf-pencilfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Dwarf Pencilfish Peru (Nannostomus marginatus)",
+        "url": "https://www.wetspottropicalfish.com/product/nannostomus-marginatus-3/"
+      }
+    ]
+  },
+  "redhook-silver-dollar": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Hook Silver Dollar Colombia (Myloplus rubripinnis)",
+        "url": "https://www.wetspottropicalfish.com/product/myloplus-rubripinnis/"
+      }
+    ]
+  },
+  "zebra-oto": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Zebra Otocinclus (Otocinclus cocama)",
+        "url": "https://www.wetspottropicalfish.com/product/otocinclus-cocama/"
+      }
+    ]
+  },
+  "red-lizard-whiptail": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: L010a Red Lizard Whiptail Cat",
+        "url": "https://www.wetspottropicalfish.com/product/rineloricaria-sp/"
+      }
+    ]
+  },
+  "royal-pleco-l190": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: L190 Royal Pleco (Panaque nigrolineatus)",
+        "url": "https://www.wetspottropicalfish.com/product/panaque-nigrolineatus/"
+      }
+    ]
+  },
+  "gold-nugget-pleco": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: L018 Gold Nugget Pleco (Baryancistrus xanthellus)",
+        "url": "https://www.wetspottropicalfish.com/product/baryancistrus-xanthellus/"
+      }
+    ]
+  },
+  "zebra-pleco-l046": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: L046 (Hypancistrus zebra)",
+        "url": "https://www.wetspottropicalfish.com/product/hypancistrus-zebra/"
+      }
+    ]
+  },
+  "lyretail-killifish": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Chocolate australe killifish"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Chocolate Australe Killi (Aphyosemion australe)",
+        "url": "https://www.wetspottropicalfish.com/product/aphyosemion-australe/"
+      }
+    ]
+  },
+  "gardneri-killifish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Gardneri Killi P82 (Fundulopanchax gardneri)",
+        "url": "https://www.wetspottropicalfish.com/product/fundulopanchax-gardneri/"
+      }
+    ]
+  },
+  "threadfin-rainbowfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Thread Fin Rainbow (Iriatherina werneri)",
+        "url": "https://www.wetspottropicalfish.com/product/iriatherina-werneri/"
+      }
+    ]
+  },
+  "red-rainbowfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Irian Red Rainbow (Glossolepis incisus)",
+        "url": "https://www.wetspottropicalfish.com/product/glossolepis-incisus/"
+      }
+    ]
+  },
+  "forktail-rainbowfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Forktail Blue Eye Rainbow (Pseudomugil furcatus)",
+        "url": "https://www.wetspottropicalfish.com/product/pseudomugil-furcatus/"
+      }
+    ]
+  },
+  "spotted-blue-eye-rainbowfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Gertrudae Rainbow (Pseudomugil gertrudae)",
+        "url": "https://www.wetspottropicalfish.com/product/pseudomugil-gertrudae/"
+      }
+    ]
+  },
+  "red-neon-blue-eye-rainbow": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Red Neon Rainbow (Pseudomugil luminatus)",
+        "url": "https://www.wetspottropicalfish.com/product/pseudomugil-luminatus/"
+      }
+    ]
+  },
+  "american-flagfish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Florida Flag Fish (Jordanella floridae)",
+        "url": "https://www.wetspottropicalfish.com/product/jordanella-floridae/"
+      }
+    ]
+  },
+  "lampeye": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Normani killifish"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Normani Killi (Poropanchax normani)",
+        "url": "https://www.wetspottropicalfish.com/product/poropanchax-normani/"
+      }
+    ]
+  },
+  "medaka": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Black Medaka Ricefish (Oryzias latipes)",
+        "url": "https://www.wetspottropicalfish.com/product/oryzias-latipes-5/"
+      }
+    ]
+  },
+  "daisys-ricefish": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Daisy's Ricefish (Oryzias woworae)",
+        "url": "https://www.wetspottropicalfish.com/product/oryzias-woworae/"
+      }
+    ]
+  },
+  "bamboo-shrimp": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Singapore Shrimp (Atyopsis moluccensis)",
+        "url": "https://www.wetspottropicalfish.com/product/atyopsis-moluccensis/"
+      },
+      {
+        "title": "Aqua Huna: Freshwater shrimp",
+        "url": "https://aquahuna.com/collections/freshwater-shrimps"
+      }
+    ]
+  },
+  "vampire-shrimp": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Giant Blue Wood Shrimp (Atya gabonensis)",
+        "url": "https://www.wetspottropicalfish.com/product/atya-gabonensis/"
+      }
+    ]
+  },
+  "red-crystal-shrimp": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      5.99,
+      30
+    ],
+    "sources": [
+      {
+        "title": "Flip Aquatics: Soft water shrimp",
+        "url": "https://flipaquatics.com/collections/soft-water-shrimp"
+      }
+    ]
+  },
+  "tangerine-tiger-shrimp": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "Aquatic Arts: Tangerine tiger shrimp",
+        "url": "https://aquaticarts.com/products/tangerine-tiger-shrimp-caridina-serrata-bredby-aquatic-arts"
+      },
+      {
+        "title": "Flip Aquatics: Soft water shrimp",
+        "url": "https://flipaquatics.com/collections/soft-water-shrimp"
+      }
+    ]
+  },
+  "snowball-shrimp": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "Flip Aquatics: Freshwater shrimp",
+        "url": "https://flipaquatics.com/collections/all-shrimp"
+      }
+    ]
+  },
+  "mexican-dwarf-orange-crayfish": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Dwarf orange Mexican crayfish"
+    ],
+    "sources": [
+      {
+        "title": "Flip Aquatics: Invertebrates out of stock",
+        "url": "https://flipaquatics.com/collections/out-of-stock-invertebrates"
+      }
+    ]
+  },
+  "japanese-trapdoor-snail": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      3.0,
+      9
+    ],
+    "sources": [
+      {
+        "title": "Aqua Huna: Snails, crabs and clams",
+        "url": "https://aquahuna.com/collections/snail-crab-clam"
+      }
+    ]
+  },
+  "malaysian-trumpet-snail": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Assorted Trumpet Snails",
+        "url": "https://www.wetspottropicalfish.com/product/melanoides-sp/"
+      }
+    ]
+  },
+  "ramshorn-snail": {
+    "soldAt": "specialist",
+    "aliases": [
+      "Assorted ramshorn snails"
+    ],
+    "sources": [
+      {
+        "title": "The Wet Spot Tropical Fish: Assorted Ramshorn Snails (Planorbidae family)",
+        "url": "https://www.wetspottropicalfish.com/product/planorbidae-family/"
+      }
+    ]
+  },
+  "fiddler-crab": {
+    "soldAt": "specialist",
+    "sources": [
+      {
+        "title": "LiveAquaria: Fiddler crab",
+        "url": "https://www.liveaquaria.com/products/fiddler-crab"
+      }
+    ]
+  },
+  "red-claw-crab": {
+    "soldAt": "specialist",
+    "priceUsd": [
+      4,
+      12.99
+    ],
+    "sources": [
+      {
+        "title": "Aquatic Arts: Red clawed crab",
+        "url": "https://aquaticarts.com/products/red-clawed-crab-perisesarma-bidens"
+      }
+    ]
+  }
+}

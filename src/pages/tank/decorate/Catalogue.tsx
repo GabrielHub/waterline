@@ -1,18 +1,23 @@
+import clsx from "clsx";
 import { useCallback, useMemo } from "react";
 import { tank as copy } from "../../../copy/tank";
 import { useKb } from "../../../data";
+import type { Kb } from "../../../data";
+import { piecePrice } from "../../../domain/pieces";
 import { useDesign, usePrefs } from "../../../domain/store";
-import { fmtLength } from "../../../domain/units";
+import type { Preferences, TankDesign } from "../../../domain/types";
+import { fmtLength, fmtMoneyRange } from "../../../domain/units";
 import { fetchAgain, useAssetIndex, useAssetStatus } from "../../../ui/figures/assetIndex";
 import type { AssetEntry } from "../../../ui/figures/assetIndex";
 import { startPlacing, useTank } from "../store";
 import { carry } from "./carry";
+import { animalLine, canPlace, fitOf } from "./fit";
 import { rememberChoice } from "./lastChoice";
 import { ListNote } from "./ListNote";
 import { findPieces } from "./search";
 import { Shelf, ShelfGroup, Thing } from "./Shelf";
 import { shelfHeight } from "./shelfHeight";
-import { shelve, SHELVES } from "./shelves";
+import { shelve, SHELVES, sizeOf } from "./shelves";
 import type { CatalogueItem, CatalogueSection } from "./shelves";
 import { Thumb } from "./Thumb";
 import { unplaced } from "./unplaced";
@@ -39,6 +44,43 @@ function standing(entry: AssetEntry, cm: number) {
   return shelfHeight(Math.min(1, aspect > 1 ? (large * WIDEST) / aspect : large), aspect);
 }
 
+/** What one costs in a shop, or something much like it. The budget counts the same. */
+function priceOf(
+  { asset, plantId }: CatalogueItem,
+  section: CatalogueSection,
+  kb: Kb | null,
+): string | null {
+  if (!kb) return null;
+  const { kind } = SHELVES[section];
+  const plant = plantId && kb.plantsById.get(plantId);
+  const range = plant ? plant.priceUsd : piecePrice({ kind, asset, scale: 1 }, kb);
+  return range && fmtMoneyRange(...range);
+}
+
+/** How a piece suits the tank and the animals in it, and whether it goes in at all. */
+function suits(
+  item: CatalogueItem,
+  section: CatalogueSection,
+  design: TankDesign,
+  kb: Kb | null,
+  prefs: Preferences,
+): { possible: boolean; note: { text: string; caution: boolean } | null } {
+  const { kind } = SHELVES[section];
+  const { asset, entry } = item;
+  const fit = fitOf(kind, entry, design);
+  const possible = canPlace(kind, fit);
+  if (fit.over) {
+    const { cm, side } = sizeOf(entry, fit.scale);
+    const [full, less] = [item.size.cm, cm].map((l) => fmtLength(l, prefs));
+    // What is a finger too deep has the same width once it is rounded.
+    const smaller = full === less ? words.fit.bitSmaller : words.fit.smaller(words[side](less));
+    const over = words.fit.over[fit.over];
+    return { possible, note: { text: possible ? `${over}. ${smaller}` : over, caution: true } };
+  }
+  const line = kb && animalLine(asset, entry, fit.scale, design, kb);
+  return { possible, note: line && { text: line.text, caution: line.harms } };
+}
+
 interface ItemProps {
   item: CatalogueItem;
   section: CatalogueSection;
@@ -48,6 +90,8 @@ interface ItemProps {
 
 function Item({ item, section, planned = false }: ItemProps) {
   const prefs = usePrefs();
+  const kb = useKb();
+  const design = useDesign();
   const { kind, folder } = SHELVES[section];
   const chosen = useTank(
     ({ placing }) =>
@@ -57,23 +101,30 @@ function Item({ item, section, planned = false }: ItemProps) {
       Boolean(placing.planned) === planned,
   );
   const size = words[item.size.side](fmtLength(item.size.cm, prefs));
+  const price = priceOf(item, section, kb);
+  const { possible, note } = suits(item, section, design, kb, prefs);
+  const facts = [size, ...(price ? [price] : [])];
   const { asset, plantId, name } = item;
   const thing = { kind, asset, plantId, name, planned };
   return (
     <Thing
       chosen={chosen}
-      aria-label={words.place(item.name, size)}
+      aria-label={words.place(item.name, ...facts, ...(note ? [note.text] : []))}
+      aria-disabled={!possible || undefined}
       name={item.name}
-      detail={size}
+      detail={facts.join(", ")}
+      shop
+      note={note}
       picture={
-        <span data-picture className="block">
+        <span data-picture className={clsx("block", !possible && "opacity-50")}>
           <Thumb folder={folder} entry={item.entry} style={standing(item.entry, item.size.cm)} />
         </span>
       }
       // Sideways the finger moves the shelf. Upwards it takes the piece along.
-      className="touch-pan-x"
-      onPointerDown={(event) => carry(event, thing)}
+      className={clsx("touch-pan-x", !possible && "cursor-not-allowed")}
+      onPointerDown={(event) => possible && carry(event, thing)}
       onClick={(event) => {
+        if (!possible) return;
         rememberChoice(event.currentTarget);
         startPlacing(chosen ? null : thing);
       }}

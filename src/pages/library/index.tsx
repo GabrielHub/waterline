@@ -24,12 +24,15 @@ import { PlantIndex } from "./plants/PlantIndex";
 import { PlantPage } from "./plants/PlantPage";
 import { ProblemIndex } from "./problems/ProblemIndex";
 import { ProblemPage } from "./problems/ProblemPage";
+import { ProductIndex } from "./products/ProductIndex";
+import { ProductPage } from "./products/ProductPage";
 
 const INDEXES: Record<LibraryKind, (props: { kb: Kb }) => ReactNode> = {
   species: AnimalIndex,
   plants: PlantIndex,
   materials: MaterialIndex,
   equipment: EquipmentIndex,
+  products: ProductIndex,
   problems: ProblemIndex,
   articles: GuideIndex,
   glossary: GlossaryIndex,
@@ -37,6 +40,8 @@ const INDEXES: Record<LibraryKind, (props: { kb: Kb }) => ReactNode> = {
 
 /** What the list of a kind reads. The others check every record against the tank. */
 const LISTED: Partial<Record<LibraryKind, readonly KbPart[]>> = {
+  // Whom a product may harm stands partly in its notes, and a list must not call it fitting before those are read.
+  products: [...FACTS, "problems", "products", "products-texts"],
   problems: ["problems"],
   articles: ["articles"],
   glossary: ["glossary"],
@@ -47,11 +52,15 @@ const OPENED: Record<LibraryKind, readonly KbPart[]> = {
   plants: [...FACTS, "plants-texts"],
   materials: [...FACTS, "materials-texts"],
   equipment: [...FACTS, "equipment-texts"],
+  products: [...FACTS, "problems", "products", "products-texts"],
   problems: ["problems-texts"],
   articles: ["articles-texts", "glossary"],
   glossary: ["glossary"],
 };
 const NOTHING: readonly KbPart[] = [];
+/** A brand is spelled as its maker spells it. */
+const nameOf = (kind: LibraryKind, title: string): string =>
+  kind === "products" ? title : displayName(title);
 
 /** The page of one record. Keyed by id, so counts and open lists start afresh on the next one. */
 function pageOf(kb: Kb, kind: LibraryKind, id: string): ReactNode {
@@ -71,6 +80,10 @@ function pageOf(kb: Kb, kind: LibraryKind, id: string): ReactNode {
     case "equipment": {
       const item = kb.equipmentById.get(id);
       return item && <EquipmentPage key={id} kb={kb} item={item} />;
+    }
+    case "products": {
+      const item = kb.productsById.get(id);
+      return item && <ProductPage key={id} kb={kb} item={item} />;
     }
     case "problems": {
       const problem = kb.problemsById.get(id);
@@ -122,7 +135,7 @@ export default function LibraryPage() {
     return (
       <KbGate
         needs={OPENED[kind]}
-        page={{ title: record ? displayName(titleOf(kind, record)) : library.title }}
+        page={{ title: record ? nameOf(kind, titleOf(kind, record)) : library.title }}
       >
         {(kb) => pageOf(kb, kind, id) ?? <Missing kind={kind} />}
       </KbGate>

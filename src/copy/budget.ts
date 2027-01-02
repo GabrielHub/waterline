@@ -2,6 +2,7 @@
 export const BUDGET_COPY = {
   lines: {
     tank: (size: string) => `Tank (${size})`,
+    kit: (size: string) => `Starter kit (${size})`,
     stand: "Stand",
     lid: "Glass lid",
     filter: "Filter",
@@ -14,12 +15,24 @@ export const BUDGET_COPY = {
     substrate: (name: string, weight: string) => `${name} (${weight})`,
     cappedSoil: (soil: string, sand: string) => `Potting soil (${soil}) and quartz sand (${sand})`,
     substrateUnknown: "Substrate",
-    hardscape: (pieces: number) =>
-      `Rock and wood (${pieces === 1 ? "1 piece" : `${pieces} pieces`})`,
+    /** `packs` of leaves and cones, which are no pieces. */
+    hardscape: (pieces: number, packs: number) => {
+      const loose = packs === 1 ? "1 pack" : `${packs} packs`;
+      const solid = pieces === 1 ? "1 piece" : `${pieces} pieces`;
+      if (!pieces) return `Leaves and cones (${loose})`;
+      return packs ? `Rock, wood and leaves (${solid}, ${loose})` : `Rock and wood (${solid})`;
+    },
+    ornaments: (pieces: number) => (pieces === 1 ? "1 ornament" : `${pieces} ornaments`),
+    /** The line in the costs. The shopping list names each of them in full. */
+    tools: "Vacuum, net, thermometer, bucket and algae pad",
     plants: (count: number) => (count === 1 ? "1 plant" : `${count} plants`),
+    firstFertiliser: "Liquid fertiliser",
+    rootTabs: "Root tabs",
     testKit: "Water test kit",
+    testHardness: "Hardness test (GH and KH)",
+    ammonia: "Ammonia to start the filter",
+    dropChecker: "CO2 drop checker",
     conditioner: "Water conditioner",
-    tools: "Gravel vacuum, net, bucket, thermometer",
     electricity: "Electricity",
     food: "Dry food",
     consumables: "Filter media, water tests, conditioner",
@@ -34,7 +47,15 @@ export const BUDGET_COPY = {
     /** `often` arrives as "every week". */
     water: (p: { percent: number; each: string; often: string; month: string }) =>
       `Changing ${p.percent}% of the water (${p.each}) ${p.often} uses about ${p.month} a month.`,
-    food: (grams: number) => `About ${grams} g a month.`,
+    /** The first packs are part of the setup costs. */
+    food: (grams: number) => `About ${grams} g a month, once the first packs are empty.`,
+    fertiliser: "From the second bottle on.",
+    kit: (withoutHeater: boolean) =>
+      withoutHeater
+        ? "Tank, hood, filter and light in one box. The heater is separate."
+        : "Tank, hood, filter, heater and light in one box. Check the box, because some kits leave one of them out.",
+    ammonia:
+      "Ammonium chloride made for aquariums, or plain ammonia without soap or scent. It feeds the filter before any animals do.",
     estimate: "No matching product is listed, so the estimate uses typical shop prices.",
   },
   status: {
@@ -49,6 +70,15 @@ export const BUDGET_COPY = {
     drivers: (names: string) => `The biggest costs are ${names}.`,
   },
   swaps: {
+    /** `size` arrives as "a 20-gallon long tank". */
+    kit: (size: string, resized: boolean) => ({
+      title: "Buy a starter kit",
+      why: `Tank, hood, filter and a basic light come in one box for less than they cost apart. ${
+        resized
+          ? `This one is ${size}, and your plan changes to that size.`
+          : `This one is ${size}.`
+      }`,
+    }),
     framed: {
       title: "Choose a tank with a plastic frame",
       why: "A tank of the same size holds as much water and costs much less.",
@@ -100,6 +130,11 @@ export const BUDGET_COPY = {
   },
   /** When no plan stays within the budget: choices that cost less. */
   ways: {
+    kit: (size: string) => ({
+      title: "Buy a starter kit",
+      why: `It is ${size} with a hood, a filter and a basic light. The plan changes to animals and plants that suit it.`,
+    }),
+    takeKit: "Plan with a starter kit",
     stand: (weight: string) => ({
       title: "Use a stand you already have",
       why: `It has to carry at least ${weight}.`,

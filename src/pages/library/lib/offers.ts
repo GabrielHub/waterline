@@ -1,6 +1,8 @@
 import { library } from "../../../copy/library";
+import { living } from "../../../copy/library-living";
 import { inSentence, names } from "../../../copy/names";
 import type { Kb, Plant, Species } from "../../../data";
+import { classIn, isEquipmentOf } from "../../../data/classes";
 import type { WaterSpec } from "../../../domain/types";
 import { matchesAnimal, readAnimalFilters, sortAnimals } from "./animalFilters";
 import { patched } from "./params";
@@ -8,7 +10,7 @@ import type { Patch } from "./params";
 import { libraryPath } from "./paths";
 import { matchesPlant, readPlantFilters, sortPlants } from "./plantFilters";
 
-/* A search such as "low light plants" asks for a list, not for one record. */
+/* A search such as "low light plants" or "heater" asks for a list, not for one record. */
 
 type Listed = "species" | "plants";
 
@@ -55,6 +57,11 @@ const RULES: readonly Rule[] = [
   plant(/\bforeground\b/g, { place: "foreground" }, { after: plants.place.foreground }),
   plant(/\bbackground\b/g, { place: "background" }, { after: plants.place.background }),
   animal(/\bpeaceful\b/g, { temper: "peaceful" }, { before: animals.temper.peaceful }),
+  animal(
+    /\b(easy|easiest) (to|for) (breed|breeding)\b/g,
+    { breeding: "easy" },
+    { after: living.animals.easyToBreed.words },
+  ),
   animal(/\b(easy|beginners?)\b/g, { care: "easy" }, { after: animals.care("easy") }),
   animal(/\b(cold|cool)[ -]?water\b/g, { water: "cool" }, { after: animals.water.cool }),
   animal(/\bhard[ -]?water\b/g, { water: "hard" }, { after: animals.water.hard }),
@@ -80,11 +87,13 @@ const WHOLE: Readonly<Record<Listed, RegExp>> = {
 const FILLER = /\b(a|the|for|with|and|to|keep|grow|aquarium|tank|best|good|water)\b|[^a-z0-9]/g;
 
 export interface Offer {
-  kind: Listed;
+  kind: Listed | "equipment" | "products";
   to: string;
   text: string;
-  /** The first few of the list, to show what is in it. */
+  /** The first few of the list, to show what is in it. Empty where the results under it do that. */
   first: readonly (Species | Plant)[];
+  /** The same thing as shops sell it. */
+  also?: { to: string; text: string };
 }
 
 const FIRST = 5;
@@ -125,10 +134,62 @@ function offerOf(kind: Listed, query: string, kb: Kb, mine: WaterSpec): Offer | 
   };
 }
 
+const lowered = (label: string): string => (/^[A-Z]{2}/.test(label) ? label : inSentence(label));
+const productOffer = (
+  patch: Patch,
+  count: number,
+  what: string,
+): Omit<Offer, "first" | "kind"> => ({
+  to: `${libraryPath("products")}?${patched(new URLSearchParams(), patch).toString()}`,
+  text: library.search.offer(count, what),
+});
+
+/** "Heater" asks for the heaters: how to choose one, and those on sale. "Fluval" asks for all of a brand. */
+function shopOffer(query: string, kb: Kb): Offer | null {
+  const brand = kb.products.find((p) => p.brand.toLowerCase() === query.trim())?.brand;
+  if (brand) {
+    const count = kb.products.filter((p) => p.brand === brand).length;
+    const offer = productOffer({ brand }, count, library.search.fromBrand(brand));
+    return { kind: "products", first: [], ...offer };
+  }
+  const asked = classIn(query);
+  // Salt is one thing among the medicines, and its own entry says more than a list.
+  if (!asked || asked.rest.length || asked.of.active) return null;
+  const { of } = asked;
+  const kind = of.product;
+  const sold = kb.products.filter((p) => p.kind === kind);
+  const also = sold.length
+    ? productOffer(
+        { kind },
+        sold.length,
+        library.search.sold(lowered(library.products.kinds[kind])),
+      )
+    : undefined;
+  const category = kb.equipment.find((e) => isEquipmentOf(of, e))?.category;
+  // Kits stand among the tanks and have no list of their own.
+  if (!category || category === "tank")
+    return also ? { kind: "products", first: [], ...also } : null;
+  const count = kb.equipment.filter((e) => e.category === category).length;
+  return {
+    kind: "equipment",
+    to: `${libraryPath("equipment")}?category=${category}`,
+    text: library.search.offer(
+      count,
+      library.search.types(lowered(library.equipment.categories[category])),
+    ),
+    first: [],
+    also,
+  };
+}
+
 /** The filtered list that a search describes, where every word of it is understood. */
 export function offerFor(query: string, kb: Kb, mine: WaterSpec): Offer | null {
+  // Without a question the parts of the library that answer it may not be there.
+  if (!query.trim()) return null;
   const asked = query.toLowerCase();
   const [first, second]: readonly Listed[] =
     asked.search(WHOLE.plants) >= 0 ? ["plants", "species"] : ["species", "plants"];
-  return offerOf(first, asked, kb, mine) ?? offerOf(second, asked, kb, mine);
+  return (
+    offerOf(first, asked, kb, mine) ?? offerOf(second, asked, kb, mine) ?? shopOffer(asked, kb)
+  );
 }

@@ -67,7 +67,7 @@ export function DetailFrame({
                 variant="quiet"
                 size="sm"
                 icon={ChevronLeft}
-                className="-ml-3.5 print:hidden"
+                className="-ml-3.5 whitespace-nowrap print:hidden"
               >
                 {library.kinds[kind]}
               </ButtonLink>

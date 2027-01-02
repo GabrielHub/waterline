@@ -20,6 +20,7 @@ import { checkTank, parameterWindow, ruleOf } from "../../domain/compatibility";
 import { checkFlow } from "../../domain/flow";
 import { grossLitres } from "../../domain/geometry";
 import { listNames, lowerName, pluralName } from "../../domain/names";
+import { STRONGEST_HEATER } from "../../domain/productFit";
 import type { EquipmentSpec, LightLevel, TankDesign } from "../../domain/types";
 import { fmtRange, fmtTemp, fmtTempStep, fmtVolume } from "../../domain/units";
 import { citeArticles, citeProblems, issueReason, openRecord, reason, sourceOf } from "../context";
@@ -393,6 +394,7 @@ export function answerFilter(c: Context): Draft {
 
 /** What a heated room keeps an unheated tank at. */
 const ROOM_WATER_C = 20;
+const TOO_STRONG = /\b(too (much|strong|powerful|big|hot|many)|cook|boil|overheat|fry|overkill)\b/i;
 
 export function answerHeater(c: Context): Draft {
   const { q, design, kb, prefs } = c;
@@ -443,15 +445,37 @@ export function answerHeater(c: Context): Draft {
       followUps,
     };
 
+  // "Will a 50w heater work": the one they have or hold in their hands.
+  const offered = Number(/\b(\d{2,4}) ?w(atts?)?\b/.exec(q.raw.toLowerCase())?.[1] ?? 0);
+  const told = s.watts(size.count, size.eachW);
+  const judged: Pick<Draft, "verdict" | "headline"> | null = !offered
+    ? null
+    : offered * size.count < size.neededW
+      ? { verdict: "no", headline: s.tooWeak(offered) }
+      : TOO_STRONG.test(q.raw) || offered > size.eachW * STRONGEST_HEATER
+        ? offered > size.eachW * STRONGEST_HEATER
+          ? { verdict: "maybe", headline: s.tooStrong(offered) }
+          : { verdict: "no", headline: s.notTooStrong(offered) }
+        : size.count > 1
+          ? { verdict: "yes", headline: s.useTwo(offered, size.count) }
+          : { verdict: "yes", headline: s.enough(offered) };
   const coldest = named[0] ? pluralName(named[0].name) : tempC && nameOfRecord(c, tempC.lowFrom);
   const lidSaving =
     1 - heatLossPerDegree({ ...tank, lid: true }) / heatLossPerDegree({ ...tank, lid: false });
   return {
     verdict: whether ? (without ? "no" : "yes") : "info",
-    headline: whether ? (without ? s.notWithout : s.yes) : s.size(s.watts(size.count, size.eachW)),
+    headline: whether ? (without ? s.notWithout : s.yes) : s.size(told),
+    ...judged,
     reasons: [
+      judged ? reason(s.better(told)) : null,
+      // A heater can stick at any strength, and a strong one does more harm until somebody sees it.
+      judged &&
+      offered >= size.neededW &&
+      (TOO_STRONG.test(q.raw) || offered > size.eachW * STRONGEST_HEATER)
+        ? reason(say.products.tooHot, offered > size.eachW * STRONGEST_HEATER ? "warn" : undefined)
+        : null,
       whether && span && coldest ? reason(s.yesDetail(coldest, fmtTemp(span.low, prefs))) : null,
-      whether ? reason(s.size(s.watts(size.count, size.eachW))) : null,
+      whether && !judged ? reason(s.size(told)) : null,
       reason(
         s.lift(
           fmtTemp(water.tempC, prefs),
@@ -524,10 +548,12 @@ export function answerLid(c: Context): Draft {
   const jumpers = [...named, ...c.kept.map((k) => k.species)].filter(
     (x, i, all) => x.flags.includes("jumper") && all.indexOf(x) === i,
   );
-  const names = listNames(jumpers.map((x) => pluralName(x.name)));
+  // "Do hatchetfish need a lid" is about hatchetfish, whoever else jumps.
+  const asked = named.filter((x) => jumpers.includes(x));
+  const names = listNames((asked.length ? asked : jumpers).map((x) => pluralName(x.name)));
   const { lid } = design.tank;
   return {
-    verdict: jumpers.length && !lid ? "no" : "info",
+    verdict: asked.length && !lid ? "yes" : jumpers.length && !lid ? "no" : "info",
     headline: jumpers.length ? s.needed(names) : s.optional,
     reasons: [
       reason(lid ? s.has : s.hasNot, jumpers.length && !lid ? "warn" : undefined),

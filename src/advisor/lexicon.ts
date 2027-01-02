@@ -13,6 +13,8 @@ export interface Lexicon {
   glossary: PhraseIndex<GlossaryTerm>;
   /** Ids of animals and plants the library also lists as a pest. People ask how to be rid of them, not where to buy them. */
   pests: ReadonlySet<string>;
+  /** Whether a word is English or in the library, so that it is no slip in another. */
+  knows(word: string): boolean;
   /** Fixes slips in names and in ordinary words, and reports the words that nothing explains. */
   correct(text: string): Corrected;
 }
@@ -135,6 +137,7 @@ function build(kb: Kb): Lexicon {
     problems,
     glossary,
     pests,
+    knows: (word) => known.has(word) || known.has(singular(word)),
     correct(text) {
       const guessed = new Set<string>();
       const unknown: string[] = [];

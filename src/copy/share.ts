@@ -4,7 +4,8 @@ export const shareCopy = {
   intro:
     "Anyone with the link or code can open a copy. They can’t change your tank or see your water test history.",
   shorten: "Make a short link",
-  storage: "This saves a public copy of the plan, including the tank name and any costs, on Waterline’s server. The link won’t expire.",
+  storage:
+    "This saves a public copy of the plan, including the tank name and any costs, on Waterline’s server. The link won’t expire.",
   failed: "Couldn’t make a short link. You can still copy the full link or code.",
   shortened: "Short link ready",
   link: "Link",

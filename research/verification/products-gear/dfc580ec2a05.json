@@ -1,0 +1,173 @@
+{
+ "file": "products-gear",
+ "ids": [
+  "api-gh-kh-test-kit",
+  "api-5-in-1-test-strips",
+  "tetra-easystrips-6-in-1",
+  "seachem-ammonia-alert",
+  "aquarium-co-op-multi-test-strips",
+  "hm-digital-tds-3",
+  "python-no-spill-clean-and-fill",
+  "aqueon-siphon-vacuum-mini",
+  "aqueon-siphon-vacuum-bulb",
+  "mag-float-30",
+  "mag-float-125",
+  "flipper-nano-float"
+ ],
+ "hashes": {
+  "api-gh-kh-test-kit": "23cf03eb7c5d",
+  "api-5-in-1-test-strips": "0943facff473",
+  "tetra-easystrips-6-in-1": "78f3c882e669",
+  "seachem-ammonia-alert": "a1fec01d2b36",
+  "aquarium-co-op-multi-test-strips": "25ea756b774a",
+  "hm-digital-tds-3": "5299b4feb8db",
+  "python-no-spill-clean-and-fill": "e16e9e7d9caf",
+  "aqueon-siphon-vacuum-mini": "294d2a47bdb3",
+  "aqueon-siphon-vacuum-bulb": "03758295f757",
+  "mag-float-30": "132592fca7f2",
+  "mag-float-125": "6cf812236798",
+  "flipper-nano-float": "8f7f2e84cf3b"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "api-gh-kh-test-kit",
+  "api-5-in-1-test-strips",
+  "tetra-easystrips-6-in-1",
+  "seachem-ammonia-alert",
+  "aquarium-co-op-multi-test-strips",
+  "hm-digital-tds-3",
+  "python-no-spill-clean-and-fill",
+  "aqueon-siphon-vacuum-mini",
+  "aqueon-siphon-vacuum-bulb",
+  "mag-float-30",
+  "mag-float-125",
+  "flipper-nano-float"
+ ],
+ "corrections": [
+  {
+   "id": "api-gh-kh-test-kit",
+   "path": "watchOut",
+   "current": "\"Hard water uses more drops per test, so the bottles run out sooner. Each drop is one whole degree, so count with care.\"",
+   "proposed": "\"The solutions can damage eyes, and the KH solution can burn skin. Wear gloves and eye protection. Keep away from children. Hard water uses more drops, and each drop counts as one degree.\"",
+   "reason": "API's US safety sheet classifies the KH reagent as causing severe skin burns and eye damage. The [GH safety sheet](https://www.aquaponicswa.com.au/wp-content/uploads/2024/10/Mars-Fishcare-General-Hardness-GH-Test-Solution-MSDS.pdf) also warns of serious eye damage and skin irritation.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--wtZMs9hE--/qoopyhabgd5ogfhnpen8.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-easystrips-6-in-1",
+   "path": "goodFor",
+   "current": "\"Fast routine checks, and for seeing whether tap water still holds chlorine after you treat it.\"",
+   "proposed": "\"Fast routine checks and spotting high chlorine levels. A zero reading cannot rule out enough chlorine to harm fish.\"",
+   "reason": "The first nonzero chlorine mark on [Tetra's chart](https://1043140.app.netsuite.com/core/media/media.nl?_xt=.pdf&c=1043140&h=95b88a6cf42eb846c176&id=1050625) is 0.5 mg/L. The MSD Veterinary Manual reports harm at 0.02 mg/L and deaths at 0.04 mg/L.",
+   "sourceUrl": "https://www.msdvetmanual.com/exotic-and-laboratory-animals/aquatic-systems/environmental-diseases-of-aquatic-animals-in-aquatic-systems",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-ammonia-alert",
+   "path": "watchOut",
+   "current": "\"It shows only the toxic part of the ammonia. In acid water it can stay yellow while total ammonia is high, so it does not replace a test kit.\"",
+   "proposed": "\"It shows only free ammonia. Seachem advises against use in acid water. A new sensor may take days to settle and about 15 minutes to show a rise. Keep using a test kit.\"",
+   "reason": "Seachem explicitly advises against acidic conditions and describes an initial settling period of up to several days. This matters when relying on the badge in a new tank.",
+   "sourceUrl": "https://www.seachem.com/ammonia-alert.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hm-digital-tds-3",
+   "path": "goodFor",
+   "current": "\"Shrimp tanks, and for checking water from a reverse osmosis filter. A slow rise tells you that minerals or waste are building up.\"",
+   "proposed": "\"Shrimp tanks and checking water from a reverse osmosis filter. A rise can mean dissolved salts are building up or water is evaporating.\"",
+   "reason": "HM Digital explains that conductivity estimates dissolved ions. Evaporation alone can raise the reading, so a rise does not establish that waste or minerals have been added.",
+   "sourceUrl": "https://hmdigital.com/what-is-tds/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hm-digital-tds-3",
+   "path": "watchOut",
+   "current": "\"It cannot tell you what is dissolved, so a good number does not mean safe water. Keep using tests for ammonia, nitrite and hardness.\"",
+   "proposed": "\"It cannot identify dissolved substances or prove water is safe. Keep testing ammonia, nitrite and hardness. Dip only the bottom 5 cm and keep the button batteries away from children.\"",
+   "reason": "The meter is not watertight and has a maximum immersion depth of about 5 cm. It uses two button cells, which pose a [serious ingestion hazard](https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center).",
+   "sourceUrl": "https://hmdigital.com/wp-content/uploads/2022/12/tds3.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "python-no-spill-clean-and-fill",
+   "path": "watchOut",
+   "current": "\"Tap water goes straight into the tank, so add dechlorinator for the whole tank volume before you fill, and match the temperature. It also runs the tap while it drains, which uses extra water. Check that the adapter fits your tap.\"",
+   "proposed": "\"Match the temperature and use dechlorinator as directed for filling straight into the tank. Guard the intake around shrimp and fry. Watch the refill and never leave the valve closed under pressure. Draining uses tap water. Check the adapter fits.\"",
+   "reason": "Python warns against leaving the valve closed under pressure and explains how to interrupt suction if fish enter the tube. Small animals can be lost directly down the drain. Conditioner instructions vary by product.",
+   "sourceUrl": "https://s7d2.scene7.com/is/content/PetSmart/5329219_PYTHON25NOSPILLAQUARIUMSYSTEM#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-siphon-vacuum-mini",
+   "path": "watchOut",
+   "current": "\"Cover the end with mesh if you keep shrimp or baby fish. Have a bucket ready that holds no more than you mean to take out.\"",
+   "proposed": "\"Cover the intake with mesh if you keep shrimp or baby fish. Use a bucket larger than the amount you plan to remove, and stop the siphon before it fills.\"",
+   "reason": "A full bucket does not stop a siphon. The Florida Aquarium advises stopping at three-quarters full to leave room for water remaining in the hose.",
+   "sourceUrl": "https://www.greaterclevelandaquarium.com/wp-content/uploads/2018/11/Florida-Aquarium-Fish-in-the-Classroom.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-siphon-vacuum-bulb",
+   "path": "watchOut",
+   "current": "\"On sand, hold the tube slightly above the surface or it sucks the sand away. Keep the bucket lower than the tank, or the flow stops.\"",
+   "proposed": "\"Hold the tube above sand and cover the intake with mesh around shrimp or fry. Keep the bucket below the tank and stop before it fills.\"",
+   "reason": "Fast siphons can draw in baby shrimp, fry and small snails. An intake guard and controlled flow reduce this risk.",
+   "sourceUrl": "https://blackwateraquatics.ca/pages/fish-tank-water-change-guide",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "mag-float-30",
+   "path": "watchOut",
+   "current": "\"Keep it away from the substrate, because one grain under the pad scratches the glass. The glass version is not the same as the acrylic version, so check the box.\"",
+   "proposed": "\"Keep grit off the pad and use this version only on glass. Keep fingers clear and the magnets at least 15 cm from pacemakers and implanted defibrillators.\"",
+   "reason": "[Mag-Float](https://www.magfloat.com/magfloatglass) uses strong neodymium magnets. The American Heart Association warns these can interfere with implanted cardiac devices and recommends at least 15 cm separation.",
+   "sourceUrl": "https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/devices-that-may-interfere-with-icds-and-pacemakers",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "mag-float-125",
+   "path": "watchOut",
+   "current": "\"The magnets snap together hard, so keep fingers clear. Wipe grit off the pad before every use, or it scratches the glass.\"",
+   "proposed": "\"Use only on glass. Keep fingers clear and wipe grit off the pad before use. Keep the magnets at least 15 cm from pacemakers and implanted defibrillators.\"",
+   "reason": "The existing pinch warning misses interference with implanted cardiac devices. The American Heart Association recommends keeping magnets at least 15 cm away.",
+   "sourceUrl": "https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/devices-that-may-interfere-with-icds-and-pacemakers",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "flipper-nano-float",
+   "path": "watchOut",
+   "current": "\"Shops disagree on whether the Nano suits acrylic tanks, and a steel blade scratches acrylic. Keep the blade off silicone seams.\"",
+   "proposed": "\"Use only on glass. Keep the sharp steel blade off acrylic and silicone seams. Keep the magnets away from magnetic pumps and at least 15 cm from pacemakers and implanted defibrillators.\"",
+   "reason": "Flipper specifies glass only for the Nano. Its [care instructions](https://shop.flippercleaner.com/pages/6-tips-for-using-your-flipper) warn of pump interference and sharp blades. The [American Heart Association](https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/devices-that-may-interfere-with-icds-and-pacemakers) advises separation from implanted cardiac devices.",
+   "sourceUrl": "https://shop.flippercleaner.com/products/floating-flipper-nano-2-in-1-magnetic-aquarium-algae-cleaner",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "api-gh-kh-test-kit",
+   "note": "PetSmart lists a colour card, while Chewy and Bulk Reef Supply list instructions instead. Both safety links on API's product page currently lead to KH sheets, so the latest GH formulation remains uncertain."
+  },
+  {
+   "id": "mag-float-30",
+   "note": "The manufacturer confirms the 114 L maximum and glass thickness but publishes no minimum tank volume to verify 10 L."
+  },
+  {
+   "id": "mag-float-125",
+   "note": "The manufacturer confirms the 473 L maximum and glass thickness but publishes no minimum tank volume to verify 114 L."
+  }
+ ]
+}

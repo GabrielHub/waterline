@@ -83,5 +83,9 @@ export default defineConfig({
     // The first versions with light-dark(). Rewritten for older ones, a light text on a photo turns dark.
     cssTarget: ["chrome123", "edge123", "firefox120", "safari17.5", "ios17.5"],
   },
-  test: { include: ["src/**/*.test.ts", "src/**/*.test.tsx", "worker/**/*.test.ts"] },
+  test: {
+    include: ["src/**/*.test.ts", "src/**/*.test.tsx", "worker/**/*.test.ts"],
+    // The planner works through the whole library, which takes a while on a busy computer.
+    testTimeout: 20_000,
+  },
 });

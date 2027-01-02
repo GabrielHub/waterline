@@ -6,6 +6,7 @@ import type { FloorAdvice, SubstrateInput } from "../../../domain/calculators";
 import { bedLitres, grossLitres, surfaceAreaCm2, tankWeight } from "../../../domain/geometry";
 import type { WeightResult } from "../../../domain/geometry";
 import { listNames, lowerName, pluralName, sentence } from "../../../domain/names";
+import { materialOfPiece } from "../../../domain/pieces";
 import { stockRows } from "../../../domain/stocking";
 import { CAP_ID, DIRT_ID, WALSTAD_BED } from "../../../domain/substrate";
 import type { Issue, Preferences, TankDesign } from "../../../domain/types";
@@ -44,6 +45,8 @@ export function bedAmount(design: TankDesign, kb: Kb, prefs: Preferences): Bed {
     litres,
     material,
     cap,
+    0,
+    prefs,
   );
   const layer = (m: Material | undefined, name: string, volume: number, mass: number): Layer => {
     const bag = usualBag(m, prefs);
@@ -107,8 +110,6 @@ export interface Stone {
   count: number;
 }
 
-const isStone = (m: Material): boolean => m.type === "rock" || m.type === "wood";
-
 /** Rock and wood placed in the tank, counted by kind. "seiryu-b" is a second shape of the same stone. */
 export function stones(design: TankDesign, kb: Kb): Stone[] {
   const found = new Map<string, Stone>();
@@ -118,11 +119,7 @@ export function stones(design: TankDesign, kb: Kb): Stone[] {
     const known = found.get(key);
     if (known) known.count += 1;
     else {
-      const material =
-        kb.materialsById.get(key) ??
-        kb.materials.find((m) => isStone(m) && m.id.startsWith(`${key.split("-")[0]}-`)) ??
-        null;
-      found.set(key, { key, material, count: 1 });
+      found.set(key, { key, material: materialOfPiece(asset, kb) ?? null, count: 1 });
     }
   }
   return [...found.values()];

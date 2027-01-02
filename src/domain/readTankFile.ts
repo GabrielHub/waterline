@@ -134,7 +134,14 @@ const Design: z.ZodType<TankDesign> = z
       .max(5000),
     tasksDone: z.record(text, date),
     stockingMethod: z.enum(["bioload", "inch-per-gallon", "cm-per-litre"]),
-    costs: z.object({ owned: z.array(text).max(100), roomTempC: num, pricePerKwh: num }).optional(),
+    costs: z
+      .object({
+        owned: z.array(text).max(100),
+        roomTempC: num,
+        pricePerKwh: num,
+        kit: text.optional(),
+      })
+      .optional(),
     watching: z
       .array(z.object({ id: text, severity: z.enum(["stop", "warn", "note"]) }))
       .max(100)

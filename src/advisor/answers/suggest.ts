@@ -397,7 +397,8 @@ export function answerSuggest(c: Context): Draft {
   if (!picks.length && from && offered.size)
     picks = pickAnimals(base, { ...wishes, size: undefined }, { from });
   // A tank that suits nobody because of a pair of fish already in it still gets ideas for the company asked about.
-  if (!picks.length && isMate)
+  const apart = !picks.length && isMate;
+  if (apart)
     picks = pickAnimals(onTank(c, { ...design, livestock: mates.map((m) => m.row) }), wishes);
 
   const fitting = c.kept.map((k) => k.species).filter((s) => meets(s, wishes));
@@ -455,6 +456,7 @@ export function answerSuggest(c: Context): Draft {
     verdict: hold ? "maybe" : "info",
     headline: hold ? say.animals.yesWait(hold.problem) : headline,
     reasons: [
+      apart && c.kept.length ? reason(say.suggest.apart, "warn") : null,
       fights ? reason(`${fights.title}.`, fights.severity) : null,
       ...holdReasons(c, hold),
       hold ? reason(say.suggest.onceSafe) : null,
@@ -475,13 +477,15 @@ export function answerSuggest(c: Context): Draft {
     ],
     actions: urgent
       ? [planChange(c, urgent.percent)]
-      : [
-          picks.some((p) => p.needsLid)
-            ? { type: "set-lid", lid: true, label: say.actions.lid }
-            : null,
-          ...(short ? [addPick(short)] : []),
-          ...picks.slice(0, 3).map((p) => addPick(p)),
-        ],
+      : apart && c.kept.length
+        ? picks.slice(0, 3).map((p) => openRecord("species", p.species))
+        : [
+            picks.some((p) => p.needsLid)
+              ? { type: "set-lid", lid: true, label: say.actions.lid }
+              : null,
+            ...(short ? [addPick(short)] : []),
+            ...picks.slice(0, 3).map((p) => addPick(p)),
+          ],
     followUps: [
       say.ask.add(countName(picks[0].species, picks[0].count)),
       ...(picks[1] ? [say.ask.care(pluralName(picks[1].species.name))] : []),

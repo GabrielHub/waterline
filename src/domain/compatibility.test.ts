@@ -66,16 +66,22 @@ describe("shared water", () => {
   });
 
   it("names the odd one out instead of every pair", () => {
-    const issues = checkTank(
-      tank({ "white-cloud-mountain-minnow": 8, "cardinal-tetra": 10, "neon-tetra": 10 }),
-      kb,
-    );
-    const i = rule(issues, "temp-overlap");
+    const mixed = tank({
+      "white-cloud-mountain-minnow": 8,
+      "cardinal-tetra": 10,
+      "neon-tetra": 10,
+    });
+    const i = rule(checkTank(mixed, kb), "temp-overlap");
     expect(i?.title).toBe(
       "White Cloud Mountain minnows need a different temperature from cardinal tetras",
     );
     expect(i?.detail).toContain("14 to 22 °C");
+    // They live here, so they move out. Before they are bought they stay in the shop.
     expect(i?.fix).toBe(
+      "Move White Cloud Mountain minnows to another tank, or ask a shop or a local club to take them. Never release them. Everything else is comfortable at 23 to 26 °C.",
+    );
+    const planned = rule(checkTank({ ...mixed, status: "planning" }, kb), "temp-overlap");
+    expect(planned?.fix).toBe(
       "Leave out White Cloud Mountain minnows. Everything else is comfortable at 23 to 26 °C.",
     );
   });
@@ -604,6 +610,21 @@ describe("the tank itself", () => {
     expect(has("wood-eaters", withScene(tank({ "bristlenose-pleco": 1 })))).toBe(false);
   });
 
+  it("judges an ornament by what it is made of, not by what it looks like", async () => {
+    const real = await loadKb();
+    const hardens = (asset: string): boolean => {
+      const { scene, ...rest } = tank({ "cardinal-tetra": 10 });
+      const item = { id: "o", kind: "decor", x: 0, z: 0, rotY: 0, scale: 1, seed: 1 } as const;
+      const items = [{ ...item, asset, y: 0, tiltX: 0, tiltZ: 0 }];
+      const design = { ...rest, scene: { ...scene, items } };
+      return rule(checkTank(design, real), "rock-soft-fish") !== undefined;
+    };
+    expect(hardens("texas-holey-rock")).toBe(true);
+    // Resin that is painted as marble leaves the water alone.
+    expect(hardens("broken-marble-column")).toBe(false);
+    expect(hardens("amphora-whole")).toBe(false);
+  });
+
   it("matches plants with what eats, digs up or outlasts them", () => {
     const plants = [
       { plantId: "java-fern", count: 2 },
@@ -826,6 +847,36 @@ describe("checkAddition", () => {
   });
 });
 
+describe("animals that live in the tank already", () => {
+  const running = (counts: Record<string, number>, size = {}) =>
+    tank(counts, { status: "running", tank: size });
+  const tiny = { lengthCm: 60, widthCm: 30, heightCm: 40 };
+  const fixes = (issues: readonly Issue[]): string =>
+    issues
+      .filter((i) => i.severity === "stop")
+      .map((i) => i.fix)
+      .join(" ");
+
+  it("are moved or given away, and never released or swapped in a shop", () => {
+    const lives = fixes(checkTank(running({ oscar: 1, "neon-tetra": 10 }, tiny), kb));
+    expect(lives).toContain("Move them to a larger tank");
+    expect(lives).toContain("Change some of the water today");
+    expect(lives).toContain("Never release them");
+    expect(lives).not.toMatch(/[Cc]hoose/);
+    const planned = fixes(
+      checkTank(tank({ oscar: 1, "neon-tetra": 10 }, { tank: tiny, status: "planning" }), kb),
+    );
+    expect(planned).toContain("Choose a larger tank or smaller species");
+    expect(planned).not.toMatch(/release|today/);
+  });
+
+  it("leave the advice about a newcomer as it is before anybody buys one", () => {
+    const [worst] = checkAddition(running({ "neon-tetra": 10 }, tiny), kb, stock({ oscar: 1 }));
+    expect(worst.severity).toBe("stop");
+    expect(worst.fix).not.toMatch(/release/);
+  });
+});
+
 describe("pairIssues", () => {
   const d = tank({});
 
@@ -869,8 +920,11 @@ describe("room and ground, with the real library", () => {
       expect(stocking(design, real).perSpecies[0].fits).toBe(severity !== "stop");
       return severity;
     };
-    // A 10 US gallon tank for neons, a 29 for mollies and rummy-noses, a 75 for one oscar.
-    expect(size(at(51, 25, 30, { "neon-tetra": 8 }))).toBe("stop");
+    // A 10 US gallon tank for neons, a 29 for mollies and rummy-noses, a 75 and a 55 for one oscar.
+    expect(size(at(51, 25, 30, { "neon-tetra": 8 }))).toBe("warn");
+    expect(size(at(51, 25, 30, { "zebra-danio": 8 }))).toBe("stop");
+    expect(size(at(122, 33, 53, { oscar: 1 }))).toBe("stop");
+    expect(size(at(76, 30, 30, { "common-goldfish": 1 }))).toBe("stop");
     expect(size(at(76, 30, 46, { molly: 4 }))).toBe("note");
     expect(size(at(76, 30, 46, { "rummy-nose-tetra": 10 }))).toBe("note");
     expect(size(at(122, 46, 53, { oscar: 1 }))).toBe("stop");
@@ -942,6 +996,34 @@ describe("room and ground, with the real library", () => {
     expect(rivals(120, { angelfish: 6 })).toBe("note");
     expect(rivals(120, { angelfish: 3 })).toBe("warn");
     expect(rivals(60, { angelfish: 4 })).toBe("warn");
+  });
+
+  it("gives one instruction about the males of a fish whose males fight", async () => {
+    const real = await loadKb();
+    const trio = checkTank(at(122, 46, 53, { "dwarf-gourami": 3 }), real);
+    const about = trio.filter(({ id }) => /^(one-male|conspecific|male-ratio):/.test(id));
+    expect(about.map((i) => i.id)).toEqual(["one-male:dwarf-gourami"]);
+    expect(about[0].fix).toMatch(/other 2 are female/);
+    // A fish that fights its own kind whatever the sex stays alone.
+    const bettas = checkTank(at(122, 46, 53, { betta: 2 }), real);
+    expect(rule(bettas, "one-male")).toBeUndefined();
+    expect(rule(bettas, "conspecific")).toMatchObject({ severity: "stop", fix: "Keep only one." });
+  });
+
+  it("notes that a racing shoal leaves too little for a slow feeder, and only then", async () => {
+    const real = await loadKb();
+    const outfed = (slow: string, quick: string) => {
+      const group = (id: string) => real.speciesById.get(id)?.minGroup ?? 1;
+      const animals = { [slow]: group(slow), [quick]: group(quick) };
+      return rule(checkTank(at(180, 60, 60, animals), real), "outfed");
+    };
+    expect(outfed("discus", "boesemans-rainbowfish")).toMatchObject({
+      severity: "note",
+      speciesIds: ["boesemans-rainbowfish", "discus"],
+    });
+    for (const calm of ["cardinal-tetra", "rummy-nose-tetra", "bronze-corydoras"])
+      expect(outfed("discus", calm), calm).toBeUndefined();
+    expect(outfed("angelfish", "boesemans-rainbowfish")).toBeUndefined();
   });
 
   it("gives each pair of cichlids ground of its own", async () => {

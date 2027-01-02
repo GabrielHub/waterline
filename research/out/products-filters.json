@@ -1,0 +1,3290 @@
+[
+  {
+    "id": "fluval-aquaclear-20",
+    "brand": "Fluval",
+    "model": "AquaClear 20",
+    "aliases": [
+      "AC20",
+      "AC 20",
+      "aqua clear 20",
+      "aquaclear20",
+      "Hagen AquaClear 20",
+      "fluval ac20"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-small",
+    "summary": "The smallest AquaClear hangs on the rim, with a foam block below separate bags of carbon and ceramic rings and a sponge on the intake. A lever slows the flow.",
+    "makerTankL": [
+      19,
+      76
+    ],
+    "ratedLph": 378,
+    "watts": 6,
+    "goodFor": "A first tank of 19 to 76 L. The foam rinses clean and goes back in, so running it costs little.",
+    "watchOut": "At full flow it pushes a betta about in a small tank, so start with the lever turned down. New boxes say AC20, which takes the older media, motors and impellers, but check the model before you buy a lid or basket.",
+    "priceUsd": [
+      40,
+      44
+    ],
+    "sources": [
+      {
+        "title": "Fluval AquaClear power filter manual (PDF)",
+        "url": "https://m.media-amazon.com/images/I/A1ZiDdmiA-L.pdf"
+      },
+      {
+        "title": "PetSmart: Fluval AC20 power filter",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filter-media/fluval-aquaclear-ac20-power-filter---aquarium-filter-for-fish-tanks-5---20-gallons-87714.html"
+      },
+      {
+        "title": "That Pet Place: Fluval AC20 power filter",
+        "url": "https://www.thatpetplace.com/fluval-ac20-filter"
+      },
+      {
+        "title": "Fluval: AC20 to AC70 manual (PDF)",
+        "url": "https://fluvalaquatics.com/us/wp-content/uploads/2024/07/AC20_30_50_70_-Manual_English.pdf"
+      },
+      {
+        "title": "Fluval: AquaClear FAQ",
+        "url": "https://fluvalaquatics.com/us/faqs/aquaclear"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-aquaclear-30",
+    "brand": "Fluval",
+    "model": "AquaClear 30",
+    "aliases": [
+      "AC30",
+      "AC 30",
+      "aqua clear 30",
+      "aquaclear30",
+      "Hagen AquaClear 30",
+      "fluval ac30"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A hang-on box with a foam block, carbon and ceramic rings in one basket, and a lever that slows the flow.",
+    "makerTankL": [
+      38,
+      114
+    ],
+    "ratedLph": 568,
+    "watts": 6,
+    "sizeCm": [
+      21.2,
+      11.8,
+      17.7
+    ],
+    "goodFor": "Tanks of about 60 to 110 L, or a 38 L tank with messy fish where you keep the flow low.",
+    "watchOut": "Fill the box with tank water before you switch it on, and do so again after a power cut if it runs dry. Throwing out the foam with the carbon takes the bacteria with it, so keep the foam.",
+    "priceUsd": [
+      47,
+      55
+    ],
+    "sources": [
+      {
+        "title": "Fluval AquaClear power filter manual (PDF)",
+        "url": "https://m.media-amazon.com/images/I/A1ZiDdmiA-L.pdf"
+      },
+      {
+        "title": "PetSmart: Fluval AquaClear power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-aquaclear-power-filter-for-fish-tank-filtration-82999.html"
+      },
+      {
+        "title": "That Pet Place: Fluval AC30 power filter",
+        "url": "https://www.thatpetplace.com/fluval-ac30-filter"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-aquaclear-50",
+    "brand": "Fluval",
+    "model": "AquaClear 50",
+    "aliases": [
+      "AC50",
+      "AC 50",
+      "aqua clear 50",
+      "aquaclear50",
+      "Hagen AquaClear 50",
+      "fluval ac50"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A mid-size hang-on box with room for a large foam block and two bags of media, and a lever that slows the flow.",
+    "makerTankL": [
+      76,
+      190
+    ],
+    "ratedLph": 757,
+    "watts": 6,
+    "sizeCm": [
+      23.9,
+      11.8,
+      20.6
+    ],
+    "goodFor": "A 75 to 150 L community tank. The basket is open, so you can swap the carbon for more foam or ceramic rings.",
+    "watchOut": "Leave at least 7 cm between the tank and the wall. Carbon is optional: it takes out smells, tints and some medicines, and it needs changing each month if you use it.",
+    "priceUsd": [
+      62,
+      69
+    ],
+    "sources": [
+      {
+        "title": "Fluval AquaClear power filter manual (PDF)",
+        "url": "https://m.media-amazon.com/images/I/A1ZiDdmiA-L.pdf"
+      },
+      {
+        "title": "PetSmart: Fluval AquaClear power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-aquaclear-power-filter-for-fish-tank-filtration-82999.html"
+      },
+      {
+        "title": "That Pet Place: Fluval AC50 power filter",
+        "url": "https://www.thatpetplace.com/fluval-ac50-filter"
+      },
+      {
+        "title": "Fluval: AquaClear FAQ",
+        "url": "https://fluvalaquatics.com/us/faqs/aquaclear"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-aquaclear-70",
+    "brand": "Fluval",
+    "model": "AquaClear 70",
+    "aliases": [
+      "AC70",
+      "AC 70",
+      "aqua clear 70",
+      "aquaclear70",
+      "Hagen AquaClear 70",
+      "fluval ac70"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "A large hang-on box for tanks of 150 L and up, with a big foam block, carbon and ceramic rings.",
+    "makerTankL": [
+      152,
+      265
+    ],
+    "ratedLph": 1135,
+    "watts": 6,
+    "sizeCm": [
+      27.9,
+      16.4,
+      23.3
+    ],
+    "goodFor": "A 150 to 250 L tank, or a smaller tank with goldfish or cichlids that make a lot of waste.",
+    "watchOut": "The lever slows it to about 380 L per hour, which is still brisk in a tank under 100 L. It needs about 17 cm behind the tank.",
+    "priceUsd": [
+      73,
+      80
+    ],
+    "sources": [
+      {
+        "title": "Fluval AquaClear power filter manual (PDF)",
+        "url": "https://m.media-amazon.com/images/I/A1ZiDdmiA-L.pdf"
+      },
+      {
+        "title": "PetSmart: Fluval AquaClear power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-aquaclear-power-filter-for-fish-tank-filtration-82999.html"
+      },
+      {
+        "title": "That Pet Place: Fluval AC70 power filter",
+        "url": "https://www.thatpetplace.com/fluval-ac70-filter"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-aquaclear-110",
+    "brand": "Fluval",
+    "model": "AquaClear 110",
+    "aliases": [
+      "AC110",
+      "AC 110",
+      "aqua clear 110",
+      "aquaclear110",
+      "Hagen AquaClear 110",
+      "fluval ac110"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "The largest AquaClear, a wide hang-on box that moves close to 1900 L per hour and holds more media than some small canisters.",
+    "makerTankL": [
+      227,
+      416
+    ],
+    "ratedLph": 1890,
+    "watts": 14,
+    "sizeCm": [
+      35,
+      18,
+      24.3
+    ],
+    "goodFor": "Tanks of 230 L and up, or messy fish, where you want strong filtering without hoses under the tank.",
+    "watchOut": "It is heavy once full and about 35 cm wide, so the lid must have a cut-out that large. Small or slow fish need the outflow broken up by plants or rock.",
+    "priceUsd": [
+      115,
+      115
+    ],
+    "sources": [
+      {
+        "title": "Fluval AquaClear power filter manual (PDF)",
+        "url": "https://m.media-amazon.com/images/I/A1ZiDdmiA-L.pdf"
+      },
+      {
+        "title": "PetSmart: Fluval AquaClear power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-aquaclear-power-filter-for-fish-tank-filtration-82999.html"
+      },
+      {
+        "title": "That Pet Place: Fluval AC110 power filter",
+        "url": "https://www.thatpetplace.com/fluval-ac110-filter"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "seachem-tidal-35",
+    "brand": "Seachem",
+    "model": "Tidal 35",
+    "aliases": [
+      "tidal35",
+      "seachem tidle 35",
+      "tidal 35 filter",
+      "tidal 35 hob",
+      "Sicce Tidal 35"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A small hang-on filter with its pump in the water, so it starts by itself, and a slot at the surface that skims off film.",
+    "makerTankL": [
+      1,
+      130
+    ],
+    "ratedLph": 492,
+    "watts": 6,
+    "sizeCm": [
+      15.5,
+      13,
+      18
+    ],
+    "goodFor": "Tanks of about 40 to 110 L where you want a refillable basket instead of cartridges.",
+    "watchOut": "The surface slot and the lower intake can draw in fry, shrimp and small snails, and this size has no dial to switch between them, so use a sponge filter for breeding. Leave 7 cm behind the tank.",
+    "priceUsd": [
+      50,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Seachem: compare Tidal filters",
+        "url": "https://seachem.com/tidal-compare.php"
+      },
+      {
+        "title": "That Pet Place: Seachem Tidal 35",
+        "url": "https://www.thatpetplace.com/seachem-tidal-35"
+      },
+      {
+        "title": "Seachem: Tidal filters",
+        "url": "https://www.seachem.com/tidal-filters.php"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-tidal-55",
+    "brand": "Seachem",
+    "model": "Tidal 55",
+    "aliases": [
+      "tidal55",
+      "seachem tidle 55",
+      "tidal 55 filter",
+      "tidal 55 hob",
+      "Sicce Tidal 55"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A hang-on filter that primes itself, skims the surface, and holds loose media in one lift-out basket.",
+    "makerTankL": [
+      1,
+      200
+    ],
+    "ratedLph": 946,
+    "watts": 6,
+    "sizeCm": [
+      20.5,
+      15.5,
+      21.4
+    ],
+    "goodFor": "Tanks of 75 to 200 L. The dial lets you slow it for calm fish, and a tab pops up when the media is clogged.",
+    "watchOut": "The surface skimmer can draw in fry, shrimp, small snails and floating plants, and a sponge on the lower intake does not cover it. Leave 7.5 cm behind the tank.",
+    "priceUsd": [
+      60,
+      61
+    ],
+    "sources": [
+      {
+        "title": "Seachem: compare Tidal filters",
+        "url": "https://seachem.com/tidal-compare.php"
+      },
+      {
+        "title": "Seachem: Tidal 55",
+        "url": "https://seachem.com/tidal-55.php"
+      },
+      {
+        "title": "Saltwater Aquarium: Tidal 55",
+        "url": "https://www.saltwateraquarium.com/tidal-55-hob-power-filter-up-to-55-gal-seachem/"
+      },
+      {
+        "title": "That Pet Place: Seachem Tidal 55",
+        "url": "https://www.thatpetplace.com/seachem-tidal-55-power-filter-55-gal"
+      },
+      {
+        "title": "Aquarium Co-Op: Tidal filter optimizer",
+        "url": "https://www.aquariumcoop.com/products/easy-seachem-tidal-filter-optimizer"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-tidal-75",
+    "brand": "Seachem",
+    "model": "Tidal 75",
+    "aliases": [
+      "tidal75",
+      "seachem tidle 75",
+      "tidal 75 filter",
+      "tidal 75 hob",
+      "Sicce Tidal 75"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "A large self-priming hang-on filter with a surface skimmer, a flow dial and one deep media basket.",
+    "makerTankL": [
+      1,
+      300
+    ],
+    "ratedLph": 1325,
+    "watts": 8,
+    "sizeCm": [
+      23.4,
+      17.8,
+      24.2
+    ],
+    "goodFor": "Tanks of 150 to 300 L, and planted tanks that grow a film on the surface.",
+    "watchOut": "The surface skimmer can draw in fry, shrimp, small snails and floating plants, and a sponge on the lower intake does not cover it. Leave 8.5 cm behind the tank.",
+    "priceUsd": [
+      76,
+      77
+    ],
+    "sources": [
+      {
+        "title": "Seachem: compare Tidal filters",
+        "url": "https://seachem.com/tidal-compare.php"
+      },
+      {
+        "title": "That Pet Place: Seachem Tidal 75",
+        "url": "https://www.thatpetplace.com/seachem-tidal-75-power-filter-75-gal"
+      },
+      {
+        "title": "Aquarium Co-Op: Tidal filter optimizer",
+        "url": "https://www.aquariumcoop.com/products/easy-seachem-tidal-filter-optimizer"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "seachem-tidal-110",
+    "brand": "Seachem",
+    "model": "Tidal 110",
+    "aliases": [
+      "tidal110",
+      "seachem tidle 110",
+      "tidal 110 filter",
+      "tidal 110 hob",
+      "Sicce Tidal 110"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "The largest Tidal, a self-priming hang-on filter for big tanks with a surface skimmer and a flow dial.",
+    "makerTankL": [
+      1,
+      400
+    ],
+    "ratedLph": 1703,
+    "watts": 12,
+    "sizeCm": [
+      29.5,
+      19.2,
+      24.2
+    ],
+    "goodFor": "Tanks of 250 to 400 L when you do not want hoses and a canister in the cabinet.",
+    "watchOut": "The surface skimmer can draw in fry, shrimp, small snails and floating plants, and a sponge on the lower intake does not cover it. Leave 9.5 cm behind the tank, and check that the lid has a cut-out about 30 cm wide.",
+    "priceUsd": [
+      92,
+      92
+    ],
+    "sources": [
+      {
+        "title": "Seachem: compare Tidal filters",
+        "url": "https://seachem.com/tidal-compare.php"
+      },
+      {
+        "title": "Seachem: Tidal 110",
+        "url": "https://seachem.com/tidal-110.php"
+      },
+      {
+        "title": "BRS Fresh: Seachem Tidal 110",
+        "url": "https://fresh.bulkreefsupply.com/tidal-75-hob-power-filter-seachem-1.html"
+      },
+      {
+        "title": "Aquarium Co-Op: Tidal filter optimizer",
+        "url": "https://www.aquariumcoop.com/products/easy-seachem-tidal-filter-optimizer"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aqueon-quietflow-pro-10",
+    "brand": "Aqueon",
+    "model": "QuietFlow PRO 10",
+    "aliases": [
+      "quietflow 10",
+      "quiet flow 10",
+      "aqueon 10 filter",
+      "QuietFlow LED PRO 10",
+      "aqueon pro quietflow 10"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-small",
+    "summary": "A small hang-on filter that takes one drop-in cartridge and starts again by itself after a power cut.",
+    "makerTankL": [
+      1,
+      38
+    ],
+    "ratedLph": 379,
+    "sizeCm": [
+      16,
+      9.7,
+      16.3
+    ],
+    "goodFor": "A tank of about 38 L for someone who wants the least fuss: no filling, no loose media.",
+    "watchOut": "The flow cannot be turned down, which is strong for a betta, and the intake needs a sponge if you keep fry or shrimp. Aqueon rates it for up to 76 L, but 38 L is a safer limit.",
+    "priceUsd": [
+      25,
+      25
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: QuietFlow PRO power filter",
+        "url": "https://www.aqueon.com/products/filters-media/quietflow-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Aqueon QuietFlow PRO power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/aqueon-quietflow-pro-aquarium-power-filter-for-fish-tank-filtration-92142.html"
+      },
+      {
+        "title": "That Pet Place: Aqueon PRO QuietFlow 10",
+        "url": "https://www.thatpetplace.com/aqueon-pro-quietflow-10-power-filter"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aqueon-quietflow-pro-20",
+    "brand": "Aqueon",
+    "model": "QuietFlow PRO 20",
+    "aliases": [
+      "quietflow 20",
+      "quiet flow 20",
+      "aqueon 20 filter",
+      "QuietFlow LED PRO 20",
+      "aqueon pro quietflow 20"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-small",
+    "summary": "A hang-on filter for small tanks with a drop-in cartridge and a pump that primes itself.",
+    "makerTankL": [
+      1,
+      76
+    ],
+    "ratedLph": 473,
+    "sizeCm": [
+      20.1,
+      11.2,
+      18.8
+    ],
+    "goodFor": "A 75 L tank with a light number of fish.",
+    "watchOut": "Keep the plastic holder and grid when you change the cartridge, and do not clean them on the same day, because they hold the bacteria. Fit a sponge over the intake if you keep fry, shrimp or small snails.",
+    "priceUsd": [
+      35,
+      35
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: QuietFlow PRO power filter",
+        "url": "https://www.aqueon.com/products/filters-media/quietflow-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Aqueon QuietFlow PRO power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/aqueon-quietflow-pro-aquarium-power-filter-for-fish-tank-filtration-92142.html"
+      },
+      {
+        "title": "That Pet Place: Aqueon PRO QuietFlow 20",
+        "url": "https://www.thatpetplace.com/aqueon-pro-quietflow-20-power-filter"
+      },
+      {
+        "title": "PetSmart: Aqueon QuietFlow PRO 20",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/aqueon-quietflow-pro-aquarium-power-filter-5369268.html"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aqueon-quietflow-pro-30",
+    "brand": "Aqueon",
+    "model": "QuietFlow PRO 30",
+    "aliases": [
+      "quietflow 30",
+      "quiet flow 30",
+      "aqueon 30 filter",
+      "QuietFlow LED PRO 30",
+      "aqueon pro quietflow 30"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A hang-on filter for tanks up to about 110 L, with a drop-in cartridge and a self-priming pump.",
+    "makerTankL": [
+      1,
+      114
+    ],
+    "ratedLph": 757,
+    "goodFor": "A 75 L tank that holds a few more fish, or a tank of 110 L.",
+    "watchOut": "The flow cannot be turned down, and the intake needs a sponge if you keep fry or shrimp. The flow and price here come from the older LED PRO 30, so check the box.",
+    "priceUsd": [
+      33,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: QuietFlow PRO power filter",
+        "url": "https://www.aqueon.com/products/filters-media/quietflow-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Aqueon QuietFlow PRO power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/aqueon-quietflow-pro-aquarium-power-filter-for-fish-tank-filtration-92142.html"
+      },
+      {
+        "title": "Walmart: Aqueon QuietFlow LED PRO 30",
+        "url": "https://www.walmart.com/ip/25549897"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "aqueon-quietflow-pro-50",
+    "brand": "Aqueon",
+    "model": "QuietFlow PRO 50",
+    "aliases": [
+      "quietflow 50",
+      "quiet flow 50",
+      "aqueon 50 filter",
+      "QuietFlow LED PRO 50",
+      "aqueon pro quietflow 50"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A hang-on filter for mid-size tanks with a drop-in cartridge and a pump that restarts after a power cut.",
+    "makerTankL": [
+      1,
+      189
+    ],
+    "ratedLph": 946,
+    "sizeCm": [
+      20.1,
+      10.4,
+      21.3
+    ],
+    "goodFor": "Tanks of 110 to 190 L where nobody wants to pack their own media.",
+    "watchOut": "Fit a sponge over the intake if you keep fry, shrimp or small snails; the flow cannot be turned down. Replacement cartridges add up over a year, and the plastic holder behind them has to stay in for its bacteria.",
+    "priceUsd": [
+      50,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: QuietFlow PRO power filter",
+        "url": "https://www.aqueon.com/products/filters-media/quietflow-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Aqueon QuietFlow PRO power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/aqueon-quietflow-pro-aquarium-power-filter-for-fish-tank-filtration-92142.html"
+      },
+      {
+        "title": "That Pet Place: Aqueon PRO QuietFlow 50",
+        "url": "https://www.thatpetplace.com/aqueon-pro-quietflow-50-power-filter"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aqueon-quietflow-pro-75",
+    "brand": "Aqueon",
+    "model": "QuietFlow PRO 75",
+    "aliases": [
+      "quietflow 75",
+      "quiet flow 75",
+      "aqueon 75 filter",
+      "QuietFlow LED PRO 75",
+      "aqueon pro quietflow 75"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "The largest QuietFlow, a deep hang-on filter that takes cartridges and primes itself.",
+    "makerTankL": [
+      1,
+      341
+    ],
+    "ratedLph": 1136,
+    "sizeCm": [
+      21.3,
+      16.8,
+      32.8
+    ],
+    "goodFor": "Tanks of 190 to 280 L. For messy fish, run two.",
+    "watchOut": "Fit a sponge over the intake if you keep fry, shrimp or small snails. Aqueon rates it to 341 L, which is hopeful at this flow, and some shops quote a higher figure.",
+    "priceUsd": [
+      75,
+      75
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: QuietFlow PRO power filter",
+        "url": "https://www.aqueon.com/products/filters-media/quietflow-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Aqueon QuietFlow PRO power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/aqueon-quietflow-pro-aquarium-power-filter-for-fish-tank-filtration-92142.html"
+      },
+      {
+        "title": "That Pet Place: Aqueon PRO QuietFlow 75",
+        "url": "https://www.thatpetplace.com/aqueon-pro-quietflow-75-power-filter"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "marineland-penguin-pro-125",
+    "brand": "Marineland",
+    "model": "Penguin PRO 125",
+    "aliases": [
+      "penguin 125",
+      "marineland 125",
+      "penguin pro125",
+      "marineland penguin 125 filter"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-small",
+    "summary": "A quiet hang-on filter with a drop-in cartridge, a flow control and Marineland's BIO-Wheel stage for bacteria.",
+    "makerTankL": [
+      1,
+      76
+    ],
+    "ratedLph": 473,
+    "goodFor": "A tank of 38 to 76 L, with the flow turned down for the smaller end.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. It takes Rite-Size B cartridges, and parts for the older Penguin models may not fit.",
+    "priceUsd": [
+      34,
+      35
+    ],
+    "sources": [
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Marineland Penguin PRO 125",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/marineland-penguin-pro-125-aquarium-power-filter-for-fish-tank-filtration-61210.html"
+      },
+      {
+        "title": "Marineland: Penguin PRO manual (PDF)",
+        "url": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/marineland/files/product-files/aquarium-products/penguin/penguin-pro-125-175-275-375-user-manual.pdf?hash=D2E4D0DF7B46BBAD37043363D0D4E916&rev=45611263c6e547cea2cd72d39a6d856d"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "marineland-penguin-pro-175",
+    "brand": "Marineland",
+    "model": "Penguin PRO 175",
+    "aliases": [
+      "penguin 175",
+      "marineland 175",
+      "penguin pro175",
+      "marineland penguin 175 filter"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A hang-on filter for tanks up to about 110 L, with a cartridge, a flow control and a BIO-Wheel stage for bacteria.",
+    "makerTankL": [
+      1,
+      114
+    ],
+    "ratedLph": 662,
+    "goodFor": "A 75 to 110 L community tank.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. It uses the same Rite-Size B cartridge as the 125: a new one each month keeps the carbon fresh, but a healthy tank can wait until it no longer rinses clean.",
+    "priceUsd": [
+      43,
+      45
+    ],
+    "sources": [
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Marineland Penguin PRO 175",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/marineland-penguin-pro-175-aquarium-power-filter-for-fish-tank-filtration-61209.html"
+      },
+      {
+        "title": "Marineland: Penguin PRO manual (PDF)",
+        "url": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/marineland/files/product-files/aquarium-products/penguin/penguin-pro-125-175-275-375-user-manual.pdf?hash=D2E4D0DF7B46BBAD37043363D0D4E916&rev=45611263c6e547cea2cd72d39a6d856d"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "marineland-penguin-pro-275",
+    "brand": "Marineland",
+    "model": "Penguin PRO 275",
+    "aliases": [
+      "penguin 275",
+      "marineland 275",
+      "penguin pro275",
+      "marineland penguin 275 filter"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A hang-on filter for mid-size tanks with a cartridge, a flow control and a BIO-Wheel stage for bacteria.",
+    "makerTankL": [
+      1,
+      189
+    ],
+    "ratedLph": 1041,
+    "goodFor": "Tanks of 110 to 190 L.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. It takes Rite-Size C cartridges, and the flow turns down to about 100 L per hour.",
+    "priceUsd": [
+      51,
+      55
+    ],
+    "sources": [
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Marineland Penguin PRO 275",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/marineland-penguin-pro-275-aquarium-power-filter-for-fish-tank-filtration-58632.html"
+      },
+      {
+        "title": "Marineland: Penguin PRO manual (PDF)",
+        "url": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/marineland/files/product-files/aquarium-products/penguin/penguin-pro-125-175-275-375-user-manual.pdf?hash=D2E4D0DF7B46BBAD37043363D0D4E916&rev=45611263c6e547cea2cd72d39a6d856d"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "marineland-penguin-pro-375",
+    "brand": "Marineland",
+    "model": "Penguin PRO 375",
+    "aliases": [
+      "penguin 375",
+      "marineland 375",
+      "penguin pro375",
+      "marineland penguin 375 filter"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "A wide hang-on filter with Rite-Size C cartridges, a flow control and a BIO-Wheel stage for bacteria.",
+    "makerTankL": [
+      1,
+      284
+    ],
+    "ratedLph": 1420,
+    "sizeCm": [
+      39.7,
+      18.7,
+      27.6
+    ],
+    "goodFor": "Tanks of 190 to 280 L, turned down a little if the fish are small.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. It needs a cut-out about 40 cm wide in the lid.",
+    "priceUsd": [
+      65,
+      70
+    ],
+    "sources": [
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "PetSmart: Marineland Penguin PRO 375",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/marineland-penguin-pro-375-aquarium-power-filter-for-fish-tank-filtration-61211.html"
+      },
+      {
+        "title": "That Pet Place: Marineland Penguin PRO 375",
+        "url": "https://www.thatpetplace.com/marineland-penguin-pro-375-power-filter"
+      },
+      {
+        "title": "Marineland: Penguin PRO manual (PDF)",
+        "url": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/marineland/files/product-files/aquarium-products/penguin/penguin-pro-125-175-275-375-user-manual.pdf?hash=D2E4D0DF7B46BBAD37043363D0D4E916&rev=45611263c6e547cea2cd72d39a6d856d"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "marineland-penguin-100-bio-wheel",
+    "brand": "Marineland",
+    "model": "Penguin 100 BIO-Wheel",
+    "aliases": [
+      "penguin 100",
+      "penguin 100b",
+      "bio wheel 100",
+      "biowheel 100",
+      "marineland bio-wheel 100"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-small",
+    "summary": "An older hang-on filter with a pleated wheel that turns in the outflow and carries bacteria. Marineland now lists the Penguin PRO instead.",
+    "makerTankL": [
+      1,
+      76
+    ],
+    "ratedLph": 379,
+    "goodFor": "People who own one and want to keep it running in a tank of about 38 L.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. If the wheel stops, clean its pins and bearings before you replace anything.",
+    "priceUsd": [
+      26,
+      26
+    ],
+    "sources": [
+      {
+        "title": "That Pet Place: Marineland Penguin 100",
+        "url": "https://www.thatpetplace.com/penguin-100-bio-wheel-power-filter-20-gal"
+      },
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "marineland-penguin-150-bio-wheel",
+    "brand": "Marineland",
+    "model": "Penguin 150 BIO-Wheel",
+    "aliases": [
+      "penguin 150",
+      "penguin 150b",
+      "bio wheel 150",
+      "biowheel 150",
+      "marineland bio-wheel 150"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "An older hang-on filter with a turning wheel for bacteria and a drop-in cartridge. Marineland now lists the Penguin PRO 175 near this size.",
+    "makerTankL": [
+      1,
+      114
+    ],
+    "ratedLph": 568,
+    "goodFor": "A tank of 75 to 110 L. The wheel stays in when you change the cartridge, which protects the bacteria.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. It takes Rite-Size B cartridges.",
+    "priceUsd": [
+      33,
+      33
+    ],
+    "sources": [
+      {
+        "title": "That Pet Place: Marineland Penguin 150",
+        "url": "https://www.thatpetplace.com/penguin-150-bio-wheel-power-filter-30-gal"
+      },
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "marineland-penguin-200-bio-wheel",
+    "brand": "Marineland",
+    "model": "Penguin 200 BIO-Wheel",
+    "aliases": [
+      "penguin 200",
+      "penguin 200b",
+      "bio wheel 200",
+      "biowheel 200",
+      "marineland bio-wheel 200"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "An older mid-size hang-on filter with one turning wheel and one drop-in cartridge. Marineland now lists the Penguin PRO 275 near this size.",
+    "makerTankL": [
+      1,
+      189
+    ],
+    "ratedLph": 757,
+    "goodFor": "People who own one, or find new stock, for a tank of 110 to 150 L.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. Owners report noise and wheels that stick, so check that the wheel turns each week.",
+    "priceUsd": [
+      37,
+      60
+    ],
+    "sources": [
+      {
+        "title": "Pet BLVD: Marineland Penguin 200",
+        "url": "https://www.petblvd.com/shop/fish-supplies/penguin-power-filter-200-gph/"
+      },
+      {
+        "title": "ShopSavvy: Penguin 200 prices and reviews",
+        "url": "https://shopsavvy.com/products/marineland-penguin-200-power-filter"
+      },
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "marineland-penguin-350-bio-wheel",
+    "brand": "Marineland",
+    "model": "Penguin 350 BIO-Wheel",
+    "aliases": [
+      "penguin 350",
+      "penguin 350b",
+      "bio wheel 350",
+      "biowheel 350",
+      "marineland bio-wheel 350"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "An older wide hang-on filter with two turning wheels and two cartridges. Marineland now lists the Penguin PRO 375 near this size.",
+    "makerTankL": [
+      1,
+      284
+    ],
+    "ratedLph": 1325,
+    "goodFor": "A tank of 190 to 280 L. The two wheels hold bacteria that a cartridge change does not touch.",
+    "watchOut": "With fry, shrimp or small snails, fit a sponge over the intake and keep the mid-level intake closed. It takes two Rite-Size C cartridges, and the wheels splash loudly when the water level drops.",
+    "priceUsd": [
+      53,
+      53
+    ],
+    "sources": [
+      {
+        "title": "That Pet Place: Marineland Penguin 350",
+        "url": "https://www.thatpetplace.com/penguin-350-bio-wheel-power-filter-75-gal"
+      },
+      {
+        "title": "Marineland: Penguin PRO power filter",
+        "url": "https://www.marineland.com/products/filtration-and-water-circulation/penguin-pro-power-filter"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "tetra-whisper-iq-10",
+    "brand": "Tetra",
+    "model": "Whisper IQ 10",
+    "aliases": [
+      "whisper 10",
+      "tetra whisper 10",
+      "whisper iq10",
+      "tetra iq 10",
+      "wisper 10"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-small",
+    "summary": "A small hang-on filter with its motor under water, so it starts without being filled and runs quietly.",
+    "makerTankL": [
+      1,
+      38
+    ],
+    "ratedLph": 397,
+    "goodFor": "A tank of about 38 L in a bedroom or study. The flow turns down for a betta.",
+    "watchOut": "Tetra asks for a new medium Bio-Bag each month; keep the plastic Bio-Grid in place when you change it, because it holds the bacteria. Cover the intake with a sponge if you keep fry or shrimp.",
+    "priceUsd": [
+      20,
+      21
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper IQ power filters",
+        "url": "https://www.tetra-fish.com/products/filtration/whisper-iq-power-filters"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper IQ power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-iq-power-aquarium-filter-for-fish-tank-filtration-51170.html"
+      },
+      {
+        "title": "That Pet Place: Tetra Whisper IQ 10",
+        "url": "https://www.thatpetplace.com/tetra-whisper-filter-iq-10"
+      },
+      {
+        "title": "Tetra: Whisper IQ manual (PDF)",
+        "url": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/filters/whisper-iq-power-filters.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-whisper-iq-20",
+    "brand": "Tetra",
+    "model": "Whisper IQ 20",
+    "aliases": [
+      "whisper 20",
+      "tetra whisper 20",
+      "whisper iq20",
+      "tetra iq 20",
+      "wisper 20"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-small",
+    "summary": "A quiet hang-on filter for tanks up to 76 L, with a flow control and a drop-in bag.",
+    "makerTankL": [
+      1,
+      76
+    ],
+    "ratedLph": 492,
+    "goodFor": "A 75 L tank with a few small fish.",
+    "watchOut": "Fit a sponge over the intake if you keep fry, shrimp or small snails. At a full 76 L it is a light filter, so for goldfish or a busy tank buy the 30 or 45 instead.",
+    "priceUsd": [
+      23,
+      27
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper IQ power filters",
+        "url": "https://www.tetra-fish.com/products/filtration/whisper-iq-power-filters"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper IQ power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-iq-power-aquarium-filter-for-fish-tank-filtration-51170.html"
+      },
+      {
+        "title": "That Pet Place: Tetra Whisper IQ 20",
+        "url": "https://www.thatpetplace.com/tetra-whisper-filter-iq-20"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-whisper-iq-30",
+    "brand": "Tetra",
+    "model": "Whisper IQ 30",
+    "aliases": [
+      "whisper 30",
+      "tetra whisper 30",
+      "whisper iq30",
+      "tetra iq 30",
+      "wisper 30"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A quiet self-priming hang-on filter with a flow control and a large drop-in bag.",
+    "makerTankL": [
+      1,
+      114
+    ],
+    "ratedLph": 662,
+    "goodFor": "A 75 L tank with a normal number of fish, or a lightly kept tank of 110 L.",
+    "watchOut": "Keep the plastic grid in place when you change the bag, because it holds the bacteria, and rinse it gently in old tank water only if it clogs. Fit a sponge over the intake if you keep fry, shrimp or small snails.",
+    "priceUsd": [
+      32,
+      32
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper IQ power filters",
+        "url": "https://www.tetra-fish.com/products/filtration/whisper-iq-power-filters"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper IQ power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-iq-power-aquarium-filter-for-fish-tank-filtration-51170.html"
+      },
+      {
+        "title": "That Pet Place: Tetra Whisper IQ 30",
+        "url": "https://www.thatpetplace.com/tetra-whisper-filter-iq-30"
+      },
+      {
+        "title": "Tetra: Whisper IQ manual (PDF)",
+        "url": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/filters/whisper-iq-power-filters.pdf"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-whisper-iq-45",
+    "brand": "Tetra",
+    "model": "Whisper IQ 45",
+    "aliases": [
+      "whisper 45",
+      "tetra whisper 45",
+      "whisper iq45",
+      "tetra iq 45",
+      "wisper 45"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-medium",
+    "summary": "A quiet hang-on filter for mid-size tanks, with a flow control and room for the large Bio-Bag.",
+    "makerTankL": [
+      1,
+      170
+    ],
+    "ratedLph": 814,
+    "goodFor": "Tanks of 110 to 150 L.",
+    "watchOut": "Fit a sponge over the intake if you keep fry, shrimp or small snails. Tetra rates it to 170 L, but the flow is modest for that, so above 150 L take the 60.",
+    "priceUsd": [
+      37,
+      38
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper IQ power filters",
+        "url": "https://www.tetra-fish.com/products/filtration/whisper-iq-power-filters"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper IQ power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-iq-power-aquarium-filter-for-fish-tank-filtration-51170.html"
+      },
+      {
+        "title": "That Pet Place: Tetra Whisper IQ 45",
+        "url": "https://www.thatpetplace.com/tetra-whisper-filter-iq-45"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-whisper-iq-60",
+    "brand": "Tetra",
+    "model": "Whisper IQ 60",
+    "aliases": [
+      "whisper 60",
+      "tetra whisper 60",
+      "whisper iq60",
+      "tetra iq 60",
+      "wisper 60"
+    ],
+    "kind": "filter",
+    "equipmentId": "hang-on-back-filter-large",
+    "summary": "The largest Whisper IQ, a wide hang-on filter that runs under water and primes itself.",
+    "makerTankL": [
+      1,
+      227
+    ],
+    "ratedLph": 1136,
+    "sizeCm": [
+      32.7,
+      16.2,
+      21.3
+    ],
+    "goodFor": "Tanks of 150 to 230 L where noise matters.",
+    "watchOut": "Keep the plastic Bio-Grids in place when you change the bags, because they hold the bacteria, and cover the intake with a sponge if you keep fry or shrimp. It is about 33 cm wide, so check the cut-out in your lid.",
+    "priceUsd": [
+      51,
+      59
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper IQ power filters",
+        "url": "https://www.tetra-fish.com/products/filtration/whisper-iq-power-filters"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper IQ power filters",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-iq-power-aquarium-filter-for-fish-tank-filtration-51170.html"
+      },
+      {
+        "title": "That Pet Place: Tetra Whisper IQ 60",
+        "url": "https://www.thatpetplace.com/tetra-whisper-filter-iq-60"
+      },
+      {
+        "title": "Tetra: Whisper IQ manual (PDF)",
+        "url": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/filters/whisper-iq-power-filters.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-whisper-10i",
+    "brand": "Tetra",
+    "model": "Whisper 10i internal",
+    "aliases": [
+      "whisper 10i",
+      "tetra 10i",
+      "whisper internal 10",
+      "tetra in tank filter 10"
+    ],
+    "kind": "filter",
+    "equipmentId": "internal-filter-small",
+    "summary": "A small filter that hangs inside the tank with the motor under water and a drop-in Bio-Bag.",
+    "makerTankL": [
+      1,
+      38
+    ],
+    "ratedLph": 303,
+    "goodFor": "A tank of 19 to 38 L that stands tight against a wall.",
+    "watchOut": "Tetra warns that sand clogs it, so use it over gravel. It takes up room inside a tank that has little to spare.",
+    "priceUsd": [
+      16,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper internal power filter",
+        "url": "https://www.tetra-fish.com/products/filtration/whisper-internal-power-filter-i"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper 10i",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-10i-internal-power-aquarium-filter-for-fish-tanks-up-to-10-gallons-16967.html"
+      },
+      {
+        "title": "That Pet Place: Whisper 10i",
+        "url": "https://www.thatpetplace.com/whisper-10iin-tank-filter"
+      },
+      {
+        "title": "Tetra: Whisper internal filter manual (PDF)",
+        "url": "https://m.media-amazon.com/images/I/A1mamTjqHJL.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-whisper-20i",
+    "brand": "Tetra",
+    "model": "Whisper 20i internal",
+    "aliases": [
+      "whisper 20i",
+      "tetra 20i",
+      "whisper internal 20",
+      "tetra in tank filter 20"
+    ],
+    "kind": "filter",
+    "equipmentId": "internal-filter-medium",
+    "summary": "An internal filter for small tanks that hangs inside the glass and takes a drop-in Bio-Bag.",
+    "makerTankL": [
+      38,
+      114
+    ],
+    "ratedLph": 473,
+    "goodFor": "A 40 to 75 L tank with no space behind it for a hang-on filter.",
+    "watchOut": "Unplug it before you lift it out, and go slowly, because the dirt falls off the bag. Tetra warns that sand clogs it, and at this flow it suits the lower half of its range.",
+    "priceUsd": [
+      26,
+      27
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper internal power filter",
+        "url": "https://www.tetra-fish.com/products/filtration/whisper-internal-power-filter-i"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper 20i",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/tetra-whisper-20i-internal-power-aquarium-filter-for-fish-tanks-up-to-20-gallons-16968.html"
+      },
+      {
+        "title": "That Pet Place: Whisper 20i",
+        "url": "https://www.thatpetplace.com/whisper-20iin-tank-filter-20-gal"
+      },
+      {
+        "title": "Tetra: Whisper internal filter manual (PDF)",
+        "url": "https://m.media-amazon.com/images/I/A1mamTjqHJL.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-107",
+    "brand": "Fluval",
+    "model": "107 canister filter",
+    "aliases": [
+      "fluval 107",
+      "fluval107",
+      "107 external filter",
+      "fluval 107 canister"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-small",
+    "summary": "The smallest of Fluval's 07 canisters: a sealed pot under the tank with foam and baskets of media, joined to it by two hoses.",
+    "makerTankL": [
+      40,
+      130
+    ],
+    "ratedLph": 550,
+    "watts": 10,
+    "sizeCm": [
+      19,
+      18,
+      35
+    ],
+    "goodFor": "A 40 to 110 L planted tank where you want nothing but two pipes in view.",
+    "watchOut": "Clean the seal and grease it with silicone only: petroleum jelly damages it, and a dry or worn seal leaks. Through the filter Fluval gives about 360 L per hour, not 550.",
+    "priceUsd": [
+      153,
+      153
+    ],
+    "sources": [
+      {
+        "title": "Saltwater Aquarium: Fluval 107, with the maker's table for the 07 range",
+        "url": "https://www.saltwateraquarium.com/fluval-107-external-filter/"
+      },
+      {
+        "title": "BRS Fresh: Fluval 107",
+        "url": "https://fresh.bulkreefsupply.com/fluval-107-canister-filter-fluval.html"
+      },
+      {
+        "title": "That Pet Place: Fluval 107",
+        "url": "https://www.thatpetplace.com/fluval-107-external-filter-10-30gal"
+      },
+      {
+        "title": "Fluval: 07 series FAQ",
+        "url": "https://fluvalaquatics.com/us/faqs/07-series"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-207",
+    "brand": "Fluval",
+    "model": "207 canister filter",
+    "aliases": [
+      "fluval 207",
+      "fluval207",
+      "207 external filter",
+      "fluval 207 canister"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-medium",
+    "summary": "A mid-size canister with stacked baskets, a hand primer and a valve that lifts off with both hoses still attached.",
+    "makerTankL": [
+      60,
+      220
+    ],
+    "ratedLph": 780,
+    "watts": 10,
+    "sizeCm": [
+      19,
+      18,
+      42
+    ],
+    "goodFor": "Tanks of 75 to 170 L. It costs about the same as the 107 and holds more.",
+    "watchOut": "With media inside, Fluval measures about 460 L per hour, not 780. Measure the cabinet: it stands 42 cm tall and the hoses need room above it.",
+    "priceUsd": [
+      154,
+      171
+    ],
+    "sources": [
+      {
+        "title": "Saltwater Aquarium: Fluval 107, with the maker's table for the 07 range",
+        "url": "https://www.saltwateraquarium.com/fluval-107-external-filter/"
+      },
+      {
+        "title": "PetSmart: Fluval 207",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-207-performance-aquarium-canister-filter-for-fish-tanks-20---45-gallons-54802.html"
+      },
+      {
+        "title": "That Pet Place: Fluval 207",
+        "url": "https://www.thatpetplace.com/fluval-207-external-canister-filter-20-to-45-gal"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-307",
+    "brand": "Fluval",
+    "model": "307 canister filter",
+    "aliases": [
+      "fluval 307",
+      "fluval307",
+      "307 external filter",
+      "fluval 307 canister"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-medium",
+    "summary": "A canister for larger tanks with stacked baskets, a hand primer and a quick-release hose valve.",
+    "makerTankL": [
+      90,
+      330
+    ],
+    "ratedLph": 1150,
+    "watts": 16,
+    "sizeCm": [
+      24,
+      18,
+      42
+    ],
+    "goodFor": "Tanks of 150 to 260 L, planted or with cichlids.",
+    "watchOut": "With media inside, Fluval measures about 780 L per hour, not 1150. Clean it every month or two in old tank water, or the flow fades without your noticing.",
+    "priceUsd": [
+      218,
+      218
+    ],
+    "sources": [
+      {
+        "title": "Saltwater Aquarium: Fluval 107, with the maker's table for the 07 range",
+        "url": "https://www.saltwateraquarium.com/fluval-107-external-filter/"
+      },
+      {
+        "title": "PetSmart: Fluval 307",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-307-performance-aquarium-canister-filter-for-fish-tanks-40---70-gallons-54261.html"
+      },
+      {
+        "title": "That Pet Place: Fluval 307",
+        "url": "https://www.thatpetplace.com/fluval-307-external-canister-filter-40-to-70-gal"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-407",
+    "brand": "Fluval",
+    "model": "407 canister filter",
+    "aliases": [
+      "fluval 407",
+      "fluval407",
+      "407 external filter",
+      "fluval 407 canister"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-large",
+    "summary": "The largest 07 canister, a tall pot with stacked baskets of media, a hand primer and a quick-release hose valve.",
+    "makerTankL": [
+      150,
+      500
+    ],
+    "ratedLph": 1450,
+    "watts": 23,
+    "sizeCm": [
+      24,
+      18,
+      49
+    ],
+    "goodFor": "Tanks of 200 to 380 L. Above that, use two or a Fluval FX.",
+    "watchOut": "With media inside, Fluval measures about 930 L per hour, not 1450. It stands 49 cm tall before the hoses.",
+    "priceUsd": [
+      257,
+      257
+    ],
+    "sources": [
+      {
+        "title": "Saltwater Aquarium: Fluval 107, with the maker's table for the 07 range",
+        "url": "https://www.saltwateraquarium.com/fluval-107-external-filter/"
+      },
+      {
+        "title": "PetSmart: Fluval 407",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-407-performance-aquarium-canister-filter-for-fish-tanks-50---100-gallons-54801.html"
+      },
+      {
+        "title": "That Pet Place: Fluval 407",
+        "url": "https://www.thatpetplace.com/fluval-407-external-canister-filter-up-to-100-gal"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-fx2",
+    "brand": "Fluval",
+    "model": "FX2 canister filter",
+    "aliases": [
+      "fx2",
+      "fx 2",
+      "fluval fx 2",
+      "fluvalfx2"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-extra-large",
+    "summary": "The smallest of Fluval's big round canisters. Once you have part-filled it, it primes itself, and it stops twice a day to let trapped air out.",
+    "makerTankL": [
+      1,
+      750
+    ],
+    "ratedLph": 1800,
+    "sizeCm": [
+      34,
+      34,
+      42
+    ],
+    "goodFor": "Tanks of 280 to 500 L, or a smaller tank of large cichlids or goldfish.",
+    "watchOut": "Close the drain valve and pour in at least 5 L of water before you start it, because running dry damages the pump. Through the filter Fluval gives about 1300 L per hour, not 1800, and it is 34 cm across, wider than many cabinet doors.",
+    "priceUsd": [
+      297,
+      297
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval FX2",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-fx2-aquarium-canister-filter-for-fish-tank-filtration-75434.html"
+      },
+      {
+        "title": "That Pet Place: Fluval FX2",
+        "url": "https://www.thatpetplace.com/fluval-fx2-canister-filter"
+      },
+      {
+        "title": "Aquaristikshop: Fluval FX brochure (PDF)",
+        "url": "https://www.aquaristikshop.com/download/pdf/en_information/348009.pdf"
+      },
+      {
+        "title": "Fluval: FX series FAQ",
+        "url": "https://fluvalaquatics.com/us/faqs/fx-series"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-fx4",
+    "brand": "Fluval",
+    "model": "FX4 canister filter",
+    "aliases": [
+      "fx4",
+      "fx 4",
+      "fluval fx 4",
+      "fluvalfx4"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-extra-large",
+    "summary": "A large round canister that primes itself, with a drain valve at the base that can also empty water from the tank.",
+    "makerTankL": [
+      1,
+      1000
+    ],
+    "ratedLph": 2650,
+    "watts": 30,
+    "sizeCm": [
+      40,
+      40,
+      42
+    ],
+    "goodFor": "Tanks of 400 to 750 L with big fish.",
+    "watchOut": "Close the drain valve and pour in at least 6 L of water before you start it: an open valve spills at once, and running dry damages the pump. Through the filter Fluval gives about 1700 L per hour, not 2650, and it needs a strong floor space 40 cm square.",
+    "priceUsd": [
+      338,
+      338
+    ],
+    "sources": [
+      {
+        "title": "BRS Fresh: Fluval FX4",
+        "url": "https://fresh.bulkreefsupply.com/fluval-fx4-canister-filter-fluval.html"
+      },
+      {
+        "title": "PetSmart: Fluval FX4",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-fx4-aquarium-canister-filter-for-fish-tanks-up-to-250-gallons-37685.html"
+      },
+      {
+        "title": "That Pet Place: Fluval FX4",
+        "url": "https://www.thatpetplace.com/fluval-fx4-canister-filter"
+      },
+      {
+        "title": "Aquaristikshop: Fluval FX brochure (PDF)",
+        "url": "https://www.aquaristikshop.com/download/pdf/en_information/348009.pdf"
+      },
+      {
+        "title": "Fluval: FX4 and FX6 manual (PDF)",
+        "url": "https://image.chewy.com/is/content/catalog/103951_UseAndCareInstructions._V1503495930_.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-fx6",
+    "brand": "Fluval",
+    "model": "FX6 canister filter",
+    "aliases": [
+      "fx6",
+      "fx 6",
+      "fluval fx 6",
+      "fluvalfx6"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-extra-large",
+    "summary": "Fluval's largest canister, a self-priming pot for very large tanks. It stands 53 cm tall and needs room above it to lift the baskets out.",
+    "makerTankL": [
+      1,
+      1500
+    ],
+    "ratedLph": 3500,
+    "watts": 43,
+    "sizeCm": [
+      40,
+      40,
+      53
+    ],
+    "goodFor": "Tanks of 570 L and up, or a slightly smaller one that holds oscars or other heavy eaters.",
+    "watchOut": "Close the drain valve and pour in at least 8 L of water before you start it: an open valve spills at once, and running dry damages the pump. Through the filter Fluval gives about 2130 L per hour, not 3500, and the jet is fierce in a tank under 300 L.",
+    "priceUsd": [
+      407,
+      407
+    ],
+    "sources": [
+      {
+        "title": "BRS Fresh: Fluval FX6",
+        "url": "https://fresh.bulkreefsupply.com/fluval-fx6-canister-filter-fluval.html"
+      },
+      {
+        "title": "PetSmart: Fluval FX6",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-fx6-aquarium-canister-filter-for-fish-tanks-up-to-400-gallons-16924.html"
+      },
+      {
+        "title": "That Pet Place: Fluval FX6",
+        "url": "https://www.thatpetplace.com/fluval-fx6-aquarium-canister-filter"
+      },
+      {
+        "title": "Aquaristikshop: Fluval FX brochure (PDF)",
+        "url": "https://www.aquaristikshop.com/download/pdf/en_information/348009.pdf"
+      },
+      {
+        "title": "Fluval: FX4 and FX6 manual (PDF)",
+        "url": "https://image.chewy.com/is/content/catalog/103951_UseAndCareInstructions._V1503495930_.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-u2",
+    "brand": "Fluval",
+    "model": "U2 underwater filter",
+    "aliases": [
+      "fluval u2",
+      "u2 filter",
+      "fluval underwater 2",
+      "fluval u 2 internal filter"
+    ],
+    "kind": "filter",
+    "equipmentId": "internal-filter-medium",
+    "summary": "An internal filter that clips inside the glass and holds foam, carbon pads and ceramic rings. A switch sends the water out at the top, the middle or the base.",
+    "makerTankL": [
+      45,
+      110
+    ],
+    "ratedLph": 400,
+    "goodFor": "A 45 to 110 L tank against a wall, or one with a tight lid. The lowest outlet keeps the surface calm.",
+    "watchOut": "It fills a corner of the tank. Its dirt spills when you lift it, so unplug it and hold a bag under it.",
+    "priceUsd": [
+      36,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Fluval U series manual (PDF)",
+        "url": "https://www.fishkeeper.co.uk/media/catalog/product/download_instruction/f/l/fluval_a465-a470-a475-a480_underwater-filter_manual_1__1_1.pdf"
+      },
+      {
+        "title": "PetSmart: Fluval Underwater 2",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-underwater-2-filter---internal-fish-tank-filter-16929.html"
+      },
+      {
+        "title": "Aquarium Kingdom: Fluval U2",
+        "url": "https://www.aquariumkingdom.com.au/fluval-u2-internal-aquarium-filter"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-u3",
+    "brand": "Fluval",
+    "model": "U3 underwater filter",
+    "aliases": [
+      "fluval u3",
+      "u3 filter",
+      "fluval underwater 3",
+      "fluval u 3 internal filter"
+    ],
+    "kind": "filter",
+    "equipmentId": "internal-filter-large",
+    "summary": "A larger internal filter with two foam pads, two carbon pads and ceramic rings, and three places for the water to leave.",
+    "makerTankL": [
+      90,
+      150
+    ],
+    "ratedLph": 587,
+    "goodFor": "A 90 to 150 L tank with no room behind it for a hang-on filter.",
+    "watchOut": "US stock comes and goes, so check that refill pads are on sale where you shop. It is bulky in the tank; hide it behind a tall plant.",
+    "priceUsd": [
+      59,
+      70
+    ],
+    "sources": [
+      {
+        "title": "Fluval U series manual (PDF)",
+        "url": "https://www.fishkeeper.co.uk/media/catalog/product/download_instruction/f/l/fluval_a465-a470-a475-a480_underwater-filter_manual_1__1_1.pdf"
+      },
+      {
+        "title": "That Pet Place: Fluval U3",
+        "url": "https://www.thatpetplace.com/fluval-u3-underwater-filter"
+      },
+      {
+        "title": "PetSmart: Fluval Underwater 3",
+        "url": "https://www.petsmart.com/fish/filters-and-pumps/filters/fluval-underwater-3-filter---internal-fish-tank-filter-16928.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "eheim-classic-2211",
+    "brand": "Eheim",
+    "model": "Classic 150 (2211)",
+    "aliases": [
+      "eheim 2211",
+      "2211",
+      "ehiem 2211",
+      "eheim classic 150",
+      "eheim classic 2211"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-small",
+    "summary": "The smallest Eheim Classic: a plain sealed tube with one chamber that you pack with media, standing under the tank.",
+    "makerTankL": [
+      50,
+      150
+    ],
+    "ratedLph": 300,
+    "watts": 5,
+    "sizeCm": [
+      11,
+      11,
+      29
+    ],
+    "goodFor": "A 40 to 75 L tank where a quiet filter and gentle flow matter more than easy cleaning.",
+    "watchOut": "There are no baskets and no primer: start the flow with a hand bulb, never by mouth, because tank water can carry harmful bacteria. Some packs come without media or shut-off taps, so read the listing.",
+    "priceUsd": [
+      78,
+      140
+    ],
+    "sources": [
+      {
+        "title": "Eheim: dealer catalogue (PDF)",
+        "url": "https://eheim.com/media/pdf/53/79/g0/EHEIM_Haendlerkatalog_GB.pdf"
+      },
+      {
+        "title": "Saltwater Aquarium: Eheim Classic 2211",
+        "url": "https://www.saltwateraquarium.com/external-canister-filter-classic-150-model-2211-10-50-gallons-eheim/"
+      },
+      {
+        "title": "OATA: never start a siphon by mouth",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-aggressive-fish/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "eheim-classic-2213",
+    "brand": "Eheim",
+    "model": "Classic 250 (2213)",
+    "aliases": [
+      "eheim 2213",
+      "2213",
+      "ehiem 2213",
+      "eheim classic 250",
+      "eheim classic 2213"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-medium",
+    "summary": "A plain one-chamber canister that many keepers run for decades. Water goes in at the base and up through the media.",
+    "makerTankL": [
+      80,
+      250
+    ],
+    "ratedLph": 440,
+    "watts": 8,
+    "sizeCm": [
+      16,
+      16,
+      35.5
+    ],
+    "goodFor": "A 75 to 150 L planted or community tank, for someone who will take the time to set it up once.",
+    "watchOut": "It has no primer, so start it with a hand bulb, never by mouth, and fit the shut-off taps, or each clean means a wet floor. It has no flow control, and Eheim's range of up to 250 L is generous for this flow.",
+    "priceUsd": [
+      120,
+      140
+    ],
+    "sources": [
+      {
+        "title": "Eheim: dealer catalogue (PDF)",
+        "url": "https://eheim.com/media/pdf/53/79/g0/EHEIM_Haendlerkatalog_GB.pdf"
+      },
+      {
+        "title": "Eheim: Classic 2213 manual (PDF)",
+        "url": "https://eheim.com/media/af/94/b1/1706018430/2213_classic_07-20.pdf"
+      },
+      {
+        "title": "Saltwater Aquarium: Eheim Classic 2213",
+        "url": "https://www.saltwateraquarium.com/external-canister-filter-classic-250-model-2213-20-66-gallons-eheim/"
+      },
+      {
+        "title": "OATA: never start a siphon by mouth",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-aggressive-fish/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "eheim-classic-2215",
+    "brand": "Eheim",
+    "model": "Classic 350 (2215)",
+    "aliases": [
+      "eheim 2215",
+      "2215",
+      "ehiem 2215",
+      "eheim classic 350",
+      "eheim classic 2215"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-medium",
+    "summary": "A one-chamber canister for larger tanks, with a pump head that sits on a drum of media.",
+    "makerTankL": [
+      120,
+      350
+    ],
+    "ratedLph": 620,
+    "watts": 15,
+    "sizeCm": [
+      18.5,
+      18.5,
+      37
+    ],
+    "goodFor": "Tanks of 150 to 230 L with a normal number of fish.",
+    "watchOut": "Start the flow with a hand bulb, never by mouth, because tank water can carry harmful bacteria. Media goes in loose, so put it in net bags or you will be scooping it out by hand.",
+    "priceUsd": [
+      220,
+      220
+    ],
+    "sources": [
+      {
+        "title": "Eheim: dealer catalogue (PDF)",
+        "url": "https://eheim.com/media/pdf/53/79/g0/EHEIM_Haendlerkatalog_GB.pdf"
+      },
+      {
+        "title": "Eheim: Classic 350 and 600 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/d1/67/eb/EHEIM_classic_350_600_manual.pdf"
+      },
+      {
+        "title": "Saltwater Aquarium: Eheim Classic 2215",
+        "url": "https://www.saltwateraquarium.com/external-canister-filter-classic-350-model-2215-40-92-gallons-eheim/"
+      },
+      {
+        "title": "OATA: never start a siphon by mouth",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-aggressive-fish/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "eheim-classic-2217",
+    "brand": "Eheim",
+    "model": "Classic 600 (2217)",
+    "aliases": [
+      "eheim 2217",
+      "2217",
+      "ehiem 2217",
+      "eheim classic 600",
+      "eheim classic 2217"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-large",
+    "summary": "The largest common Eheim Classic, a one-chamber drum that holds about 6 L and uses 20 W.",
+    "makerTankL": [
+      180,
+      600
+    ],
+    "ratedLph": 1000,
+    "watts": 20,
+    "sizeCm": [
+      20.5,
+      20.5,
+      40
+    ],
+    "goodFor": "Tanks of 230 to 380 L. In a bigger tank, use two and clean them in turn.",
+    "watchOut": "It has no primer, so start it with a hand bulb, never by mouth, and it is heavy when full. Prices differ widely, often because the cheaper pack leaves out media or taps.",
+    "priceUsd": [
+      168,
+      300
+    ],
+    "sources": [
+      {
+        "title": "Eheim: dealer catalogue (PDF)",
+        "url": "https://eheim.com/media/pdf/53/79/g0/EHEIM_Haendlerkatalog_GB.pdf"
+      },
+      {
+        "title": "Eheim: Classic 350 and 600 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/d1/67/eb/EHEIM_classic_350_600_manual.pdf"
+      },
+      {
+        "title": "Saltwater Aquarium: Eheim Classic 2217 with media",
+        "url": "https://www.saltwateraquarium.com/external-canister-filter-classic-600-model-2217-60-180-gallons-eheim/"
+      },
+      {
+        "title": "Saltwater Aquarium: Eheim Classic 600",
+        "url": "https://www.saltwateraquarium.com/external-filter-classic-600-model-2217-eheim/"
+      },
+      {
+        "title": "OATA: never start a siphon by mouth",
+        "url": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-aggressive-fish/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "oase-biomaster-2-thermo-250",
+    "brand": "Oase",
+    "model": "BioMaster 2 Thermo 250",
+    "aliases": [
+      "biomaster 250",
+      "biomaster thermo 250",
+      "oase 250",
+      "oasis biomaster 250",
+      "bio master thermo 250"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-heated",
+    "summary": "A canister with a heater built in and a foam tube that you pull out of the top to rinse, without opening the filter.",
+    "makerTankL": [
+      1,
+      250
+    ],
+    "ratedLph": 900,
+    "sizeCm": [
+      24,
+      24,
+      37
+    ],
+    "goodFor": "A 110 to 250 L display tank where you want no heater or extra gear in view. The plain BioMaster without a heater costs less.",
+    "watchOut": "Unplug both the filter and the heater before you open it, because each has its own plug. If the pump stops, no warm water reaches the tank, even if the heater still has power.",
+    "priceUsd": [
+      280,
+      280
+    ],
+    "sources": [
+      {
+        "title": "Fitz's Fish Ponds: Oase BioMaster 2 Thermo 250",
+        "url": "https://fitzfishponds.com/biomaster-2-thermo-250-external-filter/"
+      },
+      {
+        "title": "Oase: BioMaster manual (PDF)",
+        "url": "https://cdn.shopify.com/s/files/1/0482/6447/8880/files/Biomaster.pdf"
+      },
+      {
+        "title": "Modest Fish: Oase BioMaster Thermo review",
+        "url": "https://modestfish.com/?p=7388"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "oase-biomaster-2-thermo-350",
+    "brand": "Oase",
+    "model": "BioMaster 2 Thermo 350",
+    "aliases": [
+      "biomaster 350",
+      "biomaster thermo 350",
+      "oase 350",
+      "oasis biomaster 350",
+      "bio master thermo 350"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-heated",
+    "summary": "A heated canister for larger tanks, with a pull-out foam tube that catches the dirt first.",
+    "makerTankL": [
+      1,
+      350
+    ],
+    "ratedLph": 1100,
+    "watts": 16,
+    "sizeCm": [
+      24,
+      24,
+      42.5
+    ],
+    "goodFor": "Tanks of 190 to 350 L. Rinse the foam tube each week or two and the main pot needs opening far less often.",
+    "watchOut": "Unplug both the filter and the heater before you open it, because each has its own plug. The 200 W heater is light for 350 L in a cold room, and the filter stands 42.5 cm tall before the hoses.",
+    "priceUsd": [
+      300,
+      320
+    ],
+    "sources": [
+      {
+        "title": "Fitz's Fish Ponds: Oase BioMaster 2 Thermo 350",
+        "url": "https://fitzfishponds.com/biomaster-2-thermo-350-external-filter/"
+      },
+      {
+        "title": "Oase US store: BioMaster 2 Thermo 350",
+        "url": "https://us.oase.com/products/biomaster-2-thermo-350-94686"
+      },
+      {
+        "title": "Oase: BioMaster manual (PDF)",
+        "url": "https://cdn.shopify.com/s/files/1/0482/6447/8880/files/Biomaster.pdf"
+      },
+      {
+        "title": "Modest Fish: Oase BioMaster Thermo review",
+        "url": "https://modestfish.com/?p=7388"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "oase-biomaster-2-thermo-600",
+    "brand": "Oase",
+    "model": "BioMaster 2 Thermo 600",
+    "aliases": [
+      "biomaster 600",
+      "biomaster thermo 600",
+      "oase 600",
+      "oasis biomaster 600",
+      "bio master thermo 600"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-heated",
+    "summary": "A tall heated canister with a pull-out foam tube and several baskets of media.",
+    "makerTankL": [
+      1,
+      600
+    ],
+    "ratedLph": 1250,
+    "sizeCm": [
+      24,
+      24,
+      48
+    ],
+    "goodFor": "Tanks of 300 to 450 L.",
+    "watchOut": "Unplug both the filter and the heater before you open it, because each has its own plug. Oase says up to 600 L, but the flow is only a little above the 350, so in a tank of that size with big fish add a second filter.",
+    "priceUsd": [
+      370,
+      370
+    ],
+    "sources": [
+      {
+        "title": "Fitz's Fish Ponds: Oase BioMaster 2 Thermo 600",
+        "url": "https://fitzfishponds.com/biomaster-2-thermo-600-external-filter/"
+      },
+      {
+        "title": "Oase: BioMaster manual (PDF)",
+        "url": "https://cdn.shopify.com/s/files/1/0482/6447/8880/files/Biomaster.pdf"
+      },
+      {
+        "title": "Modest Fish: Oase BioMaster Thermo review",
+        "url": "https://modestfish.com/?p=7388"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "sunsun-hw-302",
+    "brand": "SunSun",
+    "model": "HW-302 canister filter",
+    "aliases": [
+      "hw302",
+      "hw 302",
+      "sun sun 302",
+      "sunsun 302",
+      "sunsun canister 75 gallon"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-budget",
+    "summary": "A low-cost canister with three media trays and a button on top that primes it.",
+    "makerTankL": [
+      1,
+      284
+    ],
+    "ratedLph": 1000,
+    "watts": 18,
+    "sizeCm": [
+      23.2,
+      23.2,
+      39.5
+    ],
+    "goodFor": "A 110 to 230 L tank on a tight budget, for someone willing to buy and pack their own media.",
+    "watchOut": "The trays often come with little more than a floss pad, so add sponge and ceramic rings. Run it in a bucket for a day first to look for leaks.",
+    "priceUsd": [
+      75,
+      95
+    ],
+    "sources": [
+      {
+        "title": "QPSL: SunSun HW-302",
+        "url": "https://qpsl.com/product/hw302/"
+      },
+      {
+        "title": "Chewy: SunSun HW-302",
+        "url": "https://www.chewy.com/sunsun-hw-302-aquarium-canister/dp/158784"
+      },
+      {
+        "title": "Walmart: SunSun HW-302",
+        "url": "https://www.walmart.com/ip/365633071"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "sunsun-hw-304b",
+    "brand": "SunSun",
+    "model": "HW-304B canister filter with UV",
+    "aliases": [
+      "hw304b",
+      "hw 304b",
+      "sunsun 304",
+      "sunsun 304b",
+      "sun sun 304 uv"
+    ],
+    "kind": "filter",
+    "equipmentId": "canister-filter-budget",
+    "summary": "A large low-cost canister with a 9 W ultraviolet lamp in the lid, for clearing green water.",
+    "makerTankL": [
+      1,
+      568
+    ],
+    "ratedLph": 2000,
+    "watts": 55,
+    "sizeCm": [
+      29,
+      29,
+      48.5
+    ],
+    "goodFor": "A 280 to 400 L tank when a big-name canister is out of reach.",
+    "watchOut": "Unplug it before you open it, and never let the lit ultraviolet lamp shine on your eyes or skin, because it burns both. Shop figures for tank size vary a lot, and the 568 L on some of them is hopeful.",
+    "priceUsd": [
+      139,
+      179
+    ],
+    "sources": [
+      {
+        "title": "QPSL: SunSun HW-304B",
+        "url": "https://qpsl.com/?p=6985"
+      },
+      {
+        "title": "Walmart: SunSun HW-304B",
+        "url": "https://www.walmart.com/ip/610382318"
+      },
+      {
+        "title": "Chewy: SunSun HW-304B",
+        "url": "https://www.chewy.com/sunsun-hw-304b-aquarium-uv-sterilizer/dp/158788"
+      },
+      {
+        "title": "FDA: ultraviolet radiation",
+        "url": "https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low"
+  },
+  {
+    "id": "hydro-sponge-2",
+    "brand": "Hydro-Sponge",
+    "model": "II sponge filter",
+    "aliases": [
+      "hydro sponge 2",
+      "hydrosponge II",
+      "ATI hydro sponge 2",
+      "lustar hydro sponge II"
+    ],
+    "kind": "filter",
+    "equipmentId": "sponge-filter-small",
+    "summary": "A ribbed sponge on a weighted foot. An air pump lifts water through it, and bacteria grow in the sponge.",
+    "makerTankL": [
+      1,
+      76
+    ],
+    "goodFor": "Shrimp, fry, a betta or a quarantine tank of up to about 75 L.",
+    "watchOut": "An air pump and airline are sold separately; fit a check valve if the pump sits lower than the water, or a power cut can siphon the tank into it. The maker gives no flow for air, since that depends on your pump.",
+    "priceUsd": [
+      20,
+      20
+    ],
+    "sources": [
+      {
+        "title": "AquaCave: Hydro-Sponge II",
+        "url": "https://aquacave.com/hydro-sponge-2-aquarium-filter.html"
+      },
+      {
+        "title": "That Pet Place: Hydro II Sponge PRO",
+        "url": "https://www.thatpetplace.com/hydro-ii-sponge-pro-filter-20-gal"
+      },
+      {
+        "title": "Aquarium Co-Op: check valve",
+        "url": "https://www.aquariumcoop.com/products/check-valve"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "hydro-sponge-3",
+    "brand": "Hydro-Sponge",
+    "model": "III sponge filter",
+    "aliases": [
+      "hydro sponge 3",
+      "hydrosponge III",
+      "ATI hydro sponge 3",
+      "lustar hydro sponge III"
+    ],
+    "kind": "filter",
+    "equipmentId": "sponge-filter-medium",
+    "summary": "A mid-size air-driven sponge on a weighted foot, for small and mid-size tanks.",
+    "makerTankL": [
+      1,
+      151
+    ],
+    "goodFor": "A 75 to 110 L breeding or shrimp tank, or a second filter that keeps running when you clean the first.",
+    "watchOut": "An air pump is sold separately; fit a check valve if the pump sits lower than the water, or a power cut can siphon the tank into it. Squeeze the sponge out in old tank water, never under the tap.",
+    "priceUsd": [
+      20,
+      22
+    ],
+    "sources": [
+      {
+        "title": "That Pet Place: Hydro III Sponge PRO",
+        "url": "https://www.thatpetplace.com/hydro-iii-sponge-pro-filter-40-gal"
+      },
+      {
+        "title": "Aquarium Co-Op: check valve",
+        "url": "https://www.aquariumcoop.com/products/check-valve"
+      },
+      {
+        "title": "ATI: Hydro-Sponge sizes",
+        "url": "https://www.aquariumtechnologyinc.com/store/p3/ATI_Hydro_Sponge_2.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "hydro-sponge-5",
+    "brand": "Hydro-Sponge",
+    "model": "V sponge filter",
+    "aliases": [
+      "hydro sponge 5",
+      "hydrosponge V",
+      "ATI hydro sponge 5",
+      "lustar hydro sponge V"
+    ],
+    "kind": "filter",
+    "equipmentId": "sponge-filter-large",
+    "summary": "The largest Hydro-Sponge, a fat ribbed sponge that runs on an air pump or a small water pump.",
+    "makerTankL": [
+      1,
+      473
+    ],
+    "goodFor": "Tanks of 150 L and up with fry, shrimp or plants, or as the second filter in a big tank.",
+    "watchOut": "An air pump is sold separately, and a deep tank needs a stronger one; fit a check valve if the pump sits lower than the water, or a power cut can siphon the tank into it. Alone it will not pick up the waste of large fish in a 450 L tank, whatever the label says.",
+    "priceUsd": [
+      22,
+      25
+    ],
+    "sources": [
+      {
+        "title": "AquaCave: Hydro-Sponge V",
+        "url": "https://aquacave.com/hydro-sponge-5-aquarium-filter.html"
+      },
+      {
+        "title": "That Pet Place: Hydro V Sponge PRO",
+        "url": "https://www.thatpetplace.com/hydro-v-sponge-pro-filter-125-gal"
+      },
+      {
+        "title": "Aquarium Co-Op: check valve",
+        "url": "https://www.aquariumcoop.com/products/check-valve"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "hikari-bacto-surge",
+    "brand": "Hikari",
+    "model": "Bacto-Surge sponge filter",
+    "aliases": [
+      "bacto surge",
+      "bactosurge",
+      "hikari sponge filter",
+      "bacto-surge mini",
+      "hikari bacto surge large"
+    ],
+    "kind": "filter",
+    "equipmentId": "sponge-filter-small",
+    "summary": "A fine air-driven sponge with an air diffuser inside, which makes small, quiet bubbles. It comes in three sizes, for about 38, 151 and 284 L.",
+    "makerTankL": [
+      1,
+      284
+    ],
+    "goodFor": "Shrimp and fry. The fine sponge does not suck them in, and they graze on it.",
+    "watchOut": "A new sponge takes weeks to grow its bacteria, and it can soak up some medicines. Rinse it only in tank water, use your own air pump and airline, and fit a check valve if the pump sits lower than the water.",
+    "priceUsd": [
+      8,
+      16
+    ],
+    "sources": [
+      {
+        "title": "Fitz's Fish Ponds: Bacto-Surge small",
+        "url": "https://fitzfishponds.com/bacto-surge-sponge-filter-small/"
+      },
+      {
+        "title": "Fitz's Fish Ponds: Bacto-Surge large",
+        "url": "https://fitzfishponds.com/bacto-surge-sponge-filter-large/"
+      },
+      {
+        "title": "Hikari: Bacto-Surge sponge filters",
+        "url": "https://hikariusa.com/water_quality_folder/bacto_surge_sponges.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "aquarium-co-op-easy-flow-sponge",
+    "brand": "Aquarium Co-Op",
+    "model": "Easy Flow sponge filter",
+    "aliases": [
+      "aquarium coop sponge filter",
+      "co-op sponge filter",
+      "easy flow sponge",
+      "aquarium co op coarse sponge filter"
+    ],
+    "kind": "filter",
+    "equipmentId": "sponge-filter-small",
+    "summary": "A coarse sponge with an air collar inside that breaks the air into small bubbles. It is sold in four sizes, for tanks from about 19, 38, 76 and 151 L.",
+    "goodFor": "A cheap, near-silent main filter for a lightly kept tank, or a back-up filter. Coarse sponge takes longer to clog.",
+    "watchOut": "The sponge is larger than it looks on screen, so measure first. An air pump, airline and check valve cost extra, and no flow figure is published.",
+    "priceUsd": [
+      5,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: which sponge filter size",
+        "url": "https://www.aquariumcoop.com/blogs/faqs/sponge-filter-sizes"
+      },
+      {
+        "title": "Aquarium Co-Op: Easy Flow coarse sponge filter",
+        "url": "https://www.aquariumcoop.com/products/aquarium-co-op-coarse-sponge-filter"
+      },
+      {
+        "title": "Aquatics Unlimited: Easy Flow sponge filter",
+        "url": "https://aquaticsunlimited.com/?p=31301"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "top-fin-essentials-5-gallon-kit",
+    "brand": "Top Fin",
+    "model": "Essentials starter kit, 5 gallon",
+    "aliases": [
+      "top fin 5 gallon",
+      "topfin 5 gallon kit",
+      "petsmart 5 gallon tank kit",
+      "top fin essentials 5",
+      "5 gal top fin"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-nano",
+    "summary": "A 19 L glass tank with a hood, a white LED light, a small hang-on filter, one cartridge, a thermometer, a net and a test vial.",
+    "makerTankL": [
+      18.9,
+      18.9
+    ],
+    "sizeCm": [
+      41.1,
+      21.3,
+      27.6
+    ],
+    "goodFor": "One betta, or a few shrimp and a snail, on a desk that can carry the weight.",
+    "watchOut": "There is no heater in this size, and a betta needs one, with a gentle flow; shrimp and small snails need a sponge over the filter intake. Water conditioner, gravel, food and a liquid test kit are extra.",
+    "priceUsd": [
+      35,
+      70
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Top Fin Essentials 5 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---5-gallon-fish-tank-104188.html"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-essentials-10-gallon-kit",
+    "brand": "Top Fin",
+    "model": "Essentials starter kit, 10 gallon",
+    "aliases": [
+      "top fin 10 gallon",
+      "topfin 10 gallon kit",
+      "petsmart 10 gallon tank kit",
+      "top fin essentials 10",
+      "10 gal top fin"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-38",
+    "summary": "A 38 L glass tank with a hood, a white LED light, a 50 W heater, a hang-on filter with one cartridge, a thermometer, a net and a test vial.",
+    "makerTankL": [
+      37.8,
+      37.8
+    ],
+    "sizeCm": [
+      51,
+      25.6,
+      32.5
+    ],
+    "goodFor": "A first tank for a betta with snails, or one small group of little fish. PetSmart often halves the price.",
+    "watchOut": "Keep the flow gentle for a betta, and cover the filter intake with a sponge for small snails. Water conditioner, gravel, food, plants and a liquid test kit are extra, and the light is fine for easy plants only.",
+    "priceUsd": [
+      45,
+      90
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Top Fin Essentials 10 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---10-gallon-fish-tank-104187.html"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-essentials-20-gallon-kit",
+    "brand": "Top Fin",
+    "model": "Essentials starter kit, 20 gallon",
+    "aliases": [
+      "top fin 20 gallon",
+      "topfin 20 gallon kit",
+      "petsmart 20 gallon tank kit",
+      "top fin essentials 20",
+      "20 gal top fin"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-76",
+    "summary": "A 76 L glass tank with a hood, a white LED light, a heater, a filter, a thermometer, a net and a test vial.",
+    "makerTankL": [
+      75.7,
+      75.7
+    ],
+    "sizeCm": [
+      60.9,
+      32.2,
+      40
+    ],
+    "goodFor": "The best starter size of the range: the larger amount of water forgives mistakes, and it holds a small community.",
+    "watchOut": "Missing: water conditioner, gravel, food, a liquid test kit and a stand. A full tank weighs about 100 kg, so a shelf will not do.",
+    "priceUsd": [
+      90,
+      150
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Top Fin Essentials 20 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---20-gallon-fish-tank-40713.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "top-fin-essentials-29-gallon-kit",
+    "brand": "Top Fin",
+    "model": "Essentials starter kit, 29 gallon",
+    "aliases": [
+      "top fin 29 gallon",
+      "topfin 29 gallon kit",
+      "petsmart 29 gallon tank kit",
+      "top fin essentials 29",
+      "29 gal top fin"
+    ],
+    "kind": "kit",
+    "summary": "A 109 L glass tank with a hood, a white LED light, a heater, a filter, a thermometer, a net and a test vial.",
+    "makerTankL": [
+      109,
+      109
+    ],
+    "sizeCm": [
+      76.7,
+      31.5,
+      55.6
+    ],
+    "goodFor": "A community tank with room for a centrepiece fish. On offer it costs little more than the 76 L kit.",
+    "watchOut": "The base is about 77 by 32 cm, nearly 16 cm longer than that of the 76 L kit, and the stand has to carry all of it. Water conditioner, gravel, food, a liquid test kit and a stand are extra.",
+    "priceUsd": [
+      99,
+      165
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Top Fin Essentials 29 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---29-gallon-fish-tank-104184.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high",
+    "equipmentId": "tank-kit-110"
+  },
+  {
+    "id": "top-fin-essentials-55-gallon-kit",
+    "brand": "Top Fin",
+    "model": "Essentials starter kit, 55 gallon",
+    "aliases": [
+      "top fin 55 gallon",
+      "topfin 55 gallon kit",
+      "petsmart 55 gallon tank kit",
+      "top fin essentials 55",
+      "55 gal top fin"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-208",
+    "summary": "A 208 L glass tank 121 cm long, with a hood, a white LED light, a heater, a filter, a thermometer, a net and a test vial.",
+    "makerTankL": [
+      208,
+      208
+    ],
+    "sizeCm": [
+      121.4,
+      33.3,
+      62.5
+    ],
+    "goodFor": "Fish that need swimming length, such as rainbowfish or larger groups of tetras.",
+    "watchOut": "Full, it weighs about 280 kg, and the stand is extra, as are water conditioner, gravel, food and a liquid test kit. It is only 33 cm front to back, so it is hard to scape.",
+    "priceUsd": [
+      150,
+      250
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Top Fin Essentials 55 gallon kit",
+        "url": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---55-gallon-fish-tank-104186.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "aqueon-led-10-gallon-kit",
+    "brand": "Aqueon",
+    "model": "LED aquarium kit, 10 gallon",
+    "aliases": [
+      "aqueon 10 gallon kit",
+      "aqueon 10 gal starter kit",
+      "aqueon led kit 10",
+      "aqueon 10 gallon tank"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-38",
+    "summary": "A 38 L glass tank with an LED hood, a QuietFlow hang-on filter and cartridge, a preset heater, a stick-on thermometer, a net, and samples of food and water conditioner.",
+    "makerTankL": [
+      38,
+      38
+    ],
+    "sizeCm": [
+      51.4,
+      26.7,
+      31.9
+    ],
+    "goodFor": "A betta or one small group of little fish. It is one of the few kits that puts a heater and conditioner in the box.",
+    "watchOut": "The heater is fixed at about 25 degrees C and cannot be adjusted, and a long-finned betta needs the outflow broken up and a sponge over the intake. Gravel, decor, a liquid test kit and a stand are extra.",
+    "priceUsd": [
+      75,
+      110
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: rectangle LED kits",
+        "url": "https://www.aqueon.com/products/aquarium-starter-kits/rectangle-led-kits"
+      },
+      {
+        "title": "Aqueon: critical dimensions (PDF)",
+        "url": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/set-up-guides/criticaldimensions2023.pdf"
+      },
+      {
+        "title": "That Pet Place: Aqueon LED kit, 10 gallon",
+        "url": "https://www.thatpetplace.com/aqueon-led-aquarium-kit-10-gal"
+      },
+      {
+        "title": "Chewy: Aqueon LED kit, 10 gallon",
+        "url": "https://www.chewy.com/dp/185743"
+      },
+      {
+        "title": "Aquarium Co-Op: pre-filter sponge",
+        "url": "https://www.aquariumcoop.com/products/pre-filter-sponge"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "aqueon-led-29-gallon-kit",
+    "brand": "Aqueon",
+    "model": "LED aquarium kit, 29 gallon",
+    "aliases": [
+      "aqueon 29 gallon kit",
+      "aqueon 29 gal starter kit",
+      "aqueon led kit 29",
+      "aqueon 29 gallon tank"
+    ],
+    "kind": "kit",
+    "summary": "A 110 L glass tank with an LED hood, a QuietFlow hang-on filter and cartridge, a 100 W preset heater, a stick-on thermometer, a net, and samples of food and conditioner.",
+    "makerTankL": [
+      110,
+      110
+    ],
+    "sizeCm": [
+      76.8,
+      31.8,
+      47.6
+    ],
+    "goodFor": "A first community tank, when a local shop has it. Few shops post this size.",
+    "watchOut": "Missing: gravel, decor, a liquid test kit and a stand. A 100 W heater is modest for 110 L in a cold room.",
+    "priceUsd": [
+      160,
+      160
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: rectangle LED kits",
+        "url": "https://www.aqueon.com/products/aquarium-starter-kits/rectangle-led-kits"
+      },
+      {
+        "title": "Aqueon: critical dimensions (PDF)",
+        "url": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/set-up-guides/criticaldimensions2023.pdf"
+      },
+      {
+        "title": "Arcata Pet: Aqueon 29 gallon LED kit",
+        "url": "https://www.arcatapet.com/item.cfm?cat=26098"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "low",
+    "equipmentId": "tank-kit-110"
+  },
+  {
+    "id": "aqueon-led-55-gallon-kit",
+    "brand": "Aqueon",
+    "model": "LED aquarium kit, 55 gallon",
+    "aliases": [
+      "aqueon 55 gallon kit",
+      "aqueon 55 gal starter kit",
+      "aqueon led kit 55",
+      "aqueon 55 gallon tank"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-208",
+    "summary": "A 208 L glass tank 122 cm long, with an LED hood, a QuietFlow hang-on filter and cartridge, a preset heater, a stick-on thermometer, a net, and samples of food and conditioner.",
+    "makerTankL": [
+      208,
+      208
+    ],
+    "sizeCm": [
+      122.6,
+      32.4,
+      53.3
+    ],
+    "goodFor": "Active fish that need length, when you want the whole set in one trip.",
+    "watchOut": "Missing: a stand, gravel, decor and a liquid test kit. Shops sell the bare tank for far less, so price the parts one by one before you buy.",
+    "priceUsd": [
+      300,
+      330
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: rectangle LED kits",
+        "url": "https://www.aqueon.com/products/aquarium-starter-kits/rectangle-led-kits"
+      },
+      {
+        "title": "Aqueon: critical dimensions (PDF)",
+        "url": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/set-up-guides/criticaldimensions2023.pdf"
+      },
+      {
+        "title": "Arcata Pet: Aqueon 55 gallon LED kit",
+        "url": "https://www.arcatapet.com/item.cfm?cat=25029"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "aqueon-smartclean-20-gallon-kit",
+    "brand": "Aqueon",
+    "model": "SmartClean LED kit, 20 gallon",
+    "aliases": [
+      "aqueon smart clean 20",
+      "aqueon 20 gallon kit",
+      "aqueon 20 high kit",
+      "aqueon 20 gal starter kit"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-76",
+    "summary": "A 76 L glass tank with an LED hood, an internal SmartClean filter, a 50 W preset heater, a stick-on thermometer, a net, and samples of food and conditioner.",
+    "makerTankL": [
+      76,
+      76
+    ],
+    "sizeCm": [
+      61.6,
+      31.8,
+      42.5
+    ],
+    "goodFor": "A first community tank that has to stand close to a wall, since the filter sits inside.",
+    "watchOut": "A 50 W heater is weak for 76 L, so plan on a 100 W one if the room is cool. Missing: gravel, decor, a liquid test kit and a stand.",
+    "priceUsd": [
+      158,
+      180
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: SmartClean LED kit",
+        "url": "https://www.aqueon.com/products/aquarium-starter-kits/smartclean-led-kit"
+      },
+      {
+        "title": "Walmart: Aqueon 20 High kit",
+        "url": "https://www.walmart.com/ip/424027537"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "tetra-complete-led-10-gallon-kit",
+    "brand": "Tetra",
+    "model": "Complete LED aquarium kit, 10 gallon",
+    "aliases": [
+      "tetra 10 gallon kit",
+      "tetra 10 gal tank",
+      "tetra complete 10",
+      "walmart tetra 10 gallon aquarium"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-38",
+    "summary": "A 38 L glass tank with an LED hood, a Whisper hang-on filter and bag, a net, and samples of water conditioner and food.",
+    "makerTankL": [
+      38,
+      38
+    ],
+    "sizeCm": [
+      50.8,
+      25.4,
+      30.5
+    ],
+    "goodFor": "Fish that do not need a heater, or a buyer who already owns one.",
+    "watchOut": "There is no heater and no thermometer in this size, though the larger Tetra kits have both. Also missing: gravel and a liquid test kit.",
+    "priceUsd": [
+      90,
+      90
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Complete LED kit, 10 gallon",
+        "url": "https://www.tetra-fish.com/products/aquarium-kits/complete-led-aquarium-kit-10-10-gal"
+      },
+      {
+        "title": "Pet Supermarket: Tetra LED glass kits",
+        "url": "https://www.petsupermarket.com/fish/supplies/aquariums-starter-kits/starter-kits/tetra-deluxe-led-glass-aquarium-kit/SCM00285.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-complete-led-20-gallon-kit",
+    "brand": "Tetra",
+    "model": "Complete LED aquarium kit, 20 gallon",
+    "aliases": [
+      "tetra 20 gallon kit",
+      "tetra 20 gal tank",
+      "tetra complete 20",
+      "walmart tetra 20 gallon aquarium"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-76",
+    "summary": "A 76 L glass tank with an LED hood, a Whisper hang-on filter, a 100 W heater, a thermometer, a net, and samples of water conditioner and food.",
+    "makerTankL": [
+      76,
+      76
+    ],
+    "sizeCm": [
+      61,
+      30.5,
+      40.6
+    ],
+    "goodFor": "A small community tank. The heater matches the tank, which is not true of every kit.",
+    "watchOut": "Missing: gravel, decor, a liquid test kit and a stand. The conditioner is a sample, so buy a full bottle on the same trip.",
+    "priceUsd": [
+      143,
+      143
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Complete LED kit, 20 gallon",
+        "url": "https://www.tetra-fish.com/products/aquarium-kits/complete-led-aquarium-20-20-gal"
+      },
+      {
+        "title": "Walmart: Tetra 20 gallon LED kit",
+        "url": "https://www.walmart.com/ip/51494060"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "tetra-complete-led-29-gallon-kit",
+    "brand": "Tetra",
+    "model": "Complete LED aquarium kit, 29 gallon",
+    "aliases": [
+      "tetra 29 gallon kit",
+      "tetra 29 gal tank",
+      "tetra complete 29",
+      "walmart tetra 29 gallon aquarium"
+    ],
+    "kind": "kit",
+    "summary": "A 110 L glass tank with an LED hood, a Whisper hang-on filter, a 200 W heater, a thermometer, a net, and samples of water conditioner and food.",
+    "makerTankL": [
+      110,
+      110
+    ],
+    "sizeCm": [
+      76.2,
+      30.5,
+      45.7
+    ],
+    "goodFor": "A community tank in a cool room, since the heater has power to spare.",
+    "watchOut": "Missing: gravel, decor, a liquid test kit and a stand. The filter is sized for about 114 L, which leaves no margin for messy fish.",
+    "priceUsd": [
+      153,
+      176
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Complete LED kit, 29 gallon",
+        "url": "https://www.tetra-fish.com/products/aquarium-kits/complete-led-aquarium-29-29-gal"
+      },
+      {
+        "title": "Pet Supermarket: Tetra LED glass kits",
+        "url": "https://www.petsupermarket.com/fish/supplies/aquariums-starter-kits/starter-kits/tetra-deluxe-led-glass-aquarium-kit/SCM00285.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high",
+    "equipmentId": "tank-kit-110"
+  },
+  {
+    "id": "tetra-complete-led-55-gallon-kit",
+    "brand": "Tetra",
+    "model": "Complete LED aquarium kit, 55 gallon",
+    "aliases": [
+      "tetra 55 gallon kit",
+      "tetra 55 gal tank",
+      "tetra complete 55",
+      "walmart tetra 55 gallon aquarium"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-208",
+    "summary": "A 208 L glass tank 122 cm long with two LED hoods, a Whisper hang-on filter, a 200 W heater, a thermometer, a net, and samples of water conditioner and food.",
+    "makerTankL": [
+      208,
+      208
+    ],
+    "sizeCm": [
+      121.9,
+      33,
+      50.8
+    ],
+    "goodFor": "Long tanks for active fish. Look out for offers, which can take a third off.",
+    "watchOut": "Missing: a stand, gravel, decor and a liquid test kit. One 200 W heater is modest for 208 L in a cold room.",
+    "priceUsd": [
+      210,
+      300
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Complete LED kit, 55 gallon",
+        "url": "https://www.tetra-fish.com/products/aquarium-kits/complete-led-aquarium-kit-55-55-gal"
+      },
+      {
+        "title": "Pet Supermarket: Tetra LED glass kits",
+        "url": "https://www.petsupermarket.com/fish/supplies/aquariums-starter-kits/starter-kits/tetra-deluxe-led-glass-aquarium-kit/SCM00285.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "marineland-bio-wheel-10-gallon-kit",
+    "brand": "Marineland",
+    "model": "BIO-Wheel LED kit, 10 gallon",
+    "aliases": [
+      "marineland 10 gallon kit",
+      "marineland biowheel kit 10",
+      "marineland bio wheel aquarium 10 gal",
+      "marineland 10 gal led tank"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-38",
+    "summary": "A 38 L glass tank with an LED hood and a Penguin hang-on filter that has a turning wheel for bacteria.",
+    "makerTankL": [
+      38,
+      38
+    ],
+    "goodFor": "A first tank for a betta or a few small fish. The wheel stays in place when you change the cartridge.",
+    "watchOut": "Shop pages disagree about the heater, thermometer and net, and the maker's page names no heater, so read the box before you pay. Gravel and a liquid test kit are not in it.",
+    "priceUsd": [
+      118,
+      118
+    ],
+    "sources": [
+      {
+        "title": "Marineland: BIO-Wheel LED kit",
+        "url": "https://www.marineland.com/products/aquariums/bio-wheel-led-aquarium-kit"
+      },
+      {
+        "title": "Pet Supermarket: Marineland 10 gallon kit",
+        "url": "https://www.petsupermarket.com/fish/supplies/aquariums-starter-kits/starter-kits/marineland-10-gallon-bio-wheel-led-aquarium-kit/SCM01389.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "marineland-portrait-5-gallon-kit",
+    "brand": "Marineland",
+    "model": "Portrait glass LED kit, 5 gallon",
+    "aliases": [
+      "marineland portrait",
+      "portrait 5 gallon",
+      "marineland portrait 5 gal",
+      "marineland portrait aquarium"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-nano",
+    "summary": "A tall 19 L glass tank with a filter hidden at the back, a white and blue LED light and a sliding glass lid.",
+    "makerTankL": [
+      19,
+      19
+    ],
+    "sizeCm": [
+      30,
+      29.5,
+      43.3
+    ],
+    "goodFor": "One betta with the flow turned down, or shrimp with fine sponge over the filter intake, on a desk where you want no filter in view.",
+    "watchOut": "No heater is included; put one in the main tank, never in the filter chamber at the back, where the water can drop and let it overheat. The tank is taller than it is wide, so fish have little room to swim, and gravel, conditioner and a test kit are extra.",
+    "priceUsd": [
+      75,
+      115
+    ],
+    "sources": [
+      {
+        "title": "Marineland: Portrait desktop kit",
+        "url": "https://www.marineland.com/products/aquariums/portrait-desktop-kit"
+      },
+      {
+        "title": "That Pet Place: Marineland Portrait",
+        "url": "https://www.thatpetplace.com/marineland-portrait-desktop-kit-5-gal"
+      },
+      {
+        "title": "Pet Supermarket: Marineland Portrait",
+        "url": "https://www.petsupermarket.com/fish/supplies/aquariums-starter-kits/aquariums/marineland-portrait-glass-led-desktop-aquarium-kit-fish-aquatic-habitat-5-gallon/PSI12205.html"
+      },
+      {
+        "title": "Marineland: Portrait kit manual (PDF)",
+        "url": "https://www.petscience.ca/img/product/description/90609908_MP5ManualQSUG_0114.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "medium"
+  },
+  {
+    "id": "fluval-flex-9-gallon",
+    "brand": "Fluval",
+    "model": "Flex 2.0 kit, 9 gallon",
+    "aliases": [
+      "fluval flex 9",
+      "flex 9 gal",
+      "fluval flex 34 L",
+      "fluval flex 2.0 9"
+    ],
+    "kind": "kit",
+    "summary": "A 34 L glass tank with a curved front and a filter hidden at the back. In the box: pump, foam, carbon, ceramic rings, a spray bar, an LED light with a remote, a cover and a mat.",
+    "makerTankL": [
+      34,
+      34
+    ],
+    "sizeCm": [
+      35.6,
+      34,
+      33
+    ],
+    "goodFor": "A betta with the spray bar fitted, shrimp or a few tiny fish in a living room. The light grows easy plants.",
+    "watchOut": "Fry and young shrimp can slip into the filter, so cover both intakes with fine sponge. There is no heater, gravel, conditioner, test kit or remote battery in the box, and the button cell for the remote has to stay out of reach of children, because swallowing one can kill.",
+    "priceUsd": [
+      175,
+      190
+    ],
+    "sources": [
+      {
+        "title": "BRS Fresh: Fluval Flex 2.0, 9 gallon",
+        "url": "https://fresh.bulkreefsupply.com/9-gallon-fluval-flex-2-0-aquarium-fluval.html"
+      },
+      {
+        "title": "Saltwater Aquarium: Fluval Flex 2.0, 9 gallon",
+        "url": "https://www.saltwateraquarium.com/fluval-flex-2-0-9-gallon-aquarium-kit-freshwater-fish-tank-with-curved-glass-includes-7500k-led-light-lid-and-3-stage-filtration-system/"
+      },
+      {
+        "title": "Fluval: Flex 2.0 kit",
+        "url": "https://fluvalaquatics.com/us/shop/product/flex-2-0-aquarium-kit"
+      },
+      {
+        "title": "Fluval: Flex 2.0 manual (PDF)",
+        "url": "https://fluvalaquatics.com/us/wp-content/uploads/2025/06/15050-15052-Fluval-Flex-2.0-Series-Aquarium-Kit-Instruction-Manual-INT-EN-1_May13_25_AB_2.pdf"
+      },
+      {
+        "title": "Fish Guild: shrimp guards for the Flex 2.0",
+        "url": "https://fishguildcorp.com/products/shrimp-guard-prefilter-covers-fluval-flex-2-0"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high",
+    "ratedLph": 350
+  },
+  {
+    "id": "fluval-flex-15-gallon",
+    "brand": "Fluval",
+    "model": "Flex 2.0 kit, 15 gallon",
+    "aliases": [
+      "fluval flex 15",
+      "flex 15 gal",
+      "fluval flex 57 L",
+      "fluval flex 2.0 15"
+    ],
+    "kind": "kit",
+    "summary": "A 57 L glass tank with a curved front and a filter hidden at the back. In the box: pump, foam, carbon, ceramic rings, a spray bar, an LED light with a remote, a cover and a mat.",
+    "makerTankL": [
+      57,
+      57
+    ],
+    "ratedLph": 500,
+    "sizeCm": [
+      42,
+      39,
+      39
+    ],
+    "goodFor": "A small planted community in a room where looks matter.",
+    "watchOut": "There is no heater, gravel, conditioner, test kit or remote battery in the box, and the button cell for the remote has to stay out of reach of children, because swallowing one can kill. The filter takes up part of the water, so the fish get nearer 47 L than 57.",
+    "priceUsd": [
+      200,
+      230
+    ],
+    "sources": [
+      {
+        "title": "Saltwater Aquarium: Fluval Flex 2.0, 15 gallon",
+        "url": "https://www.saltwateraquarium.com/fluval-flex-2-0-15-gallon-aquarium-kit-freshwater-fish-tank-with-curved-glass-includes-7500k-led-light-lid-and-3-stage-filtration-system/"
+      },
+      {
+        "title": "BRS Fresh: Fluval Flex 2.0, 15 gallon",
+        "url": "https://fresh.bulkreefsupply.com/15-gallon-fluval-flex-2-0-aquarium-fluval.html"
+      },
+      {
+        "title": "That Pet Place: Fluval Flex 2.0, 15 gallon",
+        "url": "https://www.thatpetplace.com/fluval-flex-2-0-15gal"
+      },
+      {
+        "title": "Fluval: Flex 2.0 manual (PDF)",
+        "url": "https://fluvalaquatics.com/us/wp-content/uploads/2025/06/15050-15052-Fluval-Flex-2.0-Series-Aquarium-Kit-Instruction-Manual-INT-EN-1_May13_25_AB_2.pdf"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-spec-v",
+    "brand": "Fluval",
+    "model": "Spec V kit, 5 gallon",
+    "aliases": [
+      "fluval spec 5",
+      "spec v",
+      "spec 5",
+      "fluval spec five",
+      "fluval spec 19 L"
+    ],
+    "kind": "kit",
+    "equipmentId": "tank-kit-nano",
+    "summary": "A long, low 19 L glass tank with the filter in a slot at one end. In the box: pump, foam, carbon, ceramic rings, an LED light and a cover.",
+    "makerTankL": [
+      19,
+      19
+    ],
+    "sizeCm": [
+      52,
+      19,
+      29.5
+    ],
+    "goodFor": "One betta or a shrimp colony on a narrow shelf or desk.",
+    "watchOut": "Bettas can tear their fins in the filter slots and small shrimp slip through them, so cover the slots with sponge, turn the pump down and aim the nozzle at the glass. There is no heater, gravel, conditioner or test kit in the box.",
+    "priceUsd": [
+      154,
+      154
+    ],
+    "sources": [
+      {
+        "title": "BRS Fresh: Fluval Spec, 5 gallon",
+        "url": "https://fresh.bulkreefsupply.com/fluval-spec-5-gallon-aquarium-kit-fluval.html"
+      },
+      {
+        "title": "Saltwater Aquarium: Fluval Spec V",
+        "url": "https://www.saltwateraquarium.com/spec-v-5-gallon-freshwater-aquarium-kit-20-5-x-11-6-x-7-5-white-fluval/"
+      },
+      {
+        "title": "That Pet Place: Fluval Spec 5",
+        "url": "https://www.thatpetplace.com/fluval-spec-5-aquarium-kit-5gal-black"
+      },
+      {
+        "title": "Spec-Tanks: making a Fluval Spec betta friendly",
+        "url": "https://spec-tanks.com/fluval-spec-aquarium-betta-friendly/"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  },
+  {
+    "id": "fluval-plant-9-gallon-kit",
+    "brand": "Fluval",
+    "model": "Plant aquarium kit, 9 gallon",
+    "aliases": [
+      "fluval plant kit",
+      "fluval plant 9",
+      "fluval planted tank kit",
+      "fluval 9 gallon plant aquarium"
+    ],
+    "kind": "kit",
+    "summary": "A 34 L glass tank with a bright plant light, an AquaClear 20 hang-on filter, a glass cover and a mat.",
+    "makerTankL": [
+      34,
+      34
+    ],
+    "sizeCm": [
+      35.6,
+      33,
+      30.5
+    ],
+    "goodFor": "A first planted tank. The light and filter are the ones you would pick if you bought the parts yourself.",
+    "watchOut": "There is no heater, planting soil, conditioner or test kit in the box. Strong light with few plants grows algae, so plant it heavily from the first day.",
+    "priceUsd": [
+      140,
+      140
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval Plant kit, 9 gallon",
+        "url": "https://www.petsmart.com/fish/starter-kits/fluval-plant-fish-tank-aquarium-starter-kit---9-gallons--34-liters-100587.html"
+      }
+    ],
+    "checked": "2027-01",
+    "confidence": "high"
+  }
+]

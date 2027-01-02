@@ -1,0 +1,209 @@
+{
+ "file": "products-filters",
+ "ids": [
+  "hydro-sponge-3",
+  "hydro-sponge-5",
+  "hikari-bacto-surge",
+  "aquarium-co-op-easy-flow-sponge",
+  "top-fin-essentials-5-gallon-kit",
+  "top-fin-essentials-10-gallon-kit",
+  "top-fin-essentials-20-gallon-kit",
+  "top-fin-essentials-29-gallon-kit",
+  "top-fin-essentials-55-gallon-kit",
+  "aqueon-led-10-gallon-kit",
+  "aqueon-led-29-gallon-kit",
+  "aqueon-led-55-gallon-kit"
+ ],
+ "hashes": {
+  "hydro-sponge-3": "780cb52f24c9",
+  "hydro-sponge-5": "a1aa231b50a2",
+  "hikari-bacto-surge": "a78ac8206d1f",
+  "aquarium-co-op-easy-flow-sponge": "805dcfe5b615",
+  "top-fin-essentials-5-gallon-kit": "e9bfd1cab8a8",
+  "top-fin-essentials-10-gallon-kit": "4838308cbeca",
+  "top-fin-essentials-20-gallon-kit": "fcbce518a26c",
+  "top-fin-essentials-29-gallon-kit": "405f1f134320",
+  "top-fin-essentials-55-gallon-kit": "981aaf08bf83",
+  "aqueon-led-10-gallon-kit": "1331cdae6d29",
+  "aqueon-led-29-gallon-kit": "4af559aebc2a",
+  "aqueon-led-55-gallon-kit": "7cab742f6668"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hydro-sponge-3",
+  "hydro-sponge-5",
+  "hikari-bacto-surge",
+  "aquarium-co-op-easy-flow-sponge",
+  "top-fin-essentials-5-gallon-kit",
+  "top-fin-essentials-10-gallon-kit",
+  "top-fin-essentials-20-gallon-kit",
+  "top-fin-essentials-29-gallon-kit",
+  "top-fin-essentials-55-gallon-kit",
+  "aqueon-led-10-gallon-kit",
+  "aqueon-led-29-gallon-kit",
+  "aqueon-led-55-gallon-kit"
+ ],
+ "corrections": [
+  {
+   "id": "hydro-sponge-3",
+   "path": "watchOut",
+   "current": "\"The air pump is not in the box. Shops list this size for 114 L, or 151 L in the PRO version. Squeeze it out in old tank water, never under the tap.\"",
+   "proposed": "\"The air pump is sold separately. Fit a check valve if the pump sits below the tank rim. Squeeze the sponge out in old tank water.\"",
+   "reason": "An unprotected airline can siphon water into the pump during a power cut, creating a flood and electrical hazard. ATI also rates the standard III for 151 L.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/check-valve",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hydro-sponge-5",
+   "path": "makerTankL",
+   "current": "[1,473]",
+   "proposed": "[1,454]",
+   "reason": "ATI rates the standard Hydro-Sponge V for 120 US gallons, approximately 454 L. Some retailers advertise 125 gallons.",
+   "sourceUrl": "https://www.aquariumtechnologyinc.com/store/p7/ATI_Hydro_Sponge_5.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hydro-sponge-5",
+   "path": "watchOut",
+   "current": "\"An air pump is not included, and a deep tank needs a stronger one. Alone it will not pick up the waste of large fish in a 450 L tank, whatever the label says.\"",
+   "proposed": "\"An air pump is not included, and a deep tank needs a stronger one. Fit a check valve if the pump sits below the tank rim. Large fish in a 450 L tank may need extra waste removal.\"",
+   "reason": "Water can siphon through an unprotected airline during a power cut, potentially flooding electrical equipment.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/check-valve",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hikari-bacto-surge",
+   "path": "summary",
+   "current": "\"A fine air-driven sponge with an air diffuser inside, which makes small, quiet bubbles. It comes in three sizes, for about 38, 151 and 284 L.\"",
+   "proposed": "\"A fine air-driven sponge with an air diffuser inside, which makes small, quiet bubbles. It comes in four sizes, for about 38, 151, 284 and 473 L.\"",
+   "reason": "Hikari lists four sizes, including the X-Large filter kit, item 96048.",
+   "sourceUrl": "https://hikariusa.com/water_quality_folder/bacto_surge_sponges.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hikari-bacto-surge",
+   "path": "makerTankL",
+   "current": "[1,284]",
+   "proposed": "[1,473]",
+   "reason": "The X-Large model is rated for 125 US gallons, approximately 473 L.",
+   "sourceUrl": "https://hikariusa.com/water_quality_folder/bacto_surge_sponges.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hikari-bacto-surge",
+   "path": "priceUsd",
+   "current": "[8,16]",
+   "proposed": "[8,26]",
+   "reason": "The available X-Large model costs $25.99 at a US aquarium retailer. The existing upper limit misses this size.",
+   "sourceUrl": "https://fishtanksdirect.com/hikari-bacto-surge-sponge-filter-kit-x-large/",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "hikari-bacto-surge",
+   "path": "watchOut",
+   "current": "\"Shops name the sizes differently, so go by the tank size on the box. Fine sponge clogs sooner than coarse. You need your own air pump and airline.\"",
+   "proposed": "\"Supply an air pump and airline, with a check valve if the pump sits below the tank rim. Rinse in tank water. A new sponge needs time to grow filter bacteria and may absorb some medicines.\"",
+   "reason": "Hikari warns that tap water can damage bacterial filtration, a new sponge lacks beneficial bacteria and the foam may absorb medication. A low-mounted air pump also needs protection against backflow.",
+   "sourceUrl": "https://hikariusa.com/water_quality_folder/bacto_surge_sponges.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-essentials-5-gallon-kit",
+   "path": "watchOut",
+   "current": "\"There is no heater in this size, and a betta needs one. Also missing: water conditioner, gravel, food and a liquid test kit.\"",
+   "proposed": "\"Add a heater for a betta and keep the flow gentle. Cover the filter intake with a sponge for shrimp and small snails. Water conditioner, gravel, food and a liquid test kit are extra.\"",
+   "reason": "The recommended shrimp and small snails can be drawn into the supplied power filter. Long-finned bettas also struggle in strong currents.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-essentials-10-gallon-kit",
+   "path": "watchOut",
+   "current": "\"Missing: water conditioner, gravel, food, plants and a liquid test kit. The light is fine for easy plants only.\"",
+   "proposed": "\"Keep the flow gentle for a betta and guard the intake for small snails. Water conditioner, gravel, food, plants and a liquid test kit are extra. The light suits easy plants.\"",
+   "reason": "The recommended livestock includes a betta and snails. An uncovered power-filter intake can catch long fins and small snails.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-essentials-29-gallon-kit",
+   "path": "watchOut",
+   "current": "\"Missing: water conditioner, gravel, food, a liquid test kit and a stand. It is taller than it is deep, so the base is no wider than that of the 76 L kit.\"",
+   "proposed": "\"Water conditioner, gravel, food, a liquid test kit and a stand are extra. The base is about 77 by 32 cm, nearly 16 cm longer than the 76 L kit. Support the whole base.\"",
+   "reason": "The front-to-back depth is similar, but the larger tank needs substantially more support along its length. The existing comparison could lead someone to use an undersized stand.",
+   "sourceUrl": "https://www.petsmart.com/fish/starter-kits/top-fin-essentials-all-in-one-aquarium-starter-kit---29-gallon-fish-tank-104184.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-led-10-gallon-kit",
+   "path": "sizeCm",
+   "current": "[51.4,26.7,31.9]",
+   "proposed": "[51.4,26.7,33.8]",
+   "reason": "The current height is for the bare aquarium. Aqueon's catalog gives the complete LED kit an item height of 13.3125 inches, approximately 33.8 cm.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-led-10-gallon-kit",
+   "path": "watchOut",
+   "current": "\"Missing: gravel, decor, a liquid test kit and a stand. The heater is fixed at about 25 degrees C and cannot be adjusted.\"",
+   "proposed": "\"Gravel, decor, a liquid test kit and a stand are extra. The heater is fixed at about 25 degrees C. For a betta, keep the flow gentle and protect long fins with an intake sponge.\"",
+   "reason": "The included QuietFlow 10 is a power filter. Bettas with long fins can struggle against strong currents and get caught at the intake.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-led-29-gallon-kit",
+   "path": "sizeCm",
+   "current": "[76.8,31.8,47.6]",
+   "proposed": "[76.8,31.8,54.6]",
+   "reason": "Aqueon's catalog lists the LED kit at 21.5 inches high. The current 47.6 cm measurement is the bare tank height.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-led-55-gallon-kit",
+   "path": "sizeCm",
+   "current": "[122.6,32.4,53.3]",
+   "proposed": "[122.6,32.4,60.3]",
+   "reason": "Aqueon's catalog lists the LED kit at 23.75 inches high. The current 53.3 cm measurement is the bare tank height.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-led-55-gallon-kit",
+   "path": "summary",
+   "current": "\"A 208 L glass tank 122 cm long, with an LED hood, a QuietFlow hang-on filter and cartridge, a preset heater, a stick-on thermometer, a net, and samples of food and conditioner.\"",
+   "proposed": "\"A 208 L glass tank 122 cm long, with two LED hoods, a QuietFlow hang-on filter and two cartridges, a 200 W preset heater, a stick-on thermometer, a net, and samples of food and conditioner.\"",
+   "reason": "Aqueon lists two LED hoods, two large filter cartridges and a 200 W preset heater for the 55-gallon kit.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=14",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "top-fin-essentials-5-gallon-kit",
+   "note": "PetSmart's specification text mistakenly mentions 10 gallons, although the title, stated capacity and dimensions support the recorded 19 L size."
+  },
+  {
+   "id": "aqueon-led-29-gallon-kit",
+   "note": "A $160 listing exists, but other US listings range from about $175 to $230. The single-price estimate is poorly representative of current availability."
+  }
+ ]
+}

@@ -1,11 +1,10 @@
 import { library } from "../../../copy/library";
-import type { Kb, Material, Species } from "../../../data";
-import { soilIssues } from "../../../domain/compatibility";
+import type { Kb, Material } from "../../../data";
+import { materialClashes } from "../../../domain/materialClash";
+import type { MaterialClash } from "../../../domain/materialClash";
 import { listNames, pluralName } from "../../../domain/names";
-import { DIRT_ID } from "../../../domain/substrate";
 import type { Issue, TankDesign } from "../../../domain/types";
 import { movedBy } from "../../../domain/water";
-import { keptWhere } from "./fit";
 
 export const MATERIAL_TYPES = ["substrate", "rock", "wood", "botanical", "decor-material"] as const;
 export const EFFECTS = ["none", "hard", "soft", "tint"] as const;
@@ -44,87 +43,43 @@ export function effectLine(m: Chemistry): string {
     .join(", ");
 }
 
-const fromSoftWater = (s: Species): boolean =>
-  s.flags.includes("blackwater") || (s.gh[1] <= 12 && s.ph[1] <= 7.2);
-const needsHardWater = (s: Species): boolean => s.flags.includes("hard-water") || s.gh[0] >= 8;
-const needsAlkaline = (s: Species): boolean => s.ph[0] >= 7;
-const touchesBottom = (s: Species): boolean =>
-  s.flags.some((f) => f === "fine-sand" || f === "burrower" || f === "digger");
-
 /** Where a material works against the animals in the tank. */
-export function materialIssues(design: TankDesign, kb: Kb, m: Material): Issue[] {
+export const materialIssues = (design: TankDesign, kb: Kb, m: Material): Issue[] =>
+  materialClashes(design, kb, m).map((clash) => issueOf(clash, m));
+
+/** What a clash is called, for its own line or as the verdict on a product made of it. */
+export function clashTitle(clash: MaterialClash): string {
+  switch (clash.rule) {
+    case "soil":
+      return clash.issue.title;
+    case "raises":
+    case "lowers":
+      return moveName(clash.moves, clash.rule);
+    default:
+      return copy.clash[clash.rule].title;
+  }
+}
+
+function issueOf(clash: MaterialClash, { id }: Material): Issue {
+  if (clash.rule === "soil") return clash.issue;
   const say = copy.clash;
-  const issues: Issue[] = [];
-  const add = (
-    rule: string,
-    severity: Issue["severity"],
-    topic: Issue["topic"],
-    animals: readonly Species[],
-    title: string,
-    detail: (names: string) => string,
-  ): void => {
-    if (!animals.length) return;
-    issues.push({
-      id: `${rule}:${m.id}`,
-      severity,
-      topic,
-      title,
-      detail: detail(listNames(animals.map((s) => pluralName(s.name)))),
-      speciesIds: animals.map((s) => s.id),
-    });
-  };
-
-  // The library keeps this rating for metals, rocks and wood that belong out of the water, whoever lives in it.
-  if (m.safeForBottomDwellers === "no")
-    issues.push({
-      id: `material-unsafe:${m.id}`,
-      severity: "stop",
-      topic: "substrate",
-      title: say.unsafe.title,
-      detail: say.unsafe.detail,
-      speciesIds: [],
-    });
-
-  const raised = movedBy(m, "raises");
-  if (raised)
-    add(
-      "material-raises",
-      "warn",
-      raised === "ph" ? "ph" : "hardness",
-      keptWhere(design, kb, fromSoftWater),
-      moveName(raised, "raises"),
-      (names) => say.raises(names, say.tests[raised]),
-    );
-  const lowered = movedBy(m, "lowers");
-  if (lowered)
-    add(
+  const names = listNames(clash.animals.map((s) => pluralName(s.name)));
+  const moves = "moves" in clash ? clash.moves : null;
+  const [rule, detail] = {
+    unsafe: () => ["material-unsafe", say.unsafe.detail],
+    rough: () => ["material-bottom", say.rough.detail(names)],
+    raises: () => ["material-raises", say.raises(names, say.tests[moves ?? "both"])],
+    lowers: () => [
       "material-lowers",
-      "warn",
-      lowered === "ph" ? "ph" : "hardness",
-      keptWhere(
-        design,
-        kb,
-        (s) =>
-          (m.hardness === "lowers" && needsHardWater(s)) || (m.ph === "lowers" && needsAlkaline(s)),
-      ),
-      moveName(lowered, "lowers"),
-      (names) => say.lowers(names, say.tests[lowered], say.needs[lowered]),
-    );
-  if (m.id === DIRT_ID)
-    issues.push(
-      ...soilIssues(
-        design,
-        keptWhere(design, kb, () => true),
-      ),
-    );
-  else if (m.safeForBottomDwellers === "caution")
-    add(
-      "material-bottom",
-      "note",
-      "substrate",
-      keptWhere(design, kb, touchesBottom),
-      say.rough.title,
-      say.rough.detail,
-    );
-  return issues;
+      say.lowers(names, say.tests[moves ?? "both"], say.needs[moves ?? "both"]),
+    ],
+  }[clash.rule]();
+  return {
+    id: `${rule}:${id}`,
+    severity: clash.severity,
+    topic: moves === null ? "substrate" : moves === "ph" ? "ph" : "hardness",
+    title: clashTitle(clash),
+    detail,
+    speciesIds: clash.animals.map((s) => s.id),
+  };
 }

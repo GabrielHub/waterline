@@ -13,7 +13,11 @@ export interface AssetEntry {
   /** Hardscape, decor and equipment: x, y, z in metres. */
   size?: readonly number[];
   category?: string;
-  /** Equipment: what holds it, and which height of it belongs at the rim of the tank or on the water, metres. */
+  /**
+   * Equipment, and ornaments that do not stand on the bed: what holds it, and which height of it belongs at the rim of
+   * the tank or on the water, metres. An ornament of type "glass" hangs below the surface by a suction cup, one of type
+   * "surface" drifts on it.
+   */
   mount?: {
     type: string;
     rimY?: number;

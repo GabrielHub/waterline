@@ -4,7 +4,7 @@ import type { BudgetSwap } from "../../../domain/budget";
 import { waterChangeFor, whatIf } from "../../../domain/chemistry";
 import { nitrateTarget } from "../../../domain/limits";
 import type { ChemistryPoint } from "../../../domain/chemistry";
-import { withAdditions } from "../../../domain/compatibility";
+import { checkTank, withAdditions } from "../../../domain/compatibility";
 import { checkFlow } from "../../../domain/flow";
 import {
   fixtureKb,
@@ -17,17 +17,18 @@ import { countName } from "../../../domain/names";
 import { animalsInside } from "../../../domain/readings";
 import type { Measure } from "../../../domain/readings";
 import { daysSince } from "../../../domain/days";
-import { schedule } from "../../../domain/schedule";
+import { toFix, sortIssues } from "../../../domain/toFix";
 import { METRIC } from "../../../domain/units";
 import type { Issue, Preferences, TankDesign, WaterTest } from "../../../domain/types";
 import { withTest } from "../../../domain/water";
 import { toFile } from "../../../domain/tankFile";
 import { fromFile } from "../../../domain/readTankFile";
 import { assetFor, bedAmount, floorLoad, hardeningBed, stones } from "./ground";
+import { partOf } from "./conflicts";
 import { nextSteps } from "./next";
 import { plantingPlan } from "./planting";
 import { checkEquipment, heaterSize } from "./sizing";
-import { byGravity, formatMeasure, partOfWater, readings } from "./water";
+import { byGravity, formatMeasure, partOfWater, readings, withNewTest } from "./water";
 import { swapLabel } from "./swaps";
 import { applyTrial, isTrying, NO_TRIAL, outlook } from "./whatIf";
 import type { Start, Trial } from "./whatIf";
@@ -310,6 +311,27 @@ describe("water readings", () => {
       tempC: design.water.tempC,
     });
     expect(withTest(design, test({ nitrate: 10 })).water).toBeUndefined();
+  });
+
+  it("saves a corrected test over the old one, and its values over those it brought", () => {
+    const before = runningTank();
+    const typo = { ...before, ...withNewTest(before, test({ id: "a", ammonia: 4, ph: 4.7 })) };
+    expect(typo.water.ph).toBe(4.7);
+    const right = { ...typo, ...withNewTest(typo, test({ id: "a", ammonia: 0.4, ph: 7.4 })) };
+    expect(right.tests).toHaveLength(1);
+    expect(right.tests[0]).toMatchObject({ id: "a", ammonia: 0.4, ph: 7.4 });
+    expect(right.water.ph).toBe(7.4);
+    // Without a pH in it, the plan goes back to its own.
+    const without = { ...typo, ...withNewTest(typo, test({ id: "a", ammonia: 0.4 })) };
+    expect(without.water.ph).toBe(before.water.ph);
+    // Moved back before another test, it no longer says what the pH is.
+    const two = { ...right, ...withNewTest(right, test({ id: "b", ph: 7 })) };
+    const moved = {
+      ...two,
+      ...withNewTest(two, test({ id: "b", ph: 7, at: "2026-04-01T12:00:00Z" })),
+    };
+    expect(moved.tests.map((t) => t.id)).toEqual(["b", "a"]);
+    expect(moved.water.ph).toBe(7.4);
   });
 
   it("does not let an older test replace a newer value", () => {
@@ -621,10 +643,10 @@ describe("what to do next", () => {
     nextSteps(
       design,
       {
-        issues: found,
+        issues: sortIssues(found, design.watching).items,
         rows: readings(design, kb, METRIC),
         checks: checkEquipment(design, kb, METRIC),
-        tasks: own && design.status !== "planning" ? schedule(design, kb, { now: NOW }) : null,
+        inUse: own && design.status !== "planning",
         setup: { over, limit: 300 },
         buying:
           own && design.status === "planning"
@@ -673,43 +695,43 @@ describe("what to do next", () => {
     expect(steps(tested({ ph: 7 })).some((s) => s.id.endsWith("-test"))).toBe(false);
   });
 
-  it("does not ask for tests or jobs before the tank is filled", () => {
+  it("does not ask for tests before the tank is filled", () => {
     const ids = steps({ ...runningTank(), status: "planning" }).map((s) => s.id);
     expect(ids).not.toContain("no-test");
-    expect(ids).not.toContain("today");
   });
 
   it("leads from a plan without problems to a tank that is ready for animals", () => {
     const plan: TankDesign = { ...calm, status: "planning" };
     const found = steps(plan, 0, [
-      issue("rock-soft-fish", { severity: "note", topic: "hardness" }),
+      issue("substrate-grain", { severity: "note", topic: "substrate" }),
       issue("bullying"),
     ]);
+    // A caution is something to fix, as it is on Stock, and a plan is changed most easily before anything is bought.
     expect(found).toMatchObject([
       { id: "bullying:tetra" },
-      { id: "buy", place: "costs", title: planCopy.overview.start.buy },
+      { id: "substrate-grain:tetra", health: "warn" },
+      { id: "buy", place: "shopping", title: planCopy.overview.start.buy },
       { id: "fill", place: "jobs" },
-      { id: "rock-soft-fish:tetra" },
     ]);
     // Nobody buys the sample tank, and one that is filled has other work.
     for (const list of [steps(plan, 0, [], false), steps(calm)])
       expect(list.some((s) => s.id === "buy" || s.id === "fill")).toBe(false);
   });
 
-  it("puts conflicts before routine jobs, most serious first", () => {
-    const found = steps(calm, 0, [
-      issue("rock-soft-fish", { severity: "note", topic: "hardness", fix: "Choose inert rocks" }),
+  it("puts conflicts before the next test, most serious first", () => {
+    const old = {
+      ...calm,
+      tests: calm.tests.map((t) => ({ ...t, at: "2026-03-01T10:00:00.000Z" })),
+    };
+    const found = steps(old, 0, [
+      issue("wood-acid", { severity: "note", topic: "hardness", fix: "Choose other wood" }),
       issue("bullying"),
       issue("predation", { severity: "stop" }),
     ]);
     const at = (id: string) => found.findIndex((s) => s.id.startsWith(id));
-    expect([at("predation"), at("bullying")]).toEqual([0, 1]);
-    expect(at("rock-soft-fish")).toBeGreaterThan(at("bullying"));
-    expect(at("today")).toBeGreaterThan(at("rock-soft-fish"));
-    expect(found[at("rock-soft-fish")]).toMatchObject({
-      detail: "Choose inert rocks",
-      place: "pieces",
-    });
+    expect(at("predation")).toBe(0);
+    expect(at("old-test")).toBe(found.length - 1);
+    expect(found[at("wood-acid")]).toMatchObject({ detail: "Choose other wood", place: "pieces" });
   });
 
   it("links each conflict to where it can be changed", () => {
@@ -743,24 +765,43 @@ describe("what to do next", () => {
     expect(cold.some((s) => s.id.startsWith("temp-low"))).toBe(false);
   });
 
-  it("counts the same jobs as due today as the list of jobs", () => {
-    const design = runningTank({ tasksDone: {} });
-    const today = schedule(design, kb, { now: NOW }).filter((t) => t.dueIn === 0);
-    expect(today.length).toBeGreaterThan(0);
-    expect(steps(design).find((s) => s.id === "today")?.title).toBe(
-      planCopy.overview.dueToday(today.length),
+  it("does not ask for a test of the sample tank", () => {
+    expect(steps(runningTank(), 0, [], false).map((s) => s.id)).not.toContain("no-test");
+  });
+
+  it("lists the problems that Stock and Tank count", () => {
+    const mix: TankDesign = {
+      ...calm,
+      livestock: [
+        { speciesId: "white-cloud-minnow", count: 8 },
+        { speciesId: "cardinal-tetra", count: 8 },
+      ],
+    };
+    const { items } = toFix(mix, kb);
+    const ids = steps(mix, 0, checkTank(mix, kb)).map((s) => s.id);
+    // Equipment is checked by the plan itself, and a reading outranks the rule about the same value.
+    const shared = items.filter(
+      (i) => !partOf(i) && i.topic !== "cycle" && i.topic !== "temperature",
     );
+    for (const { id } of shared) expect(ids).toContain(id);
   });
 
-  it("gives no jobs for the sample tank", () => {
-    const ids = steps(runningTank(), 0, [], false).map((s) => s.id);
-    for (const id of ["today", "overdue", "no-test"]) expect(ids).not.toContain(id);
+  it("leaves out what the owner keeps and watches", () => {
+    const found = [issue("predation")];
+    const watching = { ...calm, watching: [{ id: "predation:tetra", severity: "warn" as const }] };
+    expect(steps(calm, 0, found).map((s) => s.id)).toContain("predation:tetra");
+    expect(steps(watching, 0, found).map((s) => s.id)).not.toContain("predation:tetra");
   });
 
-  it("warns about the budget only while it can still be changed", () => {
-    const ids = (design: TankDesign) => steps(design, 120).map((s) => s.id);
-    expect(ids({ ...runningTank(), status: "planning" })).toContain("budget");
-    expect(ids(runningTank())).not.toContain("budget");
+  it("says what goes over the budget where the money is spent, and only while it can still be changed", () => {
+    const planned: TankDesign = { ...calm, status: "planning" };
+    const over = steps(planned, 120);
+    // It was seen and accepted when the plan was chosen, so it does not push the shopping down.
+    expect(over.map((s) => s.id)).toEqual(["buy", "fill"]);
+    expect(over[0].detail).toContain(planCopy.overview.start.buyOver("$120", "$300"));
+    expect(steps(planned).find((s) => s.id === "buy")?.detail).not.toContain("over your limit");
+    expect(steps(planned, 120, [], false).map((s) => s.id)).toEqual(["budget"]);
+    expect(steps(calm, 120).map((s) => s.id)).not.toContain("budget");
   });
 });
 

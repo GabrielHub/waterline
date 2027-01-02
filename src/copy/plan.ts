@@ -21,6 +21,7 @@ export const planCopy = {
     label: "Plan sections",
     /** The way back to the first step, above all sections. */
     top: "To do",
+    shopping: "Shopping list",
     water: "Water",
     forecast: "Forecast",
     equipment: "Equipment",
@@ -31,7 +32,7 @@ export const planCopy = {
   },
 
   overview: {
-    /** The floating title of the page. */
+    /** The floating title of the page. Each job of the day counts. */
     toDo: (n: number) => (n === 0 ? "Nothing to do" : `${n} to do`),
     toDoSpoken: (n: number) =>
       n === 0 ? "Plan: nothing to do" : n === 1 ? "Plan: 1 thing to do" : `Plan: ${n} things to do`,
@@ -63,11 +64,12 @@ export const planCopy = {
     /** While the filter matures, for a tank that has animals in its plan. */
     cyclingAnimals:
       "If animals are already in your tank, feed lightly and test for ammonia and nitrite every day.",
+    cyclingAnimalsIn: "Until then, feed lightly and test for ammonia and nitrite every day.",
     cyclingGuide: "How to protect them",
     started: "Filled on",
     editTank: "Change tank size or animals",
-    overdue: (n: number) => (n === 1 ? "1 job is overdue" : `${n} jobs are overdue`),
-    dueToday: (n: number) => (n === 1 ? "1 job is due today" : `${n} jobs are due today`),
+    /** Over the jobs of today and those that are late. */
+    due: (n: number) => (n === 1 ? "1 job is due" : `${n} jobs are due`),
     check: (part: string) => `Check the ${part}`,
     noFilter: "Your tank has no filter",
     /** The way from a plan to a tank with animals. */
@@ -75,7 +77,10 @@ export const planCopy = {
       buy: "Buy the tank and equipment",
       buyRest: "Buy what you still need",
       buyDetail: (price: string) =>
-        `Without the animals, that costs ${price}. The list shows the price of each part.`,
+        `Without the animals, that costs ${price}. Take the list with you and tick off what you have.`,
+      /** Follows when that, with the animals, is more than the reader wants to spend. */
+      buyOver: (amount: string, limit: string) =>
+        `What is left to buy is about ${amount} over your limit of ${limit}.`,
       fill: "Fill your tank, then wait 4 to 8 weeks",
       fillDetail:
         "Your filter needs that time to build up the bacteria that break down waste. Animals can move in after that.",
@@ -93,6 +98,7 @@ export const planCopy = {
       /** Opens the 3D tank, where pieces are added, moved and removed. */
       pieces: "Change rocks and wood",
       plants: "Change plants",
+      shopping: "See shopping list",
       costs: "See costs",
       jobs: "See jobs",
       /** Opens the animals page, which also shows the water they share. */
@@ -117,6 +123,11 @@ export const planCopy = {
     /** Heads the readings. What is wrong with them is said once, at the top of the page. */
     title: (when: string) => `Water, tested ${when}`,
     none: "No water tests logged",
+    /** Before the tank is filled. */
+    planned: "Water for your tank",
+    plannedDetail:
+      "Your first test comes after you fill your tank. Until then, the plan uses estimates.",
+    targets: "Target values",
     good: "Your latest readings look good.",
     /** What is wrong with a reading, for the top of the page. */
     headline: {
@@ -224,6 +235,7 @@ export const planCopy = {
     },
     form: {
       title: "Log a water test",
+      edit: "Edit water test",
       intro: "Enter only the readings you took. Leave the rest blank.",
       date: "Date",
       note: "Note",
@@ -253,6 +265,7 @@ export const planCopy = {
     history: {
       title: (n: number) => (n === 1 ? "View 1 test" : `View all ${n} tests`),
       chart: (measure: string) => `${measure} over time`,
+      edit: (date: string) => `Edit test from ${date}`,
       remove: (date: string) => `Delete test from ${date}`,
       removed: "Water test deleted",
       dayLabel: "Date",
@@ -588,47 +601,27 @@ export const planCopy = {
     unknown: "This plant is no longer listed. Remove it and choose another.",
   },
 
+  /** What to buy and in which order. The names of the things and of the trips come with the list. */
+  shopping: {
+    title: "Your shopping list",
+    nothing: "Nothing left to buy",
+    /** Follows a price: "$333 to $660 left to pay". */
+    left: "left to pay",
+    has: (n: number, all: number) => `you have ${n} of ${all}`,
+    complete: "You have all of it",
+    /** Before one or two names: "For example Aqueon Pro 100 or Fluval M100" */
+    products: "For example",
+    or: " or ",
+    about: (thing: string) => `Read about: ${thing}`,
+    copy: "Copy as text",
+    copied: "Shopping list copied",
+    copyFailed: "The list was not copied. Print it instead.",
+    print: "Print list",
+  },
+
   costs: {
     setup: "Setup costs",
     monthly: "Monthly costs",
-    owned: "not counted",
-    /** "You already own the tank and the stand." What is chosen here is left out of the sums. */
-    own: {
-      start: "You already own",
-      /** Stands in for the start while nothing is owned: "You still need everything on this list." */
-      need: "You still need",
-      everything: "everything on this list",
-      more: (first: string, n: number) => `${first} and ${n} more`,
-      question: "What do you already own?",
-      change: (now: string) => `Change what you already own, now ${now}`,
-      choose: (need: string) => `Choose what you already own. You still need ${need}`,
-      names: {
-        tank: "the tank",
-        stand: "the stand",
-        lid: "the lid",
-        filter: "the filter",
-        air: "the air pump",
-        heater: "the heater",
-        light: "the light",
-        co2: "the CO2",
-        substrate: "the substrate",
-        hardscape: "the rock and wood",
-        plants: "the plants",
-        "test-kit": "the test kit",
-        conditioner: "the conditioner",
-        tools: "the tools",
-        animals: "the animals",
-      },
-    },
-    /** The setup costs in a few sums. Each opens to show what is in it. */
-    sums: {
-      tank: "Tank and stand",
-      equipment: "Equipment",
-      plants: "Plants and tank bottom",
-      animals: "Animals",
-      care: "Supplies",
-    },
-    parts: (n: number) => (n === 1 ? "Show 1 item" : `Show ${n} items`),
     limits: "Your budget",
     budget: "Setup budget",
     monthlyBudget: "Monthly budget",
@@ -639,6 +632,7 @@ export const planCopy = {
     swaps: {
       fixed: {
         framed: "Use a framed tank",
+        kit: "Use a starter kit",
         light: "Use a basic light",
         "no-co2": "Leave out CO2",
         sand: "Switch to sand",
@@ -656,24 +650,21 @@ export const planCopy = {
         : once
           ? `Saves about ${once} up front.`
           : `Saves about ${monthly} a month.`,
-    stages: "View costs by stage",
-    beforeAnimals: "Before you add animals",
-    week: (n: number) =>
-      n === 0 ? "Once the filter is ready" : n === 1 ? "1 week later" : `${n} weeks later`,
-    headline: (total: string) => `About ${total} to set up`,
-    /** They follow a large figure: "$336 is about what your tank costs to run for a year." */
+    /** Follows a large figure: "$336 is about what your tank costs to run for a year." */
     yearly: "is about what your tank costs to run for a year",
-    first: "is about what your tank costs to set up",
     /** "Spend up to $700 on setup and $25 a month. Electricity costs $0.186 per kWh." */
     sentence: {
       setup: "Spend up to",
       monthly: "on setup and",
       electricity: "a month. Electricity costs",
     },
-    nothingToBuy: "Nothing left to buy for setup",
     running: (total: string) => `About ${total} a month to run`,
     over: (amount: string, limit: string) => `${amount} over the limit of ${limit}`,
     within: (limit: string) => `Within the limit of ${limit}`,
+    /** Beside a price that has a low and a high end: "About $855, within the limit of $950". */
+    aboutOver: (total: string, amount: string, limit: string) =>
+      `About ${total}, ${amount} over the limit of ${limit}`,
+    aboutWithin: (total: string, limit: string) => `About ${total}, within the limit of ${limit}`,
     note: "Estimates use typical shop prices in US dollars. Second-hand tanks often cost half as much.",
   },
 
@@ -693,6 +684,7 @@ export const planCopy = {
       regular: "Regular jobs",
       done: "Finished",
     },
+    count: (n: number) => (n === 1 ? "1 job" : `${n} jobs`),
     dueIn: (days: number) =>
       days < -1
         ? `${-days} days overdue`
@@ -710,11 +702,27 @@ export const planCopy = {
     markDone: "Mark as done",
     markDoneLabel: (title: string) => `Mark as done (${title})`,
     done: "Job marked as done",
+    /** For a job that was done before today. */
+    otherDay: "Done on another day",
+    otherDayLabel: (title: string) => `Done on another day (${title})`,
+    yesterday: "Yesterday",
+    pickDay: "Another day",
+    doneOn: (day: string) => `Job marked as done on ${day}`,
+    all: "See all jobs",
+    calendar: "Add to calendar",
+    calendarNote: "The file does not follow later changes to your plan. Add it again to update it.",
+    calendarSaved: (file: string) => `Saved ${file}. Open it to add the jobs.`,
     time: "Time you have each week",
   },
 
   print: {
     made: (date: string) => `Printed ${date}`,
+    /** Heads the sheet, because a warning can still stop a bad purchase. */
+    fixFirst: "Fix before you buy",
+    fix: "What to fix",
+    watching: "You are watching",
+    /** At the foot of a trip. */
+    toPay: "To pay",
     size: (l: string, w: string, h: string) => `${l} long, ${w} front to back, ${h} tall`,
     tank: "Tank",
     volume: "Volume",

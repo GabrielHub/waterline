@@ -1,0 +1,189 @@
+{
+ "file": "products-gear",
+ "ids": [
+  "hygger-hg978",
+  "hygger-hg999",
+  "chihiros-wrgb-2-slim",
+  "chihiros-wrgb-2-pro",
+  "twinstar-e-series-v",
+  "current-usa-serene",
+  "tetra-whisper-10",
+  "tetra-whisper-40",
+  "tetra-whisper-60",
+  "tetra-whisper-100",
+  "aquarium-co-op-usb-air-pump",
+  "hygger-mini-air-pump"
+ ],
+ "hashes": {
+  "hygger-hg978": "916e70c74fd3",
+  "hygger-hg999": "469d667363b1",
+  "chihiros-wrgb-2-slim": "ba1641f947fe",
+  "chihiros-wrgb-2-pro": "bf8e66f66ae4",
+  "twinstar-e-series-v": "88cf11210127",
+  "current-usa-serene": "308a130ee588",
+  "tetra-whisper-10": "3806f4a9a27c",
+  "tetra-whisper-40": "0d27b26e4ad1",
+  "tetra-whisper-60": "6e5caf92aeb4",
+  "tetra-whisper-100": "3e1565ed45e5",
+  "aquarium-co-op-usb-air-pump": "b212e67edd52",
+  "hygger-mini-air-pump": "a9078cf818d5"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hygger-hg978",
+  "hygger-hg999",
+  "chihiros-wrgb-2-slim",
+  "chihiros-wrgb-2-pro",
+  "twinstar-e-series-v",
+  "current-usa-serene",
+  "tetra-whisper-10",
+  "tetra-whisper-40",
+  "tetra-whisper-60",
+  "tetra-whisper-100",
+  "aquarium-co-op-usb-air-pump",
+  "hygger-mini-air-pump"
+ ],
+ "corrections": [
+  {
+   "id": "hygger-hg978",
+   "path": "watchOut",
+   "current": "\"After a power cut its clock starts again at 6 in the morning, so check it. Do not plug it into a timer while using the 24 hour mode, because each switch on resets the clock.\"",
+   "proposed": "\"Keep the control box dry because it is not waterproof. After a power cut the clock resets to 6 in the morning. Avoid external timers in 24 hour mode.\"",
+   "reason": "The manual specifically warns of electric shock if the control switch gets wet, despite the light bar's water resistance.",
+   "sourceUrl": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-978-USER-MANUAL.pdf#page=5",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hygger-hg999",
+   "path": "watchOut",
+   "current": "\"Eight periods are fiddly to enter on the small control box. Start with one block of six to eight hours and add more once the plants have settled.\"",
+   "proposed": "\"Keep the control box dry because it is not waterproof. Eight periods are fiddly to enter. Start with six to eight hours of light and increase gradually.\"",
+   "reason": "Hygger explicitly warns that the controller lacks waterproofing, despite the fixture's IP68 rating.",
+   "sourceUrl": "https://www.hygger-online.com/how-to-program-hygger-999-aquarium-light/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "chihiros-wrgb-2-slim",
+   "path": "summary",
+   "current": "\"A thin, strong planted tank light with red, green, blue and white lights, controlled by a phone app. Sizes run from 23 W for a 30 cm tank to 90 W for a 120 cm tank.\"",
+   "proposed": "\"A thin, strong planted tank light with red, green and blue LEDs, controlled by a phone app. Sizes run from 23 W for a 30 cm tank to 90 W for a 120 cm tank.\"",
+   "reason": "The Slim uses three RGB channels. It produces white light by mixing colours and lacks the Pro's separate white channel.",
+   "sourceUrl": "https://www.aquasabi.de/Chihiros-LED-System-Series-WRGB-II-Slim",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "chihiros-wrgb-2-slim",
+   "path": "watchOut",
+   "current": "\"Without CO2 it can grow more algae than plants, so run it low. Shops give different lumen figures for the same light, so compare watts instead.\"",
+   "proposed": "\"Run it low without CO2. Mount it at least 6 cm above the water, outside the hood. Use a cover panel with air pumps or CO2 diffusers. Unplug it and let it cool before touching.\"",
+   "reason": "The manual specifies minimum clearance, protection from spray and a burn hazard. Enclosing the fixture also impairs cooling.",
+   "sourceUrl": "https://manuals.plus/m/f87be27217c004b902c6167984f5f6123318d47fda44c8c727219ff31b59f49d.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "chihiros-wrgb-2-pro",
+   "path": "watchOut",
+   "current": "\"Far too strong for a low tech tank. Plan for CO2 first, then start at a low setting and raise it over several weeks.\"",
+   "proposed": "\"Start low and raise brightness gradually. Mount it at least 6 cm above the water, outside the hood. Use a cover panel with air pumps or CO2 diffusers. Unplug it and let it cool before touching.\"",
+   "reason": "The manufacturer's manual warns about hot surfaces, water droplets and inadequate clearance. Brightness is adjustable for different setups.",
+   "sourceUrl": "https://www.aquasabi.de/cdn/chihiros/Gebrauchsanweisung%20WRGB2%20PRO.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "twinstar-e-series-v",
+   "path": "summary",
+   "current": "\"A planted tank light made for rimless glass, dimmed by phone over Bluetooth. Sizes run from the 200E for 20 cm tanks to the 900E for tanks of 90 to 100 cm.\"",
+   "proposed": "\"A planted tank light made for rimless glass, dimmed by phone over Bluetooth. Sizes run from the 200E for 20 cm tanks to the 1200E for tanks of 120 to 130 cm.\"",
+   "reason": "Twinstar lists the 1200E with a maximum tank width of 130 cm. Both cited US shops also list this model.",
+   "sourceUrl": "https://twinstarkorea.com/e-line/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "twinstar-e-series-v",
+   "path": "priceUsd",
+   "current": "[104,430]",
+   "proposed": "[104,285]",
+   "reason": "Buce Plant lists the E Series V range at $104.99 to $284.99, including the 1200E. Glass Aqua's $429.99 listing is for the SA Series.",
+   "sourceUrl": "https://buceplant.com/products/twinstar-led-e-series-vr-v-aquarium-light-fixture",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "current-usa-serene",
+   "path": "watchOut",
+   "current": "\"The company said in 2023 that it was closing and its website is gone. Expect no support, spares or app updates, and choose a current brand for a new tank.\"",
+   "proposed": "\"Current USA still provides setup guides. Vita sells replacement parts and offers support. App setup requires 2.4 GHz Wi-Fi. Use a GFCI-protected outlet and a drip loop.\"",
+   "reason": "The manufacturer's website remains active and directs buyers to Vita, which offers parts, app instructions and a warranty. The [installation guide](https://s7d2.scene7.com/is/content/PetSmart/5328144_SERENECOLORLEDAQUARIUMLIGHT48ININ#page=1) requires electrical protection.",
+   "sourceUrl": "https://aquaticvita.com/products/serene-colorplus-smart-led-light",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tetra-whisper-40",
+   "path": "watchOut",
+   "current": "\"Only one outlet, so two sponges need a splitter. Add a check valve, or stand the pump above the water line.\"",
+   "proposed": "\"Two sponges need a splitter. Fit a check valve or place the pump on a secure shelf at least 30 cm above the water level, beside the tank.\"",
+   "reason": "Tetra specifies the minimum height and warns against placing the pump directly over the aquarium to prevent backflow and electric shock.",
+   "sourceUrl": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/aeration/twapmanual_0904enspfr.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-whisper-100",
+   "path": "watchOut",
+   "current": "\"Too strong for a single small sponge. For a very deep tank, look at Tetra’s deep water pumps instead.\"",
+   "proposed": "\"Too strong for a single small sponge. Fit a check valve on each line or place the pump at least 30 cm above the water, beside the tank. For very deep tanks, consider Tetra’s deep water pumps.\"",
+   "reason": "The manual warns that back-siphoning can cause electric shock. This record omits the protection needed on a dual-outlet pump.",
+   "sourceUrl": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/aeration/twapmanual_0904enspfr.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquarium-co-op-usb-air-pump",
+   "path": "aliases",
+   "current": "[\"aquarium coop air pump\",\"co-op usb air pump\",\"usb nano air pump\",\"aquarium co-op nano air pump\",\"battery air pump\"]",
+   "proposed": "[\"aquarium coop air pump\",\"co-op usb air pump\",\"aquarium co-op rechargeable air pump\",\"aquarium co-op battery backup air pump\",\"battery air pump\"]",
+   "reason": "The USB Nano Air Pump was a separate product previously sold by Aquarium Co-Op. Confusing it with the rechargeable model could leave fish without aeration during an outage.",
+   "sourceUrl": "https://forum.aquariumcoop.com/topic/41922-co-op-mini-usb-air-pump/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquarium-co-op-usb-air-pump",
+   "path": "watchOut",
+   "current": "\"The shop says about 20 hours on battery, but the printed manual says 8 hours, or 16 in power saving mode. Plan for the shorter time, and test it once by pulling the plug.\"",
+   "proposed": "\"A full charge lasts about 20 hours, or 40 in power saving mode. Units sold before August 2024 last about 8 or 16 hours. Fit a check valve on each line if the pump sits below the tank rim.\"",
+   "reason": "Aquarium Co-Op distinguishes the older battery from the current one. Its updated manual confirms the longer runtimes and requires backflow protection below the rim.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/aquarium-co-op-air-pump",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hygger-mini-air-pump",
+   "path": "watchOut",
+   "current": "\"The box does not list a check valve. Buy one, because a pump stuck below the water line can siphon the tank on to the floor when the power fails.\"",
+   "proposed": "\"Keep the air stone within 45 cm of the surface. Mount the pump above the water line or fit a check valve to prevent backflow. A check valve is sold separately.\"",
+   "reason": "The HG971 manual limits air stone depth to 45.7 cm. Exceeding that limit can compromise aeration even in a tank within the stated volume range.",
+   "sourceUrl": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-971-USER-MANUAL.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "tetra-whisper-10",
+   "note": "The 38 L maximum is supported. I could not confirm that Tetra specifies a 4 L minimum."
+  },
+  {
+   "id": "twinstar-e-series-v",
+   "note": "Retailers do list 41 W and 50 W versions of the 600E. Twinstar's current specifications give 53 W, so the exact US revision remains uncertain."
+  }
+ ]
+}

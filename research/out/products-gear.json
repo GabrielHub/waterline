@@ -1,0 +1,2934 @@
+[
+  {
+    "id": "aqueon-adjustable-heater-50w",
+    "brand": "Aqueon",
+    "model": "Adjustable Heater 50 W",
+    "aliases": [
+      "aqueon 50w heater",
+      "aqueon submersible glass heater 50w",
+      "aqueon glass adjustable 50 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-50w",
+    "summary": "A glass 50 W heater with a dial that you set between 20 and 31 degrees C. It switches itself off when it overheats or is not properly under water.",
+    "makerTankL": [
+      25,
+      76
+    ],
+    "watts": 50,
+    "sizeCm": [
+      8.9,
+      3.8,
+      26.4
+    ],
+    "goodFor": "A warm room and a tank of about 40 to 75 L. The dial suits a tank that needs something other than the usual 25 degrees C.",
+    "watchOut": "Keep the rubber guard on the end, and unplug the heater 30 minutes before a water change so that the hot glass does not crack. The limit of 76 L assumes a mild room, so go one size up in a cold one.",
+    "priceUsd": [
+      37,
+      40
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: submersible glass heaters",
+        "url": "https://www.aqueon.com/products/heating/submersible-glass-heaters"
+      },
+      {
+        "title": "Chewy: Aqueon glass adjustable heater, 50 W",
+        "url": "https://www.chewy.com/aqueon-glass-adjustable-aquarium/dp/185012"
+      },
+      {
+        "title": "Aqueon: heater tips for cold weather",
+        "url": "https://www.aqueon.com/articles/fish-tank-heater-tips-for-cold-weather"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-adjustable-heater-100w",
+    "brand": "Aqueon",
+    "model": "Adjustable Heater 100 W",
+    "aliases": [
+      "aqueon 100w heater",
+      "aqueon submersible glass heater 100w",
+      "aqueon glass adjustable 100 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A glass 100 W heater with a dial that you set between 20 and 31 degrees C. It switches itself off when it overheats or is not properly under water.",
+    "makerTankL": [
+      76,
+      151
+    ],
+    "watts": 100,
+    "sizeCm": [
+      8.9,
+      3.8,
+      29.2
+    ],
+    "goodFor": "Tanks of about 75 to 120 L, and up to 150 L where the room stays warm.",
+    "watchOut": "Never run it without the rubber guard on the end, and unplug it 30 minutes before the glass comes out of the water. The dial is a guide, so check it against a separate thermometer for the first few days.",
+    "priceUsd": [
+      38,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: submersible glass heaters",
+        "url": "https://www.aqueon.com/products/heating/submersible-glass-heaters"
+      },
+      {
+        "title": "Chewy: Aqueon glass adjustable heater, 100 W",
+        "url": "https://www.chewy.com/aqueon-glass-adjustable-aquarium/dp/185013"
+      },
+      {
+        "title": "Aqueon: heater tips for cold weather",
+        "url": "https://www.aqueon.com/articles/fish-tank-heater-tips-for-cold-weather"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-adjustable-heater-150w",
+    "brand": "Aqueon",
+    "model": "Adjustable Heater 150 W",
+    "aliases": [
+      "aqueon 150w heater",
+      "aqueon submersible glass heater 150w",
+      "aqueon glass adjustable 150 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-150w",
+    "summary": "A glass 150 W heater with a dial that you set between 20 and 31 degrees C. It switches itself off when it overheats or is not properly under water.",
+    "makerTankL": [
+      151,
+      208
+    ],
+    "watts": 150,
+    "sizeCm": [
+      8.9,
+      3.8,
+      33
+    ],
+    "goodFor": "Tanks of about 120 to 200 L with room for a tube up to 33 cm long.",
+    "watchOut": "A single large heater that sticks on can overheat a whole tank, and two smaller ones share that risk at a higher price. Keep the rubber guard on the end, and unplug the heater 30 minutes before the water level drops.",
+    "priceUsd": [
+      44,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: submersible glass heaters",
+        "url": "https://www.aqueon.com/products/heating/submersible-glass-heaters"
+      },
+      {
+        "title": "Walmart: Aqueon submersible aquarium heater listing",
+        "url": "https://www.walmart.com/ip/400093919"
+      },
+      {
+        "title": "Aqueon: glass heater manual (PDF)",
+        "url": "https://www.aqueon.com/products/heating/-/media/95269E7490304CB7901682645CF9CECA.ashx#page=5"
+      }
+    ],
+    "confidence": "low",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-pro-heater-50w",
+    "brand": "Aqueon",
+    "model": "Pro Heater 50 W",
+    "aliases": [
+      "aqueon pro 50",
+      "aqueon pro 50w",
+      "aqueon pro adjustable 50 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-50w",
+    "summary": "A 50 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or if its top tips lower than its bottom, but not when it lies flat.",
+    "makerTankL": [
+      25,
+      76
+    ],
+    "watts": 50,
+    "sizeCm": [
+      3.8,
+      4.4,
+      22.9
+    ],
+    "goodFor": "A tank of about 40 to 75 L with a fish or snail that knocks things about, since the case is plastic and does not shatter.",
+    "watchOut": "Keep the water above the minimum mark when it stands upright, and over the whole heater when it lies flat. It has no display, so you still need a thermometer.",
+    "priceUsd": [
+      45,
+      60
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: Pro adjustable heater",
+        "url": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater"
+      },
+      {
+        "title": "Chewy: Aqueon Pro heater",
+        "url": "https://www.chewy.com/aqueon-pro-aquarium-heater/dp/185083"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-pro-heater-100w",
+    "brand": "Aqueon",
+    "model": "Pro Heater 100 W",
+    "aliases": [
+      "aqueon pro 100",
+      "aqueon pro 100w",
+      "aqueon pro adjustable 100 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A 100 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or if its top tips lower than its bottom, but not when it lies flat.",
+    "makerTankL": [
+      76,
+      151
+    ],
+    "watts": 100,
+    "sizeCm": [
+      3.8,
+      4.4,
+      26.7
+    ],
+    "goodFor": "Tanks of about 75 to 120 L where a glass tube might be broken.",
+    "watchOut": "The maker says up to 151 L, but older shop listings say about 114 L. Trust the lower figure if the room is cool.",
+    "priceUsd": [
+      57,
+      70
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: Pro adjustable heater",
+        "url": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater"
+      },
+      {
+        "title": "Petco: Aqueon Pro 100 W",
+        "url": "https://www.petco.com/product/aqueon-pro-submersible-100w-heater"
+      },
+      {
+        "title": "Chewy: Aqueon Pro heater",
+        "url": "https://www.chewy.com/aqueon-pro-aquarium-heater/dp/185083"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-pro-heater-150w",
+    "brand": "Aqueon",
+    "model": "Pro Heater 150 W",
+    "aliases": [
+      "aqueon pro 150",
+      "aqueon pro 150w",
+      "aqueon pro adjustable 150 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-150w",
+    "summary": "A 150 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or if its top tips lower than its bottom, but not when it lies flat.",
+    "makerTankL": [
+      151,
+      208
+    ],
+    "watts": 150,
+    "sizeCm": [
+      3.8,
+      4.4,
+      32.4
+    ],
+    "goodFor": "Tanks of about 120 to 200 L with boisterous fish.",
+    "watchOut": "Buyers report mixed results with how long recent ones last, so keep the receipt. The price varies a lot between shops.",
+    "priceUsd": [
+      41,
+      65
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: Pro adjustable heater",
+        "url": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater"
+      },
+      {
+        "title": "Chewy: Aqueon Pro heater",
+        "url": "https://www.chewy.com/aqueon-pro-aquarium-heater/dp/185083"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-pro-heater-200w",
+    "brand": "Aqueon",
+    "model": "Pro Heater 200 W",
+    "aliases": [
+      "aqueon pro 200",
+      "aqueon pro 200w",
+      "aqueon pro adjustable 200 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-200w",
+    "summary": "A 200 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or if its top tips lower than its bottom, but not when it lies flat.",
+    "makerTankL": [
+      208,
+      284
+    ],
+    "watts": 200,
+    "sizeCm": [
+      3.8,
+      4.4,
+      32.4
+    ],
+    "goodFor": "Tanks of about 190 to 280 L, or one of a pair in a larger tank.",
+    "watchOut": "At this size a fault matters more. Put it beside the filter outlet, and add a temperature controller or a thermometer with an alarm.",
+    "priceUsd": [
+      66,
+      81
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: Pro adjustable heater",
+        "url": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater"
+      },
+      {
+        "title": "PetSmart: Aqueon Pro Series submersible heater",
+        "url": "https://www.petsmart.com/5369120.html"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-pro-heater-300w",
+    "brand": "Aqueon",
+    "model": "Pro Heater 300 W",
+    "aliases": [
+      "aqueon pro 300",
+      "aqueon pro 300w",
+      "aqueon pro adjustable 300 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-300w",
+    "summary": "A 300 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or if its top tips lower than its bottom, but not when it lies flat.",
+    "makerTankL": [
+      284,
+      379
+    ],
+    "watts": 300,
+    "sizeCm": [
+      3.8,
+      4.4,
+      38.1
+    ],
+    "goodFor": "Tanks of about 280 to 380 L, with at least 38 cm of length under water.",
+    "watchOut": "Two 150 W heaters, one at each end, warm a long tank more evenly and leave you some heat if one fails.",
+    "priceUsd": [
+      69,
+      74
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: Pro adjustable heater",
+        "url": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater"
+      },
+      {
+        "title": "PetSmart: Aqueon Pro Series submersible heater",
+        "url": "https://www.petsmart.com/5369120.html"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-jager-50w",
+    "brand": "EHEIM",
+    "model": "Jager TruTemp 50 W",
+    "aliases": [
+      "eheim jager 50",
+      "eheim jäger 50w",
+      "eheim thermocontrol 50",
+      "jager heater 50w",
+      "eheim 3612"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-50w",
+    "summary": "A glass 50 W heater, set from 18 to 34 degrees C on a ring at the top. A second ring lets you correct the scale against a thermometer.",
+    "makerTankL": [
+      25,
+      60
+    ],
+    "watts": 50,
+    "goodFor": "Tanks of about 25 to 60 L. The scale can be corrected if it does not match your thermometer.",
+    "watchOut": "Hang it upright with the water above the minimum mark, and let it cool in the water for 30 minutes before you lift it out. At about 24 cm it stands tall in a shallow nano tank.",
+    "priceUsd": [
+      30,
+      31
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM Jager TruTemp heater",
+        "url": "https://www.bulkreefsupply.com/eheim-jager-trutemp-aquarium-heater.html"
+      },
+      {
+        "title": "Aquascape Room: EHEIM Jager heater sizes",
+        "url": "https://aquascaperoom.ca/eheim-jager-trutemp-submersible-heater-50-150-watt/"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-jager-75w",
+    "brand": "EHEIM",
+    "model": "Jager TruTemp 75 W",
+    "aliases": [
+      "eheim jager 75",
+      "eheim jäger 75w",
+      "eheim thermocontrol 75",
+      "jager heater 75w",
+      "eheim 3613"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A glass 75 W heater, set from 18 to 34 degrees C on a ring at the top. A second ring lets you correct the scale against a thermometer.",
+    "makerTankL": [
+      60,
+      100
+    ],
+    "watts": 75,
+    "goodFor": "Tanks of about 60 to 100 L, or a pair in a tank of about 150 L.",
+    "watchOut": "Leave it in the water for 20 to 30 minutes before you plug it in, and for 30 minutes after you unplug it, so that the glass does not crack. The maker’s range assumes a lid and a room at 21 degrees C, and some shops advise no more than about 75 L.",
+    "priceUsd": [
+      30,
+      35
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM Jager TruTemp heater",
+        "url": "https://www.bulkreefsupply.com/eheim-jager-trutemp-aquarium-heater.html"
+      },
+      {
+        "title": "Aquascape Room: EHEIM Jager heater sizes",
+        "url": "https://aquascaperoom.ca/eheim-jager-trutemp-submersible-heater-50-150-watt/"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-jager-100w",
+    "brand": "EHEIM",
+    "model": "Jager TruTemp 100 W",
+    "aliases": [
+      "eheim jager 100",
+      "eheim jäger 100w",
+      "eheim thermocontrol 100",
+      "jager heater 100w",
+      "eheim 3614"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A glass 100 W heater, set from 18 to 34 degrees C on a ring at the top. A second ring lets you correct the scale against a thermometer.",
+    "makerTankL": [
+      100,
+      150
+    ],
+    "watts": 100,
+    "goodFor": "Tanks of about 75 to 130 L with a lid, in a normally heated room.",
+    "watchOut": "It has to hang upright, which takes about 32 cm of height, with the water above the minimum mark. The maker’s upper figure of 150 L assumes a lid and is optimistic for an open tank.",
+    "priceUsd": [
+      33,
+      39
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM Jager TruTemp heater",
+        "url": "https://www.bulkreefsupply.com/eheim-jager-trutemp-aquarium-heater.html"
+      },
+      {
+        "title": "Aquascape Room: EHEIM Jager heater sizes",
+        "url": "https://aquascaperoom.ca/eheim-jager-trutemp-submersible-heater-50-150-watt/"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-jager-150w",
+    "brand": "EHEIM",
+    "model": "Jager TruTemp 150 W",
+    "aliases": [
+      "eheim jager 150",
+      "eheim jäger 150w",
+      "eheim thermocontrol 150",
+      "jager heater 150w",
+      "eheim 3616"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-150w",
+    "summary": "A glass 150 W heater, set from 18 to 34 degrees C on a ring at the top. A second ring lets you correct the scale against a thermometer.",
+    "makerTankL": [
+      200,
+      300
+    ],
+    "watts": 150,
+    "goodFor": "Tanks of about 150 to 230 L, or a pair in a larger tank.",
+    "watchOut": "The manual says not to run it from a timer or a second controller. EHEIM rates it for 200 to 300 L and some shops for 150 to 230 L, so choose by the lower range unless the tank has a lid and the room stays warm.",
+    "priceUsd": [
+      33,
+      39
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM Jager TruTemp heater",
+        "url": "https://www.bulkreefsupply.com/eheim-jager-trutemp-aquarium-heater.html"
+      },
+      {
+        "title": "Aquascape Room: EHEIM Jager heater sizes",
+        "url": "https://aquascaperoom.ca/eheim-jager-trutemp-submersible-heater-50-150-watt/"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-jager-200w",
+    "brand": "EHEIM",
+    "model": "Jager TruTemp 200 W",
+    "aliases": [
+      "eheim jager 200",
+      "eheim jäger 200w",
+      "eheim thermocontrol 200",
+      "jager heater 200w",
+      "eheim 3617"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-200w",
+    "summary": "A glass 200 W heater, set from 18 to 34 degrees C on a ring at the top. A second ring lets you correct the scale against a thermometer.",
+    "makerTankL": [
+      300,
+      400
+    ],
+    "watts": 200,
+    "goodFor": "Tanks of about 200 to 300 L that are at least 45 cm tall, so that it can stand upright.",
+    "watchOut": "The manual says not to run it from a timer or a second controller. The limit of 400 L assumes a lid, a room at 21 degrees C and water no warmer than 26 degrees C, so most keepers should count on less.",
+    "priceUsd": [
+      39,
+      40
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM Jager TruTemp heater",
+        "url": "https://www.bulkreefsupply.com/eheim-jager-trutemp-aquarium-heater.html"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/ae/a4/2e/3611_3619_thermocontrol.pdf#page=13"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-jager-250w",
+    "brand": "EHEIM",
+    "model": "Jager TruTemp 250 W",
+    "aliases": [
+      "eheim jager 250",
+      "eheim jäger 250w",
+      "eheim thermocontrol 250",
+      "jager heater 250w",
+      "eheim 3618"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-300w",
+    "summary": "A glass 250 W heater, set from 18 to 34 degrees C on a ring at the top. A second ring lets you correct the scale against a thermometer.",
+    "makerTankL": [
+      400,
+      600
+    ],
+    "watts": 250,
+    "goodFor": "Large tanks of about 250 to 400 L, or one of a pair.",
+    "watchOut": "It has to hang upright and is 45 cm long, too tall for many tanks, so measure the water depth first. The manual says not to run it from a timer or a second controller.",
+    "priceUsd": [
+      39,
+      42
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM Jager TruTemp heater",
+        "url": "https://www.bulkreefsupply.com/eheim-jager-trutemp-aquarium-heater.html"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/ae/a4/2e/3611_3619_thermocontrol.pdf#page=13"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-jager-300w",
+    "brand": "EHEIM",
+    "model": "Jager TruTemp 300 W",
+    "aliases": [
+      "eheim jager 300",
+      "eheim jäger 300w",
+      "eheim thermocontrol 300",
+      "jager heater 300w",
+      "eheim 3619"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-300w",
+    "summary": "A glass 300 W heater, set from 18 to 34 degrees C on a ring at the top. A second ring lets you correct the scale against a thermometer.",
+    "makerTankL": [
+      600,
+      1000
+    ],
+    "watts": 300,
+    "goodFor": "Deep tanks from about 300 L, usually as one of two heaters.",
+    "watchOut": "It has to hang upright, is about 51 cm long, and must not run from a timer or a second controller. The maker’s 600 to 1,000 L rating allows only 1 watt for every 2 to 3 L, and a cool room or an open top needs much more heat than that.",
+    "priceUsd": [
+      39,
+      40
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM Jager TruTemp heater",
+        "url": "https://www.bulkreefsupply.com/eheim-jager-trutemp-aquarium-heater.html"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/ae/a4/2e/3611_3619_thermocontrol.pdf#page=13"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-m50",
+    "brand": "Fluval",
+    "model": "M50 Heater 50 W",
+    "aliases": [
+      "fluval m 50",
+      "fluval m series 50w",
+      "fluval submersible heater 50 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-50w",
+    "summary": "A slim glass 50 W heater with an adjustable dial. Its mirror finish reflects the plants and background around it.",
+    "makerTankL": [
+      25,
+      57
+    ],
+    "watts": 50,
+    "goodFor": "Tanks of about 25 to 55 L where you want the heater to stand out less. Measure first, because the tube is long for its wattage.",
+    "watchOut": "Keep the water above the minimum mark, and unplug the heater 30 minutes before you take it out. It has no display, so check the real temperature with a thermometer.",
+    "priceUsd": [
+      32,
+      37
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval M Series heater, 50 W",
+        "url": "https://www.petsmart.com/5301265.html"
+      },
+      {
+        "title": "Fluval: M Series heater manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/Fluval_A781_M-Heater-50W_Manual_NA.pdf#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-m100",
+    "brand": "Fluval",
+    "model": "M100 Heater 100 W",
+    "aliases": [
+      "fluval m 100",
+      "fluval m series 100w",
+      "fluval submersible heater 100 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A slim glass 100 W heater with an adjustable dial. Its mirror finish reflects the plants and background around it.",
+    "makerTankL": [
+      57,
+      114
+    ],
+    "watts": 100,
+    "goodFor": "Tanks of about 60 to 110 L, and aquascapes where a black heater would catch the eye.",
+    "watchOut": "Unplug it 30 minutes before you take it out, because the glass stays hot. The tube is about 28 cm long and the water has to stay above its minimum mark, so it may not suit a low tank.",
+    "priceUsd": [
+      35,
+      39
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval M Series heater, 100 W",
+        "url": "https://www.petsmart.com/5143183.html"
+      },
+      {
+        "title": "Pet Valu: Fluval M Series heater",
+        "url": "https://www.petvalu.ca/product/fluval-m-series-submersible-aquarium-heater/SCM06285"
+      },
+      {
+        "title": "Best Buy Canada: Fluval M100",
+        "url": "https://www.bestbuy.ca/en-ca/product/fluval-m100-100w-submersible-aquarium-heater-up-to-30-gallons/20178313"
+      },
+      {
+        "title": "Fluval: M Series heater manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/Fluval_A782_M-Heater-100W_Manual_NA.pdf#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-m200",
+    "brand": "Fluval",
+    "model": "M200 Heater 200 W",
+    "aliases": [
+      "fluval m 200",
+      "fluval m series 200w",
+      "fluval submersible heater 200 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-200w",
+    "summary": "A slim glass 200 W heater with an adjustable dial. Its mirror finish reflects the plants and background around it.",
+    "makerTankL": [
+      170,
+      246
+    ],
+    "watts": 200,
+    "goodFor": "Tanks of about 150 to 240 L with space for a tube about 33 cm long.",
+    "watchOut": "Fluval gives two limits for this heater, 200 L and about 246 L. Plan for the lower one, above all if the tank has no lid.",
+    "priceUsd": [
+      39,
+      44
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval M Series heater, 200 W",
+        "url": "https://www.petsmart.com/5143182.html"
+      },
+      {
+        "title": "Pet Valu: Fluval M Series heater",
+        "url": "https://www.petvalu.ca/product/fluval-m-series-submersible-aquarium-heater/SCM06285"
+      },
+      {
+        "title": "Fluval: M Series heater manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/FLuval_A784_M-Heater-200W_Manual_NA.pdf#page=2"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-m300",
+    "brand": "Fluval",
+    "model": "M300 Heater 300 W",
+    "aliases": [
+      "fluval m 300",
+      "fluval m series 300w",
+      "fluval submersible heater 300 watt"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-300w",
+    "summary": "A slim glass 300 W heater with an adjustable dial. Its mirror finish reflects the plants and background around it.",
+    "makerTankL": [
+      246,
+      300
+    ],
+    "watts": 300,
+    "goodFor": "Tanks of about 240 to 300 L, or as one of two heaters in something larger.",
+    "watchOut": "Plan for 300 L, the limit Fluval gives, even where a shop lists more. Keep the water above the minimum mark, and unplug the heater 30 minutes before you take it out.",
+    "priceUsd": [
+      42,
+      46
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval M Series heater, 300 W",
+        "url": "https://www.petsmart.com/5142301.html"
+      },
+      {
+        "title": "Pet Valu: Fluval M Series heater",
+        "url": "https://www.petvalu.ca/product/fluval-m-series-submersible-aquarium-heater/SCM06285"
+      },
+      {
+        "title": "Fluval: M Series heater manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/Fluval_A787_M-Heater-300W_Manual_NA.pdf#page=2"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-e100",
+    "brand": "Fluval",
+    "model": "E100 Electronic Heater 100 W",
+    "aliases": [
+      "fluval e 100",
+      "fluval e series 100w",
+      "fluval electronic heater 100 watt",
+      "fluval vuetech 100w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A 100 W electronic heater with a screen that shows the water temperature, set in steps of 0.5 degrees C. It has two temperature sensors and warns you when too little water flows past it.",
+    "makerTankL": [
+      60,
+      120
+    ],
+    "watts": 100,
+    "sizeCm": [
+      5,
+      2.8,
+      29.8
+    ],
+    "goodFor": "Tanks of about 60 to 120 L. The screen shows the water temperature at a glance and changes colour when it drifts.",
+    "watchOut": "Never run it without its guard, and keep the water above the minimum mark, or it cannot control the heat. It costs about twice as much as a plain heater with the same output.",
+    "priceUsd": [
+      54,
+      72
+    ],
+    "sources": [
+      {
+        "title": "AquaCave: Fluval E 100 W heater",
+        "url": "https://aquacave.com/hagen-fluval-e-100-watt-electronic-aquarium-heater.html"
+      },
+      {
+        "title": "Swell UK: Fluval E Series heaters",
+        "url": "https://www.swelluk.com/fluval-e-series-electronic-heaters"
+      },
+      {
+        "title": "Aquasabi: Fluval E Series heater",
+        "url": "https://aquasabi.com/Fluval-E-Serie-Aquarium-Heater"
+      },
+      {
+        "title": "Fluval: E Series heater manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-e200",
+    "brand": "Fluval",
+    "model": "E200 Electronic Heater 200 W",
+    "aliases": [
+      "fluval e 200",
+      "fluval e series 200w",
+      "fluval electronic heater 200 watt",
+      "fluval vuetech 200w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-200w",
+    "summary": "A 200 W electronic heater with a screen that shows the water temperature, set in steps of 0.5 degrees C. It has two temperature sensors and warns you when too little water flows past it.",
+    "makerTankL": [
+      120,
+      250
+    ],
+    "watts": 200,
+    "sizeCm": [
+      5,
+      2.8,
+      35.5
+    ],
+    "goodFor": "Tanks of about 150 to 250 L where you want to see a fault before the fish feel it.",
+    "watchOut": "Never run it without its guard, and keep the guard clear of plants and debris so that water can flow through. The body is 5 cm wide and about 36 cm tall, so it is hard to hide.",
+    "priceUsd": [
+      64,
+      65
+    ],
+    "sources": [
+      {
+        "title": "Walmart: Fluval E electronic heater",
+        "url": "https://www.walmart.com/ip/25378769"
+      },
+      {
+        "title": "Swell UK: Fluval E Series heaters",
+        "url": "https://www.swelluk.com/fluval-e-series-electronic-heaters"
+      },
+      {
+        "title": "Aquasabi: Fluval E Series heater",
+        "url": "https://aquasabi.com/Fluval-E-Serie-Aquarium-Heater"
+      },
+      {
+        "title": "Fluval: E Series heater manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-e300",
+    "brand": "Fluval",
+    "model": "E300 Electronic Heater 300 W",
+    "aliases": [
+      "fluval e 300",
+      "fluval e series 300w",
+      "fluval electronic heater 300 watt",
+      "fluval vuetech 300w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-300w",
+    "summary": "A 300 W electronic heater with a screen that shows the water temperature, set in steps of 0.5 degrees C. It has two temperature sensors and warns you when too little water flows past it.",
+    "makerTankL": [
+      250,
+      375
+    ],
+    "watts": 300,
+    "sizeCm": [
+      5,
+      2.8,
+      35.5
+    ],
+    "goodFor": "Tanks of about 250 to 375 L. It warns with colour when the water is too cold, too warm or barely moving.",
+    "watchOut": "Keep the guard on and the water above the minimum mark, or it cannot control the heat. Its warnings only help if you look at the screen, so for a tank you leave for days two smaller heaters are a better safeguard.",
+    "priceUsd": [
+      62,
+      70
+    ],
+    "sources": [
+      {
+        "title": "Chewy: Fluval E 300 W heater",
+        "url": "https://www.chewy.com/fluval-electronic-aquarium-heater/dp/152099"
+      },
+      {
+        "title": "Swell UK: Fluval E Series heaters",
+        "url": "https://www.swelluk.com/fluval-e-series-electronic-heaters"
+      },
+      {
+        "title": "Aquasabi: Fluval E Series heater",
+        "url": "https://aquasabi.com/Fluval-E-Serie-Aquarium-Heater"
+      },
+      {
+        "title": "Fluval: E Series heater manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-ht-50w",
+    "brand": "Tetra",
+    "model": "HT Heater 50 W (HT10)",
+    "aliases": [
+      "tetra ht10",
+      "tetra 50w heater",
+      "tetra submersible heater 50 watt",
+      "tetra preset heater 50w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-50w",
+    "summary": "A small 50 W heater that is set at the factory to about 26 degrees C and cannot be adjusted. A light shows when it is heating.",
+    "makerTankL": [
+      8,
+      38
+    ],
+    "watts": 50,
+    "goodFor": "A first tropical tank of about 20 to 38 L, where one fixed temperature is enough.",
+    "watchOut": "Keep it fully under water, and unplug it 15 minutes before it meets the air. You cannot turn it down for goldfish or white clouds, or up to treat a disease.",
+    "priceUsd": [
+      15,
+      16
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tetra HT heater, 50 W",
+        "url": "https://www.petsmart.com/5230297.html"
+      },
+      {
+        "title": "Target: Tetra 50 W heater",
+        "url": "https://target.com/p/tetra-submersible-heater-50-watts-for-aquariums-up-to-10gal-aquarium-and-terrarium-tools/-/A-93037101"
+      },
+      {
+        "title": "Chewy: Tetra HT10 heater",
+        "url": "https://www.chewy.com/tetra-ht10-submersible-aquarium/dp/191044"
+      },
+      {
+        "title": "Tetra: HT heater instructions (PDF)",
+        "url": "https://manuals.plus/m/4bb268a30fe2ce930d909003323edb1dbc030178fede347dc28f7996b6b737f1"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-ht-100w",
+    "brand": "Tetra",
+    "model": "HT Heater 100 W (HT30)",
+    "aliases": [
+      "tetra ht30",
+      "tetra 100w heater",
+      "tetra submersible heater 100 watt",
+      "tetra preset heater 100w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A small 100 W heater that is set at the factory to about 26 degrees C and cannot be adjusted. A light shows when it is heating.",
+    "makerTankL": [
+      38,
+      114
+    ],
+    "watts": 100,
+    "goodFor": "A cheap heater with nothing to set, for a community tank of about 40 to 110 L.",
+    "watchOut": "Keep it fully under water, and use a lid, because in a cold room it may struggle near the top of its range. The temperature is fixed, so it does not suit cool water fish or discus.",
+    "priceUsd": [
+      17,
+      27
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tetra HT heater, 100 W",
+        "url": "https://www.petsmart.com/5230281.html"
+      },
+      {
+        "title": "Chewy: Tetra HT30 heater",
+        "url": "https://www.chewy.com/tetra-ht30-submersible-aquarium/dp/191045"
+      },
+      {
+        "title": "Tetra: HT heater instructions (PDF)",
+        "url": "https://manuals.plus/m/4bb268a30fe2ce930d909003323edb1dbc030178fede347dc28f7996b6b737f1"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-ht-150w",
+    "brand": "Tetra",
+    "model": "HT Heater 150 W (HT40)",
+    "aliases": [
+      "tetra ht40",
+      "tetra 150w heater",
+      "tetra submersible heater 150 watt",
+      "tetra preset heater 150w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-150w",
+    "summary": "A small 150 W heater that is set at the factory to about 26 degrees C and cannot be adjusted. A light shows when it is heating.",
+    "makerTankL": [
+      114,
+      151
+    ],
+    "watts": 150,
+    "goodFor": "Community tanks of about 115 to 150 L that are happy near 26 degrees C.",
+    "watchOut": "Keep it fully under water, and lay it flat near the bottom if you want it to stay covered during a water change. There is no dial, so if the tank settles too warm or too cool, your only choice is another heater.",
+    "priceUsd": [
+      23,
+      24
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tetra HT heater, sizes and prices",
+        "url": "https://www.petsmart.com/5230297.html"
+      },
+      {
+        "title": "PetSmart: Tetra HT heater, full range",
+        "url": "https://www.petsmart.com/5369032.html"
+      },
+      {
+        "title": "Tetra: HT heater instructions (PDF)",
+        "url": "https://s7d2.scene7.com/is/content/PetSmart/5230297_TETRAHT1050WHEATER#page=1"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-ht-200w",
+    "brand": "Tetra",
+    "model": "HT Heater 200 W (HT55)",
+    "aliases": [
+      "tetra ht55",
+      "tetra 200w heater",
+      "tetra submersible heater 200 watt",
+      "tetra preset heater 200w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-200w",
+    "summary": "A small 200 W heater that is set at the factory to about 26 degrees C and cannot be adjusted. A light shows when it is heating.",
+    "makerTankL": [
+      151,
+      208
+    ],
+    "watts": 200,
+    "goodFor": "Community tanks of about 150 to 210 L kept near 26 degrees C.",
+    "watchOut": "Keep it fully under water, and unplug it 15 minutes before it meets the air. At this price an adjustable glass heater costs the same and gives you control of the temperature.",
+    "priceUsd": [
+      39,
+      40
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tetra HT heater, full range",
+        "url": "https://www.petsmart.com/5369032.html"
+      },
+      {
+        "title": "Tetra: HT heater instructions (PDF)",
+        "url": "https://s7d2.scene7.com/is/content/PetSmart/5230297_TETRAHT1050WHEATER#page=1"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "cobalt-neo-therm-pro",
+    "brand": "Cobalt Aquatics",
+    "model": "Neo-Therm Pro Heater, 25 to 200 W",
+    "aliases": [
+      "cobalt neotherm",
+      "neo therm pro",
+      "cobalt neo-therm",
+      "neotherm heater 100w"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-75-100w",
+    "summary": "A flat plastic heater about 2 cm thick with touch control and lights that show the set and current temperature. It comes in six sizes for tanks of about 23 to 208 L.",
+    "makerTankL": [
+      23,
+      208
+    ],
+    "goodFor": "Keepers who find one in stock and want a slim heater that hides behind plants. The 100 W size is rated for tanks up to 110 L.",
+    "watchOut": "Keep it fully under water whenever it is plugged in. Most US shops we checked were sold out and the maker’s website was not working, so a warranty claim may go nowhere.",
+    "priceUsd": [
+      49,
+      94
+    ],
+    "sources": [
+      {
+        "title": "LiveAquaria: Neo-Therm Pro heater",
+        "url": "https://www.liveaquaria.com/products/neo-therm-pro-submersible-aquarium-heater"
+      },
+      {
+        "title": "Bulk Reef Supply: Cobalt Neo-Therm heater",
+        "url": "https://www.bulkreefsupply.com/cobalt-neo-therm-submersible-heater.html"
+      },
+      {
+        "title": "Kwik Pets: Cobalt Neo-Therm 100 W",
+        "url": "https://kwikpets.com/products/cobalt-neo-therm-plastic-led-heater-100-watt"
+      },
+      {
+        "title": "Chewy: Cobalt Neo-Therm Pro heater",
+        "url": "https://www.chewy.com/cobalt-aquatics-electronic-neo-therm/dp/318572"
+      }
+    ],
+    "confidence": "low",
+    "checked": "2027-01"
+  },
+  {
+    "id": "hygger-titanium-tube-heater",
+    "brand": "hygger",
+    "model": "Titanium Tube Heater (HG085)",
+    "aliases": [
+      "hygger hg085",
+      "hygger titanium heater",
+      "hg-085",
+      "hygger heater with controller"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-titanium-large",
+    "summary": "A metal heating tube inside a plastic sleeve, run by a controller that stays outside the tank. The controller shows the temperature and can be set from 20 to 32 degrees C.",
+    "makerTankL": [
+      38,
+      303
+    ],
+    "goodFor": "Tanks with large cichlids, turtles or rocks that could crack a glass heater. You can change the temperature without getting your hands wet.",
+    "watchOut": "Keep the control box dry, and keep the heater and its probe fully under water but apart from each other. Choose the wattage from hygger’s own chart, because it asks for more than usual, such as 500 W for 265 to 303 L.",
+    "priceUsd": [
+      32,
+      58
+    ],
+    "sources": [
+      {
+        "title": "hygger: titanium tube heater",
+        "url": "https://www.hygger-online.com/product/titanium-tube-heater/"
+      },
+      {
+        "title": "hygger: user manual (PDF)",
+        "url": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-085-USER-MANUAL.pdf#page=3"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "hygger-mini-plus-heater",
+    "brand": "hygger",
+    "model": "Mini Plus Heater, 25 and 50 W (HG148)",
+    "aliases": [
+      "hygger hg148",
+      "hygger mini heater",
+      "hygger betta heater",
+      "hygger nano heater"
+    ],
+    "kind": "heater",
+    "equipmentId": "heater-50w",
+    "summary": "A heater only 12 cm long with its controls on the cable, outside the water. It can be set from 17 to 34 degrees C.",
+    "makerTankL": [
+      19,
+      76
+    ],
+    "goodFor": "Betta and shrimp tanks of about 20 to 40 L that are too shallow for a full length heater.",
+    "watchOut": "Keep it fully under water, and unplug it 15 minutes before a water change. The maker rates 25 W for 19 to 38 L, 35 W for 30 to 61 L and 50 W for 38 to 76 L, so check which one is in the box.",
+    "priceUsd": [
+      15,
+      20
+    ],
+    "sources": [
+      {
+        "title": "hygger: Mini Plus heater",
+        "url": "https://www.hygger-online.com/product/hygger-mini-plus-aquarium-heater/"
+      },
+      {
+        "title": "hygger: user manual (PDF)",
+        "url": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-148-USER-MANUAL.pdf#page=3"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "inkbird-itc-306a",
+    "brand": "Inkbird",
+    "model": "ITC-306A WiFi Temperature Controller",
+    "aliases": [
+      "inkbird",
+      "itc-306a",
+      "itc306a",
+      "inkbird wifi heater controller",
+      "inkbird aquarium controller"
+    ],
+    "kind": "tool",
+    "equipmentId": "temperature-controller",
+    "summary": "A socket that switches your heater off when its own two probes say the water is warm enough. It sends an alarm to your phone when the tank is too hot or too cold.",
+    "goodFor": "Tanks where a heater stuck on would be a disaster. It adds a second thermostat to an ordinary heater, and warns you while you are out.",
+    "watchOut": "Fix both probes side by side under water, because probes that fall out read the cooler room and can keep the heater on. It controls heating only, up to 1,200 W at 120 V, and some makers, EHEIM among them, tell you not to use a second controller.",
+    "priceUsd": [
+      34,
+      60
+    ],
+    "sources": [
+      {
+        "title": "Inkbird: ITC-306A WiFi controller",
+        "url": "https://www.inkbird.com/products/wifi-aquarium-temperature-controller-itc-306a"
+      },
+      {
+        "title": "EHEIM: thermocontrol 3611 to 3619 manual (PDF)",
+        "url": "https://eheim.com/media/pdf/3b/72/e8/3611-3619_thermocontrolpRcAZlOeqJbGf.pdf"
+      },
+      {
+        "title": "Inkbird: ITC-306A E4 and E5 errors",
+        "url": "https://community.inkbird.com/t/itc-306a-e4-and-e5-error/163308"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "nicrew-classicled-plus",
+    "brand": "NICREW",
+    "model": "ClassicLED Plus",
+    "aliases": [
+      "nicrew classic led plus",
+      "nicrew planted light",
+      "nicrew classicled",
+      "nicrew light"
+    ],
+    "kind": "light",
+    "equipmentId": "light-led-budget",
+    "summary": "A slim, cheap LED bar on sliding legs with white, blue, red and green lights, and a timer on current versions. The size for tanks of 76 to 91 cm gives about 1,150 lumens.",
+    "goodFor": "A first tank with easy plants such as anubias, java fern and crypts. Choose the size by tank length, from 30 to 152 cm.",
+    "watchOut": "Use it over a covered tank, and keep the plug and power supply dry. A review that measured an older version found it weak at depth, so do not plan a carpet or red plants around it.",
+    "priceUsd": [
+      18,
+      68
+    ],
+    "sources": [
+      {
+        "title": "NICREW: ClassicLED Plus",
+        "url": "https://www.nicrew.com/products/nicrew-classicled-plus-led-aquarium-light/"
+      },
+      {
+        "title": "Modest Fish: ClassicLED Plus, light measured",
+        "url": "https://modestfish.com/nicrew-classicled-plus-review/"
+      },
+      {
+        "title": "Shop Abunda: NICREW ClassicLED Plus",
+        "url": "https://www.shopabunda.com/products/nicrew-classicled-plus-planted-aquarium-light-full-spectrum-led-fish-tank-light-for-freshwater-plants"
+      },
+      {
+        "title": "NICREW: ClassicLED Plus manual (PDF)",
+        "url": "https://www.nicrew.com/wp-content/uploads/2024/06/NICREW_ClassicLED_Plus_Aquarium_Light_Instruction_Manual.pdf#page=4"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-plant-3",
+    "brand": "Fluval",
+    "model": "Plant 3.0 LED",
+    "aliases": [
+      "fluval plant 3.0",
+      "fluval plant spectrum",
+      "fluval 3.0",
+      "fluval planted light"
+    ],
+    "kind": "light",
+    "equipmentId": "light-planted-mid",
+    "summary": "A bright, full spectrum bar for planted tanks, sold in four lengths from 38 to 152 cm. They run from 22 W and 1,450 lumens to 59 W and 4,250 lumens.",
+    "goodFor": "Most planted tanks, from easy plants to demanding ones. The newer Plant 4.0 costs about the same, so look for a discount on this one.",
+    "watchOut": "Full power on a new tank grows algae, so start near half power for six to eight hours a day. Schedules and colours need the Bluetooth app, as the touch switch on the light only turns it on or off, to blue, or dims it.",
+    "priceUsd": [
+      129,
+      240
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Fluval Plant 3.0",
+        "url": "https://www.bulkreefsupply.com/fluval-plant-3-0-bluetooth-led-light-fluval.html"
+      },
+      {
+        "title": "PetSmart: Fluval Plant 3.0, 91 to 117 cm",
+        "url": "https://www.petsmart.com/5301273.html"
+      },
+      {
+        "title": "PetSmart: Fluval Plant 3.0, 38 to 61 cm",
+        "url": "https://www.petsmart.com/5301276.html"
+      },
+      {
+        "title": "Fluval: Plant 3.0 manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/14520-3_Plant_Manual_INT_Nov05_19_AB_WEB.pdf"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-plant-4",
+    "brand": "Fluval",
+    "model": "Plant 4.0 LED",
+    "aliases": [
+      "fluval plant 4.0",
+      "fluval 4.0",
+      "fluval plant 4",
+      "new fluval plant light"
+    ],
+    "kind": "light",
+    "equipmentId": "light-planted-mid",
+    "summary": "The newer version of Fluval’s planted tank light, sold in four lengths for tanks of 38 to 155 cm. It shows colours well and comes with brackets that raise it above the water.",
+    "goodFor": "A new planted tank where you want one light that can start gentle and get stronger as the plants fill in.",
+    "watchOut": "At full power it is too much for a new or low tech tank, so turn it down first. Schedules and colours need the FluvalConnect app, as the touch switch on the light does only the basics.",
+    "priceUsd": [
+      149,
+      290
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval Plant 4.0, 38 to 64 cm",
+        "url": "https://www.petsmart.com/5371944.html"
+      },
+      {
+        "title": "PetSmart: Fluval Plant 4.0 range",
+        "url": "https://www.petsmart.com/5371959.html"
+      },
+      {
+        "title": "PetSmart: Fluval Plant 4.0, 117 to 155 cm",
+        "url": "https://www.petsmart.com/5371960.html"
+      },
+      {
+        "title": "Fluval: Plant 4.0 manual (PDF)",
+        "url": "https://fluvalaquatics.com/uk/wp-content/uploads/2025/02/Fluval-Plant-4.0-Strip-Series-LED-Lighting-Instruction-Manual-INT-169.pdf"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-aquasky-2",
+    "brand": "Fluval",
+    "model": "AquaSky 2.0 LED",
+    "aliases": [
+      "fluval aquasky",
+      "aquasky 2.0",
+      "aqua sky",
+      "fluval aqua sky led"
+    ],
+    "kind": "light",
+    "equipmentId": "light-led-budget",
+    "summary": "A colour changing LED bar run from a phone app, with effects such as storms and sunsets. The smallest gives 12 W for tanks of 38 to 61 cm, and the 91 to 122 cm size gives 27 W.",
+    "goodFor": "Fish tanks where the look matters more than plant growth, with easy plants at most.",
+    "watchOut": "It has about half the power of Fluval’s Plant lights at a similar length. If you want more than anubias and java fern, buy the Plant light instead.",
+    "priceUsd": [
+      72,
+      150
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Fluval AquaSky 2.0, 12 W",
+        "url": "https://www.petsmart.com/5296189.html"
+      },
+      {
+        "title": "PetSmart: Fluval AquaSky 2.0, 27 W",
+        "url": "https://www.petsmart.com/5282427.html"
+      },
+      {
+        "title": "Swell UK: Fluval AquaSky 2.0",
+        "url": "https://www.swelluk.com/fluval-aquasky-led-2.0"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "finnex-planted-plus-247",
+    "brand": "Finnex",
+    "model": "Planted+ 24/7 HLC",
+    "aliases": [
+      "finnex 24/7",
+      "finnex planted plus",
+      "planted plus 24/7",
+      "finnex planted+ hlc",
+      "finnex hlc"
+    ],
+    "kind": "light",
+    "equipmentId": "light-planted-mid",
+    "summary": "A planted tank light that runs through dawn, day, dusk and moonlight by itself. It comes in five lengths from 51 to 122 cm, at 16.5 to 38 W.",
+    "goodFor": "Low and medium light plants in a tank where you do not want to set up an app, since the remote does everything. Older versions called ALC and KLC are still sold under nearly the same name.",
+    "watchOut": "Use it only over a covered tank, and do not run it once it has got wet. The automatic cycle keeps some light on for much of the day, which can feed algae in a tank with few plants.",
+    "priceUsd": [
+      69,
+      105
+    ],
+    "sources": [
+      {
+        "title": "Finnex: Planted+ 24/7 HLC",
+        "url": "https://www.finnex.net/planted-plus-hlc-247-aquarium-led"
+      },
+      {
+        "title": "Finnex: lighting comparison chart",
+        "url": "https://www.finnex.net/lighting-comparison-chart"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Finnex 24/7 HLC, 61 cm",
+        "url": "https://www.saltwateraquarium.com/24-planted-24-7-hlc-silver-aquarium-led-finnex/"
+      },
+      {
+        "title": "SaltwaterAquarium.com: Finnex 24/7 HLC, 91 cm",
+        "url": "https://www.saltwateraquarium.com/36-planted-24-7-hlc-silver-aquarium-led-finnex/"
+      },
+      {
+        "title": "Finnex: 24/7 safety and instructions (PDF)",
+        "url": "https://www.finnex.net/pub/media/wysiwyg/infortis/Instructions/CCInstructions.pdf#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-optibright-max",
+    "brand": "Aqueon",
+    "model": "OptiBright Max LED",
+    "aliases": [
+      "aqueon fxt optibright max",
+      "optibright",
+      "aqueon optibright",
+      "aqueon optibright plus",
+      "aqueon led light"
+    ],
+    "kind": "light",
+    "equipmentId": "light-led-budget",
+    "summary": "An LED bar with separate white and coloured lights, a remote control and a timer. It comes in three sizes for tanks of 46 to 137 cm and fades in and out over 30 minutes.",
+    "goodFor": "Shops’ own standard tanks with fish and a few easy plants, when you prefer a remote to a phone app.",
+    "watchOut": "Use it only over a covered tank, because splashes can reach the electrics. The box gives no watts or lumens, only low to medium light plants, and the basic OptiBright looks alike but has no timer.",
+    "priceUsd": [
+      99,
+      200
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Aqueon OptiBright Max",
+        "url": "https://www.petsmart.com/5310062.html"
+      },
+      {
+        "title": "PetSmart: Aqueon FXT OptiBright Max",
+        "url": "https://www.petsmart.com/5372948.html"
+      },
+      {
+        "title": "Aqueon: OptiBright light fixtures",
+        "url": "https://www.aqueon.com/products/lighting/led-optibright-light-fixtures"
+      },
+      {
+        "title": "Aqueon: OptiBright Max instructions (PDF)",
+        "url": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/instructions/lighting/aq_optibrightmaxleds_instructions-pdf.pdf#page=3"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "hygger-hg978",
+    "brand": "hygger",
+    "model": "24/7 LED Light (HG978)",
+    "aliases": [
+      "hygger 978",
+      "hg-978",
+      "hygger planted light",
+      "hygger full spectrum light",
+      "hygger led"
+    ],
+    "kind": "light",
+    "equipmentId": "light-led-budget",
+    "summary": "A budget LED bar with a small control box. It can copy a full day by itself or run a fixed colour for 6, 10 or 12 hours, in sizes from 14 W to 42 W.",
+    "goodFor": "Easy and medium light plants on a small budget. The 26 W size, for tanks of 76 to 91 cm, gives about 1,660 lumens.",
+    "watchOut": "Keep the control box dry, because it is not waterproof and can give you a shock. After a power cut its clock starts again at 6 in the morning, so check it, and do not use a plug-in timer with the 24 hour mode.",
+    "priceUsd": [
+      27,
+      76
+    ],
+    "sources": [
+      {
+        "title": "hygger: LED fish tank lights HG978",
+        "url": "https://www.hygger-online.com/product/led-fish-tank-lights/"
+      },
+      {
+        "title": "Buce Plant: hygger LED light",
+        "url": "https://buceplant.com/products/hygger-led-light-advanced-spectrum"
+      },
+      {
+        "title": "hygger: user manual (PDF)",
+        "url": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-978-USER-MANUAL.pdf#page=5"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "hygger-hg999",
+    "brand": "hygger",
+    "model": "Auto On Off LED Light (HG999)",
+    "aliases": [
+      "hygger 999",
+      "hg-999",
+      "hygger programmable light",
+      "hygger auto light"
+    ],
+    "kind": "light",
+    "equipmentId": "light-led-budget",
+    "summary": "A programmable budget bar for tanks of 30 to 137 cm. You can set up to eight periods a day with their own colour and brightness.",
+    "goodFor": "Keepers who want a midday break or a slow sunset without paying for an app controlled light.",
+    "watchOut": "Keep the control box dry, because only the light bar is waterproof. Eight periods are fiddly to enter, so start with one block of six to eight hours and add more once the plants have settled.",
+    "priceUsd": [
+      29,
+      70
+    ],
+    "sources": [
+      {
+        "title": "hygger: auto on off LED light HG999",
+        "url": "https://www.hygger-online.com/product/auto-on-off-led-aquarium-light/"
+      },
+      {
+        "title": "hygger: how to program the HG999",
+        "url": "https://www.hygger-online.com/how-to-program-hygger-999-aquarium-light/"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "chihiros-wrgb-2-slim",
+    "brand": "Chihiros",
+    "model": "WRGB II Slim",
+    "aliases": [
+      "chihiros wrgb2 slim",
+      "chihiros slim",
+      "wrgb ii slim",
+      "chihiros wrgb slim 60"
+    ],
+    "kind": "light",
+    "equipmentId": "light-planted-high-60",
+    "summary": "A thin, strong planted tank light with red, green, blue and white lights, controlled by a phone app. Sizes run from 23 W for a 30 cm tank to 90 W for a 120 cm tank.",
+    "goodFor": "Aquascapes and red plants in tanks of 30 to 120 cm, above all when you also add CO2.",
+    "watchOut": "It gets very hot, so keep it out of a hood and at least 6 cm above the water, and cover the tank if you run an air stone or CO2. Without CO2 it can grow more algae than plants, so run it low.",
+    "priceUsd": [
+      145,
+      396
+    ],
+    "sources": [
+      {
+        "title": "Glass Aqua: Chihiros WRGB II Slim",
+        "url": "https://shop.glassaqua.com/products/chihiros-wrgb-ii-slim-led-aquarium-light"
+      },
+      {
+        "title": "Buce Plant: Chihiros WRGB II Slim",
+        "url": "https://buceplant.com/products/chihiros-slim-edition-led-light"
+      },
+      {
+        "title": "Aquasabi: Chihiros WRGB II Slim",
+        "url": "https://www.aquasabi.de/Chihiros-LED-System-Series-WRGB-II-Slim"
+      },
+      {
+        "title": "Chihiros: WRGB II Slim manual (PDF)",
+        "url": "https://manuals.plus/m/f87be27217c004b902c6167984f5f6123318d47fda44c8c727219ff31b59f49d.pdf#page=1"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "chihiros-wrgb-2-pro",
+    "brand": "Chihiros",
+    "model": "WRGB II Pro",
+    "aliases": [
+      "chihiros wrgb2 pro",
+      "wrgb ii pro",
+      "chihiros pro",
+      "chihiros wrgb"
+    ],
+    "kind": "light",
+    "equipmentId": "light-planted-high-large",
+    "summary": "One of the strongest bars made for planted tanks, from 37 W and 3,260 lumens for a 30 cm tank to 138 W and 11,170 lumens for a 120 cm tank.",
+    "goodFor": "Deep tanks and demanding carpets or stem plants with pressurised CO2 and regular plant food.",
+    "watchOut": "It gets very hot, so keep it out of a hood and at least 6 cm above the water, and let it cool before you touch it. It is far too strong for a low tech tank, so plan for CO2 first and start at a low setting.",
+    "priceUsd": [
+      251,
+      637
+    ],
+    "sources": [
+      {
+        "title": "Aquasabi: Chihiros WRGB II Pro",
+        "url": "https://www.aquasabi.de/Chihiros-LED-System-Serie-WRGB-II-PRO_1"
+      },
+      {
+        "title": "Glass Aqua: Chihiros WRGB II Pro",
+        "url": "https://shop.glassaqua.com/products/chihiros-led-light-wrgb-ii-pro"
+      },
+      {
+        "title": "Buce Plant: Chihiros WRGB II Pro",
+        "url": "https://buceplant.com/products/chihiros-wrgb2-pro-led-light"
+      },
+      {
+        "title": "Chihiros: WRGB II Pro manual (PDF)",
+        "url": "https://www.aquasabi.de/cdn/chihiros/Gebrauchsanweisung%20WRGB2%20PRO.pdf#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "twinstar-e-series-v",
+    "brand": "Twinstar",
+    "model": "E Series V LED",
+    "aliases": [
+      "twinstar 600e",
+      "twinstar e",
+      "twinstar 300e",
+      "twinstar 450e",
+      "twinstar 900e",
+      "twinstar light"
+    ],
+    "kind": "light",
+    "equipmentId": "light-planted-high-60",
+    "summary": "A planted tank light made for rimless glass, dimmed by phone over Bluetooth. Sizes run from the 200E for 20 cm tanks to the 900E for tanks of 90 to 100 cm.",
+    "goodFor": "Small and medium aquascapes where the light is on show and plants matter more than price.",
+    "watchOut": "Check that the legs fit if your tank has a frame. Shops disagree on its power: the 600E is listed as 50 W by some and 41 W by others.",
+    "priceUsd": [
+      104,
+      430
+    ],
+    "sources": [
+      {
+        "title": "Buce Plant: Twinstar E Series V",
+        "url": "https://buceplant.com/products/twinstar-led-e-series-vr-v-aquarium-light-fixture"
+      },
+      {
+        "title": "Glass Aqua: Twinstar E Series V",
+        "url": "https://shop.glassaqua.com/products/twinstar-aquarium-light-e-series"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "current-usa-serene",
+    "brand": "Current USA",
+    "model": "Serene ColorPlus LED",
+    "aliases": [
+      "current serene",
+      "serene led",
+      "current usa serene",
+      "current usa light"
+    ],
+    "kind": "light",
+    "equipmentId": "light-led-budget",
+    "summary": "A colour changing LED bar with a daily schedule, controlled by phone. Shops still sell the 61 and 91 cm sizes.",
+    "goodFor": "Keepers who already own one, or find one cheap, for a fish tank with easy plants.",
+    "watchOut": "Keep the control box away from drips, because it is not waterproof. The company said in 2023 that it could not go on as it was, and the lights are now sold as Vita by Current, so ask who honours the warranty before you buy.",
+    "priceUsd": [
+      99,
+      115
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Current USA Serene ColorPlus",
+        "url": "https://www.petsmart.com/5328165.html"
+      },
+      {
+        "title": "Reef Builders: Current USA is winding down",
+        "url": "https://reefbuilders.com/2023/02/01/current-usa-tells-its-customers-organization-unsustainable"
+      },
+      {
+        "title": "Vita by Current: Serene ColorPlus light",
+        "url": "https://aquaticvita.com/products/serene-colorplus-smart-led-light"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-whisper-10",
+    "brand": "Tetra",
+    "model": "Whisper Air Pump 10",
+    "aliases": [
+      "whisper 10",
+      "tetra whisper 10",
+      "tetra air pump 10 gallon"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-small",
+    "summary": "A plug-in air pump with one outlet for air stones and sponge filters. Check the box for tubing, a stone and a check valve before you leave the shop.",
+    "makerTankL": [
+      4,
+      38
+    ],
+    "goodFor": "One small sponge filter or air stone in a tank up to about 38 L.",
+    "watchOut": "It has one outlet and no flow control, which can be too strong for a betta. Add a small valve to turn it down, and a check valve so that water cannot run back into the pump.",
+    "priceUsd": [
+      17,
+      18
+    ],
+    "sources": [
+      {
+        "title": "Tetra: Whisper air pump",
+        "url": "https://www.tetra-fish.com/products/aeration/whisper-aquarium-air-pump"
+      },
+      {
+        "title": "PetSmart: Tetra Whisper 40",
+        "url": "https://www.petsmart.com/5094984.html"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-whisper-40",
+    "brand": "Tetra",
+    "model": "Whisper Air Pump 40",
+    "aliases": [
+      "whisper 40",
+      "tetra whisper 40",
+      "tetra air pump 40 gallon"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-medium",
+    "summary": "A plug-in air pump with one outlet for air stones and sponge filters. Check the box for tubing, a stone and a check valve before you leave the shop.",
+    "makerTankL": [
+      76,
+      151
+    ],
+    "sizeCm": [
+      10.3,
+      7.1,
+      15.7
+    ],
+    "goodFor": "One sponge filter or a long air stone in a tank of 75 to 150 L.",
+    "watchOut": "Fit a check valve, or stand the pump on a shelf beside the tank at least 30 cm above the water, because water that runs back can give you a shock. It has only one outlet, so two sponges need a splitter.",
+    "priceUsd": [
+      25,
+      26
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tetra Whisper 40",
+        "url": "https://www.petsmart.com/5094984.html"
+      },
+      {
+        "title": "Tetra: Whisper air pump",
+        "url": "https://www.tetra-fish.com/products/aeration/whisper-aquarium-air-pump"
+      },
+      {
+        "title": "Tetra: Whisper air pump manual (PDF)",
+        "url": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/aeration/twapmanual_0904enspfr.pdf#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-whisper-60",
+    "brand": "Tetra",
+    "model": "Whisper Air Pump 60",
+    "aliases": [
+      "whisper 60",
+      "tetra whisper 60",
+      "tetra air pump 60 gallon"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-medium",
+    "summary": "A plug-in air pump with two outlets for air stones and sponge filters. Check the box for tubing, a stone and a check valve before you leave the shop.",
+    "makerTankL": [
+      151,
+      227
+    ],
+    "sizeCm": [
+      12.7,
+      8.6,
+      21.3
+    ],
+    "goodFor": "Two sponge filters or air stones in a tank of 150 to 230 L, or two smaller tanks side by side.",
+    "watchOut": "It hums on a hard shelf. Stand it on a folded cloth or foam, and fit a check valve to each of the two tubes.",
+    "priceUsd": [
+      34,
+      35
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: Tetra Whisper 60",
+        "url": "https://www.petsmart.com/5094985.html"
+      },
+      {
+        "title": "Tetra: Whisper air pump",
+        "url": "https://www.tetra-fish.com/products/aeration/whisper-aquarium-air-pump"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-whisper-100",
+    "brand": "Tetra",
+    "model": "Whisper Air Pump 100",
+    "aliases": [
+      "whisper 100",
+      "tetra whisper 100",
+      "tetra air pump 100 gallon"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-large",
+    "summary": "A plug-in air pump with two outlets for air stones and sponge filters. Check the box for tubing, a stone and a check valve before you leave the shop.",
+    "makerTankL": [
+      227,
+      379
+    ],
+    "goodFor": "Several sponge filters, or tanks of 230 to 380 L.",
+    "watchOut": "Fit a check valve to each tube, or stand the pump on a shelf beside the tank at least 30 cm above the water, because water that runs back can give you a shock. It is too strong for a single small sponge, and a very deep tank needs one of Tetra’s deep water pumps.",
+    "priceUsd": [
+      39,
+      40
+    ],
+    "sources": [
+      {
+        "title": "Petco: Tetra Whisper 100",
+        "url": "https://www.petco.com/product/tetra-whisper-aquarium-air-pump-for-100-gallon-aquariums"
+      },
+      {
+        "title": "Tetra: Whisper air pump",
+        "url": "https://www.tetra-fish.com/products/aeration/whisper-aquarium-air-pump"
+      },
+      {
+        "title": "Tetra: Whisper air pump manual (PDF)",
+        "url": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/aeration/twapmanual_0904enspfr.pdf#page=2"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aquarium-co-op-usb-air-pump",
+    "brand": "Aquarium Co-Op",
+    "model": "Air Pump with Battery Backup",
+    "aliases": [
+      "aquarium coop air pump",
+      "co-op usb air pump",
+      "usb nano air pump",
+      "aquarium co-op nano air pump",
+      "battery air pump"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-battery-backup",
+    "summary": "A small USB air pump that switches to its own battery when the power goes off. It has five strengths and comes with one or two outlets.",
+    "goodFor": "Any tank that depends on a sponge filter, and homes with power cuts. It keeps air moving while the other equipment is off.",
+    "watchOut": "A full charge lasts about 20 hours, or 40 in power saving mode, but pumps sold before August 2024 manage only about 8 or 16. Test it once by pulling the plug, and fit a check valve if it sits below the top of the tank.",
+    "priceUsd": [
+      29,
+      35
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: air pump",
+        "url": "https://www.aquariumcoop.com/products/aquarium-co-op-air-pump"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "hygger-mini-air-pump",
+    "brand": "hygger",
+    "model": "Mini Air Pump (HG971)",
+    "aliases": [
+      "hygger hg971",
+      "hg-971",
+      "hygger small air pump",
+      "hygger nano air pump"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-small",
+    "summary": "A flat 1.5 W pump about 6 cm across that sticks to the outside of the glass. It comes with a tube and a small air stone.",
+    "makerTankL": [
+      2,
+      57
+    ],
+    "ratedLph": 25,
+    "watts": 1.5,
+    "sizeCm": [
+      6.1,
+      6.1,
+      2
+    ],
+    "goodFor": "One air stone or nano sponge in a tank up to about 40 L, where a normal pump would be too loud or too strong.",
+    "watchOut": "Mount it above the water line or buy a check valve, because a pump below it can siphon the tank on to the floor when the power fails. Keep the air stone no deeper than 45 cm.",
+    "priceUsd": [
+      15,
+      17
+    ],
+    "sources": [
+      {
+        "title": "hygger: small air pump HG971",
+        "url": "https://www.hygger-online.com/product/fish-bowl-small-air-pump/"
+      },
+      {
+        "title": "hygger: user manual (PDF)",
+        "url": "https://www.hygger-online.com/wp-content/uploads/user-manual-download/pdf/hygger-971-USER-MANUAL.pdf#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-a101",
+    "brand": "Fluval",
+    "model": "A101 Air Pump",
+    "aliases": [
+      "fluval a 101",
+      "fluval a series air pump",
+      "fluval air pump"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-small",
+    "summary": "A quiet 2 W air pump with one outlet and a dial for the flow. Fluval’s A Series is its current range of air pumps.",
+    "makerTankL": [
+      4,
+      190
+    ],
+    "ratedLph": 98,
+    "watts": 2,
+    "goodFor": "A bedroom or living room tank where noise matters. The dial lets you calm the bubbles for a betta or shrimp.",
+    "watchOut": "Fit a check valve, sold separately, so that water cannot run back into the pump when the power fails. You pay about twice the price of a basic pump for the quiet, and deep tanks get less than the rated 90 to 110 L per hour.",
+    "priceUsd": [
+      43,
+      44
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Fluval A101 air pump",
+        "url": "https://www.bulkreefsupply.com/a101-air-pump-fluval.html"
+      },
+      {
+        "title": "Fluval: A Series air pump manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/851-4_FL_AirPump_Manual_NA_Dec30_20_AP.WEB.pdf"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-q5",
+    "brand": "Fluval",
+    "model": "Q.5 Air Pump",
+    "aliases": [
+      "fluval q5",
+      "fluval q.5",
+      "fluval q 0.5",
+      "fluval q series air pump"
+    ],
+    "kind": "air",
+    "equipmentId": "air-pump-small",
+    "summary": "An older Fluval air pump with one outlet, rated at 126 L per hour. Larger versions were sold as the Q1 and Q2.",
+    "makerTankL": [
+      37,
+      190
+    ],
+    "ratedLph": 126,
+    "watts": 3.7,
+    "goodFor": "Anyone who already has one and wants to know what it can run: a sponge filter and an air stone in a tank up to about 190 L.",
+    "watchOut": "Fit a check valve, as the manual says, and note that it is sold separately. Stock is patchy, and Fluval now sells the A Series beside it, so look there if you are buying new.",
+    "priceUsd": [
+      17,
+      22
+    ],
+    "sources": [
+      {
+        "title": "Fluval Q.5, Q1 and Q2 manual",
+        "url": "https://www.manualslib.com/manual/3095217/Fluval-Q-5.html"
+      },
+      {
+        "title": "MorphMarket shop: Fluval Q.5 air pump",
+        "url": "https://shop.morphmarket.com/products/fluval-q-5-air-pump"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-co2-kit-20g",
+    "brand": "Fluval",
+    "model": "Mini CO2 Kit, 20 g",
+    "aliases": [
+      "fluval mini co2",
+      "fluval 20g co2",
+      "fluval mini pressurized co2 kit"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-disposable-cartridge",
+    "summary": "A tiny CO2 set with a throwaway 20 g cartridge. You press a valve to fill a small bell in the tank, and the gas dissolves slowly.",
+    "makerTankL": [
+      10,
+      57
+    ],
+    "goodFor": "Trying CO2 on a planted tank up to about 50 L before you pay for a full system. One cartridge gives about 55 fills, and costs more per gram than gas from any refillable cylinder.",
+    "watchOut": "Close the valve as soon as the bell is full, and never heat, puncture or refill the cartridge. You have to refill the bell by hand each day, so CO2 levels go up and down.",
+    "pack": "Kit with one 20 g cartridge",
+    "priceUsd": [
+      44,
+      45
+    ],
+    "sources": [
+      {
+        "title": "SaltwaterFish.com: Fluval Mini 20 g CO2 kit",
+        "url": "https://saltwaterfish.com/product-fluval-mini-pressurized-20-g-co2-kit"
+      },
+      {
+        "title": "Backwater Aquatics: Fluval Mini CO2 kit",
+        "url": "https://backwateraquatics.com/?p=29171"
+      },
+      {
+        "title": "Fluval: Mini CO2 kit manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/fluval_a7540_mini_pressurized_co2_kit_instruction_manual_.pdf"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-co2-kit-45g",
+    "brand": "Fluval",
+    "model": "CO2 Kit, 45 g",
+    "aliases": [
+      "fluval 45g co2",
+      "fluval 1.6 oz co2 kit",
+      "fluval pressurized co2 45g"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-disposable-cartridge",
+    "summary": "A small pressurised CO2 set with a throwaway 45 g cartridge, a valve and a diffuser.",
+    "makerTankL": [
+      57,
+      115
+    ],
+    "goodFor": "A planted tank of about 40 to 80 L when you have no space for a cylinder. A new cartridge costs about $22 to $30, so a year of gas can cost more than the kit.",
+    "watchOut": "Too much CO2 suffocates fish, so turn the gas off when the lights go out and watch for gasping when you first set it. Never heat, puncture or refill the cartridge.",
+    "pack": "Kit with one 45 g cartridge",
+    "priceUsd": [
+      45,
+      60
+    ],
+    "sources": [
+      {
+        "title": "Petco: Fluval replacement CO2 cartridge",
+        "url": "https://www.petco.com/product/fluval-pressurized-disposable-co2-cartridge"
+      },
+      {
+        "title": "eBay: Fluval 45 g CO2 kit",
+        "url": "https://www.ebay.com/itm/296776653065"
+      },
+      {
+        "title": "Fluval: 45 g CO2 kit manual (PDF)",
+        "url": "https://fluvalaquatics.com/us/wp-content/uploads/2023/07/Co2-45g-Manual_Jun6_17_SP_Low.pdf"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fluval-co2-kit-95g",
+    "brand": "Fluval",
+    "model": "CO2 Kit, 95 g",
+    "aliases": [
+      "fluval 95g co2",
+      "fluval 3.3 oz co2 kit",
+      "fluval pressurized co2 95g"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-disposable-cartridge",
+    "summary": "The largest of Fluval’s throwaway cartridge kits, with a 95 g cartridge, a regulator and a diffuser.",
+    "makerTankL": [
+      115,
+      190
+    ],
+    "goodFor": "A planted tank of about 75 to 150 L with moderate light, if a refillable cylinder is not an option. It costs nearly as much as a proper regulator, which runs for months on a cheap refill.",
+    "watchOut": "Too much CO2 suffocates fish, so turn the gas off when the lights go out and watch for gasping when you first set it. Never heat, puncture or refill the cartridge.",
+    "pack": "Kit with one 95 g cartridge",
+    "priceUsd": [
+      119,
+      139
+    ],
+    "sources": [
+      {
+        "title": "Blue Fish Aquarium: Fluval 95 g CO2 kit",
+        "url": "https://bluefishaquarium.com/products/fluval-95-gm-co2-kit-for-aquariums-up-to-50-gallons"
+      },
+      {
+        "title": "Dubia Roaches: Fluval 95 g CO2 kit",
+        "url": "https://dubiaroaches.com/products/fluval-pressurized-3-3oz-co2-kit"
+      },
+      {
+        "title": "Fluval: 95 g CO2 kit manual (PDF)",
+        "url": "https://fluvalaquatics.com/manuals/Co2_95g_Manual_17557.pdf"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "co2art-pro-se",
+    "brand": "CO2Art",
+    "model": "Pro-SE Dual Stage Regulator",
+    "aliases": [
+      "co2art regulator",
+      "co2 art pro se",
+      "pro-se co2 regulator",
+      "co2art dual stage"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-regulator-cylinder",
+    "summary": "A regulator for a full size CO2 cylinder that holds the pressure steady in two steps. A built-in electric valve lets a timer stop the gas at night.",
+    "goodFor": "Planted tanks from about 75 L where you want CO2 for years. Gas from a refilled cylinder costs far less than cartridges.",
+    "watchOut": "Too much CO2 kills fish, so raise it slowly with a drop checker in the tank. You still need a diffuser, a timer and a CGA320 cylinder without a siphon tube, strapped upright so that it cannot fall and break its valve.",
+    "priceUsd": [
+      149,
+      150
+    ],
+    "sources": [
+      {
+        "title": "CO2Art: Pro-SE dual stage regulator",
+        "url": "https://www.co2art.us/products/pro-se-series-aquarium-co2-dual-stage-regulator-with-integrated-solenoid"
+      },
+      {
+        "title": "CO2Art: where to buy a CO2 cylinder",
+        "url": "https://www.co2art.us/blogs/blog/where-to-buy-a-co2-cylinder-for-a-planted-aquarium-us-guide"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aquatek-co2-regulator-mini",
+    "brand": "AQUATEK",
+    "model": "CO2 Regulator Mini",
+    "aliases": [
+      "aquatek mini",
+      "aquatek paintball regulator",
+      "aquatek of california co2",
+      "aquatek co2"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-paintball",
+    "summary": "A compact regulator that screws on to a refillable paintball CO2 tank, which is not included. It has two gauges, a fine valve, a bubble counter and an electric valve for a timer.",
+    "goodFor": "Tanks of about 40 to 150 L with little cabinet space, if a sports shop near you refills paintball tanks.",
+    "watchOut": "Strap the gas tank upright, because liquid CO2 can get into the regulator and damage it. Some buyers find the fine valve hard to set, so start low and watch the bubbles and the fish for the first few days.",
+    "priceUsd": [
+      45,
+      150
+    ],
+    "sources": [
+      {
+        "title": "Amazon: AQUATEK CO2 Regulator Mini",
+        "url": "https://www.amazon.com/AQUATEK-OF-CALIFORNIA-Regulator-Mini/dp/B008TJCPSY"
+      },
+      {
+        "title": "eBay: Aquatek CO2 Regulator Mini",
+        "url": "https://www.ebay.com/p/1212274007"
+      },
+      {
+        "title": "Aqua Lab Aquaria: AquaTek paintball regulator",
+        "url": "https://aqualabaquaria.com/products/paintball-co2-regulator-dual-gauge-w-solenoid-aquatek"
+      },
+      {
+        "title": "CO2Art: SodaStream and paintball cylinders",
+        "url": "https://www.co2art.us/blogs/blog/co2-adapter-sodastream-vs-paintball-for-planted-tanks"
+      }
+    ],
+    "confidence": "low",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aquario-neo-co2",
+    "brand": "Aquario",
+    "model": "Neo CO2 DIY Kit",
+    "aliases": [
+      "neo co2",
+      "aquario neo",
+      "neo diy co2",
+      "neo co2 kit"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-diy-yeast",
+    "summary": "A bottle of yeast, sugar and jelly that makes CO2 for up to 50 days. It starts about a day after you add 300 mL of warm water.",
+    "makerTankL": [
+      38,
+      114
+    ],
+    "goodFor": "A cheap first try at CO2 in a planted tank of about 40 to 75 L.",
+    "watchOut": "Never close or block the gas line, because pressure builds up in the bottle, and keep it upright or liquid can run into the tank. It makes gas all night, when plants do not use it, so keep the surface moving and avoid tanks under 38 L.",
+    "priceUsd": [
+      24,
+      30
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Neo CO2 kit",
+        "url": "https://www.bulkreefsupply.com/neo-co2-diy-co2-kit-aquario.html"
+      },
+      {
+        "title": "Glass Aqua: Aquario Neo CO2 kit",
+        "url": "https://shop.glassaqua.com/products/aquario-neo-co2-kit"
+      },
+      {
+        "title": "Nature Aquariums: Aquario Neo CO2",
+        "url": "https://natureaquariums.com/products/aquario-neo-co2-diy-co2-kit"
+      },
+      {
+        "title": "Buce Plant: Aquario Neo CO2 kit",
+        "url": "https://buceplant.com/products/aquario-neo-co2-diy-co2-kit"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "fzone-co2-generator-2-5l",
+    "brand": "FZONE",
+    "model": "CO2 Generator Kit 2.5 L",
+    "aliases": [
+      "fzone diy co2",
+      "fzone 2.5l",
+      "fzone citric acid co2",
+      "fzone co2 system"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-diy-citric-acid",
+    "summary": "A steel bottle that makes CO2 from citric acid and baking soda. It has a gauge, a fine valve and an electric valve that a timer can switch.",
+    "goodFor": "Medium planted tanks when nobody near you refills CO2 cylinders. The powders are not included, but they are cheap and sold in grocery shops.",
+    "watchOut": "High pressure builds up in the bottle, so follow the amounts in the manual exactly, keep it upright and let all the pressure out before you open it. Start with little gas, and if fish gasp, stop it and stir the surface.",
+    "priceUsd": [
+      96,
+      100
+    ],
+    "sources": [
+      {
+        "title": "eBay: FZONE 2.5 L CO2 generator kit",
+        "url": "https://www.ebay.com/p/14060201816"
+      },
+      {
+        "title": "Aquarium Co-Op forum: FZONE 2.5 L canister",
+        "url": "https://forum.aquariumcoop.com/topic/2775-fzone-25l-canister-diy-co2-kit/"
+      },
+      {
+        "title": "FZONE: choosing equipment for a planted tank",
+        "url": "https://fzaqua.com/blogs/oil-film/setting-up-your-first-planted-tank-how-to-choose-the-right-equipment"
+      }
+    ],
+    "confidence": "low",
+    "checked": "2027-01"
+  },
+  {
+    "id": "hygger-co2-generator-kit",
+    "brand": "hygger",
+    "model": "CO2 Generator Kit, 2 L and 5 L (HC018)",
+    "aliases": [
+      "hygger co2",
+      "hygger hc018",
+      "hygger diy co2",
+      "hygger citric acid co2"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-diy-citric-acid",
+    "summary": "A steel bottle kit that makes CO2 from citric acid and baking soda. It includes the regulator, electric valve, bubble counter, check valve and diffuser.",
+    "goodFor": "Someone who wants a set from a maker with its own instructions, without a cylinder to refill. You buy the powders separately.",
+    "watchOut": "High pressure builds up in the bottle, so use only citric acid and baking soda, keep it upright and let all the pressure out before you open it. Raise the gas slowly, because too much CO2 suffocates fish.",
+    "priceUsd": [
+      89,
+      170
+    ],
+    "sources": [
+      {
+        "title": "hygger: CO2 generator kit HC018",
+        "url": "https://www.hygger-online.com/product/hygger-co2-generator-kit/"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "co2art-drop-checker",
+    "brand": "CO2Art",
+    "model": "CO2 Drop Checker Kit",
+    "aliases": [
+      "co2 drop checker",
+      "glass drop checker",
+      "co2art drop checker",
+      "co2 indicator"
+    ],
+    "kind": "co2",
+    "equipmentId": "co2-drop-checker",
+    "summary": "A small glass bulb that sticks inside the tank, filled with a liquid that changes colour with the CO2 level. Green means a suitable amount.",
+    "pack": "Glass checker with 15 mL of solution",
+    "goodFor": "Every tank with CO2. It tells you whether to open or close the valve while you learn the right setting.",
+    "watchOut": "The colour lags well behind the water, so it cannot warn you in time of a sudden overdose. If fish gasp at the surface, turn off the gas and stir the surface.",
+    "priceUsd": [
+      18,
+      19
+    ],
+    "sources": [
+      {
+        "title": "CO2Art: drop checker kit",
+        "url": "https://www.co2art.us/products/aquarium-co2-drop-checker-set"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "api-freshwater-master-test-kit",
+    "brand": "API",
+    "model": "Freshwater Master Test Kit",
+    "aliases": [
+      "api master kit",
+      "api master test kit",
+      "api liquid test kit",
+      "api test kit"
+    ],
+    "kind": "test",
+    "equipmentId": "test-kit-liquid-master",
+    "summary": "A box of liquid tests for pH, ammonia, nitrite and nitrate, with four glass tubes and a colour card. It holds enough for about 800 tests.",
+    "pack": "7 bottles, 4 tubes and a colour card",
+    "goodFor": "Anyone starting a tank. It covers the readings that tell you when the filter is ready for fish.",
+    "watchOut": "Some of the liquids burn skin and eyes, so wear gloves and eye protection, keep them from children and never pour a tested sample back into the tank. There is no hardness test, and the nitrate test reads too low if you cut the shaking short.",
+    "priceUsd": [
+      23,
+      45
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: API Freshwater Master Test Kit",
+        "url": "https://www.petsmart.com/2031130.html"
+      },
+      {
+        "title": "Bulk Reef Supply: API Freshwater Master Test Kit",
+        "url": "https://www.bulkreefsupply.com/freshwater-master-test-kit-api.html"
+      },
+      {
+        "title": "Chewy: API Freshwater Master Test Kit",
+        "url": "https://www.chewy.com/dp/121955"
+      },
+      {
+        "title": "API: Freshwater Master Test Kit instructions (PDF)",
+        "url": "https://image.chewy.com/is/content/catalog/94352_UseAndCareInstructions._V1503504930_.pdf#page=1"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "api-gh-kh-test-kit",
+    "brand": "API",
+    "model": "GH & KH Test Kit",
+    "aliases": [
+      "api gh kh",
+      "api hardness test",
+      "gh and kh test",
+      "api kh test"
+    ],
+    "kind": "test",
+    "equipmentId": "test-kit-gh-kh",
+    "summary": "Two liquid tests for general hardness (GH) and carbonate hardness (KH). You count the drops until the colour changes.",
+    "pack": "2 bottles and 2 test tubes",
+    "goodFor": "Shrimp, snails, livebearers and planted tanks with CO2, and for learning what your tap water is like.",
+    "watchOut": "The KH liquid burns skin and eyes, so wear gloves and eye protection and keep it from children. Each drop is one whole degree, so count with care, and expect hard water to empty the bottles sooner.",
+    "priceUsd": [
+      11,
+      12
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: API GH & KH Test Kit",
+        "url": "https://www.petsmart.com/5310660.html"
+      },
+      {
+        "title": "Bulk Reef Supply: API GH & KH Test Kit",
+        "url": "https://www.bulkreefsupply.com/gh-kh-test-kit-api.html"
+      },
+      {
+        "title": "Chewy: API GH & KH Test Kit",
+        "url": "https://www.chewy.com/dp/121950"
+      },
+      {
+        "title": "API: KH test solution safety data sheet (PDF)",
+        "url": "https://images.salsify.com/image/upload/s--wtZMs9hE--/qoopyhabgd5ogfhnpen8.pdf"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "api-5-in-1-test-strips",
+    "brand": "API",
+    "model": "5-in-1 Test Strips",
+    "aliases": [
+      "api test strips",
+      "api 5 in 1",
+      "api strips"
+    ],
+    "kind": "test",
+    "equipmentId": "test-strips-5-in-1",
+    "summary": "Dip strips that show pH, nitrite, nitrate, KH and GH in one go.",
+    "pack": "4, 25 or 100 strips",
+    "goodFor": "A quick weekly look at a settled tank, and for spotting a change worth checking with a liquid test.",
+    "watchOut": "There is no ammonia pad, so strips alone cannot tell you that a new tank is ready for fish. Close the tube at once, because damp ruins the strips.",
+    "priceUsd": [
+      6,
+      25
+    ],
+    "sources": [
+      {
+        "title": "PetSmart: API 5-in-1 Test Strips",
+        "url": "https://www.petsmart.com/5113015.html"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "tetra-easystrips-6-in-1",
+    "brand": "Tetra",
+    "model": "EasyStrips 6-in-1",
+    "aliases": [
+      "tetra test strips",
+      "tetra easy strips",
+      "tetra 6 in 1",
+      "easystrips"
+    ],
+    "kind": "test",
+    "equipmentId": "test-strips-5-in-1",
+    "summary": "Dip strips for nitrate, nitrite, hardness, chlorine, KH and pH, read after about 60 seconds.",
+    "pack": "25 or 100 strips",
+    "goodFor": "Fast routine checks, and for seeing whether tap water still holds chlorine after you treat it.",
+    "watchOut": "They do not test ammonia, even where a shop page says so. Tetra sells ammonia strips on their own and in a set with these.",
+    "priceUsd": [
+      9,
+      30
+    ],
+    "sources": [
+      {
+        "title": "Tetra: EasyStrips 6-in-1",
+        "url": "https://www.tetra-fish.com/products/water-care/easystrips-6-in-1-aquarium-test-strips"
+      },
+      {
+        "title": "Tetra: EasyStrips complete kit",
+        "url": "https://www.tetra-fish.com/products/water-care/easystrips-complete-test-strip-kit"
+      },
+      {
+        "title": "PetSmart: Tetra 6-in-1 test strips",
+        "url": "https://www.petsmart.com/5124725.html"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "seachem-ammonia-alert",
+    "brand": "Seachem",
+    "model": "Ammonia Alert",
+    "aliases": [
+      "ammonia alert",
+      "seachem ammonia badge",
+      "ammonia sensor"
+    ],
+    "kind": "test",
+    "equipmentId": "test-ammonia-alert",
+    "summary": "A badge that sticks inside the tank and turns from yellow to green to blue as toxic ammonia rises. It works for over a year without chemicals.",
+    "goodFor": "A constant warning light in a new or heavily stocked tank, between proper water tests.",
+    "watchOut": "It shows only the toxic part of the ammonia, and Seachem advises against it in acid water, so it does not replace a test kit. A new one can take a few days to settle before you can trust it.",
+    "priceUsd": [
+      8,
+      9
+    ],
+    "sources": [
+      {
+        "title": "Seachem: Ammonia Alert",
+        "url": "https://www.seachem.com/ammonia-alert.php"
+      },
+      {
+        "title": "Bulk Reef Supply: Seachem Ammonia Alert",
+        "url": "https://www.bulkreefsupply.com/ammonia-alert-continuous-ammonia-sensor-seachem.html"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aquarium-co-op-multi-test-strips",
+    "brand": "Aquarium Co-Op",
+    "model": "Multi-Test Strips",
+    "aliases": [
+      "aquarium coop test strips",
+      "co-op strips",
+      "aquarium co-op 6 in 1 strips"
+    ],
+    "kind": "test",
+    "equipmentId": "test-strips-5-in-1",
+    "summary": "Dip strips for nitrate, nitrite, pH, hardness, KH and chlorine, read within a minute.",
+    "pack": "25, 100 or 200 strips",
+    "goodFor": "Several tanks, or frequent checks. The larger packs cost much less per test than most brands.",
+    "watchOut": "Ammonia is not on this strip. The shop sells separate ammonia strips, and you need those or a liquid test for a new tank.",
+    "priceUsd": [
+      9,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Aquarium Co-Op: multi-test strips",
+        "url": "https://www.aquariumcoop.com/products/aquarium-co-op-multi-test-strips"
+      },
+      {
+        "title": "Aquarium Co-Op: ammonia test strips",
+        "url": "https://www.aquariumcoop.com/products/aquarium-co-op-ammonia-test-strips"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "hm-digital-tds-3",
+    "brand": "HM Digital",
+    "model": "TDS-3 Meter",
+    "aliases": [
+      "tds meter",
+      "tds-3",
+      "tds3",
+      "hm tds meter",
+      "tds pen"
+    ],
+    "kind": "test",
+    "equipmentId": "test-tds-meter",
+    "summary": "A pocket meter that shows how much is dissolved in the water, in parts per million. It gives one number in seconds.",
+    "goodFor": "Shrimp tanks, and for checking water from a reverse osmosis filter. A slow rise tells you that minerals or waste are building up.",
+    "watchOut": "A good number does not mean safe water, because it cannot tell you what is dissolved, so keep testing for ammonia, nitrite and hardness. Dip only the bottom 5 cm, and keep the button batteries away from children, who can be badly hurt by swallowing one.",
+    "priceUsd": [
+      16,
+      26
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: HM Digital TDS-3",
+        "url": "https://www.bulkreefsupply.com/tds-3-handheld-tds-meter-hm-digital.html"
+      },
+      {
+        "title": "The Shrimp Farm: HM TDS meter",
+        "url": "https://www.theshrimpfarm.com/tds-meter-shrimp-tank.html"
+      },
+      {
+        "title": "HM Digital: TDS-3 manual (PDF)",
+        "url": "https://hmdigital.com/wp-content/uploads/2022/12/tds3.pdf"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "python-no-spill-clean-and-fill",
+    "brand": "Python",
+    "model": "No Spill Clean and Fill",
+    "aliases": [
+      "python water changer",
+      "python hose",
+      "python siphon",
+      "python no spill",
+      "python clean n fill"
+    ],
+    "kind": "tool",
+    "equipmentId": "water-change-hose",
+    "summary": "A long hose with a gravel tube that connects to a tap. It drains the tank into the sink and fills it again, with no buckets.",
+    "pack": "7.5, 15, 22.5 or 30 m hose",
+    "goodFor": "Tanks from about 75 L, or several tanks near a sink with a tap that takes the adapter. It turns a heavy weekly job into a short one, though it runs the tap while it drains.",
+    "watchOut": "The water comes straight from the tap, so match the temperature and add dechlorinator first, as its label says for filling straight into the tank. Stay with it while it fills, guard the end around shrimp and fry, and do not leave the switch closed with the tap on.",
+    "priceUsd": [
+      52,
+      150
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Python No Spill Clean and Fill",
+        "url": "https://www.bulkreefsupply.com/python-no-spill-water-change-system.html"
+      },
+      {
+        "title": "PetSmart: Python No Spill, 7.5 m",
+        "url": "https://www.petsmart.com/5329219.html"
+      },
+      {
+        "title": "PetSmart: Python No Spill, 15 m",
+        "url": "https://www.petsmart.com/5329218.html"
+      },
+      {
+        "title": "Python: No Spill Clean and Fill instructions (PDF)",
+        "url": "https://s7d2.scene7.com/is/content/PetSmart/5329219_PYTHON25NOSPILLAQUARIUMSYSTEM#page=2"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-siphon-vacuum-mini",
+    "brand": "Aqueon",
+    "model": "Siphon Vacuum Gravel Cleaner, Mini",
+    "aliases": [
+      "aqueon mini siphon",
+      "aqueon gravel vacuum mini",
+      "small gravel vacuum",
+      "aqueon 5 inch siphon"
+    ],
+    "kind": "tool",
+    "equipmentId": "gravel-vacuum-small",
+    "summary": "A short, narrow gravel tube on a 1.8 m hose. You start the flow by moving the tube up and down in the water.",
+    "makerTankL": [
+      4,
+      19
+    ],
+    "goodFor": "Bowls and nano tanks up to about 20 L, where a wide tube would empty the tank before the gravel is clean.",
+    "watchOut": "Cover the end with mesh if you keep shrimp or baby fish. Have a bucket ready that holds no more than you mean to take out.",
+    "priceUsd": [
+      11,
+      12
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: siphon vacuum gravel cleaners",
+        "url": "https://www.aqueon.com/products/cleaning-maintenance/siphon-vacuum-gravel-cleaners"
+      },
+      {
+        "title": "Chewy: Aqueon siphon vacuum, mini",
+        "url": "https://www.chewy.com/aqueon-siphon-vacuum-aquarium-gravel/dp/128928"
+      }
+    ],
+    "confidence": "medium",
+    "checked": "2027-01"
+  },
+  {
+    "id": "aqueon-siphon-vacuum-bulb",
+    "brand": "Aqueon",
+    "model": "Siphon Vacuum with Priming Bulb, Large 25 cm",
+    "aliases": [
+      "aqueon siphon",
+      "aqueon gravel vacuum",
+      "aqueon siphon with bulb",
+      "gravel vac",
+      "aqueon 10 inch siphon"
+    ],
+    "kind": "tool",
+    "equipmentId": "gravel-vacuum-large",
+    "summary": "A gravel tube about 25 cm long with a hose and a rubber bulb. You squeeze the bulb to start the flow into a bucket.",
+    "makerTankL": [
+      57,
+      208
+    ],
+    "goodFor": "Weekly water changes in tanks of about 57 to 208 L with gravel, without getting tank water in your mouth.",
+    "watchOut": "On sand, hold the tube slightly above the surface or it sucks the sand away. Keep the bucket lower than the tank, or the flow stops.",
+    "priceUsd": [
+      13,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Aqueon: siphon vacuum gravel cleaners",
+        "url": "https://www.aqueon.com/products/cleaning-maintenance/siphon-vacuum-gravel-cleaners"
+      },
+      {
+        "title": "Chewy: Aqueon siphon vacuum with priming bulb",
+        "url": "https://www.chewy.com/dp/128933"
+      },
+      {
+        "title": "Walmart: Aqueon siphon vacuum with bulb",
+        "url": "https://www.walmart.com/ip/26962427"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "mag-float-30",
+    "brand": "Mag-Float",
+    "model": "30 Small Glass Cleaner",
+    "aliases": [
+      "magfloat 30",
+      "mag float small",
+      "magnetic algae cleaner small",
+      "mag-float 30"
+    ],
+    "kind": "tool",
+    "equipmentId": "magnet-cleaner-small",
+    "summary": "Two magnets that clean algae off the inside of the glass while you move the outer one. The inner half floats if it comes loose.",
+    "makerTankL": [
+      10,
+      114
+    ],
+    "sizeCm": [
+      6,
+      3.5,
+      2.5
+    ],
+    "goodFor": "Tanks up to about 110 L with glass up to 5 mm thick.",
+    "watchOut": "This version is only for glass, and one grain of sand under the pad scratches it, so stay clear of the substrate. Keep the magnets at least 15 cm from a pacemaker or an implanted defibrillator.",
+    "priceUsd": [
+      19,
+      26
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Mag-Float 30",
+        "url": "https://www.bulkreefsupply.com/mag-float-30-small-glass-aquarium-cleaner-mag-float.html"
+      },
+      {
+        "title": "PetSmart: Mag-Float 30",
+        "url": "https://www.petsmart.com/5328135.html"
+      },
+      {
+        "title": "American Heart Association: devices that may interfere with pacemakers",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/devices-that-may-interfere-with-icds-and-pacemakers"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "mag-float-125",
+    "brand": "Mag-Float",
+    "model": "125 Medium Glass Cleaner",
+    "aliases": [
+      "magfloat 125",
+      "mag float medium",
+      "mag-float 125"
+    ],
+    "kind": "tool",
+    "equipmentId": "magnet-cleaner-small",
+    "summary": "The middle size of the floating magnet cleaner, strong enough for glass up to about 1 cm thick.",
+    "makerTankL": [
+      114,
+      473
+    ],
+    "sizeCm": [
+      10.2,
+      3.5,
+      2.5
+    ],
+    "goodFor": "Tanks of about 110 to 470 L. Measure the glass first, because thickness matters more than volume.",
+    "watchOut": "Keep your fingers clear, because the magnets snap together hard, and keep them at least 15 cm from a pacemaker or an implanted defibrillator. Use it only on glass, and wipe grit off the pad before every use, or it scratches.",
+    "priceUsd": [
+      30,
+      44
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Mag-Float 125",
+        "url": "https://www.bulkreefsupply.com/mag-float-125-medium-glass-aquarium-cleaner-mag-float.html"
+      },
+      {
+        "title": "American Heart Association: devices that may interfere with pacemakers",
+        "url": "https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/devices-that-may-interfere-with-icds-and-pacemakers"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "flipper-nano-float",
+    "brand": "Flipper",
+    "model": "Nano Float",
+    "aliases": [
+      "flipper nano",
+      "flipper cleaner nano",
+      "flipper magnet small"
+    ],
+    "kind": "tool",
+    "equipmentId": "magnet-cleaner-small",
+    "summary": "A small floating magnet with a scrubbing pad on one side and a blade on the other. A twist of the outer magnet flips it over.",
+    "goodFor": "Small tanks with glass up to 6 mm thick that get hard green spots a pad cannot shift.",
+    "watchOut": "Use it only on glass, because the steel blade scratches acrylic, and keep the blade off silicone seams. Keep the magnets at least 15 cm from a pacemaker or an implanted defibrillator.",
+    "priceUsd": [
+      25,
+      30
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Flipper Nano Float",
+        "url": "https://www.bulkreefsupply.com/flipper-nano-float-magnetic-aquarium-algae-cleaner-flipper.html"
+      },
+      {
+        "title": "Flipper: Nano Float",
+        "url": "https://shop.flippercleaner.com/products/floating-flipper-nano-2-in-1-magnetic-aquarium-algae-cleaner"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "flipper-standard-float",
+    "brand": "Flipper",
+    "model": "Standard Float",
+    "aliases": [
+      "flipper standard",
+      "flipper cleaner",
+      "flipper magnet cleaner",
+      "flipper float"
+    ],
+    "kind": "tool",
+    "equipmentId": "magnet-cleaner-small",
+    "summary": "A floating two sided magnet cleaner for thicker glass, with a pad for daily cleaning and a blade for hard spots.",
+    "goodFor": "Tanks with glass up to 12 mm thick, where a scraper on a stick is awkward.",
+    "watchOut": "Use the steel blade only on glass and the plastic one, also in the box, on acrylic, and check for trapped sand before you start. Keep the magnets at least 15 cm from a pacemaker or an implanted defibrillator.",
+    "priceUsd": [
+      49,
+      50
+    ],
+    "sources": [
+      {
+        "title": "Bulk Reef Supply: Flipper Standard Float",
+        "url": "https://www.bulkreefsupply.com/flipper-float-standard-magnetic-aquarium-algae-cleaner-flipper.html"
+      },
+      {
+        "title": "Flipper: tips for using your Flipper",
+        "url": "https://flippercleaner.com/pages/6-tips-for-using-your-flipper"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  },
+  {
+    "id": "eheim-autofeeder",
+    "brand": "EHEIM",
+    "model": "Autofeeder",
+    "aliases": [
+      "eheim everyday feeder",
+      "eheim everyday fish feeder",
+      "eheim 3581",
+      "eheim automatic feeder",
+      "eheim auto feeder"
+    ],
+    "kind": "tool",
+    "equipmentId": "automatic-feeder",
+    "summary": "A battery feeder with a 100 mL drum that turns to drop dry food at set times. A small fan keeps the food dry.",
+    "sizeCm": [
+      15.9,
+      7.3,
+      9.5
+    ],
+    "goodFor": "Holidays and long working days. It can give a double portion, and it warns you when the batteries run low.",
+    "watchOut": "Try the portion over a plate for a few days before you go away, because overfeeding an empty house is a common way to lose fish. Put in fresh alkaline batteries, never rechargeable ones, and keep the air intake out of damp tank air.",
+    "priceUsd": [
+      54,
+      55
+    ],
+    "sources": [
+      {
+        "title": "EHEIM: autofeeder",
+        "url": "https://eheim.com/en_GB/aquatics/accessories/feeding/autofeeder/autofeeder"
+      },
+      {
+        "title": "Bulk Reef Supply: EHEIM everyday fish feeder",
+        "url": "https://www.bulkreefsupply.com/eheim-everyday-fish-feeder.html"
+      },
+      {
+        "title": "EHEIM: autofeeder manual (PDF)",
+        "url": "https://eheim.com/media/9e/be/53/1736680722/3581_Futterautomat_-07-20.pdf"
+      }
+    ],
+    "confidence": "high",
+    "checked": "2027-01"
+  }
+]

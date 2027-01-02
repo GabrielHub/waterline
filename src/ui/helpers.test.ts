@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
-import { nearestIndex, niceTicks, spreadLabels } from "./chartMath";
+import { nearestIndex, niceTicks, placeLabels, spreadLabels } from "./chartMath";
 import { placePanel } from "./floating";
 import { parseNumber } from "./numbers";
 import { overlapOf } from "./ranges";
@@ -82,4 +82,15 @@ describe("overlapOf", () => {
     ).toBeNull();
     expect(overlapOf([])).toBeNull();
   });
+});
+
+it("labels of an axis never touch each other or the edge", () => {
+  const dates = [0, 80, 160, 240, 320].map((at) => ({
+    at: 40 + at,
+    text: "22 Dec 2026",
+    anchor: "middle" as const,
+  }));
+  expect(placeLabels(dates, 390).map(({ at }) => at)).toEqual([40, 200]);
+  const days = dates.map((label) => ({ ...label, text: "Day 1" }));
+  expect(placeLabels(days, 390)).toEqual(days);
 });

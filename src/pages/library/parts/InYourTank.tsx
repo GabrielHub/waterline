@@ -3,6 +3,7 @@ import { library } from "../../../copy/library";
 import type { Kb } from "../../../data";
 import { waterLitres } from "../../../domain/geometry";
 import { useApp, useDesign, usePrefs } from "../../../domain/store";
+import { waterHeld } from "../../../domain/tankSize";
 import type { Issue, Livestock } from "../../../domain/types";
 import { fmtWater } from "../../../domain/units";
 import { Cutaway, Disclosure, IssueList, TextLink } from "../../../ui";
@@ -11,12 +12,13 @@ import { Outsize } from "./Outsize";
 /** Which tank an answer is about: the reader's own by name, or the sample tank and the way to an own one. */
 export function WhichTank() {
   const design = useDesign();
-  const volume = fmtWater(waterLitres(design), usePrefs());
+  const prefs = usePrefs();
   const own = useApp((s) => s.hasOwnTank);
-  if (own) return library.yours.tankLine(design.name, volume);
+  if (own) return library.yours.tankLine(design.name, waterHeld(design, prefs));
   return (
     <>
-      {library.yours.sampleLine(volume)} <TextLink to="/setup">{library.yours.setUp}</TextLink>
+      {library.yours.sampleLine(fmtWater(waterLitres(design), prefs))}{" "}
+      <TextLink to="/setup">{library.yours.setUp}</TextLink>
     </>
   );
 }

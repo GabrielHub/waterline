@@ -1,0 +1,159 @@
+{
+ "file": "products-ornaments",
+ "ids": [
+  "imagitarium-led-volcano",
+  "underwater-treasures-anchor",
+  "underwater-treasures-greek-urns",
+  "zoo-med-floating-betta-log",
+  "zoo-med-ceramic-betta-log",
+  "zoo-med-betta-leaf-hammock-large",
+  "underwater-galleries-cichlid-stone-small",
+  "underwater-galleries-cichlid-stone-large",
+  "underwater-galleries-big-rock-box",
+  "top-fin-cichlid-swim-thru-small",
+  "aquarium-co-op-pleco-cave",
+  "ceramicnature-round-cave-medium"
+ ],
+ "hashes": {
+  "imagitarium-led-volcano": "2f4f0469279c",
+  "underwater-treasures-anchor": "3d6156c8f21c",
+  "underwater-treasures-greek-urns": "c785871df84b",
+  "zoo-med-floating-betta-log": "6e2163b72235",
+  "zoo-med-ceramic-betta-log": "fd7fcfb4c478",
+  "zoo-med-betta-leaf-hammock-large": "5f38715beeac",
+  "underwater-galleries-cichlid-stone-small": "ddf8b913fc9f",
+  "underwater-galleries-cichlid-stone-large": "c2d7e2ee1b8c",
+  "underwater-galleries-big-rock-box": "20592331215f",
+  "top-fin-cichlid-swim-thru-small": "2a96708650ab",
+  "aquarium-co-op-pleco-cave": "008fecb9007b",
+  "ceramicnature-round-cave-medium": "560192663d4c"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "imagitarium-led-volcano",
+  "underwater-treasures-anchor",
+  "underwater-treasures-greek-urns",
+  "zoo-med-floating-betta-log",
+  "zoo-med-ceramic-betta-log",
+  "zoo-med-betta-leaf-hammock-large",
+  "underwater-galleries-cichlid-stone-small",
+  "underwater-galleries-cichlid-stone-large",
+  "underwater-galleries-big-rock-box",
+  "top-fin-cichlid-swim-thru-small",
+  "aquarium-co-op-pleco-cave",
+  "ceramicnature-round-cave-medium"
+ ],
+ "corrections": [
+  {
+   "id": "imagitarium-led-volcano",
+   "path": "watchOut",
+   "current": "\"The air pump is sold separately. Fit a check valve, and turn the light off at night so that the fish get darkness.\"",
+   "proposed": "\"The air pump is sold separately. Fit a check valve and turn the light off at night. Some buyers report rust around the LEDs or flaking hose coating. Stop using it if either appears.\"",
+   "reason": "Multiple Petco buyers report corrosion around the submerged LEDs, and another reports material coming off the supplied airline. These are relevant inspection warnings, although the failure rate is unknown.",
+   "sourceUrl": "https://www.petco.com/product/imagiatrium-bubbling-led-volcano-aquarium-ornament",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "zoo-med-floating-betta-log",
+   "path": "goodFor",
+   "current": "\"One betta in an open tank of about 20 L or more with a gentle filter.\"",
+   "proposed": "\"One betta in a covered tank of about 20 L or more with a gentle filter.\"",
+   "reason": "Bettas can jump out of uncovered aquariums. The open-tank recommendation also contradicts the record's own lid warning.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/betta-tank-setup",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "zoo-med-ceramic-betta-log",
+   "path": "watchOut",
+   "current": "\"It sinks, unlike the floating log in a similar pack. It is under 5 cm high outside, so a large or long-finned betta may not fit.\"",
+   "proposed": "\"It sinks, unlike the floating log in a similar pack. It is under 5 cm high outside, so a large or long-finned betta may not fit. Check inside and around the openings for sharp spots before use.\"",
+   "reason": "A buyer reports a sharp area inside this particular ceramic log, and Chewy specifically addresses smoothing sharp edges. Rough ceramic can injure delicate fins.",
+   "sourceUrl": "https://www.chewy.com/zoo-med-ceramic-betta-log/dp/154804",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "zoo-med-betta-leaf-hammock-large",
+   "path": "watchOut",
+   "current": "\"Shops disagree on the length of the large leaf. Set it 3 to 5 cm below the surface, press the cup on again when it slips, and check the stem for bare wire.\"",
+   "proposed": "\"Shops disagree on the length of the large leaf. Set it about 2 cm below the surface, press the cup on again when it slips, and check the stem for bare wire.\"",
+   "reason": "The published directions for the large hammock specify 19 mm below the surface, allowing a resting betta easy access to air.",
+   "sourceUrl": "https://www.pond-planet.co.uk/products/betta-bed-leaf-hammock-large",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "underwater-galleries-cichlid-stone-large",
+   "path": "summary",
+   "current": "\"A hollow ceramic boulder about 18 cm long with openings of about 5.7 cm.\"",
+   "proposed": "\"A hollow ceramic boulder about 18 cm long with one opening of about 5.7 cm.\"",
+   "reason": "Underwater Galleries explicitly states that each stone has only one opening. It is a defensible cave rather than a swim-through.",
+   "sourceUrl": "https://www.underwatergalleries.net/cichlid-stones",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "underwater-galleries-cichlid-stone-large",
+   "path": "watchOut",
+   "current": "\"One stone starts a fight and a pile settles it, so plan more caves than fish. A full-grown cichlid with a deep body may not pass the opening.\"",
+   "proposed": "\"Provide more caves than fish and break up sight lines. Rocks can reduce aggression, but serious fights can still occur. A full-grown cichlid with a deep body may not pass the opening.\"",
+   "reason": "Rockwork can reduce territorial aggression but cannot guarantee peace. Incompatible mbuna can seriously injure or kill one another even with shelter available.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/fishkeeping-answers/why-are-my-male-mbuna-so-aggressive/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "underwater-galleries-big-rock-box",
+   "path": "priceUsd",
+   "current": "[62.99,62.99]",
+   "proposed": "[81.95,99.85]",
+   "reason": "The manufacturer lists the exact ten-stone kit at $97.85 on sale and $99.85 regularly. Chewy lists it at $81.95. Both currently show unavailable stock.",
+   "sourceUrl": "https://www.underwatergalleries.net/product-page/underwater-galleries-cichlid-stone-big-rock-box-10-stone-kit",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "top-fin-cichlid-swim-thru-small",
+   "path": "watchOut",
+   "current": "\"It is only 5 cm high outside, so a grown betta hardly fits despite the name. Resin is light, so wedge it with a pebble.\"",
+   "proposed": "\"Check that your fish can pass through the opening without getting stuck. Rinse with warm water before use. Never use soap or detergent. Secure it if it moves.\"",
+   "reason": "PetSmart explicitly warns against toxic soap and detergent and advises checking fit. The outside height alone cannot establish whether an adult betta fits through the opening.",
+   "sourceUrl": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-betta-cichlid-swim-thru---fish-tank-decor-and-hideout---small-92123.html",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "underwater-treasures-anchor",
+   "note": "Two retailers confirm model 65393 and the dimensions. I could not independently verify the maker's instructions or how easily it tips."
+  },
+  {
+   "id": "underwater-treasures-greek-urns",
+   "note": "Retailers confirm model 23571 and the dimensions. Exact neck openings and internal clearance remain unverified."
+  },
+  {
+   "id": "zoo-med-ceramic-betta-log",
+   "note": "Zoo Med confirms ceramic construction but does not specify whether the log is glazed."
+  },
+  {
+   "id": "underwater-galleries-cichlid-stone-small",
+   "note": "The maker confirms the small round stone and its 2.5 cm entrance. Current availability as a single stone remains uncertain."
+  },
+  {
+   "id": "underwater-galleries-cichlid-stone-large",
+   "note": "LiveAquaria supports the listed outside dimensions. The maker lists several large shapes with different measurements, so the exact opening for that specific variant remains uncertain."
+  },
+  {
+   "id": "underwater-galleries-big-rock-box",
+   "note": "The maker confirms ten medium and large stones but does not specify the six-to-four split in its description. I could not confirm current US stock."
+  },
+  {
+   "id": "ceramicnature-round-cave-medium",
+   "note": "The maker describes porous ceramic with color fired into the clay. I could not confirm a glazed finish or an appropriate alternative material category."
+  }
+ ]
+}

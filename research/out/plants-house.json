@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "lucky-bamboo",
+    "name": "Lucky bamboo",
+    "scientific": "Dracaena sanderiana",
+    "aliases": [
+      "Ribbon plant",
+      "Ribbon dracaena",
+      "White ribbon",
+      "Gold ribbon",
+      "Water bamboo",
+      "Curly bamboo",
+      "Striped dragon plant",
+      "Dracaena braunii"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      10,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      75
+    ],
+    "widthCm": [
+      10,
+      30
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "underwater": "roots-only",
+    "instead": [
+      "hygrophila-corymbosa",
+      "murdannia-keisak",
+      "vallisneria-spiralis"
+    ],
+    "propagation": "Cut a stem with at least one joint and stand the lower end in water. Roots grow from the joints.",
+    "care": "A house plant, not a bamboo and not a water plant. Stand the roots and lower stem in the tank and keep every leaf above the surface, where it can live for a long time. The striped ribbon forms on the shelf are the same species and need the same.",
+    "problems": "Fully under water it stays green for weeks or months, then the leaves yellow and the stem goes soft. Most sources say it dies within a few months. Take it out at the first soft stem, because rotting tissue adds ammonia. The leaves are toxic to cats and dogs.",
+    "priceUsd": [
+      3.5,
+      15
+    ],
+    "sources": [
+      {
+        "title": "6 Aquarium Plants to Avoid - PetMD",
+        "url": "https://www.petmd.com/fish/care/6-aquarium-plants-avoid"
+      },
+      {
+        "title": "Dracaena sanderiana - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/dracaena-sanderiana/"
+      },
+      {
+        "title": "Top Fin Lucky Bamboo, 8 in - PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/live-plants/top-fin-lucky-bamboo-live-aquarium-plant-for-fish-tanks---8-in-94090.html"
+      },
+      {
+        "title": "Top Fin Gold Ribbon semi-aquatic plant, 12 in - PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/live-plants/top-fin-gold-ribbon-semi-aquatic-live-aquarium-plant-for-fish-tanks---12-in-42293.html"
+      },
+      {
+        "title": "House plants that work with their roots in a fish tank - App-Aquatic",
+        "url": "https://app-aquatic.com/guide-houseplants-in-fish-tank.html"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "mondo-grass",
+    "name": "Mondo grass",
+    "scientific": "Ophiopogon japonicus",
+    "aliases": [
+      "Fountain plant",
+      "Dwarf lilyturf",
+      "Dwarf mondo grass",
+      "Ophiopogon"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      20,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      30
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      18,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "underwater": "no",
+    "instead": [
+      "cryptocoryne-parva",
+      "dwarf-sagittaria",
+      "vallisneria-nana"
+    ],
+    "propagation": "Out of water, split the clump so each piece has roots and several leaves.",
+    "care": "A garden and house plant that likes moist, drained soil. Use it in the damp part of a paludarium, with the crown and at least half of each leaf above the water. It is not a plant for the floor of a fish tank.",
+    "problems": "It is slow to show the trouble. Under water it can look unchanged for many months without making a new leaf, then the leaves brown from the base and the crown rots. Because it lasts so long, people often blame the light or the fertiliser.",
+    "priceUsd": [
+      8,
+      10
+    ],
+    "sources": [
+      {
+        "title": "6 Aquarium Plants to Avoid - PetMD",
+        "url": "https://www.petmd.com/fish/care/6-aquarium-plants-avoid"
+      },
+      {
+        "title": "Ophiopogon japonicus - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/ophiopogon-japonicus/"
+      },
+      {
+        "title": "Mondo grass - Cuboid",
+        "url": "https://cuboidstore.com/products/mondo-grass"
+      },
+      {
+        "title": "Dwarf mondo grass - Aquarium Plants Factory",
+        "url": "https://aquariumplantsfactory.com/products/dwarf-mondo-grass"
+      },
+      {
+        "title": "Ophiopogon pusillus - Buce Plant",
+        "url": "https://buceplant.com/products/ophiopogon-pusillus"
+      },
+      {
+        "title": "21 plants to avoid in the aquarium - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/21-plants-to-avoid-in-the-aquarium/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "peace-lily",
+    "name": "Peace lily",
+    "scientific": "Spathiphyllum wallisii",
+    "aliases": [
+      "Spathiphyllum",
+      "White sails",
+      "Spathe flower"
+    ],
+    "form": "rosette",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      20,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      90
+    ],
+    "widthCm": [
+      20,
+      90
+    ],
+    "tempC": [
+      20,
+      29
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      4,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "underwater": "roots-only",
+    "instead": [
+      "anubias-barteri",
+      "amazon-sword",
+      "cryptocoryne-pontederiifolia"
+    ],
+    "propagation": "Lift the plant and split it into clumps, each with its own roots and crown.",
+    "care": "Wash all soil off the roots and hang the plant in a basket or an open filter chamber. Keep the roots in the water and the crown, where the leaves start, at least 2 cm above it. Grown like this it takes up nitrate and can flower. A plant from a garden shop may carry pesticide, so rinse it well and keep it away from shrimp at first.",
+    "problems": "Leaves kept under water fade and decay. One paludarium guide gives about two weeks before a drowned crown starts to rot, while a whole plant may hold on for months. The leaves hold calcium oxalate crystals that burn the mouths of people, cats and dogs.",
+    "priceUsd": [
+      12,
+      30
+    ],
+    "sources": [
+      {
+        "title": "Spathiphyllum - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/spathiphyllum/"
+      },
+      {
+        "title": "Spathiphyllum wallisii - Aqua-Fish.Net",
+        "url": "https://en.aqua-fish.net/plants/spathiphyllum-wallisii"
+      },
+      {
+        "title": "Peace lily paludarium guide - Gensou",
+        "url": "https://gensou.sg/peace-lily-paludarium-emergent-care-guide/"
+      },
+      {
+        "title": "House plants that work with their roots in a fish tank - App-Aquatic",
+        "url": "https://app-aquatic.com/guide-houseplants-in-fish-tank.html"
+      },
+      {
+        "title": "Peace lily in a 4 in pot - Home Depot",
+        "url": "https://www.homedepot.com/p/317501792"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "purple-waffle",
+    "name": "Purple waffle",
+    "scientific": "Strobilanthes alternata 'Exotica'",
+    "aliases": [
+      "Waffle plant",
+      "Purple waffle plant",
+      "Hemigraphis alternata",
+      "Hemigraphis exotica"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      23
+    ],
+    "widthCm": [
+      30,
+      45
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "underwater": "no",
+    "instead": [
+      "alternanthera-reineckii-mini",
+      "lagenandra-meeboldii-red",
+      "cryptocoryne-wendtii-brown"
+    ],
+    "propagation": "Out of water, root an 8 to 10 cm stem tip in water or moist soil. Roots show in two to three weeks.",
+    "care": "A creeping house plant with puckered purple leaves. Grow it in a terrarium, or at the edge of a paludarium with its leaves in the air. If you already have one in the tank, pot it up now while the stems are firm.",
+    "problems": "Sellers disagree. Some list it as growing under water, others say it only lasts for a time. Expect it to hold its colour for weeks to a few months while it lives on stored energy, then drop leaves and turn to mush. Rotting leaves add ammonia.",
+    "priceUsd": [
+      7,
+      15
+    ],
+    "sources": [
+      {
+        "title": "Purple waffle plant care - Houseplant 101",
+        "url": "https://houseplant101.com/plants/purple-waffle-plant/"
+      },
+      {
+        "title": "Purple waffle - Quinn's Fins",
+        "url": "https://quinnsfins.com/product/bunch-plants-hemigraphis-colorata-purple-waffle/"
+      },
+      {
+        "title": "Purple waffle - Violet Aquarium",
+        "url": "https://www.violetaquarium.com/products/hemigraphis-colorata"
+      },
+      {
+        "title": "Non-aquatic plants sold for aquariums - For Fish Lovers",
+        "url": "https://forfishlovers.com/non-aquatic-plants/"
+      },
+      {
+        "title": "House plants that work with their roots in a fish tank - App-Aquatic",
+        "url": "https://app-aquatic.com/guide-houseplants-in-fish-tank.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "crimson-ivy",
+    "name": "Crimson ivy",
+    "scientific": "Strobilanthes alternata",
+    "aliases": [
+      "Hemigraphis colorata",
+      "Red ivy",
+      "Red flame ivy",
+      "Dragon's flame"
+    ],
+    "form": "stem",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      10,
+      23
+    ],
+    "widthCm": [
+      20,
+      45
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "purple",
+    "underwater": "no",
+    "instead": [
+      "alternanthera-reineckii-pink",
+      "alternanthera-reineckii-mini",
+      "lagenandra-meeboldii-red"
+    ],
+    "propagation": "Out of water, stems root wherever they touch moist soil. Cuttings also root in a glass of water.",
+    "care": "The smoother-leaved form of the purple waffle plant, and shops swap the two names freely. It is a creeping land plant for a terrarium or a pot. Keep it out of the planted tank and choose a true red water plant for the same colour.",
+    "problems": "Most plants put under water die quickly. PetMD notes that a few lasted up to a year, which is why it keeps being sold for tanks. The red leaves pale, soften and come away from the stem.",
+    "priceUsd": [
+      8,
+      14
+    ],
+    "sources": [
+      {
+        "title": "6 Aquarium Plants to Avoid - PetMD",
+        "url": "https://www.petmd.com/fish/care/6-aquarium-plants-avoid"
+      },
+      {
+        "title": "21 plants to avoid in the aquarium - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/21-plants-to-avoid-in-the-aquarium/"
+      },
+      {
+        "title": "Non-aquatic plants sold for aquariums - INJAF",
+        "url": "https://injaf.org/articles-guides/general-guides/guide-to-non-aquatic-plants/"
+      },
+      {
+        "title": "Hemigraphis colorata bundle - Planterest at Amazon",
+        "url": "https://www.amazon.com/Planterest-Hemigraphis-Freshwater-Decorations-BUY2GET1FREE/dp/B08Z79XLJH"
+      },
+      {
+        "title": "Purple waffle plant care - Houseplant 101",
+        "url": "https://houseplant101.com/plants/purple-waffle-plant/"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "aluminium-plant",
+    "name": "Aluminium plant",
+    "scientific": "Pilea cadierei",
+    "aliases": [
+      "Aluminum plant",
+      "Watermelon pilea",
+      "Pilea"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      90
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      30
+    ],
+    "widthCm": [
+      15,
+      25
+    ],
+    "tempC": [
+      18,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "underwater": "no",
+    "instead": [
+      "hygrophila-rosanervig",
+      "anubias-nana-pinto",
+      "marble-queen-sword"
+    ],
+    "propagation": "Out of water, take stem cuttings in spring and root them in moist compost.",
+    "care": "A house plant with silver patches on the leaves, happy in a warm, humid room or terrarium. Some sellers offer it for paludariums with wet roots and dry leaves. Standing in deep water is a gamble, since the roots rot easily in wet soil.",
+    "problems": "Under water it looks good at first and holds up for a few weeks. Then the leaves go glassy and break apart. It is listed as non-toxic to cats and dogs, so the harm in a tank comes from the rot, not from poison.",
+    "priceUsd": [
+      9,
+      20
+    ],
+    "sources": [
+      {
+        "title": "Pilea cadierei - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/pilea-cadierei/"
+      },
+      {
+        "title": "Aluminum plant - ASPCA",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/aluminum-plant"
+      },
+      {
+        "title": "False aquatic plants to avoid - Aquarzon",
+        "url": "https://www.aquarzon.com/blog/post/worst-15-false-aquatic-plants-to-avoid-often-sold-as-aquarium-plants.html"
+      },
+      {
+        "title": "Aluminum plant - Shore Aquatic",
+        "url": "https://shoreaquatic.com/shop/plant-balplnl"
+      },
+      {
+        "title": "Aluminium plant, 4 in pot - The Flower Pot Nursery",
+        "url": "https://theflowerpotnursery.com/flowerpotnursery-aluminium-plant-pilea-cadierei-4-pot/"
+      },
+      {
+        "title": "House plants that work with their roots in a fish tank - App-Aquatic",
+        "url": "https://app-aquatic.com/guide-houseplants-in-fish-tank.html"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "japanese-rush",
+    "name": "Japanese rush",
+    "scientific": "Acorus gramineus",
+    "aliases": [
+      "Japanese sweet flag",
+      "Dwarf sweet flag",
+      "Grassy-leaved sweet flag",
+      "Variegated Japanese rush",
+      "Acorus",
+      "Acorus Ogon",
+      "Acorus gramineus variegatus"
+    ],
+    "form": "rosette",
+    "placement": [
+      "foreground",
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      30,
+      100
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      30
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      16,
+      26
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      4,
+      18
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": true,
+    "colour": "variegated",
+    "underwater": "roots-only",
+    "instead": [
+      "vallisneria-nana",
+      "dwarf-sagittaria",
+      "cryptocoryne-parva"
+    ],
+    "propagation": "Lift the plant and cut the creeping rhizome so each piece has a fan of leaves and some roots.",
+    "care": "A bog plant from stream banks. Roots and the lowest part of the fan can stand in water all year, with at least half of each leaf in the air. That makes it good for the shallow end of a paludarium or a pond edge, and wrong for the floor of a deep tank. Gold and white striped forms are sold as well as plain green.",
+    "problems": "Most forms kept fully under water stop growing, yellow or brown from the tips and die, often within a year. The dwarf form 'Pusillus' can live submerged if its rhizome is tied to wood or rock and not buried. Shops also use the name rush for other marsh plants, so check the scientific name.",
+    "priceUsd": [
+      9,
+      22
+    ],
+    "sources": [
+      {
+        "title": "6 Aquarium Plants to Avoid - PetMD",
+        "url": "https://www.petmd.com/fish/care/6-aquarium-plants-avoid"
+      },
+      {
+        "title": "Acorus gramineus - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/acorus-gramineus/"
+      },
+      {
+        "title": "Acorus gramineus - Aqua-Fish.Net",
+        "url": "https://en.aqua-fish.net/plants/acorus-gramineus"
+      },
+      {
+        "title": "Acorus gramineus Ogon - Ornamental Grassworks",
+        "url": "https://www.ornamentalgrassworks.com/products/acorus-gramineus-ogon-golden-variegated-sweet-flag"
+      },
+      {
+        "title": "Acorus gramineus Ogon - Plant Delights",
+        "url": "https://www.plantdelights.com/products/acorus-gramineus-ogon"
+      },
+      {
+        "title": "Acorus gramineus - Flowgrow",
+        "url": "https://www.flowgrow.de/db/aquaticplants/acorus-gramineus"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "syngonium",
+    "name": "Syngonium",
+    "scientific": "Syngonium podophyllum",
+    "aliases": [
+      "Arrowhead plant",
+      "Arrowhead vine",
+      "Stardust ivy",
+      "Nephthytis",
+      "Trileaf wonder"
+    ],
+    "form": "stem",
+    "placement": [
+      "midground",
+      "background"
+    ],
+    "light": "medium",
+    "par": [
+      20,
+      100
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      20,
+      90
+    ],
+    "widthCm": [
+      20,
+      60
+    ],
+    "tempC": [
+      18,
+      27
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 3,
+    "toughAgainstFish": true,
+    "colour": "variegated",
+    "underwater": "roots-only",
+    "instead": [
+      "anubias-hastifolia",
+      "anubias-gracilis",
+      "taiwan-lily"
+    ],
+    "propagation": "Cut a stem below a joint and stand it in a glass of water until it roots, then move it to the tank edge.",
+    "care": "A climbing house plant. Wash off the soil or start from a cutting, then let the roots trail into the tank while the stems and leaves stay above it. Fix it to a holder or to wood that stands out of the water. Put trimmings in the bin, because it spreads outdoors in warm countries.",
+    "problems": "Flooded leaves die almost at once, faster than most house plants. The sap and leaves hold calcium oxalate crystals that burn the mouth and can irritate skin, so wash your hands after cutting it and keep it from cats and dogs.",
+    "priceUsd": [
+      14,
+      28
+    ],
+    "sources": [
+      {
+        "title": "6 Aquarium Plants to Avoid - PetMD",
+        "url": "https://www.petmd.com/fish/care/6-aquarium-plants-avoid"
+      },
+      {
+        "title": "Syngonium podophyllum - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/syngonium-podophyllum/"
+      },
+      {
+        "title": "Interiorscape Syngonium guidelines - University of Florida",
+        "url": "https://www.researchgate.net/publication/353055678_Cultural_Guidelines_for_Commercial_Production_of_Interiorscape_Syngonium"
+      },
+      {
+        "title": "House plants that work with their roots in a fish tank - App-Aquatic",
+        "url": "https://app-aquatic.com/guide-houseplants-in-fish-tank.html"
+      },
+      {
+        "title": "Arrowhead plants - Walmart",
+        "url": "https://www.walmart.com/c/kp/arrowhead-plant"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "caladium",
+    "name": "Caladium",
+    "scientific": "Caladium bicolor",
+    "aliases": [
+      "Angel wings",
+      "Elephant's ears",
+      "Fancy-leaved caladium"
+    ],
+    "form": "bulb",
+    "placement": [
+      "midground"
+    ],
+    "light": "medium",
+    "par": [
+      20,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      30,
+      60
+    ],
+    "widthCm": [
+      30,
+      75
+    ],
+    "tempC": [
+      22,
+      28
+    ],
+    "ph": [
+      5.5,
+      7
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "underwater": "no",
+    "instead": [
+      "red-tiger-lotus",
+      "green-tiger-lotus",
+      "anubias-caladiifolia"
+    ],
+    "propagation": "Out of water, divide the tuber in spring so each piece has a growing point.",
+    "care": "A garden and pot plant that grows from a tuber and rests each winter. Keep it in moist, drained soil. In a heated paludarium the roots can reach warm water, but the tuber and leaves belong above it.",
+    "problems": "Under water it dies within days to a couple of months. The thin leaves collapse first, and the tuber then rots in the substrate where you may not see it, so dig it out. All parts hold calcium oxalate and are toxic to people and pets, and the sap can irritate skin.",
+    "priceUsd": [
+      10,
+      23
+    ],
+    "sources": [
+      {
+        "title": "6 Aquarium Plants to Avoid - PetMD",
+        "url": "https://www.petmd.com/fish/care/6-aquarium-plants-avoid"
+      },
+      {
+        "title": "Caladium bicolor - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/caladium-bicolor/"
+      },
+      {
+        "title": "Non-aquatic plants sold for aquariums - INJAF",
+        "url": "https://injaf.org/articles-guides/general-guides/guide-to-non-aquatic-plants/"
+      },
+      {
+        "title": "Caladium collection, 4 in pots - Home Depot",
+        "url": "https://homedepot.com/p/national-PLANT-NETWORK-4-in-Caladium-Collection-Perennial-Plant-4-Pack-HD1964/333251852"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "dieffenbachia",
+    "name": "Dieffenbachia",
+    "scientific": "Dieffenbachia seguine",
+    "aliases": [
+      "Dumb cane",
+      "Dumbcane",
+      "Spotted dumbcane",
+      "Leopard lily"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      10,
+      60
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "easy",
+    "heightCm": [
+      30,
+      150
+    ],
+    "widthCm": [
+      30,
+      90
+    ],
+    "tempC": [
+      18,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      12
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 2,
+    "toughAgainstFish": false,
+    "colour": "variegated",
+    "underwater": "no",
+    "instead": [
+      "marble-queen-sword",
+      "amazon-sword",
+      "anubias-barteri"
+    ],
+    "propagation": "Out of the tank, root a piece of stem in moist compost. Wear gloves and do not cut it over the water.",
+    "care": "Keep this one as a pot plant beside the tank, not in it. Some guides grow it with wet roots and dry leaves, but a snapped stem or leaf can leak irritating sap into the water. Peace lily or pothos does the same job with less risk.",
+    "problems": "Under water it rots and dies within a few weeks. The sap carries calcium oxalate crystals and oxalic acid. It can swell the mouth and throat, irritate skin and damage the eyes, and it is dangerous to children, cats and dogs. If a stem breaks in the tank, remove it and change part of the water.",
+    "priceUsd": [
+      9,
+      40
+    ],
+    "sources": [
+      {
+        "title": "Dieffenbachia seguine - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/"
+      },
+      {
+        "title": "Dieffenbachia - Atlarium",
+        "url": "https://atlarium.bio/de/catalog/plants/dieffenbachia-spp"
+      },
+      {
+        "title": "Non-aquatic plants sold for aquariums - INJAF",
+        "url": "https://injaf.org/articles-guides/general-guides/guide-to-non-aquatic-plants/"
+      },
+      {
+        "title": "Non-aquatic plants sold for aquariums - For Fish Lovers",
+        "url": "https://forfishlovers.com/non-aquatic-plants/"
+      },
+      {
+        "title": "Dieffenbachia assorted, 4.25 in pots - Home Depot",
+        "url": "https://www.homedepot.com/p/ALTMAN-PLANTS-4-25-in-Dieffenbachia-Assorted-Houseplants-4-Pack-0872697/324541318"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "selaginella",
+    "name": "Selaginella (club moss)",
+    "scientific": "Selaginella kraussiana / Selaginella willdenowii",
+    "aliases": [
+      "Club moss",
+      "Spikemoss",
+      "Peacock fern",
+      "Peacock spikemoss",
+      "Selaginella"
+    ],
+    "form": "moss",
+    "placement": [
+      "foreground"
+    ],
+    "light": "low",
+    "par": [
+      10,
+      50
+    ],
+    "co2": "not-needed",
+    "growth": "medium",
+    "difficulty": "moderate",
+    "heightCm": [
+      5,
+      20
+    ],
+    "widthCm": [
+      15,
+      30
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      2,
+      12
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": false,
+    "colour": "green",
+    "underwater": "no",
+    "instead": [
+      "spiky-moss",
+      "christmas-moss",
+      "java-moss"
+    ],
+    "propagation": "Out of water, lay a rooted piece on damp substrate in a closed terrarium and keep it misted. Put trimmings in the bin, because S. kraussiana regrows from fragments and is a serious weed in New Zealand.",
+    "care": "Neither a true moss nor a true fern. S. kraussiana creeps as a low mat, while S. willdenowii, the peacock fern, grows upright and climbs. Both need damp soil and still, humid air, so use them in a closed terrarium or on the land part of a paludarium, above the splash zone.",
+    "problems": "Under water the thin fronds soften and the crown rots. It can stand a short flood, but sellers and plant guides agree that it dies if it stays covered. Pieces break off as it decays and can clog a filter sponge.",
+    "priceUsd": [
+      7,
+      10
+    ],
+    "sources": [
+      {
+        "title": "Selaginella willdenowii - Atlarium",
+        "url": "https://atlarium.bio/en/catalog/plants/selaginella-willdenowii"
+      },
+      {
+        "title": "Selaginella kraussiana Mini - Glass Aqua",
+        "url": "https://shop.glassaqua.com/products/selaginella-kraussiana"
+      },
+      {
+        "title": "Selaginella kraussiana club moss - Buce Plant",
+        "url": "https://buceplant.com/products/selaginella-kraussiana-club-moss"
+      },
+      {
+        "title": "Selaginella kraussiana, 2 in pot - Bath Garden Center",
+        "url": "https://shop.bathgardencenter.com/item/255184000029"
+      },
+      {
+        "title": "Non-aquatic plants sold for aquariums - INJAF",
+        "url": "https://injaf.org/articles-guides/general-guides/guide-to-non-aquatic-plants/"
+      },
+      {
+        "title": "Selaginella willdenowii - Flowgrow",
+        "url": "https://www.flowgrow.de/db/aquaticplants/selaginella-willdenowii"
+      },
+      {
+        "title": "African club moss - Environment Canterbury",
+        "url": "https://www.ecan.govt.nz/pest-search/african-club-moss"
+      }
+    ],
+    "confidence": "medium"
+  },
+  {
+    "id": "borneo-fern",
+    "name": "Borneo fern",
+    "scientific": "Cephalomanes javanicum",
+    "aliases": [
+      "Aqua fern",
+      "Trichomanes javanicum"
+    ],
+    "form": "fern",
+    "placement": [
+      "midground"
+    ],
+    "light": "low",
+    "par": [
+      10,
+      40
+    ],
+    "co2": "not-needed",
+    "growth": "slow",
+    "difficulty": "advanced",
+    "heightCm": [
+      10,
+      20
+    ],
+    "widthCm": [
+      10,
+      20
+    ],
+    "tempC": [
+      20,
+      28
+    ],
+    "ph": [
+      5.5,
+      7.5
+    ],
+    "gh": [
+      2,
+      10
+    ],
+    "feeding": "roots",
+    "richSubstrate": false,
+    "nutrientUptake": 1,
+    "toughAgainstFish": true,
+    "colour": "green",
+    "underwater": "no",
+    "instead": [
+      "african-water-fern",
+      "java-fern-windelov",
+      "mini-bolbitis"
+    ],
+    "propagation": "Hard to divide, because it grows as one tight crown. Spores are possible but very slow.",
+    "care": "A filmy fern from wet, shaded forest. It needs air close to fully humid, so a sealed, misted terrarium suits it and an open tank does not. Some shop pages say that it grows completely under water. Every specialist source we found says it is not a water plant.",
+    "problems": "The stiff, dark fronds hide the decline. Keepers report that a drowned plant can take up to a year to fall apart, with no new growth in that time. Brown fronds do not recover.",
+    "priceUsd": [
+      10,
+      23
+    ],
+    "sources": [
+      {
+        "title": "Top Fin Borneo Fern, 8 in - PetSmart",
+        "url": "https://www.petsmart.com/fish/decor-gravel-and-substrate/live-plants/top-fin-borneo-fern-live-aquarium-plant-for-fish-tanks---8-in-72151.html"
+      },
+      {
+        "title": "Cephalomanes javanicum - Another World Terraria",
+        "url": "https://www.anotherworldterraria.com/plants/cephalomanes-javanicum/"
+      },
+      {
+        "title": "Trichomanes javanicum - Glass Aqua",
+        "url": "https://shop.glassaqua.com/products/trichomanes-javanicum-fern"
+      },
+      {
+        "title": "Trichomanes javanicum - Buce Plant",
+        "url": "https://buceplant.com/products/trichomanes-javanicum"
+      },
+      {
+        "title": "Trichomanes javanicum thread - The Planted Tank",
+        "url": "https://www.plantedtank.net/threads/trichomanes-javanicum-borneo-fern-aqua-fern.6585/"
+      },
+      {
+        "title": "21 plants to avoid in the aquarium - Practical Fishkeeping",
+        "url": "https://www.practicalfishkeeping.co.uk/features/21-plants-to-avoid-in-the-aquarium/"
+      }
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "pothos",
+    "name": "Pothos",
+    "scientific": "Epipremnum aureum",
+    "aliases": [
+      "Golden pothos",
+      "Devil's ivy",
+      "Marble queen pothos",
+      "Scindapsus aureus"
+    ],
+    "form": "stem",
+    "placement": [
+      "background"
+    ],
+    "light": "low",
+    "par": [
+      10,
+      80
+    ],
+    "co2": "not-needed",
+    "growth": "fast",
+    "difficulty": "easy",
+    "heightCm": [
+      15,
+      60
+    ],
+    "widthCm": [
+      30,
+      200
+    ],
+    "tempC": [
+      18,
+      29
+    ],
+    "ph": [
+      6,
+      7.5
+    ],
+    "gh": [
+      3,
+      15
+    ],
+    "feeding": "both",
+    "richSubstrate": false,
+    "nutrientUptake": 4,
+    "toughAgainstFish": true,
+    "colour": "variegated",
+    "underwater": "roots-only",
+    "instead": [
+      "anubias-barteri",
+      "taiwan-lily",
+      "brazilian-pennywort"
+    ],
+    "propagation": "Cut a stem below a leaf joint and stand the joint in water. It roots in about two weeks.",
+    "care": "The easiest house plant to grow from a tank. Put only the roots in the water and lead the vine along the rim or up a wall. Let a fresh cut dry for a day or two first, so it does not leak sap. It takes up nitrate as it grows, but it does not replace water changes. Trim the roots before they reach the filter intake. Put cuttings in the bin, because they root outdoors and smother wild plants in warm places such as Florida.",
+    "problems": "Leaves and stems rot if they sit under water, so lift out any that fall in. They hold calcium oxalate crystals that can hurt fish that chew them, such as goldfish and silver dollars, and they are toxic to cats and dogs. We found no good evidence that the roots harm fish, and little formal research either way.",
+    "priceUsd": [
+      10,
+      26
+    ],
+    "sources": [
+      {
+        "title": "Epipremnum aureum - NC State Extension Plant Toolbox",
+        "url": "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+      },
+      {
+        "title": "How to grow pothos indoors - Clemson University",
+        "url": "https://hgic.clemson.edu/factsheet/how-to-grow-pothos-indoors-epipremnum-spp-care-cultivars-and-common-problems/"
+      },
+      {
+        "title": "Golden pothos - ASPCA",
+        "url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/golden-pothos"
+      },
+      {
+        "title": "Pothos in your tank - Music City Aquarium Society",
+        "url": "https://www.musiccityaquariumsociety.com/the-good-bad-and-ugly-life-of-pothos-in-your-tank/"
+      },
+      {
+        "title": "House plants that work with their roots in a fish tank - App-Aquatic",
+        "url": "https://app-aquatic.com/guide-houseplants-in-fish-tank.html"
+      },
+      {
+        "title": "Golden pothos, 4 in pot - Walmart",
+        "url": "https://www.walmart.com/ip/Golden-Devil-s-Ivy-Pothos-Epipremnum-4-Pot-Very-Easy-to-Grow/159210223"
+      },
+      {
+        "title": "Florida's hidden invaders: houseplants - UF/IFAS Extension",
+        "url": "https://blogs.ifas.ufl.edu/orangeco/2025/08/11/floridas-hidden-invaders-2/"
+      }
+    ],
+    "confidence": "high"
+  }
+]

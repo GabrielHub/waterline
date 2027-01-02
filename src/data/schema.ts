@@ -139,9 +139,31 @@ export const Species = z.object({
   oldTank: z.literal(true).optional(),
   /** The same: it hunts full-grown dwarf shrimp, not only the young. */
   huntsShrimp: z.literal(true).optional(),
+  /** The same: its own advice rules salt out. */
+  noSalt: z.literal(true).optional(),
   /** The same for the simulator: how closely a group keeps together, and how the body hangs in the water. */
   shoal: z.enum(["tight", "loose"]).optional(),
   poise: z.enum(["head-up", "head-down"]).optional(),
+  /** Where US readers find it: in chain pet shops, in aquarium shops, or to order. From shop listings seen in January 2027. */
+  soldAt: z.enum(["chain", "specialist", "order"]).optional(),
+  /** How it breeds, where its records or its closest relatives tell. */
+  breedingMethod: z
+    .enum([
+      "livebearer",
+      "egg-scatterer",
+      "plant-spawner",
+      "substrate-spawner",
+      "cave-spawner",
+      "mouthbrooder",
+      "bubble-nester",
+      "annual",
+      "egg-carrier",
+      "egg-layer",
+      "varies",
+    ])
+    .optional(),
+  /** 1-3 plain sentences for the animals most people breed: what sets it off, and who eats the young. */
+  breedingNote: z.string().optional(),
   /** Width over height of its engraving, drawn once by the same script, so that a page can lay it out unseen. */
   engravedAspect: z.number().positive().optional(),
   /** Species ids and groups that its own advice rules out as company, where no other trait tells. */
@@ -212,6 +234,10 @@ export const Plant = z.object({
   /** Survives plant-eating or digging fish such as goldfish and most cichlids. */
   toughAgainstFish: z.boolean(),
   colour: z.enum(["green", "red", "bronze", "purple", "variegated"]),
+  /** A house plant that shops sell for tanks: "no" drowns under water, "roots-only" grows with its leaves in the air. */
+  underwater: z.enum(["no", "roots-only"]).optional(),
+  /** For those: ids of water plants that look much like it. */
+  instead: z.array(z.string()).optional(),
   /** Width and height of the plant in its engraving at full growth. From scripts/build-kb.ts, as for the animals. */
   engravedCm: z.tuple([z.number().positive(), z.number().positive()]).optional(),
   propagation: z.string(),
@@ -359,6 +385,90 @@ export const ModelParameter = z.object({
   confidence: Confidence,
 });
 
+export const PRODUCT_KINDS = [
+  "kit",
+  "filter",
+  "heater",
+  "light",
+  "air",
+  "co2",
+  "test",
+  "conditioner",
+  "bacteria",
+  "water-additive",
+  "fertiliser",
+  "medicine",
+  "food",
+  "substrate",
+  "media",
+  "ornament",
+  "plastic-plant",
+  "tool",
+] as const;
+
+/** What a bottle can harm. Each comes from a label, a data sheet or a veterinary text among the sources. */
+export const PRODUCT_RISKS = [
+  "shrimp",
+  "snails",
+  "scaleless-fish",
+  "labyrinth-fish",
+  "plants",
+  "filter-bacteria",
+  "stains-silicone",
+  "lowers-oxygen",
+] as const;
+
+/** One thing with a brand on it, as a US shop sells it. Figures are the maker's own unless a field says otherwise. */
+export const Product = z.object({
+  id,
+  brand: z.string(),
+  /** What the box says, without the brand: "AquaClear 50". */
+  model: z.string(),
+  /** Brand and model as people say it: "Fluval AquaClear 50". Written by scripts/build-kb.ts. */
+  name: z.string().default(""),
+  /** Other ways people type it, old names and sizes: "AC50", "Hagen AquaClear 50". Searchable. */
+  aliases: z.array(z.string()),
+  kind: z.enum(PRODUCT_KINDS),
+  /** The record of its type in the library: an equipment id, or a material id for substrates and ornaments. */
+  equipmentId: id.optional(),
+  materialId: id.optional(),
+  /** The 3D piece in public/assets/decor or hardscape that looks most like it. */
+  asset: z.string().optional(),
+  /** What it is and what it does, in one or two plain sentences. */
+  summary: z.string(),
+  /** Tank sizes the maker names, L. */
+  makerTankL: range.optional(),
+  /** Filters and pumps: the flow on the box, L per hour. */
+  ratedLph: z.number().positive().optional(),
+  watts: z.number().positive().optional(),
+  /** Length, width and height, cm. */
+  sizeCm: z.tuple([z.number().positive(), z.number().positive(), z.number().positive()]).optional(),
+  /** Hides and ornaments: the widest opening an animal can use, cm. */
+  openingCm: z.number().positive().optional(),
+  /** How it is sold: "500 mL bottle", "9 L bag". */
+  pack: z.string().optional(),
+  /** Water the pack treats in all at the label's usual rate, L. Never for medicines. */
+  packTreatsL: z.number().positive().optional(),
+  /** Medicines and water products: what is in it, as the label names it. */
+  active: z.array(z.string()).optional(),
+  /** Medicines: ids of problems that it treats, and that people wrongly buy it for. */
+  treats: z.array(z.string()).optional(),
+  notFor: z.array(z.string()).optional(),
+  risks: z.array(z.enum(PRODUCT_RISKS)).optional(),
+  /** Medicines: whether carbon or resin takes it out of the water, so that it has to come out of the filter first. */
+  removeCarbon: z.boolean().optional(),
+  /** Who should buy it and when. */
+  goodFor: z.string(),
+  /** What the box does not say, or what goes wrong. */
+  watchOut: z.string(),
+  priceUsd: range,
+  sources: z.array(Source).min(1),
+  /** Month in which the sources were read: "2027-01". */
+  checked: z.string().regex(/^20\d\d-(0[1-9]|1[0-2])$/),
+  confidence: Confidence,
+});
+
+export type Product = z.infer<typeof Product>;
 export type Species = z.infer<typeof Species>;
 export type Plant = z.infer<typeof Plant>;
 export type Material = z.infer<typeof Material>;
@@ -378,5 +488,6 @@ export const SCHEMAS = {
   articles: Article,
   glossary: GlossaryTerm,
   parameters: ModelParameter,
+  products: Product,
 } as const;
 export type KbKind = keyof typeof SCHEMAS;

@@ -17,6 +17,7 @@ import {
   weightInput,
 } from "./geometry";
 import type { TankShape } from "./geometry";
+import { pieceLitres } from "./pieces";
 import { DIRT_ID } from "./substrate";
 import { fixtureTank } from "./testing";
 
@@ -78,7 +79,9 @@ describe("the tank", () => {
       seed: 1,
     };
     const rocky = { ...d, scene: { ...d.scene, items: [{ ...rock, kind: "hardscape" as const }] } };
-    expect(waterLitres(d) - waterLitres(rocky)).toBeCloseTo(0.6 * 8);
+    expect(waterLitres(d) - waterLitres(rocky)).toBeCloseTo(
+      pieceLitres({ ...rock, kind: "hardscape" }),
+    );
   });
 
   it("counts sculpted hills", () => {

@@ -4,7 +4,8 @@ import type { Material, Plant } from "../../../data/schema";
 import { plannedWaterChange } from "../../../domain/chemistry";
 import { waterLitres } from "../../../domain/geometry";
 import { plantAsset } from "../../../domain/layout";
-import { listNames, sentence, titleName } from "../../../domain/names";
+import { listNames, lowerName, sentence, titleName } from "../../../domain/names";
+import { materialOfPiece } from "../../../domain/pieces";
 import { DIRT_ID } from "../../../domain/substrate";
 import type { EquipmentSpec, PlacedItem, TankDesign } from "../../../domain/types";
 import { fmt, METRIC } from "../../../domain/units";
@@ -43,17 +44,6 @@ const BLACKWATER_TINT = 0.6;
 const clamp = (v: number, low: number, high: number): number => Math.min(high, Math.max(low, v));
 const round = (v: number, digits: number): number => Number(v.toFixed(digits));
 
-/** Knowledge base record behind a stone, wood or ornament model. */
-function materialOf(asset: string, entry: AssetEntry | undefined, kb: Kb): Material | null {
-  const name = asset.replace(/-[a-z]$/, "").replaceAll("-", " ");
-  return (
-    kb.findMaterial(name)?.item ??
-    (entry?.materialNote
-      ? (kb.findMaterial(entry.materialNote.split(/[.,]/)[0])?.item ?? null)
-      : null)
-  );
-}
-
 type WaterValues = Pick<TankDesign["water"], "ph" | "gh" | "kh"> & { tannins: number };
 
 /** Where hardness and pH settle once limestone and the usual water changes balance out. */
@@ -77,8 +67,7 @@ function withWood(design: TankDesign, kb: Kb, pieces: readonly Piece[]): WaterVa
   const { ph, gh, kh } = design.water;
   const dilution = clamp(TINT_LITRES / Math.max(1, waterLitres(design)), 0.3, 3);
   const added = pieces.reduce(
-    (sum, { asset, entry }) =>
-      sum + TINT_PER_PIECE[materialOf(asset, entry, kb)?.tannins ?? "light"],
+    (sum, { asset }) => sum + TINT_PER_PIECE[materialOfPiece(asset, kb)?.tannins ?? "light"],
     0,
   );
   const tint = clamp(design.scene.tannins + added * dilution, 0, 1);
@@ -126,7 +115,7 @@ function waterOffer(design: TankDesign, kb: Kb, pieces: readonly Piece[]): PlanO
         : words.raises(name)
       : several
         ? words.lowersTogether
-        : words.lowers(name),
+        : words.lowers(lowerName(name)),
     detail: measured ? words.measured : changesText(design, next(design)),
     apply: measured
       ? null

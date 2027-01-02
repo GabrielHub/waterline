@@ -1,15 +1,16 @@
-import { Trash2 } from "lucide-react";
+import { Pencil, Trash2 } from "lucide-react";
 import { useState } from "react";
 import { planCopy } from "../../copy/plan";
 import { MEASURES } from "../../domain/readings";
 import type { Measure } from "../../domain/readings";
-import type { Preferences, TankDesign } from "../../domain/types";
+import type { Preferences, TankDesign, WaterTest } from "../../domain/types";
 import { toDisplay, unitLabel } from "../../domain/units";
 import { withoutTest } from "../../domain/water";
 import { Field, IconButton, LineChart, Select } from "../../ui";
 import { applyWithUndo } from "../stock/shared/undo";
 import { formatMeasure } from "./logic/water";
 import { fmtDay } from "./shared/dates";
+import { TestDialog } from "./TestDialog";
 
 const copy = planCopy.water;
 const DAY_MS = 86_400_000;
@@ -17,6 +18,10 @@ const DAY_MS = 86_400_000;
 /** Every test, newest first, and a chart of any value that was measured at least twice. */
 export function TestHistory({ design, prefs }: { design: TankDesign; prefs: Preferences }) {
   const { tests } = design;
+  const [edited, setEdited] = useState<WaterTest | null>(null);
+  // It stays filled in while the dialog closes.
+  const [last, setLast] = useState<WaterTest>();
+  if (edited && edited !== last) setLast(edited);
   const drawable = MEASURES.filter((m) => tests.filter((t) => t[m] !== undefined).length > 1);
   const [wanted, setWanted] = useState<Measure>("nitrate");
   const measure = drawable.includes(wanted) ? wanted : drawable[0];
@@ -83,15 +88,24 @@ export function TestHistory({ design, prefs }: { design: TankDesign; prefs: Pref
               </span>
               {test.note && <p className="mt-0.5 max-w-[60ch]">{test.note}</p>}
             </div>
-            <IconButton
-              icon={Trash2}
-              size="sm"
-              label={copy.history.remove(fmtDay(test.at))}
-              onClick={() => applyWithUndo(withoutTest(design, test.id), copy.history.removed)}
-            />
+            <div className="flex shrink-0">
+              <IconButton
+                icon={Pencil}
+                size="sm"
+                label={copy.history.edit(fmtDay(test.at))}
+                onClick={() => setEdited(test)}
+              />
+              <IconButton
+                icon={Trash2}
+                size="sm"
+                label={copy.history.remove(fmtDay(test.at))}
+                onClick={() => applyWithUndo(withoutTest(design, test.id), copy.history.removed)}
+              />
+            </div>
           </li>
         ))}
       </ul>
+      <TestDialog open={edited !== null} test={last} onClose={() => setEdited(null)} />
     </div>
   );
 }

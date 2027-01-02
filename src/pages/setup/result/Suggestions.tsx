@@ -1,6 +1,7 @@
 import clsx from "clsx";
 import { Check, Info } from "lucide-react";
 import { useState } from "react";
+import { mixCopy } from "../../../copy/compatibility";
 import { setupCopy } from "../../../copy/setup";
 import type { Kb } from "../../../data";
 import type { Species } from "../../../data/schema";
@@ -219,6 +220,8 @@ export function Suggestions({ plans, over, form, kb, prefs, busy, onChange }: Su
   const alone = plans.length === 1;
   const { cautions, reasons } = shared;
   const wishes = (alone ? plans[0].cautions : cautions).filter(aboutWish);
+  // A wish can bring a warning with it, and then the mix takes care.
+  const fits = plans.every(({ issues }) => issues.every((i) => i.severity === "note"));
   const common = without(cautions, wishes).filter((line) => !aboutBudget(line));
   return (
     <>
@@ -226,7 +229,7 @@ export function Suggestions({ plans, over, form, kb, prefs, busy, onChange }: Su
       <div className="mb-10 max-w-[68ch] space-y-3 text-lg max-md:mb-8 max-md:text-base">
         {over && <h2 className="text-2xl max-md:text-xl">{copy.closest(plans.length)}</h2>}
         <p>{shared.costs}</p>
-        <p>{copy.mix(plans.length)}</p>
+        <p>{fits ? copy.mix(plans.length) : mixCopy.doNotBuy}</p>
         <Lines lines={wishes} icon={WATCH} />
       </div>
       <div

@@ -5,12 +5,13 @@ import { budget } from "../../domain/budget";
 import type { BudgetLine } from "../../domain/budget";
 import { feedGrams, PINCH_G, startLengthCm } from "../../domain/calculators";
 import type { LifeStage } from "../../domain/calculators";
-import { constantsFrom, dailyFood } from "../../domain/chemistry";
-import { toxinState } from "../../domain/readings";
+import { constantsFrom, dailyFood, startMethod } from "../../domain/chemistry";
+import { animalsPresent } from "../../domain/order";
+import { animalsInside, toxinState } from "../../domain/readings";
 import { gramsText, LIGHT_RATION } from "../../domain/schedule";
 import { countName, listNames, lowerName, pluralName, sentence } from "../../domain/names";
 import { adultMassG, tankFit } from "../../domain/stocking";
-import { fmt, fmtLength, fmtMoney, fmtRange, fmtVolume } from "../../domain/units";
+import { fmt, fmtLength, fmtMoneyRange, fmtRange, fmtVolume } from "../../domain/units";
 import {
   citeArticles,
   citeSpecies,
@@ -32,14 +33,12 @@ import { answerAdd, speciesFacts } from "./animals";
 import { answerGeneral } from "./library";
 import { citePlants, resolvePlant } from "./plants";
 import { quote, waterFirst } from "./shared";
+import { answerShopping } from "./labels";
 import { nameOf, priceOf } from "./suggest";
 
 /* ---------------------------------------------------------------- cost */
 
-const money = ({ low, high }: Pick<BudgetLine, "low" | "high">): string => {
-  const [a, b] = [fmtMoney(Math.round(low)), fmtMoney(Math.round(high))];
-  return a === b ? a : `${a} to ${b}`;
-};
+const money = ({ low, high }: Pick<BudgetLine, "low" | "high">): string => fmtMoneyRange(low, high);
 
 const FOOD = /\b(feed(ing)?|fed|foods?)\b/;
 /** Items of the budget that people ask about one at a time, with the id of their line. */
@@ -73,7 +72,7 @@ export function answerCost(c: Context): Draft {
   }
 
   const result = budget(design, kb, { ...design.costs, prefs });
-  if (SHOPPING.test(q.text)) return shoppingList(c, result.oneOff);
+  if (SHOPPING.test(q.text)) return answerShopping(c);
   const cheaper = /\b(cheap(er)?|save|saving|less|reduce|cut|over budget|afford)\b/.test(q.text);
   const running =
     /\b(run(ning)?|month(ly)?|electric(ity)?|power|upkeep|maintain|year(ly)?|bills?|energy)\b/.test(
@@ -141,26 +140,6 @@ export function answerCost(c: Context): Draft {
     actions: [{ type: "open-page", page: "plan", label: say.actions.openPlan }],
     sources: citeArticles(kb, "what-a-tank-really-costs"),
     followUps: [running ? say.ask.cost : say.ask.running, say.ask.whatNext, say.ask.whatPlants],
-  };
-}
-
-/** "What do I need to buy?": everything in the plan that is not owned yet, dearest first. */
-function shoppingList({ kb }: Context, plan: readonly BudgetLine[]): Draft {
-  const s = say.cost;
-  const lines = plan
-    .filter((l) => !l.owned && l.high > 0)
-    .sort((a, b) => b.low + b.high - a.low - a.high);
-  const total = lines.reduce((sum, l) => ({ low: sum.low + l.low, high: sum.high + l.high }), {
-    low: 0,
-    high: 0,
-  });
-  return {
-    verdict: "info",
-    headline: lines.length ? s.toBuy(money(total)) : s.nothingToBuy,
-    sections: [{ title: s.shopping, points: lines.map((l) => reason(s.line(l.label, money(l)))) }],
-    actions: [{ type: "open-page", page: "plan", label: say.actions.openPlan }],
-    sources: citeArticles(kb, "what-a-tank-really-costs"),
-    followUps: [say.ask.running, say.ask.order, say.ask.whenFish],
   };
 }
 
@@ -248,11 +227,24 @@ const stageOf = (text: string): LifeStage => {
   return /\b(young|juveniles?|growing)\b/.test(text) ? "growing" : "adult";
 };
 
+/** Food for a day, for the animals that are in the water by now. The plan gives the same amount. */
+function foodToday({ design, kb }: Context): number {
+  if (design.status !== "cycling" || animalsInside(design) !== "yes")
+    return dailyFood(design, kb).foodGPerDay;
+  const present = { ...design, livestock: animalsPresent(design, kb) };
+  const light = startMethod(design, kb) === "fish-in" ? LIGHT_RATION : 1;
+  return dailyFood(present, kb).foodGPerDay * light;
+}
+
 /** "Should I feed my fish today" after a bad test. Food would add to the ammonia, so the last test decides. */
 function feedingAfterTest(c: Context, percent: number): Draft {
   const s = say.water;
   const plan = waterFirst(c);
-  const half = dailyFood(c.design, c.kb).foodGPerDay * LIGHT_RATION;
+  const half = Math.min(
+    foodToday(c),
+    dailyFood({ ...c.design, livestock: animalsPresent(c.design, c.kb) }, c.kb).foodGPerDay *
+      LIGHT_RATION,
+  );
   const stop = percent === 50;
   const asksToStop = stop && STOP_FEEDING.test(c.q.text);
   return {
@@ -281,7 +273,7 @@ export function answerFeeding(c: Context): Draft {
     return feedingAfterTest(c, response.percent);
   if (!named) {
     const overfed = /\b(over ?f(eed|ed)\w*|too much food|spilled|dumped)\b/.test(q.text);
-    const { foodGPerDay } = dailyFood(design, kb);
+    const foodGPerDay = foodToday(c);
     if (!c.kept.length || overfed)
       return {
         verdict: "info",
@@ -648,8 +640,10 @@ export function answerCare(c: Context): Draft {
         verdict: "info",
         headline: s.breeding[species.breeding](names),
         reasons: [
+          species.breedingMethod ? reason(s.breedingMethod[species.breedingMethod]) : null,
+          species.breedingNote ? point(species.breedingNote) : null,
           reason(opening(species.sexing, 240)),
-          reason(opening(species.care, 240)),
+          species.breedingNote ? null : reason(opening(species.care, 240)),
           ...quote(c, ["breeding-basics"], 4, `${species.group} ${q.text}`),
           reason(s.homes),
         ],
@@ -660,15 +654,19 @@ export function answerCare(c: Context): Draft {
     case "size": {
       const fit = tankFit(c.design, species);
       const fits = fit.workable;
+      // Small fish in a tank that is small for them: what Stock calls possible with care.
+      const tight = fit.shortfall === "warn";
       const inBowl = CAN_LIVE_IN_BOWL.test(q.text);
       const isEnough = /\b(big|large) enough\b|\btoo small\b/.test(q.text);
       return {
         ...base,
-        verdict: inBowl ? "no" : isEnough ? (fits ? "yes" : "no") : "info",
+        verdict: inBowl ? "no" : isEnough ? (tight ? "maybe" : fits ? "yes" : "no") : "info",
         headline: inBowl
           ? s.notInBowl(line("tank"))
           : isEnough
-            ? s.bigEnough(fits, names)
+            ? tight
+              ? s.bigEnoughWithCare(names)
+              : s.bigEnough(fits, names)
             : line(aspect),
         reasons: [
           ...alsoAsked,
@@ -680,7 +678,9 @@ export function answerCare(c: Context): Draft {
             ? null
             : fits
               ? reason(fit.ratio >= 1 ? s.tankFits : s.tankNearly)
-              : reason(s.tankTooSmall, "stop"),
+              : tight
+                ? reason(s.oneSmallGroup, "warn")
+                : reason(s.tankTooSmall, "stop"),
           reason(species.groupNote),
         ],
         sources: cite("choosing-tank-size"),

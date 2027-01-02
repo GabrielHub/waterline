@@ -8,7 +8,7 @@ import numpy as np
 import pipeline as pl
 import studio
 
-MODULES = ["a_marble", "a_stone", "a_clay", "a_metal", "a_wood", "a_misc"]
+MODULES = ["a_marble", "a_stone", "a_clay", "a_metal", "a_wood", "a_misc", "a_store", "a_hides"]
 
 
 def registry():

@@ -61,7 +61,7 @@ const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
 /** The checker may shorten long text when it quotes the value it disagrees with. */
 const agrees = (now: unknown, quoted: unknown) =>
   typeof now === "string" && typeof quoted === "string"
-    ? now.slice(0, 32) === quoted.slice(0, 32)
+    ? now === quoted || now.startsWith(quoted.replace(/\s*(\.\.\.|…)\s*$/, ""))
     : same(now, quoted);
 const get = (o: unknown, path: string[]): unknown =>
   path.reduce<unknown>(
@@ -215,6 +215,13 @@ for (const [name, { kind, rows }] of files)
     total++;
     if (checked.get(name)?.has(row.id)) verified++;
     if (out[kind].has(r.data.id)) throw new Error(`${name}: id ${r.data.id} is used twice`);
+    if (kind === "products") {
+      const product = r.data as { name: string; brand: string; model: string };
+      // "Fluval AquaClear 50", but not "Inkbird Inkbird ITC-306T".
+      product.name = product.model.toLowerCase().startsWith(product.brand.toLowerCase())
+        ? product.model
+        : `${product.brand} ${product.model}`;
+    }
     // The researchers wrote names in several styles. Readers see one.
     const data =
       kind === "species" || kind === "plants"
@@ -222,6 +229,43 @@ for (const [name, { kind, rows }] of files)
         : r.data;
     out[kind].set(r.data.id, data);
   }
+/**
+ * research/shop-animals.json says where an animal is sold, what shop labels call it, and prices seen outside its range.
+ * research/breeding.json says how it breeds. Both add to the records, and the pages they rest on join the sources.
+ */
+interface Overlay {
+  soldAt?: string;
+  aliases?: string[];
+  priceUsd?: [number, number];
+  method?: string;
+  note?: string;
+  sources?: { title: string; url: string }[];
+}
+for (const file of ["shop-animals", "breeding"]) {
+  if (!existsSync(`research/${file}.json`)) continue;
+  const overlay = JSON.parse(readFileSync(`research/${file}.json`, "utf8")) as Record<
+    string,
+    Overlay
+  >;
+  for (const [id, { aliases = [], sources = [], soldAt, priceUsd, method, note }] of Object.entries(
+    overlay,
+  )) {
+    const row = out.species.get(id) as (Species & Row) | undefined;
+    if (!row) throw new Error(`${file}.json: ${id} does not exist`);
+    const names = new Set([row.name, ...row.aliases].map(key));
+    const urls = new Set(row.sources.map(key));
+    const next = {
+      ...row,
+      aliases: [...row.aliases, ...aliases.filter((a) => !names.has(key(a)))],
+      sources: [...row.sources, ...sources.filter((s) => !urls.has(key(s)))],
+      ...(soldAt && { soldAt }),
+      ...(priceUsd && { priceUsd }),
+      ...(method && { breedingMethod: method }),
+      ...(note && { breedingNote: note }),
+    };
+    out.species.set(id, SCHEMAS.species.parse(next));
+  }
+}
 /** research/short-names.json holds what to call an animal inside a sentence, where its full name does not work there. */
 for (const [id, shortName] of Object.entries(
   JSON.parse(readFileSync("research/short-names.json", "utf8")) as Record<string, string>,

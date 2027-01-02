@@ -379,7 +379,10 @@ function answerMood(c: Context): Draft {
   const { q, design, kb, prefs, kept, test } = c;
   const s = say.status;
   const urgent = waterFirst(c);
-  const cramped = kept.filter(({ species }) => !tankFit(design, species).workable);
+  const short = (severity: "stop" | "warn"): typeof kept =>
+    kept.filter(({ species }) => tankFit(design, species).shortfall === severity);
+  const cramped = short("stop");
+  const tight = short("warn");
   const issues = checkTank(design, kb, prefs).filter((i) => i.severity !== "note");
   const limit = nitrateTarget(design, kb);
   const nitrate = test?.nitrate ?? 0;
@@ -394,7 +397,9 @@ function answerMood(c: Context): Draft {
         ? s.moodOldWater
         : (alone ?? other)
           ? `${(alone ?? other).title}.`
-          : null;
+          : tight.length
+            ? s.moodTight(listNames(tight.map((k) => pluralName(k.species.name))))
+            : null;
   const old = nitrate > limit ? nitrateChange(design, kb, nitrate) : null;
   const percent = urgent?.percent ?? old?.percent ?? null;
   const change = percent === null ? null : say.water.changeNow(percent, changeVolume(c, percent));
@@ -431,6 +436,7 @@ function answerMood(c: Context): Draft {
           "stop",
         ),
       ),
+      tight.length ? reason(say.care.oneSmallGroup, "warn") : null,
       ...[alone, other].flatMap((i) => (i && `${i.title}.` !== wrong ? [issueReason(i)] : [])),
     ],
     sections: [
@@ -450,21 +456,31 @@ function answerMood(c: Context): Draft {
   };
 }
 
+const WORST = { stop: 0, warn: 1, note: 2 } as const;
+
 /** Whether every kind that lives here has the volume and the length it needs, or what size would be enough. */
 function answerRoom(c: Context): Draft {
   const { kept, design, prefs, stock } = c;
   const s = say.care;
   const rows = kept
-    .map(({ species }) => ({ species, fits: tankFit(design, species).workable }))
-    .sort((a, b) => Number(a.fits) - Number(b.fits) || b.species.minTankL - a.species.minTankL);
-  const cramped = rows.filter((r) => !r.fits).map((r) => pluralName(r.species.name));
+    .map(({ species }) => ({ species, short: tankFit(design, species).shortfall }))
+    .sort(
+      (a, b) =>
+        WORST[a.short ?? "note"] - WORST[b.short ?? "note"] ||
+        b.species.minTankL - a.species.minTankL,
+    );
+  const shortBy = (severity: "stop" | "warn"): string[] =>
+    rows.filter((r) => r.short === severity).map((r) => pluralName(r.species.name));
+  const cramped = shortBy("stop");
+  // Small fish in a tank that is small for them: what Stock calls possible with care.
+  const tight = shortBy("warn");
   const asksSize =
     c.q.meaning === "tank-size-for" ||
     (c.q.meaning === "upgrade" && !/\d/.test(c.q.typed ?? c.q.text));
   const most = (of: (species: Species) => number): number =>
     Math.max(...kept.map((k) => of(k.species)));
   return {
-    verdict: asksSize ? "info" : cramped.length ? "no" : "yes",
+    verdict: asksSize ? "info" : cramped.length ? "no" : tight.length ? "maybe" : "yes",
     headline: asksSize
       ? s.roomNeeded(
           fmtVolume(
@@ -478,18 +494,21 @@ function answerRoom(c: Context): Draft {
         )
       : cramped.length
         ? s.roomTooSmall(listNames(cramped))
-        : s.roomForAll,
+        : tight.length
+          ? s.bigEnoughWithCare(listNames(tight))
+          : s.roomForAll,
     reasons: [
-      ...rows.map(({ species, fits }) =>
+      ...rows.map(({ species, short }) =>
         reason(
           s.minTank(
             pluralName(species.name),
             fmtVolume(species.minTankL, prefs),
             fmtLength(species.minTankLengthCm, prefs),
           ),
-          fits ? undefined : "stop",
+          short === "note" ? undefined : (short ?? undefined),
         ),
       ),
+      tight.length && !asksSize ? reason(s.oneSmallGroup) : null,
       reason(
         stock.percent > FULL_PERCENT
           ? say.status.overstocked(Math.round(stock.percent))

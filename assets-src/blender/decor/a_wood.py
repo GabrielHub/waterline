@@ -224,7 +224,7 @@ def wheel():
 
 
 ASSETS = {
-    "sunken-chest": (chest, {"name": "Sunken treasure chest", "category": "treasure", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": "Cast resin with an oak, iron and brass finish. Inert. Real oak would tint the water; real brass or coins would leach copper."}),
-    "ship-bow-wreck": (wreck, {"name": "Wrecked ship's bow", "category": "nautical", "affectsWater": "lowers", "opts": {"tris": 13900, "margin": 0.0016, "lod1_parts": True, "spheres": 11}, "materialNote": "Weathered, pre-soaked softwood on an oak frame. Releases tannins that tint the water and nudge pH down, mostly in soft water. The open hull shelters shoaling fish."}),
-    "ships-wheel": (wheel, {"name": "Ship's wheel", "category": "nautical", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": "Cast resin with a mahogany and brass finish. Inert."}),
+    "sunken-chest": (chest, {"name": "Treasure chest", "category": "treasure", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": "Cast resin with a wood and brass finish. Does not change the water."}),
+    "ship-bow-wreck": (wreck, {"name": "Shipwreck bow", "category": "nautical", "affectsWater": "neutral", "opts": {"tris": 13900, "margin": 0.0016, "lod1_parts": True, "spheres": 11}, "materialNote": "Cast resin with a weathered wood finish. Does not change the water. The open hull is a hiding place."}),
+    "ships-wheel": (wheel, {"name": "Ship's wheel", "category": "nautical", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": "Cast resin with a wood and brass finish. Does not change the water."}),
 }

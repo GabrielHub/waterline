@@ -61,6 +61,20 @@ function widerKind(tokens: readonly string[], m: { text: string; start: number }
   return KIND_GROUPS.some(([pattern]) => pattern.test(wider)) ? wider : m.text;
 }
 
+/** How many kinds a word has to cover before it is no longer the name of one. */
+const FAMILY = 4;
+
+/** "Loaches" are a family, although a loach catfish comes down to the same word. */
+const isBareKind = (kb: Kb, { item, text, generic, variety }: Mention<Species>): boolean =>
+  !generic &&
+  variety === undefined &&
+  !text.includes(" ") &&
+  ![item.name.replace(/\([^)]*\)/g, " "), ...item.aliases].some(
+    (name) => words(name).join(" ") === text,
+  ) &&
+  words(item.name).includes(text) &&
+  membersOf(kb, text).length >= FAMILY;
+
 /** Every animal and plant in a question, with its number. `guessed` holds words whose spelling was corrected. */
 export function findNames(kb: Kb, text: string, guessed: ReadonlySet<string>): Found {
   const tokens = terms(text);
@@ -78,7 +92,12 @@ export function findNames(kb: Kb, text: string, guessed: ReadonlySet<string>): F
         end: m.end,
       }));
   const { species, plants } = kb.mentions(text);
-  return { tokens, animals: named(species), plants: named(plants) };
+  // "Plecostomus" is the common pleco on a label, and "pleco" any of them.
+  const isTradeName = /\bplecos?tom/.test(text);
+  const animals = species.map((m) =>
+    isBareKind(kb, m) && !(isTradeName && m.text === "pleco") ? { ...m, generic: true } : m,
+  );
+  return { tokens, animals: named(animals), plants: named(plants) };
 }
 
 const HOME = /^(tank|aquarium|setup|cube)$/;
@@ -145,8 +164,18 @@ export function popularity(s: Species): number {
 /** The last word of a common name mostly says what an animal is: "Altum angelfish", "discus". */
 const kindOf = (s: Species): string => terms(s.name.replace(/\([^)]*\)/g, " ")).slice(-1)[0] ?? "";
 
+const families = new WeakMap<Kb, Map<string, Species[]>>();
+
 /** The species a bare kind covers: "tetras", "corydoras", "snails", "dwarf cichlids". */
 export function membersOf(kb: Kb, kind: string): Species[] {
+  const known = families.get(kb) ?? new Map<string, Species[]>();
+  families.set(kb, known);
+  const members = known.get(kind) ?? findMembers(kb, kind);
+  known.set(kind, members);
+  return members;
+}
+
+function findMembers(kb: Kb, kind: string): Species[] {
   const wanted = terms(kind);
   const groups = KIND_GROUPS.find(([pattern]) => pattern.test(wanted.join(" ")))?.[1];
   if (groups) return kb.species.filter((s) => groups.includes(s.group));

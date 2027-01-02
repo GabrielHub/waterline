@@ -20,6 +20,7 @@ import { withKnownBed } from "./bed";
 import { activeFilters, groupByFit, matches, namedBy, NO_FILTERS } from "./filters";
 import { fixesFor, sharedTemperature, temperatureFix } from "./fixes";
 import { codeFrom } from "../../../domain/share";
+import { stopAbove } from "./stop";
 import { suggest, whyNone } from "./suggest";
 import { currentQuickSize, dimsForVolume, litresOf, QUICK_SIZES, resizeTank } from "./tankSize";
 import { amountText, displayName } from "./text";
@@ -422,6 +423,38 @@ describe("suggestions", () => {
     }
   });
 
+  it("puts animals from a shop nearby first for someone new, and leaves the rest as it was", () => {
+    const pair = (over: Partial<Species>[]): Species[] =>
+      over.map((o, i) => makeSpecies({ id: `fish-${i}`, name: `Fish ${i}`, minGroup: 6, ...o }));
+    const first = (over: Partial<Species>[], experience: "new" | "seasoned") => {
+      const species = pair(over);
+      const own = createKb({ ...emptyKbData(), species });
+      const plain = tank();
+      const design = { ...plain, goals: { ...plain.goals, experience } };
+      const found = assessAll(design, own, species, METRIC).run(Infinity) ?? new Map();
+      return suggest(design, own, found, METRIC)[0]?.species.id;
+    };
+    const usual = first([{}, {}], "new");
+    const other = usual === "fish-0" ? "fish-1" : "fish-0";
+    const soldAt = (id: string, at: Species["soldAt"]) =>
+      ["fish-0", "fish-1"].map((fish) => (fish === id ? { soldAt: at } : {}));
+    expect(first(soldAt(other, "chain"), "new")).toBe(other);
+    expect(first(soldAt(usual!, "order"), "new")).toBe(other);
+    expect(first(soldAt(other, "chain"), "seasoned")).toBe(usual);
+  });
+
+  it("offers no other fish where the tank is small for the ones in it", async () => {
+    const real = await loadKb();
+    const offers = (speciesId: string, count: number) => {
+      const size = { lengthCm: 50.8, widthCm: 25.4, heightCm: 30.5 };
+      const design = tank({ tank: size, livestock: [{ speciesId, count }] });
+      const found = assessAll(design, real, real.species, METRIC).run(Infinity) ?? new Map();
+      return suggest(design, real, found, METRIC).map(({ species }) => species.kind);
+    };
+    expect(offers("neon-tetra", 8)).not.toContain("fish");
+    expect(offers("ember-tetra", 8)).toContain("fish");
+  });
+
   describe("when there are none", () => {
     const none = (design: TankDesign) => {
       expect(suggest(design, kb, judge(design), METRIC)).toEqual([]);
@@ -517,8 +550,41 @@ describe("fixes", () => {
     });
     const fixes = fixFor(design, "predation");
     expect(fixes.map((f) => f.label)).toEqual([
+      stockCopy.fixes.rehomed(`the ${lowerName(hunter.name)}`).label,
+      stockCopy.fixes.rehomed(`the ${lowerName(pluralName(shoal.name))}`).label,
+    ]);
+    // In a plan nobody has to move out yet.
+    expect(fixFor({ ...design, status: "planning" }, "predation").map((f) => f.label)).toEqual([
       stockCopy.fixes.removeOne(lowerName(hunter.name)).label,
       stockCopy.fixes.removeAll(pluralName(shoal.name)).label,
+    ]);
+  });
+
+  it("names a problem before the level, unless it is the level", () => {
+    const stopOf = (livestock: TankDesign["livestock"]) =>
+      stopAbove(checkTank(tank({ livestock, status: "planning" }), kb));
+    expect(stopOf([{ speciesId: shoal.id, count: 8 }])).toBeNull();
+    expect(stopOf([{ speciesId: shoal.id, count: 200 }])).toBeNull();
+    const company = [
+      { speciesId: shoal.id, count: 8 },
+      { speciesId: hunter.id, count: 1 },
+    ];
+    expect(stopOf(company)?.topic).toBe("predation");
+  });
+
+  it("keeps one male instead of one fish where only the males fight", () => {
+    const rival = makeSpecies({
+      id: "rival",
+      name: "Rival Fish",
+      group: "gourami",
+      minGroup: 1,
+      flags: ["conspecific-aggression", "one-male"],
+    });
+    const own = createKb({ ...emptyKbData(), species: [rival], materials: sampleKb().materials });
+    const design = tank({ livestock: [{ speciesId: rival.id, count: 3 }] });
+    const issue = checkTank(design, own).find((i) => i.id.startsWith("one-male"));
+    expect(issue && fixesFor(issue, design, own, METRIC)[0].patch.livestock).toEqual([
+      { speciesId: rival.id, count: 1 },
     ]);
   });
 

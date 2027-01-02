@@ -1,6 +1,7 @@
 /** Steps that more than one part of the tools page needs: calculators fed with knowledge base records. */
 import {
   bagsFor,
+  inWholeBags,
   bedEstimate,
   floorAdvice,
   heatLossPerDegree,
@@ -15,13 +16,14 @@ import {
   DEFAULT_SUBSTRATE_KG_PER_L,
   glassThicknessMm,
   substrateLitres,
+  weightInput,
 } from "../../domain/geometry";
 import { listNames, pluralName } from "../../domain/names";
 import { animalsInside, toxinState } from "../../domain/readings";
 import { schedule, URGENT_CHANGE_JOB } from "../../domain/schedule";
 import { CAP_ID, DIRT_ID } from "../../domain/substrate";
 import { fmtVolume, fmtWeight } from "../../domain/units";
-import type { Species } from "../../data/schema";
+import type { Material, Species } from "../../data/schema";
 import type { Preferences, TankSpec } from "../../domain/types";
 import type { ToolContext } from "./context";
 import type * as model from "./model";
@@ -45,7 +47,11 @@ export function substrateFor({ kb, design, prefs }: ToolContext, v: SubstrateVal
     bagSize: v.bag,
     bagUnit: v.bagUnit,
   });
-  if (v.material !== DIRT_ID || !need.litres) return { need, material, layers: null };
+  const bag = { bagSize: v.bag, bagUnit: v.bagUnit };
+  const paid = (m: Material | undefined, kg: number): number[] | undefined =>
+    m?.priceUsdPerKg.map((usd) => usd * kg);
+  if (v.material !== DIRT_ID || !need.litres)
+    return { need, material, layers: null, price: paid(material, inWholeBags(need, bag)) };
   const tank = { ...design.tank, lengthCm: v.lengthCm, widthCm: v.widthCm };
   const cap = kb?.materialsById.get(CAP_ID);
   const layers = bedEstimate(
@@ -57,12 +63,16 @@ export function substrateFor({ kb, design, prefs }: ToolContext, v: SubstrateVal
     sparePercent,
   );
   const soilBags = bagsFor(v.bagUnit === "l" ? layers.baseL : layers.baseKg, v.bag);
-  const sandBagKg = usualBag(cap, prefs).bagSize;
+  const sandBag = usualBag(cap, prefs);
+  const sandBagKg = sandBag.bagSize;
   const sandBags = bagsFor(layers.capKg, sandBagKg);
+  const soil = paid(material, inWholeBags({ litres: layers.baseL, kg: layers.baseKg }, bag));
+  const sand = paid(cap, inWholeBags({ litres: layers.capL, kg: layers.capKg }, sandBag));
   return {
     need: { ...need, kg: layers.kg, bags: soilBags + sandBags },
     material,
     layers: { ...layers, soilBags, sandBags, sandBagKg },
+    price: sand && soil?.map((usd, end) => usd + sand[end]),
   };
 }
 
@@ -81,6 +91,9 @@ export function weightFor({ design, kb }: ToolContext, v: WeightValues): WeightR
     kb?.materialsById.get(v.material),
     kb?.materialsById.get(CAP_ID),
   );
+  // As heavy for its size as what stands in the tank.
+  const own = weightInput(design, undefined);
+  const rockL = own.rockKg > 0 ? ((own.rockL ?? 0) * v.rock) / own.rockKg : undefined;
   return setupWeight({
     lengthCm,
     widthCm,
@@ -91,6 +104,7 @@ export function weightFor({ design, kb }: ToolContext, v: WeightValues): WeightR
     bedCm: v.bed,
     bedKgPerL: kgPerL,
     rockKg: v.rock,
+    rockL,
     standKg: v.stand,
   });
 }

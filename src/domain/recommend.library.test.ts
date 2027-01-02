@@ -8,7 +8,9 @@ import { defaultDesign } from "./defaults";
 import { DEFAULT_ANSWERS, recommend } from "./recommend";
 import type { Recommendation, SetupAnswers } from "./recommend";
 import { stocking } from "./stocking";
+import { tankSizeName } from "./tankSize";
 import { CLEAR_PPM } from "./toxins";
+import type { Preferences } from "./types";
 import { METRIC } from "./units";
 
 const SOFT: SetupAnswers["tap"] = { kind: "measured", ph: 6.6, gh: 4, kh: 2, nitrate: 10 };
@@ -226,7 +228,14 @@ test("corydoras and cherry shrimp are offered, but not rare animals with spines 
   const all = (["soft", "medium"] as const).flatMap((hardness) =>
     [tankOf(60, 30, 36), tankOf(90, 45, 45)].flatMap((size) =>
       recommend(
-        { ...NEW, size, invertebrates: ["shrimp"], tap: { kind: "estimate", hardness } },
+        // Enough money for a complete tank: with less, a plan leaves the third group of fish for later.
+        {
+          ...NEW,
+          size,
+          budgetUsd: 1500,
+          invertebrates: ["shrimp"],
+          tap: { kind: "estimate", hardness },
+        },
         kb,
       ).flatMap(idsOf),
     ),
@@ -571,4 +580,77 @@ test("a plan over the budget is not far dearer than the wishes take", async () =
   );
   expect(mustHave.every((id) => plans[0] && idsOf(plans[0]).includes(id))).toBe(true);
   expect(plans[0]?.budget.setup.mid).toBeLessThan(900);
+});
+
+const US: Preferences = { volume: "gal", length: "in", temp: "F", currency: "USD" };
+
+test("a reader who counts in gallons gets a tank that shops there sell by name", async () => {
+  const kb = await loadKb();
+  const cases: [space: [number, number, number], mustHave: string[], budgetUsd: number][] = [
+    [[60, 35, 45], [], 400],
+    [[90, 45, 50], ["neon-tetra"], 400],
+    [[90, 45, 50], [], 1500],
+    [[130, 60, 60], ["angelfish"], 1500],
+  ];
+  for (const [[lengthCm, widthCm, heightCm], mustHave, budgetUsd] of cases) {
+    const size = { kind: "space", lengthCm, widthCm, heightCm } as const;
+    const plans = recommend({ ...NEW, size, mustHave, budgetUsd }, kb, { prefs: US });
+    expect(plans.length).toBeGreaterThan(0);
+    for (const { design, title } of plans)
+      expect(tankSizeName(design.tank, US), title).toMatch(/gallon/);
+  }
+  // A space below the smallest shop tank still gets a tank, which is made to measure.
+  const nook = { kind: "space", lengthCm: 38, widthCm: 30, heightCm: 35 } as const;
+  for (const { design } of recommend({ ...NEW, size: nook }, kb, { prefs: US }))
+    expect(design.tank.lengthCm).toBeLessThanOrEqual(38);
+});
+
+test("the animal that was asked for leads the title, whatever theme the plan came from", async () => {
+  const kb = await loadKb();
+  const names: [string, RegExp][] = [
+    ["tiger-barb", /^(lively |a (large )?shoal of )?tiger barbs/i],
+    ["discus", /^(a (large )?shoal of |a tank for )?discus/i],
+    ["kuhli-loach", /^kuhli loaches/i],
+    ["bronze-corydoras", /^bronze corydoras/i],
+  ];
+  for (const [id, name] of names) {
+    const wish: SetupAnswers = { ...NEW, temperature: "any", mustHave: [id], budgetUsd: 2000 };
+    const plans = recommend({ ...wish, tap: SOFT, size: tankOf(183, 46, 53) }, kb).filter((plan) =>
+      idsOf(plan).includes(id),
+    );
+    expect(plans.length, id).toBeGreaterThan(0);
+    for (const plan of plans) {
+      expect(plan.title).toMatch(name);
+      expect(plan.leadId).toBe(id);
+    }
+  }
+});
+
+test("a tank that takes care holds one group of the wish and no other fish", async () => {
+  const kb = await loadKb();
+  const ten = { ...NEW, size: tankOf(50.8, 25.4, 30.5), tap: SOFT };
+  const fish = (plan: Recommendation): string[] =>
+    idsOf(plan).filter((id) => kb.speciesById.get(id)?.kind === "fish");
+  const plans = recommend({ ...ten, mustHave: ["neon-tetra"] }, kb);
+  expect(plans.length).toBeGreaterThan(0);
+  for (const plan of plans) {
+    expect(fish(plan)).toEqual(["neon-tetra"]);
+    expect(countOf(plan, "neon-tetra")).toBe(8);
+    expect(textOf(plan, "tank-size:neon-tetra")).toMatch(/is small for/);
+  }
+  const both = recommend({ ...ten, mustHave: ["neon-tetra", "honey-gourami"] }, kb);
+  for (const plan of both) {
+    expect(fish(plan)).toHaveLength(1);
+    expect(plan.cautions.some((line) => line.id.startsWith("oneGroup:"))).toBe(true);
+  }
+  // Nobody asked for them, so they are not in the plan of such a tank.
+  for (const plan of recommend(ten, kb)) expect(idsOf(plan)).not.toContain("neon-tetra");
+});
+
+test("a new keeper finds the whole first plan in a shop nearby", async () => {
+  const kb = await loadKb();
+  for (const hardness of ["soft", "medium", "hard"] as const) {
+    const [plan] = recommend({ ...NEW, tap: { kind: "estimate", hardness } }, kb);
+    for (const id of idsOf(plan)) expect(kb.speciesById.get(id)?.soldAt, id).toBe("chain");
+  }
 });

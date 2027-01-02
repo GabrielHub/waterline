@@ -1,6 +1,15 @@
 import { useMemo } from "react";
 import { useKb } from "../../../data";
-import type { Article, Equipment, Kb, Material, Plant, Problem, Species } from "../../../data";
+import type {
+  Article,
+  Equipment,
+  Kb,
+  Material,
+  Plant,
+  Problem,
+  Product,
+  Species,
+} from "../../../data";
 import { DIRT_ID } from "../../../domain/substrate";
 import { GENERAL_GUIDES, SPECIAL_GUIDES } from "./problemGuides";
 
@@ -94,6 +103,19 @@ const EQUIPMENT_GUIDES: Readonly<Record<Equipment["category"], readonly string[]
 
 export const guidesForEquipment = (kb: Kb, e: Equipment): Article[] =>
   pick(kb, EQUIPMENT_GUIDES[e.category]);
+
+/** A product with the records of its type and its material, as far as the library has them. */
+export interface Sold {
+  product: Product;
+  type?: Equipment;
+  material?: Material;
+}
+
+/** A medicine is the last step of what these guides describe. Everything else is read about like its type. */
+export function guidesForProduct(kb: Kb, { product, type, material }: Sold): Article[] {
+  if (product.kind === "medicine") return pick(kb, GENERAL_GUIDES.disease);
+  return type ? guidesForEquipment(kb, type) : material ? guidesForMaterial(kb, material) : [];
+}
 
 export const guidesForProblem = (kb: Kb, p: Problem): Article[] =>
   pick(kb, [...(SPECIAL_GUIDES[p.id] ?? []), ...GENERAL_GUIDES[p.category]]);

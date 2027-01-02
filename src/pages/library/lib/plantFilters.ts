@@ -1,4 +1,5 @@
 import type { Plant } from "../../../data";
+import { growsUnderWater } from "../../../domain/planting";
 import { plantPhoto } from "../../../ui/figures/plantPhoto";
 import { FITS } from "./animalFilters";
 import { readList, readOne } from "./params";
@@ -33,6 +34,8 @@ export interface PlantFilters {
   difficulty: Plant["difficulty"][];
   place: Plant["placement"][number][];
   tough: boolean;
+  /** Only the house plants that shops sell for tanks. */
+  house: boolean;
   sort: PlantSort | null;
 }
 
@@ -46,6 +49,7 @@ export const readPlantFilters = (p: URLSearchParams): PlantFilters => ({
   difficulty: readList(p, "care", PLANT_CARE),
   place: readList(p, "place", PLACES),
   tough: p.get("tough") === "yes",
+  house: p.get("house") === "yes",
   sort: readOne(p, "sort", PLANT_SORTS),
 });
 
@@ -59,12 +63,23 @@ export const NO_PLANT_FILTERS: Patch = {
   care: null,
   place: null,
   tough: null,
+  house: null,
 };
 
 const oneOf = <T>(chosen: readonly T[], value: T): boolean =>
   !chosen.length || chosen.includes(value);
 
+/** Every choice but the name and the order describes a plant to grow in the tank, and a house plant is none. */
+const asksForWaterPlant = (f: PlantFilters): boolean =>
+  f.fit !== "any" ||
+  f.form !== null ||
+  f.tough ||
+  [f.light, f.co2, f.growth, f.difficulty, f.place].some((chosen) => chosen.length > 0);
+
 export const matchesPlant = (p: Plant, f: PlantFilters): boolean =>
+  (f.house
+    ? !growsUnderWater(p) && f.fit === "any"
+    : growsUnderWater(p) || !asksForWaterPlant(f)) &&
   (f.form === null || p.form === f.form) &&
   oneOf(f.light, p.light) &&
   oneOf(f.co2, p.co2) &&
@@ -82,8 +97,12 @@ const photoRank = (p: Plant): number => {
   return photo ? (photo.exact ? 0 : 1) : 2;
 };
 
+/** House plants stand behind everything that lives in the water. */
+const houseRank = (p: Plant): number => (growsUnderWater(p) ? 0 : 1);
+
 const ORDER: Record<PlantSort, (a: Plant, b: Plant) => number> = {
   easy: (a, b) =>
+    houseRank(a) - houseRank(b) ||
     EASE[a.difficulty] - EASE[b.difficulty] ||
     LIGHT[a.light] - LIGHT[b.light] ||
     photoRank(a) - photoRank(b) ||
@@ -91,7 +110,8 @@ const ORDER: Record<PlantSort, (a: Plant, b: Plant) => number> = {
   name: byName,
   short: (a, b) => a.heightCm[1] - b.heightCm[1] || byName(a, b),
   tall: (a, b) => b.heightCm[1] - a.heightCm[1] || byName(a, b),
-  hungry: (a, b) => b.nutrientUptake - a.nutrientUptake || byName(a, b),
+  hungry: (a, b) =>
+    houseRank(a) - houseRank(b) || b.nutrientUptake - a.nutrientUptake || byName(a, b),
   price: (a, b) => a.priceUsd[0] - b.priceUsd[0] || byName(a, b),
 };
 

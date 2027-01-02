@@ -13,6 +13,8 @@ import plants from "../src/data/kb/plants.json";
 import plantsTexts from "../src/data/kb/plants-texts.json";
 import problems from "../src/data/kb/problems.json";
 import problemsTexts from "../src/data/kb/problems-texts.json";
+import products from "../src/data/kb/products.json";
+import productsTexts from "../src/data/kb/products-texts.json";
 import species from "../src/data/kb/species.json";
 import speciesTexts from "../src/data/kb/species-texts.json";
 import { withTexts } from "../src/data/parts";
@@ -32,5 +34,6 @@ export const library = (): Kb =>
     parameters: whole(parameters, parametersTexts),
     plants: whole(plants, plantsTexts),
     problems: whole(problems, problemsTexts),
+    products: whole(products, productsTexts),
     species: whole(species, speciesTexts),
   } as KbData));

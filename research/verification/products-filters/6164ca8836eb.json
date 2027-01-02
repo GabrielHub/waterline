@@ -1,0 +1,159 @@
+{
+ "file": "products-filters",
+ "ids": [
+  "fluval-u2",
+  "fluval-u3",
+  "eheim-classic-2211",
+  "eheim-classic-2213",
+  "eheim-classic-2215",
+  "eheim-classic-2217",
+  "oase-biomaster-2-thermo-250",
+  "oase-biomaster-2-thermo-350",
+  "oase-biomaster-2-thermo-600",
+  "sunsun-hw-302",
+  "sunsun-hw-304b",
+  "hydro-sponge-2"
+ ],
+ "hashes": {
+  "fluval-u2": "bffa06153f7d",
+  "fluval-u3": "8318a0cc4606",
+  "eheim-classic-2211": "02781775d214",
+  "eheim-classic-2213": "530e5413d00f",
+  "eheim-classic-2215": "82e1fa3c7007",
+  "eheim-classic-2217": "7ec36e392842",
+  "oase-biomaster-2-thermo-250": "3f1be917e510",
+  "oase-biomaster-2-thermo-350": "01cdf903dbcd",
+  "oase-biomaster-2-thermo-600": "0d368ee7c9b5",
+  "sunsun-hw-302": "64886c54bf69",
+  "sunsun-hw-304b": "fda27eaf630a",
+  "hydro-sponge-2": "17ac7e263ef1"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fluval-u2",
+  "fluval-u3",
+  "eheim-classic-2211",
+  "eheim-classic-2213",
+  "eheim-classic-2215",
+  "eheim-classic-2217",
+  "oase-biomaster-2-thermo-250",
+  "oase-biomaster-2-thermo-350",
+  "oase-biomaster-2-thermo-600",
+  "sunsun-hw-302",
+  "sunsun-hw-304b",
+  "hydro-sponge-2"
+ ],
+ "corrections": [
+  {
+   "id": "fluval-u3",
+   "path": "ratedLph",
+   "current": "587",
+   "proposed": "600",
+   "reason": "Fluval explicitly rates the U3 at 600 L/h. The current figure converts its rounded US gallon rating back to litres.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/u3-underwater-filter-up-to-40-us-gal-150-l",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "eheim-classic-2211",
+   "path": "watchOut",
+   "current": "\"There are no baskets and no primer, so you start it by sucking water through the hose. Some packs come without media or shut-off taps; read the listing.\"",
+   "proposed": "\"There are no baskets or built-in primer. Use a starter bulb and never siphon by mouth. Some packs come without media or shut-off taps, so read the listing.\"",
+   "reason": "Aquarium water can contain harmful bacteria. OATA advises against mouth siphoning, and Eheim lists a starter bulb as an alternative.",
+   "sourceUrl": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-aggressive-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-classic-2215",
+   "path": "watchOut",
+   "current": "\"Media goes in loose, so put it in net bags or you will be scooping it out by hand. Prime it by sucking on the hose.\"",
+   "proposed": "\"Media goes in loose, so put it in net bags or you will be scooping it out by hand. Use a starter bulb and never siphon by mouth.\"",
+   "reason": "Mouth priming risks swallowing contaminated aquarium water. Eheim supports priming with a starter bulb.",
+   "sourceUrl": "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-aggressive-fish/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "oase-biomaster-2-thermo-250",
+   "path": "watchOut",
+   "current": "\"The heater is part of the filter, so if the pump stops, the heating does too. The plain BioMaster without a heater costs less.\"",
+   "proposed": "\"The heater has its own plug and can stay on if the pump stops. Unplug both before cleaning. The plain BioMaster costs less.\"",
+   "reason": "The heater and pump have separate power connections. Oase requires both to be disconnected and warns against operating the heater out of water.",
+   "sourceUrl": "https://manuals.plus/oase/biomaster-2-thermo-external-canister-filter-manual",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "oase-biomaster-2-thermo-350",
+   "path": "watchOut",
+   "current": "\"The 200 W heater is light for 350 L in a cold room. It stands 42.5 cm tall before the hoses, so measure the cabinet.\"",
+   "proposed": "\"The 200 W heater is light for 350 L in a cold room. Unplug both heater and pump before cleaning. Allow 42.5 cm plus room for hoses.\"",
+   "reason": "The cleaning advice omits the separately powered heater. Oase requires disconnecting both power supplies before maintenance.",
+   "sourceUrl": "https://manuals.plus/oase/biomaster-2-thermo-external-canister-filter-manual",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "oase-biomaster-2-thermo-600",
+   "path": "watchOut",
+   "current": "\"Oase says up to 600 L, but the flow is only a little above the 350. In a tank of that size with big fish, add a second filter.\"",
+   "proposed": "\"Unplug both heater and pump before cleaning. Flow is only a little above the 350, so add a second filter for big fish in 600 L.\"",
+   "reason": "The heater has a separate power supply and can remain energized when the pump is unplugged. Oase requires disconnecting both before maintenance.",
+   "sourceUrl": "https://manuals.plus/oase/biomaster-2-thermo-external-canister-filter-manual",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "sunsun-hw-302",
+   "path": "sources.2.url",
+   "current": "\"https://www.walmart.com/ip/365633071\"",
+   "proposed": "\"https://www.walmart.com/ip/657462214\"",
+   "reason": "The supplied Walmart link leads to the HW-704B. The replacement lists the HW-302.",
+   "sourceUrl": "https://www.walmart.com/ip/657462214",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "sunsun-hw-304b",
+   "path": "watchOut",
+   "current": "\"Shop figures for tank size vary a lot, and the 568 L on some of them is hopeful. Not every version has a separate switch for the lamp. Never look at the lamp while it is lit.\"",
+   "proposed": "\"The 568 L shop rating is optimistic. Unplug the filter before opening it. Never expose your eyes or skin to the lit UV lamp.\"",
+   "reason": "UV-C can burn exposed skin as well as injure eyes. Looking away alone does not prevent exposure during servicing.",
+   "sourceUrl": "https://www.fda.gov/radiation-emitting-products/tanning/ultraviolet-uv-radiation",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hydro-sponge-2",
+   "path": "makerTankL",
+   "current": "[1,76]",
+   "proposed": "[1,114]",
+   "reason": "ATI currently rates Hydro Sponge II for up to 30 US gallons, about 114 L. Some retailers still list 20 gallons.",
+   "sourceUrl": "https://www.aquariumtechnologyinc.com/store/p3/ATI_Hydro_Sponge_2.html",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hydro-sponge-2",
+   "path": "watchOut",
+   "current": "\"It needs an air pump, airline and a check valve, all sold separately. The maker gives no flow for air, since that depends on your pump.\"",
+   "proposed": "\"Use an air pump and airline, or a powerhead. Fit a check valve if the air pump sits below the tank rim. Flow depends on your pump.\"",
+   "reason": "ATI explicitly supports both air pumps and powerheads. A check valve protects an air pump positioned below the aquarium rim.",
+   "sourceUrl": "https://www.aquariumtechnologyinc.com/store/p3/ATI_Hydro_Sponge_2.html",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "sunsun-hw-302",
+   "note": "US retailers support the 284 L rating, but SunSun's own specification table gives flow and dimensions without a tank capacity."
+  },
+  {
+   "id": "sunsun-hw-304b",
+   "note": "US retailers support 568 L and a 9 W lamp. SunSun lists several lamp wattages without a tank rating, and I could not confirm a version without a UV switch."
+  }
+ ]
+}

@@ -2,8 +2,10 @@ import { advisorCopy as say } from "../../copy/advisor";
 import type { Kb } from "../../data/kb";
 import type { Plant } from "../../data/schema";
 import { words } from "../../data/names";
+import { growsUnderWater } from "../../domain/planting";
 import { nitrateRise } from "../../domain/chemistry";
 import { checkAddition, ruleOf } from "../../domain/compatibility";
+import { lawOf } from "../../domain/law";
 import { listNames, lowerName, sentence } from "../../domain/names";
 import type { LightLevel } from "../../domain/types";
 import { fmt, fmtLength, fmtRange, fmtTemp } from "../../domain/units";
@@ -154,6 +156,7 @@ const co2Reason = (p: Plant): Reason | null =>
 export function membersOfPlant(kb: Pick<Kb, "plants">, kind: string): Plant[] {
   const wanted = kind.split(" ");
   return kb.plants.filter((p) => {
+    if (!growsUnderWater(p)) return false;
     const own = new Set([...words(p.name), ...words(p.form), ...words(p.scientific).slice(0, 1)]);
     return wanted.every((w) => own.has(w));
   });
@@ -183,11 +186,53 @@ function plantRank(c: Context, p: Plant): number {
   return score;
 }
 
+/** Plants that shops sell for tanks and that die in them. Never one to add, always one to put in its place. */
+function answerHousePlant(c: Context, plant: Plant): Draft {
+  const { kb } = c;
+  const s = say.plants;
+  const name = lowerName(plant.name);
+  const others = (plant.instead ?? []).flatMap((id) => kb.plantsById.get(id) ?? []);
+  // A plant that some places ban is no first suggestion.
+  const best = others.find(
+    (p) => lawOf(p).length === 0 && plantFit(c, p, FIRST_COUNT[p.form]).verdict === "yes",
+  );
+  const count = best ? FIRST_COUNT[best.form] : 0;
+  return {
+    verdict: plant.underwater === "no" ? "no" : "maybe",
+    headline: plant.underwater === "no" ? s.drowns(name) : s.rootsOnly(name),
+    reasons: [
+      reason(opening(plant.care, 260)),
+      others.length ? reason(s.liveUnder(listNames(others.map((p) => lowerName(p.name))))) : null,
+    ],
+    actions: [
+      best
+        ? {
+            type: "add-plant",
+            plantId: best.id,
+            count,
+            label: say.actions.add(countPlant(best, count)),
+          }
+        : null,
+      openRecord("plants", plant),
+    ],
+    sources: [
+      ...citePlants(plant, ...others),
+      ...citeArticles(kb, "shop-plants-that-are-not-water-plants"),
+    ],
+    followUps: [
+      ...others.slice(0, 2).map((p) => say.ask.plant(lowerName(p.name))),
+      say.ask.whatPlants,
+    ],
+    about: { plants: [{ id: plant.id, count: null }] },
+  };
+}
+
 /** "Will java fern grow here?", "where should I plant it?", "does it need soil?" */
 export function answerPlant(c: Context): Draft {
   const { q } = c;
   const [named] = q.plants;
   const { plant, others } = resolvePlant(c, named);
+  if (!growsUnderWater(plant)) return answerHousePlant(c, plant);
   const name = lowerName(plant.name);
   const count = named.count ?? FIRST_COUNT[plant.form];
   const fit = plantFit(c, plant, count);
@@ -342,6 +387,7 @@ export function answerRemovePlant(c: Context): Draft {
 }
 
 function grows(c: Context, p: Plant, w: Wishes): boolean {
+  if (!growsUnderWater(p)) return false;
   const { equipment } = c.design;
   const light = w.lowLight ? "low" : equipment.lightLevel;
   if (LIGHT[p.light] > LIGHT[light]) return false;

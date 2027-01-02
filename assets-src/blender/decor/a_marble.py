@@ -436,15 +436,15 @@ def travertine_temple_ruin():
 
 ASSETS = {
     "broken-marble-column": (broken_marble_column, {
-        "name": "Broken marble column", "category": "ruins", "affectsWater": "raises",
-        "materialNote": "Carrara marble. Calcium carbonate dissolves slowly and raises GH, KH and pH, faster in acidic water. Best in hard-water tanks."}),
+        "name": "Broken column", "category": "ruins", "affectsWater": "neutral",
+        "materialNote": "Cast resin with a marble finish. Does not change the water. Real marble would slowly raise hardness and pH."}),
     "marble-arch-ruin": (marble_arch_ruin, {
-        "name": "Marble arch ruin", "category": "ruins", "affectsWater": "raises", "opts": {"clear": [(0, 0, 0.06, 0.05), (0, 0, 0.12, 0.05)]},
-        "materialNote": "Carrara marble. Calcium carbonate dissolves slowly and raises GH, KH and pH, faster in acidic water. Best in hard-water tanks."}),
+        "name": "Ruined arch", "category": "ruins", "affectsWater": "neutral", "opts": {"clear": [(0, 0, 0.06, 0.05), (0, 0, 0.12, 0.05)]},
+        "materialNote": "Cast resin with a marble finish. Does not change the water. Fish can swim through the arch."}),
     "marble-steps": (marble_steps, {
-        "name": "Worn marble steps", "category": "ruins", "affectsWater": "raises",
-        "materialNote": "Carrara marble. Calcium carbonate dissolves slowly and raises GH, KH and pH, faster in acidic water. Best in hard-water tanks."}),
+        "name": "Worn steps", "category": "display", "affectsWater": "neutral",
+        "materialNote": "Drawn as cast resin with a marble finish. Real marble would slowly raise hardness and pH. Aquarium shops do not sell one, so this is for the look."}),
     "travertine-temple-ruin": (travertine_temple_ruin, {
-        "name": "Travertine temple ruin", "category": "ruins", "affectsWater": "raises",
-        "materialNote": "Travertine, a porous limestone. Raises GH, KH and pH. The open pores hold biofilm that shrimp graze on."}),
+        "name": "Ruined temple", "category": "ruins", "affectsWater": "neutral",
+        "materialNote": "Cast resin with a travertine finish. Does not change the water. Small fish can slip between the columns."}),
 }

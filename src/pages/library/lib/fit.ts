@@ -3,6 +3,7 @@ import type { Kb, Plant, Species } from "../../../data";
 import { judgeAdditions } from "../../../domain/additions";
 import type { Verdict } from "../../../domain/additions";
 import { checkTank } from "../../../domain/compatibility";
+import { growsUnderWater } from "../../../domain/planting";
 import { waterAsRead } from "../../../domain/readings";
 import { tankFit } from "../../../domain/stocking";
 import type { Issue, LightLevel, Preferences, TankDesign } from "../../../domain/types";
@@ -161,6 +162,8 @@ export function plantIssues(design: TankDesign, kb: Kb, plant: Plant, prefs: Pre
 }
 
 export function plantFit(design: TankDesign, kb: Kb, plant: Plant, prefs: Preferences): Fit {
+  // No tank suits a plant that drowns in it.
+  if (!growsUnderWater(plant)) return { level: "no", topic: null };
   const issues = plantIssues(design, kb, plant, prefs).filter((i) => i.severity !== "note");
   const first = issues.find((i) => i.severity === "stop") ?? issues[0];
   return { level: levelOf(issues), topic: first?.topic ?? null };

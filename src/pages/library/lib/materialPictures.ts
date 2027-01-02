@@ -39,28 +39,30 @@ export const pictureFor = (
   return available.has(id) ? id : null;
 };
 
-/** Whole pieces made of a material: a stone or a branch says more than a close-up of its surface. */
+/**
+ * Whole pieces made of a material: a stone or a branch says more than a close-up of its surface. Ornaments that only
+ * look like marble, brass or iron are cast resin, so they stand for none of those.
+ */
 const PIECES: Readonly<Record<string, readonly ["hardscape" | "decor", string]>> = {
   "alder-cones": ["hardscape", "alder-cones"],
+  "artificial-plants": ["decor", "silk-plant-bunch"],
   bamboo: ["hardscape", "bamboo-canes"],
   bogwood: ["hardscape", "bogwood-stump"],
   "bonsai-driftwood": ["hardscape", "bonsai-tree-wood"],
-  brass: ["decor", "brass-diving-helmet"],
-  bronze: ["decor", "bronze-lion-head-spout"],
   "cholla-wood": ["hardscape", "cholla-wood"],
   "coconut-shell": ["decor", "coconut-hide"],
   "dragon-stone": ["hardscape", "dragon-a"],
   glass: ["decor", "glass-floats"],
-  "glazed-ceramic": ["decor", "celadon-vase"],
+  "glazed-ceramic": ["decor", "ceramic-cave"],
   "indian-almond-leaves": ["hardscape", "almond-leaves"],
-  "iron-mild-steel": ["decor", "old-anchor"],
   "lava-rock": ["hardscape", "lava-a"],
   "malaysian-driftwood": ["hardscape", "malaysian-driftwood-a"],
   manzanita: ["hardscape", "manzanita-branch"],
-  marble: ["decor", "broken-marble-column"],
+  mopani: ["hardscape", "mopani-root"],
   "oak-leaves": ["hardscape", "oak-leaves"],
   "petrified-wood": ["hardscape", "petrified-wood-a"],
   quartz: ["hardscape", "quartz-a"],
+  "resin-ornament": ["decor", "rock-cave"],
   "river-stone": ["hardscape", "river-stones"],
   "ryuoh-stone": ["hardscape", "seiryu-a"],
   sandstone: ["hardscape", "sandstone-ledge"],

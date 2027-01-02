@@ -49,6 +49,8 @@ COLOR_0: R along body, G limb flexibility (0 root to 1 tip), B part id / 10 (0 b
 - One material with baked baseColor, normal and ORM (AO in R) at 2048 px (1024 px for small items).
 - `index.json`: `{ "id", "name", "category", "size": [x, y, z], "materialNote", "affectsWater": "raises"|"neutral"|"lowers", "colliders": [[x, y, z, r], ...] }`. 4 to 14 spheres that approximate the solid volume, for fish avoidance and water flow.
 - Same rules for `public/assets/equipment/<id>.glb`.
+- An ornament that does not stand on the bed has a `mount`, like equipment: `"glass"` hangs by a suction cup and `"surface"` floats. `waterY` is the height of the model that belongs at the water line.
+- A new ornament also needs a line in `src/domain/pieces.ts` with its volume, its widest opening and its price, and a catalogue picture (`thumb`, `aspect`, `crest` from `assets-src/blender/cutouts.py --index`).
 
 ## Pictures for the pages `public/assets/devices/<id>.webp`, `public/assets/heaps/<material id>.webp`
 

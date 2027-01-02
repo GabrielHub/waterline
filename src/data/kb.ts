@@ -15,6 +15,7 @@ export interface Kb extends Readonly<KbData> {
   articlesById: ReadonlyMap<string, KbRecords["articles"]>;
   glossaryById: ReadonlyMap<string, KbRecords["glossary"]>;
   parametersById: ReadonlyMap<string, KbRecords["parameters"]>;
+  productsById: ReadonlyMap<string, KbRecords["products"]>;
   /** Lookup when the kind is only known at run time. */
   get<K extends KbKind>(kind: K, id: string): KbRecords[K] | undefined;
   /**
@@ -120,6 +121,7 @@ export function createKb(data: KbData, whole?: () => SearchIndex | null): Kb {
     articles: byId(data.articles),
     glossary: byId(data.glossary),
     parameters: byId(data.parameters),
+    products: byId(data.products),
   };
   const get = <K extends KbKind>(kind: K, id: string): KbRecords[K] | undefined =>
     maps[kind].get(id);
@@ -141,6 +143,7 @@ export function createKb(data: KbData, whole?: () => SearchIndex | null): Kb {
     articlesById: maps.articles,
     glossaryById: maps.glossary,
     parametersById: maps.parameters,
+    productsById: maps.products,
     get,
     prepare: (budgetMs) => {
       const end = performance.now() + budgetMs;
@@ -213,6 +216,7 @@ export const emptyKbData = (): KbData => ({
   articles: [],
   glossary: [],
   parameters: [],
+  products: [],
 });
 
 export { KB_KINDS };

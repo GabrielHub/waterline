@@ -21,6 +21,7 @@ import { useAssetIndex } from "../../../ui/figures/assetIndex";
 import { useWidth } from "../../../ui/hooks";
 import { adjust, STEP } from "../adjust";
 import { useTank } from "../store";
+import { mostOf } from "./fit";
 import { FOLDER_OF, namedItem } from "./shelves";
 
 const words = copy.decorate.selected;
@@ -136,7 +137,10 @@ export function Ring({
   const isPhone = useIsPhone();
   const { item, fixed = [], held = false } = selection;
   const entry = useAssetIndex(FOLDER_OF[item.kind]).get(item.asset);
-  const { name, similar } = namedItem(item, useDesign(), entry, kb);
+  const design = useDesign();
+  const { name, similar } = namedItem(item, design, entry, kb);
+  // The drawing stops at the glass, and so does the saved size.
+  const inGlass = (scale: number) => (entry ? Math.min(scale, mostOf(item, entry, design)) : scale);
   const [stage, stageWidth] = useWidth<HTMLDivElement>();
   const [plate, plateWidth] = useWidth<HTMLDivElement>();
   const [x, y] = selection.screen;
@@ -180,9 +184,11 @@ export function Ring({
           label={words.dragSize}
           at={[ON_RING, ON_RING]}
           onDrag={(start, from, to) => () => ({
-            scale: start.scale * (Math.max(12, lengthOf(to)) / lengthOf(from)),
+            scale: inGlass(start.scale * (Math.max(12, lengthOf(to)) / lengthOf(from))),
           })}
-          onStep={(direction) => (item) => ({ scale: item.scale * STEP.scale ** direction })}
+          onStep={(direction) => (item) => ({
+            scale: inGlass(item.scale * STEP.scale ** direction),
+          })}
         />
         {!fixed.includes("y") && (
           <Handle

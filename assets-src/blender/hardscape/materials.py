@@ -148,6 +148,15 @@ def driftwood(g, m):
     return g.mix(base, g.hsv(base, sat=.62, val=1.30), g.step(0, .8, t) * .55), r, h
 
 
+def mopani(g, m):
+    """Two woods in one: dark, close-grained heart with an oily polish, and pale sapwood that the sand blast left dry and grooved."""
+    s, c, l = cav(g); P = g.P; dark, r, h = _wood(g, "driftwood", .085, hue=.510, sat=.95, val=.82, dark=(.016, .009, .005), pale=1.45, relief=.00022, fine=.00007, tone=.22)
+    st, band = _fibre(g, .0013, 22, 4, .6, 13), _fibre(g, .0060, 10, 3, .5, 15); pale = g.mix((.33, .185, .080), (.47, .300, .150), g.step(-.5, .6, band + st * .5)) * (1 + st * .22); pale = g.mix(pale, (.27, .135, .060), g.step(.15, .7, g.noise(P, .018, 4, seed=8)) * .55)
+    pale = g.mix(pale, pale * (.50, .40, .32), g.step(.05, .5, c) * .85); pale = g.mix(pale, (.060, .034, .018), g.step(.25, .85, l + c * .3) * .6); pale = g.mix(pale, pale * 1.18, g.step(.1, .5, s * -1) * .5)
+    x, y, z = P.xyz(); f = g.noise(P, .070, 3, .5, seed=21) * 1.15 + _fibre(g, .016, 7, 3, .55, 17) * .42 + c * .45 + (z - .055) * 5.5 - y * 5.0 - .10; w = g.step(-.05, .06, f); rim = g.step(-.16, -.02, f) * g.step(.10, .0, f)      # a dark line where the two meet
+    base = g.mix(g.mix(dark, pale, w), (.040, .017, .009), rim * .55); return base, g.mixf(.52, .84, w) + st * .05, h * (1 - w) + w * (st * .00030 + band * .00045 + g.noise(P, .0010, 2) * .00004)
+
+
 def bogwood(g, m):
     base, r, h = _wood(g, "driftwood", .12, hue=.518, sat=.74, val=.95, pale=1.6, relief=.0008, fine=.00018, tone=.30); P = g.P
     return g.mix(base, (.125, .088, .058), g.step(.15, .9, g.noise(P, .05, 4, seed=4)) * .35), r + .04, h

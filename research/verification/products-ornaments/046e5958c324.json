@@ -1,0 +1,177 @@
+{
+ "file": "products-ornaments",
+ "ids": [
+  "imagitarium-tree-log-large",
+  "imagitarium-tree-stump",
+  "imagitarium-tree-log-plants",
+  "underwater-treasures-half-log",
+  "top-fin-rock-cave-medium",
+  "marina-polyresin-cave-small",
+  "penn-plax-stone-hideaway-large",
+  "top-fin-betta-cave-small",
+  "sungrow-betta-cave",
+  "top-fin-barnacle-barrel-small",
+  "imagitarium-barrel",
+  "exotic-environments-rum-barrel-small"
+ ],
+ "hashes": {
+  "imagitarium-tree-log-large": "a15a3c229adc",
+  "imagitarium-tree-stump": "511a7dbdd97d",
+  "imagitarium-tree-log-plants": "21fb98a96440",
+  "underwater-treasures-half-log": "6ecabcb9e491",
+  "top-fin-rock-cave-medium": "7a0ee140e739",
+  "marina-polyresin-cave-small": "eee9e718249a",
+  "penn-plax-stone-hideaway-large": "84a2b9cc06d9",
+  "top-fin-betta-cave-small": "a33c652abc42",
+  "sungrow-betta-cave": "a87d55170fae",
+  "top-fin-barnacle-barrel-small": "81302fcc9281",
+  "imagitarium-barrel": "e531030dc1f4",
+  "exotic-environments-rum-barrel-small": "c0bd0f1ae922"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "imagitarium-tree-log-large",
+  "imagitarium-tree-stump",
+  "imagitarium-tree-log-plants",
+  "underwater-treasures-half-log",
+  "top-fin-rock-cave-medium",
+  "marina-polyresin-cave-small",
+  "penn-plax-stone-hideaway-large",
+  "top-fin-betta-cave-small",
+  "sungrow-betta-cave",
+  "top-fin-barnacle-barrel-small",
+  "imagitarium-barrel",
+  "exotic-environments-rum-barrel-small"
+ ],
+ "corrections": [
+  {
+   "id": "imagitarium-tree-log-large",
+   "path": "watchOut",
+   "current": "\"Many buyers report paint that peels or clouds the water. Soak it for a week in a bucket first, and take it out if flakes appear. Petco also quotes a smaller size on the same listing.\"",
+   "proposed": "\"Many buyers report peeling paint or cloudy water, sometimes after a month. Check for sharp edges before use and remove it if the finish starts to break down.\"",
+   "reason": "Petco reviews report sharp edges and delayed paint failure. A week of soaking cannot rule out later deterioration. The current specifications and customer service answer agree on dimensions.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-large-tree-log-aquatic-decor",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-tree-stump",
+   "path": "watchOut",
+   "current": "\"One buyer found it too big for a 9 L tank, and it covers a lot of floor even in a 20 L one. The listing gives no hole size.\"",
+   "proposed": "\"One buyer reports a betta getting wedged inside and dying. Check for sharp inner edges and narrow gaps that could trap fish. The listing gives no hole size.\"",
+   "reason": "A Petco reviewer reported a fatal entrapment. Another described sharp internal edges and a gap between the base and trunk.",
+   "sourceUrl": "https://www.petco.com/shop/en/petcostore/product/imagitarium-tree-stump-aquatic-decor-3007814",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-tree-log-plants",
+   "path": "watchOut",
+   "current": "\"The glued plants trap dirt at the base, so swish it in old tank water when you clean. Run tights over it first if your fish has long fins.\"",
+   "proposed": "\"Buyers report paint flaking after two to three months. Remove it if paint comes loose. Check the artificial plants and openings for snags before use with long-finned fish.\"",
+   "reason": "Multiple Petco reviews describe paint chipping into the aquarium after several months. The current warning omits this risk.",
+   "sourceUrl": "https://www.petco.com/shop/en/petcostore/product/imagitarium-tree-log-with-plants-decor-3007831",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-rock-cave-medium",
+   "path": "watchOut",
+   "current": "\"One cave is not enough for several fish that each want a home. Plan one for each, or expect quarrels at the doorway.\"",
+   "proposed": "\"Provide a hide for each territorial fish. Rinse with warm water without soap or detergent, and check that the paint stays on and the openings fit your fish.\"",
+   "reason": "Top Fin explicitly warns against soap and detergent and advises checking the fit. A buyer also reported paint rubbing off the interior.",
+   "sourceUrl": "https://www.petsmart.ca/fish/decor-gravel-and-substrate/ornaments/top-fin-rock-cave-ornament---fish-tank-decor-and-hideout---medium-66526.html?redirected=true",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "marina-polyresin-cave-small",
+   "path": "watchOut",
+   "current": "\"Buyers disagree: some found sharp edges at the entrance or called it brittle, others found it smooth. Run a finger round the opening and sand any burrs.\"",
+   "proposed": "\"Check the entire inside as well as the entrance for sharp edges. One buyer reports a betta suffering a deep cut despite checking the cave first. Avoid it if rough spots remain.\"",
+   "reason": "A reported injury and other reviews describing jagged interior surfaces make an entrance-only check inadequate.",
+   "sourceUrl": "https://www.thatpetplace.com/polyresin-cave-ornament-4in-6in-4in",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "top-fin-betta-cave-small",
+   "path": "watchOut",
+   "current": "\"Draw a piece of tights over the edges before use. If it snags, sand the spot or return the cave, because betta fins tear easily.\"",
+   "proposed": "\"Check for edges that snag tights and return the cave if necessary. Several buyers report paint bubbling or peeling after a few months. Remove it if the finish deteriorates.\"",
+   "reason": "Multiple reviews for PetSmart item 5255695 report bubbling and flaking paint, including concerns about fish eating the flakes.",
+   "sourceUrl": "https://www.petsmart.ca/fish/decor-gravel-and-substrate/ornaments/top-fin-betta-cave-aquarium-ornament-38468.html?redirected=true",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "sungrow-betta-cave",
+   "path": "summary",
+   "current": "\"A low resin rock cave about 13 cm wide and 8 cm tall, sold online for bettas and geckos.\"",
+   "proposed": "\"A natural coconut shell cave about 13 cm wide and 8 cm tall, sold online for bettas and geckos.\"",
+   "reason": "Chewy identifies the referenced product as an organic coconut cave made from plant material. Customer reviews also identify it as a coconut shell.",
+   "sourceUrl": "https://www.chewy.com/sungrow-betta-fish-hideout-cave/dp/206246",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "sungrow-betta-cave",
+   "path": "watchOut",
+   "current": "\"One buyer had to smooth sharp edges with an emery board and another had none, so check yours. The listing does not give the size of the opening.\"",
+   "proposed": "\"Check the shell for cracks and sharp edges before use. Chewy gives an opening height of about 5 cm.\"",
+   "reason": "Chewy's product questions specify an entrance approximately 5.1 cm high. Reviews also report broken shells with sharp edges.",
+   "sourceUrl": "https://www.chewy.com/sungrow-betta-fish-hideout-cave/product-questions/206245",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "top-fin-barnacle-barrel-small",
+   "path": "watchOut",
+   "current": "\"The moulded barnacles can be rough. Feel the rim of the opening, and sand it if it catches on a fingernail.\"",
+   "proposed": "\"Check the barnacles and openings for rough edges and make sure fish fit easily. Rinse with warm water before use, without soap or detergent.\"",
+   "reason": "Top Fin explicitly warns that soap and detergent are toxic to fish and directs users to check that the ornament fits their fish.",
+   "sourceUrl": "https://www.petsmart.com/fish/decor-gravel-and-substrate/ornaments/top-fin-barnacle-barrel-aquarium-ornament---small-hide---fish-tank-decor-hideout---small-17658.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-barrel",
+   "path": "watchOut",
+   "current": "\"A reviewer says an average goldfish fits, but goldfish keep growing. Take the barrel out before your fish has to squeeze through.\"",
+   "proposed": "\"Check the inside and openings for sharp edges, especially for bettas. Remove the barrel before growing fish have to squeeze through.\"",
+   "reason": "Petco buyers report rough interior edges requiring sanding. Petco also acknowledges potentially sharp edges in its product answers.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-aquatic-decor-barrel-65-l-x-3-w-x-3-h-2365839",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "exotic-environments-rum-barrel-small",
+   "path": "watchOut",
+   "current": "\"The barrels are small, so adult gouramis and goldfish will not fit. Debris settles inside them, so shake it out at water changes.\"",
+   "proposed": "\"Check that fish fit easily through the openings. The barrels are too small for larger gouramis and adult goldfish. Shake out debris at water changes.\"",
+   "reason": "The blanket exclusion of adult gouramis is inaccurate. Sparkling gouramis reach only about 4 cm as adults, and gourami species vary considerably in size.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/top-5-gouramis",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "underwater-treasures-half-log",
+   "note": "The US retailer confirms the model, dimensions and price. I could not verify the open underside or internal clearance from a maker specification."
+  },
+  {
+   "id": "marina-polyresin-cave-small",
+   "note": "That Pet Place supports the recorded dimensions for model 12056, while Chewy gives larger dimensions for its small cave."
+  },
+  {
+   "id": "penn-plax-stone-hideaway-large",
+   "note": "Penn-Plax's catalog gives RR1073 a nominal height of 10.2 cm. Retail descriptions support 8.9 cm, so I retained the recorded measurements."
+  },
+  {
+   "id": "sungrow-betta-cave",
+   "note": "The resin-ornament materialId is incorrect for this coconut shell. No valid coconut-shell material ID was supplied, so I could not propose a vocabulary-safe replacement."
+  }
+ ]
+}

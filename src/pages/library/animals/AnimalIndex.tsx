@@ -1,6 +1,7 @@
 import { useCallback, useMemo } from "react";
 import { Link, useSearchParams } from "react-router";
 import { library } from "../../../copy/library";
+import { living } from "../../../copy/library-living";
 import { inSentence } from "../../../copy/names";
 import type { Kb, Species } from "../../../data";
 import { useDesign, usePrefs } from "../../../domain/store";
@@ -16,6 +17,7 @@ import {
   FITS,
   LEVELS,
   matchesAnimal,
+  METHODS,
   NO_ANIMAL_FILTERS,
   readAnimalFilters,
   SIZE_STOPS,
@@ -143,7 +145,9 @@ export function AnimalIndex({ kb }: { kb: Kb }) {
         )}
       />
       {more}
-      <p className="mt-10 max-w-[68ch] text-silt">{copy.pictures}</p>
+      <p className="mt-10 max-w-[68ch] text-silt">
+        {filters.chain && living.animals.sold.note} {copy.pictures}
+      </p>
     </IndexFrame>
   );
 }
@@ -205,6 +209,7 @@ function animalParts(
   const { filters: labels, now } = copy;
   const usual: Sort = f.query ? "best" : "easy";
   const sort = f.sort ?? usual;
+  const { sold, method, easyToBreed } = living.animals;
   return [
     {
       kind: "one",
@@ -289,6 +294,30 @@ function animalParts(
       value: f.difficulty,
       onChange: (care) => onChange({ care }),
     }),
+    {
+      kind: "switch",
+      label: sold.label,
+      words: sold.words,
+      set: f.chain,
+      rare: true,
+      onChange: (chain) => onChange({ sold: chain ? "chain" : null }),
+    },
+    anyOf({
+      label: method.label,
+      words: index.either(f.method.map((v) => method.now[v])),
+      options: METHODS,
+      labels: method.options,
+      value: f.method,
+      onChange: (next) => onChange({ method: next }),
+    }),
+    {
+      kind: "switch",
+      label: easyToBreed.label,
+      words: easyToBreed.words,
+      set: f.easyToBreed,
+      rare: true,
+      onChange: (easy) => onChange({ breeding: easy ? "easy" : null }),
+    },
     order<Sort>({
       label: index.order,
       words: now.sorts[sort],

@@ -1,4 +1,5 @@
 import { library } from "../../../copy/library";
+import { living } from "../../../copy/library-living";
 import type { Kb, Species } from "../../../data";
 import { listNames, sentence } from "../../../domain/names";
 import { litresEach } from "../../../domain/stocking";
@@ -18,6 +19,8 @@ import { Chapter } from "../parts/Section";
 import { WaterRanges } from "../parts/WaterRanges";
 import { AnimalAnswer, AnimalDetail, AnimalInTank } from "./AnimalInTank";
 import { AnimalStage } from "./AnimalStage";
+import { Breeding } from "./Breeding";
+import { CareText } from "./CareText";
 import { Companions } from "./Companions";
 import { useAnimalInTank } from "./useAnimalInTank";
 
@@ -37,6 +40,18 @@ const BURROW_CM = 5;
 
 const wasteOf = (s: Species): keyof typeof values.waste =>
   s.wasteFactor < 0.85 ? "low" : s.wasteFactor > 1.2 ? "high" : "typical";
+
+/** From here on an animal is several times as long as the young ones that shops sell. */
+const LARGE_CM = 15;
+
+/** Where it is sold, and how large it gets where the fish in the shop does not show that. */
+const soldLine = ({ soldAt, kind, sizeCm }: Species, size: string): string =>
+  [
+    soldAt && living.animal.soldAt[soldAt],
+    (kind === "fish" || kind === "turtle") && sizeCm >= LARGE_CM && living.animal.grows(size),
+  ]
+    .filter(Boolean)
+    .join(" ");
 
 /** Shells are measured across, turtles along the shell, everything else from nose to tail. */
 const measureOf = ({ kind }: Species): string =>
@@ -80,7 +95,10 @@ export function AnimalPage({ kb, species: s }: { kb: Kb; species: Species }) {
           <AnimalDetail check={check} />
         </AnswerDetail>
         <p className="title text-xl text-balance">{copy.needs(s.minGroup, tank)}</p>
-        <p className={`mt-4 ${READING}`}>{s.care}</p>
+        <p className={`mt-4 ${READING}`}>
+          <CareText species={s} />
+        </p>
+        {s.soldAt && <p className="mt-4">{soldLine(s, fmtLength(s.sizeCm, prefs))}</p>}
         {s.aliases.length > 0 && (
           <p className="mt-4 text-sm">{copy.alsoSold(s.aliases.join(", "))}</p>
         )}
@@ -163,17 +181,7 @@ export function AnimalPage({ kb, species: s }: { kb: Kb; species: Species }) {
           </Facts>
         </Chapter>
 
-        <Chapter title={copy.breeding}>
-          <Facts>
-            <Fact label={copy.breedingLevel} wide>
-              {values.breeding[s.breeding]}
-            </Fact>
-            <div className="col-span-full min-w-0">
-              <dt className="text-sm text-silt">{copy.sexing}</dt>
-              <dd className={`mt-1 ${READING}`}>{s.sexing}</dd>
-            </div>
-          </Facts>
-        </Chapter>
+        <Breeding species={s} />
 
         {s.varieties.length > 0 && <Varieties species={s} />}
       </div>

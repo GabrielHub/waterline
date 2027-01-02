@@ -4,8 +4,8 @@ import type { Species } from "../../../data/schema";
 import { judgeAdditions } from "../../../domain/additions";
 import type { Verdict } from "../../../domain/additions";
 import { answerFor, livesAlone } from "../../../domain/answer";
-import { pairIssues, pairsThatFit, ruleOf } from "../../../domain/compatibility";
-import { litresEach, stocking, stockRows, tankFit } from "../../../domain/stocking";
+import { keepsHarem, pairIssues, pairsThatFit, ruleOf } from "../../../domain/compatibility";
+import { litresEach, mostKept, stocking, stockRows, tankFit } from "../../../domain/stocking";
 import type { Issue, Preferences, Severity, TankDesign } from "../../../domain/types";
 import { fmtLength, fmtRange, fmtVolume } from "../../../domain/units";
 
@@ -124,9 +124,8 @@ function assessOne(tank: Tank, species: Species): Assessment {
   const kept = residents.find((r) => r.species.id === species.id)?.count ?? 0;
   const group = kept === 0 ? species.minGroup : Math.max(1, species.minGroup - kept);
   const size = sizeReason(tank, species);
-  const room = size
-    ? 0
-    : Math.max(0, Math.floor(freeL / litresEach(species, design.stockingMethod) + 1e-9));
+  const free = Math.floor(freeL / litresEach(species, design.stockingMethod) + 1e-9);
+  const room = Math.max(0, Math.min(free, mostKept(design, species) - kept));
   const answer = (fit: Fit, obstacle: Obstacle | null, reason: string): Assessment => ({
     species,
     fit,
@@ -138,7 +137,8 @@ function assessOne(tank: Tank, species: Species): Assessment {
   // Nobody should add another to a fish that lives alone, so the row speaks about the one that is there.
   if (kept > 0 && livesAlone(species, design)) {
     const [worst] = answerFor(design, kb, species, 0, prefs).issues;
-    if (!worst) return answer("fits", null, stockCopy.fit.onlyOne);
+    const { onlyOne, onlyOneMale } = stockCopy.fit;
+    if (!worst) return answer("fits", null, keepsHarem(species) ? onlyOneMale : onlyOne);
     const { obstacle, reason } = obstacleIn(tank, species, worst);
     return answer(worst.severity === "stop" ? "no" : "care", obstacle, reason);
   }

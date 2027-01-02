@@ -102,6 +102,23 @@ describe("toFix", () => {
       expect(count({ id: "nipping-slow:betta:cherry-barb" })).toBe(1);
     });
 
+    it("can be that only one is male, or that a slow fish eats", () => {
+      const large = { tank: { ...tank([]).tank, lengthCm: 180, widthCm: 60, heightCm: 60 } };
+      const kept = tank(
+        [
+          { speciesId: "dwarf-gourami", count: 3 },
+          { speciesId: "discus", count: 6 },
+          { speciesId: "boesemans-rainbowfish", count: 6 },
+        ],
+        large,
+      );
+      const found = toFix(kept, kb).items;
+      for (const rule of ["one-male", "outfed"]) {
+        const caution = found.find((i) => i.id.startsWith(`${rule}:`));
+        expect(caution && canWatch(caution), rule).toBe(true);
+      }
+    });
+
     it("is not offered for what is sure to go wrong", () => {
       const eaten = toFix(
         tank([

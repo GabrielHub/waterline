@@ -1,5 +1,6 @@
 import { SCHEDULE_COPY } from "../copy/schedule";
 import { daysSince } from "./days";
+import { animalsInside } from "./readings";
 import type { TankDesign } from "./types";
 
 /**
@@ -24,6 +25,11 @@ export function filterStage(
 
 /** The sentence under the stage of the tank. */
 export const stageText = (
-  design: Pick<TankDesign, "status" | "startedAt">,
+  design: Pick<TankDesign, "status" | "startedAt" | "livestock" | "tasksDone">,
   now = new Date(),
-): string => SCHEDULE_COPY.stage[filterStage(design, now)];
+): string => {
+  const stage = filterStage(design, now);
+  return SCHEDULE_COPY.stage[
+    stage === "growing" && animalsInside(design) === "yes" ? "settling" : stage
+  ];
+};

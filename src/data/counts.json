@@ -1,10 +1,11 @@
 {
   "species": 1240,
-  "plants": 229,
+  "plants": 242,
   "materials": 100,
-  "equipment": 126,
+  "equipment": 128,
   "problems": 158,
-  "articles": 67,
+  "articles": 70,
   "glossary": 344,
-  "parameters": 147
+  "parameters": 147,
+  "products": 330
 }

@@ -18,6 +18,7 @@ import {
   pluralWord,
   sentence,
 } from "../../domain/names";
+import { animalsPresent } from "../../domain/order";
 import { stocking, tankFit } from "../../domain/stocking";
 import type { Issue, Livestock, TankDesign } from "../../domain/types";
 import { fmt, fmtLength, fmtRange, fmtTemp, fmtVolume } from "../../domain/units";
@@ -174,7 +175,22 @@ interface AddOptions {
 }
 
 /** "Can I add ...": the numbers for this tank with the animals in it. */
-export const answerAdd = (c: Context): Draft => judgeAddition(c).draft;
+export const answerAdd = (c: Context): Draft =>
+  isStillToCome(c) ? answerCycle(c) : judgeAddition(c).draft;
+
+/** "Can I add the gourami now" in a tank that is starting up, about one that the plan already has for later. */
+function isStillToCome(c: Context): boolean {
+  const { q, design, kb } = c;
+  if (design.status !== "cycling" || !q.animals.length || q.total) return false;
+  if (/\b(more|another|extra|second)\b/.test(q.text)) return false;
+  const present = animalsPresent(design, kb);
+  return q.animals.every((named) => {
+    const { species, counted } = resolveAnimal(c, named);
+    return (
+      !counted && countIn(c, species.id) > 0 && !present.some((l) => l.speciesId === species.id)
+    );
+  });
+}
 
 /** "When can I add neon tetras": a day while the filter grows in, but only for animals that suit the tank. */
 export function answerWhen(c: Context): Draft {
@@ -186,17 +202,71 @@ export function answerWhen(c: Context): Draft {
   return (c.design.status !== "running" && suits ? answerCycle : answerAdd)(c);
 }
 
-/** `problem` is the one thing that rules the animals out, as a sentence without its full stop. */
+/** Several kinds that are all in the tank or its plan: what stands between them, then the one that fits worst. */
+function judgeKept(
+  c: Context,
+  species: readonly Species[],
+  alone: (species: Species) => Draft,
+): { draft: Draft; problem: string | null } {
+  const ids = new Set(species.map((x) => x.id));
+  const [clash] = checkTank(c.design, c.kb, c.prefs).filter(
+    (i) =>
+      i.severity !== "note" && i.speciesIds.length > 1 && i.speciesIds.every((id) => ids.has(id)),
+  );
+  const drafts = species.map(alone);
+  const worst =
+    drafts.find((d) => d.verdict === "no") ?? drafts.find((d) => d.verdict === "maybe") ?? null;
+  const own = listNames(species.map((x) => countName(x, countIn(c, x.id))));
+  const planned = c.design.status === "planning" ? say.animals.planned : say.animals.already;
+  const common = {
+    sources: citeSpecies(...species),
+    followUps: [say.ask.stocked, say.ask.whatNext],
+    about: { animals: species.map((x) => ({ id: x.id, count: countIn(c, x.id) })) },
+  };
+  if (clash?.severity === "stop" || (clash && worst?.verdict !== "no"))
+    return {
+      draft: {
+        ...common,
+        verdict: clash.severity === "stop" ? "no" : "maybe",
+        headline: (clash.severity === "stop" ? say.animals.no : say.animals.possible)(
+          clash.severity === "stop" ? clash.title : midSentence(clash.title),
+        ),
+        reasons: [reason(clash.detail), clash.fix ? reason(clash.fix) : null],
+      },
+      problem: null,
+    };
+  return {
+    draft: worst
+      ? {
+          ...worst,
+          ...common,
+          reasons: [...(worst.reasons ?? []), reason(say.animals.neighboursEach)],
+        }
+      : {
+          ...common,
+          verdict: "yes",
+          headline: planned(own),
+          reasons: [waterReason(c, species), reason(say.animals.neighboursEach)],
+        },
+    problem: null,
+  };
+}
+
+/**
+ * `problem` is the one thing that rules the animals out, as a sentence without its full stop, and `caution` the first that
+ * only takes care.
+ */
 function judgeAddition(
   c: Context,
   options: AddOptions = {},
-): { draft: Draft; problem: string | null } {
+): { draft: Draft; problem: string | null; caution?: string } {
   const { q, design } = c;
   const resolved = q.animals.map((named) => resolveAnimal(c, named));
   const rows = resolved.map((r) => {
     const has = countIn(c, r.species.id);
-    // "Can I keep 24 tetras" with 18 in the tank asks about 6 more.
-    return q.total && r.counted && has > 0 ? { ...r, count: r.count - has } : r;
+    // "Can I keep 24 tetras" with 18 in the tank asks about 6 more, and "can I keep tetras" about those 18.
+    if (!q.total || !has) return r;
+    return { ...r, count: r.counted ? r.count - has : 0 };
   });
   const single = rows.length === 1 ? rows[0] : null;
   const species = rows.map((r) => r.species);
@@ -227,12 +297,43 @@ function judgeAddition(
     return { draft, problem: null };
   }
 
+  const joining = resolved.filter((_, i) => rows[i].count > 0);
+  // "Can I keep neons and a betta", with some or all of them in the plan already.
+  if (!single && joining.length < rows.length) {
+    const judge = (animals: typeof q.animals) =>
+      judgeAddition({ ...c, q: { ...q, animals } }, options);
+    return joining.length
+      ? judge(q.animals.filter((_, i) => rows[i].count > 0))
+      : judgeKept(c, species, (named) => judge([q.animals[species.indexOf(named)]]).draft);
+  }
+
   if (single && single.count <= 0) {
     const has = countIn(c, single.species.id);
+    const animals = pluralName(single.species.name);
+    const own = countName(single.species, has);
+    // They may be in a tank that is small for them, and that is what was asked.
+    const { workable, shortfall } = tankFit(design, single.species);
+    const needs = say.care.minTank(
+      animals,
+      fmtVolume(single.species.minTankL, c.prefs),
+      fmtLength(single.species.minTankLengthCm, c.prefs),
+    );
     const draft: Draft = {
-      verdict: "yes",
-      headline: say.animals.already(countName(single.species, has)),
-      reasons: [reason(say.animals.alreadyDetail(resolved[0].count))],
+      verdict: workable ? "yes" : shortfall === "warn" ? "maybe" : "no",
+      headline: workable
+        ? (design.status === "planning" ? say.animals.planned : say.animals.already)(own)
+        : shortfall === "warn"
+          ? say.care.bigEnoughWithCare(animals)
+          : say.care.roomTooSmall(animals),
+      reasons: [
+        ...(workable
+          ? [reason(say.care.bigEnough(true, animals))]
+          : [reason(needs), shortfall === "warn" ? reason(say.care.oneSmallGroup, "warn") : null]),
+        resolved[0].counted && resolved[0].count < has
+          ? reason(say.animals.alreadyDetail(resolved[0].count))
+          : null,
+        waterReason(c, [single.species]),
+      ],
       followUps: [
         say.ask.howMany(pluralName(single.species.name)),
         say.ask.feed(pluralName(single.species.name)),
@@ -392,7 +493,7 @@ function judgeAddition(
         : undefined,
     about: { animals: rows.map((r) => ({ id: r.species.id, count: r.count })) },
   };
-  return { draft, problem };
+  return { draft, problem, caution: warns[0]?.title };
 }
 
 /** The number to recommend: easy to look after if the tank allows it, and never fewer than a group. */
@@ -410,9 +511,10 @@ export function answerHowMany(c: Context): Draft {
   const most = mostFor(c, species);
 
   if (most === 0) {
-    const { draft, problem } = judgeAddition({
+    // Whoever has some asks about more of them, so one more shows what is in the way.
+    const { draft, problem, caution } = judgeAddition({
       ...c,
-      q: { ...c.q, animals: [{ ...named, count: null }], total: false },
+      q: { ...c.q, animals: [{ ...named, count: has > 0 ? 1 : null }], total: false },
     });
     const wouldFit = mostWithoutGroup(c, species);
     const none = has > 0 ? say.animals.noMore : say.animals.mostNone;
@@ -422,7 +524,9 @@ export function answerHowMany(c: Context): Draft {
       headline:
         wouldFit > 0 && wouldFit + has < species.minGroup
           ? say.animals.mostSmallGroup(wouldFit, species.minGroup)
-          : none(problem ?? say.animals.noRoom(animalsName)),
+          : none(problem ?? caution ?? say.animals.noRoom(animalsName)),
+      reasons: draft.reasons?.filter((r) => r?.text !== say.animals.makes(has + 1)),
+      actions: draft.actions?.filter((a) => a?.type !== "add-species"),
     };
   }
 
@@ -589,7 +693,8 @@ export function answerTogether(c: Context): Draft {
   const last = names[names.length - 1];
   const pair = worst?.severity === "stop" ? "no" : worst || preys ? "maybe" : "yes";
   // Two animals that get along may still have no place in this tank.
-  const here = others?.verdict ?? "yes";
+  // "Will angelfish eat my tetras" is about these two. What else lives here comes after that.
+  const here = preys ? "yes" : (others?.verdict ?? "yes");
   const suits = pair === "no" || here === "no" ? "no" : pair === "yes" ? here : "maybe";
   // Good company does not help in water that harms them.
   const wait = suits === "no" ? null : waitingFor(c);
@@ -603,17 +708,19 @@ export function answerTogether(c: Context): Draft {
         ? issues.length
           ? say.animals.no(hurdle)
           : say.animals.togetherNotHere(hurdle)
-        : worst
-          ? (ruleOf(worst) === SHRIMP_HUNTED ? say.animals.betterNot : say.animals.togetherMaybe)(
-              worst.title,
-            )
-          : here === "maybe"
-            ? say.animals.togetherBut(hurdle)
-            : preys
-              ? `${preys.title}.`
-              : HARMS.test(c.q.text)
-                ? say.animals.togetherCalm(listNames(names.slice(0, -1)), last)
-                : say.animals.togetherYes(listNames(names.slice(0, -1)), last);
+        : preys && preys === worst && ruleOf(worst) !== SHRIMP_HUNTED
+          ? `${preys.title}.`
+          : worst
+            ? (ruleOf(worst) === SHRIMP_HUNTED ? say.animals.betterNot : say.animals.togetherMaybe)(
+                worst.title,
+              )
+            : here === "maybe"
+              ? say.animals.togetherBut(hurdle)
+              : preys
+                ? `${preys.title}.`
+                : HARMS.test(c.q.text)
+                  ? say.animals.togetherCalm(listNames(names.slice(0, -1)), last)
+                  : say.animals.togetherYes(listNames(names.slice(0, -1)), last);
   return {
     verdict,
     headline,
@@ -752,17 +859,20 @@ function rehomeFirst(c: Context): Draft {
       const change = { type: "remove-species", speciesId: species.id, count } as const;
       const after = { ...design, ...applyAction(design, change) };
       const left = checkTank(after, kb, prefs);
-      // A lid is an easier answer to a fish that jumps.
+      // A lid is an easier answer to a fish that jumps, and care to a tank that is small for small fish.
+      const { ratio, shortfall } = tankFit(design, species);
       const solved = now.filter(
-        (i) => ruleOf(i) !== "jumpers" && !left.some((o) => ruleOf(o) === ruleOf(i)),
+        (i) =>
+          ruleOf(i) !== "jumpers" &&
+          !(ruleOf(i) === "tank-size" && shortfall === "warn") &&
+          !left.some((o) => ruleOf(o) === ruleOf(i)),
       );
-      const { ratio, workable } = tankFit(design, species);
       return {
         species,
         count,
         change,
         solved,
-        room: workable ? 1 : ratio,
+        room: shortfall === "stop" ? ratio : 1,
         worth: solved.reduce((sum, i) => sum + weight[i.severity], 0),
         percent: stocking(after, kb, prefs).percent,
       };

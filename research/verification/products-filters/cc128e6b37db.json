@@ -1,0 +1,203 @@
+{
+ "file": "products-filters",
+ "ids": [
+  "aqueon-quietflow-pro-50",
+  "aqueon-quietflow-pro-75",
+  "marineland-penguin-pro-125",
+  "marineland-penguin-pro-175",
+  "marineland-penguin-pro-275",
+  "marineland-penguin-pro-375",
+  "marineland-penguin-100-bio-wheel",
+  "marineland-penguin-150-bio-wheel",
+  "marineland-penguin-200-bio-wheel",
+  "marineland-penguin-350-bio-wheel",
+  "tetra-whisper-iq-10",
+  "tetra-whisper-iq-20"
+ ],
+ "hashes": {
+  "aqueon-quietflow-pro-50": "7b9a83e546a6",
+  "aqueon-quietflow-pro-75": "7744ec9bad14",
+  "marineland-penguin-pro-125": "878e4f41da22",
+  "marineland-penguin-pro-175": "795aa2c394ec",
+  "marineland-penguin-pro-275": "9456d29453cd",
+  "marineland-penguin-pro-375": "26d0f20832cf",
+  "marineland-penguin-100-bio-wheel": "513af1ecf2c5",
+  "marineland-penguin-150-bio-wheel": "04305ef96fe7",
+  "marineland-penguin-200-bio-wheel": "33a349029803",
+  "marineland-penguin-350-bio-wheel": "180632f595f8",
+  "tetra-whisper-iq-10": "9d9ac1717e58",
+  "tetra-whisper-iq-20": "b307bee69dfa"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "aqueon-quietflow-pro-50",
+  "aqueon-quietflow-pro-75",
+  "marineland-penguin-pro-125",
+  "marineland-penguin-pro-175",
+  "marineland-penguin-pro-275",
+  "marineland-penguin-pro-375",
+  "marineland-penguin-100-bio-wheel",
+  "marineland-penguin-150-bio-wheel",
+  "marineland-penguin-200-bio-wheel",
+  "marineland-penguin-350-bio-wheel",
+  "tetra-whisper-iq-10",
+  "tetra-whisper-iq-20"
+ ],
+ "corrections": [
+  {
+   "id": "aqueon-quietflow-pro-50",
+   "path": "sizeCm",
+   "current": "[20.1,10.4,21.3]",
+   "proposed": "[21.0,11.1,19.7]",
+   "reason": "Aqueon's catalog gives these item dimensions for model 100552236, converted to centimetres in length, width and height order.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=27",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-quietflow-pro-50",
+   "path": "watchOut",
+   "current": "\"There is no flow control, and replacement cartridges add up over a year. Cut a sponge to fit beside the cartridge so some bacteria stay when you change it.\"",
+   "proposed": "\"There is no flow control, and replacement cartridges add up. Keep the Bio-Holster for its bacteria. Fit an intake sponge to protect fry, shrimp and small snails.\"",
+   "reason": "A sponge beside the cartridge leaves the intake exposed. An intake sponge also provides extra surface for bacteria. Aqueon already supplies permanent biological media.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-quietflow-pro-75",
+   "path": "sizeCm",
+   "current": "[21.3,16.8,32.8]",
+   "proposed": "[32.4,14.6,22.2]",
+   "reason": "Aqueon's catalog specifies these item dimensions for model 100552237. The long side matters when checking space along the tank rim.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=27",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-quietflow-pro-75",
+   "path": "watchOut",
+   "current": "\"Aqueon rates it to 341 L, which is hopeful at this flow. Shops quote a higher flow for the older 75, so old and new figures differ.\"",
+   "proposed": "\"Aqueon rates it to 341 L, but shops disagree on flow. Fit an intake sponge to protect fry, shrimp and small snails.\"",
+   "reason": "The exposed intake can draw in small animals. Retailers also quote conflicting flows even for the LED PRO 75, so the difference cannot confidently be attributed to a model change.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-pro-125",
+   "path": "watchOut",
+   "current": "\"It takes Rite-Size B cartridges, so read the letter before you buy a refill pack. Parts for the older Penguin models may not fit, so match the model number.\"",
+   "proposed": "\"It takes Rite-Size B cartridges. Match spare parts to the model number. Fit an intake sponge to protect fry, shrimp and small snails.\"",
+   "reason": "The standard intake can draw in small animals. Marineland sells a compatible prefilter specifically to help protect fry.",
+   "sourceUrl": "https://www.chewy.com/marineland-2-in-1-penguin-pro-175-275/dp/714830",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-pro-175",
+   "path": "watchOut",
+   "current": "\"It uses the same Rite-Size B cartridge as the 125. Rinse it in old tank water first, and change it only when it no longer comes clean.\"",
+   "proposed": "\"It uses the same Rite-Size B cartridge as the 125. Replace it monthly for fresh carbon. Fit an intake sponge to protect fry, shrimp and small snails.\"",
+   "reason": "Rinsing cannot restore exhausted activated carbon. The cartridge instructions recommend monthly replacement. The exposed intake also poses a risk to small animals.",
+   "sourceUrl": "https://www.petsmart.com/fish/filters-and-pumps/filter-media/marineland-penguin-rite-size-b-power-filter-cartridges-for-fish-tank-filters-17144.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-pro-275",
+   "path": "watchOut",
+   "current": "\"It takes Rite-Size C cartridges. The stream is strong in a tank under 100 L, even when turned down.\"",
+   "proposed": "\"It takes Rite-Size C cartridges and turns down to about 102 L/h. Fit an intake sponge to protect fry, shrimp and small snails.\"",
+   "reason": "Marineland specifies a minimum of 27 US gallons per hour, so consistently strong flow below 100 L is misleading. Marineland also offers a protective intake prefilter.",
+   "sourceUrl": "https://sc10cdn.spectrumbrands.com/-/media/project/spectrumcommerce/marineland/files/product-files/aquarium-products/penguin/penguin-pro-125-175-275-375-user-manual.pdf?hash=D2E4D0DF7B46BBAD37043363D0D4E916&rev=45611263c6e547cea2cd72d39a6d856d#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-pro-375",
+   "path": "watchOut",
+   "current": "\"It is about 40 cm wide, so check the cut-out in your lid. One owner reports that the intake tube falls off when knocked, so push it home.\"",
+   "proposed": "\"Allow about 40 cm of lid space and seat the intake tube firmly. With fry, shrimp or small snails, fit an intake sponge and close the mid-level intake.\"",
+   "reason": "The optional mid-level opening can bypass a sponge on the lower intake. Marineland sells a compatible prefilter to protect fry.",
+   "sourceUrl": "https://www.chewy.com/marineland-2-in-1-penguin-pro-375/dp/714814",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-100-bio-wheel",
+   "path": "watchOut",
+   "current": "\"Marineland now lists the Penguin PRO instead. Shops disagree on the tank size, from 38 to 76 L. If the wheel stops, clean its pins before you replace anything.\"",
+   "proposed": "\"If the wheel stops, clean its pins and bearings. With fry, shrimp or small snails, fit an intake sponge and close the mid-level intake.\"",
+   "reason": "The filter has two intake points. Small animals can enter an unprotected intake. Aquarium Co-Op lists a compatible sponge for the Penguin 100.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-150-bio-wheel",
+   "path": "watchOut",
+   "current": "\"Marineland now lists the Penguin PRO 175 near this size, so stock is running down. It takes Rite-Size B cartridges.\"",
+   "proposed": "\"It takes Rite-Size B cartridges. With fry, shrimp or small snails, fit an intake sponge and close the mid-level intake.\"",
+   "reason": "The adjustable mid-level intake can bypass a sponge fitted to the lower strainer. Aquarium Co-Op lists a compatible sponge for the Penguin 150.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-200-bio-wheel",
+   "path": "watchOut",
+   "current": "\"Marineland now lists the Penguin PRO 275 near this size. Owners report noise and wheels that stick, so check that the wheel turns each week.\"",
+   "proposed": "\"Owners report noise and sticking wheels, so check the wheel weekly. With fry, shrimp or small snails, fit an intake sponge and close the mid-level intake.\"",
+   "reason": "Small animals can enter either intake. Aquarium Co-Op specifically lists the Penguin 200 in its intake sponge compatibility chart.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "marineland-penguin-350-bio-wheel",
+   "path": "watchOut",
+   "current": "\"Marineland now lists the Penguin PRO 375 near this size. It takes two Rite-Size C cartridges, and the wheels splash loudly when the water level drops.\"",
+   "proposed": "\"It takes two Rite-Size C cartridges. Low water makes the wheels splash. With fry, shrimp or small snails, fit an intake sponge and close the mid-level intake.\"",
+   "reason": "Small animals can enter either intake. Aquarium Co-Op lists a suitable sponge for the Penguin 350 and notes that it needs securing.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-whisper-iq-10",
+   "path": "watchOut",
+   "current": "\"It takes the medium Bio-Bag; the larger IQ sizes take the large one. The bag holds most of the bacteria, so rinse it in old tank water and change it only when it falls apart.\"",
+   "proposed": "\"It takes a medium Bio-Bag. Larger IQ models take large bags. Tetra recommends monthly bag changes. Keep the Bio-Grid for its bacteria and guard the intake for fry and shrimp.\"",
+   "reason": "Tetra identifies the permanent Bio-Grid as the biological stage and recommends changing the cartridge monthly. Waiting for the bag to disintegrate risks restricted flow and exhausted carbon. The exposed strainer also needs protection around tiny animals.",
+   "sourceUrl": "https://www.tetra-fish.com/-/media/project/spectrumcommerce/tetra/files/fish-files/manuals/filters/whisper-iq-power-filters.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-whisper-iq-20",
+   "path": "watchOut",
+   "current": "\"At a full 76 L it is a light filter. With goldfish or a busy tank, buy the 30 or 45 instead.\"",
+   "proposed": "\"Consider the 30 or 45 for a heavily stocked 76 L tank. Fit an intake sponge to protect fry, shrimp and small snails.\"",
+   "reason": "The intake can draw in small animals even with adjustable flow. Aquarium Co-Op specifically lists the Whisper IQ 20 as compatible with an intake sponge.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "aqueon-quietflow-pro-75",
+   "note": "That Pet Place and Lowe's report 1,136 L/h, while other retailers report 1,514 L/h. Aqueon's current catalog does not settle the flow rating."
+  },
+  {
+   "id": "marineland-penguin-pro-375",
+   "note": "That Pet Place supports the recorded dimensions, but Petco and Chewy give 39.7 × 16.2 × 21.6 cm. The manufacturer's manual does not resolve the difference."
+  },
+  {
+   "id": "marineland-penguin-150-bio-wheel",
+   "note": "New units remain available. I could not verify that production has stopped or that stock is running down."
+  }
+ ]
+}

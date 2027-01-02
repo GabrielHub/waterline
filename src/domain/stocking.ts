@@ -175,14 +175,31 @@ const LENGTH_SLACK = 0.95;
  */
 const LITTLE_SHORT = 0.8;
 
+/**
+ * Between the two is a step for small fish only. Shops and clubs keep one group of them in a 10-gallon tank, which is
+ * about two thirds of what the records here ask for, and a little less when its sides are rounded to whole centimetres.
+ * That takes care: less water fouls sooner. It makes up for missing
+ * water, but not for missing length to swim, and not for a fish that is pushy or hard to keep.
+ */
+const SMALL_SHORT = 0.63;
+const SMALL_FISH_CM = 6;
+const bearsLess = (s: Species): boolean =>
+  s.kind === "fish" &&
+  s.sizeCm <= SMALL_FISH_CM &&
+  s.temperament === "peaceful" &&
+  s.difficulty !== "advanced";
+
 export interface TankFit {
   volumeOk: boolean;
   lengthOk: boolean;
   /** Share of the harder minimum that the tank reaches, 1 or more when both are met. */
   ratio: number;
-  /** "stop" when the tank is too small, "note" when it is a little short of the minimum, null when it is large enough. */
-  shortfall: "stop" | "note" | null;
-  /** Large enough, or so little short of it that the animals can live there. */
+  /**
+   * "stop" when the tank is too small, "warn" when it takes care to keep one group of small fish in it, "note" when it
+   * is a little short of the minimum, null when it is large enough.
+   */
+  shortfall: "stop" | "warn" | "note" | null;
+  /** Large enough, or so little short of it that the animals can live there. Not when it takes care: see `shortfall`. */
   workable: boolean;
 }
 
@@ -208,20 +225,28 @@ export function tankFit(design: TankDesign, species: Species): TankFit {
   const volumeOk = volume >= VOLUME_SLACK;
   const lengthOk = length >= LENGTH_SLACK;
   const ratio = Math.min(volume, length);
-  const shortfall = volumeOk && lengthOk ? null : ratio < LITTLE_SHORT ? "stop" : "note";
+  const withCare = volume >= SMALL_SHORT && length >= LITTLE_SHORT && bearsLess(species);
+  const shortfall =
+    volumeOk && lengthOk ? null : ratio >= LITTLE_SHORT ? "note" : withCare ? "warn" : "stop";
   return {
     volumeOk,
     lengthOk,
     ratio,
     shortfall,
-    workable: shortfall !== "stop",
+    workable: shortfall === null || shortfall === "note",
   };
 }
 
+/** The most of a species to keep here, whatever room is left: one group where the tank is small for it. */
+export const mostKept = (design: TankDesign, species: Species): number => {
+  const { shortfall } = tankFit(design, species);
+  return shortfall === "stop" ? 0 : shortfall === "warn" ? species.minGroup : Infinity;
+};
+
 /** Which minimum the tank misses, in one sentence or two, or null when the animals can live there. */
 export function fitReason(design: TankDesign, species: Species, prefs: Preferences): string | null {
-  const { volumeOk, lengthOk, workable } = tankFit(design, species);
-  if (workable) return null;
+  const { volumeOk, lengthOk, shortfall } = tankFit(design, species);
+  if (shortfall !== "stop") return null;
   const animals = sentence(pluralName(species.name));
   const need = fmtVolume(species.minTankL, prefs);
   const have = fmtVolume(grossLitres(design.tank), prefs);
@@ -269,7 +294,10 @@ export function stocking(
         usedL: each * count,
         percent: (each * count * 100) / capacityL,
         share: usedL > 0 ? (each * count) / usedL : 0,
-        headroom: reason ? 0 : roomFor(capacityL - usedL, each),
+        headroom: Math.max(
+          0,
+          Math.min(mostKept(design, species) - count, roomFor(capacityL - usedL, each)),
+        ),
         fits: reason === null,
         reason,
       };
@@ -281,10 +309,11 @@ export function stocking(
 
 /**
  * How many more of a species fit before 100 percent. Zero when the tank is too small for the
- * species, because spare capacity does not make a tank longer.
+ * species, because spare capacity does not make a tank longer, and no more than one group when it is small for it.
  */
 export function headroom(design: TankDesign, kb: KbFacts, species: Species): number {
-  if (!tankFit(design, species).workable) return 0;
-  const { capacityL, usedL, method } = stocking(design, kb);
-  return roomFor(capacityL - usedL, litresEach(species, method));
+  const { capacityL, usedL, method, perSpecies } = stocking(design, kb);
+  const kept = perSpecies.find((s) => s.speciesId === species.id)?.count ?? 0;
+  const most = mostKept(design, species) - kept;
+  return Math.max(0, Math.min(most, roomFor(capacityL - usedL, litresEach(species, method))));
 }

@@ -1,0 +1,235 @@
+{
+ "file": "products-bottles",
+ "ids": [
+  "seachem-flourish-excel",
+  "seachem-flourish-tabs",
+  "nilocg-thrive",
+  "api-leaf-zone",
+  "api-co2-booster",
+  "api-root-tabs",
+  "tropica-premium-nutrition-300-ml",
+  "tropica-specialised-nutrition-300-ml",
+  "liquid-gardens-osmocote-root-tabs",
+  "fluval-plant-and-shrimp-stratum",
+  "ada-aqua-soil-amazonia-ver2-9-l",
+  "uns-controsoil-normal-10-l"
+ ],
+ "hashes": {
+  "seachem-flourish-excel": "253df47b11d5",
+  "seachem-flourish-tabs": "e2a9b396001e",
+  "nilocg-thrive": "2bce9f56795f",
+  "api-leaf-zone": "123c53fbe9b5",
+  "api-co2-booster": "86265712eb79",
+  "api-root-tabs": "91958b8ccdab",
+  "tropica-premium-nutrition-300-ml": "3b2d73456020",
+  "tropica-specialised-nutrition-300-ml": "8ef069ebdd28",
+  "liquid-gardens-osmocote-root-tabs": "2a4401420c23",
+  "fluval-plant-and-shrimp-stratum": "97c2fe0d2a70",
+  "ada-aqua-soil-amazonia-ver2-9-l": "279d8b9ec103",
+  "uns-controsoil-normal-10-l": "c57c64925d9e"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "seachem-flourish-excel",
+  "seachem-flourish-tabs",
+  "nilocg-thrive",
+  "api-leaf-zone",
+  "api-co2-booster",
+  "api-root-tabs",
+  "tropica-premium-nutrition-300-ml",
+  "tropica-specialised-nutrition-300-ml",
+  "liquid-gardens-osmocote-root-tabs",
+  "fluval-plant-and-shrimp-stratum",
+  "ada-aqua-soil-amazonia-ver2-9-l",
+  "uns-controsoil-normal-10-l"
+ ],
+ "corrections": [
+  {
+   "id": "seachem-flourish-excel",
+   "path": "watchOut",
+   "current": "\"Elodea and Vallisneria can melt, and hobby references say an overdose can kill shrimp and fish, so measure each dose. It gives less growth than CO2 gas.\"",
+   "proposed": "\"Elodea and Vallisneria can melt. Overdosing can kill shrimp and fish. Avoid skin and eye contact and breathing vapour, which can trigger asthma. It gives less growth than CO2 gas.\"",
+   "reason": "Seachem's safety sheet warns of skin and eye irritation, allergic skin reactions and breathing difficulties from inhalation.",
+   "sourceUrl": "https://customerportal.seachem.com/SDSResources/46/46.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-flourish-tabs",
+   "path": "summary",
+   "current": "\"Root tablets with iron and trace elements. Place one every 10 to 15 cm and renew them after 3 to 4 months.\"",
+   "proposed": "\"Root tablets with iron and trace elements. Each covers a radius of 10 to 15 cm. Renew them after 3 to 4 months.\"",
+   "reason": "Seachem specifies a coverage radius. Treating that distance as the spacing between tablets can lead to excessive use.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/115000949834-Info-Seachem-Flourish-Tabs-Dosing-Instructions",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "seachem-flourish-tabs",
+   "path": "watchOut",
+   "current": "\"They hold almost no nitrogen and no phosphate, so they do not feed heavy growers fully. A 38 L tank takes 6 tabs, which makes a large tank costly.\"",
+   "proposed": "\"They supply little nitrogen and no phosphate. A standard 38 L tank takes 6 tabs. Too many can stress fish, plants and filter bacteria.\"",
+   "reason": "Seachem specifically warns that substantial overdosing can stress fish, plants and beneficial bacteria.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360009011534-FAQ-Is-it-possible-to-overdose-Seachem-Flourish-Tabs",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "nilocg-thrive",
+   "path": "pack",
+   "current": "\"500 mL pump bottle\"",
+   "proposed": "\"500 mL bottle with measuring cap or pump\"",
+   "reason": "NilocG now supplies a measuring cap. Some US retailers still list the older pump bottle.",
+   "sourceUrl": "https://nilocg.com/products/thrive-all-in-one-liquid-fertilizer",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nilocg-thrive",
+   "path": "summary",
+   "current": "\"An all-in-one liquid plant food. One 2 mL pump in 40 L adds about 6 ppm of nitrate, plus phosphate, potassium and iron.\"",
+   "proposed": "\"An all-in-one liquid plant food. Adding 2 mL to 40 L supplies about 6 ppm of nitrate, plus phosphate, potassium and iron.\"",
+   "reason": "The current maker's bottle uses a measuring cap, so a pump cannot be assumed. The nutrient estimate remains reasonable.",
+   "sourceUrl": "https://nilocg.com/products/thrive-all-in-one-liquid-fertilizer",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "nilocg-thrive",
+   "path": "priceUsd",
+   "current": "[27.99,27.99]",
+   "proposed": "[17.99,27.99]",
+   "reason": "NilocG sells the 500 mL bottle directly for $17.99. The existing Walmart price is also available.",
+   "sourceUrl": "https://nilocg.com/products/thrive-all-in-one-liquid-fertilizer",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "api-leaf-zone",
+   "path": "watchOut",
+   "current": "\"It has no nitrogen or phosphate, so it cannot feed a planted tank alone. If old leaves yellow first, the plant is more likely short of something else.\"",
+   "proposed": "\"It has no nitrogen or phosphate. Yellowing older leaves may signal another shortage. Avoid skin and eye contact, as the concentrate can cause irritation and skin allergies.\"",
+   "reason": "API's August 2026 safety sheet identifies skin irritation, allergic skin reactions and serious eye irritation.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--YpfRf5Vm--/nv2bxz0s1a77tbcs1crc.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-co2-booster",
+   "path": "watchOut",
+   "current": "\"An old data sheet lists glutaraldehyde, a disinfectant, so measure each dose and keep it off your skin. Expect far less growth than from CO2 gas, and try a part dose first with Vallisneria or elodea.\"",
+   "proposed": "\"Glutaraldehyde can harm fish and shrimp if overdosed. Avoid skin and eye contact and breathing vapour, which can trigger asthma. Start low with Vallisneria or elodea. Expect less growth than with CO2 gas.\"",
+   "reason": "API's August 2026 safety sheet confirms 1.6% glutaraldehyde, its eye and respiratory hazards, and aquatic toxicity of the ingredient. API considers the product shrimp-safe when used as directed.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--ob1YbQRL--/x0ewgaopzi1rtnkbkrcx.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-root-tabs",
+   "path": "active",
+   "current": "[\"iron\",\"potassium\"]",
+   "proposed": "[\"iron\",\"potassium\",\"nitrogen\",\"phosphate\",\"carbon\"]",
+   "reason": "API identifies Root Tabs as a 3-1-1 fertiliser in its regulatory documents and also lists carbon on the product page.",
+   "sourceUrl": "https://www.apifishcare.com/regulatory",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "api-root-tabs",
+   "path": "watchOut",
+   "current": "\"The page does not list nitrogen or phosphate. Monthly renewal makes them dear in a large tank, so compare the cost for a year with tabs that last longer.\"",
+   "proposed": "\"They contain 3% nitrogen and 1% available phosphate. Monthly renewal makes them dear in a large tank, so compare the cost for a year with tabs that last longer.\"",
+   "reason": "The manufacturer's regulatory listing confirms the 3-1-1 analysis. The existing wording leaves the impression that these nutrients may be absent.",
+   "sourceUrl": "https://www.apifishcare.com/regulatory",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tropica-premium-nutrition-300-ml",
+   "path": "active",
+   "current": "[\"iron\",\"magnesium\",\"trace elements\"]",
+   "proposed": "[\"potassium\",\"magnesium\",\"sulfur\",\"iron\",\"trace elements\"]",
+   "reason": "Tropica's analysis also lists 0.8% potassium and 0.9% sulfur, both major plant nutrients.",
+   "sourceUrl": "https://tropica.com/products/premium-nutrition-300-ml",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tropica-premium-nutrition-300-ml",
+   "path": "priceUsd",
+   "current": "[29.99,29.99]",
+   "proposed": "[19.99,19.99]",
+   "reason": "The Fish Room in North Carolina lists the exact 300 mL bottle for $19.99. The cited Glass Aqua page shows $29.99 for an unrelated algae scraper.",
+   "sourceUrl": "https://www.thefishroom.net/products/liquid-fertiliser-premium-nutrition-300ml",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "tropica-specialised-nutrition-300-ml",
+   "path": "active",
+   "current": "[\"nitrogen\",\"phosphorus\",\"trace elements\"]",
+   "proposed": "[\"nitrogen\",\"phosphorus\",\"potassium\",\"magnesium\",\"sulfur\",\"iron\",\"trace elements\"]",
+   "reason": "Tropica's analysis includes 1% potassium, 0.4% magnesium and 0.9% sulfur alongside nitrogen, phosphorus and trace nutrients.",
+   "sourceUrl": "https://tropica.com/products/specialised-nutrition-300-ml",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "tropica-specialised-nutrition-300-ml",
+   "path": "priceUsd",
+   "current": "[29.99,29.99]",
+   "proposed": "[18.99,19.99]",
+   "reason": "The Fish Room lists the 300 mL bottle for $19.99, and KJE Aquatics lists a regular price of $18.99. The cited Glass Aqua page associates $29.99 with a scraper.",
+   "sourceUrl": "https://www.thefishroom.net/products/liquid-fertiliser-specialised-nutrition-by-tropica-300ml",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "liquid-gardens-osmocote-root-tabs",
+   "path": "watchOut",
+   "current": "\"Bury them deep and use few. Garden fertiliser can release ammonia if it is dug up or overdosed, so test the water for the first weeks, above all with shrimp.\"",
+   "proposed": "\"Bury deeply at least 15 cm apart. Remove any exposed fertiliser immediately to prevent ammonia spikes. Test the water regularly, especially with shrimp.\"",
+   "reason": "Liquid Gardens explicitly instructs users to remove exposed fertiliser and space capsules at least 15 cm apart to help prevent sudden ammonia spikes.",
+   "sourceUrl": "https://liquid-gardens.com/fertilizers",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-plant-and-shrimp-stratum",
+   "path": "summary",
+   "current": "\"Light, porous granules of Japanese volcanic soil. They keep the water neutral to slightly acid.\"",
+   "proposed": "\"Light, porous granules of Japanese volcanic soil. They favour neutral to slightly acidic water, depending on carbonate hardness.\"",
+   "reason": "Fluval says very soft water can become very acidic, while highly buffered water may remain alkaline.",
+   "sourceUrl": "https://fluvalaquatics.com/us/faqs/stratum-series",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-plant-and-shrimp-stratum",
+   "path": "watchOut",
+   "current": "\"The grains are light, so new stems float out until they root, and digging fish scatter them. It needs root tabs for hungry plants, and its effect on pH fades with time.\"",
+   "proposed": "\"Fresh soil can raise ammonia. Test ammonia and pH before adding fish or shrimp. Light grains scatter easily and new stems may float out. Hungry plants may need root tabs as nutrients run low.\"",
+   "reason": "Fluval specifically warns of a possible ammonia increase and recommends testing. The substrate already supplies nutrients, so root tabs are not universally required from the start.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/stratum",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "uns-controsoil-normal-10-l",
+   "path": "priceUsd",
+   "current": "[29.99,51.99]",
+   "proposed": "[59.99,65.79]",
+   "reason": "Bulk Reef Supply charges $29.99 for 3 L and $65.79 for 10 L. Other US listings for Normal 10 L show $59.99 and $64.99.",
+   "sourceUrl": "https://www.bulkreefsupply.com/normal-controsoil-substrate-brown-ultum-nature-systems.html",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "liquid-gardens-osmocote-root-tabs",
+   "note": "Several US retailers confirm the 20-capsule pack, but the manufacturer's current page describes a 50-count pack only."
+  }
+ ]
+}

@@ -235,7 +235,19 @@ describe("medicines", () => {
     },
   );
 
-  it.each(["melafix", "methylene blue", "stress coat", "iodine", "esha exit", "zorbamax"])(
+  it.each(["melafix", "stress coat"])(
+    "knows %s, and that its record says nothing about shrimp",
+    (product) => {
+      const answer = desk.ask(`can i use ${product} with my shrimp`, shrimpOnly());
+      expect([answer.verdict, answer.headline]).toEqual([
+        "maybe",
+        say.products.noHarmKnown("cherry shrimp"),
+      ]);
+      expect(actionOf(answer, "add-species")).toBeUndefined();
+    },
+  );
+
+  it.each(["iodine", "esha exit", "zorbamax"])(
     "never takes %s for a wish to add animals",
     (product) => {
       const answer = desk.ask(`can i use ${product} with my shrimp`, shrimpOnly());
@@ -701,7 +713,8 @@ describe("water", () => {
     const ask = (patch: Partial<TankDesign>): string[] =>
       texts(desk.ask("Nitrite is 1 ppm, what do I do?", communityTank(patch)));
     const { grams } = saltDose(waterLitres(communityTank()), "nitrite", 1);
-    const dose = say.water.salt(Math.round(grams), "154 L");
+    const litres = fmtVolume(waterLitres(communityTank()), METRIC);
+    const dose = say.water.salt(Math.round(grams), litres);
     expect(ask({ plants: [], livestock: hardy })).toContain(dose);
     expect(ask({ livestock: hardy })).toContain(say.water.saltNot(say.water.yourPlants));
     for (const [speciesId, animals] of [

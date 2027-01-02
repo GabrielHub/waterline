@@ -3,9 +3,10 @@ import { loadKb } from "../../../data";
 import type { Kb } from "../../../data";
 import { defaultDesign } from "../../../domain/defaults";
 import { plantAsset } from "../../../domain/layout";
+import { DEFAULT_ANSWERS, recommend } from "../../../domain/recommend";
 import type { TankDesign } from "../../../domain/types";
 import type { AssetEntry } from "../../../ui/figures/assetIndex";
-import { offerForPieces, offerForSubstrate, plantFor, plantOf } from "./planOffer";
+import { offerForGround, offerForPieces, offerForSubstrate, plantFor, plantOf } from "./planOffer";
 import type { Piece } from "./planOffer";
 
 let kb: Kb;
@@ -108,4 +109,10 @@ describe("what a decoration means for the plan", () => {
     expect(kb.materialsById.get(next.substrateId)?.hardness).toBe("raises");
     expect(offerForSubstrate(next, kb, "white-aragonite", "White aragonite")).toBeNull();
   });
+});
+
+test("a suggested plan shows the substrate that is on its shopping list", () => {
+  for (const substrate of ["any", "sand", "soil", "gravel"] as const)
+    for (const plan of recommend({ ...DEFAULT_ANSWERS, substrate }, kb))
+      expect(offerForGround(plan.design, kb), `${substrate}, ${plan.title}`).toBeNull();
 });

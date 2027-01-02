@@ -182,7 +182,10 @@ export function dose({ amount, per, perUnit, waterL }: DoseInput): number {
 
 /* ------------------------------------------------------------- substrate */
 
-/** Shop quantities and combined cost. Extra for repairs applies to each layer after the split. */
+/**
+ * Shop quantities and combined cost. Extra for repairs applies to each layer after the split. With `prefs` the cost is
+ * that of whole bags of the usual size.
+ */
 export function bedEstimate(
   tank: TankSpec,
   id: string,
@@ -190,6 +193,7 @@ export function bedEstimate(
   material: Material | undefined,
   cap?: Material,
   sparePercent = 0,
+  prefs?: Preferences,
 ) {
   const mass = bedMass(tank, id, litres, material, cap);
   const extra = 1 + positive(sparePercent) / 100;
@@ -197,8 +201,12 @@ export function bedEstimate(
   const capL = mass.capL * extra;
   const baseKg = mass.baseKg * extra;
   const capKg = mass.capKg * extra;
+  const paid = (m: Material | undefined, amount: { litres: number; kg: number }): number =>
+    prefs ? inWholeBags(amount, usualBag(m, prefs)) : amount.kg;
+  const basePaid = paid(material, { litres: baseL, kg: baseKg });
+  const capPaid = paid(cap, { litres: capL, kg: capKg });
   const cost = (end: 0 | 1) =>
-    baseKg * (material?.priceUsdPerKg[end] ?? 0) + capKg * (cap?.priceUsdPerKg[end] ?? 0);
+    basePaid * (material?.priceUsdPerKg[end] ?? 0) + capPaid * (cap?.priceUsdPerKg[end] ?? 0);
   const price = material && (!capL || cap) ? ([cost(0), cost(1)] as const) : null;
   return { baseL, capL, baseKg, capKg, kg: baseKg + capKg, price };
 }
@@ -236,15 +244,31 @@ export const bagsFor = (amount: number, size: number): number =>
 const SOIL_BAG_L = 9;
 const SAND_BAG_KG = 10;
 const SAND_BAG_LB = 20;
+/** Sand for pools, play and blasting comes from a hardware shop, in large bags only. */
+const HARDWARE_SAND = /^(pool-filter|play|black-diamond-blasting)-sand$/;
+const HARDWARE_BAG_KG = 25;
+const HARDWARE_BAG_LB = 50;
 
 /** The bag a shop is likely to sell: soils go by volume, sand and gravel by weight. */
 export const usualBag = (
-  material: { nutrientRich: boolean } | undefined,
+  material: { id?: string; nutrientRich: boolean } | undefined,
   prefs: Preferences,
-): Pick<SubstrateInput, "bagSize" | "bagUnit"> =>
-  material?.nutrientRich
-    ? { bagSize: SOIL_BAG_L, bagUnit: "l" }
-    : { bagSize: prefs.length === "in" ? SAND_BAG_LB * KG_PER_LB : SAND_BAG_KG, bagUnit: "kg" };
+): Pick<SubstrateInput, "bagSize" | "bagUnit"> => {
+  if (material?.nutrientRich) return { bagSize: SOIL_BAG_L, bagUnit: "l" };
+  const [kg, lb] = HARDWARE_SAND.test(material?.id ?? "")
+    ? [HARDWARE_BAG_KG, HARDWARE_BAG_LB]
+    : [SAND_BAG_KG, SAND_BAG_LB];
+  return { bagSize: prefs.length === "in" ? lb * KG_PER_LB : kg, bagUnit: "kg" };
+};
+
+/** The weight that is paid for, kg: that of the bags which hold this much. Nobody sells part of one. */
+export function inWholeBags(
+  { litres, kg }: { litres: number; kg: number },
+  { bagSize, bagUnit }: Pick<SubstrateInput, "bagSize" | "bagUnit">,
+): number {
+  const amount = bagUnit === "l" ? litres : kg;
+  return amount > 0 ? (kg * bagsFor(amount, bagSize) * bagSize) / amount : 0;
+}
 
 export function substrateNeed(input: SubstrateInput): SubstrateResult {
   const { lengthCm, widthCm, densityKgPerL, bagSize, bagUnit } = input;

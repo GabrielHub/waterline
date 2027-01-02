@@ -1,0 +1,209 @@
+{
+ "file": "products-bottles",
+ "ids": [
+  "seachem-prime",
+  "seachem-safe",
+  "api-stress-coat",
+  "api-tap-water-conditioner",
+  "tetra-aquasafe-plus",
+  "fritz-complete-water-conditioner",
+  "aqueon-water-conditioner",
+  "kordon-amquel-plus",
+  "kordon-novaqua-plus",
+  "top-fin-aquarium-water-conditioner",
+  "api-ammo-lock",
+  "imagitarium-water-conditioner"
+ ],
+ "hashes": {
+  "seachem-prime": "4fdc56bb1c3a",
+  "seachem-safe": "3297f8ae3e7e",
+  "api-stress-coat": "eccc0702ed0a",
+  "api-tap-water-conditioner": "6a2ae8c9d180",
+  "tetra-aquasafe-plus": "a3f7b3d1b486",
+  "fritz-complete-water-conditioner": "b31691c9f6ce",
+  "aqueon-water-conditioner": "1bafce349e40",
+  "kordon-amquel-plus": "e0081685f95d",
+  "kordon-novaqua-plus": "57f8fafb7d3a",
+  "top-fin-aquarium-water-conditioner": "41fb9bc2e330",
+  "api-ammo-lock": "84fb4d48181c",
+  "imagitarium-water-conditioner": "63f7da7562d8"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "seachem-prime",
+  "seachem-safe",
+  "api-stress-coat",
+  "api-tap-water-conditioner",
+  "tetra-aquasafe-plus",
+  "fritz-complete-water-conditioner",
+  "aqueon-water-conditioner",
+  "kordon-amquel-plus",
+  "kordon-novaqua-plus",
+  "top-fin-aquarium-water-conditioner",
+  "api-ammo-lock",
+  "imagitarium-water-conditioner"
+ ],
+ "corrections": [
+  {
+   "id": "seachem-prime",
+   "path": "watchOut",
+   "current": "\"It does not remove ammonia: Seachem says it makes it harmless for a day or two, but hobby tests found no fall in toxic ammonia, so change water as well. Nessler ammonia kits read falsely after a dose.\"",
+   "proposed": "\"Never combine with Cupramine, as it makes copper more toxic. Large overdoses can lower oxygen. Seachem claims temporary ammonia detoxification, but hobby tests dispute it, so change water too. Nessler ammonia kits give false readings.\"",
+   "reason": "Seachem explicitly warns that Prime converts Cupramine into a more toxic form and excessive dosing can deplete oxygen.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/115000128354-FAQ-Can-I-use-Seachem-Prime-together-with",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-safe",
+   "path": "watchOut",
+   "current": "\"It is easy to overdose in a small tank, and tubs of different sizes carry different directions, so measure by the label on yours. Its ammonia claim is disputed, as with Prime.\"",
+   "proposed": "\"Never combine with Cupramine, as it makes copper more toxic. Measure carefully in small tanks and check Seachem's current directions for your tub size. Its ammonia claim is disputed, as with Prime.\"",
+   "reason": "Seachem specifically lists Safe among products that must never be added during Cupramine treatment. Its current dosing instructions also supersede older packaging.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360015439114-FAQ-Can-I-use-Seachem-Cupramine-together-with",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-stress-coat",
+   "path": "watchOut",
+   "current": "\"It is not a medicine and does not bind ammonia, including the ammonia left when chloramine breaks down. Seachem warns that some slime coat products make Purigen unsafe to recharge with bleach.\"",
+   "proposed": "\"Avoid splashes and wear eye protection. It does not bind ammonia left when chloramine breaks down. Seachem warns that some slime coat products make Purigen unsafe to recharge with bleach.\"",
+   "reason": "API's June 2026 US safety data sheet classifies the concentrate as causing serious eye irritation and requires eye protection. The product is also listed as an OTC animal drug in the manufacturer's DailyMed labeling.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--OX_91129--/r0zgfqfxl3glnocr42zs.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-aquasafe-plus",
+   "path": "summary",
+   "current": "\"A conditioner that neutralises chlorine, chloramine and heavy metals, with seaweed extract added to coat fish.\"",
+   "proposed": "\"A conditioner that neutralises chlorine, chloramine and heavy metals, with seaweed extracts to support filter bacteria and colloids to protect fish.\"",
+   "reason": "Tetra attributes bacterial support to the seaweed extracts and protection of fish to the colloidal ingredients.",
+   "sourceUrl": "https://www.thatpetplace.com/aquasafe-plus-water-conditioner-33-8oz",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "tetra-aquasafe-plus",
+   "path": "watchOut",
+   "current": "\"Shop listings give two doses for 38 L, 5 mL for AquaSafe Plus and 10 mL for older AquaSafe, so follow the bottle in your hand. It is not sold as an ammonia binder.\"",
+   "proposed": "\"Follow your bottle's directions, as regular AquaSafe and AquaSafe Plus have different strengths. It is not sold as an ammonia binder. Avoid using it with Ich-X because it contains a sulfinate.\"",
+   "reason": "The 250 mL AquaSafe Plus ingredient list includes sodium hydroxymethane sulfinate. Hikari warns that sulfinate conditioners can reduce Ich-X effectiveness and dissolved oxygen.",
+   "sourceUrl": "https://hikariusa.com/water_quality_folder/ich_x.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fritz-complete-water-conditioner",
+   "path": "watchOut",
+   "current": "\"The maker warns that it can lower oxygen in rare cases, so keep the surface moving. It smells of sulphur, and Nessler ammonia kits read falsely afterwards.\"",
+   "proposed": "\"Keep the water aerated and avoid Ich-X. Nessler ammonia and Winkler oxygen tests can read falsely. Wear gloves and eye protection. Fritz lists the concentrate as suspected of causing genetic defects.\"",
+   "reason": "Fritz's safety sheet identifies a suspected genetic hazard and specifies chemical-resistant gloves and eye protection. The product contains a sulfinate, which Hikari warns against combining with Ich-X.",
+   "sourceUrl": "https://fritzaquatics.com/assets/files/uploads/Complete_SDS_082018.pdf#page=1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kordon-amquel-plus",
+   "path": "aliases",
+   "current": "[\"AmQuel+\",\"Amquel\",\"Kordon AmQuel\",\"Am Quel Plus\"]",
+   "proposed": "[\"AmQuel+\",\"Amquel Plus\",\"Kordon AmQuel+\",\"Am Quel Plus\"]",
+   "reason": "Kordon distinguishes original AmQuel from AmQuel Plus. They use different formulas, and original AmQuel can lower pH suddenly in poorly buffered water.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/water-conditioner/amquel",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "kordon-amquel-plus",
+   "path": "summary",
+   "current": "\"A conditioner for chlorine and chloramine, rated to bind about 1.2 ppm of ammonia at 5 mL for 38 L.\"",
+   "proposed": "\"A conditioner for chlorine and chloramine that Kordon rates to detoxify 2 ppm or more of ammonia and ammonium at 5 mL for 38 L.\"",
+   "reason": "Kordon's current aquarium product page gives 2 ppm or more. The 1.2 ppm figure appears in older catalogs and Kordon's separate pond product information.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/water-conditioner/amquel-plus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "kordon-amquel-plus",
+   "path": "packTreatsL",
+   "current": "3580",
+   "proposed": "3630",
+   "reason": "Kordon explicitly rates its 473 mL bottle, item 33456, for 960 US gallons, approximately 3,634 L.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/water-conditioner/amquel-plus",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "kordon-amquel-plus",
+   "path": "goodFor",
+   "current": "\"Tap water with chloramine, or a short ammonia problem while you arrange a large water change.\"",
+   "proposed": "\"Tap water with chloramine, or a short ammonia problem while you arrange a large water change. Provide extra aeration in crowded tanks.\"",
+   "reason": "Kordon reports that each treatment consumes 0.3 to 0.4 mg/L of oxygen and warns that crowded tanks with inadequate circulation may need extra aeration.",
+   "sourceUrl": "https://kordon.com/kordon/faq/10mistakes",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kordon-amquel-plus",
+   "path": "watchOut",
+   "current": "\"It buys time and does not replace a filter. Use a salicylate ammonia kit, since Nessler and Winkler kits do not read correctly after a dose.\"",
+   "proposed": "\"It does not replace a filter. Avoid combining with methylene blue, malachite green, acriflavine, iodine or potassium permanganate. Use salicylate ammonia tests. Nessler ammonia and Winkler oxygen tests give false readings.\"",
+   "reason": "Kordon explicitly warns that AmQuel Plus interferes with these treatments. Winkler reagents measure oxygen, while Nessler reagents measure ammonia.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/water-conditioner/amquel-plus",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kordon-novaqua-plus",
+   "path": "aliases",
+   "current": "[\"NovAqua+\",\"Novaqua\",\"Kordon NovAqua\",\"Nov Aqua Plus\"]",
+   "proposed": "[\"NovAqua+\",\"Novaqua Plus\",\"Kordon NovAqua+\",\"Nov Aqua Plus\"]",
+   "reason": "Kordon sells original NovAqua separately and describes NovAqua Plus as a completely reformulated product.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/water-conditioner/novaqua-plus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "kordon-novaqua-plus",
+   "path": "watchOut",
+   "current": "\"Its page names chlorine but makes no ammonia claim. With chloramine in the tap water, choose a conditioner that deals with the ammonia too.\"",
+   "proposed": "\"It breaks down chloramine but leaves ammonia behind, so treat the ammonia too. Avoid using it during copper or iodine treatment, as it can remove the medicine.\"",
+   "reason": "Kordon explicitly describes chloramine breakdown, residual ammonia, precipitation of ionic copper and removal of iodine used for treatment.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/water-conditioner/novaqua-plus",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-ammo-lock",
+   "path": "summary",
+   "current": "\"A liquid sold to make ammonia less toxic and to remove chlorine and chloramine. 5 mL treats 38 L, repeated every 2 days.\"",
+   "proposed": "\"A liquid sold to make ammonia less toxic and to remove chlorine and chloramine. 5 mL treats 38 L, repeated every 2 days until ammonia is no longer detected.\"",
+   "reason": "API specifies a stopping condition for repeated treatment. The current wording could be read as an indefinite schedule.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-ammo-lock-freshwater-and-saltwater-aquarium-ammonia-detoxifier",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "imagitarium-water-conditioner",
+   "path": "watchOut",
+   "current": "\"Imagitarium also sells betta, shrimp and concentrated versions with other doses, so read the label on your bottle. It makes no clear claim to bind ammonia.\"",
+   "proposed": "\"Imagitarium also sells a concentrated version with different directions, so read the label on your bottle. It makes no clear claim to bind ammonia.\"",
+   "reason": "Petco lists the same 5 mL per 38 L rate for its regular, Betta and Planted & Shrimp conditioners. The concentrated version has a different strength.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-planted-and-shrimp-aquarium-water-conditioner",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fritz-complete-water-conditioner",
+   "note": "The older Fritz product sheet lists 4,500 US gallons, but current US retailers consistently list 4,800 gallons. The existing 18,170 L capacity is plausible."
+  },
+  {
+   "id": "tetra-aquasafe-plus",
+   "note": "Tetra's indexed US product information supports the 5 mL per 38 L rate, but its page could not be opened directly. US label reproductions corroborate it."
+  }
+ ]
+}

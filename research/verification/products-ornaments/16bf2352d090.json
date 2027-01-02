@@ -1,0 +1,162 @@
+{
+ "file": "products-ornaments",
+ "ids": [
+  "universal-rocks-canyon-background",
+  "imagitarium-seiryu-rock-kit",
+  "uns-blue-seiryu-stone",
+  "imagitarium-dragon-rock-kit",
+  "zoo-med-mopani-wood",
+  "galapagos-sinkable-driftwood",
+  "uns-malaysian-driftwood",
+  "uns-spider-wood",
+  "liquid-gardens-cholla-wood"
+ ],
+ "hashes": {
+  "universal-rocks-canyon-background": "49b989d15881",
+  "imagitarium-seiryu-rock-kit": "9e66dc84ed76",
+  "uns-blue-seiryu-stone": "e9dc2461b3d5",
+  "imagitarium-dragon-rock-kit": "a4bf22f8b75a",
+  "zoo-med-mopani-wood": "97554f0b6fd9",
+  "galapagos-sinkable-driftwood": "f4d935818cf3",
+  "uns-malaysian-driftwood": "60338aadabb9",
+  "uns-spider-wood": "7c8495f095b2",
+  "liquid-gardens-cholla-wood": "bc72750057e1"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "universal-rocks-canyon-background",
+  "imagitarium-seiryu-rock-kit",
+  "uns-blue-seiryu-stone",
+  "imagitarium-dragon-rock-kit",
+  "zoo-med-mopani-wood",
+  "galapagos-sinkable-driftwood",
+  "uns-malaysian-driftwood",
+  "uns-spider-wood",
+  "liquid-gardens-cholla-wood"
+ ],
+ "corrections": [
+  {
+   "id": "universal-rocks-canyon-background",
+   "path": "watchOut",
+   "current": "\"It costs more than many tanks. It arrives about 1 cm short on purpose, so measure the inside of your tank. Seal every edge with aquarium silicone, or fish get trapped behind it.\"",
+   "proposed": "\"It costs more than many tanks. It arrives about 1 cm short on purpose, so measure the inside of your tank. Seal gaps that could trap fish with aquarium silicone and let it cure fully before filling the tank.\"",
+   "reason": "Universal Rocks explicitly requires silicone to cure before adding water or fish. It also permits installation with clips, so sealing every edge is not mandatory.",
+   "sourceUrl": "https://universalrocks.com/fish/backgrounds/3d",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-seiryu-rock-kit",
+   "path": "watchOut",
+   "current": "\"This stone slowly raises hardness and pH, so it is wrong for caridina shrimp and soft water fish. You cannot choose the shapes, and the price varies between pages.\"",
+   "proposed": "\"This stone can raise hardness and pH within a week. Avoid it for soft water shrimp and fish. You cannot choose the shapes, and the price varies between pages.\"",
+   "reason": "Seiryu can substantially raise hardness within a week. The blanket warning about Caridina is also inaccurate because some species, including Amano shrimp, tolerate hard water.",
+   "sourceUrl": "https://www.2hraquarist.com/en-au/blogs/ph-kh-gh-tds/hardwater-softwater-decoded",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "uns-blue-seiryu-stone",
+   "path": "pack",
+   "current": "\"4.5 kg (10 lb) bag\"",
+   "proposed": "\"4.5 kg (10 lb) box\"",
+   "reason": "Bulk Reef Supply identifies the contents of this specific product as a box of Blue Seiryu Stone.",
+   "sourceUrl": "https://www.bulkreefsupply.com/blue-seiryu-stone-ultum-nature-systems.html",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "uns-blue-seiryu-stone",
+   "path": "summary",
+   "current": "\"A mixed bag of blue-grey seiryu stone from a maker of planted tanks.\"",
+   "proposed": "\"A mixed box of blue-grey seiryu stone from a maker of planted tanks.\"",
+   "reason": "The product listing specifies a box containing stones of varied shapes and sizes.",
+   "sourceUrl": "https://www.bulkreefsupply.com/blue-seiryu-stone-ultum-nature-systems.html",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "uns-blue-seiryu-stone",
+   "path": "watchOut",
+   "current": "\"It raises hardness and pH over time, so test the water monthly. Some edges are sharp enough to cut soft-bellied bottom fish.\"",
+   "proposed": "\"It can raise hardness and pH within a week. Test weekly at first and avoid it for soft water species. Some edges are sharp enough to cut soft-bellied bottom fish.\"",
+   "reason": "Seiryu can raise both GH and KH by 10 degrees within a week in very soft water. Monthly testing can miss a substantial initial change affecting sensitive livestock.",
+   "sourceUrl": "https://www.2hraquarist.com/en-au/blogs/ph-kh-gh-tds/hardwater-softwater-decoded",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "imagitarium-dragon-rock-kit",
+   "path": "priceUsd",
+   "current": "[39.99,39.99]",
+   "proposed": "[39.99,44.99]",
+   "reason": "Petco currently lists the 9 lb kit at $44.99 on both its product and category pages.",
+   "sourceUrl": "https://www.petco.com/product/imagitarium-aquatic-dragon-rock-kit",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "zoo-med-mopani-wood",
+   "path": "watchOut",
+   "current": "\"It colours the water like tea for weeks. Soak it in several changes of hot water first, and expect harmless white fluff in the first month. You cannot pick the shape when you order online.\"",
+   "proposed": "\"It colours the water like tea and can lower pH, especially in water with low KH. Soak it in several changes of hot water first. Expect harmless white fluff early on. Online shapes vary.\"",
+   "reason": "Zoo Med specifically warns that released tannins can lower pH. Poorly buffered water is especially susceptible.",
+   "sourceUrl": "https://zoomed.com/mopani-wood-aquarium/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "galapagos-sinkable-driftwood",
+   "path": "watchOut",
+   "current": "\"The maker does not name the tree. Shapes vary a lot, and one buyer got a flat slab unlike the picture, so choose it in a shop if you can.\"",
+   "proposed": "\"This Malaysian driftwood can stain water brown and lower pH in water with low KH. Soak it separately before use. Shapes vary a lot, so choose it in a shop if you can.\"",
+   "reason": "Galápagos identifies the material as Malaysian driftwood and recommends presoaking to remove excess tannins. Its catalogue also states that the wood lowers pH.",
+   "sourceUrl": "https://www.galapagospet.com/product/sinkable-driftwood/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "uns-malaysian-driftwood",
+   "path": "watchOut",
+   "current": "\"It gives off a lot of brown tint, which carbon in the filter takes out. Each piece differs from the photo.\"",
+   "proposed": "\"Its tannins stain the water brown and can lower pH in water with low KH. Filter carbon removes the tint. Each piece differs from the photo.\"",
+   "reason": "Malaysian driftwood releases tannins that can substantially lower pH in poorly buffered water. The existing warning only mentions discoloration.",
+   "sourceUrl": "https://www.tfhmagazine.com/articles/saltwater/sticks-and-stones-a-guide-to-aquarium-hardscape-materials",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "liquid-gardens-cholla-wood",
+   "path": "watchOut",
+   "current": "\"It floats until soaked, tints the water slightly and goes soft within about a year. Take it out when it turns to mush. Chain shops often charge more for one short piece.\"",
+   "proposed": "\"Bettas and other fish can get trapped in the holes and die. Avoid pieces they can squeeze into. It floats until soaked, tints the water slightly and softens over time. Remove it when mushy.\"",
+   "reason": "The Central New York Aquarium Society documented a fatal betta entrapment in cholla wood. A separate breeder documented another injury. The hollow wood poses a real risk to fish that can enter but cannot escape.",
+   "sourceUrl": "https://cnyas.net/reflector/2025-05%20Reflector%20May%202025.pdf#page=16",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "universal-rocks-canyon-background",
+   "note": "Universal Rocks identifies its flexible aquarium material as polyurea and its polyurethane foam option as intended for dry tanks. The Canyon page does not specify its exact construction, and a matching polyurea materialId was not supplied."
+  },
+  {
+   "id": "uns-blue-seiryu-stone",
+   "note": "BRS confirms the brand, weight, price and availability. I could not locate a public UNS specification for this exact pack."
+  },
+  {
+   "id": "uns-malaysian-driftwood",
+   "note": "BRS confirms all three sizes and prices. I could not locate a public UNS specification for these exact sizes."
+  },
+  {
+   "id": "uns-spider-wood",
+   "note": "BRS confirms all four sizes and prices. I could not verify the exact botanical species or find a public UNS specification."
+  },
+  {
+   "id": "liquid-gardens-cholla-wood",
+   "note": "BRS confirms all three lengths and regular prices. Liquid Gardens' public website provides no individual product specifications or opening measurements."
+  }
+ ]
+}

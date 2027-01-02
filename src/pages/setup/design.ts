@@ -6,6 +6,7 @@ import { defaultDesign } from "../../domain/defaults";
 import { layoutScene, plantAsset, zoneOf } from "../../domain/layout";
 import type { Stone, Wood } from "../../domain/layout";
 import { copesWith } from "../../domain/limits";
+import { growsUnderWater } from "../../domain/planting";
 import { DEFAULT_ANSWERS } from "../../domain/recommend";
 import { tankFit } from "../../domain/stocking";
 import { DIRT_ID, WALSTAD_BED } from "../../domain/substrate";
@@ -137,6 +138,7 @@ export function samplePlants(
   kb: Kb,
 ): { plant: Plant; count: number }[] {
   const usable = kb.plants
+    .filter(growsUnderWater)
     .filter(
       (p) =>
         LIGHT_RANK[p.light] <= LIGHT_RANK[light] &&

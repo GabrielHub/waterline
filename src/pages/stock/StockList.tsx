@@ -4,7 +4,7 @@ import { useEffect, useId, useRef } from "react";
 import { stockCopy } from "../../copy/stock";
 import type { Kb } from "../../data";
 import type { Species } from "../../data/schema";
-import { pairsThatFit } from "../../domain/compatibility";
+import { keepsHarem, pairsThatFit } from "../../domain/compatibility";
 import { countName, lowerName, pluralName, sentence } from "../../domain/names";
 import type { SpeciesShare, StockingResult } from "../../domain/stocking";
 import { useApp } from "../../domain/store";
@@ -35,14 +35,16 @@ function roomText(
   species: Species,
   alone: boolean,
   pairs: number | null,
+  stopped: boolean,
 ): string {
   if (!share.fits) return copy.tooSmall;
   if (share.count < species.minGroup) return copy.belowGroup(species.minGroup);
-  if (alone) return copy.alone;
+  if (alone) return keepsHarem(species) ? copy.aloneMale : copy.alone;
   if (pairs === 1) return copy.pair;
   const ground = pairs === null ? Infinity : Math.max(0, pairs * 2 - share.count);
   const room = Math.min(share.headroom, ground);
-  return room ? copy.more(room) : copy.noMore;
+  if (!room) return copy.noMore;
+  return stopped ? copy.fixFirst : copy.more(room);
 }
 
 function removeSpecies(row: Livestock, name: string): void {
@@ -132,7 +134,9 @@ function StockRow({
             // Two lines, so that the row keeps its height while the counts change.
             <>
               <p>{copy.share(share.percent < 1 ? "<1%" : percentText(share.percent))}</p>
-              <p className="first-letter:uppercase">{roomText(share, species, alone, pairs)}</p>
+              <p className="first-letter:uppercase">
+                {roomText(share, species, alone, pairs, issue?.severity === "stop")}
+              </p>
             </>
           )
         }

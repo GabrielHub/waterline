@@ -5,20 +5,31 @@
  */
 import { BUDGET_COPY } from "../copy/budget";
 import { SCHEDULE_COPY } from "../copy/schedule";
+import { SHOPPING_COPY } from "../copy/shopping";
 import type { Kb } from "../data/kb";
-import type { Equipment, Material } from "../data/schema";
-import { bedEstimate, heaterSize } from "./calculators";
-import { dailyFood, plannedWaterChange, substrateOf } from "./chemistry";
+import type { Equipment, Material, Species } from "../data/schema";
+import { bagsFor, bedEstimate, heaterSize, inWholeBags, TURNOVER, usualBag } from "./calculators";
+import { dailyFood, plannedWaterChange, startMethod, substrateOf } from "./chemistry";
 import { checkTank } from "./compatibility";
+import { checkFlow } from "./flow";
 import { bedLitres, filledWeightKg, grossLitres, surfaceAreaCm2, waterLitres } from "./geometry";
-import { countName, listNames, pluralName } from "./names";
+import { countName, listNames, pluralName, sentence, titleName } from "./names";
+import { materialOfPiece, pieceKg, pieceOf, piecePrice } from "./pieces";
 import { levelOfPlants } from "./planting";
-import { stockingOrder } from "./schedule";
+import { needsRootTabs, stockingOrder } from "./schedule";
 import { stocking } from "./stocking";
 import { CAP_ID, DIRT_ID } from "./substrate";
-import type { EquipmentSpec, Planting, Preferences, SceneSpec, TankDesign } from "./types";
-import { tankSizeName } from "./tankSize";
-import { fmtMoney, fmtVolume, fmtWater, fmtWeight, METRIC } from "./units";
+import type {
+  EquipmentSpec,
+  PlacedItem,
+  Planting,
+  Preferences,
+  SceneSpec,
+  TankDesign,
+  TankSpec,
+} from "./types";
+import { SHOP_TANKS, tankInSentence, tankSizeName } from "./tankSize";
+import { CM_PER_IN, fmtMoney, fmtVolume, fmtWater, fmtWeight, METRIC } from "./units";
 
 export type BudgetGroup =
   | "tank"
@@ -29,6 +40,21 @@ export type BudgetGroup =
   | "care"
   | "running";
 
+/** One of the things that a line is made of, as it is bought. */
+export interface BudgetPart {
+  /** The id of its line, a slash and its own key: "plants/java-fern". Owned parts are saved under it. */
+  id: string;
+  /** What to ask for in a shop. */
+  label: string;
+  /** USD. */
+  low: number;
+  high: number;
+  basis: "listed" | "estimate";
+  ref?: { kind: "equipment" | "materials" | "plants" | "species"; id: string };
+  owned: boolean;
+}
+
+/** With parts of which some are owned, the label and the price are those of what is still to buy. */
 export interface BudgetLine {
   id: string;
   group: BudgetGroup;
@@ -42,6 +68,8 @@ export interface BudgetLine {
   ref?: { kind: "equipment" | "materials" | "species"; id: string };
   /** Already owned, so left out of the totals. */
   owned: boolean;
+  /** Where it is more than one purchase. Together they cost what the line costs when nothing is owned. */
+  parts?: readonly BudgetPart[];
 }
 
 export interface BudgetTotal {
@@ -79,8 +107,6 @@ export interface BudgetResult {
   monthly: BudgetLine[];
   setup: BudgetTotal;
   running: BudgetTotal;
-  /** Setup cost without animals, which are bought over the weeks that follow. */
-  beforeAnimals: { low: number; high: number };
   stages: PurchaseStage[];
   kwhPerMonth: number;
   /** The largest lines, when the design is over the setup limit. */
@@ -95,8 +121,10 @@ export interface BudgetOptions {
   pricePerKwh?: number;
   /** The coldest the room gets. */
   roomTempC?: number;
-  /** Ids of lines the user already has, for example "tank" and "stand". */
+  /** Ids of lines the user already has, for example "tank" and "stand", and of parts: "tools/net". */
   owned?: readonly string[];
+  /** Offers a starter kit among the swaps as well. It changes the size of the tank, so only the reader can choose it. */
+  kits?: boolean;
   prefs?: Preferences;
 }
 
@@ -190,11 +218,176 @@ export function heaterAverageWatts(
   return Math.max(0, loss * (water.tempC - roomTempC) - otherWatts * 0.6);
 }
 
+/** The heaters that the plan and the heater tool ask for. A room that keeps the tank warm by itself still gets one. */
+export const heatersFor = (
+  { tank, water, costs: home }: TankDesign,
+  roomTempC = home?.roomTempC ?? COLD_ROOM_C,
+): { count: number; eachW: number } =>
+  heaterSize({ ...tank, targetC: water.tempC, roomC: roomTempC }) ?? {
+    count: 1,
+    eachW: SMALLEST_HEATER_W,
+  };
+
+/* ---------------------------------------------------------------- starter kits */
+
+/** A record of kits of one size. One that covers several sizes at once cannot say what either of them costs. */
+const isOneSize = ({ forTankL: [low, high] }: Equipment): boolean => high <= low * 1.35;
+/** Kits differ by a few millimetres from maker to maker. */
+const KIT_SLACK = 0.05;
+
+export interface KitSize {
+  kit: Equipment;
+  tank: Pick<TankSpec, "lengthCm" | "widthCm" | "heightCm">;
+}
+
+/** Every kit with the tank that shops sell it with. */
+export function kitSizes(kb: Kb): KitSize[] {
+  return kb.equipment.flatMap((kit) => {
+    if (kit.category !== "tank" || !/^tank-kit/.test(kit.id) || !isOneSize(kit)) return [];
+    const [low, high] = kit.forTankL;
+    const [tank] = SHOP_TANKS.map(({ inches: [length, width, height] }) => ({
+      lengthCm: length * CM_PER_IN,
+      widthCm: width * CM_PER_IN,
+      heightCm: height * CM_PER_IN,
+    }))
+      .filter((t) => litresOf(t) >= low && litresOf(t) <= high)
+      .sort(
+        (a, b) =>
+          Math.abs(litresOf(a) - mid([low, high])) - Math.abs(litresOf(b) - mid([low, high])),
+      );
+    return tank ? [{ kit, tank }] : [];
+  });
+}
+export const litresOf = (t: KitSize["tank"]): number =>
+  (t.lengthCm * t.widthCm * t.heightCm) / 1000;
+
+/** Filters that come in kits. */
+const isKitFilter = (type: EquipmentSpec["filterType"]): boolean =>
+  type === "hob" || type === "internal";
+
+/**
+ * The kit that a design is bought as, and which lines it takes the place of. Null when the tank is no longer one that the
+ * kit comes with. What has been changed since is bought beside it.
+ */
+function kitOf(
+  design: TankDesign,
+  kb: Kb,
+  roomTempC?: number,
+): { kit: Equipment; holds: ReadonlySet<string> } | null {
+  const { tank, equipment, costs: home } = design;
+  const kit = home?.kit === undefined ? undefined : kb.equipmentById.get(home.kit);
+  if (!kit || tank.glass === "acrylic" || tank.frame === "rimless") return null;
+  const litres = grossLitres(tank);
+  const [low, high] = kit.forTankL;
+  if (litres < low * (1 - KIT_SLACK) || litres > high * (1 + KIT_SLACK)) return null;
+  const holds = new Set(["tank", "lid"]);
+  if (isKitFilter(equipment.filterType)) holds.add("filter");
+  if (equipment.lightLevel === "low") holds.add("light");
+  // Small kits come without a heater. The power of the whole kit tells, and whether it would be strong enough.
+  const { count, eachW } = heatersFor(design, roomTempC);
+  if (count * eachW <= (kit.watts?.[1] ?? 0)) holds.add("heater");
+  return { kit, holds };
+}
+
+/** The same plan in the tank of a kit. Everything in it keeps its place, and the bed its depth as far as that fits. */
+function inKit(design: TankDesign, { kit, tank: dims }: KitSize, kb: Kb, owned: readonly string[]) {
+  const { tank, scene, equipment, costs: home } = design;
+  // The air of a sponge filter goes with it, unless the animals or warm water need more than a pump stirs in.
+  const gasping = design.livestock.some(
+    (l) => l.count > 0 && kb.speciesById.get(l.speciesId)?.flags.includes("high-oxygen"),
+  );
+  const airStone =
+    equipment.airStone &&
+    (equipment.filterType !== "sponge" || design.water.tempC >= 27 || gasping);
+  const [kx, kz] = [dims.lengthCm / tank.lengthCm, dims.widthCm / tank.widthCm];
+  const deepest = dims.heightCm / 3;
+  return {
+    tank: {
+      ...tank,
+      ...dims,
+      shape: "rectangle",
+      glass: "standard",
+      frame: "black",
+      lid: true,
+      waterGapCm: Math.min(tank.waterGapCm, dims.heightCm / 4),
+    },
+    scene: {
+      ...scene,
+      substrate: {
+        ...scene.substrate,
+        frontCm: Math.min(scene.substrate.frontCm, deepest),
+        backCm: Math.min(scene.substrate.backCm, deepest),
+      },
+      items: scene.items.map((item) => ({ ...item, x: item.x * kx, z: item.z * kz })),
+    },
+    equipment: {
+      ...equipment,
+      filterType: isKitFilter(equipment.filterType) ? equipment.filterType : "hob",
+      filterId: null,
+      filterStrength: "standard",
+      turnover: TURNOVER.community[0],
+      airStone,
+      lightLevel: "low",
+    },
+    costs: {
+      roomTempC: COLD_ROOM_C,
+      pricePerKwh: DEFAULT_PRICE_PER_KWH,
+      ...home,
+      owned: [...owned],
+      kit: kit.id,
+    },
+  } satisfies Partial<TankDesign>;
+}
+
+/** A tank much smaller or larger than the one that was planned is another plan. */
+export const KIT_REACH = Math.log(1.5);
+
+/**
+ * The kit closest in size in which the same animals and plants do as well, and the change to the design that it takes.
+ * Null for plants that need more than its light, and for a tank that is there already. `only` asks about one kit.
+ */
+export function kitFor(
+  design: TankDesign,
+  kb: Kb,
+  owned: readonly string[] = design.costs?.owned ?? [],
+  only?: string,
+): (KitSize & { patch: Partial<TankDesign> & Pick<TankDesign, "tank"> }) | null {
+  const { equipment, plants, plantLevel, costs: home } = design;
+  const known = plants.length > 0 || plantLevel === "none";
+  const dim = plants.every(({ plantId }) => kb.plantsById.get(plantId)?.light === "low");
+  // Nobody swaps a tank that holds water for a box from the shop.
+  const there = design.status !== "planning" || home?.kit || owned.includes("tank");
+  if (there || !known || !dim || equipment.co2 === "injected") return null;
+  const away = ({ tank }: KitSize): number =>
+    Math.abs(Math.log(litresOf(tank) / grossLitres(design.tank)));
+  return (
+    kitSizes(kb)
+      .filter((k) => away(k) <= KIT_REACH && (only === undefined || k.kit.id === only))
+      .sort((a, b) => away(a) - away(b))
+      .map((k) => ({ ...k, patch: inKit(design, k, kb, owned) }))
+      .find(
+        ({ patch }) =>
+          animalsCope(design, patch, kb) && checkFlow({ ...design, ...patch }, kb).fit !== "weak",
+      ) ?? null
+  );
+}
+
 const LAMP_ROWS: Record<TankDesign["equipment"]["lightLevel"], RegExp> = {
   low: /^light-led/,
   medium: /^light-planted-mid/,
   high: /^light-planted-high/,
 };
+
+/** The records of the light to buy. Without plants, anything but a strong one is there to see by. */
+export const lampRows = ({
+  equipment: { lightLevel },
+  plantLevel,
+}: Pick<TankDesign, "equipment" | "plantLevel">): RegExp =>
+  lightLevel === "high"
+    ? /planted-high/
+    : lightLevel === "medium" && plantLevel !== "none"
+      ? /planted-mid|nano-planted/
+      : /budget/;
 
 /** Power of the filter, the lamp and the smaller gear, W. Usual figures stand in until the library is loaded. */
 export function gearWatts(
@@ -223,30 +416,190 @@ export function heaterYearWatts(design: TankDesign, kb: Kb | null): number {
   );
 }
 
-/** Rock and wood in the scene: how many pieces, and the price of the material each asset is named after. */
-function hardscape(design: TankDesign, kb: Kb): { pieces: number; usd: Range; known: boolean } {
-  const LITRES_EACH = 0.6;
-  const stock = kb.materials.filter((m) => m.type === "rock" || m.type === "wood");
-  const named = (asset: string): Material | undefined => {
-    const key = asset.replace(/-[a-z]$/, "");
-    return (
-      stock.find((m) => m.id === key) ?? stock.find((m) => m.id.startsWith(`${key.split("-")[0]}-`))
-    );
-  };
-  let pieces = 0;
-  let low = 0;
-  let high = 0;
-  let known = true;
+type PartDraft = Omit<BudgetPart, "id" | "owned"> & {
+  /** What tells it from the other parts of its line. */
+  key: string;
+  /** How many pieces, pots or packs. */
+  count?: number;
+};
+
+/** What stands in for a stone of which the library knows no price, USD per kg, and for such an ornament, USD each. */
+const UNKNOWN_STONE: Range = [4, 10];
+const UNKNOWN_ORNAMENT: Range = [8, 25];
+
+/** Rock, wood and leaves in the scene, by what they are made of: a shop weighs the one and counts the other. */
+function hardscape(
+  design: TankDesign,
+  kb: Kb,
+  prefs: Preferences,
+): (PartDraft & { loose: boolean })[] {
+  const found = new Map<string, { item: PlacedItem; count: number; kg: number; usd: Range }>();
   for (const item of design.scene.items) {
     if (item.kind !== "hardscape") continue;
-    const m = named(item.asset);
-    if (!m) known = false;
-    const weight = LITRES_EACH * item.scale ** 3 * (m?.densityKgPerL ?? 2);
-    pieces += 1;
-    low += weight * (m?.priceUsdPerKg[0] ?? 4);
-    high += weight * (m?.priceUsdPerKg[1] ?? 10);
+    const key = pieceOf(item.asset)?.materialId ?? item.asset.replace(/-[a-z]$/, "");
+    const known = found.get(key) ?? { item, count: 0, kg: 0, usd: [0, 0] };
+    const kg = pieceKg(item);
+    const [low, high] = piecePrice(item, kb) ?? times(UNKNOWN_STONE, kg);
+    found.set(key, {
+      item,
+      count: known.count + 1,
+      kg: known.kg + kg,
+      usd: [known.usd[0] + low, known.usd[1] + high],
+    });
   }
-  return { pieces, usd: [low, high], known };
+  return [...found].map(
+    ([
+      key,
+      {
+        item,
+        count,
+        kg,
+        usd: [low, high],
+      },
+    ]) => {
+      const material = materialOfPiece(item.asset, kb);
+      const name = titleName(material?.name ?? key.replaceAll("-", " "));
+      const loose = material?.type === "botanical";
+      const say = SHOPPING_COPY.scape;
+      return {
+        key,
+        label: loose
+          ? say.packs(name, count)
+          : pieceOf(item.asset)?.priceUsd
+            ? say.pieces(name, count)
+            : say.weight(name, fmtWeight(kg, prefs), count),
+        count,
+        loose,
+        low,
+        high,
+        // Single pieces have a usual price. Only what is sold by weight has one in the library.
+        basis: material && !pieceOf(item.asset)?.priceUsd ? "listed" : "estimate",
+        ...(material ? { ref: { kind: "materials", id: material.id } as const } : {}),
+      };
+    },
+  );
+}
+
+/** Ornaments and hides in the scene, each kind once. */
+function ornaments(design: TankDesign, kb: Kb): PartDraft[] {
+  const found = new Map<string, PartDraft & { count: number }>();
+  for (const item of design.scene.items) {
+    if (item.kind !== "decor") continue;
+    const [low, high] = piecePrice(item, kb) ?? UNKNOWN_ORNAMENT;
+    const known = found.get(item.asset);
+    const count = (known?.count ?? 0) + 1;
+    const material = materialOfPiece(item.asset, kb);
+    found.set(item.asset, {
+      key: item.asset,
+      label: SHOPPING_COPY.ornament(item.asset, count),
+      count,
+      low: (known?.low ?? 0) + low,
+      high: (known?.high ?? 0) + high,
+      basis: "estimate",
+      ...(material ? { ref: { kind: "materials", id: material.id } } : {}),
+    });
+  }
+  return [...found.values()];
+}
+
+const countOf = (parts: readonly PartDraft[]): number =>
+  parts.reduce((sum, { count = 1 }) => sum + count, 0);
+
+/** What a shop packs the bed in: "Aquarium quartz sand, 2 bags of 20 lb". */
+export function bagLabel(
+  name: string,
+  material: Material | undefined,
+  { litres, kg }: { litres: number; kg: number },
+  prefs: Preferences,
+): string {
+  const { bagSize, bagUnit } = usualBag(material, prefs);
+  const byVolume = bagUnit === "l";
+  return SHOPPING_COPY.bags(
+    name,
+    bagsFor(byVolume ? litres : kg, bagSize),
+    // Soil is sold by the litre everywhere, so that is the figure on the bag.
+    byVolume ? fmtVolume(bagSize, METRIC) : fmtWeight(bagSize, prefs),
+  );
+}
+
+/** Words of a food in an animal's record, by the record of the pack that holds it. */
+const FOOD_ROWS: readonly (readonly [id: string, words: RegExp])[] = [
+  ["food-shrimp", /shrimp (pellet|food)/i],
+  ["food-algae-wafers", /algae wafer|spirulina (wafer|tablet)|^wafers$/i],
+  ["food-sinking-wafers", /sinking (carnivore )?(pellet|wafer|tablet)/i],
+  [
+    "food-goldfish-cichlid-pellets",
+    /(cichlid|goldfish|mbuna|koi|large|floating|carnivore) pellet/i,
+  ],
+  [
+    "food-micro-pellets",
+    /micro ?(pellet|granule)|(small|fine).*(pellet|granule)|^(pellets|granules)$/i,
+  ],
+  ["food-flakes", /flake/i],
+];
+/** For animals that take nothing dry, such as most puffers. */
+const FROZEN_ROW = ["food-frozen", /frozen|bloodworm|daphnia|brine shrimp|mysis|krill/i] as const;
+
+/** Packs that suit an animal, by the foods in its record. */
+function packsFor({ group, foods }: Species): string[] {
+  if (group === "betta") return ["food-betta-pellets"];
+  const holding = ([, words]: readonly [string, RegExp]): boolean =>
+    foods.some((food) => words.test(food));
+  const dry = FOOD_ROWS.filter(holding).map(([id]) => id);
+  return dry.length ? dry : holding(FROZEN_ROW) ? [FROZEN_ROW[0]] : [];
+}
+
+/** As few packs as feed everyone, each with the animals it is for. */
+export function firstFoods(
+  design: TankDesign,
+  kb: Kb,
+): { food: Equipment; speciesIds: readonly string[] }[] {
+  let hungry = design.livestock.flatMap(({ speciesId, count }) => {
+    const species = kb.speciesById.get(speciesId);
+    const packs = species && count > 0 ? packsFor(species) : [];
+    return packs.some((id) => kb.equipmentById.has(id)) ? [{ speciesId, packs }] : [];
+  });
+  const out: { food: Equipment; speciesIds: string[] }[] = [];
+  while (hungry.length) {
+    const eaters = (id: string): number => hungry.filter((h) => h.packs.includes(id)).length;
+    const [food] = [...new Set(hungry.flatMap((h) => h.packs))]
+      .flatMap((id) => kb.equipmentById.get(id) ?? [])
+      .sort((a, b) => eaters(b.id) - eaters(a.id) || mid(a.priceUsd) - mid(b.priceUsd));
+    const fed = hungry.filter((h) => h.packs.includes(food.id));
+    out.push({ food, speciesIds: fed.map((h) => h.speciesId) });
+    hungry = hungry.filter((h) => !fed.includes(h));
+  }
+  return out;
+}
+
+const lowerStart = (text: string): string => text.charAt(0).toLowerCase() + text.slice(1);
+
+/** A bottle of ammonium chloride or plain ammonia, USD. No record has its price, so it is an estimate. */
+const AMMONIA_USD: Range = [7, 15];
+
+/** What cleaning and moving fish take. The library has no record of a bucket or an algae pad. */
+function toolsFor(kb: Kb, litres: number): PartDraft[] {
+  const say = SHOPPING_COPY.tools;
+  const listed = (key: string, label: string, row: Equipment | undefined, usual: Range) => ({
+    key,
+    label,
+    low: row?.priceUsd[0] ?? usual[0],
+    high: row?.priceUsd[1] ?? usual[1],
+    basis: row ? ("listed" as const) : ("estimate" as const),
+    ...(row ? { ref: { kind: "equipment" as const, id: row.id } } : {}),
+  });
+  return [
+    listed("vacuum", say.vacuum, equipmentFor(kb, "tool", litres, /^gravel-vacuum/), [12, 25]),
+    listed("net", say.net, equipmentFor(kb, "tool", litres, /^fish-net/), [4, 8]),
+    listed(
+      "thermometer",
+      say.thermometer,
+      equipmentFor(kb, "test", litres, /thermometer/),
+      [4, 12],
+    ),
+    listed("bucket", say.bucket, undefined, [4, 10]),
+    listed("pad", say.pad, undefined, [3, 10]),
+  ];
 }
 
 const PLAIN_STAND: SceneSpec["stand"] = {
@@ -289,7 +642,7 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     owned = home?.owned ?? [],
     prefs = METRIC,
   } = options;
-  const { tank, water, equipment } = design;
+  const { tank, equipment } = design;
   const litres = grossLitres(tank);
   const say = BUDGET_COPY;
   const oneOff: BudgetLine[] = [];
@@ -316,6 +669,39 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
       ...(ref ? { ref } : {}),
     });
   };
+  /** A line of several purchases. It names and prices what is not owned yet, or all of it once everything is. */
+  const addParts = <T extends PartDraft>(
+    id: string,
+    group: BudgetGroup,
+    drafts: readonly T[],
+    name: (left: readonly T[]) => string,
+    extra: Pick<BudgetLine, "detail"> = {},
+  ): void => {
+    if (!drafts.length) return;
+    const has = (key: string): boolean => owned.includes(id) || owned.includes(`${id}/${key}`);
+    const left = drafts.filter(({ key }) => !has(key));
+    const counted = left.length ? left : drafts;
+    const total = (end: "low" | "high"): number => counted.reduce((sum, d) => sum + d[end], 0);
+    oneOff.push({
+      id,
+      group,
+      label: name(counted),
+      low: total("low"),
+      high: total("high"),
+      basis: counted.every((d) => d.basis === "listed") ? "listed" : "estimate",
+      owned: !left.length,
+      parts: drafts.map(({ key, label, low, high, basis, ref }) => ({
+        id: `${id}/${key}`,
+        label,
+        low,
+        high,
+        basis,
+        owned: has(key),
+        ...(ref ? { ref } : {}),
+      })),
+      ...extra,
+    });
+  };
   /** Adds the matching record, or a typical price, and returns what is needed for running costs. */
   const gear = (
     id: string,
@@ -329,6 +715,7 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     part = (range: Range): Range => range,
   ): Equipment | undefined => {
     const row = equipmentFor(kb, category, litres, match);
+    if (bought?.holds.has(id)) return row;
     add(id, group, label, part(row?.priceUsd ?? fallback), {
       detail: detail ?? (row ? row.name : say.details.estimate),
       ...(row ? { ref: { kind: "equipment", id: row.id } } : {}),
@@ -337,6 +724,15 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     return row;
   };
 
+  const bought = kitOf(design, kb, roomTempC);
+  if (bought) {
+    const { kit, holds } = bought;
+    add("kit", "tank", say.lines.kit(tankSizeName(tank, prefs)), kit.priceUsd, {
+      detail: say.details.kit(equipment.heater && !holds.has("heater")),
+      ref: { kind: "equipment", id: kit.id },
+    });
+    yearly.push(kit.replacementUsdPerYear);
+  }
   const tankRows =
     tank.glass === "acrylic" ? /acrylic/ : tank.frame === "rimless" ? /rimless/ : /glass/;
   const perLitre: Range =
@@ -390,13 +786,8 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     if (equipment.filterType !== "sponge" && equipment.filterType !== "matten")
       pumpWatts += mid(row?.watts ?? [3, 4]);
   }
-  if (equipment.heater) {
-    // The size that the plan and the heater tool ask for. A room that keeps the tank warm by itself still gets one.
-    const { count, eachW } = heaterSize({
-      ...tank,
-      targetC: water.tempC,
-      roomC: roomTempC ?? COLD_ROOM_C,
-    }) ?? { count: 1, eachW: SMALLEST_HEATER_W };
+  if (equipment.heater && !bought?.holds.has("heater")) {
+    const { count, eachW } = heatersFor(design, roomTempC);
     const row = heaterRow(kb, eachW);
     const each = row?.priceUsd ?? ([14 + eachW * 0.12, 30 + eachW * 0.25] as const);
     add("heater", "equipment", say.lines.heater(count, eachW), times(each, count), {
@@ -406,11 +797,7 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
 
   const strong = equipment.lightLevel === "high";
   const planted = design.plantLevel !== "none";
-  const lightRows = strong
-    ? /planted-high/
-    : equipment.lightLevel === "medium" && planted
-      ? /planted-mid|nano-planted/
-      : /budget/;
+  const lightRows = lampRows(design);
   const lightPrice: Range = strong
     ? [80 + litres, 130 + litres * 1.6]
     : lightRows.test("budget")
@@ -420,62 +807,170 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
   const lampWatts = mid(lamp?.watts ?? times(strong ? [0.4, 0.6] : [0.12, 0.25], litres));
 
   if (equipment.co2 === "injected") {
-    const row = gear("co2", "equipment", say.lines.co2, "co2", /regulator|paintball/, [160, 280]);
+    const row = equipmentFor(kb, "co2", litres, /regulator|paintball/);
+    const checker = equipmentFor(kb, "co2", litres, /drop-checker/);
+    const draft = (key: string, label: string, r: Equipment | undefined, usual: Range) => {
+      if (r) yearly.push(r.replacementUsdPerYear);
+      const [low, high] = r?.priceUsd ?? usual;
+      const part: PartDraft = { key, label, low, high, basis: r ? "listed" : "estimate" };
+      return r ? { ...part, ref: { kind: "equipment" as const, id: r.id } } : part;
+    };
+    addParts(
+      "co2",
+      "equipment",
+      [
+        draft("system", say.lines.co2, row, [160, 280]),
+        draft("drop-checker", say.lines.dropChecker, checker, [8, 20]),
+      ],
+      ([first]) => first.label,
+    );
     pumpWatts += (mid(row?.watts ?? [2, 5]) * equipment.lightHours) / 24;
   } else if (equipment.co2 === "liquid")
     gear("co2", "equipment", say.lines.liquidCarbon, "fertiliser", /liquid-carbon/, [10, 20]);
 
   const bedL = bedLitres(design);
   if (bedL > 0) {
-    const { baseKg, capKg, kg, price } = bedEstimate(
+    const { baseL, capL, baseKg, capKg, kg, price } = bedEstimate(
       tank,
       design.substrateId,
       bedL,
       substrate,
       cap,
+      0,
+      prefs,
     );
-    // One purchase in the saved plan, including both layers when the soil needs a cap.
-    add(
-      "substrate",
-      "scape",
-      capKg > 0
-        ? say.lines.cappedSoil(fmtWeight(baseKg, prefs), fmtWeight(capKg, prefs))
-        : substrate
+    const layer = (
+      key: string,
+      m: Material | undefined,
+      amount: { litres: number; kg: number },
+    ): PartDraft => {
+      const [low, high] = times(
+        m?.priceUsdPerKg ?? [1, 3],
+        inWholeBags(amount, usualBag(m, prefs)),
+      );
+      return {
+        key,
+        label: bagLabel(m ? titleName(m.name) : say.lines.substrateUnknown, m, amount, prefs),
+        low,
+        high,
+        basis: m ? "listed" : "estimate",
+        ...(m ? { ref: { kind: "materials", id: m.id } } : {}),
+      };
+    };
+    if (capKg > 0) {
+      const layers = [
+        layer("soil", substrate, { litres: baseL, kg: baseKg }),
+        layer("cap", cap, { litres: capL, kg: capKg }),
+      ];
+      addParts("substrate", "scape", layers, (left) =>
+        left.length > 1
+          ? say.lines.cappedSoil(fmtWeight(baseKg, prefs), fmtWeight(capKg, prefs))
+          : left[0].label,
+      );
+    } else
+      add(
+        "substrate",
+        "scape",
+        substrate
           ? say.lines.substrate(substrate.name, fmtWeight(kg, prefs))
           : say.lines.substrateUnknown,
-      price ?? times([1, 3], kg),
-      substrate && price ? { ref: { kind: "materials", id: substrate.id } } : {},
-    );
-  }
-  const stones = hardscape(design, kb);
-  if (stones.pieces > 0)
-    add("hardscape", "scape", say.lines.hardscape(stones.pieces), stones.usd, {
-      basis: stones.known ? "listed" : "estimate",
-    });
-
-  let plantCount = 0;
-  let plantCost: Range = [0, 0];
-  for (const { plantId, count } of design.plants) {
-    const price = kb.plantsById.get(plantId)?.priceUsd ?? ([5, 10] as const);
-    plantCount += count;
-    plantCost = [plantCost[0] + price[0] * count, plantCost[1] + price[1] * count];
-  }
-  if (plantCount)
-    add("plants", "plants", say.lines.plants(plantCount), plantCost, { basis: "listed" });
-
-  for (const { speciesId, count } of design.livestock) {
-    const species = kb.speciesById.get(speciesId);
-    if (species && count > 0)
-      add(
-        `animal-${speciesId}`,
-        "animals",
-        countName(species, count),
-        times(species.priceUsd, count),
-        {
-          ref: { kind: "species", id: species.id },
-        },
+        price ?? times([1, 3], inWholeBags({ litres: bedL, kg }, usualBag(substrate, prefs))),
+        substrate && price ? { ref: { kind: "materials", id: substrate.id } } : {},
       );
   }
+  addParts("hardscape", "scape", hardscape(design, kb, prefs), (left) =>
+    say.lines.hardscape(
+      countOf(left.filter((p) => !p.loose)),
+      countOf(left.filter((p) => p.loose)),
+    ),
+  );
+  addParts("ornaments", "scape", ornaments(design, kb), (left) =>
+    say.lines.ornaments(countOf(left)),
+  );
+
+  const pots = new Map<string, number>();
+  for (const { plantId, count } of design.plants)
+    if (count > 0) pots.set(plantId, (pots.get(plantId) ?? 0) + count);
+  addParts(
+    "plants",
+    "plants",
+    [...pots].map(([plantId, count]): PartDraft => {
+      const plant = kb.plantsById.get(plantId);
+      const [low, high] = times(plant?.priceUsd ?? [5, 10], count);
+      const name = titleName(plant?.name ?? plantId.replaceAll("-", " "));
+      return {
+        key: plantId,
+        label: SHOPPING_COPY.plant(name, plant?.form, count),
+        count,
+        low,
+        high,
+        basis: plant ? "listed" : "estimate",
+        ...(plant ? { ref: { kind: "plants", id: plantId } } : {}),
+      };
+    }),
+    (left) => say.lines.plants(countOf(left)),
+  );
+  // Without a list of plants the plan says how much is planted, and the jobs ask for the same.
+  const fed = planted && substrate?.id !== DIRT_ID;
+  if (fed)
+    gear(
+      "first-fertiliser",
+      "plants",
+      say.lines.firstFertiliser,
+      "fertiliser",
+      /all-in-one/,
+      [12, 25],
+    );
+  if (needsRootTabs(design, kb))
+    gear("root-tabs", "plants", say.lines.rootTabs, "fertiliser", /root-tabs/, [10, 25]);
+
+  const heads = new Map<string, number>();
+  for (const { speciesId, count } of design.livestock)
+    if (count > 0) heads.set(speciesId, (heads.get(speciesId) ?? 0) + count);
+  const groups = heads.size ? stockingOrder(design, kb) : [];
+  for (const [speciesId, count] of heads) {
+    const species = kb.speciesById.get(speciesId);
+    if (!species) continue;
+    const ref = { kind: "species", id: speciesId } as const;
+    const id = `animal-${speciesId}`;
+    const batches = groups.flatMap(({ animals }, i) => {
+      const now = animals.find((l) => l.speciesId === speciesId)?.count ?? 0;
+      return now ? [{ key: String(i + 1), count: now }] : [];
+    });
+    const later = batches.reduce((sum, b) => sum + b.count, 0);
+    // What the order leaves out is in the water already.
+    if (later < count) batches.unshift({ key: "in", count: count - later });
+    if (batches.length > 1)
+      addParts(
+        id,
+        "animals",
+        batches.map(({ key, count: n }): PartDraft => {
+          const [low, high] = times(species.priceUsd, n);
+          return { key, label: countName(species, n), count: n, low, high, basis: "listed", ref };
+        }),
+        (left) => countName(species, countOf(left)),
+      );
+    else add(id, "animals", countName(species, count), times(species.priceUsd, count), { ref });
+  }
+  addParts(
+    "first-food",
+    "care",
+    firstFoods(design, kb).map(({ food }): PartDraft => ({
+      key: food.id,
+      label: food.name,
+      low: food.priceUsd[0],
+      high: food.priceUsd[1],
+      basis: "listed",
+      ref: { kind: "equipment", id: food.id },
+    })),
+    (left) =>
+      sentence(
+        listNames(
+          left.map((p) => lowerStart(p.label)),
+          9,
+        ),
+      ),
+  );
 
   gear("test-kit", "care", say.lines.testKit, "test", /liquid-master/, [30, 50]);
   gear(
@@ -486,7 +981,22 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     design.water.tapTreatment === "chloramine" ? /ammonia-binding/ : /basic/,
     [8, 16],
   );
-  add("tools", "care", say.lines.tools, [25 + litres * 0.03, 45 + litres * 0.06]);
+  // The master kit has no test for hardness, which the start of a filter and every later check ask for.
+  gear("test-hardness", "care", say.lines.testHardness, "test", /gh-kh/, [10, 18]);
+  // Without a fishless start there is nothing to feed: the soil or the animals give off ammonia themselves.
+  if (design.substrateId !== DIRT_ID && startMethod(design, kb) === "fishless")
+    add("ammonia", "care", say.lines.ammonia, AMMONIA_USD, { detail: say.details.ammonia });
+  const tools = toolsFor(kb, litres);
+  addParts("tools", "care", tools, (left) =>
+    left.length === tools.length
+      ? say.lines.tools
+      : sentence(
+          listNames(
+            left.map((p) => lowerStart(p.label)),
+            9,
+          ),
+        ),
+  );
 
   const heat = heaterAverageWatts(
     design,
@@ -513,7 +1023,7 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
     );
   const wear = yearly.reduce<Range>((a, b) => [a[0] + b[0], a[1] + b[1]], [0, 0]);
   add("consumables", "running", say.lines.consumables, wear[1] > 0 ? times(wear, 1 / 12) : [2, 6]);
-  if (planted && substrate?.id !== DIRT_ID) {
+  if (fed) {
     const need =
       { none: 0, light: 0.4, moderate: 0.7, heavy: 1 }[design.plantLevel] *
       (equipment.co2 === "injected" ? 2.5 : 1);
@@ -522,6 +1032,7 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
       "running",
       say.lines.fertiliser,
       times([0.6 + litres * 0.006, 1.2 + litres * 0.014], need),
+      { detail: say.details.fertiliser },
     );
   }
   if (equipment.co2 === "injected") add("co2-refill", "running", say.lines.co2Refill, [2, 6]);
@@ -540,6 +1051,13 @@ function costs(design: TankDesign, kb: Kb, options: BudgetOptions): Costs {
   return { oneOff, monthly, kwhPerMonth };
 }
 
+/** What there is to buy once, without the savings and totals that take longer to work out. */
+export const oneOffLines = (
+  design: TankDesign,
+  kb: Kb,
+  options: BudgetOptions = {},
+): readonly BudgetLine[] => costs(design, kb, options).oneOff;
+
 /** Above this stocking level there is no margin left for a smaller filter. */
 const COMFORT_PERCENT = 90;
 
@@ -547,10 +1065,12 @@ const COMFORT_PERCENT = 90;
 function animalsCope(design: TankDesign, patch: Partial<TankDesign>, kb: Kb): boolean {
   const after = { ...design, ...patch };
   if (stocking(after, kb).percent > COMFORT_PERCENT) return false;
-  const warnings = (d: TankDesign): string[] =>
-    checkTank(d, kb).flatMap((i) => (i.severity === "note" ? [] : [i.id]));
-  const before = new Set(warnings(design));
-  return warnings(after).every((id) => before.has(id));
+  const before = new Map(checkTank(design, kb).map((i) => [i.id, i.severity]));
+  // A warning that turns into a stop is as new as one that was not there.
+  return checkTank(after, kb).every(
+    ({ id, severity }) =>
+      severity === "note" || before.get(id) === severity || before.get(id) === "stop",
+  );
 }
 
 function swapsFor(design: TankDesign, kb: Kb, options: BudgetOptions, base: Costs): BudgetSwap[] {
@@ -575,6 +1095,12 @@ function swapsFor(design: TankDesign, kb: Kb, options: BudgetOptions, base: Cost
   });
   const plants = design.plants.flatMap(({ plantId }) => kb.plantsById.get(plantId) ?? []);
 
+  const kit = options.kits ? kitFor(design, kb, options.owned) : null;
+  if (kit) {
+    const size = (t: TankSpec): string => tankInSentence(t, options.prefs ?? METRIC);
+    const resized = Math.abs(litresOf(kit.tank) / litresOf(tank) - 1) > KIT_SLACK;
+    offer("kit", say.kit(size(kit.patch.tank), resized), kit.patch);
+  }
   if (tank.frame === "rimless" && tank.glass !== "acrylic")
     offer("framed", say.framed, { tank: { ...tank, frame: "black", glass: "standard" } });
   const litres = grossLitres(tank);
@@ -699,7 +1225,6 @@ export function budget(design: TankDesign, kb: Kb, options: BudgetOptions = {}):
     }
     return { week, label: listNames(names), low, high };
   });
-  const lasting = oneOff.filter((l) => l.group !== "animals");
 
   const drivers =
     setup.over > 0
@@ -710,22 +1235,25 @@ export function budget(design: TankDesign, kb: Kb, options: BudgetOptions = {}):
       : [];
   const gap = setup.over;
   const closes = (s: BudgetSwap): boolean => s.saves >= gap;
-  const swaps = swapsFor(design, kb, options, base).sort((a, b) => {
-    if (closes(a) !== closes(b)) return closes(a) ? -1 : 1;
-    return gap > 0 && closes(a) ? a.saves - b.saves : b.saves - a.saves;
-  });
+  // Each one is a whole sum of its own. Most callers only want the totals, so they wait until somebody asks.
+  let swaps: BudgetSwap[] | undefined;
   if (drivers.length)
-    setup.text += ` ${say.drivers(listNames(drivers.map((l) => l.label.charAt(0).toLowerCase() + l.label.slice(1))))}`;
+    setup.text += ` ${say.drivers(listNames(drivers.map((l) => lowerStart(l.label))))}`;
 
   return {
     oneOff,
     monthly,
     setup,
     running,
-    beforeAnimals: { low: sum(lasting, "low"), high: sum(lasting, "high") },
     stages: stages.filter((s) => s.label !== ""),
     kwhPerMonth,
     drivers,
-    swaps,
+    get swaps() {
+      swaps ??= swapsFor(design, kb, options, base).sort((a, b) => {
+        if (closes(a) !== closes(b)) return closes(a) ? -1 : 1;
+        return gap > 0 && closes(a) ? a.saves - b.saves : b.saves - a.saves;
+      });
+      return swaps;
+    },
   };
 }

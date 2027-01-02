@@ -1,5 +1,6 @@
 import { advisorCopy } from "../copy/advisor";
 import type { Severity } from "../domain/types";
+import { dropDoses, withoutOpenDose } from "./doses";
 import type { Answer, AnswerVerdict, Reason, Section } from "./types";
 
 /** An answer in the plain form that Claude writes it in. worker/lib/prompt.ts describes the form. */
@@ -23,6 +24,7 @@ const VERDICTS: readonly (readonly [string, AnswerVerdict, Severity?])[] = [
 ];
 
 const { why, next, seeVet } = advisorCopy.health;
+const { labelDose } = advisorCopy.medicines;
 /** The only headings, the same ones that the built-in answers use. */
 export const HEADINGS: readonly string[] = [why, next, seeVet];
 
@@ -72,8 +74,10 @@ export function readWritten(text: string, finished: boolean): Written {
       if (title && under && !known) out.sections.push({ title, points: under });
       return;
     }
-    const point = plain(line.replace(/^([-*!]|#+|\d+[.)])\s+/, ""));
-    if (!point) return;
+    const said = plain(line.replace(/^([-*!]|#+|\d+[.)])\s+/, ""));
+    if (!said) return;
+    // Claude is told to give no doses of medicines. This makes sure of it.
+    const point = dropDoses(said) || labelDose;
     if (!out.headline) out.headline = point;
     else
       (under ?? (STEP.test(line) ? out.steps : out.reasons)).push(
@@ -86,7 +90,7 @@ export function readWritten(text: string, finished: boolean): Written {
   for (const line of lines) if (line) take(line);
   // An unfinished line could still turn into "source:", so it only shows where text has to come next.
   const started = lines.some((line) => line !== "");
-  if (/^([-!]|\d+[.)]) ./.test(last) || (started && !out.headline)) take(last);
+  if (/^([-!]|\d+[.)]) ./.test(last) || (started && !out.headline)) take(withoutOpenDose(last));
   return { ...out, sections: out.sections.filter((section) => section.points.length > 0) };
 }
 

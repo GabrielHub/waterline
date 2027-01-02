@@ -1,0 +1,32 @@
+{
+ "file": "plants-house",
+ "ids": [
+  "pothos"
+ ],
+ "hashes": {
+  "pothos": "c23a438318de"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "pothos"
+ ],
+ "corrections": [
+  {
+   "id": "pothos",
+   "path": "care",
+   "current": "\"The easiest house plant to grow from a tank. Put only the roots in the water and lead the vine along the rim or up a wall. Let a fresh cut dry for a day or two first, so it does not leak sap. It takes up nitrate as it grows, but it does not replace water changes. Trim the roots before they reach the filter intake.\"",
+   "proposed": "\"The easiest house plant to grow from a tank. Put only the roots in the water and lead the vine along the rim or up a wall. Let a fresh cut dry for a day or two first, so it does not leak sap. It takes up nitrate as it grows, but it does not replace water changes. Trim the roots before they reach the filter intake. Invasive in parts of Florida, where local planting restrictions apply. Never dump cuttings outdoors.\"",
+   "reason": "Miami-Dade County regulates pothos under its former name Epipremnum pinnatum cv. Aureum and prohibits planting it within 152 m of natural plant communities.",
+   "sourceUrl": "https://www.miamidade.gov/resources/environment/documents/controlled-species.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "pothos",
+   "note": "Direct evidence of calcium oxalate injury in fish chewing pothos is limited. The precise aquarium hardness limits also lack reliable species-specific data."
+  }
+ ]
+}

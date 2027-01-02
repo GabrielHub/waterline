@@ -1,0 +1,193 @@
+{
+ "file": "products-bottles",
+ "ids": [
+  "seachem-stability",
+  "api-quick-start",
+  "fritzzyme-7-freshwater",
+  "drtims-aquatics-one-and-only-freshwater",
+  "tetra-safestart-plus",
+  "fritz-turbostart-700-freshwater",
+  "api-stress-zyme",
+  "drtims-aquatics-ammonium-chloride",
+  "seachem-equilibrium",
+  "seachem-neutral-regulator",
+  "api-ph-up",
+  "api-ph-down"
+ ],
+ "hashes": {
+  "seachem-stability": "67f444754e25",
+  "api-quick-start": "925727a5b7fa",
+  "fritzzyme-7-freshwater": "40a12ddfa577",
+  "drtims-aquatics-one-and-only-freshwater": "dbac5fbb2956",
+  "tetra-safestart-plus": "66f3ee74f2b7",
+  "fritz-turbostart-700-freshwater": "8782c19aba07",
+  "api-stress-zyme": "943b7c315d64",
+  "drtims-aquatics-ammonium-chloride": "bb3281a85754",
+  "seachem-equilibrium": "15e989271a44",
+  "seachem-neutral-regulator": "32479680a83b",
+  "api-ph-up": "0499e079a621",
+  "api-ph-down": "98348320bd04"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "seachem-stability",
+  "api-quick-start",
+  "fritzzyme-7-freshwater",
+  "drtims-aquatics-one-and-only-freshwater",
+  "tetra-safestart-plus",
+  "fritz-turbostart-700-freshwater",
+  "api-stress-zyme",
+  "drtims-aquatics-ammonium-chloride",
+  "seachem-equilibrium",
+  "seachem-neutral-regulator",
+  "api-ph-up",
+  "api-ph-down"
+ ],
+ "corrections": [
+  {
+   "id": "api-quick-start",
+   "path": "watchOut",
+   "current": "\"The label invites you to add fish at once, but a 2023 trial found it no better than adding nothing over 14 days. Wait until ammonia and nitrite both stay at zero.\"",
+   "proposed": "\"The label invites you to add fish at once, but a 2023 trial found no benefit over 14 days. In a fishless cycle, check that added ammonia and the resulting nitrite both clear within 24 hours before adding fish.\"",
+   "reason": "A new tank without an ammonia source can read zero for both tests despite having no working biofilter.",
+   "sourceUrl": "https://store.drtimsaquatics.com/pages/articles",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fritzzyme-7-freshwater",
+   "path": "summary",
+   "current": "\"Live nitrifying bacteria in liquid. A new tank takes 119 mL for 38 L, and an established tank takes half as much.\"",
+   "proposed": "\"Live nitrifying bacteria in liquid. A new tank takes 119 mL for 38 L. Current directions give 30 mL for 38 L in established tanks. Check your bottle.\"",
+   "reason": "Fritz's current online directions give one quarter of the new-tank amount. Its older product sheet gives half, which explains the discrepancy.",
+   "sourceUrl": "https://jlaquatics.com/products/fritzzyme-7-freshwater-nitrifying-bacteria-16oz",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "fritzzyme-7-freshwater",
+   "path": "watchOut",
+   "current": "\"The bacteria die if they freeze or overheat, so check the date and how the shop stores it. We found no independent trial of it, so test before you add fish.\"",
+   "proposed": "\"Protect it from freezing and overheating, and check the date. Fritz cites a university trial showing ammonia reduction, but test the water before adding fish.\"",
+   "reason": "Fritz publishes a report describing independent California State University testing of FritzZyme 7. The report provides limited experimental detail.",
+   "sourceUrl": "https://fritzaquatics.com/assets/files/uploads/LCJWC-Lab_Test_by_UC.pdf",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "tetra-safestart-plus",
+   "path": "watchOut",
+   "current": "\"In a 2023 trial it cut ammonium from 1 to 0.29 ppm, but over 14 days and not at once. Shops disagree on whether this bottle covers 189 L, 284 L or 379 L, so go by your label.\"",
+   "proposed": "\"A 2023 trial found that it reduced total ammonia nitrogen over 14 days, not instantly. Protect the live bacteria from heat and freezing. Shops disagree on coverage, so follow your bottle's label.\"",
+   "reason": "The published trial measured total ammonia nitrogen, which differs from ammonium concentration. The product also carries storage precautions for its live bacteria.",
+   "sourceUrl": "https://www.sciencedirect.com/science/article/abs/pii/S1557506322000842",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "drtims-aquatics-ammonium-chloride",
+   "path": "summary",
+   "current": "\"A measured ammonia source for cycling a tank without fish. About 1 drop per litre gives roughly 2 mg/L.\"",
+   "proposed": "\"A measured ammonia source for fishless cycling. About 1 drop per litre of the current formula gives roughly 2 mg/L of ammonia nitrogen.\"",
+   "reason": "The manufacturer's target is expressed as nitrogen. Tests reporting ammonia or ammonium by molecular weight give different readings.",
+   "sourceUrl": "https://www.drtimsaquatics.com/blog/ammonium-chloride-1-drop-or-4-drops/",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "drtims-aquatics-ammonium-chloride",
+   "path": "watchOut",
+   "current": "\"Never use it with animals in the tank, and stop if ammonia or nitrite passes 5 mg/L. A full cycle takes about three doses, so one bottle covers a tank of about 380 L, and older bottles give another drop count.\"",
+   "proposed": "\"Never use with animals present. Harmful if swallowed and irritating to eyes. Wear gloves and eye protection. Stop adding ammonia if ammonia or nitrite exceeds 5 mg/L as nitrogen. Follow your bottle's drop count. A full cycle covers about 380 L.\"",
+   "reason": "DrTim's safety sheet identifies oral toxicity, serious eye irritation and lasting aquatic toxicity. The cycling threshold also needs its nitrogen-based units.",
+   "sourceUrl": "https://cdn.shopify.com/s/files/1/0751/0671/3772/files/DrTims_AmmoniumChloride_SDS_Jan2020_1.pdf?v=1780141918",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-equilibrium",
+   "path": "watchOut",
+   "current": "\"It does not raise KH, so it will not steady a falling pH. Dose only the new water at a change, never a top-up for evaporation, and expect haze for up to 30 minutes.\"",
+   "proposed": "\"It does not raise KH. Raise GH slowly to avoid stressing fish and invertebrates, especially shrimp. Treat only replacement water, never evaporation top-ups. Haze may last 30 minutes.\"",
+   "reason": "Seachem warns that sudden hardness changes stress aquarium inhabitants, including invertebrates.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360008601793-FAQ-Can-I-use-Seachem-Equilibrium-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-neutral-regulator",
+   "path": "active",
+   "current": "[\"phosphate buffers\"]",
+   "proposed": "[\"phosphate buffers\",\"conditioning agents\"]",
+   "reason": "Seachem identifies both ingredient groups. The conditioning agents account for its dechlorinating action and an important copper medication interaction.",
+   "sourceUrl": "https://www.seachem.com/neutral-regulator.php",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "seachem-neutral-regulator",
+   "path": "watchOut",
+   "current": "\"It struggles in hard water, can turn it cloudy, and its phosphate may feed algae; most fish do better with your steady tap pH. Acid Regulator and Alkaline Regulator are separate tubs for other pH targets.\"",
+   "proposed": "\"Never add during Cupramine treatment. It can make copper more toxic. Allow at least 24 hours after Neutral Regulator before starting Cupramine. Change pH slowly and check GH, which can fall. High KH resists adjustment, and phosphate may feed algae.\"",
+   "reason": "Seachem explicitly warns against adding Neutral Regulator during Cupramine treatment because its conditioning agents can convert copper to a more toxic form. It also precipitates calcium and magnesium.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360005296913-FAQ-Can-I-use-Seachem-Neutral-Regulator-together-with",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-ph-up",
+   "path": "goodFor",
+   "current": "\"A rare, small correction after you have tested both pH and KH.\"",
+   "proposed": "\"A rare, small correction after checking pH, KH and ammonia. Raising pH makes any ammonia present more toxic.\"",
+   "reason": "Higher pH increases the proportion of toxic un-ionized ammonia. Raising pH in a tank with accumulated ammonia can poison fish.",
+   "sourceUrl": "https://science.umd.edu/biology/cichlid/protocols/Basic/SOP.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-ph-up",
+   "path": "watchOut",
+   "current": "\"A fast change harms fish more than a pH that is slightly off: move it by no more than 0.2 a day. If KH is low the pH will slide back, so raise KH instead.\"",
+   "proposed": "\"The concentrate can cause serious eye damage. Wear gloves and eye protection. Change pH by no more than 0.2 a day. Low KH can cause further pH swings, so check and correct it.\"",
+   "reason": "API's US safety sheet classifies pH Up as causing serious eye damage and calls for protective equipment.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--lXOTeb-_--/umds8jq0ncrgllnizhcn.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-ph-down",
+   "path": "goodFor",
+   "current": "\"Small corrections in soft water. Mixing in RO water is the steadier way to keep soft-water fish.\"",
+   "proposed": "\"Small corrections after testing KH. Very low KH allows sudden pH drops. Mixing in RO water is a steadier way to soften hard water.\"",
+   "reason": "Soft water can have very little buffering capacity. Recommending an acid without checking KH misses a risk of rapid pH changes.",
+   "sourceUrl": "https://www.apifishcare.com/products/api-general-carbonate-hardness-test-kit",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-ph-down",
+   "path": "watchOut",
+   "current": "\"In hard water the pH climbs back within days, and repeat doses make it swing. Move it by no more than 0.2 a day, and never dose it because of a single reading.\"",
+   "proposed": "\"Contains sulfuric acid. Causes severe skin burns and eye damage. Wear gloves and eye protection, avoid breathing mist and never pour water into the concentrate. High KH can cause rebound. Change pH by no more than 0.2 a day.\"",
+   "reason": "API's US safety sheet identifies corrosive acid, severe burns, eye damage and inhalation toxicity. It specifically warns against adding water to the product.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--TglTvYau--/qevoike2bdrhesvc2a8m.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fritzzyme-7-freshwater",
+   "note": "The current manufacturer page was available through indexed text only. Its established-tank directions differ from the older Fritz PDF, and I could not independently retrieve the original university study."
+  },
+  {
+   "id": "tetra-safestart-plus",
+   "note": "Tetra's indexed US instructions say up to 379 L, but retail labels and listings conflict. I could not verify a single coverage figure for all current 250 mL bottles."
+  },
+  {
+   "id": "fritz-turbostart-700-freshwater",
+   "note": "Fritz's product sheet lists 757 L for the 118 mL bottle but gives directions equivalent to 606 L. Retail instructions also vary. The existing figure is plausible."
+  }
+ ]
+}

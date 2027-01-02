@@ -22,6 +22,8 @@ describe("the search for animals", () => {
         .every((s) => s.popular && /tetra/i.test(s.name)),
     ).toBe(true);
     expect(first("pleco")).toEqual(["bristlenose-pleco"]);
+    // Shops write the whole word on the common one.
+    expect(first("plecostomus")).toEqual(["common-pleco"]);
     // A name of its own comes before a strain, and a whole word before the beginning of another.
     expect(first("gold")).toEqual(["gold-barb"]);
     expect(first("ram", 2).toSorted()).toEqual(["bolivian-ram", "german-blue-ram"]);

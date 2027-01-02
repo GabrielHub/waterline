@@ -168,6 +168,14 @@ describe("mostThatFit", () => {
     expect(mostThatFit(design, kb, tetra, { upTo: 7 })).toBe(7);
   });
 
+  it("stops at one group in a tank that is small for the animal", () => {
+    const ten = { tank: { lengthCm: 50.8, widthCm: 25.4, heightCm: 30.5 } };
+    const tetra = species("neon-tetra");
+    expect(add(tank([], ten), tetra.id, 8)).toMatchObject({ verdict: "maybe", full: false });
+    expect(mostThatFit(tank([], ten), kb, tetra)).toBe(8);
+    expect(mostThatFit(tank([{ speciesId: tetra.id, count: 8 }], ten), kb, tetra)).toBe(0);
+  });
+
   it("skips numbers that are a problem themselves", () => {
     // One male betta is fine, two would fight.
     expect(mostThatFit(tank([]), kb, species("betta"))).toBe(1);

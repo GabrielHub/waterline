@@ -1,0 +1,241 @@
+{
+ "file": "products-gear",
+ "ids": [
+  "eheim-jager-200w",
+  "eheim-jager-250w",
+  "eheim-jager-300w",
+  "fluval-m50",
+  "fluval-m100",
+  "fluval-m200",
+  "fluval-m300",
+  "fluval-e100",
+  "fluval-e200",
+  "fluval-e300",
+  "tetra-ht-50w",
+  "tetra-ht-100w"
+ ],
+ "hashes": {
+  "eheim-jager-200w": "54ae1dd34c0c",
+  "eheim-jager-250w": "62f2d78b1e27",
+  "eheim-jager-300w": "e90acc6f6dd1",
+  "fluval-m50": "99b20cf95728",
+  "fluval-m100": "f4d9f4e814e7",
+  "fluval-m200": "4e6979e9cc1e",
+  "fluval-m300": "7ba4aa19ca11",
+  "fluval-e100": "e2b553016b66",
+  "fluval-e200": "52269deb2323",
+  "fluval-e300": "c26dcaa5c277",
+  "tetra-ht-50w": "f17d7dcdede6",
+  "tetra-ht-100w": "4cbe53889542"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "eheim-jager-200w",
+  "eheim-jager-250w",
+  "eheim-jager-300w",
+  "fluval-m50",
+  "fluval-m100",
+  "fluval-m200",
+  "fluval-m300",
+  "fluval-e100",
+  "fluval-e200",
+  "fluval-e300",
+  "tetra-ht-50w",
+  "tetra-ht-100w"
+ ],
+ "corrections": [
+  {
+   "id": "eheim-jager-200w",
+   "path": "watchOut",
+   "current": "\"The maker rates it for up to 400 L with a lid in a room at 21 degrees C. Most keepers should count on less than that. The manual says not to run it from a timer or a second controller.\"",
+   "proposed": "\"The 400 L rating assumes a lid, a room at 21 degrees C and water up to 26 degrees C. Avoid timers and second controllers. Unplug it and let it cool in water for 30 minutes before removal.\"",
+   "reason": "The rating also depends on the target water temperature. EHEIM warns of burns and fire if the hot heater is removed without cooling.",
+   "sourceUrl": "https://eheim.com/media/pdf/ae/a4/2e/3611_3619_thermocontrol.pdf#page=13",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-jager-250w",
+   "path": "watchOut",
+   "current": "\"At 45 cm it is too tall for many tanks. Measure the water depth first, because the manual shows it mounted upright.\"",
+   "proposed": "\"At 45 cm it is too tall for many tanks. Mount it upright with water above the minimum mark. Unplug it and let it cool in water for 30 minutes before removal.\"",
+   "reason": "EHEIM requires vertical installation and minimum immersion. Its manual explicitly warns of burns and fire from removing a hot heater.",
+   "sourceUrl": "https://eheim.com/media/pdf/ae/a4/2e/3611_3619_thermocontrol.pdf#page=13",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-jager-300w",
+   "path": "watchOut",
+   "current": "\"The maker’s 600 to 1,000 L rating allows only 1 watt for every 2 to 3 L. A cool room or an open top needs much more heat than that.\"",
+   "proposed": "\"A cool room or open top may need more heat. Mount this 51 cm heater upright with water above the minimum mark. Unplug it and let it cool in water for 30 minutes before removal.\"",
+   "reason": "This model is 50.6 cm long and requires vertical mounting. EHEIM specifies minimum immersion and a cooling period to prevent burns and fire.",
+   "sourceUrl": "https://eheim.com/media/pdf/ae/a4/2e/3611_3619_thermocontrol.pdf#page=13",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-m50",
+   "path": "watchOut",
+   "current": "\"It has no display, so check the real temperature with a thermometer. Measure your tank: the M Series tubes are long for their wattage.\"",
+   "proposed": "\"Check the temperature with a thermometer. Keep water above the minimum mark and below any maximum mark. Unplug it and wait 30 minutes before removing it.\"",
+   "reason": "The North American manual specifies water-level restrictions and a 30-minute cooling period. These are important precautions for the glass heater.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A781_M-Heater-50W_Manual_NA.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-m100",
+   "path": "watchOut",
+   "current": "\"The tube is about 28 cm long, so it may not stand upright in a low tank. The mirror finish hides less once algae grows on it.\"",
+   "proposed": "\"The tube is about 28 cm long. Keep water above the minimum mark and below any maximum mark. Unplug it and wait 30 minutes before removing it.\"",
+   "reason": "Fluval specifies minimum immersion, a maximum water line on marked North American models and a cooling period before removal.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A782_M-Heater-100W_Manual_NA.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-m200",
+   "path": "watchOut",
+   "current": "\"Shops give an upper limit of 200 L in some places and about 246 L in others. Use the lower one if the tank has no lid.\"",
+   "proposed": "\"Fluval lists 200 L or 65 US gallons. An open tank may need more heat. Observe the water-level marks and unplug it 30 minutes before removal.\"",
+   "reason": "The differing capacities appear together in Fluval's own specifications. The manual warns that an uncovered tank may need more power and specifies immersion and cooling precautions.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/FLuval_A784_M-Heater-200W_Manual_NA.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-m300",
+   "path": "watchOut",
+   "current": "\"Sources disagree on the limit: 300 L in some listings and about 380 L in others. Plan for 300 L.\"",
+   "proposed": "\"Plan for up to 300 L. Keep water above the minimum mark and below any maximum mark. Unplug it and wait 30 minutes before removing it.\"",
+   "reason": "The North American manual requires safe immersion and cooling before removal. Fluval rates the M300 at 300 L.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A787_M-Heater-300W_Manual_NA.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-e100",
+   "path": "summary",
+   "current": "\"A 100 W electronic heater with a screen that shows the water temperature. You set it in steps of 0.5 degrees C, and two sensors watch the heat and the flow.\"",
+   "proposed": "\"A 100 W electronic heater with a screen that shows the water temperature. You set it in steps of 0.5 degrees C. It has two temperature sensors and a low-flow warning.\"",
+   "reason": "Fluval identifies both sensors as temperature sensors. Low flow is a separate diagnostic warning.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-e100",
+   "path": "watchOut",
+   "current": "\"It costs about twice as much as a plain heater with the same output. Poor flow around it triggers a warning, so place it near the filter outlet.\"",
+   "proposed": "\"Place it near the filter outlet. Never run it without its guard or below the minimum water level. Unplug it 30 minutes before changing water or removing it.\"",
+   "reason": "Fluval requires the protective guard and minimum immersion. Below the minimum level the thermostat cannot control heating correctly.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-e200",
+   "path": "summary",
+   "current": "\"A 200 W electronic heater with a screen that shows the water temperature. You set it in steps of 0.5 degrees C, and two sensors watch the heat and the flow.\"",
+   "proposed": "\"A 200 W electronic heater with a screen that shows the water temperature. You set it in steps of 0.5 degrees C. It has two temperature sensors and a low-flow warning.\"",
+   "reason": "The manual identifies two temperature sensors and a separate low-flow diagnostic.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-e200",
+   "path": "watchOut",
+   "current": "\"The body is 5 cm wide and about 36 cm tall, so it is hard to hide. Keep it clear of plants and debris, or slow flow will set off its warning.\"",
+   "proposed": "\"Keep the guard fitted and clear of plants and debris. Keep water above the minimum mark. Unplug it 30 minutes before changing water or removing it.\"",
+   "reason": "Fluval prohibits operating without the guard and warns that insufficient immersion prevents correct temperature control.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fluval-e200",
+   "path": "sources.0.url",
+   "current": "\"https://www.walmart.com/ip/25378769\"",
+   "proposed": "\"https://www.walmart.com/ip/27692439\"",
+   "reason": "The existing link selects the 300 W heater. The replacement selects the 200 W version.",
+   "sourceUrl": "https://www.walmart.com/ip/27692439",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fluval-e300",
+   "path": "summary",
+   "current": "\"A 300 W electronic heater with a screen that shows the water temperature. You set it in steps of 0.5 degrees C, and two sensors watch the heat and the flow.\"",
+   "proposed": "\"A 300 W electronic heater with a screen that shows the water temperature. You set it in steps of 0.5 degrees C. It has two temperature sensors and a low-flow warning.\"",
+   "reason": "Fluval describes dual temperature sensors and a separate low-flow diagnostic.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-e300",
+   "path": "goodFor",
+   "current": "\"Tanks of about 250 to 375 L. It warns with colour when the water is too cold, too warm or barely moving.\"",
+   "proposed": "\"Tanks of about 250 to 375 L. The screen changes colour for temperature warnings and shows LF for poor water flow around the heater.\"",
+   "reason": "The colour changes indicate temperature deviations. Low flow produces an LF code every few seconds and the heater continues operating.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=3",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-e300",
+   "path": "watchOut",
+   "current": "\"The warning only helps if you look at it. For a tank you leave for days, two smaller heaters are a better safeguard.\"",
+   "proposed": "\"Check the display regularly. Never run it without its guard or below the minimum water level. Unplug it 30 minutes before changing water or removing it.\"",
+   "reason": "The guard protects livestock from the heater core. Fluval warns that low water prevents proper temperature control and requires cooling before removal.",
+   "sourceUrl": "https://fluvalaquatics.com/manuals/Fluval_A771-A772-A773-A774-E-Heater_Manual.pdf#page=2",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-ht-50w",
+   "path": "watchOut",
+   "current": "\"You cannot turn it down for goldfish or white clouds, or up to treat a disease. Check with a thermometer that it really holds about 26 degrees C.\"",
+   "proposed": "\"The temperature is fixed near 26 degrees C. Check with a thermometer and use a lid. Keep it fully submerged and unplug it 15 minutes before exposing it to air.\"",
+   "reason": "Tetra requires complete submersion and a 15-minute cooling period before exposure to air. A cover also limits heat loss.",
+   "sourceUrl": "https://manuals.plus/m/4bb268a30fe2ce930d909003323edb1dbc030178fede347dc28f7996b6b737f1",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-ht-100w",
+   "path": "watchOut",
+   "current": "\"The temperature is fixed, so it does not suit cool water fish or discus. In a cold room it may struggle near the top of its range.\"",
+   "proposed": "\"The fixed temperature does not suit cool water fish or discus. Use a lid to limit heat loss. Keep it fully submerged and unplug it 15 minutes before exposing it to air.\"",
+   "reason": "Tetra's shared HT10 and HT30 instructions require complete submersion and a 15-minute cooling period, and recommend a closed cover.",
+   "sourceUrl": "https://manuals.plus/m/4bb268a30fe2ce930d909003323edb1dbc030178fede347dc28f7996b6b737f1",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fluval-m50",
+   "note": "Fluval lists both 50 L and 15 US gallons (57 L). The recorded maximum matches the US gallon rating."
+  },
+  {
+   "id": "fluval-m100",
+   "note": "Fluval lists both 100 L and 30 US gallons (114 L). The recorded maximum matches the US gallon rating."
+  },
+  {
+   "id": "fluval-m200",
+   "note": "Fluval lists both 200 L and 65 US gallons (246 L). The recorded maximum matches the US gallon rating."
+  },
+  {
+   "id": "fluval-m300",
+   "note": "Fluval specifies 300 L. I could not substantiate the alternative 380 L listing for this model."
+  },
+  {
+   "id": "fluval-e200",
+   "note": "Current US listings showed about $70 to $80. I could not confirm the narrow $64 to $65 range, although a discounted price is plausible."
+  }
+ ]
+}

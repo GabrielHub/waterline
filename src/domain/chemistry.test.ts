@@ -14,6 +14,7 @@ import {
   phFrom,
   plannedNitrate,
   plannedWaterChange,
+  readyDay as likelyReadyDay,
   simulate,
   startMethod,
   summarise,
@@ -157,6 +158,15 @@ describe("starting a filter", () => {
     expect(run[15].nitrate).toBeCloseTo(20, 0);
     expect(readyDay(run)).toBeLessThan(readyDay(points));
   });
+});
+
+test("the day the filter is ready is that of the forecast, also for a tank that was changed since", () => {
+  const start = bareStart();
+  const day = (d: TankDesign): number => readyDay(forecast(d, kb, { days: 120 }));
+  const warmer = { ...start, water: { ...start.water, tempC: start.water.tempC + 4 } };
+  for (const tank of [start, warmer, hob(start), { ...start, status: "running" as const }, start])
+    expect(likelyReadyDay(tank, kb)).toBe(day(tank));
+  expect(day(warmer)).not.toBe(day(start));
 });
 
 describe("a running tank", () => {

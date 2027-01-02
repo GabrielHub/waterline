@@ -46,6 +46,8 @@ const SIZE = {
   articles: 3,
   glossary: 70,
   parameters: 24,
+  products: 12,
+  breeding: 24,
 };
 /** Fields that are presentation only, or bookkeeping. */
 const SKIP = new Set(["look", "covers", "varieties", "tags", "related", "questions"]);
@@ -107,6 +109,8 @@ const FOCUS = {
   articles: `Check every factual claim, number, formula and safety statement in keyFacts and sections.`,
   glossary: `Check that each definition is correct for freshwater aquarium keeping.`,
   parameters: `Check every value, unit, formula and threshold against primary or well-regarded sources (chemistry, aquaculture extension papers, manufacturer documentation).`,
+  products: `These are products that US pet shops sell. Check against the maker's own page, label, manual or safety data sheet: that the product exists under this brand and model and is still sold; kind; the maker's tank size (makerTankL), rated flow (ratedLph), power, measurements and openings, converted to metric; how much water a pack treats; active ingredients; what a medicine is for (treats) and what it is not for (notFor); every risk, above all to shrimp, snails, scaleless fish, labyrinth fish, plants and filter bacteria, and whether risks are missing; whether carbon has to come out (removeCarbon); a plausible current US price range; and every claim in summary, goodFor and watchOut. A wrong or missing safety warning is the most important thing to find. The records leave out doses on purpose: do not ask for them.`,
+  breeding: `Each record says how one animal breeds: id is its common name, method is the main way it spawns (livebearer, egg-scatterer, plant-spawner, substrate-spawner, cave-spawner, mouthbrooder, bubble-nester, annual, egg-carrier, egg-layer or varies), and note tells a keeper what happens and what to do. Check the method and every claim in the note: who guards, whether the parents eat the eggs or the young, how long eggs take to hatch, and what the young eat.`,
 };
 
 const prompt = (
@@ -138,7 +142,7 @@ writeFileSync(schemaPath, JSON.stringify(SCHEMA));
 
 /** Most useful to be right about first. Files not named here follow in alphabetical order. */
 const FIRST =
-  "problems-health parameters species-tetras-1 species-labyrinth species-livebearers-killifish species-corydoras species-rasboras-danios species-invertebrates-herps species-barbs-sharks species-dwarf-cichlids species-loaches species-plecos articles-water articles-care species-tetras-2 plants-rosette plants-other plants-stem problems-algae-plants articles-setup materials species-goldfish-oddballs-monsters species-american-cichlids species-rainbows-gobies-puffers species-malawi species-tanganyika species-catfish equipment glossary".split(
+  "products-medicines problems-health parameters species-tetras-1 species-labyrinth species-livebearers-killifish species-corydoras species-rasboras-danios species-invertebrates-herps species-barbs-sharks species-dwarf-cichlids species-loaches species-plecos articles-water articles-care species-tetras-2 plants-rosette plants-other plants-stem problems-algae-plants articles-setup materials species-goldfish-oddballs-monsters species-american-cichlids species-rainbows-gobies-puffers species-malawi species-tanganyika species-catfish equipment glossary".split(
     " ",
   );
 const sha = (v) => createHash("sha1").update(JSON.stringify(v)).digest("hex").slice(0, 12);
@@ -167,18 +171,28 @@ function used() {
   return 0;
 }
 
+/** The notes on breeding add to the species records: see scripts/build-kb.ts. Their corrections are made by hand. */
+const rowsOf = (name) =>
+  name === "breeding"
+    ? Object.entries(JSON.parse(readFileSync("research/breeding.json", "utf8"))).flatMap(
+        ([id, { method, note }]) => (note ? [{ id, method, note }] : []),
+      )
+    : JSON.parse(readFileSync(join("research/out", `${name}.json`), "utf8")).map(strip);
+
 const jobs = [];
-const names = readdirSync("research/out")
-  .filter((f) => f.endsWith(".json"))
-  .map((f) => f.replace(/\.json$/, ""))
-  .sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
+const names = [
+  ...readdirSync("research/out")
+    .filter((f) => f.endsWith(".json"))
+    .map((f) => f.replace(/\.json$/, "")),
+  "breeding",
+].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
 for (const name of names) {
   if (ONLY.length && !ONLY.includes(name)) continue;
   const kind = name.split("-")[0];
   if (!SIZE[kind]) continue;
   let rows;
   try {
-    rows = JSON.parse(readFileSync(join("research/out", `${name}.json`), "utf8")).map(strip);
+    rows = rowsOf(name);
   } catch {
     console.log(`skip ${name}: not readable yet`);
     continue;

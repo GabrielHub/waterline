@@ -189,7 +189,7 @@ function linkOf(action: Exclude<AdvisorAction, ChangeAction>): string {
     case "open":
       return libraryPath(action.kind, action.id);
     case "open-page":
-      return `/${action.page}`;
+      return `/${action.page}${action.hash ? `#${action.hash}` : ""}`;
     case "water-change":
       return "/plan";
   }

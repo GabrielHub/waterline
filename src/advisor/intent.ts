@@ -33,6 +33,10 @@ export interface Findings {
 const MARINE =
   /\b(salt ?water|marine (fish|tank|aquarium)|reef( tank| fish)?|clown ?fish|anemones?|sea ?horses?|(blue|yellow) tangs?|star ?fish|lion ?fish|nemo|dory)\b|\bcorals?\b(?! (sand|gravel|skeleton|chip))/;
 
+/** Ornaments that shops sell by what they look like. Nearly all of them are resin. */
+export const SHAPED =
+  /\b(ship ?wrecks?|anchors?|(hollow|half|floating|fake) logs?|(treasure|pirate) chests?|bridges?|(barnacle |wine )?barrels?|diving helmets?|pagodas?)\b/i;
+
 /** Subjects that only the articles cover, whichever animal the question names. */
 const TOLD_IN_ARTICLES =
   /\b(legal|illegal|law|banned|releas(e|ing)|pond|euthan\w*|humane\w*|flush|acclimat\w*|drip|quarantin\w*|(aquarium|table|epsom|add) salt|holiday|vacation|fish sitter|power cut|power outage)\b/;

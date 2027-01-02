@@ -2,7 +2,7 @@ import clsx from "clsx";
 import { useEffect, useId, useRef, useState } from "react";
 import type { KeyboardEvent, PointerEvent, RefObject } from "react";
 import { common } from "../copy/common";
-import { nearestIndex, niceTicks, spreadLabels } from "./chartMath";
+import { nearestIndex, niceTicks, placeLabels, spreadLabels } from "./chartMath";
 import { Disclosure } from "./Disclosure";
 import { useWidth } from "./hooks";
 
@@ -130,6 +130,14 @@ export function LineChart({
 
   const at = picked ?? x.length - 1;
   const xTicks = niceTicks(first, last, width < 480 ? 4 : 7).filter((t) => t >= first && t <= last);
+  const xLabels = placeLabels(
+    xTicks.map((tick) => ({
+      at: px(tick),
+      text: formatX(tick),
+      anchor: tick === first ? "start" : tick === last && !named ? "end" : "middle",
+    })),
+    width,
+  );
   const ends = series.map((s) => s.values.findLast((v) => v !== null) ?? null);
   const labelY = spreadLabels(
     ends.map((v) => (v === null ? TOP + plotH : py(v))),
@@ -220,15 +228,9 @@ export function LineChart({
                 </text>
               </g>
             ))}
-            {xTicks.map((tick) => (
-              <text
-                key={tick}
-                x={px(tick)}
-                y={height - 6}
-                textAnchor={tick === first ? "start" : tick === last && !named ? "end" : "middle"}
-                className="fill-silt text-xs"
-              >
-                {formatX(tick)}
+            {xLabels.map(({ at: x, text, anchor }) => (
+              <text key={x} x={x} y={height - 6} textAnchor={anchor} className="fill-silt text-xs">
+                {text}
               </text>
             ))}
             {inView.map((limit) => (

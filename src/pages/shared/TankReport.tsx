@@ -10,11 +10,12 @@ import { usePrefs } from "../../domain/store";
 import type { TankDesign } from "../../domain/types";
 import { tankSizeName } from "../../domain/tankSize";
 import { fmt, fmtLength, fmtTemp, fmtWater } from "../../domain/units";
-import { Cutaway, LevelMark, PlantFigure, SpeciesFigure, useIsPhone } from "../../ui";
+import { Cutaway, PlantFigure, SpeciesFigure, useIsPhone } from "../../ui";
 import { libraryPath } from "../library/lib/paths";
 import { countOf, displayName } from "../library/lib/text";
 import { beside } from "../library/lib/water";
 import { Findings } from "../library/parts/InYourTank";
+import { StopMark } from "../stock/shared/StopMark";
 import { Rows } from "../tools/parts/Rows";
 import { contentsOf } from "./contents";
 
@@ -49,9 +50,9 @@ export function TankReport({ design, kb }: { design: TankDesign; kb: Kb }) {
       <div className="grid gap-x-20 gap-y-14 lg:grid-cols-2">
         <div>
           {level.perSpecies.length ? (
-            <LevelMark size="large" percent={level.percent} band={level.band}>
+            <StopMark size="large" percent={level.percent} band={level.band} issues={fix.items}>
               {shared.level}
-            </LevelMark>
+            </StopMark>
           ) : (
             <p className="title text-2xl">{shared.noLevel}</p>
           )}

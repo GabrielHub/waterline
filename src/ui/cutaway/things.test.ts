@@ -20,7 +20,13 @@ const index: ThingIndex = {
     aspect: 1.5,
     crest: Array.from({ length: 21 }, (_, i) => Math.sqrt(1 - ((i - 10) / 10) ** 2)),
   }),
-  decor: new Map(),
+  decor: listed({
+    id: "betta-log",
+    size: [0.15, 0.06, 0.07],
+    aspect: 2,
+    crest: Array.from({ length: 21 }, () => 1),
+    mount: { type: "surface", waterY: 0.05 },
+  }),
   equipment: listed(
     {
       id: "hob-filter",
@@ -113,4 +119,16 @@ describe("plants and stones", () => {
       expect(Math.abs(foot - (x * 100 + 45))).toBeLessThan(5);
     }
   });
+});
+
+it("draws a floating ornament at the water line, with no ground under it", () => {
+  const [log] = all(item("decor", "betta-log"));
+  expect(log.y).toBeCloseTo(tank.heightCm - tank.waterGapCm - 5);
+  expect(log).toMatchObject({ cut: null, shade: null });
+});
+
+it("grows nothing on an ornament that floats", () => {
+  const things = all(item("decor", "betta-log"), item("plant", "java-moss"));
+  const moss = things.find(({ id }) => id === "java-moss");
+  expect(moss?.y).toBeLessThan(10);
 });

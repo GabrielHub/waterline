@@ -12,10 +12,10 @@ interface KindNavProps {
   current: LibraryKind | null;
 }
 
-/** The seven parts of the library with how much is in each. Stays while the page under it changes, so its mark can run. */
+/** The parts of the library with how much is in each. Stays while the page under it changes, so its mark can run. */
 export function KindNav({ current }: KindNavProps) {
   const bar = useRef<HTMLElement>(null);
-  // Seven names do not fit on a phone: bring the one the reader is in into view.
+  // The names do not fit on a phone: bring the one the reader is in into view.
   useEffect(() => {
     const el = bar.current;
     const here = el?.querySelector<HTMLElement>("[aria-current]");

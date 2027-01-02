@@ -88,5 +88,5 @@ def floats():
 
 ASSETS = {
     "coconut-hide": (coconut, {"name": "Coconut shell hide", "category": "shelter", "affectsWater": "lowers", "opts": {"tris": 13400, "clear": [(0.004, -0.03, 0.010, 0.020), (0, 0, 0.018, 0.028)]}, "materialNote": "Boiled coconut shell. Releases a little tannin at first and softens over a year or two. Plecos and shrimp rasp the coir."}),
-    "glass-floats": (floats, {"name": "Antique glass net floats", "category": "nautical", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": "Hand-blown soda glass, water-filled so it sinks, in untreated sisal netting. Glass is inert; plant-fibre rope rots slowly and should be replaced yearly."}),
+    "glass-floats": (floats, {"name": "Glass net floats", "category": "display", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": "Hollow glass in a fibre net. The glass does not change the water, and the net rots slowly. Aquarium shops do not sell one, so this is for the look."}),
 }

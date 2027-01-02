@@ -26,6 +26,7 @@ CATALOG = {
     "manzanita-branch": dict(anchor="foot", name="Manzanita branch", category="wood", material="manzanita", grain="woods", affectsWater="neutral", materialNote="Hard, smooth red branches. Releases few tannins.", charts=70),
     "cholla-wood": dict(name="Cholla wood", category="wood", material="cholla", affectsWater="lowers", materialNote="The hollow skeleton of a cactus. Shrimp graze on it and hide inside. Softens within a year or two.", charts=70, ao=.03),
     "bogwood-stump": dict(name="Bogwood stump", category="wood", material="bogwood", grain="woods", affectsWater="lowers", materialNote="An old hollow stump with spreading roots. Releases tannins that tint the water and gently lower pH.", charts=76),
+    "mopani-root": dict(name="Mopani root", category="wood", material="mopani", grain="woods", affectsWater="lowers", materialNote="Heavy two-tone African wood that sinks by itself. Releases tannins that tint the water brown for weeks and gently lower pH.", charts=70),
     "bonsai-tree-wood": dict(anchor="foot", name="Bonsai tree", category="wood", material="bonsai", grain="woods", affectsWater="lowers", materialNote="A tree shape built from twisted driftwood. Tie moss to the branches to make a crown.", charts=90),
     "bamboo-canes": dict(name="Bamboo canes", category="wood", material="bamboo", affectsWater="neutral", materialNote="Dried canes. Untreated bamboo rots in water, so use sealed canes.", charts=70),
     # Botanicals ---------------------------------------------------------------

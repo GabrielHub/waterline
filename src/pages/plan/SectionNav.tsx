@@ -12,14 +12,26 @@ const SECTIONS = [
   "costs",
   "jobs",
 ] as const satisfies readonly SectionId[];
-const LINKS = [{ id: "", label: copy.top }, ...SECTIONS.map((id) => ({ id, label: copy[id] }))];
+/** Before there is water there is something to buy. */
+const PLANNED = ["shopping", ...SECTIONS] as const;
+const linksTo = (ids: readonly SectionId[]) => [
+  { id: "", label: copy.top },
+  ...ids.map((id) => ({ id, label: copy[id] })),
+];
+const LINKS = linksTo(SECTIONS);
+const PLANNED_LINKS = linksTo(PLANNED);
 
 /** Where you are in the plan, once its title has gone. */
-export function SectionNav() {
-  const [here, aim] = useCurrentSection(SECTIONS);
+export function SectionNav({ planning }: { planning: boolean }) {
+  const [here, aim] = useCurrentSection(planning ? PLANNED : SECTIONS);
   return (
     <PageBar>
-      <SectionLinks label={copy.label} links={LINKS} here={here} onAim={aim} />
+      <SectionLinks
+        label={copy.label}
+        links={planning ? PLANNED_LINKS : LINKS}
+        here={here}
+        onAim={aim}
+      />
     </PageBar>
   );
 }

@@ -6,10 +6,13 @@ import type { Basic } from "./basics";
 import { intentOf } from "./intent";
 import type { Findings } from "./intent";
 import { clean, lengthOf, numberOf, overlaps } from "./language";
+import type { Label } from "./labels";
 import { gearIn, lexiconFor } from "./lexicon";
 import { findNames, keptOf, membersOf, reallyAnimals, settledIn } from "./mentions";
 import type { Named } from "./mentions";
+import type { Goods } from "./products";
 import { calledHigh, readingsIn } from "./readings";
+import type { Aspect } from "./shop";
 import { objectOf, treatmentIn } from "./treatments";
 import type { Choice, Intent, TestValues, Topic } from "./types";
 import { wishesIn } from "./wishes";
@@ -29,6 +32,11 @@ export interface Query extends Findings {
   linked: boolean;
   /** A question about the method itself, as distinct from an animal or a reading in such a tank. */
   walstad?: "method" | "depth" | "filter" | "cycle" | "changes";
+  /** Things with a brand in the question, and what is asked about them. */
+  goods?: Goods;
+  /** The words of a shop, which stand for no single record. */
+  label?: Label;
+  aspect?: Aspect;
   /** The written answer that an everyday wording stands for. */
   basic?: Omit<Basic, "asks">;
   /** What is asked now about the illness of the answer before: "will he die", "what medicine". */

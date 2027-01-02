@@ -4,6 +4,7 @@ import { RECOMMEND_COPY } from "../../copy/recommend";
 import type { Species } from "../../data/schema";
 import { freeAmmonia, mixWater, saltDose, settledNitrate } from "../../domain/calculators";
 import {
+  adviceFrom,
   forecast,
   freshSoil,
   nitrateChange,
@@ -12,13 +13,15 @@ import {
   plannedWaterChange,
   summarise,
 } from "../../domain/chemistry";
+import type { WaterChange } from "../../domain/chemistry";
 import { parameterWindow, withAdditions } from "../../domain/compatibility";
 import type { ParameterWindow, SharedRange } from "../../domain/compatibility";
+import { dayNumber } from "../../domain/days";
 import { waterLitres } from "../../domain/geometry";
 import { countName, listNames, pluralName } from "../../domain/names";
 import { COMFORT_PERCENT, FULL_PERCENT } from "../../domain/additions";
 import { nitrateTarget, outside } from "../../domain/limits";
-import { readiness, untested } from "../../domain/readings";
+import { ADD_ANIMALS_JOB, animalsInside, readiness, untested } from "../../domain/readings";
 import { isHarmedBySalt } from "../../domain/salt";
 import { arrivalDay, oldTankGroup } from "../../domain/order";
 import { stockingOrder } from "../../domain/schedule";
@@ -46,6 +49,7 @@ import { ADD_ANY, JUST_STARTED } from "../intent";
 import { calledHigh } from "../readings";
 import type { AnswerSource, Reason, TestValues } from "../types";
 import {
+  filterProof,
   changeVolume,
   holdReasons,
   nameOfRecord,
@@ -266,7 +270,7 @@ export function answerReading(c: Context): Draft {
         steps,
         reasons: [
           nitrate === undefined ? null : reason(nitrate > 0 ? s.nearlyProven : s.noNitrate),
-          reason(fresh ? say.walstad.wait : say.cycle.proof),
+          reason(fresh ? say.walstad.wait : filterProof(c)),
           ...problems,
           ...fine,
         ],
@@ -850,6 +854,14 @@ function routineText(c: Context): string {
   return everyDays < 7 ? s.changeTwice(percent, litres) : s.changeWeekly(percent, litres);
 }
 
+/** Where nitrate settles, in the words of the forecast in Plan, or null while it has not settled there. */
+function settlesInPlan({ design, kb }: Context, waterChange: WaterChange): string | null {
+  const days = design.status === "running" ? 42 : 84;
+  const points = forecast(design, kb, { days, method: "fishless", waterChange });
+  const line = adviceFrom(points).find(({ id }) => id === "nitrate-settles");
+  return line ? `${line.text}.` : null;
+}
+
 export function answerWaterChange(c: Context): Draft {
   const { q, design, kb, prefs } = c;
   const s = say.water;
@@ -948,7 +960,7 @@ export function answerWaterChange(c: Context): Draft {
       high?.everyDays ? reason(s.changeRepeat(high.everyDays)) : null,
       urgent || high ? reason(`${s.changeRoutine} ${routine}`) : null,
       co2 === "injected" && lightLevel === "high" ? reason(s.changeCo2) : null,
-      reason(s.changeSettles(Math.round(settled))),
+      reason(settlesInPlan(c, { percent, everyDays }) ?? s.changeSettles(Math.round(settled))),
       ...prepare,
       ...(how
         ? quote(c, ["weekly-and-monthly-maintenance"], 4, "weekly water change siphon refill")
@@ -958,8 +970,6 @@ export function answerWaterChange(c: Context): Draft {
 }
 
 /* --------------------------------------------------------------- cycle */
-
-const DAY_MS = 86_400_000;
 
 /** The readings of ammonia and nitrite for a sentence. Null when nobody tested for it. */
 const toxinTexts = (test: TestValues | null): [string | null, string | null] => {
@@ -997,7 +1007,7 @@ export function answerCycle(c: Context): Draft {
       verdict: "info",
       headline: s.steps,
       steps: guideSteps(c, "fishless-cycling"),
-      reasons: [reason(s.proof)],
+      reasons: [reason(filterProof(c))],
       sources,
       followUps: [say.ask.speedCycle, say.ask.whenFish, say.ask.order],
     };
@@ -1058,7 +1068,7 @@ export function answerCycle(c: Context): Draft {
       headline: aboutCycle ? whether : when,
       reasons: [
         lastTest ?? reason(s.noTest),
-        empty ? reason(s.proof) : null,
+        empty ? reason(filterProof(c)) : null,
         aboutCycle || empty
           ? null
           : reason(
@@ -1079,7 +1089,8 @@ export function answerCycle(c: Context): Draft {
   const { ammoniaPeak, nitritePeak } = summarise(points.slice(0, ready + 1));
   const elapsed =
     cycling && design.startedAt
-      ? Math.max(0, Math.floor((now.getTime() - Date.parse(design.startedAt)) / DAY_MS))
+      ? // Calendar days, as the jobs in Plan count them.
+        Math.max(0, dayNumber(now) - dayNumber(design.startedAt))
       : 0;
   const left = ready - elapsed;
   const later = ready < points.length ? laterGroup(c) : null;
@@ -1093,7 +1104,7 @@ export function answerCycle(c: Context): Draft {
         elapsed > 0 ? reason(s.day(elapsed)) : null,
         reason(s.readyAround(ready)),
         lastTest,
-        reason(s.proof),
+        reason(filterProof(c)),
       ],
       actions: [{ type: "open-page", page: "plan", label: say.actions.openPlan }],
       sources: citeArticles(kb, "stocking-order", "fishless-cycling"),
@@ -1122,9 +1133,9 @@ export function answerCycle(c: Context): Draft {
         ? s.wait(weeks)
         : s.after(weeks),
     reasons: [
-      cycling ? reason(s.day(elapsed + 1)) : null,
+      cycling ? reason(s.day(Math.max(1, elapsed))) : null,
       lastTest ?? (cycling ? reason(s.noTest) : null),
-      reason(s.proof),
+      reason(filterProof(c)),
       old &&
         reason(
           RECOMMEND_COPY.cautions.oldTank(
@@ -1132,7 +1143,10 @@ export function answerCycle(c: Context): Draft {
             ready + arrivalDay(old.stage),
           ),
         ),
-      reason(s.peak(String(round1(ammoniaPeak)), String(round1(nitritePeak)))),
+      // Behind a tank that holds animals or is nearly ready.
+      left > 3 && animalsInside(design) !== "yes"
+        ? reason(s.peak(String(round1(ammoniaPeak)), String(round1(nitritePeak))))
+        : null,
       reason(s.seed),
       reason(s.readyDetail),
     ],
@@ -1161,7 +1175,10 @@ function laterGroup(c: Context): (StockingStage & { species: Species[] }) | null
   }));
   const found = asked.size
     ? stages.find((stage) => stage.species.some((x) => asked.has(x.id)))
-    : stages[0];
+    : // Groups that are in already wait for nothing.
+      /\bcycl/.test(c.q.text)
+      ? stages[0]
+      : stages.find((_, i) => !c.design.tasksDone[`${ADD_ANIMALS_JOB}${i + 1}`]);
   return found && found.week > 0 ? found : null;
 }
 

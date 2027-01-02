@@ -29,6 +29,12 @@ export const levelOfPlants = ({ plants, tank }: Pick<TankDesign, "plants" | "tan
     }, 0),
   );
 
+/**
+ * Whether a plant lives with its leaves under water. Shops also sell house plants for tanks, which drown there, and some
+ * that grow with only their roots in it. No page offers or plans those as plants under water.
+ */
+export const growsUnderWater = ({ underwater }: Pick<Plant, "underwater">): boolean => !underwater;
+
 interface Pots {
   plant: Plant;
   count: number;

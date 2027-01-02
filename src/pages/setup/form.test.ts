@@ -2,6 +2,7 @@ import { describe, expect, test } from "vite-plus/test";
 import { fixtureKb } from "../../domain/planning.fixtures";
 import { DEFAULT_ANSWERS, recommend } from "../../domain/recommend";
 import {
+  answer,
   answersFrom,
   assume,
   EMPTY_FORM,
@@ -196,5 +197,20 @@ describe("answers that follow from others", () => {
   test("furniture that carries the tank takes the place of a stand", () => {
     expect(answersFrom(plan({ support: "furniture" })).owned).toEqual(["stand"]);
     expect(answersFrom(plan({ support: "floor" })).owned).toEqual([]);
+  });
+});
+
+describe("a starter kit that was chosen", () => {
+  const tank = { lengthCm: 51, widthCm: 25, heightCm: 30 };
+  const form = plan({ sizeMode: "preset", tank, light: "low", kit: "tank-kit-38" });
+
+  test("stays while the answers leave it alone", () => {
+    expect(answer(form, { experience: "new" }).kit).toBe("tank-kit-38");
+  });
+
+  test("goes with another tank or a stronger light", () => {
+    expect(answer(form, { tank: { ...tank, lengthCm: 76 } }).kit).toBeNull();
+    expect(answer(form, { light: "high" }).kit).toBeNull();
+    expect(answer(form, { sizeMode: "space" }).kit).toBeNull();
   });
 });

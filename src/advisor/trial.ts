@@ -73,8 +73,8 @@ export const suitsWater = (
 ): boolean =>
   holds(item.tempC, water.tempC) && holds(item.ph, water.ph) && holds(item.gh, water.gh);
 
-/** What people mean by "a snail" or "some shrimp", when nothing speaks against it. */
-const USUAL: ReadonlySet<string> = new Set(["nerite-snail", "cherry-shrimp"]);
+/** What people mean by "a snail", "some shrimp" or "a pleco", when nothing speaks against it. */
+const USUAL: ReadonlySet<string> = new Set(["nerite-snail", "cherry-shrimp", "bristlenose-pleco"]);
 
 /** How well an animal suits this tank and this keeper, before looking at its neighbours. */
 export function suitability(c: Context, s: Species): number {

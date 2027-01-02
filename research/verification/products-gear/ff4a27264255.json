@@ -1,0 +1,313 @@
+{
+ "file": "products-gear",
+ "ids": [
+  "aqueon-adjustable-heater-50w",
+  "aqueon-adjustable-heater-100w",
+  "aqueon-adjustable-heater-150w",
+  "aqueon-pro-heater-50w",
+  "aqueon-pro-heater-100w",
+  "aqueon-pro-heater-150w",
+  "aqueon-pro-heater-200w",
+  "aqueon-pro-heater-300w",
+  "eheim-jager-50w",
+  "eheim-jager-75w",
+  "eheim-jager-100w",
+  "eheim-jager-150w"
+ ],
+ "hashes": {
+  "aqueon-adjustable-heater-50w": "ce5418e307b2",
+  "aqueon-adjustable-heater-100w": "258e2cff9cf4",
+  "aqueon-adjustable-heater-150w": "a241f6a32603",
+  "aqueon-pro-heater-50w": "d0e20e7fbd76",
+  "aqueon-pro-heater-100w": "34d840b5bbc5",
+  "aqueon-pro-heater-150w": "755d2bfa6a91",
+  "aqueon-pro-heater-200w": "0b4475a09431",
+  "aqueon-pro-heater-300w": "7a09868e0688",
+  "eheim-jager-50w": "a3519c23e324",
+  "eheim-jager-75w": "228041018417",
+  "eheim-jager-100w": "3faac02d5b17",
+  "eheim-jager-150w": "fa03ae272411"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "aqueon-adjustable-heater-50w",
+  "aqueon-adjustable-heater-100w",
+  "aqueon-adjustable-heater-150w",
+  "aqueon-pro-heater-50w",
+  "aqueon-pro-heater-100w",
+  "aqueon-pro-heater-150w",
+  "aqueon-pro-heater-200w",
+  "aqueon-pro-heater-300w",
+  "eheim-jager-50w",
+  "eheim-jager-75w",
+  "eheim-jager-100w",
+  "eheim-jager-150w"
+ ],
+ "corrections": [
+  {
+   "id": "aqueon-adjustable-heater-50w",
+   "path": "makerTankL",
+   "current": "[25,76]",
+   "proposed": "[19,76]",
+   "reason": "Aqueon's wattage chart specifies 5 to 20 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/educational/aq_heater_wattage_chart.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-adjustable-heater-50w",
+   "path": "sizeCm",
+   "current": "[8.9,3.8,26.4]",
+   "proposed": "[3.5,3.5,22.2]",
+   "reason": "Aqueon's catalog distinguishes the heater from its packaging. The item measures 1.375 by 1.375 by 8.75 inches, also confirmed by Chewy.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=35",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-adjustable-heater-50w",
+   "path": "watchOut",
+   "current": "\"The maker says up to 76 L, which assumes a room that is already mild. In a cold room, go one size up. The glass can crack if the heater runs out of water, so unplug it before a water change.\"",
+   "proposed": "\"The 76 L rating assumes a mild room. In a cold room, go one size up. Keep the rubber guard fitted. Unplug the heater and let it cool in water for at least 30 minutes before exposing it.\"",
+   "reason": "Aqueon requires the protective guard and specifies a 30-minute cooling period before removal. Simply unplugging a hot glass heater immediately before exposing it leaves a burn and breakage risk.",
+   "sourceUrl": "https://www.aqueon.com/articles/fish-tank-heater-tips-for-cold-weather",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-adjustable-heater-100w",
+   "path": "makerTankL",
+   "current": "[76,151]",
+   "proposed": "[57,151]",
+   "reason": "Aqueon's wattage chart specifies 15 to 40 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/educational/aq_heater_wattage_chart.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-adjustable-heater-100w",
+   "path": "sizeCm",
+   "current": "[8.9,3.8,29.2]",
+   "proposed": "[3.5,3.5,26.2]",
+   "reason": "The manufacturer's item dimensions are 1.375 by 1.375 by 10.325 inches. Chewy reports the same measurements.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=35",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-adjustable-heater-100w",
+   "path": "watchOut",
+   "current": "\"The dial is a guide, so check it against a separate thermometer for the first few days. It is a glass tube: keep it away from large cichlids and heavy rocks, and unplug it before the water level drops.\"",
+   "proposed": "\"Check the dial against a separate thermometer. Keep the rubber guard fitted and the glass away from heavy rocks and large fish. Unplug it and let it cool in water for at least 30 minutes before exposing it.\"",
+   "reason": "Aqueon requires the protective guard and a cooling period before removal to reduce the risks associated with hot glass.",
+   "sourceUrl": "https://www.aqueon.com/articles/fish-tank-heater-tips-for-cold-weather",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-adjustable-heater-150w",
+   "path": "makerTankL",
+   "current": "[151,208]",
+   "proposed": "[114,208]",
+   "reason": "Aqueon's wattage chart specifies 30 to 55 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/educational/aq_heater_wattage_chart.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-adjustable-heater-150w",
+   "path": "sizeCm",
+   "current": "[8.9,3.8,33]",
+   "proposed": "[3.5,3.5,30.2]",
+   "reason": "The manufacturer's item dimensions and Chewy listing both give 1.375 by 1.375 by 11.875 inches. The installation manual gives a longer nominal overall length of 33 cm, so retaining that installation allowance is sensible.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=35",
+   "confidence": "medium",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-adjustable-heater-150w",
+   "path": "watchOut",
+   "current": "\"One large heater that sticks on can overheat a whole tank. Two smaller ones share the work and the risk, often for a similar price.\"",
+   "proposed": "\"A heater that sticks on can overheat the tank. Two smaller heaters share the risk but usually cost more. Keep the rubber guard fitted and unplug the heater before lowering the water level.\"",
+   "reason": "Two smaller adjustable heaters currently cost substantially more than one 150 W heater. The glass heater manual also explicitly prohibits operation without the rubber guard.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/-/media/95269E7490304CB7901682645CF9CECA.ashx#page=5",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-adjustable-heater-150w",
+   "path": "sources.1",
+   "current": "{\"title\":\"Walmart: Aqueon submersible aquarium heater listing\",\"url\":\"https://www.walmart.com/ip/400093919\"}",
+   "proposed": "{\"title\":\"Chewy: Aqueon glass adjustable heater, 150 W\",\"url\":\"https://www.chewy.com/aqueon-glass-adjustable-aquarium/dp/185014\"}",
+   "reason": "The Walmart link opens the 200 W model and does not offer the 150 W variant. Chewy lists the correct model at $44.95.",
+   "sourceUrl": "https://www.chewy.com/aqueon-glass-adjustable-aquarium/dp/185014",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-pro-heater-50w",
+   "path": "makerTankL",
+   "current": "[25,76]",
+   "proposed": "[19,76]",
+   "reason": "Aqueon's Pro heater manual specifies 5 to 20 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/-/media/7CDB2F609DAB40C2BAF068DAF1DB9650.ashx#page=5",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-pro-heater-50w",
+   "path": "summary",
+   "current": "\"A 50 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or tips over in the tank.\"",
+   "proposed": "\"A 50 W heater in a shatterproof plastic case, adjustable from 20 to 31 degrees C. It shuts off if it overheats or the top tilts below the bottom. It can still heat when horizontal.\"",
+   "reason": "The gravity switch only trips when the top drops below the bottom. A heater that falls onto its side can continue heating and must remain fully submerged.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-pro-heater-100w",
+   "path": "makerTankL",
+   "current": "[76,151]",
+   "proposed": "[57,151]",
+   "reason": "The Pro heater manual specifies 15 to 40 US gallons. The current product page also supports the 151 L upper limit.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/-/media/7CDB2F609DAB40C2BAF068DAF1DB9650.ashx#page=5",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-pro-heater-100w",
+   "path": "sizeCm",
+   "current": "[3.8,4.4,26.7]",
+   "proposed": "[3.8,4.4,26.4]",
+   "reason": "The manufacturer's catalog specifies a heater length of 10.375 inches, which converts to 26.4 cm.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=36",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-pro-heater-100w",
+   "path": "summary",
+   "current": "\"A 100 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or tips over in the tank.\"",
+   "proposed": "\"A 100 W heater in a shatterproof plastic case, adjustable from 20 to 31 degrees C. It shuts off if it overheats or the top tilts below the bottom. It can still heat when horizontal.\"",
+   "reason": "The gravity switch only trips when the top drops below the bottom. A heater that falls onto its side can continue heating and must remain fully submerged.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-pro-heater-150w",
+   "path": "makerTankL",
+   "current": "[151,208]",
+   "proposed": "[114,208]",
+   "reason": "The Pro heater manual specifies 30 to 55 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/-/media/7CDB2F609DAB40C2BAF068DAF1DB9650.ashx#page=5",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-pro-heater-150w",
+   "path": "summary",
+   "current": "\"A 150 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or tips over in the tank.\"",
+   "proposed": "\"A 150 W heater in a shatterproof plastic case, adjustable from 20 to 31 degrees C. It shuts off if it overheats or the top tilts below the bottom. It can still heat when horizontal.\"",
+   "reason": "The gravity switch only trips when the top drops below the bottom. A heater that falls onto its side can continue heating and must remain fully submerged.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-pro-heater-200w",
+   "path": "makerTankL",
+   "current": "[208,284]",
+   "proposed": "[189,284]",
+   "reason": "The Pro heater manual specifies 50 to 75 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/-/media/7CDB2F609DAB40C2BAF068DAF1DB9650.ashx#page=5",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-pro-heater-200w",
+   "path": "summary",
+   "current": "\"A 200 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or tips over in the tank.\"",
+   "proposed": "\"A 200 W heater in a shatterproof plastic case, adjustable from 20 to 31 degrees C. It shuts off if it overheats or the top tilts below the bottom. It can still heat when horizontal.\"",
+   "reason": "The gravity switch only trips when the top drops below the bottom. A heater that falls onto its side can continue heating and must remain fully submerged.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-pro-heater-300w",
+   "path": "makerTankL",
+   "current": "[284,379]",
+   "proposed": "[246,379]",
+   "reason": "The manual starts the recommended range at 65 US gallons. Its sizing table and the current product page support use up to 100 US gallons, although the older specification table stops at 90.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/-/media/7CDB2F609DAB40C2BAF068DAF1DB9650.ashx#page=5",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "aqueon-pro-heater-300w",
+   "path": "summary",
+   "current": "\"A 300 W heater in a shatterproof plastic case, set with a dial from 20 to 31 degrees C. It shuts off if it overheats or tips over in the tank.\"",
+   "proposed": "\"A 300 W heater in a shatterproof plastic case, adjustable from 20 to 31 degrees C. It shuts off if it overheats or the top tilts below the bottom. It can still heat when horizontal.\"",
+   "reason": "The gravity switch only trips when the top drops below the bottom. A heater that falls onto its side can continue heating and must remain fully submerged.",
+   "sourceUrl": "https://www.aqueon.com/products/heating/pro-adjustable-aquarium-heater",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-jager-50w",
+   "path": "watchOut",
+   "current": "\"Leave it in the tank for 20 to 30 minutes before you plug it in, and keep the water above the minimum mark. At 23 cm it stands tall in a shallow nano tank.\"",
+   "proposed": "\"Mount it upright with water above the minimum mark. It is 24.3 cm tall. Wait 20 to 30 minutes before plugging it in. Unplug it and let it cool in water for at least 30 minutes before removal.\"",
+   "reason": "EHEIM specifies 243 mm for model 3612, requires vertical installation and warns of burns and fire if the hot heater is removed without cooling.",
+   "sourceUrl": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-jager-75w",
+   "path": "watchOut",
+   "current": "\"The maker’s range assumes a lid and a room at 21 degrees C. Some shops advise no more than about 75 L for this size.\"",
+   "proposed": "\"The rating assumes a lid and a room at 21 degrees C. Mount it upright with water above the minimum mark. Unplug it and let it cool in water for at least 30 minutes before removal.\"",
+   "reason": "EHEIM requires vertical installation and warns of overheating below the minimum water level and burns or fire from premature removal.",
+   "sourceUrl": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-jager-100w",
+   "path": "watchOut",
+   "current": "\"It needs about 31 cm of space and should stand upright. The maker’s upper figure of 150 L is optimistic for an open tank.\"",
+   "proposed": "\"Allow 32 cm for upright installation and keep water above the minimum mark. The 150 L rating assumes a lid. Unplug it and let it cool in water for at least 30 minutes before removal.\"",
+   "reason": "EHEIM specifies 319 mm for model 3614 and requires vertical installation. Its manual warns of burns and fire if the heater is removed before cooling.",
+   "sourceUrl": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "eheim-jager-150w",
+   "path": "watchOut",
+   "current": "\"EHEIM says 200 to 300 L, while some shops say 150 to 230 L. Choose by the lower range unless the tank has a lid and the room stays warm. The manual says not to run it from a timer or a second controller.\"",
+   "proposed": "\"Use the lower 150 to 230 L range unless the tank has a lid and a warm room. Mount it upright above the minimum water depth. Avoid timers and extra controllers. Unplug it and let it cool in water for at least 30 minutes before removal.\"",
+   "reason": "EHEIM requires upright installation, minimum immersion and a 30-minute cooling period to prevent overheating, burns and fire. The older manual also supports the existing controller warning.",
+   "sourceUrl": "https://www.eheim.com/media/05/c6/73/1706018432/3611_3619_thermocontrol.pdf#page=3",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "aqueon-pro-heater-50w",
+   "note": "Aqueon still lists this model, but Chewy and Josh's Frogs mark it discontinued. I could not confirm current US stock or a current selling price."
+  },
+  {
+   "id": "aqueon-adjustable-heater-150w",
+   "note": "Aqueon's item dimensions and Chewy give 30.2 cm, while the manual gives 33 cm overall. Allow 33 cm for installation."
+  },
+  {
+   "id": "aqueon-pro-heater-150w",
+   "note": "US listings and mixed customer reviews are confirmed, but I could not verify that discounted listings represent a general sell-off."
+  }
+ ]
+}

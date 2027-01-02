@@ -22,17 +22,6 @@ export const isPiece = ({ id }: Issue): boolean => /^(wood|rock)-/.test(id);
 export const isGround = (issue: Issue): boolean =>
   isPiece(issue) || /^(substrate|soil)-/.test(issue.id);
 
-/** Notes on these say that two things in the plan do not suit each other. The other notes are advice on keeping the animals. */
-const CONFLICT_NOTES: ReadonlySet<Issue["topic"]> = new Set([
-  "temperature",
-  "ph",
-  "hardness",
-  "flow",
-  "substrate",
-  "plants",
-  "cover",
-]);
-
 /** Rules about equipment that the plan checks for itself as well. */
 const PART_OF: Readonly<Partial<Record<string, Part>>> = {
   jumpers: "lid",
@@ -60,8 +49,9 @@ function isTested(issue: Issue, tested: ReadonlySet<Reading["measure"]>): boolea
 }
 
 /**
- * Animals, water, materials and plants that do not go together, most serious first. `tested` are the values whose
- * reading already asks for a change. Whether the filter is ready is left to the readings and the stage of the tank.
+ * What to fix about animals, water, materials and plants, most serious first: the items of `sortIssues`, which Stock and
+ * Tank count as well. `tested` are the values whose reading already asks for a change. Whether the filter is ready is
+ * left to the readings and the stage of the tank.
  */
 export const conflicts = (
   issues: readonly Issue[],
@@ -69,8 +59,7 @@ export const conflicts = (
   tested: ReadonlySet<Reading["measure"]>,
 ): Issue[] =>
   issues
-    .filter((i) => i.topic !== "cycle" && (i.severity !== "note" || CONFLICT_NOTES.has(i.topic)))
-    .filter((i) => !isCovered(i, checks) && !isTested(i, tested))
+    .filter((i) => i.topic !== "cycle" && !isCovered(i, checks) && !isTested(i, tested))
     .toSorted((a, b) => RANK[a.severity] - RANK[b.severity]);
 
 /** Where the reader can do something about it. */

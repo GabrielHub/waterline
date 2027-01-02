@@ -17,6 +17,7 @@ import { Finder } from "./Finder";
 import { useAssessments, useKeptPlace, usePreview } from "./hooks";
 import { LevelBar, LevelBelow, LevelText } from "./Level";
 import type { LevelPreview } from "./Level";
+import { stopAbove } from "./logic/stop";
 import { percentText } from "./logic/text";
 import { Problems } from "./Problems";
 import { applyWithUndo } from "./shared/undo";
@@ -106,13 +107,18 @@ function Stock({ kb }: { kb: Kb }) {
 
   const shown = preview?.result ?? result;
   const level = percentText(shown.percent);
+  const stop = preview ? null : stopAbove(fix.items);
   const levelProps = { result, preview, issues: fix.items, onProblems: showProblems };
 
   return (
     <Page
       title={level}
       name={common.pages.stock.title}
-      spokenTitle={stockCopy.level.headline(level, stockCopy.level.bands[shown.band])}
+      spokenTitle={
+        stop
+          ? stockCopy.level.headlineStop(level, stop.title)
+          : stockCopy.level.headline(level, stockCopy.level.bands[shown.band])
+      }
       titleLike="100%"
       titleMax={236}
       sink={shown.percent / 100}

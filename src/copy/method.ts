@@ -211,6 +211,7 @@ export const method = {
       plants: "Plants",
       materials: "Materials",
       equipment: "Equipment",
+      products: "Products",
       problems: "Health and algae",
       articles: "Guides",
       glossary: "Glossary",

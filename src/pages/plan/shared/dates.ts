@@ -1,4 +1,4 @@
-import { dayNumber, dayText } from "../../../domain/days";
+import { dayNumber, dayStart, dayText } from "../../../domain/days";
 
 /** The local calendar day of a moment, as a date field wants it: "2026-05-19". */
 export function dayOf(iso: string): string {
@@ -18,6 +18,13 @@ export function fromDay(day: string, now = new Date()): string | null {
   if (day === dayOf(now.toISOString())) return now.toISOString();
   const noon = new Date(`${day}T12:00:00`);
   return Number.isNaN(noon.getTime()) || noon > now ? null : noon.toISOString();
+}
+
+/** Noon of yesterday. */
+export function dayBefore(now = new Date()): string {
+  const noon = new Date(dayStart(dayNumber(now) - 1));
+  noon.setHours(12);
+  return noon.toISOString();
 }
 
 const withYear = new Intl.DateTimeFormat("en-GB", {

@@ -1,7 +1,7 @@
 import { RECOMMEND_COPY } from "../../copy/recommend";
 import { setupCopy } from "../../copy/setup";
 import type { Kb } from "../../data";
-import { budget, COLD_ROOM_C, DEFAULT_PRICE_PER_KWH } from "../../domain/budget";
+import { budget, COLD_ROOM_C, DEFAULT_PRICE_PER_KWH, kitFor } from "../../domain/budget";
 import type { BudgetResult } from "../../domain/budget";
 import { readyDay, staysClear } from "../../domain/chemistry";
 import { checkTank } from "../../domain/compatibility";
@@ -65,7 +65,8 @@ export const setupPrice = (cost: BudgetResult): string => roughly(cost.setup.mid
 /** What the answers say is there already is not paid for again. */
 function withOwned(design: TankDesign, form: SetupForm): TankDesign {
   const owned = [...new Set([...(design.costs?.owned ?? []), ...ownedIn(form)])];
-  const costs = { owned, roomTempC: COLD_ROOM_C, pricePerKwh: DEFAULT_PRICE_PER_KWH };
+  const usual = { roomTempC: COLD_ROOM_C, pricePerKwh: DEFAULT_PRICE_PER_KWH };
+  const costs = { ...usual, ...design.costs, owned };
   return owned.length ? { ...design, costs } : design;
 }
 
@@ -219,6 +220,8 @@ export function personalise(
     if (!dark) design = next;
     said.push({ id: "sun", text: dark ? setupCopy.report.sunFix : copy.sun });
   }
+  const box = form.kit ? kitFor(design, kb, ownedIn(form), form.kit) : null;
+  if (box) design = withEquipment({ ...design, ...box.patch }, {});
   if (!startsWell(design, kb)) said.push({ id: "slowStart", text: copy.slowStart });
   if (form.bed !== "walstad" && form.light === "high" && design.equipment.co2 !== "injected")
     said.push({ id: "noGas", text: copy.noGas });
@@ -247,6 +250,8 @@ export function personalise(
   }
   const late = oldTankLine(design, kb);
   if (late) cautions.push(late);
+  const kit = cost.oneOff.find(({ id }) => id === "kit")?.detail;
+  if (kit) reasons.push({ id: "kit", text: copy.kit(kit) });
   if (percent <= 75) reasons.push({ id: "margin", text: why.margin(Math.round(percent)) });
   if (!time.fits && form.minutes !== null)
     cautions.push({
@@ -268,8 +273,12 @@ export function personalise(
 
 const planFor =
   (form: SetupForm, kb: Kb, prefs: Preferences) =>
-  (answers: SetupAnswers): Recommendation[] =>
-    recommend(answers, kb, { prefs }).map((r) => personalise(r, form, kb, prefs));
+  (answers: SetupAnswers): Recommendation[] => {
+    const plans = recommend(answers, kb, { prefs }).map((r) => personalise(r, form, kb, prefs));
+    // Whoever chose a starter kit gets the plans that it is good enough for.
+    const inKit = form.kit ? plans.filter(({ design }) => design.costs?.kit) : [];
+    return inKit.length ? inKit : plans;
+  };
 
 /** Up to three complete tanks for a plan. */
 export function suggestionsFor(form: SetupForm, kb: Kb, prefs: Preferences): Recommendation[] {
@@ -287,9 +296,14 @@ export const savingsFor = (
 ): OverBudget | null =>
   form.budgetUsd === null
     ? null
-    : overBudget(plans, answersFrom(form), kb, prefs, (answers) =>
+    : overBudget(
+        plans,
+        answersFrom(form),
+        kb,
+        prefs,
         // What it takes to be there already is not paid for in the finished plan either.
-        planFor({ ...form, owned: answers.owned ?? [] }, kb, prefs)(answers),
+        (answers) => planFor({ ...form, owned: answers.owned ?? [] }, kb, prefs)(answers),
+        true,
       );
 
 type Blocker = "size" | "place" | "water" | "temperature";

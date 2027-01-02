@@ -39,6 +39,12 @@ const WEAK_HIT = 0.3;
  */
 export function rankHits(hits: readonly SearchHit<"species">[], query: string): Species[] {
   const asked = terms(query);
+  const typed = words(query).join(" ");
+  // "Pleco" is short for a whole family. "Plecostomus", a trade name of one of them, comes down to the same word.
+  const isShorthand = (s: Species): boolean => {
+    const names = [s.name, ...s.aliases].filter((name) => terms(name).join(" ") === typed);
+    return names.length > 0 && names.every((name) => words(name).join(" ") !== typed);
+  };
   const inTitle = (s: Species): number => {
     const title = terms(s.name);
     if (asked.every((word) => title.includes(word))) return 5;
@@ -59,7 +65,8 @@ export function rankHits(hits: readonly SearchHit<"species">[], query: string): 
 
   const named = ranked(
     hits.filter((hit) => hit.named),
-    ({ item, named }) => (named === "in-full" ? 100 : inTitle(item)) + appeal(item),
+    ({ item, named }) =>
+      (named === "in-full" && !isShorthand(item) ? 100 : inTitle(item)) + appeal(item),
   );
   const relatives = ranked(
     hits.filter((hit) => !hit.named && inFamily(hit.item)),

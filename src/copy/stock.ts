@@ -79,6 +79,10 @@ export const stockCopy = {
     fullMark: "full",
     bands: names.bandsNow,
     headline: (percent: string, band: string) => `Stocking level ${percent}, ${band}`,
+    /** The same for somebody who listens, when a serious problem comes before the level. */
+    headlineStop: (percent: string, problem: string) => `Stocking level ${percent}. ${problem}`,
+    /** In place of the level in a line without room for the problem. */
+    attention: "Needs attention",
     empty: "No animals yet",
     emptyDetail: "Add animals to see how much of your tank’s estimated capacity they’ll use.",
     /**
@@ -265,6 +269,7 @@ export const stockCopy = {
     prefersWater: (range: string) => `Prefers ${range}`,
     poorChoice: "Unsuitable for most home tanks",
     onlyOne: "Keep only one",
+    onlyOneMale: "Keep only one male",
     full: "No room for one more",
     roomBelowGroup: (room: number, group: number) =>
       `Room for ${room}. You need ${group} to complete the group.`,
@@ -305,7 +310,10 @@ export const stockCopy = {
     more: (n: number) =>
       n > 99 ? "room for many more" : n === 1 ? "room for 1 more" : `room for ${n} more`,
     noMore: "no room for more",
+    /** There may be room, but this animal is part of a serious problem. */
+    fixFirst: "see what to fix first",
     alone: "keep only one",
+    aloneMale: "keep only one male",
     pair: "keep one pair",
     tooSmall: "tank too small",
     belowGroup: (min: number) => `needs a group of ${min} or more`,
@@ -335,6 +343,11 @@ export const stockCopy = {
     removeAll: (animals: string): Action => ({
       label: `Remove the ${animals}`,
       done: `Removed all ${animals}`,
+    }),
+    /** The same for animals that live in the tank. The button takes them off the list, and nobody can do that first. */
+    rehomed: (animals: string): Action => ({
+      label: `I moved ${animals} out`,
+      done: `Removed ${animals}`,
     }),
     heaterTo: (temp: string): Action => ({
       label: `Set the heater to ${temp}`,

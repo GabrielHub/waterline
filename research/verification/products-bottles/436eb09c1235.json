@@ -1,0 +1,115 @@
+{
+ "file": "products-bottles",
+ "ids": [
+  "hikari-betta-bio-gold-070-oz",
+  "hikari-bio-pure-frozen-bloodworms-35-oz",
+  "san-francisco-bay-brand-frozen-bloodworms-16-oz-flat-pack",
+  "tetra-tetramin-tropical-flakes",
+  "tetra-tetracolor-tropical-flakes",
+  "omega-one-freshwater-flakes-22-oz",
+  "northfin-community-formula-1-mm",
+  "new-life-spectrum-probiotix-regular-150-g",
+  "fluval-bug-bites-tropical-granules",
+  "fluval-bug-bites-tropical-flakes",
+  "fluval-bug-bites-bottom-feeder-granules",
+  "fluval-bug-bites-algae-crisps"
+ ],
+ "hashes": {
+  "hikari-betta-bio-gold-070-oz": "56523661d829",
+  "hikari-bio-pure-frozen-bloodworms-35-oz": "61892ddea82d",
+  "san-francisco-bay-brand-frozen-bloodworms-16-oz-flat-pack": "816d961d2a46",
+  "tetra-tetramin-tropical-flakes": "6c0ab619733f",
+  "tetra-tetracolor-tropical-flakes": "2cb82d76597e",
+  "omega-one-freshwater-flakes-22-oz": "b01c174a0d24",
+  "northfin-community-formula-1-mm": "75f0fa8afca3",
+  "new-life-spectrum-probiotix-regular-150-g": "f66050ecb0f4",
+  "fluval-bug-bites-tropical-granules": "d1ea87a10f6a",
+  "fluval-bug-bites-tropical-flakes": "c7f86d284b37",
+  "fluval-bug-bites-bottom-feeder-granules": "9913f8028ac1",
+  "fluval-bug-bites-algae-crisps": "0533d02968ca"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hikari-betta-bio-gold-070-oz",
+  "hikari-bio-pure-frozen-bloodworms-35-oz",
+  "san-francisco-bay-brand-frozen-bloodworms-16-oz-flat-pack",
+  "tetra-tetramin-tropical-flakes",
+  "tetra-tetracolor-tropical-flakes",
+  "omega-one-freshwater-flakes-22-oz",
+  "northfin-community-formula-1-mm",
+  "new-life-spectrum-probiotix-regular-150-g",
+  "fluval-bug-bites-tropical-granules",
+  "fluval-bug-bites-tropical-flakes",
+  "fluval-bug-bites-bottom-feeder-granules",
+  "fluval-bug-bites-algae-crisps"
+ ],
+ "corrections": [
+  {
+   "id": "hikari-bio-pure-frozen-bloodworms-35-oz",
+   "path": "summary",
+   "current": "\"Frozen midge larvae with added vitamins, sold in small cubes or a flat slab.\"",
+   "proposed": "\"Frozen midge larvae with added vitamins, sold in small cubes.\"",
+   "reason": "Hikari lists the 100 g pack as cubes. Its flat packs are 227 g and 454 g.",
+   "sourceUrl": "https://www.hikariusa.com/frozen_folder/blood_worms.html",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "san-francisco-bay-brand-frozen-bloodworms-16-oz-flat-pack",
+   "path": "watchOut",
+   "current": "\"It is far too much for one small tank and dries out in the freezer over time. Keep it as a treat beside a complete food, and wash your hands after use.\"",
+   "proposed": "\"Too much for one small tank. Keep frozen and use as a treat beside a complete food. Bloodworms can cause allergic reactions. Wash your hands after use and stop handling them if you react.\"",
+   "reason": "The manufacturer explicitly warns that handling bloodworms can cause allergic reactions that may worsen with repeated exposure. Handwashing alone does not address this risk.",
+   "sourceUrl": "https://sfbb.com/tips-hints/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "omega-one-freshwater-flakes-22-oz",
+   "path": "active.0",
+   "current": "\"whole salmon\"",
+   "proposed": "\"salmon\"",
+   "reason": "The current manufacturer ingredient list and Petco's 62 g product listing specify salmon. They explicitly identify the herring as whole.",
+   "sourceUrl": "https://www.petco.com/product/omega-one-freshwater-flakes",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "omega-one-freshwater-flakes-22-oz",
+   "path": "summary",
+   "current": "\"Flakes made mainly from whole fish such as salmon and herring.\"",
+   "proposed": "\"Flakes made with salmon and whole herring as the first two ingredients.\"",
+   "reason": "The current ingredient list does not identify the salmon as whole or establish that whole fish account for most of the flakes.",
+   "sourceUrl": "https://www.petco.com/product/omega-one-freshwater-flakes",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "northfin-community-formula-1-mm",
+   "path": "pack",
+   "current": "\"Bags in three sizes\"",
+   "proposed": "\"100 g, 250 g, 500 g, 1 kg and 2.5 kg bags\"",
+   "reason": "NorthFin lists five bag sizes for the 1 mm pellets. The cited retailer carries only three of them.",
+   "sourceUrl": "https://www.northfin.com/formulas/community-formula",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "fluval-bug-bites-algae-crisps",
+   "path": "watchOut",
+   "current": "\"At 43.5% protein this is not a mainly green diet, in spite of the name. Offer courgette and algae too, and remove leftovers the next morning.\"",
+   "proposed": "\"These crisps contain at least 43.5% protein, including insect protein. Offer courgette and algae too. Feed small portions and remove uneaten crisps after feeding.\"",
+   "reason": "Fluval recommends portions fish can finish in two minutes. Leaving excess crisps overnight risks water pollution, particularly in small shrimp tanks.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/bug-bites-algae-crisps-40-g-1-41-oz",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "omega-one-freshwater-flakes-22-oz",
+   "note": "I found no product-specific evidence that these flakes spoil faster than comparable flakes after opening."
+  }
+ ]
+}

@@ -18,11 +18,21 @@ export function groupOf({ everyDays, lastDone, dueIn }: Task, dated: boolean): J
   return everyDays === null ? "once" : "regular";
 }
 
+/** Everything to do today, and what is late. */
+export const dueJobs = (tasks: readonly Task[]): Task[] =>
+  tasks.filter((task) => groupOf(task, true) === "due");
+
 /** The next job with a date, for a day without any. Daily ones go without saying. */
 export const nextJob = (tasks: readonly Task[]): Task | undefined =>
   tasks
     .filter(({ everyDays, dueIn }) => everyDays !== 1 && dueIn !== null && dueIn > 0)
     .sort((a, b) => (a.dueIn ?? 0) - (b.dueIn ?? 0))[0];
+
+/** How long a job takes today, and how late it is, for a row that stands among the jobs of the day. */
+export function todayText({ minutes, overdue, dueIn }: Task): string {
+  const late = overdue && dueIn !== null ? copy.dueIn(dueIn) : null;
+  return [late, minutes ? copy.minutes(minutes) : null].filter(Boolean).join(", ");
+}
 
 /** How often, how long, and what it goes back to: "Once, 21 min, from your test on 27 Dec". */
 export function rhythmOf(task: Task): string {

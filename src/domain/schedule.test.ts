@@ -1,5 +1,7 @@
 import { afterEach, describe, expect, test, vi } from "vite-plus/test";
 import { FILTER_READY, FILTER_READY_WITH_ANIMALS } from "../copy/chemistry";
+import { SCHEDULE_COPY } from "../copy/schedule";
+import articles from "../data/kb/articles.json";
 import { FLUSH_PERCENT, forecast } from "./chemistry";
 import { fixtureKb, runningTank } from "./planning.fixtures";
 import { schedule, scheduleSummary, stockingOrder } from "./schedule";
@@ -287,6 +289,40 @@ describe("the day a job is due", () => {
 describe("starting a tank", () => {
   const start: Partial<TankDesign> = { status: "cycling", startedAt: "2026-06-13" };
 
+  test("tops ammonia up two days after the first dose, never together with it", () => {
+    const fresh = { status: "cycling", startedAt: "2026-06-11" } as const;
+    const waiting = plan({ ...fresh, tasksDone: {} });
+    expect(find(waiting, "setup-ammonia").overdue).toBe(true);
+    expect(find(waiting, "cycle-dose").dueIn).toBe(2);
+    const dosed = plan({ ...fresh, tasksDone: { "setup-ammonia": "2026-06-14" } });
+    expect(find(dosed, "cycle-dose").dueIn).toBe(1);
+  });
+
+  test("asks for no more ammonia on a day when the test shows enough of it", () => {
+    const tested = (ammonia: number, nitrite: number) =>
+      find(
+        plan({
+          status: "cycling",
+          startedAt: "2026-06-01",
+          tasksDone: { "setup-ammonia": "2026-06-02" },
+          tests: [{ id: "a", at: "2026-06-15T08:00:00", ammonia, nitrite }],
+        }),
+        "cycle-dose",
+      ).dueIn;
+    expect(tested(0, 1)).toBeLessThanOrEqual(0);
+    expect(tested(2, 0)).toBe(1);
+    expect(tested(0, 4)).toBe(1);
+  });
+
+  test("asks nobody to count animals before they are in the tank", () => {
+    const daily = (over: Partial<TankDesign>) =>
+      find(plan({ status: "cycling", tasksDone: {}, ...over }), "check").title;
+    expect(daily({})).toBe(SCHEDULE_COPY.tasks.checkEmpty.title);
+    expect(daily({ tasksDone: { "setup-animals-1": "2026-06-14" } })).toBe(
+      SCHEDULE_COPY.tasks.check.title,
+    );
+  });
+
   test("lists the setup in order, with animals only after the filter is ready", () => {
     const tasks = plan(start);
     expect(ids(tasks)).toEqual(expect.arrayContaining(["setup-fill", "cycle-test", "cycle-dose"]));
@@ -310,6 +346,21 @@ describe("starting a tank", () => {
     );
     for (const id of ["setup-flush", "cycle-test"])
       expect(find(tasks, id).why).toContain(FILTER_READY);
+  });
+
+  test("says how new animals move in, and that later groups are better kept apart first", () => {
+    const say = SCHEDULE_COPY.setup.addAnimals.arrive;
+    const [one, two] = ["setup-animals-1", "setup-animals-2"];
+    const tasks = plan(start);
+    expect(find(tasks, one).why).toContain(say.first);
+    expect(find(tasks, one).guides).toEqual(["acclimation-methods"]);
+    expect(find(tasks, two).why).toContain(say.joining);
+    expect(find(tasks, two).guides).toEqual(["quarantine-tank", "acclimation-methods"]);
+    for (const guide of find(tasks, two).guides ?? [])
+      expect(articles.map((a) => a.id)).toContain(guide);
+    expect(tasks.filter((t) => t.guides).every((t) => t.id.startsWith("setup-animals-"))).toBe(
+      true,
+    );
   });
 
   test("gives no date for animals when the filter never gets ready", () => {

@@ -19,6 +19,19 @@ import { usePieces } from "../parts/useShapes";
 const copy = library.home;
 const GUIDES = ["articles"] as const;
 const WORDS = ["glossary"] as const;
+/** What most people come for. The list of products has the others. */
+const SOLD = [
+  "filter",
+  "heater",
+  "kit",
+  "light",
+  "medicine",
+  "test",
+  "conditioner",
+  "food",
+  "substrate",
+  "ornament",
+] as const;
 
 /** Px of the tallest plant in the row, and with it the water that has to stand over the bed. */
 const TALLEST = 420;
@@ -167,7 +180,7 @@ function Quiet({ kb }: { kb: Kb }) {
   const word =
     "decoration-rim decoration-1 underline-offset-4 hover:underline flex items-center max-md:min-h-11 pointer-coarse:min-h-11";
   return (
-    <div className="mt-28 grid gap-x-16 gap-y-16 max-md:mt-20 md:grid-cols-2 xl:grid-cols-[1.2fr_1fr_1fr]">
+    <div className="mt-28 grid gap-x-16 gap-y-16 max-md:mt-20 md:grid-cols-2 xl:grid-cols-4 xl:gap-x-12">
       <section>
         <h2 className="text-xl">{copy.guides}</h2>
         <p className="mt-2 max-w-[46ch] text-silt">{copy.guidesNote}</p>
@@ -217,6 +230,22 @@ function Quiet({ kb }: { kb: Kb }) {
           <TextLink to={libraryPath("equipment")}>
             {copy.allEquipment(kb.equipment.length)}
           </TextLink>
+        </p>
+      </section>
+      <section>
+        <h2 className="text-xl">{copy.products}</h2>
+        <p className="mt-2 max-w-[46ch] text-silt">{copy.productsNote}</p>
+        <ul className="mt-5 columns-2 gap-x-8">
+          {SOLD.map((kind) => (
+            <li key={kind} className="break-inside-avoid pb-2 max-md:pb-0">
+              <Link to={`${libraryPath("products")}?kind=${kind}`} className={`${word} leading-6`}>
+                {library.products.kinds[kind]}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4">
+          <TextLink to={libraryPath("products")}>{copy.allProducts(KB_COUNTS.products)}</TextLink>
         </p>
       </section>
       <section>

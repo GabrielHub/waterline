@@ -1,4 +1,5 @@
 import type { Material } from "../data/schema";
+import { PIECE_DENSITY, pieceKg, pieceLitres } from "./pieces";
 import { splitBed } from "./substrate";
 import type { TankDesign, TankSpec } from "./types";
 
@@ -110,16 +111,8 @@ export const hasBed = ({ tank, scene }: TankDesign): boolean =>
  */
 const SOLID_FRACTION = 0.6;
 
-/** Typical solid volume of one piece at scale 1. Models are drawn at real size, so volume follows scale cubed. */
-const PIECE_LITRES = { hardscape: 0.6, decor: 0.5, equipment: 0.15, plant: 0 } as const;
-/** Between wet driftwood (about 1.1) and stone (about 2.6), in kg per litre. */
-const PIECE_DENSITY = 1.9;
-
-function pieceLitres(design: TankDesign): number {
-  let total = 0;
-  for (const item of design.scene.items) total += PIECE_LITRES[item.kind] * item.scale ** 3;
-  return total;
-}
+const piecesLitres = ({ scene }: TankDesign): number =>
+  scene.items.reduce((sum, item) => sum + pieceLitres(item), 0);
 
 /** Bulk litres of substrate in this design, including hills the user has sculpted. */
 export function bedLitres(design: TankDesign): number {
@@ -145,7 +138,7 @@ export const waterLitres = (design: TankDesign): number =>
     surfaceAreaCm2(design.tank),
     design.tank.heightCm - design.tank.waterGapCm,
     bedLitres(design),
-    pieceLitres(design),
+    piecesLitres(design),
   );
 
 /** Bending factor of a side pane by its length divided by the water depth. */
@@ -257,6 +250,8 @@ export interface WeightInput {
   bedKgPerL: number;
   /** Dry weight of rock, wood and ornaments. */
   rockKg: number;
+  /** The room it takes, where that is known better than from its weight. */
+  rockL?: number;
   standKg: number;
 }
 
@@ -284,7 +279,12 @@ export function setupWeight(input: WeightInput): WeightResult {
   const rockKg = positive(input.rockKg);
   const standKg = positive(input.standKg);
   const tankKg = paneL * (acrylic ? ACRYLIC_KG_PER_L : GLASS_KG_PER_L);
-  const waterKg = waterAround(footprint, heightCm - positive(gapCm), bedL, rockKg / PIECE_DENSITY);
+  const waterKg = waterAround(
+    footprint,
+    heightCm - positive(gapCm),
+    bedL,
+    input.rockL ?? rockKg / PIECE_DENSITY,
+  );
   const bedKg = bedL * bedKgPerL;
   const filledKg = waterKg + tankKg + bedKg + rockKg;
   const totalKg = filledKg + standKg;
@@ -323,7 +323,8 @@ export function weightInput(
     acrylic: tank.glass === "acrylic",
     bedCm: floorCm2 > 0 ? (litres * CM3_PER_L) / floorCm2 : 0,
     bedKgPerL: bedMass(tank, design.substrateId, litres, material, cap).kgPerL,
-    rockKg: pieceLitres(design) * PIECE_DENSITY,
+    rockKg: design.scene.items.reduce((sum, item) => sum + pieceKg(item), 0),
+    rockL: piecesLitres(design),
     standKg: standWeightKg(tank),
   };
 }

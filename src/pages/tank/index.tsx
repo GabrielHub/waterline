@@ -44,7 +44,6 @@ function Controls({
 }) {
   const decorating = useTank((s) => s.decorating);
   const relaxing = useUi((s) => s.chromeHidden);
-  const tiny = useTiny();
   if (decorating) return <Decorate />;
   if (line !== null) return <Intro line={line} onWords={onWords} />;
   return (
@@ -54,7 +53,6 @@ function Controls({
         <Relax />
       ) : (
         <>
-          {!tiny && <Notice />}
           <FishTag />
           <FishCard />
         </>
@@ -174,6 +172,8 @@ export default function TankPage() {
         <>
           <Rehearsal />
           <Loading />
+          {/* Also while the tank is on its way: whoever has just saved a plan goes on from here. */}
+          {line === null && !decorating && !relaxing && !tiny && <Notice />}
           {phase === "ready" && (
             <>
               <Controls line={line} onWords={setWords} />

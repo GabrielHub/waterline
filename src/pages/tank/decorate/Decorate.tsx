@@ -29,6 +29,7 @@ import { Handles } from "./Handles";
 import { Inspector } from "./Inspector";
 import { Offers } from "./PlanQuestions";
 import { ScapeList } from "./ScapeList";
+import { useSizeThatFits } from "./useSizeThatFits";
 import { Ground, Light, RoomSection, Stand, TankLook, Water } from "./sections";
 import { Fade } from "./Shelf";
 import { FOLDER_OF, namedItem } from "./shelves";
@@ -164,6 +165,7 @@ function SectionList() {
 
 /** Everything about how the tank looks, on a shelf under the tank so that each change can be seen at once. */
 export function Decorate() {
+  useSizeThatFits();
   const section = useTank((s) => s.section);
   const item = useTank((s) => s.selection?.item);
   const sim = useTank((s) => s.sim);
@@ -257,8 +259,8 @@ export function Decorate() {
         aria-label={words.title}
         data-covers={beside ? "right" : "bottom"}
         className={clsx(
-          "pane @container absolute right-0 bottom-(--bar-bottom) z-10 flex h-(--tray) flex-col shadow-float transition-[translate] duration-700 ease-settle [--shelf:calc(var(--tray)-11.75rem)]",
-          narrow && "[--shelf:max(3.25rem,calc(var(--tray)-15.5rem))]!",
+          "pane @container absolute right-0 bottom-(--bar-bottom) z-10 flex h-(--tray) flex-col shadow-float transition-[translate] duration-700 ease-settle [--shelf:calc(var(--tray)-13.25rem)]",
+          narrow && "[--shelf:max(3.25rem,calc(var(--tray)-16.5rem))]!",
           beside
             ? "w-88 rounded-tl-lg [--tray:calc(100dvh-3.75rem-var(--bar-bottom))] starting:translate-x-full"
             : "left-0 rounded-t-lg starting:translate-y-full",

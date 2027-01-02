@@ -43,3 +43,28 @@ export function nearestIndex(sorted: readonly number[], x: number): number {
   }
   return best;
 }
+
+/** About the width of a letter on an axis, px. */
+const LETTER = 7;
+const BEFORE = { start: 0, middle: 0.5, end: 1 } as const;
+
+export interface AxisLabel {
+  at: number;
+  text: string;
+  anchor: keyof typeof BEFORE;
+}
+
+/**
+ * The labels under a chart that have room. Long ones, such as dates with their year, would run into each other or out of
+ * the picture.
+ */
+export function placeLabels(labels: readonly AxisLabel[], width: number): AxisLabel[] {
+  let taken = 0;
+  return labels.filter(({ at, text, anchor }) => {
+    const wide = text.length * LETTER;
+    const from = at - wide * BEFORE[anchor];
+    if (from < taken || from + wide > width) return false;
+    taken = from + wide + LETTER;
+    return true;
+  });
+}

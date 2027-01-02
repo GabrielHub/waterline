@@ -1,0 +1,331 @@
+{
+ "file": "products-filters",
+ "ids": [
+  "fluval-aquaclear-20",
+  "fluval-aquaclear-30",
+  "fluval-aquaclear-50",
+  "fluval-aquaclear-70",
+  "fluval-aquaclear-110",
+  "seachem-tidal-35",
+  "seachem-tidal-55",
+  "seachem-tidal-75",
+  "seachem-tidal-110",
+  "aqueon-quietflow-pro-10",
+  "aqueon-quietflow-pro-20",
+  "aqueon-quietflow-pro-30"
+ ],
+ "hashes": {
+  "fluval-aquaclear-20": "20b20384d1a1",
+  "fluval-aquaclear-30": "ae3de5efbc61",
+  "fluval-aquaclear-50": "1661d3099805",
+  "fluval-aquaclear-70": "7f94018eea77",
+  "fluval-aquaclear-110": "522431ce7c56",
+  "seachem-tidal-35": "2df4a2def92a",
+  "seachem-tidal-55": "5b80d145ab08",
+  "seachem-tidal-75": "f4310acd29ec",
+  "seachem-tidal-110": "e1c547e66445",
+  "aqueon-quietflow-pro-10": "fb2b4eae64dc",
+  "aqueon-quietflow-pro-20": "ebd854efd9cc",
+  "aqueon-quietflow-pro-30": "74c574499cef"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "fluval-aquaclear-20",
+  "fluval-aquaclear-30",
+  "fluval-aquaclear-50",
+  "fluval-aquaclear-70",
+  "fluval-aquaclear-110",
+  "seachem-tidal-35",
+  "seachem-tidal-55",
+  "seachem-tidal-75",
+  "seachem-tidal-110",
+  "aqueon-quietflow-pro-10",
+  "aqueon-quietflow-pro-20",
+  "aqueon-quietflow-pro-30"
+ ],
+ "corrections": [
+  {
+   "id": "fluval-aquaclear-20",
+   "path": "summary",
+   "current": "\"The smallest AquaClear: a box that hangs on the rim and holds a foam block, a bag of carbon and a bag of ceramic rings, one on top of the other. A lever turns the flow down to about a third.\"",
+   "proposed": "\"The smallest AquaClear hangs on the rim. A foam block sits below separate bags of carbon and ceramic rings, with a sponge on the intake. A lever slows the flow.\"",
+   "reason": "The current AC20 has a redesigned basket with carbon and ceramic rings side by side above the foam. It also includes an intake sponge.",
+   "sourceUrl": "https://fluvalaquatics.com/us/wp-content/uploads/2024/07/AC20_30_50_70_-Manual_English.pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-20",
+   "path": "watts",
+   "current": "6",
+   "proposed": "7",
+   "reason": "Fluval specifies 7 W for the current US AC20. The older AquaClear manual lists 6 W.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-20",
+   "path": "watchOut",
+   "current": "\"New boxes say AC20, and the parts are the ones older AquaClear 20 filters use. At full flow it pushes a betta about in a small tank, so start with the lever turned down.\"",
+   "proposed": "\"The AC20 accepts older AquaClear media, motors and impellers. Check the model before buying other parts. Start with the flow turned down for a betta in a small tank.\"",
+   "reason": "Fluval confirms compatibility for media, motors and impellers, but the current filter has a redesigned housing, cover and media basket with different part numbers.",
+   "sourceUrl": "https://fluvalaquatics.com/us/faqs/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-30",
+   "path": "watts",
+   "current": "6",
+   "proposed": "7",
+   "reason": "Fluval specifies 7 W for the current US AC30.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-30",
+   "path": "sizeCm",
+   "current": "[21.2,11.8,17.7]",
+   "proposed": "[15.6,11.1,16.3]",
+   "reason": "These are Fluval's published dimensions for the current AC30.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-50",
+   "path": "watts",
+   "current": "6",
+   "proposed": "7",
+   "reason": "Fluval specifies 7 W for the current US AC50.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-50",
+   "path": "sizeCm",
+   "current": "[23.9,11.8,20.6]",
+   "proposed": "[18.4,11.1,16.3]",
+   "reason": "These are Fluval's published dimensions for the current AC50.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-50",
+   "path": "watchOut",
+   "current": "\"It stands about 12 cm deep behind the glass, so check the gap to the wall. Carbon needs changing each month and is not needed for a healthy tank; leave it out and nothing is lost.\"",
+   "proposed": "\"Leave at least 7 cm behind the tank. Carbon is optional and helps remove odors, discoloration and some medicines. Change it monthly if you use it.\"",
+   "reason": "Fluval specifies 7 cm of wall clearance. Removing carbon also removes its chemical filtration benefits.",
+   "sourceUrl": "https://fluvalaquatics.com/us/faqs/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-70",
+   "path": "watts",
+   "current": "6",
+   "proposed": "7",
+   "reason": "Fluval specifies 7 W for the current US AC70.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-70",
+   "path": "sizeCm",
+   "current": "[27.9,16.4,23.3]",
+   "proposed": "[21.6,15.5,21.8]",
+   "reason": "These are Fluval's published dimensions for the current AC70.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-70",
+   "path": "watchOut",
+   "current": "\"The lever slows it to about 380 L per hour, which is still brisk in a tank under 100 L. It needs about 17 cm behind the tank.\"",
+   "proposed": "\"Even with the lever turned down, the flow can be brisk in a tank under 100 L. Leave at least 10 cm behind the tank.\"",
+   "reason": "Fluval specifies 10 cm of wall clearance. The 380 L per hour minimum comes from the previous generation's manual.",
+   "sourceUrl": "https://fluvalaquatics.com/us/faqs/aquaclear",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "fluval-aquaclear-110",
+   "path": "sizeCm",
+   "current": "[35,18,24.3]",
+   "proposed": "[34.6,17.4,23.4]",
+   "reason": "Fluval publishes these dimensions for the current AC110.",
+   "sourceUrl": "https://fluvalaquatics.com/us/shop/product/aquaclear",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "seachem-tidal-35",
+   "path": "watchOut",
+   "current": "\"It needs 7 cm between the tank and the wall. Tiny shrimp and fry can go in through the surface slot, so turn the side dial towards the lower intake if you breed.\"",
+   "proposed": "\"Leave 7 cm behind the tank. There is no dial to switch between intakes. The openings can draw in fry, shrimp and small snails. A sponge filter is safer for breeding.\"",
+   "reason": "Seachem explicitly excludes the Tidal 35 from models with an intake selector. The suggested adjustment cannot protect vulnerable animals.",
+   "sourceUrl": "https://www.seachem.com/tidal-filters.php",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-tidal-55",
+   "path": "watchOut",
+   "current": "\"The box prints 1000 L per hour and a lower US figure; the lower one is used here. It needs 7.5 cm behind the tank.\"",
+   "proposed": "\"The lower US flow rating is used here. Leave 7.5 cm behind the tank. The skimmer can draw in fry, shrimp, small snails and floating plants. Guard all intakes or use a sponge filter for breeding.\"",
+   "reason": "Aquarium Co-Op identifies the unprotected surface skimmer as a hazard to small animals and floating plants. Covering the lower intake alone leaves the skimmer exposed.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/easy-seachem-tidal-filter-optimizer",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-tidal-75",
+   "path": "watchOut",
+   "current": "\"The box prints 1500 L per hour and a lower US figure; the lower one is used here. It needs 8.5 cm behind the tank, more than most stands leave against a wall.\"",
+   "proposed": "\"The lower US flow rating is used here. Leave 8.5 cm behind the tank. The skimmer can draw in fry, shrimp, small snails and floating plants. Guard all intakes or use a sponge filter for breeding.\"",
+   "reason": "The exposed skimmer presents a documented risk to small animals and floating plants, even with a sponge on the lower intake.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/easy-seachem-tidal-filter-optimizer",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-tidal-110",
+   "path": "watchOut",
+   "current": "\"The box prints 2000 L per hour and a lower US figure; the lower one is used here. It needs 9.5 cm behind the tank and a cut-out about 30 cm wide in the lid.\"",
+   "proposed": "\"The lower US flow rating is used here. Leave 9.5 cm behind the tank and about 30 cm across the lid. The skimmer can draw in fry, shrimp, small snails and floating plants. Guard all intakes or use a sponge filter for breeding.\"",
+   "reason": "The exposed skimmer presents a documented risk to small animals and floating plants, even with a sponge on the lower intake.",
+   "sourceUrl": "https://www.aquariumcoop.com/products/easy-seachem-tidal-filter-optimizer",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-quietflow-pro-10",
+   "path": "makerTankL",
+   "current": "[1,38]",
+   "proposed": "[1,76]",
+   "reason": "Aqueon's catalog and pictured packaging rate model 10, item 100552233, for up to 20 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=27",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-quietflow-pro-10",
+   "path": "watchOut",
+   "current": "\"The flow cannot be turned down, which a betta may not like. Some shops list this size for tanks up to 76 L; treat it as a 38 L filter.\"",
+   "proposed": "\"The fixed flow can be strong for a betta. Aqueon rates it for up to 76 L, but 38 L is a conservative choice. Fit an intake sponge to protect fry and small shrimp.\"",
+   "reason": "The 76 L rating comes from Aqueon itself. The exposed intake also presents a risk to fry and small shrimp.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/pre-filter-sponge",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-quietflow-pro-20",
+   "path": "makerTankL",
+   "current": "[1,76]",
+   "proposed": "[1,114]",
+   "reason": "Aqueon's catalog rates model 20, item 100552234, for up to 30 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=27",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-quietflow-pro-20",
+   "path": "sizeCm",
+   "current": "[20.1,11.2,18.8]",
+   "proposed": "[18.4,10.8,19.7]",
+   "reason": "Aqueon's catalog gives the filter itself as 7.25 by 4.25 by 7.75 inches, separately from its packaging dimensions.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=27",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-quietflow-pro-20",
+   "path": "watchOut",
+   "current": "\"Aqueon asks you to change the cartridge every 4 weeks, and most of the bacteria go out with it. Keep the plastic grid behind it dirty, or add a sponge that stays in.\"",
+   "proposed": "\"Change the cartridge about every 4 weeks. Keep the biological holder and grid and rinse them in removed tank water. Fit an intake sponge to protect fry and small shrimp.\"",
+   "reason": "The reusable holder and grid support beneficial bacteria. Aqueon directs users to rinse them in aquarium water. The claim that most bacteria leave with the cartridge is unsupported, and leaving the grid dirty can impede flow.",
+   "sourceUrl": "https://www.aqueon.com/products/filters-media/-/media/38D2E3878CCB4AE8953AD497A62216D4.ashx#page=5",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aqueon-quietflow-pro-30",
+   "path": "makerTankL",
+   "current": "[1,114]",
+   "proposed": "[1,170]",
+   "reason": "Aqueon's catalog rates model 30, item 100552235, for up to 45 US gallons.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=27",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-quietflow-pro-30",
+   "path": "summary",
+   "current": "\"A hang-on filter for tanks up to about 110 L, with a drop-in cartridge and a self-priming pump.\"",
+   "proposed": "\"A hang-on filter rated for tanks up to about 170 L, with a drop-in cartridge and a self-priming pump.\"",
+   "reason": "The maker's stated maximum is 45 US gallons, about 170 L.",
+   "sourceUrl": "https://www.aqueon.com/-/media/project/oneweb/aqueon/files/us/product-catalog/2025-aqueon-catalog.pdf#page=27",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "aqueon-quietflow-pro-30",
+   "path": "watchOut",
+   "current": "\"The flow and price here come from the older LED PRO 30, which shops still list beside the new one. Check the box. The flow cannot be turned down.\"",
+   "proposed": "\"The flow and price come from the older LED PRO 30. Check the box. The flow is fixed. Fit an intake sponge to protect fry and small shrimp.\"",
+   "reason": "Aquarium Co-Op identifies exposed filter intakes as a risk to fry and dwarf shrimp and lists a compatible pre-filter sponge for the QuietFlow 30.",
+   "sourceUrl": "https://www.aquariumcoop.com/blogs/aquarium/pre-filter-sponge",
+   "confidence": "medium",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "fluval-aquaclear-20",
+   "note": "The older manual supports the one-third minimum flow. Fluval's current AC20 documentation does not give an exact minimum."
+  },
+  {
+   "id": "fluval-aquaclear-70",
+   "note": "The older manual gives a 380 L per hour minimum. I could not confirm that minimum for the redesigned AC70."
+  },
+  {
+   "id": "fluval-aquaclear-110",
+   "note": "The current filter is about 35 cm wide, but I could not verify the minimum lid opening separately."
+  },
+  {
+   "id": "seachem-tidal-35",
+   "note": "Seachem's separate dimensional drawing differs from its product and comparison pages. The recorded size matches both product pages."
+  },
+  {
+   "id": "seachem-tidal-55",
+   "note": "Seachem's dimensional drawing and product page disagree on total depth. The recorded dimensions match its comparison page."
+  },
+  {
+   "id": "seachem-tidal-75",
+   "note": "Seachem's dimensional drawing gives a different width and depth from its comparison page. The record matches the latter."
+  },
+  {
+   "id": "seachem-tidal-110",
+   "note": "Seachem's dimensional drawing differs from its comparison page. I could not independently confirm the minimum lid opening."
+  },
+  {
+   "id": "aqueon-quietflow-pro-10",
+   "note": "The current product page supports the recorded dimensions, but Aqueon's catalog differs. The flow is supported by older specifications with the same UPC."
+  },
+  {
+   "id": "aqueon-quietflow-pro-20",
+   "note": "The recorded flow agrees with retailer and older manufacturer specifications. I could not confirm a fresh flow rating for the current packaging."
+  },
+  {
+   "id": "aqueon-quietflow-pro-30",
+   "note": "The older manual and retail listings support the flow and price. Aqueon's current product page does not publish a separate flow rating."
+  }
+ ]
+}

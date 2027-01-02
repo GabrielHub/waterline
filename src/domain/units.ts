@@ -149,13 +149,15 @@ export function fmtRange(
   return withUnit(kind, a === b ? a : `${a} to ${b}`, prefs);
 }
 
+const withDigits = (digits: number): Intl.NumberFormat =>
+  new Intl.NumberFormat("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+const DOLLARS = withDigits(0);
+const CENTS = withDigits(2);
+
 /** Prices are estimates, so they come in whole dollars, and in cents only below one. */
 export function fmtMoney(usd: number): string {
   const cents = Math.abs(usd) < 0.995 && Math.abs(usd) >= 0.005;
-  const text = Math.abs(usd).toLocaleString("en-US", {
-    minimumFractionDigits: cents ? 2 : 0,
-    maximumFractionDigits: cents ? 2 : 0,
-  });
+  const text = (cents ? CENTS : DOLLARS).format(Math.abs(usd));
   return usd < 0 && text !== "0" ? `-$${text}` : `$${text}`;
 }
 

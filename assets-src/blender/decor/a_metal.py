@@ -354,12 +354,11 @@ def gate():
     return parts
 
 
-RES = "Cast resin replica with a {} finish. Inert. Real {} leaches copper, which kills shrimp and snails, so never use an original."
 ASSETS = {
-    "bronze-lion-head-spout": (lion_spout, {"name": "Bronze lion head spout", "category": "ruins", "affectsWater": "raises",
-                                            "materialNote": "Travertine wall fragment with a resin mask in a bronze finish. The travertine raises GH, KH and pH. Real bronze leaches copper and must not be used."}),
-    "brass-diving-helmet": (helmet, {"name": "Brass diving helmet", "category": "nautical", "affectsWater": "neutral", "opts": {"clear": [(0.012, -0.05, 0.10, 0.016)]}, "materialNote": RES.format("copper and brass", "brass") + " The open front port leads into a hollow bonnet."}),
-    "old-anchor": (anchor, {"name": "Old anchor", "category": "nautical", "affectsWater": "neutral", "materialNote": "Cast resin with a rusted iron finish. Inert. Bare iron would rust and stain the water."}),
-    "antique-key-and-coins": (key_and_coins, {"name": "Antique key and coins", "category": "treasure", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": RES.format("brass, silver and gold", "brass or copper coinage")}),
-    "victorian-iron-gate-piece": (gate, {"name": "Victorian iron gate fragment", "category": "garden", "affectsWater": "neutral", "materialNote": "Granite pier with cast resin ironwork. Inert. The scrollwork is easy to tie moss or ferns to."}),
+    "bronze-lion-head-spout": (lion_spout, {"name": "Lion head spout", "category": "display", "affectsWater": "neutral",
+                                            "materialNote": "Drawn as cast resin with a stone and bronze finish. Real bronze leaches copper and must not go in. Aquarium shops do not sell one, so this is for the look."}),
+    "brass-diving-helmet": (helmet, {"name": "Diving helmet", "category": "nautical", "affectsWater": "neutral", "opts": {"clear": [(0.012, -0.05, 0.10, 0.016)]}, "materialNote": "Cast resin with a brass finish. Does not change the water. The front port is open and leads inside."}),
+    "old-anchor": (anchor, {"name": "Old anchor", "category": "nautical", "affectsWater": "neutral", "materialNote": "Cast resin with a rust finish. Does not change the water. Real iron would rust and stain it."}),
+    "antique-key-and-coins": (key_and_coins, {"name": "Antique key and coins", "category": "display", "affectsWater": "neutral", "opts": {"tris": 13800}, "materialNote": "Drawn as cast resin with a metal finish. Never use real brass or copper: copper kills shrimp and snails. Aquarium shops do not sell one, so this is for the look."}),
+    "victorian-iron-gate-piece": (gate, {"name": "Iron gate fragment", "category": "display", "affectsWater": "neutral", "materialNote": "Drawn as cast resin with a stone and iron finish. Real iron would rust and stain the water. Aquarium shops do not sell one, so this is for the look."}),
 }

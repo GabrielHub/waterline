@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { sharedStorage } from "../../domain/storage";
-import { EMPTY_FORM, positionOf } from "./form";
+import { answer, EMPTY_FORM, positionOf } from "./form";
 import type { ScreenId, SetupForm } from "./form";
 
 interface Draft {
@@ -24,7 +24,7 @@ export const useDraft = create<Draft>()(
       reached: 0,
       patch: (patch) =>
         set((s) => {
-          const form = { ...s.form, ...patch };
+          const form = answer(s.form, patch);
           // The two ways through ask different questions, so the count starts again.
           return { form, reached: form.start === s.form.start ? s.reached : 0 };
         }),

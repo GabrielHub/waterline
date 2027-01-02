@@ -20,11 +20,12 @@ import {
   TextLink,
 } from "../../ui";
 import { applyWithUndo } from "../stock/shared/undo";
-import { nextJob } from "./logic/jobs";
+import { dueJobs, nextJob, todayText } from "./logic/jobs";
 import { fixFor } from "./logic/next";
 import type { NextStep } from "./logic/next";
 import { linkTo } from "./logic/places";
 import { dayOf, FIRST_DAY, fmtDay, fromDay } from "./shared/dates";
+import { DoneButtons } from "./shared/DoneButtons";
 import { HealthMark, WithMark } from "./shared/Section";
 
 const copy = planCopy.overview;
@@ -125,6 +126,7 @@ export function TankState({ design, own }: { design: TankDesign; own: boolean })
   const { status, startedAt } = design;
   const { sentence } = copy;
   const now = copy.statusesNow[status];
+  const inside = animalsInside(design);
   const filled = (words: string) => (
     <Phrase
       label={startedAt ? copy.changeDay(words) : words}
@@ -169,9 +171,9 @@ export function TankState({ design, own }: { design: TankDesign; own: boolean })
           </>
         )}
       </p>
-      {status === "cycling" && animalsInside(design) !== "no" && (
+      {status === "cycling" && inside !== "no" && (
         <p className="mt-1.5 max-w-[58ch]">
-          {copy.cyclingAnimals}{" "}
+          {inside === "yes" ? copy.cyclingAnimalsIn : copy.cyclingAnimals}{" "}
           <TextLink to="/library/articles/fish-in-cycling">{copy.cyclingGuide}</TextLink>
         </p>
       )}
@@ -209,6 +211,80 @@ function OtherSteps({ steps }: { steps: readonly NextStep[] }) {
   );
 }
 
+/** So many jobs show without being asked for. The first day of a tank has more. */
+const JOBS = 5;
+
+/** The jobs of the day, each with the button that finishes it. */
+function DueJobs({ tasks, onDone }: { tasks: readonly Task[]; onDone: () => void }) {
+  const row = (task: Task) => (
+    <li key={task.id} className="flex items-center justify-between gap-x-3 py-1.5">
+      <span className="min-w-0">
+        <span className="title block text-lg max-md:text-base">{task.title}</span>
+        <span className="flex items-center gap-1.5 text-sm text-silt empty:hidden">
+          {task.overdue && <HealthMark health="warn" className="size-4" />}
+          {todayText(task)}
+        </span>
+      </span>
+      <DoneButtons task={task} onDone={onDone} />
+    </li>
+  );
+  const more = tasks.slice(JOBS);
+  return (
+    <>
+      <ul className="max-w-xl">{tasks.slice(0, JOBS).map(row)}</ul>
+      {more.length > 0 && (
+        <Disclosure summary={copy.more(more.length)}>
+          <ul className="max-w-xl">{more.map(row)}</ul>
+        </Disclosure>
+      )}
+      <TextLink to={linkTo("jobs")} preventScrollReset className="mt-2 inline-block max-md:py-2">
+        {planCopy.jobs.all}
+      </TextLink>
+    </>
+  );
+}
+
+/** One thing to do, as large as a verdict and with the button that does it. */
+function FirstStep({
+  step,
+  design,
+  kb,
+  prefs,
+  onDone,
+}: Pick<NextStepsProps, "design" | "kb" | "prefs"> & { step: NextStep; onDone: () => void }) {
+  const fix = useMemo(() => fixFor(step, design, kb, prefs), [step, design, kb, prefs]);
+  return (
+    <>
+      <p className="mt-3 max-w-[54ch] text-lg max-md:text-base">
+        {(fix && step.issue?.detail) || step.detail}
+      </p>
+      {fix ? (
+        <Button
+          variant="primary"
+          size="lg"
+          className="mt-6 max-md:mt-5"
+          onClick={() => {
+            applyWithUndo(fix.patch, fix.done);
+            onDone();
+          }}
+        >
+          {fix.label}
+        </Button>
+      ) : (
+        <ButtonLink
+          variant="primary"
+          size="lg"
+          to={linkTo(step.place)}
+          preventScrollReset
+          className="mt-6 max-md:mt-5"
+        >
+          {copy.links[step.place]}
+        </ButtonLink>
+      )}
+    </>
+  );
+}
+
 interface NextStepsProps {
   steps: readonly NextStep[];
   /** Null for a tank that nobody looks after yet. */
@@ -218,70 +294,79 @@ interface NextStepsProps {
   prefs: Preferences;
 }
 
-/** The first thing to do, as large as a verdict and with the button that does it. The rest is a short list. */
+/**
+ * What to do next. The jobs of the day come first, since they are what brings a keeper back, and only danger stands
+ * before them. Without any, the first step is as large as a verdict. The rest is a short list.
+ */
 export function NextSteps({ steps, tasks, design, kb, prefs }: NextStepsProps) {
-  const [first, ...others] = steps;
-  const fix = useMemo(
-    () => (first ? fixFor(first, design, kb, prefs) : undefined),
-    [first, design, kb, prefs],
-  );
-  const heading = useRef<HTMLHeadingElement>(null);
+  const due = tasks ? dueJobs(tasks) : [];
+  const jobsLead = due.length > 0 && steps[0]?.health !== "stop";
+  const first = jobsLead ? undefined : steps[0];
+  const others = first ? steps.slice(1) : steps;
   const more = others.slice(SHOWN);
-  const next = !first && tasks ? nextJob(tasks) : undefined;
-  const detail = next
-    ? copy.nextJob(next.title, planCopy.jobs.dueIn(next.dueIn ?? 0))
-    : (fix && first?.issue?.detail) || first?.detail;
+  const heading = useRef<HTMLHeadingElement>(null);
+  const jobs = useRef<HTMLDivElement>(null);
+  const next = !first && !jobsLead && tasks ? nextJob(tasks) : undefined;
+  /** The button that was pressed is gone, and the next thing to do stands in its place. */
+  const goOn = (job = false) =>
+    requestAnimationFrame(() => {
+      const button = job ? jobs.current?.querySelector("button") : null;
+      (button ?? heading.current)?.focus({ preventScroll: true });
+    });
+  const dueList = (
+    <div ref={jobs}>
+      <DueJobs tasks={due} onDone={() => goOn(true)} />
+    </div>
+  );
   return (
     <section
       aria-label={copy.title}
       // So close to the surface the water is too bright for quiet words.
       className="grid items-start gap-x-16 gap-y-8 [--silt:var(--ink)] lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]"
     >
-      <div key={first?.id} className="wl-arrive">
+      <div key={jobsLead ? "jobs" : first?.id} className="wl-arrive">
         <h2
           ref={heading}
           tabIndex={-1}
           className="max-w-[24ch] text-3xl tracking-[-0.025em] outline-none max-md:text-2xl"
         >
-          {first ? <WithMark health={first.health}>{first.title}</WithMark> : copy.nothing}
+          {jobsLead ? (
+            copy.due(due.length)
+          ) : first ? (
+            <WithMark health={first.health}>{first.title}</WithMark>
+          ) : (
+            copy.nothing
+          )}
         </h2>
-        {detail && <p className="mt-3 max-w-[54ch] text-lg max-md:text-base">{detail}</p>}
-        {fix ? (
-          <Button
-            variant="primary"
-            size="lg"
-            className="mt-6 max-md:mt-5"
-            onClick={() => {
-              applyWithUndo(fix.patch, fix.done);
-              // This button is gone, and the next thing to do stands in its place.
-              requestAnimationFrame(() => heading.current?.focus({ preventScroll: true }));
-            }}
-          >
-            {fix.label}
-          </Button>
-        ) : (
-          first && (
-            <ButtonLink
-              variant="primary"
-              size="lg"
-              to={linkTo(first.place)}
-              preventScrollReset
-              className="mt-6 max-md:mt-5"
-            >
-              {copy.links[first.place]}
-            </ButtonLink>
-          )
+        {jobsLead && <div className="mt-3">{dueList}</div>}
+        {first && (
+          <FirstStep step={first} design={design} kb={kb} prefs={prefs} onDone={() => goOn()} />
+        )}
+        {next && (
+          <p className="mt-3 max-w-[54ch] text-lg max-md:text-base">
+            {copy.nextJob(next.title, planCopy.jobs.dueIn(next.dueIn ?? 0))}
+          </p>
         )}
       </div>
-      {others.length > 0 && (
+      {((due.length > 0 && !jobsLead) || others.length > 0) && (
         // Below the glitter of the surface.
-        <div className="lg:pt-5">
-          <h3 className="mb-1.5 text-xl max-md:text-lg">{copy.others}</h3>
-          <OtherSteps steps={others.slice(0, SHOWN)} />
-          {more.length > 0 && (
-            <Disclosure summary={copy.more(more.length)}>
-              <OtherSteps steps={more} />
-            </Disclosure>
+        <div className="space-y-6 lg:pt-5">
+          {due.length > 0 && !jobsLead && (
+            <div>
+              <h3 className="mb-1.5 text-xl max-md:text-lg">{copy.due(due.length)}</h3>
+              {dueList}
+            </div>
+          )}
+          {others.length > 0 && (
+            <div>
+              <h3 className="mb-1.5 text-xl max-md:text-lg">{copy.others}</h3>
+              <OtherSteps steps={others.slice(0, SHOWN)} />
+              {more.length > 0 && (
+                <Disclosure summary={copy.more(more.length)}>
+                  <OtherSteps steps={more} />
+                </Disclosure>
+              )}
+            </div>
           )}
         </div>
       )}

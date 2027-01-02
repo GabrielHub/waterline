@@ -34,6 +34,8 @@ export type State =
   | "cycling"
   /** Animals live in it, so it is no plan and no empty filter that is starting up. */
   | "stocked"
+  /** The same, and somebody said so. While a tank starts up, its plan also lists animals still to come. */
+  | "moved-in"
   | "empty"
   /** One kind of animal lives here. */
   | "alone"
@@ -1430,7 +1432,7 @@ export const MEANINGS: readonly Meaning[] = [
       ...COPPER,
       {
         words:
-          /\b(safe|harm\w*|hurt|kill\w*|ok|okay|with)\b.*\b(shrimps?|snails?)\b|\b(shrimps?|snails?)\b.*\b(safe|harm\w*|hurt|kill\w*|ok|okay|survive)\b/,
+          /\b(safe|harm\w*|hurt|kill\w*|ok|okay|with)\b.*\b(shrimps?|snails?)\b|\b(shrimps?|snails?)\b.*\b(safe|harm\w*|hurt|kill\w*|die|ok|okay|survive)\b/,
         ask: "Is medicine safe for shrimp?",
         basic: "medicineShrimp",
       },
@@ -1938,6 +1940,11 @@ export const MEANINGS: readonly Meaning[] = [
         basic: "dechlorinate",
       },
       {
+        words: /^(what|which|best)\b.*\bconditioner\b/,
+        ask: "Which water conditioner should I use?",
+        basic: "conditionerPick",
+      },
+      {
         words: /\b(conditioner|dechlorinat\w*|chlor\w*)\b/,
         ask: "Do I need water conditioner?",
         basic: "conditioner",
@@ -2176,6 +2183,7 @@ export const MEANINGS: readonly Meaning[] = [
     gloss: "How to know that cycling is over. Whether fish can go in now is fish-now.",
     ask: "How do I know when the tank is cycled?",
     basic: "cycleDone",
+    variants: [{ when: ["cycling", "moved-in"], basic: "cycleDoneFish" }],
   },
   {
     id: "fish-now",

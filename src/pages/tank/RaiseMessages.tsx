@@ -1,4 +1,10 @@
-/** Short messages appear at the bottom of the window. Here that is where the controls are, so they go above them. */
+import { useTank } from "./store";
+
+/**
+ * Lifts messages above what covers the lower edge of the tank page, as long as it is there. Bars that are only tried
+ * out while the tank is on its way cover nothing.
+ */
 export function RaiseMessages({ by }: { by: string }) {
-  return <style>{`:root { --cover-bottom: ${by}; }`}</style>;
+  const loading = useTank((s) => s.phase === "loading");
+  return loading ? null : <style>{`:root { --cover-bottom: ${by}; }`}</style>;
 }

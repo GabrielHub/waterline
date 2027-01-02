@@ -103,9 +103,12 @@ export function AnimalAnswer({ species, check }: AnimalInTankProps) {
 /** The same animals drawn into the tank at their true size, and every reason behind the answer. */
 export function AnimalInTank({ kb, species, check }: AnimalInTankProps & { kb: Kb }) {
   const { answer, kept, count } = check;
+  const planned = useDesign().status === "planning";
   return (
     <InYourTank kb={kb} preview={{ speciesId: species.id, count }}>
-      {kept > 0 && <p className="title mt-5 text-lg">{copy.kept(countOf(species, kept))}</p>}
+      {kept > 0 && (
+        <p className="title mt-5 text-lg">{copy.kept(countOf(species, kept), planned)}</p>
+      )}
       <Findings issues={answer.issues} />
       <p className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
         <TextLink to={askUrl(copy.askQuestion(someOf(species, Math.max(1, count))))}>

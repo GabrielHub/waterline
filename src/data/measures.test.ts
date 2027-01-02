@@ -28,7 +28,18 @@ describe("measures inside a sentence", () => {
     ["A rise of 10 C roughly doubles it.", "A rise of 18 \u00b0F roughly doubles it."],
     ["About 5 degrees C above the room.", "About 9 \u00b0F above the room."],
     ["Raise KH by 1 to 2 degrees per day.", "Raise KH by 1 to 2 degrees per day."],
+    ["About 3 g gives roughly 6 degrees.", "About 3 g gives roughly 6 degrees."],
+    ["One unit cools 76 L by about 2 degrees.", "One unit cools 20 gal by about 4 \u00b0F."],
+    ["Double it for a 10 degree gap.", "Double it for an 18 \u00b0F gap."],
   ])("tells a temperature from a difference: %s", (text, expected) =>
+    expect(us(text)).toBe(expected),
+  );
+
+  it.each([
+    ["It gives about 360 L per hour, not 550.", "It gives about 95 gal per hour, not 145."],
+    ["Nearer 45 L than 57.", "Nearer 12 gal than 15."],
+    ["About 10,800 L, not 17,900 L: ask.", "About 2,850 gal, not 4,730 gal: ask."],
+  ])("converts a second figure without a unit: %s", (text, expected) =>
     expect(us(text)).toBe(expected),
   );
 

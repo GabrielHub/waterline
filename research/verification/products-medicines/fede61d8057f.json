@@ -1,0 +1,277 @@
+{
+ "file": "products-medicines",
+ "ids": [
+  "hikari-ich-x",
+  "api-liquid-super-ick-cure",
+  "kordon-rid-ich-plus",
+  "seachem-paraguard",
+  "seachem-cupramine",
+  "fritz-mardel-coppersafe",
+  "aquarium-munster-faunamor",
+  "fritz-fixick",
+  "tetra-ick-guard",
+  "tetra-lifeguard",
+  "hikari-prazipro",
+  "api-general-cure"
+ ],
+ "hashes": {
+  "hikari-ich-x": "f99f129e3a03",
+  "api-liquid-super-ick-cure": "b5d378203dc7",
+  "kordon-rid-ich-plus": "d8924f59de2e",
+  "seachem-paraguard": "63fe83aebdca",
+  "seachem-cupramine": "9a079306099e",
+  "fritz-mardel-coppersafe": "3f04e6fd58a6",
+  "aquarium-munster-faunamor": "3b333a204d8f",
+  "fritz-fixick": "ee05a94c4171",
+  "tetra-ick-guard": "3175663fbfc6",
+  "tetra-lifeguard": "f32c9f24c1dc",
+  "hikari-prazipro": "19331b4c2de0",
+  "api-general-cure": "3169a4f875be"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "hikari-ich-x",
+  "api-liquid-super-ick-cure",
+  "kordon-rid-ich-plus",
+  "seachem-paraguard",
+  "seachem-cupramine",
+  "fritz-mardel-coppersafe",
+  "aquarium-munster-faunamor",
+  "fritz-fixick",
+  "tetra-ick-guard",
+  "tetra-lifeguard",
+  "hikari-prazipro",
+  "api-general-cure"
+ ],
+ "corrections": [
+  {
+   "id": "hikari-ich-x",
+   "path": "active",
+   "current": "[\"formaldehyde\",\"methanol\",\"malachite green chloride\"]",
+   "proposed": "[\"formaldehyde\",\"malachite green chloride\"]",
+   "reason": "Methanol is present as a stabilizer that prevents toxic paraformaldehyde formation. Formaldehyde is the active ingredient in formalin.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/VM061/pdf",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "hikari-ich-x",
+   "path": "treats",
+   "current": "[\"ich\",\"trichodina-chilodonella\",\"costia-slime-disease\",\"cotton-wool-fungus\"]",
+   "proposed": "[\"ich\",\"trichodina-chilodonella\",\"costia-slime-disease\",\"cotton-wool-fungus\",\"velvet\"]",
+   "reason": "Hikari's product data sheet explicitly identifies freshwater velvet as treatable with Ich-X. Published research also supports malachite green against Piscinoodinium.",
+   "sourceUrl": "https://www.hikariusa.com/img/pds/PDS_IchX.pdf",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "hikari-ich-x",
+   "path": "watchOut",
+   "current": "\"Shrimp, snails and other invertebrates are at risk, so move them or treat the fish in a separate tank; it can also stain silicone, rock and plastic for good. Never use a bottle that has frozen, do not mix it with other medicines, and keep it away from water conditioners based on sulphur compounds, which can strip oxygen from the water.\"",
+   "proposed": "\"Treat separately from invertebrates. It can permanently stain silicone, rock and plastic. Never use a frozen bottle or mix it with other medicines or sulphur-based conditioners, which can lower oxygen. Wear gloves and eye protection. Formaldehyde can cause cancer and serious eye injury.\"",
+   "reason": "The manufacturer's safety information warns of serious eye damage, skin sensitization and cancer risk. The current warning omits precautions for the person handling it.",
+   "sourceUrl": "https://www.hikariusa.com/img/sds_sheets/sds_ichx_aqua.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-liquid-super-ick-cure",
+   "path": "watchOut",
+   "current": "\"Do not use it with shrimp, snails or other invertebrates, and take care with loaches, catfish and other scaleless fish, which the label calls sensitive. It stains sealant and ornaments, and it is not the same mix as the powder packets with the same name.\"",
+   "proposed": "\"Keep away from invertebrates and follow the special label instructions for scaleless fish. It can stain sealant and ornaments. Wear protective gloves and clothing. The liquid is toxic on skin contact and harmful if swallowed. The powder has a different formula.\"",
+   "reason": "API's liquid product safety sheet classifies skin contact as acutely toxic and specifies protective gloves and clothing.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--jw_p7Ssm--/it3xd8v2y8ipir2h3ewv.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "kordon-rid-ich-plus",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\",\"lowers-oxygen\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"lowers-oxygen\",\"stains-silicone\"]",
+   "reason": "The malachite green in Rid-Ich Plus can stain silicone and decorations.",
+   "sourceUrl": "https://www.tropicalfishimports.com/products/kordon-rid-ich-plus",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "kordon-rid-ich-plus",
+   "path": "watchOut",
+   "current": "\"Shrimp, snails, freshwater stingrays and elephant noses are at risk. Formalin lowers oxygen, so fish already gasping need air first, and the maker says to throw the bottle away if it has frozen.\"",
+   "proposed": "\"Avoid use with invertebrates or elephant noses. Freshwater stingrays may react badly. Never mix with other medicines or use a frozen bottle. Keep it above 10 °C. Formalin lowers oxygen, so aerate well and stop treatment if fish become distressed.\"",
+   "reason": "Kordon explicitly advises against treating sensitive elephant noses, combining medications and continuing treatment through distress. Storage below 10 °C can cause precipitation even before freezing.",
+   "sourceUrl": "https://www.kordon.com/kordon/products/chemical-preventatives-and-treatments-2/rid-ich",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-paraguard",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\",\"scaleless-fish\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"scaleless-fish\",\"plants\"]",
+   "reason": "Seachem explicitly warns that ParaGuard can stress plants and recommends avoiding planted tanks.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360015544794-FAQ-Can-I-use-Seachem-ParaGuard-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-paraguard",
+   "path": "treats",
+   "current": "[\"ich\",\"costia-slime-disease\",\"trichodina-chilodonella\",\"cotton-wool-fungus\"]",
+   "proposed": "[\"ich\",\"costia-slime-disease\",\"trichodina-chilodonella\",\"cotton-wool-fungus\",\"velvet\"]",
+   "reason": "Seachem specifically lists freshwater Piscinoodinium. Published research supports the activity of malachite green against this parasite.",
+   "sourceUrl": "https://www.seachem.com/paraguard.php",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "seachem-cupramine",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\",\"plants\",\"filter-bacteria\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"plants\",\"filter-bacteria\",\"scaleless-fish\"]",
+   "reason": "Seachem identifies scaleless fish, sharks, rays and eels as particularly sensitive to this medication.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360015516233-FAQ-Can-I-use-Seachem-Cupramine-in-a-tank-where-I-m-keeping",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "seachem-cupramine",
+   "path": "watchOut",
+   "current": "\"Copper kills shrimp, snails and other invertebrates, harms plants, and is dangerous to fish in soft water with low alkalinity. Do not add Prime, ammonia removers, ParaGuard or formalin while copper is in the water, because the maker says they make it about ten times more toxic.\"",
+   "proposed": "\"Avoid invertebrates, plants and low-alkalinity water. Take extra care with scaleless fish. Never combine with ParaGuard, StressGuard, formalin or reducing conditioners such as Prime, which can make copper much more toxic. Allow at least 48 hours after using a reducing conditioner before adding Cupramine.\"",
+   "reason": "Seachem also prohibits StressGuard and warns that recently added reducing agents can still react with copper. The original warning only covers additions during treatment.",
+   "sourceUrl": "https://seachem.zendesk.com/hc/en-us/articles/360015439114-FAQ-Can-I-use-Seachem-Cupramine-together-with",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fritz-mardel-coppersafe",
+   "path": "goodFor",
+   "current": "\"White spot or velvet in a fish-only treatment tank of scaled tropical fish. Follow the label and buy a copper test that can read chelated copper.\"",
+   "proposed": "\"White spot or velvet in a fish-only treatment tank of scaled tropical fish. Check total alkalinity first, because copper is more toxic in low-alkalinity water. Follow the label and use a test that reads chelated copper.\"",
+   "reason": "University of Florida guidance calls for measuring total alkalinity before using any form of copper in freshwater. Low alkalinity increases the risk of killing fish.",
+   "sourceUrl": "https://ask.ifas.ufl.edu/publication/FA008/pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "fritz-mardel-coppersafe",
+   "path": "watchOut",
+   "current": "\"The maker does not recommend it for shrimp, snails, live plants, goldfish or koi, and scaleless fish such as loaches and catfish are more sensitive. Carbon does not take it out, resins do, and rock or gravel that has soaked in it can later poison shrimp; its claims against flukes and anchor worm go beyond the evidence.\"",
+   "proposed": "\"Avoid shrimp, snails, amphibians, live plants, goldfish and koi. Scaleless fish are more sensitive. Carbon does not reliably remove it. Use copper-removing resin and keep exposed rock or gravel away from shrimp. Claims against flukes and anchor worm go beyond the evidence.\"",
+   "reason": "The product precautions specifically warn that Coppersafe may harm amphibians. The existing warning omits them.",
+   "sourceUrl": "https://www.saltwateraquarium.com/mardel-coppersafe-4-oz-fritz-aquatics/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquarium-munster-faunamor",
+   "path": "risks",
+   "current": "[\"shrimp\",\"snails\"]",
+   "proposed": "[\"shrimp\",\"snails\",\"filter-bacteria\",\"scaleless-fish\"]",
+   "reason": "The US insert requires protecting beneficial filter microorganisms and identifies delicate fish such as catfish as particularly vulnerable to stronger treatment.",
+   "sourceUrl": "https://www.fda.gov/media/186076/download",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquarium-munster-faunamor",
+   "path": "watchOut",
+   "current": "\"Take out shrimp, snails and mussels before you treat. The label says pregnant or nursing women should not handle it, and few US shops stock it: the one US listing found was sold out.\"",
+   "proposed": "\"Remove invertebrates and treat the whole aquarium. Follow the insert's schedule for removing and restoring filter media, including carbon. Keep the tank aerated and turn off UV. Wear gloves, protective clothing and eye protection. Anyone pregnant, possibly becoming pregnant or nursing should not handle it.\"",
+   "reason": "The FDA-hosted insert requires protecting the biofilter, maintaining oxygenation and using protective equipment. It also excludes women who may become pregnant. More than one US retail listing exists.",
+   "sourceUrl": "https://www.fda.gov/media/186076/download",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "aquarium-munster-faunamor",
+   "path": "priceUsd",
+   "current": "[8.21,8.21]",
+   "proposed": "[8.21,11.99]",
+   "reason": "A second US aquarium retailer lists Faunamor starting at $11.99, so the single-price range misses a documented US listing.",
+   "sourceUrl": "https://www.supercichlids.com/products/faunamor-20-ml",
+   "confidence": "medium",
+   "severity": "minor"
+  },
+  {
+   "id": "fritz-fixick",
+   "path": "watchOut",
+   "current": "\"The maker advises against it with shrimp, snails, other invertebrates or amphibians, and says some plants do not take it well. It can stain silicone and porous ornaments, and no independent trial of this product was found.\"",
+   "proposed": "\"Avoid invertebrates and amphibians. Some plants may suffer. It can stain silicone and porous ornaments. Avoid exposure to the liquid because gentian violet carries a California cancer warning. No independent trial of this product was found.\"",
+   "reason": "Fritz's safety sheet identifies gentian violet under California Proposition 65. California's official chemical guidance confirms the cancer warning.",
+   "sourceUrl": "https://www.p65warnings.ca.gov/fact-sheets/gentian-violet-crystal-violet",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-ick-guard",
+   "path": "risks",
+   "current": "[\"scaleless-fish\",\"stains-silicone\"]",
+   "proposed": "[\"scaleless-fish\",\"stains-silicone\",\"shrimp\",\"snails\"]",
+   "reason": "Product-specific guidance explicitly instructs users to remove shrimp and snails during treatment. These risks are absent from the structured list.",
+   "sourceUrl": "https://www.chewy.com/tetra-ick-guard-fast-remedy-ick/product-questions/125872",
+   "confidence": "medium",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-ick-guard",
+   "path": "watchOut",
+   "current": "\"Loaches, catfish, other scaleless fish and small or weak fish are more sensitive, so read that part of the label first. Move shrimp and snails out as well: no clear statement on them was found, and the dyes can stain silicone.\"",
+   "proposed": "\"Follow the special instructions for scaleless or sensitive fish. Remove shrimp and snails. Dissolve tablets before adding them to tanks of 151 L or more, or in soft or acidic water with low alkalinity. The dyes can stain silicone.\"",
+   "reason": "The product directions require dissolving tablets first under these conditions. Separate product guidance explicitly addresses shrimp and snails.",
+   "sourceUrl": "https://www.chewy.com/tetra-ick-guard-fast-remedy-ick/dp/125873",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "tetra-lifeguard",
+   "path": "watchOut",
+   "current": "\"It is listed as unsuitable for shrimp, snails, scaleless fish such as loaches and catfish, and newly set up tanks. No independent trial was found to back the wide claims, and it is often out of stock.\"",
+   "proposed": "\"Avoid invertebrates, scaleless fish and newly set up tanks. Remove carbon and turn off UV during treatment, but keep the filter running. The tablets cause serious eye irritation and are harmful if swallowed. Independent evidence for the broad claims is limited.\"",
+   "reason": "The label requires carbon removal and UV shutdown and warns of serious eye irritation and harm if swallowed. These instructions are missing from the record.",
+   "sourceUrl": "https://cittapet.com/product/tetra-lifeguard-12-tablets-7-2-gr/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "hikari-prazipro",
+   "path": "watchOut",
+   "current": "\"Corydoras and their armoured relatives, and walking catfish, may react badly: the FDA leaves both groups out of its listing of another praziquantel product. It does nothing for round worms or white spot, and it can foam, so keep the air running.\"",
+   "proposed": "\"Corydoras, their armoured relatives and walking catfish may react badly to praziquantel. Avoid other medicines and sulphur-based conditioners, which can lower oxygen and reduce effectiveness. Keep the air running. It can foam and does not treat roundworms or white spot.\"",
+   "reason": "Hikari expressly warns against combining PraziPro with other treatments or certain water conditioners because effectiveness and dissolved oxygen can fall.",
+   "sourceUrl": "https://www.hikariusa.com/water_quality_folder/prazipro.html",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "api-general-cure",
+   "path": "watchOut",
+   "current": "\"Corydoras and their armoured relatives, and walking catfish, may be sensitive to the praziquantel in it. The box also claims velvet and fish lice, which goes beyond the evidence, and it does not touch red Camallanus worms; like other fish antibiotics it is sold without FDA approval.\"",
+   "proposed": "\"Corydoras, their armoured relatives and walking catfish may be sensitive to praziquantel. Wear gloves and eye protection and avoid breathing the powder. It can damage eyes and carries a cancer warning. Claims against velvet and fish lice lack good evidence. It does not treat Camallanus and lacks FDA approval.\"",
+   "reason": "API's safety sheet identifies serious eye damage, respiratory irritation and cancer hazards and calls for protective equipment.",
+   "sourceUrl": "https://images.salsify.com/image/upload/s--wBhXooOX--/5d8f6f1f7c535b5cd1057fd49308b0beba1f8ccc.pdf",
+   "confidence": "high",
+   "severity": "harmful"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "api-liquid-super-ick-cure",
+   "note": "API's webpage mentions nitrofurazone in a California warning, but the liquid label and safety sheet identify malachite green alone. I retained the label formulation."
+  },
+  {
+   "id": "aquarium-munster-faunamor",
+   "note": "Two US listings exist, but current stock and the original $8.21 listing could not be reconfirmed."
+  },
+  {
+   "id": "fritz-fixick",
+   "note": "Fritz describes gentian violet as one active ingredient without identifying the others. A possible biofilter effect could not be independently confirmed."
+  },
+  {
+   "id": "tetra-lifeguard",
+   "note": "The manufacturer's treatment instructions remain available, but major US retailers show discontinued or unavailable stock. Continued manufacture is uncertain."
+  }
+ ]
+}

@@ -4,7 +4,7 @@ import { terms } from "../data/names";
 import type { Plant, Species } from "../data/schema";
 import { lowerName, pluralName, pluralWord, sentence } from "../domain/names";
 import { nitrateTarget } from "../domain/limits";
-import { recentReadings } from "../domain/readings";
+import { animalsInside, recentReadings } from "../domain/readings";
 import { isInvertebrate } from "../domain/salt";
 import { stocking, stockRows, tankFit } from "../domain/stocking";
 import type { TankDesign } from "../domain/types";
@@ -141,12 +141,16 @@ function statesOf({ design, kb, now, who, topic }: Scene): ReadonlySet<State> {
     ["planning", design.status === "planning"],
     ["cycling", design.status === "cycling"],
     ["stocked", kinds > 0 && design.status !== "planning"],
+    ["moved-in", animalsInside(design) === "yes"],
     ["empty", kinds === 0],
     ["alone", kinds === 1],
     ["shelled", rows.some(({ species }) => isInvertebrate(species))],
     ["goldfish", lives("goldfish-koi")],
     ["malawi", lives("malawi-cichlid")],
-    ["cramped", kinds > 0 && meant.some((species) => !tankFit(design, species).workable)],
+    [
+      "cramped",
+      kinds > 0 && meant.some((species) => tankFit(design, species).shortfall === "stop"),
+    ],
     ["full", kinds > 0 && stocking(design, kb).percent > MOST_FULL],
     ["fresh", topic === null],
     ["old-water", (last?.nitrate ?? 0) > nitrateTarget(design, kb)],
@@ -688,6 +692,8 @@ export function hear(
   topic: Topic | null,
   now: Date,
   ear: Ear,
+  /** The id of the meaning, where the words leave no doubt. */
+  sure?: string,
 ): Query {
   const rules = (): Query => read(question, design, kb, topic, now);
   const plain = understand(withToxin(question, design, now), design, kb, null);
@@ -704,7 +710,13 @@ export function hear(
     const about = askedWithValue(scene);
     return (about && meant(scene, about)) ?? rules();
   }
-  const certain = labelled(scene) ?? repeated(scene) ?? repeatedWarmth(scene) ?? onlyNamed(scene);
+  const known = sure === undefined ? undefined : meaningOf(sure);
+  const certain =
+    labelled(scene) ??
+    (known && !lackingIn(scene, known) ? known : undefined) ??
+    repeated(scene) ??
+    repeatedWarmth(scene) ??
+    onlyNamed(scene);
   if (certain) return meant(scene, certain) ?? rules();
   if (isTitle(plain, kb)) return rules();
   // "Why?" and "what about four then" say nothing without the question before.

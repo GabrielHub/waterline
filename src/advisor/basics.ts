@@ -105,6 +105,10 @@ export const BASICS: readonly Basic[] = [
     from: { article: "weekly-and-monthly-maintenance", section: "How much water, and why" },
   },
   {
+    headline: say.conditionerPick,
+    from: { article: "chlorine-and-chloramine", section: "Chlorine or chloramine?" },
+  },
+  {
     verdict: "yes",
     headline: say.conditioner,
     from: { article: "chlorine-and-chloramine", section: "Why it matters" },
@@ -713,6 +717,10 @@ export const BASICS: readonly Basic[] = [
     from: { article: "fishless-cycling", section: "Step 7: prove it, then stock" },
   },
   {
+    headline: say.cycleDoneFish,
+    from: { article: "fish-in-cycling", section: "Knowing when you are through" },
+  },
+  {
     verdict: "maybe",
     headline: say.fishFoodCycle,
     from: { article: "fishless-cycling", section: "What you need" },
@@ -1055,7 +1063,7 @@ export const BASICS: readonly Basic[] = [
   {
     verdict: "yes",
     headline: say.fakePlants,
-    from: { article: "betta-care", section: "Signs that something is wrong" },
+    from: { article: "betta-care", section: "Space and furnishings" },
   },
   {
     headline: say.effort,

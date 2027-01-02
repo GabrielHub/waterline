@@ -38,8 +38,10 @@ export function useHits(kb: Kb, query: string): Found {
   const offer = useMemo(() => offerFor(query, kb, water), [query, kb, water]);
   const hits = useMemo(() => {
     const strong = all.filter((hit) => hit.score >= (all[0]?.score ?? 0) * WEAKEST);
-    // Whoever describes plants gets plants before the articles about them.
-    const asked = (hit: Hit): number => Number(hit.kind === offer?.kind);
+    // Whoever describes plants gets plants before the articles about them. A class of equipment leads by itself, with
+    // what shops sell of it right behind.
+    const living = offer?.kind === "plants" || offer?.kind === "species" ? offer.kind : null;
+    const asked = (hit: Hit): number => Number(hit.kind === living);
     strong.sort((a, b) => asked(b) - asked(a));
     // Animals keep their places among the rest, in the order of every other search for them.
     const animals = strong.filter((hit) => hit.kind === "species");

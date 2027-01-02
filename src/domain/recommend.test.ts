@@ -1,6 +1,7 @@
 import { describe, expect, test } from "vite-plus/test";
 import { RECOMMEND_COPY } from "../copy/recommend";
 import { createKb, emptyKbData } from "../data/kb";
+import type { Species } from "../data/schema";
 import { checkTank } from "./compatibility";
 import { lowerName, pluralName } from "./names";
 import { fixtureKb } from "./planning.fixtures";
@@ -246,6 +247,44 @@ describe("the answers", () => {
     const [dear] = ask({ budgetUsd: 2500 });
     const [cheap] = ask({ budgetUsd: 500 });
     expect(cheap.budget.setup.mid).toBeLessThan(dear.budget.setup.mid);
+  });
+});
+
+describe("where an animal is sold", () => {
+  const CHAIN = new Set(["ember-tetra", "guppy", "bronze-corydoras", "cherry-shrimp", "platy"]);
+  const plansWith = (
+    soldAt: (id: string) => Species["soldAt"],
+    over: Partial<SetupAnswers> = {},
+  ): Recommendation[] => {
+    const species = kb.species.map((s) => ({ ...s, soldAt: soldAt(s.id) }));
+    const own = createKb({ ...emptyKbData(), ...kb, species });
+    return recommend({ ...DEFAULT_ANSWERS, budgetUsd: 1500, experience: "new", ...over }, own);
+  };
+  const aboutShops = (r: Recommendation): Line[] =>
+    r.cautions.filter((line) => line.id.startsWith("soldAt:"));
+
+  test("the first plan of a new keeper is one trip to a shop nearby", () => {
+    const plans = plansWith((id) => (CHAIN.has(id) ? "chain" : "order"));
+    for (const id of animals(plans[0])) expect(CHAIN, id).toContain(id);
+    expect(aboutShops(plans[0])).toEqual([]);
+    for (const plan of plans) {
+      const toOrder = animals(plan).filter((id) => !CHAIN.has(id));
+      expect(aboutShops(plan)).toHaveLength(toOrder.length ? 1 : 0);
+    }
+  });
+
+  test("a wish that has to be ordered stays, and the plan says so", () => {
+    const [plan] = plansWith((id) => (CHAIN.has(id) ? "chain" : "order"), {
+      mustHave: ["harlequin-rasbora"],
+    });
+    expect(animals(plan)).toContain("harlequin-rasbora");
+    expect(textsOf(aboutShops(plan))).toEqual(["You may have to order the harlequin rasboras."]);
+  });
+
+  test("what nobody knows changes nothing and is never called an order", () => {
+    const plans = plansWith(() => undefined);
+    expect(plans.map((r) => r.title)).toEqual(ask({ experience: "new" }).map((r) => r.title));
+    expect(plans.flatMap(aboutShops)).toEqual([]);
   });
 });
 

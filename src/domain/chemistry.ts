@@ -29,6 +29,7 @@ import { bedLitres, hasBed, substrateLitres, surfaceAreaCm2, waterLitres } from 
 import { nitrateTarget } from "./limits";
 import { animalsPresent, arrivalDay, stockingOrder } from "./order";
 import { ADD_ANIMALS_JOB, newestReadings, TEST_IS_CURRENT_DAYS } from "./readings";
+import { materialOfPiece } from "./pieces";
 import { adultMassG, wasteEach } from "./stocking";
 import { DIRT_ID, findSubstrate, splitBed } from "./substrate";
 import {
@@ -886,13 +887,12 @@ function newSoil(
 }
 
 /** Stones of the kinds placed in the scene that dissolve slowly and raise hardness. */
-function dissolvingStones(design: TankDesign, kb: Kb): number {
-  const raising = kb.materials.filter((m) => m.type === "rock" && m.hardness === "raises");
-  return design.scene.items.filter((item) => {
-    const stone = item.asset.replace(/-[a-z]$/, "");
-    return item.kind === "hardscape" && raising.some((m) => m.id.split("-").includes(stone));
-  }).length;
-}
+const dissolvingStones = ({ scene }: TankDesign, kb: Kb): number =>
+  scene.items.filter(
+    ({ kind, asset }) =>
+      (kind === "hardscape" || kind === "decor") &&
+      materialOfPiece(asset, kb)?.hardness === "raises",
+  ).length;
 
 function plantAppetite(design: TankDesign, kb: Kb): number {
   let sum = 0;
@@ -1201,13 +1201,46 @@ export function forecast(
   return run(input, days, design.status === "running" ? settle(input) : undefined).points;
 }
 
+/** Answers that are kept at a time. One screen of plans asks for about a hundred. */
+const KEPT = 500;
+
+/**
+ * The planner asks about the same water again and again, for plans that differ in their stand or their price. A run takes
+ * longer than everything else about a plan, and its input says all there is to know about it.
+ */
+function remembered<T>(ask: (input: ChemistryInput) => T): (input: ChemistryInput) => T {
+  const known = new Map<string, T>();
+  return (input) => {
+    const key = JSON.stringify(input);
+    const before = known.get(key);
+    if (before !== undefined) return before;
+    const answer = ask(input);
+    if (known.size >= KEPT) known.clear();
+    known.set(key, answer);
+    return answer;
+  };
+}
+
 /** Days a new filter gets to be ready. */
 const LONGEST_START = 120;
-/** The day on which a new filter without animals is likely to be ready, or null when that takes too long to say. */
-export const readyDay = (design: TankDesign, kb: Kb): number | null =>
-  forecast(design, kb, { days: LONGEST_START, method: "fishless" }).find(
-    (p) => p.phase !== "cycling",
-  )?.day ?? null;
+const isStarted = (p: ChemistryPoint): boolean => p.phase !== "cycling";
+const startOf = remembered(
+  (input): number | null =>
+    run(input, LONGEST_START, undefined, isStarted).points.find(isStarted)?.day ?? null,
+);
+/**
+ * The day on which a new filter without animals is likely to be ready, or null when that takes too long to say. With
+ * `known`, it starts the way the plan says, which may be with animals.
+ */
+export const readyDay = (design: TankDesign, kb: Kb, known = false): number | null =>
+  design.status === "running"
+    ? 0
+    : startOf(
+        chemistryInput(design, kb, {
+          ...(known ? {} : { method: "fishless" }),
+          events: readingEvents(design),
+        }),
+      );
 
 /** Under many plants, nitrite can take six weeks to show after the last group. */
 const AFTER_LAST_GROUP = 56;
@@ -1216,8 +1249,10 @@ const AFTER_LAST_GROUP = 56;
  * Whether ammonia and nitrite stay below what a test kit shows once the first animals of the stocking order are in,
  * after a fishless start. Any saved tests are left out, because this is about the plan.
  */
-export function staysClear(design: TankDesign, kb: Kb): boolean {
-  const input = chemistryInput({ ...design, status: "planning" }, kb);
+export const staysClear = (design: TankDesign, kb: Kb): boolean =>
+  runsClear(chemistryInput({ ...design, status: "planning" }, kb));
+
+const runsClear = remembered((input): boolean => {
   const { arrivals = [] } = input.start.kind === "new" ? input.start : {};
   if (!arrivals.length) return true;
   const shows = (p: ChemistryPoint): boolean =>
@@ -1231,7 +1266,7 @@ export function staysClear(design: TankDesign, kb: Kb): boolean {
   );
   const last = points[points.length - 1];
   return last.phase === "running" && !shows(last);
-}
+});
 
 export interface ChemistryAdvice {
   id: string;

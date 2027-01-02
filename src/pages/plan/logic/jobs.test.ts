@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vite-plus/test";
-import type { BudgetLine } from "../../../domain/budget";
-import { budget } from "../../../domain/budget";
 import { fixtureKb, runningTank } from "../../../domain/planning.fixtures";
 import { schedule } from "../../../domain/schedule";
-import { groupOf, nextJob, rhythmOf } from "./jobs";
-import { costsOf } from "./sizing";
-import { ownedNames, sumsOf } from "./sums";
+import { shoppingList } from "../../../domain/shopping";
+import type { TankDesign } from "../../../domain/types";
+import { METRIC } from "../../../domain/units";
+import { dayBefore } from "../shared/dates";
+import { dueJobs, groupOf, nextJob, rhythmOf, todayText } from "./jobs";
+import { isBought, nextTrip, toStart } from "./shopping";
 
 const kb = fixtureKb();
 const now = new Date("2026-05-20T12:00:00Z");
@@ -39,19 +40,54 @@ describe("jobs", () => {
   });
 });
 
-describe("the parts of the setup costs", () => {
-  const { oneOff, setup } = budget(poisoned, kb, costsOf(poisoned));
+describe("the jobs of the day", () => {
+  const late = schedule(
+    runningTank({ tasksDone: { "water-change": "2026-05-01T12:00:00Z" } }),
+    kb,
+    { now },
+  );
 
-  it("add up to the total and leave nothing out", () => {
-    const sums = sumsOf(oneOff);
-    expect(sums.flatMap((s) => s.lines)).toHaveLength(oneOff.length);
-    expect(sums.reduce((all, s) => all + s.low, 0)).toBeCloseTo(setup.low, 5);
-    expect(sums.reduce((all, s) => all + s.high, 0)).toBeCloseTo(setup.high, 5);
+  it("are those of today and those that are late", () => {
+    const due = dueJobs(late);
+    expect(due.map((t) => t.id)).toContain("water-change");
+    expect(due.every((t) => t.dueIn !== null && t.dueIn <= 0)).toBe(true);
+    expect(due).toHaveLength(late.filter((t) => t.overdue || t.dueIn === 0).length);
   });
 
-  it("names what is there already", () => {
-    const owned = oneOff.map((l): BudgetLine => ({ ...l, owned: l.id === "tank" }));
-    expect(ownedNames(owned)).toHaveLength(1);
-    expect(ownedNames(oneOff.map((l) => ({ ...l, owned: false })))).toEqual([]);
+  it("say how late they are and how long they take", () => {
+    const change = late.find((t) => t.id === "water-change");
+    expect(change && todayText(change)).toMatch(/^\d+ days overdue, \d+ min$/);
+    const feed = late.find((t) => t.id === "feed");
+    expect(feed && todayText(feed)).toMatch(/^\d+ min$/);
+  });
+
+  it("move their next turn with the day they were done", () => {
+    const on = (day: string) =>
+      schedule(runningTank({ tasksDone: { "water-change": day } }), kb, { now }).find(
+        (t) => t.id === "water-change",
+      )?.dueIn;
+    expect(on(now.toISOString())).toBe((on(dayBefore(now)) ?? 0) + 1);
+  });
+});
+
+describe("the trips to the shop", () => {
+  const plan: TankDesign = { ...runningTank(), status: "planning", startedAt: null };
+  const list = shoppingList(plan, kb, METRIC);
+
+  it("start with the first that is not done", () => {
+    const [first, second] = list.trips;
+    expect(nextTrip(list)?.id).toBe(first.id);
+    const done = { ...first, items: first.items.map((item) => ({ ...item, owned: true })) };
+    expect(isBought(first)).toBe(false);
+    expect(isBought(done)).toBe(true);
+    expect(nextTrip({ trips: [done, second] })?.id).toBe(second.id);
+    expect(nextTrip({ trips: [done] })).toBeNull();
+  });
+
+  it("ask nothing more of a tank that only waits for its animals and their food", () => {
+    const [first, ...later] = list.trips;
+    expect(toStart(list)).toEqual({ low: first.low, high: first.high });
+    expect(later.some(({ high }) => high > 0)).toBe(true);
+    expect(toStart({ trips: [{ ...first, low: 0, high: 0 }, ...later] }).high).toBe(0);
   });
 });

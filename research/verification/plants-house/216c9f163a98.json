@@ -1,0 +1,183 @@
+{
+ "file": "plants-house",
+ "ids": [
+  "lucky-bamboo",
+  "mondo-grass",
+  "peace-lily",
+  "purple-waffle",
+  "crimson-ivy",
+  "aluminium-plant",
+  "japanese-rush",
+  "syngonium",
+  "caladium",
+  "dieffenbachia",
+  "selaginella",
+  "borneo-fern"
+ ],
+ "hashes": {
+  "lucky-bamboo": "9634e04c10b2",
+  "mondo-grass": "a921af71cd21",
+  "peace-lily": "fdcdc5d09f68",
+  "purple-waffle": "a6efcfab5638",
+  "crimson-ivy": "9188e8c30987",
+  "aluminium-plant": "b23484e6ad01",
+  "japanese-rush": "35db81589383",
+  "syngonium": "0e4e0d885d22",
+  "caladium": "13e75d498c79",
+  "dieffenbachia": "f78063dac0b2",
+  "selaginella": "611c6f5c82cf",
+  "borneo-fern": "5c892e284938"
+ },
+ "model": "gpt-6.3-astra",
+ "effort": "high",
+ "checked": [
+  "lucky-bamboo",
+  "mondo-grass",
+  "peace-lily",
+  "purple-waffle",
+  "crimson-ivy",
+  "aluminium-plant",
+  "japanese-rush",
+  "syngonium",
+  "caladium",
+  "dieffenbachia",
+  "selaginella",
+  "borneo-fern"
+ ],
+ "corrections": [
+  {
+   "id": "peace-lily",
+   "path": "care",
+   "current": "\"Wash all soil off the roots and hang the plant in a basket or an open filter chamber. Keep the roots in the water and the crown, where the leaves start, at least 2 cm above it. Grown like this it takes up nitrate and can flower. A plant from a garden shop may carry pesticide, so rinse it well and keep it away from shrimp at first.\"",
+   "proposed": "\"Wash all soil off the roots and hang the plant in a basket or an open filter chamber. Keep the roots in the water and the crown, where the leaves start, at least 2 cm above it. Grown like this it takes up nitrate and can flower. For shrimp tanks, use plants known to be pesticide-free. Rinsing alone may leave dangerous residues.\"",
+   "reason": "Pesticide residues can kill shrimp and may take weeks or longer to soak out. The existing precaution is insufficient for plants with an unknown treatment history.",
+   "sourceUrl": "https://www.practicalfishkeeping.co.uk/features/an-introduction-to-shrimp/",
+   "confidence": "high",
+   "severity": "harmful"
+  },
+  {
+   "id": "purple-waffle",
+   "path": "care",
+   "current": "\"A creeping house plant with puckered purple leaves. Grow it in a terrarium, or at the edge of a paludarium with its leaves in the air. If you already have one in the tank, pot it up now while the stems are firm.\"",
+   "proposed": "\"A creeping house plant with puckered purple leaves. Grow it in a terrarium, or at the edge of a paludarium with its leaves in the air. If submerged, pot it up while the stems are firm. Growing or selling it is banned in New Caledonia's North Province because it is invasive.\"",
+   "reason": "Articles 261-1 and 261-2 list the species under Hemigraphis alternata and prohibit cultivation, propagation and sale. The listing does not exempt this cultivar.",
+   "sourceUrl": "https://juridoc.gouv.nc/JuriDoc/JdCodes.nsf/0/C24537F7860895264B258B3800146369/%24File/Code_environnement_PN_ChG_13-02-2026.pdf?OpenElement=#page=78",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "crimson-ivy",
+   "path": "care",
+   "current": "\"The smoother-leaved form of the purple waffle plant, and shops swap the two names freely. It is a creeping land plant for a terrarium or a pot. Keep it out of the planted tank and choose a true red water plant for the same colour.\"",
+   "proposed": "\"The smoother-leaved form of the purple waffle plant, and shops swap the two names freely. It is a creeping land plant for a terrarium or a pot. Keep it out of the planted tank. Growing or selling it is banned in New Caledonia's North Province because it is invasive.\"",
+   "reason": "The provincial environmental code lists Hemigraphis alternata, explicitly including its synonym H. colorata, as invasive and prohibits cultivation, propagation and sale.",
+   "sourceUrl": "https://juridoc.gouv.nc/JuriDoc/JdCodes.nsf/0/C24537F7860895264B258B3800146369/%24File/Code_environnement_PN_ChG_13-02-2026.pdf?OpenElement=#page=78",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "japanese-rush",
+   "path": "problems",
+   "current": "\"Kept fully under water it stops growing, yellows or browns from the tips and dies, usually within a year. Shops also use the name rush for other marsh plants, and those drown too.\"",
+   "proposed": "\"Most forms decline and die when kept fully under water, often within a year. The dwarf form 'Pusillus' can grow submerged with its rhizome attached to wood or rock. Check the scientific name, since some other rushes also grow under water.\"",
+   "reason": "Flowgrow documents permanent submerged cultivation of 'Pusillus'. Its account of Juncus repens also confirms that some true rushes grow submerged.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/acorus-gramineus",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "syngonium",
+   "path": "care",
+   "current": "\"A climbing house plant. Wash off the soil or start from a cutting, then let the roots trail into the tank while the stems and leaves stay above it. Fix it to a holder or to wood that stands out of the water.\"",
+   "proposed": "\"A climbing house plant. Wash off the soil or start from a cutting, then let the roots trail into the tank while the stems and leaves stay above it. Fix it to a holder or wood. It is regulated as invasive in parts of South Africa. Check local rules before growing it.\"",
+   "reason": "South Africa lists this species as Category 1b in Eastern Cape, KwaZulu-Natal, Limpopo and Mpumalanga, with separate nursery provisions.",
+   "sourceUrl": "https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf#page=27",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "syngonium",
+   "path": "problems",
+   "current": "\"Flooded leaves die almost at once, faster than most plants on this list. The sap and leaves hold calcium oxalate crystals that burn the mouth and can irritate skin, so wash your hands after cutting it and keep it from cats and dogs.\"",
+   "proposed": "\"It tolerates short periods under water but eventually dies if kept submerged. The sap and leaves hold calcium oxalate crystals that burn the mouth and can irritate skin, so wash your hands after cutting it and keep it from cats and dogs.\"",
+   "reason": "The Aquarium and Pond Plants of the World reference specifically documents tolerance of short periods of submersion. AquaInfo also reports survival for longer periods than the record suggests.",
+   "sourceUrl": "https://idtools.org/appw/index.cfm?entityID=4984&packageID=1130",
+   "confidence": "high",
+   "severity": "minor"
+  },
+  {
+   "id": "dieffenbachia",
+   "path": "care",
+   "current": "\"Keep this one as a pot plant beside the tank, not in it. Some guides grow it with wet roots and dry leaves, but a snapped stem or leaf can leak irritating sap into the water. Peace lily or pothos does the same job with less risk.\"",
+   "proposed": "\"Keep this one as a pot plant beside the tank, not in it. A snapped stem or leaf can leak irritating sap into the water. Peace lily or pothos does the same job with less risk. In Mayotte, keeping or selling this invasive plant is banned.\"",
+   "reason": "The French order of 9 September 2019 lists Dieffenbachia seguine in Annex I and prohibits possession, sale and other activities involving live specimens in Mayotte.",
+   "sourceUrl": "https://aida.ineris.fr/reglementation/arrete-090919-relatif-a-regulation-lintroduction-propagation-especes-vegetales",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "selaginella",
+   "path": "form",
+   "current": "\"moss\"",
+   "proposed": "\"stem\"",
+   "reason": "Both species are vascular lycophytes with branching, creeping or climbing stems. Flowgrow explicitly classifies S. willdenowii as a stem plant.",
+   "sourceUrl": "https://idtools.net/tools/1055/index.cfm?entityID=4973&packageID=1130",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "selaginella",
+   "path": "care",
+   "current": "\"Neither a true moss nor a true fern. It creeps over damp soil in still, humid air and dries out fast in an open room. Use it in a closed terrarium or on the land part of a paludarium, above the splash zone.\"",
+   "proposed": "\"Neither a true moss nor a true fern. S. kraussiana forms a low mat, while S. willdenowii grows upright and can climb several metres. Both need humid air and damp soil. Grow them above water in a terrarium or paludarium.\"",
+   "reason": "The record combines two substantially different growth habits. S. willdenowii is a climbing species that can reach 6 m, whereas S. kraussiana is a low ground cover.",
+   "sourceUrl": "https://www.flowgrow.de/db/aquaticplants/selaginella-willdenowii",
+   "confidence": "high",
+   "severity": "wrong"
+  },
+  {
+   "id": "selaginella",
+   "path": "propagation",
+   "current": "\"Out of water, lay a rooted piece on damp substrate in a closed terrarium and keep it misted.\"",
+   "proposed": "\"Out of water, lay a rooted piece on damp substrate in a closed terrarium and keep it misted. In New Zealand, propagating, selling or distributing invasive S. kraussiana is banned.\"",
+   "reason": "S. kraussiana is covered by New Zealand's National Pest Plant Accord. The restriction applies specifically to that species.",
+   "sourceUrl": "https://teara.govt.nz/en/photograph/10906/african-clubmoss",
+   "confidence": "high",
+   "severity": "wrong"
+  }
+ ],
+ "unsure": [
+  {
+   "id": "lucky-bamboo",
+   "note": "Dracaena braunii is a documented trade alias, but modern taxonomic research treats it as a distinct species. Retain it only as a trade alias."
+  },
+  {
+   "id": "mondo-grass",
+   "note": "Its resistance to goldfish and cichlids is poorly documented, despite good evidence of temporary flood tolerance."
+  },
+  {
+   "id": "peace-lily",
+   "note": "The precise two-week crown rot estimate comes from one paludarium guide. It is appropriately attributed but lacks independent confirmation."
+  },
+  {
+   "id": "aluminium-plant",
+   "note": "ASPCA confirms safety for cats and dogs. That evidence alone cannot establish safety for fish."
+  },
+  {
+   "id": "japanese-rush",
+   "note": "Fish resistance is poorly documented. The submerged exception is established for 'Pusillus', while taller cultivars remain uncertain."
+  },
+  {
+   "id": "dieffenbachia",
+   "note": "I could not establish a reliable comparative measure of aquarium sap toxicity against peace lily or pothos."
+  },
+  {
+   "id": "selaginella",
+   "note": "A single height and placement range cannot reliably represent both species. The existing dimensions suit a low terrarium specimen but exclude mature climbing S. willdenowii."
+  },
+  {
+   "id": "borneo-fern",
+   "note": "Kew accepts Trichomanes javanicum, while a 2025 taxonomic revision retains Cephalomanes javanicum. Both names are defensible. The year-long survival claim and fish resistance remain unconfirmed."
+  }
+ ]
+}

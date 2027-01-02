@@ -5,10 +5,10 @@ import {
   dailyFood,
   evaporationLitres,
   FLUSH_PERCENT,
-  forecast,
   freshSoil,
   plannedNitrate,
   plannedWaterChange,
+  readyDay,
   startMethod,
   substrateOf,
 } from "./chemistry";
@@ -45,6 +45,8 @@ export interface Task {
   overdue: boolean;
   /** For a job that a water test asks for: when that test was taken. */
   basedOn?: string;
+  /** Ids of the articles that explain it step by step. */
+  guides?: readonly string[];
 }
 
 export interface ScheduleOptions {
@@ -90,6 +92,22 @@ export const gramsText = (grams: number): string =>
 
 /** The change that a bad test calls for. Always the first job. */
 export const URGENT_CHANGE_JOB = "urgent-change";
+
+/** The day on which the filter of this plan is ready. No date at all is better than one it is unlikely to meet. */
+export const filterReadyDay = (design: TankDesign, kb: Kb): number | null =>
+  readyDay(design, kb, true);
+
+/** Plants go in while the tank is being filled, which is the first job of every plan. */
+export const PLANTING_DAY: number = 0;
+
+/** Plants that feed through their roots, in a bed that holds nothing for them. */
+export const needsRootTabs = (design: TankDesign, kb: Kb): boolean =>
+  design.plantLevel !== "none" &&
+  hasBed(design) &&
+  !substrateOf(design, kb)?.nutrientRich &&
+  design.plants.some(
+    ({ plantId, count }) => count > 0 && kb.plantsById.get(plantId)?.richSubstrate,
+  );
 
 /** All jobs for this tank in its present stage, soonest first. */
 export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = {}): Task[] {
@@ -235,9 +253,7 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
     const before: typeof once = (id, ...job) => {
       if (!inside || tasksDone[id]) once(id, ...job);
     };
-    const points = forecast(design, kb, { days: 120 });
-    // No date at all is better than one the filter is unlikely to meet.
-    const ready = points.find((p) => p.phase !== "cycling")?.day ?? null;
+    const ready = filterReadyDay(design, kb);
     // Once the tank holds water, this was done on the day it was filled. Without that day there is nothing to show.
     const filled = tasksDone["setup-fill"] ?? (inside ? null : startedAt);
     const fill = dirted ? setup.dirted : setup.fill;
@@ -263,7 +279,10 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
       flush.why(fmtWater(flushed, prefs)),
       ready === null ? null : ready + wait,
     );
+    const { arrive } = setup.addAnimals;
     stages.forEach((stage, i) => {
+      // There is nobody yet whom the first group could make ill.
+      const joining = inside || i > 0;
       const names = stage.animals.flatMap(({ speciesId, count }) => {
         const species = kb.speciesById.get(speciesId);
         return species ? [countName(species, count)] : [];
@@ -272,9 +291,14 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
         `${ADD_ANIMALS_JOB}${i + 1}`,
         setup.addAnimals.title(listNames(names)),
         60,
-        dirted ? `${setup.growth} ${stage.why}` : stage.why,
+        [dirted ? setup.growth : "", stage.why, joining ? arrive.joining : arrive.first]
+          .filter(Boolean)
+          .join(" "),
         ready === null ? null : ready + arrivalDay(stage),
       );
+      tasks[tasks.length - 1].guides = joining
+        ? ["quarantine-tank", "acclimation-methods"]
+        : ["acclimation-methods"];
     });
     if (inside) {
       const food = dailyFood({ ...design, livestock: animalsPresent(design, kb) }, kb).foodGPerDay;
@@ -298,7 +322,17 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
       }
     } else {
       repeat("cycle-test", say.cycleTest.title, 2, 5, say.cycleTest.why, toxinsTested);
-      repeat("cycle-dose", say.cycleDose.title, 2, 1, say.cycleDose.why);
+      const seeded = tasksDone["setup-ammonia"] ?? null;
+      repeat("cycle-dose", say.cycleDose.title, 2, 1, say.cycleDose.why, seeded);
+      // It tops up the first dose, so both are never due together.
+      const waits = !seeded && !tasksDone["cycle-dose"];
+      // A test from today or yesterday that already shows enough ammonia, or nitrite that has to fall first.
+      const fed = [
+        (newest.ammonia?.value ?? 0) >= 0.5 && newest.ammonia,
+        (newest.nitrite?.value ?? 0) > 2 && newest.nitrite,
+      ].some((reading) => reading && today - dayNumber(reading.at) < 2);
+      if (status === "cycling" && (waits || fed))
+        Object.assign(tasks[tasks.length - 1], dueOn(today + (waits ? 2 : 1), today));
     }
   } else {
     if (animals.length) feed(dailyFood(design, kb).foodGPerDay);
@@ -353,7 +387,8 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
     );
   }
 
-  repeat("check", say.check.title, 1, 1, say.check.why);
+  const check = cycling && animalsInside(design) !== "yes" ? say.checkEmpty : say.check;
+  repeat("check", check.title, 1, 1, check.why);
   repeat("glass", say.glass.title, 7, Math.round(3 + design.tank.lengthCm / 40), say.glass.why);
   if (equipment.co2 === "injected") {
     repeat("co2-check", say.coCheck.title, 1, 1, say.coCheck.why);
@@ -384,9 +419,10 @@ export function schedule(design: TankDesign, kb: Kb, options: ScheduleOptions = 
       Math.round(scale * (0.6 + litres / 400)),
       say.trim.why,
     );
-    const hungry = plants.filter((p) => p.richSubstrate).map((p) => pluralName(p.name));
-    if (hungry.length && bed && !soil)
+    if (needsRootTabs(design, kb)) {
+      const hungry = plants.filter((p) => p.richSubstrate).map((p) => pluralName(p.name));
       repeat("root-tabs", say.rootTabs.title, 90, 10, say.rootTabs.why(listNames(hungry, 3)));
+    }
   }
   if (equipment.filterType !== "none") {
     const base = DAY_FOR_FILTER[equipment.filterType];

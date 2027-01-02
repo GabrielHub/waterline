@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
+import { advisorCopy } from "../copy/advisor";
 import type { Answer } from "./types";
 import { asWritten, HEADINGS, readWritten } from "./written";
 
@@ -24,6 +25,15 @@ source: problems/low-oxygen
 next: How often should I change water?`;
 
 describe("answers as Claude writes them", () => {
+  it("drops a dose of a medicine, and keeps the rest", () => {
+    const { headline, reasons } = readWritten(
+      "verdict: maybe\nUse 2 g of salt per litre.\n- Move the shrimp first. Then add 5 mL of the medicine\n- Add air, and wait",
+      true,
+    );
+    expect(headline).toBe(advisorCopy.medicines.labelDose);
+    expect(reasons.map((r) => r.text)).toEqual(["Move the shrimp first.", "Add air, and wait"]);
+  });
+
   it("reads every part", () => {
     expect(readWritten(ANSWER, true)).toEqual({
       verdict: "maybe",

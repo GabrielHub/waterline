@@ -107,7 +107,9 @@ const FRAME: Record<Exclude<TankDesign["tank"]["frame"], "rimless">, string> = {
 const FRAME_CM = 2;
 
 function shortfall(design: TankDesign, species: Species, prefs: Preferences): string | null {
-  const { volumeOk, lengthOk } = tankFit(design, species);
+  const { volumeOk, lengthOk, shortfall: short } = tankFit(design, species);
+  // Elsewhere a tank that is only small for them is said to work.
+  if (short !== "stop") return null;
   const needs = [
     volumeOk ? null : common.cutaway.needsVolume(fmtVolume(species.minTankL, prefs)),
     lengthOk ? null : common.cutaway.needsLength(fmtLength(species.minTankLengthCm, prefs)),

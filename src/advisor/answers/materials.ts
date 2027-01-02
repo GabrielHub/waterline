@@ -20,6 +20,7 @@ import {
   sourceOf,
 } from "../context";
 import type { Context, Draft } from "../context";
+import { SHAPED } from "../intent";
 import { resolveAnimal } from "../trial";
 import type { AdvisorAction, AnswerSource, Reason } from "../types";
 import { answerWalstad } from "./walstad";
@@ -55,6 +56,7 @@ const citeMaterials = (...items: readonly Material[]): AnswerSource[] =>
 const MADE_OF: readonly (readonly [RegExp, string])[] = [
   [/\b(flower ?pot|clay pot|terra ?cotta)\b/, "terracotta"],
   [/\b(mug|teapot|vase|plate|pottery|ceramics?|tiles?)\b/, "porcelain"],
+  [SHAPED, "resin ornament"],
   [
     /\b(ornaments?|figurines?|statues?|castles?|skulls?|ship|resin|decorations?|decor)\b/,
     "resin ornament",
@@ -70,13 +72,17 @@ const MADE_OF: readonly (readonly [RegExp, string])[] = [
 /** The material a question is about: named outright, or guessed from the object. */
 function materialIn(c: Context): { material: Material; object: string | null } | null {
   const [named] = c.q.materials;
-  if (named) return { material: named, object: null };
+  // "Plastic" alone is the name of fake plants, and a plastic castle is an ornament like any other.
+  const isOrnament =
+    named?.id === "artificial-plants" && !/\b(plants?|leaf|leaves|silk)\b/.test(c.q.text);
+  if (named && !isOrnament) return { material: named, object: null };
   for (const [pattern, name] of MADE_OF) {
     const object = pattern.exec(c.q.text)?.[0];
     if (!object) continue;
     const material = c.kb.findMaterial(name)?.item;
     if (material) return { material, object };
   }
+  if (named) return { material: named, object: null };
   return null;
 }
 
@@ -345,7 +351,7 @@ const FAMILY: readonly (readonly [RegExp, (m: Material) => boolean])[] = [
 function bedAmount(c: Context, m: Material): { litres: number; kg: number; price: string } {
   const litres = bedLitres(c.design);
   const cap = c.kb.materialsById.get(CAP_ID);
-  const { kg, price } = bedEstimate(c.design.tank, m.id, litres, m, cap);
+  const { kg, price } = bedEstimate(c.design.tank, m.id, litres, m, cap, 0, c.prefs);
   return { litres, kg, price: fmtMoneyRange(...(price ?? [kg, 3 * kg])) };
 }
 

@@ -2,6 +2,7 @@ import { readKb } from "../data";
 import type { Kb } from "../data";
 import { defaultDesign } from "../domain/defaults";
 import type { TankDesign } from "../domain/types";
+import type { Preferences } from "../domain/types";
 import { METRIC } from "../domain/units";
 import { loadEar } from "./ear";
 import type { Ear } from "./ear";
@@ -71,12 +72,13 @@ export interface Desk {
 }
 
 /** The built-in engine over the real library. It hears questions through the model, or through a stand-in for it. */
-export async function openDesk(options: { ear?: Ear } = {}): Promise<Desk> {
+export async function openDesk(options: { ear?: Ear; prefs?: Preferences } = {}): Promise<Desk> {
+  const { prefs = METRIC } = options;
   const kb = await readKb();
   const ear = options.ear ?? (await loadEar());
   if (!ear) throw new Error("There is no model. Run node scripts/train-ear.ts");
   const ask: Desk["ask"] = (question, design = communityTank(), history = []) =>
-    answerLocally(question, design, kb, history, { prefs: METRIC, now: TODAY, ear });
+    answerLocally(question, design, kb, history, { prefs, now: TODAY, ear });
   const talk: Desk["talk"] = (questions, design = communityTank()) => {
     const history: Turn[] = [];
     for (const question of questions)

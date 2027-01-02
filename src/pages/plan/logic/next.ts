@@ -1,7 +1,6 @@
 import { planCopy } from "../../../copy/plan";
-import type { BudgetResult, BudgetTotal } from "../../../domain/budget";
+import type { BudgetTotal } from "../../../domain/budget";
 import { daysSince } from "../../../domain/days";
-import type { Task } from "../../../domain/schedule";
 import type { Issue, Preferences, TankDesign } from "../../../domain/types";
 import type { Kb } from "../../../data";
 import { fixesFor } from "../../stock/logic/fixes";
@@ -27,14 +26,15 @@ export interface NextStep {
 
 /** What the parts of the plan found. */
 export interface Findings {
+  /** Those to fix, as `sortIssues` gives them. What the owner watches is not among them. */
   issues: readonly Issue[];
   rows: readonly Reading[];
   checks: Readonly<Record<Part, SizingCheck>>;
-  /** Null while the tank has no work: a plan holds no water, and nobody looks after the sample tank. */
-  tasks: readonly Task[] | null;
+  /** False while nobody has to test the water: a plan holds none, and nobody looks after the sample tank. */
+  inUse: boolean;
   setup: Pick<BudgetTotal, "over" | "limit">;
-  /** What is still to be bought before the first animals. Null for the sample tank and for one that is filled. */
-  buying: { price: BudgetResult["beforeAnimals"]; tank: boolean } | null;
+  /** What is still to be bought before the tank is filled. Null for the sample tank and for one that is filled. */
+  buying: { price: { low: number; high: number }; tank: boolean } | null;
 }
 
 const copy = planCopy.overview;
@@ -43,9 +43,6 @@ const TEST_IS_OLD_DAYS = 21;
 
 const bySeverity = (steps: readonly NextStep[]): NextStep[] =>
   steps.toSorted((a, b) => RANK[a.health] - RANK[b.health]);
-
-/** One sentence each, since titles can hold commas of their own. */
-const titles = (tasks: readonly Task[]): string => tasks.map((t) => `${t.title}.`).join(" ");
 
 function waterSteps(rows: readonly Reading[]): (NextStep & Pick<Reading, "measure">)[] {
   return byGravity(rows).flatMap(({ measure, health, headline, action }) =>
@@ -78,29 +75,6 @@ export const fixFor = (
     ? fixesFor(issue, design, kb, prefs, 1)[0]
     : undefined;
 
-function jobSteps(tasks: readonly Task[]): NextStep[] {
-  const late = tasks.filter((t) => t.overdue);
-  const today = tasks.filter((t) => t.dueIn === 0);
-  const steps: NextStep[] = [];
-  if (late.length)
-    steps.push({
-      id: "overdue",
-      health: "warn",
-      title: copy.overdue(late.length),
-      detail: titles(late),
-      place: "jobs",
-    });
-  if (today.length)
-    steps.push({
-      id: "today",
-      health: "note",
-      title: copy.dueToday(today.length),
-      detail: titles(today),
-      place: "jobs",
-    });
-  return steps;
-}
-
 function testStep(rows: readonly Reading[], now: Date): NextStep[] {
   const newest = rows
     .flatMap((r) => (r.at ? [r.at] : []))
@@ -115,9 +89,12 @@ function testStep(rows: readonly Reading[], now: Date): NextStep[] {
     : [];
 }
 
-/** The way from a plan to a tank that is ready for animals. */
-function startSteps({ price, tank }: NonNullable<Findings["buying"]>): NextStep[] {
-  const { buy, buyRest, buyDetail, fill, fillDetail } = copy.start;
+/** The way from a plan to a tank that is ready for animals. A limit that it goes over is told where the money is spent. */
+function startSteps(
+  { price, tank }: NonNullable<Findings["buying"]>,
+  { over, limit }: Findings["setup"],
+): NextStep[] {
+  const { buy, buyRest, buyDetail, buyOver, fill, fillDetail } = copy.start;
   const step = { health: "note" } as const;
   const steps: NextStep[] = [
     { ...step, id: "fill", title: fill, detail: fillDetail, place: "jobs" },
@@ -127,19 +104,22 @@ function startSteps({ price, tank }: NonNullable<Findings["buying"]>): NextStep[
       ...step,
       id: "buy",
       title: tank ? buy : buyRest,
-      detail: buyDetail(fmtMoneyRange(price.low, price.high)),
-      place: "costs",
+      detail: [
+        buyDetail(fmtMoneyRange(price.low, price.high)),
+        ...(over > 0 ? [buyOver(fmtMoney(over), fmtMoney(limit))] : []),
+      ].join(" "),
+      place: "shopping",
     });
   return steps;
 }
 
 /**
- * What matters today, each with the place that deals with it. First everything that is wrong with the tank, most
- * serious first, and then the routine work. What a tank that is only planned still needs comes before mere notes.
+ * What matters besides the jobs of the day, each with the place that deals with it. First everything that is wrong with
+ * the tank, most serious first. What a tank that is only planned still needs comes before mere notes.
  */
 export function nextSteps(
   design: TankDesign,
-  { issues, rows, checks, tasks, setup, buying }: Findings,
+  { issues, rows, checks, inUse, setup, buying }: Findings,
   now = new Date(),
 ): NextStep[] {
   const water = waterSteps(rows);
@@ -166,7 +146,8 @@ export function nextSteps(
         : [],
     ),
   ];
-  if (design.status === "planning" && setup.over > 0)
+  const start = buying ? startSteps(buying, setup) : [];
+  if (design.status === "planning" && setup.over > 0 && !start.some((s) => s.id === "buy"))
     problems.push({
       id: "budget",
       health: "warn",
@@ -174,12 +155,11 @@ export function nextSteps(
       detail: copy.overBudgetDetail(fmtMoney(setup.over), fmtMoney(setup.limit)),
       place: "costs",
     });
-  const routine = tasks ? [...jobSteps(tasks), ...testStep(rows, now)] : [];
   const isNote = (s: NextStep) => s.health === "note";
   return [
     ...bySeverity(problems.filter((s) => !isNote(s))),
-    ...(buying ? startSteps(buying) : []),
+    ...start,
     ...problems.filter(isNote),
-    ...bySeverity(routine),
+    ...(inUse ? testStep(rows, now) : []),
   ];
 }
